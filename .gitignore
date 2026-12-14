@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+# Runtime state created by the server (accounts, characters, guilds, logs)
+server/data/*.db
+server/data/*.db-*
+server/data/style_learned.json
+server/logs/
+
+# Backups and archives
+*.bak
+*.zip
+*.7z
+*.lnk

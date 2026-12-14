@@ -1,0 +1,8099 @@
+<cate> 1800 #[Lv 1] Beginning of the War (Braiken)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Braiken)
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+</cate>
+
+<cate> 1801 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Braiken)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
+
+Azure Knight : <color=fdb602>Duncan</color>
+Segita Hunter : <color=fdb602>Tanesia</color>
+Incar Magician : <color=fdb602>Yauze</color>
+Vicious Summoner : <color=fdb602>Ingrim</color>
+Segnale : <color=fdb602>Amie</color>
+Bagi Warrior : <color=fdb602>Virakocha</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
+are looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quests is 20, including commissioned quests
+and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside of Braiken Castle, there are many evil
+monsters from the Abyss, brought into our realm
+by Abaddon.
+
+They have become stronger as they feast on our
+citizens, and it has become very difficult for our
+existing forces to fight them and keep them
+under control.
+
+Thats why we need brave warriors to help us in
+this battle of life and death.
+
+The Skill Masters are looking for someone just
+like you. The master will help you prepare for
+battle.
+
+Would you like to join our forces in defense of
+Haran and in the name of Trieste?
+
+}
+
+code 10001 #Accept
+{
+Yeah, if it means bashing heads.
+}
+
+code 10002 #Reject
+{
+No, it sounds wussy.
+}
+
+code 10010 #Accept Dialogue
+{
+Good. I'm glad to see that you didn't fail
+your first test. We need real warriors, not
+cowards and fools who can't make up
+their own minds.
+
+Your Skill Master is inside Inner Braiken Castle.
+
+If you have difficulty finding the master, 
+please refer to the map.
+
+I believe that when righteous soldiers like you 
+join our forces, we will be able to destroy these
+monsters of the Abyss and return to a peaceful
+existence. So get going and start killing the
+Pitborn menace! Find your Skill Master...
+
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region.)</color>
+}
+
+code 10020 #Reject Dialogue
+{
+Too bad you will never make it much past
+puberty, fool. 
+
+Oh well, if you change your mind and get some 
+balls, come back and see if you can be a hero
+instead of a waste of space. 
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Masters are in the Braiken Inner Castle.
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+A new volunteer, eh? You don't look like much,
+so I think we have some work to do. Chances
+are you'll collapse under the weight of your own
+sword, but we're a bit desperate, you know. So
+we'll just have to relax our normally excessively
+high standards and accept you into the program.
+These are dark times, indeed.
+
+I suppose I better pay you something
+before you die. Here.
+}
+
+code 20001 #Reward(Knight)
+{
+Yeah, whatever you say. Let's get it on.
+}
+
+code 21000 #Complete (Hunter)
+{
+Another straight shooter, eh? We shall see.
+
+I'm always pleased to see new blood... but not
+too much of it or too soon, haha. Well, are you 
+ready to defend the land? 
+
+Then take this and let's get started on your
+training.
+
+}
+
+code 21001 #Reward(Hunter)
+{
+New blood? I'm type A positive.
+}
+
+code 22000 #Complete (Magician)
+{
+Oh heavens. Are you the new recruit?
+
+I hope you are ready to see some blood. But
+hopefully not yours - at least not too much of it.
+
+Are you ready to defend the land, however 
+poorly you are able? Then take this small stipend
+and let's get started.
+
+}
+
+code 22001 #Reward(Magician)
+{
+You're full of cheer. But ok.
+}
+
+code 23000 #Complete(Summoner)
+{
+Ah, a new one for the black arts, are you?
+
+Well, it's good to see you healthy and fresh,
+like a newborn. Before long, you will age a 
+thousand years and see the blackness of your
+own soul.
+
+Sound like fun?
+
+Good, then take this and prepare yourself.
+}
+
+code 23001 #Reward(Summoner)
+{
+Oh goodie! Can't wait...
+}
+
+code 24000 #Complete(Segnale)
+{
+So, they have sent me another fresh face.
+And a nice body, too. I imagine you will serve us
+well, don't you think? 
+
+We are expecting some whip-cracking good
+effort from you. Haha. That is our sort of joke,
+so get used to it. All right?
+
+Good. Then take this small reward for getting
+here, and get yourself prepared for battle.
+
+}
+
+code 24001 #Reward(Segnale)
+{
+Whatever... Whip cracking? Lame...
+}
+
+code 25000 #Complete(Warrior)
+{
+Ah, a fresh young one for the front lines.
+
+We don't believe in anything but power, so get
+ready to rock and roll. If you get snarfed by 
+something bigger than you, don't complain. It's
+all in a day's work. Got that?
+
+Good, then take these few coins and get ready
+for some head banging.
+}
+
+code 25001 #Reward(Warrior)
+{
+Nothing's going to snarf me.
+}
+
+</cate>
+
+<cate> 1805 #[Lv 1] Beginning of the War (Braiken)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Braiken)
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+</cate>
+
+<cate> 1806 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Braiken)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
+
+Azure Knight : <color=fdb602>Duncan</color>
+Segita Hunter : <color=fdb602>Tanesia</color>
+Incar Magician : <color=fdb602>Yauze</color>
+Vicious Summoner : <color=fdb602>Ingrim</color>
+Segnale : <color=fdb602>Amie</color>
+Bagi Warrior : <color=fdb602>Virakocha</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
+are looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quests is 20, including commissioned quests
+and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside of Braiken Castle, there are many evil
+monsters from the Abyss, brought into our realm
+by Abaddon.
+
+They have become stronger as they feast on our
+citizens, and it has become very difficult for our
+existing forces to fight them and keep them
+under control.
+
+Thats why we need brave warriors to help us in
+this battle of life and death.
+
+The Skill Masters are looking for someone just
+like you. The master will help you prepare for
+battle.
+
+Would you like to join our forces in defense of
+Haran and in the name of Trieste?
+
+}
+
+code 10001 #Accept
+{
+Yeah, if it means bashing heads.
+}
+
+code 10002 #Reject
+{
+No, it sounds wussy.
+}
+
+code 10010 #Accept Dialogue
+{
+Good. I'm glad to see that you didn't fail
+your first test. We need real warriors, not
+cowards and fools who can't make up
+their own minds.
+
+Your Skill Master is inside Inner Braiken Castle.
+
+If you have difficulty finding the master, 
+please refer to the map.
+
+I believe that when righteous soldiers like you 
+join our forces, we will be able to destroy these
+monsters of the Abyss and return to a peaceful
+existence. So get going and start killing the
+Pitborn menace! Find your Skill Master...
+
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region.)</color>
+}
+
+code 10020 #Reject Dialogue
+{
+Too bad you will never make it much past
+puberty, fool. 
+
+Oh well, if you change your mind and get some 
+balls, come back and see if you can be a hero
+instead of a waste of space. 
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Masters are in the Braiken Inner Castle.
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+A new volunteer, eh? You don't look like much,
+so I think we have some work to do. Chances
+are you'll collapse under the weight of your own
+sword, but we're a bit desperate, you know. So
+we'll just have to relax our normally excessively
+high standards and accept you into the program.
+These are dark times, indeed.
+
+I suppose I better pay you something
+before you die. Here.
+}
+
+code 20001 #Reward(Knight)
+{
+Yeah, whatever you say. Let's get it on.
+}
+
+code 21000 #Complete (Hunter)
+{
+Another straight shooter, eh? We shall see.
+
+I'm always pleased to see new blood... but not
+too much of it or too soon, haha. Well, are you 
+ready to defend the land? 
+
+Then take this and let's get started on your
+training.
+
+}
+
+code 21001 #Reward(Hunter)
+{
+New blood? I'm type A positive.
+}
+
+code 22000 #Complete (Magician)
+{
+Oh heavens. Are you the new recruit?
+
+I hope you are ready to see some blood. But
+hopefully not yours - at least not too much of it.
+
+Are you ready to defend the land, however 
+poorly you are able? Then take this small stipend
+and let's get started.
+
+}
+
+code 22001 #Reward(Magician)
+{
+You're full of cheer. But ok.
+}
+
+code 23000 #Complete(Summoner)
+{
+Ah, a new one for the black arts, are you?
+
+Well, it's good to see you healthy and fresh,
+like a newborn. Before long, you will age a 
+thousand years and see the blackness of your
+own soul.
+
+Sound like fun?
+
+Good, then take this and prepare yourself.
+}
+
+code 23001 #Reward(Summoner)
+{
+Oh goodie! Can't wait...
+}
+
+code 24000 #Complete(Segnale)
+{
+So, they have sent me another fresh face.
+And a nice body, too. I imagine you will serve us
+well, don't you think? 
+
+We are expecting some whip-cracking good
+effort from you. Haha. That is our sort of joke,
+so get used to it. All right?
+
+Good. Then take this small reward for getting
+here, and get yourself prepared for battle.
+
+}
+
+code 24001 #Reward(Segnale)
+{
+Whatever... Whip cracking? Lame...
+}
+
+code 25000 #Complete(Warrior)
+{
+Ah, a fresh young one for the front lines.
+
+We don't believe in anything but power, so get
+ready to rock and roll. If you get snarfed by 
+something bigger than you, don't complain. It's
+all in a day's work. Got that?
+
+Good, then take these few coins and get ready
+for some head banging.
+}
+
+code 25001 #Reward(Warrior)
+{
+Nothing's going to snarf me.
+}
+
+</cate>
+
+<cate> 1810 #[Lv 1] Beginning of the War (Braiken)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Braiken)
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+</cate>
+
+<cate> 1811 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Braiken)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
+
+Azure Knight : <color=fdb602>Duncan</color>
+Segita Hunter : <color=fdb602>Tanesia</color>
+Incar Magician : <color=fdb602>Yauze</color>
+Vicious Summoner : <color=fdb602>Ingrim</color>
+Segnale : <color=fdb602>Amie</color>
+Bagi Warrior : <color=fdb602>Virakocha</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
+are looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quests is 20, including commissioned quests
+and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside of Braiken Castle, there are many evil
+monsters from the Abyss, brought into our realm
+by Abaddon.
+
+They have become stronger as they feast on our
+citizens, and it has become very difficult for our
+existing forces to fight them and keep them
+under control.
+
+Thats why we need brave warriors to help us in
+this battle of life and death.
+
+The Skill Masters are looking for someone just
+like you. The master will help you prepare for
+battle.
+
+Would you like to join our forces in defense of
+Haran and in the name of Trieste?
+
+}
+
+code 10001 #Accept
+{
+Yeah, if it means bashing heads.
+}
+
+code 10002 #Reject
+{
+No, it sounds wussy.
+}
+
+code 10010 #Accept Dialogue
+{
+Good. I'm glad to see that you didn't fail
+your first test. We need real warriors, not
+cowards and fools who can't make up
+their own minds.
+
+Your Skill Master is inside Inner Braiken Castle.
+
+If you have difficulty finding the master, 
+please refer to the map.
+
+I believe that when righteous soldiers like you 
+join our forces, we will be able to destroy these
+monsters of the Abyss and return to a peaceful
+existence. So get going and start killing the
+Pitborn menace! Find your Skill Master...
+
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region.)</color>
+}
+
+code 10020 #Reject Dialogue
+{
+Too bad you will never make it much past
+puberty, fool. 
+
+Oh well, if you change your mind and get some 
+balls, come back and see if you can be a hero
+instead of a waste of space. 
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Masters are in the Braiken Inner Castle.
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+A new volunteer, eh? You don't look like much,
+so I think we have some work to do. Chances
+are you'll collapse under the weight of your own
+sword, but we're a bit desperate, you know. So
+we'll just have to relax our normally excessively
+high standards and accept you into the program.
+These are dark times, indeed.
+
+I suppose I better pay you something
+before you die. Here.
+}
+
+code 20001 #Reward(Knight)
+{
+Yeah, whatever you say. Let's get it on.
+}
+
+code 21000 #Complete (Hunter)
+{
+Another straight shooter, eh? We shall see.
+
+I'm always pleased to see new blood... but not
+too much of it or too soon, haha. Well, are you 
+ready to defend the land? 
+
+Then take this and let's get started on your
+training.
+
+}
+
+code 21001 #Reward(Hunter)
+{
+New blood? I'm type A positive.
+}
+
+code 22000 #Complete (Magician)
+{
+Oh heavens. Are you the new recruit?
+
+I hope you are ready to see some blood. But
+hopefully not yours - at least not too much of it.
+
+Are you ready to defend the land, however 
+poorly you are able? Then take this small stipend
+and let's get started.
+
+}
+
+code 22001 #Reward(Magician)
+{
+You're full of cheer. But ok.
+}
+
+code 23000 #Complete(Summoner)
+{
+Ah, a new one for the black arts, are you?
+
+Well, it's good to see you healthy and fresh,
+like a newborn. Before long, you will age a 
+thousand years and see the blackness of your
+own soul.
+
+Sound like fun?
+
+Good, then take this and prepare yourself.
+}
+
+code 23001 #Reward(Summoner)
+{
+Oh goodie! Can't wait...
+}
+
+code 24000 #Complete(Segnale)
+{
+So, they have sent me another fresh face.
+And a nice body, too. I imagine you will serve us
+well, don't you think? 
+
+We are expecting some whip-cracking good
+effort from you. Haha. That is our sort of joke,
+so get used to it. All right?
+
+Good. Then take this small reward for getting
+here, and get yourself prepared for battle.
+
+}
+
+code 24001 #Reward(Segnale)
+{
+Whatever... Whip cracking? Lame...
+}
+
+code 25000 #Complete(Warrior)
+{
+Ah, a fresh young one for the front lines.
+
+We don't believe in anything but power, so get
+ready to rock and roll. If you get snarfed by 
+something bigger than you, don't complain. It's
+all in a day's work. Got that?
+
+Good, then take these few coins and get ready
+for some head banging.
+}
+
+code 25001 #Reward(Warrior)
+{
+Nothing's going to snarf me.
+}
+
+</cate>
+
+<cate> 1815 #[Lv 1] Beginning of the War (Braiken)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Braiken)
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+</cate>
+
+<cate> 1816 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Braiken)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
+
+Azure Knight : <color=fdb602>Duncan</color>
+Segita Hunter : <color=fdb602>Tanesia</color>
+Incar Magician : <color=fdb602>Yauze</color>
+Vicious Summoner : <color=fdb602>Ingrim</color>
+Segnale : <color=fdb602>Amie</color>
+Bagi Warrior : <color=fdb602>Virakocha</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
+are looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quests is 20, including commissioned quests
+and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside of Braiken Castle, there are many evil
+monsters from the Abyss, brought into our realm
+by Abaddon.
+
+They have become stronger as they feast on our
+citizens, and it has become very difficult for our
+existing forces to fight them and keep them
+under control.
+
+Thats why we need brave warriors to help us in
+this battle of life and death.
+
+The Skill Masters are looking for someone just
+like you. The master will help you prepare for
+battle.
+
+Would you like to join our forces in defense of
+Haran and in the name of Trieste?
+
+}
+
+code 10001 #Accept
+{
+Yeah, if it means bashing heads.
+}
+
+code 10002 #Reject
+{
+No, it sounds wussy.
+}
+
+code 10010 #Accept Dialogue
+{
+Good. I'm glad to see that you didn't fail
+your first test. We need real warriors, not
+cowards and fools who can't make up
+their own minds.
+
+Your Skill Master is inside Inner Braiken Castle.
+
+If you have difficulty finding the master, 
+please refer to the map.
+
+I believe that when righteous soldiers like you 
+join our forces, we will be able to destroy these
+monsters of the Abyss and return to a peaceful
+existence. So get going and start killing the
+Pitborn menace! Find your Skill Master...
+
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region.)</color>
+}
+
+code 10020 #Reject Dialogue
+{
+Too bad you will never make it much past
+puberty, fool. 
+
+Oh well, if you change your mind and get some 
+balls, come back and see if you can be a hero
+instead of a waste of space. 
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Masters are in the Braiken Inner Castle.
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+A new volunteer, eh? You don't look like much,
+so I think we have some work to do. Chances
+are you'll collapse under the weight of your own
+sword, but we're a bit desperate, you know. So
+we'll just have to relax our normally excessively
+high standards and accept you into the program.
+These are dark times, indeed.
+
+I suppose I better pay you something
+before you die. Here.
+}
+
+code 20001 #Reward(Knight)
+{
+Yeah, whatever you say. Let's get it on.
+}
+
+code 21000 #Complete (Hunter)
+{
+Another straight shooter, eh? We shall see.
+
+I'm always pleased to see new blood... but not
+too much of it or too soon, haha. Well, are you 
+ready to defend the land? 
+
+Then take this and let's get started on your
+training.
+
+}
+
+code 21001 #Reward(Hunter)
+{
+New blood? I'm type A positive.
+}
+
+code 22000 #Complete (Magician)
+{
+Oh heavens. Are you the new recruit?
+
+I hope you are ready to see some blood. But
+hopefully not yours - at least not too much of it.
+
+Are you ready to defend the land, however 
+poorly you are able? Then take this small stipend
+and let's get started.
+
+}
+
+code 22001 #Reward(Magician)
+{
+You're full of cheer. But ok.
+}
+
+code 23000 #Complete(Summoner)
+{
+Ah, a new one for the black arts, are you?
+
+Well, it's good to see you healthy and fresh,
+like a newborn. Before long, you will age a 
+thousand years and see the blackness of your
+own soul.
+
+Sound like fun?
+
+Good, then take this and prepare yourself.
+}
+
+code 23001 #Reward(Summoner)
+{
+Oh goodie! Can't wait...
+}
+
+code 24000 #Complete(Segnale)
+{
+So, they have sent me another fresh face.
+And a nice body, too. I imagine you will serve us
+well, don't you think? 
+
+We are expecting some whip-cracking good
+effort from you. Haha. That is our sort of joke,
+so get used to it. All right?
+
+Good. Then take this small reward for getting
+here, and get yourself prepared for battle.
+
+}
+
+code 24001 #Reward(Segnale)
+{
+Whatever... Whip cracking? Lame...
+}
+
+code 25000 #Complete(Warrior)
+{
+Ah, a fresh young one for the front lines.
+
+We don't believe in anything but power, so get
+ready to rock and roll. If you get snarfed by 
+something bigger than you, don't complain. It's
+all in a day's work. Got that?
+
+Good, then take these few coins and get ready
+for some head banging.
+}
+
+code 25001 #Reward(Warrior)
+{
+Nothing's going to snarf me.
+}
+
+</cate>
+
+<cate> 1820 #[Lv 1] Beginning of the War (Braiken)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Braiken)
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+</cate>
+
+<cate> 1821 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Braiken)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
+
+Azure Knight : <color=fdb602>Duncan</color>
+Segita Hunter : <color=fdb602>Tanesia</color>
+Incar Magician : <color=fdb602>Yauze</color>
+Vicious Summoner : <color=fdb602>Ingrim</color>
+Segnale : <color=fdb602>Amie</color>
+Bagi Warrior : <color=fdb602>Virakocha</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
+are looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quests is 20, including commissioned quests
+and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside of Braiken Castle, there are many evil
+monsters from the Abyss, brought into our realm
+by Abaddon.
+
+They have become stronger as they feast on our
+citizens, and it has become very difficult for our
+existing forces to fight them and keep them
+under control.
+
+Thats why we need brave warriors to help us in
+this battle of life and death.
+
+The Skill Masters are looking for someone just
+like you. The master will help you prepare for
+battle.
+
+Would you like to join our forces in defense of
+Haran and in the name of Trieste?
+
+}
+
+code 10001 #Accept
+{
+Yeah, if it means bashing heads.
+}
+
+code 10002 #Reject
+{
+No, it sounds wussy.
+}
+
+code 10010 #Accept Dialogue
+{
+Good. I'm glad to see that you didn't fail
+your first test. We need real warriors, not
+cowards and fools who can't make up
+their own minds.
+
+Your Skill Master is inside Inner Braiken Castle.
+
+If you have difficulty finding the master, 
+please refer to the map.
+
+I believe that when righteous soldiers like you 
+join our forces, we will be able to destroy these
+monsters of the Abyss and return to a peaceful
+existence. So get going and start killing the
+Pitborn menace! Find your Skill Master...
+
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region.)</color>
+}
+
+code 10020 #Reject Dialogue
+{
+Too bad you will never make it much past
+puberty, fool. 
+
+Oh well, if you change your mind and get some 
+balls, come back and see if you can be a hero
+instead of a waste of space. 
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Masters are in the Braiken Inner Castle.
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+A new volunteer, eh? You don't look like much,
+so I think we have some work to do. Chances
+are you'll collapse under the weight of your own
+sword, but we're a bit desperate, you know. So
+we'll just have to relax our normally excessively
+high standards and accept you into the program.
+These are dark times, indeed.
+
+I suppose I better pay you something
+before you die. Here.
+}
+
+code 20001 #Reward(Knight)
+{
+Yeah, whatever you say. Let's get it on.
+}
+
+code 21000 #Complete (Hunter)
+{
+Another straight shooter, eh? We shall see.
+
+I'm always pleased to see new blood... but not
+too much of it or too soon, haha. Well, are you 
+ready to defend the land? 
+
+Then take this and let's get started on your
+training.
+
+}
+
+code 21001 #Reward(Hunter)
+{
+New blood? I'm type A positive.
+}
+
+code 22000 #Complete (Magician)
+{
+Oh heavens. Are you the new recruit?
+
+I hope you are ready to see some blood. But
+hopefully not yours - at least not too much of it.
+
+Are you ready to defend the land, however 
+poorly you are able? Then take this small stipend
+and let's get started.
+
+}
+
+code 22001 #Reward(Magician)
+{
+You're full of cheer. But ok.
+}
+
+code 23000 #Complete(Summoner)
+{
+Ah, a new one for the black arts, are you?
+
+Well, it's good to see you healthy and fresh,
+like a newborn. Before long, you will age a 
+thousand years and see the blackness of your
+own soul.
+
+Sound like fun?
+
+Good, then take this and prepare yourself.
+}
+
+code 23001 #Reward(Summoner)
+{
+Oh goodie! Can't wait...
+}
+
+code 24000 #Complete(Segnale)
+{
+So, they have sent me another fresh face.
+And a nice body, too. I imagine you will serve us
+well, don't you think? 
+
+We are expecting some whip-cracking good
+effort from you. Haha. That is our sort of joke,
+so get used to it. All right?
+
+Good. Then take this small reward for getting
+here, and get yourself prepared for battle.
+
+}
+
+code 24001 #Reward(Segnale)
+{
+Whatever... Whip cracking? Lame...
+}
+
+code 25000 #Complete(Warrior)
+{
+Ah, a fresh young one for the front lines.
+
+We don't believe in anything but power, so get
+ready to rock and roll. If you get snarfed by 
+something bigger than you, don't complain. It's
+all in a day's work. Got that?
+
+Good, then take these few coins and get ready
+for some head banging.
+}
+
+code 25001 #Reward(Warrior)
+{
+Nothing's going to snarf me.
+}
+
+</cate>
+
+<cate> 1825 #[Lv 1] Beginning of the War (Braiken)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Braiken)
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+</cate>
+
+<cate> 1826 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Braiken)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
+
+Azure Knight : <color=fdb602>Duncan</color>
+Segita Hunter : <color=fdb602>Tanesia</color>
+Incar Magician : <color=fdb602>Yauze</color>
+Vicious Summoner : <color=fdb602>Ingrim</color>
+Segnale : <color=fdb602>Amie</color>
+Bagi Warrior : <color=fdb602>Virakocha</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
+are looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quests is 20, including commissioned quests
+and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside of Braiken Castle, there are many evil
+monsters from the Abyss, brought into our realm
+by Abaddon.
+
+They have become stronger as they feast on our
+citizens, and it has become very difficult for our
+existing forces to fight them and keep them
+under control.
+
+Thats why we need brave warriors to help us in
+this battle of life and death.
+
+The Skill Masters are looking for someone just
+like you. The master will help you prepare for
+battle.
+
+Would you like to join our forces in defense of
+Haran and in the name of Trieste?
+
+}
+
+code 10001 #Accept
+{
+Yeah, if it means bashing heads.
+}
+
+code 10002 #Reject
+{
+No, it sounds wussy.
+}
+
+code 10010 #Accept Dialogue
+{
+Good. I'm glad to see that you didn't fail
+your first test. We need real warriors, not
+cowards and fools who can't make up
+their own minds.
+
+Your Skill Master is inside Inner Braiken Castle.
+
+If you have difficulty finding the master, 
+please refer to the map.
+
+I believe that when righteous soldiers like you 
+join our forces, we will be able to destroy these
+monsters of the Abyss and return to a peaceful
+existence. So get going and start killing the
+Pitborn menace! Find your Skill Master...
+
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region.)</color>
+}
+
+code 10020 #Reject Dialogue
+{
+Too bad you will never make it much past
+puberty, fool. 
+
+Oh well, if you change your mind and get some 
+balls, come back and see if you can be a hero
+instead of a waste of space. 
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Masters are in the Braiken Inner Castle.
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+A new volunteer, eh? You don't look like much,
+so I think we have some work to do. Chances
+are you'll collapse under the weight of your own
+sword, but we're a bit desperate, you know. So
+we'll just have to relax our normally excessively
+high standards and accept you into the program.
+These are dark times, indeed.
+
+I suppose I better pay you something
+before you die. Here.
+}
+
+code 20001 #Reward(Knight)
+{
+Yeah, whatever you say. Let's get it on.
+}
+
+code 21000 #Complete (Hunter)
+{
+Another straight shooter, eh? We shall see.
+
+I'm always pleased to see new blood... but not
+too much of it or too soon, haha. Well, are you 
+ready to defend the land? 
+
+Then take this and let's get started on your
+training.
+
+}
+
+code 21001 #Reward(Hunter)
+{
+New blood? I'm type A positive.
+}
+
+code 22000 #Complete (Magician)
+{
+Oh heavens. Are you the new recruit?
+
+I hope you are ready to see some blood. But
+hopefully not yours - at least not too much of it.
+
+Are you ready to defend the land, however 
+poorly you are able? Then take this small stipend
+and let's get started.
+
+}
+
+code 22001 #Reward(Magician)
+{
+You're full of cheer. But ok.
+}
+
+code 23000 #Complete(Summoner)
+{
+Ah, a new one for the black arts, are you?
+
+Well, it's good to see you healthy and fresh,
+like a newborn. Before long, you will age a 
+thousand years and see the blackness of your
+own soul.
+
+Sound like fun?
+
+Good, then take this and prepare yourself.
+}
+
+code 23001 #Reward(Summoner)
+{
+Oh goodie! Can't wait...
+}
+
+code 24000 #Complete(Segnale)
+{
+So, they have sent me another fresh face.
+And a nice body, too. I imagine you will serve us
+well, don't you think? 
+
+We are expecting some whip-cracking good
+effort from you. Haha. That is our sort of joke,
+so get used to it. All right?
+
+Good. Then take this small reward for getting
+here, and get yourself prepared for battle.
+
+}
+
+code 24001 #Reward(Segnale)
+{
+Whatever... Whip cracking? Lame...
+}
+
+code 25000 #Complete(Warrior)
+{
+Ah, a fresh young one for the front lines.
+
+We don't believe in anything but power, so get
+ready to rock and roll. If you get snarfed by 
+something bigger than you, don't complain. It's
+all in a day's work. Got that?
+
+Good, then take these few coins and get ready
+for some head banging.
+}
+
+code 25001 #Reward(Warrior)
+{
+Nothing's going to snarf me.
+}
+
+</cate>
+
+<cate> 1830 #[Lv 1] Beginning of the War (Braiken)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Braiken)
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+</cate>
+
+<cate> 1831 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Braiken)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
+
+Azure Knight : <color=fdb602>Duncan</color>
+Segita Hunter : <color=fdb602>Tanesia</color>
+Incar Magician : <color=fdb602>Yauze</color>
+Vicious Summoner : <color=fdb602>Ingrim</color>
+Segnale : <color=fdb602>Amie</color>
+Bagi Warrior : <color=fdb602>Virakocha</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
+are looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+I've heard that they are recruiting warriors at Braiken
+Castle. They need people to fight the monsters from the
+Abyss.
+
+Well, I can do that. Maybe I can prove myself that way.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quests is 20, including commissioned quests
+and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside of Braiken Castle, there are many evil
+monsters from the Abyss, brought into our realm
+by Abaddon.
+
+They have become stronger as they feast on our
+citizens, and it has become very difficult for our
+existing forces to fight them and keep them
+under control.
+
+Thats why we need brave warriors to help us in
+this battle of life and death.
+
+The Skill Masters are looking for someone just
+like you. The master will help you prepare for
+battle.
+
+Would you like to join our forces in defense of
+Haran and in the name of Trieste?
+
+}
+
+code 10001 #Accept
+{
+Yeah, if it means bashing heads.
+}
+
+code 10002 #Reject
+{
+No, it sounds wussy.
+}
+
+code 10010 #Accept Dialogue
+{
+Good. I'm glad to see that you didn't fail
+your first test. We need real warriors, not
+cowards and fools who can't make up
+their own minds.
+
+Your Skill Master is inside Inner Braiken Castle.
+
+If you have difficulty finding the master, 
+please refer to the map.
+
+I believe that when righteous soldiers like you 
+join our forces, we will be able to destroy these
+monsters of the Abyss and return to a peaceful
+existence. So get going and start killing the
+Pitborn menace! Find your Skill Master...
+
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region.)</color>
+}
+
+code 10020 #Reject Dialogue
+{
+Too bad you will never make it much past
+puberty, fool. 
+
+Oh well, if you change your mind and get some 
+balls, come back and see if you can be a hero
+instead of a waste of space. 
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Masters are in the Braiken Inner Castle.
+
+<color=fdb602>( Press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+A new volunteer, eh? You don't look like much,
+so I think we have some work to do. Chances
+are you'll collapse under the weight of your own
+sword, but we're a bit desperate, you know. So
+we'll just have to relax our normally excessively
+high standards and accept you into the program.
+These are dark times, indeed.
+
+I suppose I better pay you something
+before you die. Here.
+}
+
+code 20001 #Reward(Knight)
+{
+Yeah, whatever you say. Let's get it on.
+}
+
+code 21000 #Complete (Hunter)
+{
+Another straight shooter, eh? We shall see.
+
+I'm always pleased to see new blood... but not
+too much of it or too soon, haha. Well, are you 
+ready to defend the land? 
+
+Then take this and let's get started on your
+training.
+
+}
+
+code 21001 #Reward(Hunter)
+{
+New blood? I'm type A positive.
+}
+
+code 22000 #Complete (Magician)
+{
+Oh heavens. Are you the new recruit?
+
+I hope you are ready to see some blood. But
+hopefully not yours - at least not too much of it.
+
+Are you ready to defend the land, however 
+poorly you are able? Then take this small stipend
+and let's get started.
+
+}
+
+code 22001 #Reward(Magician)
+{
+You're full of cheer. But ok.
+}
+
+code 23000 #Complete(Summoner)
+{
+Ah, a new one for the black arts, are you?
+
+Well, it's good to see you healthy and fresh,
+like a newborn. Before long, you will age a 
+thousand years and see the blackness of your
+own soul.
+
+Sound like fun?
+
+Good, then take this and prepare yourself.
+}
+
+code 23001 #Reward(Summoner)
+{
+Oh goodie! Can't wait...
+}
+
+code 24000 #Complete(Segnale)
+{
+So, they have sent me another fresh face.
+And a nice body, too. I imagine you will serve us
+well, don't you think? 
+
+We are expecting some whip-cracking good
+effort from you. Haha. That is our sort of joke,
+so get used to it. All right?
+
+Good. Then take this small reward for getting
+here, and get yourself prepared for battle.
+
+}
+
+code 24001 #Reward(Segnale)
+{
+Whatever... Whip cracking? Lame...
+}
+
+code 25000 #Complete(Warrior)
+{
+Ah, a fresh young one for the front lines.
+
+We don't believe in anything but power, so get
+ready to rock and roll. If you get snarfed by 
+something bigger than you, don't complain. It's
+all in a day's work. Got that?
+
+Good, then take these few coins and get ready
+for some head banging.
+}
+
+code 25001 #Reward(Warrior)
+{
+Nothing's going to snarf me.
+}
+
+</cate>
+
+<cate> 1840 #[Lv 1] Defending Ares
+code 1 #Title
+{
+[Lv 1] Defending Ares
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+</cate>
+
+<cate> 1841 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Qualification Test
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Ares is overrun by monsters spat out from the Abyss
+when Abaddon came through.
+
+The <color=fdb602>Skill Masters</color> are trying to gather as many people as
+possible to defend Braiken Castle.
+
+However, the masters can't just take anyone, so they
+have devised a simple test. It's designed to elminate
+arachnophobics and at the same time see if new recruits
+can manage to kill something without getting killed
+themselves. Ingenious, huh?
+
+You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
+<color=fdb602>Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Spider Larvas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Spider Larvas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Braiken Castle is located in the center of the
+Ares forest.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+Of course, I can't get all weepy if one or two of
+my recruits bites it before they even learn basic
+skills, but I try not to be wasteful. That's why I
+ask you to take some simple tests.
+
+Oh, my tests aren't much, but at least they
+prove
+whether you know the business end of a weapon
+and the toothy end of a monster. So have at it,
+and try not to trail a lot of spider guts back with
+you.
+
+You just need to kill 10 Spider Larvas in the
+forest, right outside the castle. Wanna give it a
+shot?
+
+}
+
+code 10001 #Accept
+{
+I can't wait.
+}
+
+code 10002 #Reject
+{
+Sounds gross. Not for me.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Alright! I hope that you pass the test, so we can
+work together to drive out those monsters.
+Then, let me briefly tell you about the battle
+styles. There are two types of battle styles: A
+Type and B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>,
+and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+Ah, is that so? I guess I cannot force you. If you
+can't fight the monsters, you surely can't join us
+to defend the castle. Come back when you
+become
+stronger and have the courage to fight the
+monsters!
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't gotten all the Spiders. If it is
+difficult for you to fight monsters like those,
+you'll be dead meat when you come up against
+something with real teeth, claws and weapons.
+
+Oh well, even if you currently suck, keep trying.
+You're bound to get better. Do not give up. Do
+your best. You can do it.
+
+Once you squash all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Haha, you've managed to squish the buggies
+You know, I had my doubts, but aside from some
+unsightly spider guts on your outfit, I think
+you did all right. 
+
+It's time to set you up with a teensy bit bigger
+challenge. What do you say? 
+
+}
+
+code 20001 #Reward
+{
+No more insects, please.
+}
+
+</cate>
+
+<cate> 1842 #Spider Hunt
+code 11 #List
+{
+Spider Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Spider Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Braiken Castle has now
+officially kicked off.
+
+Out of the monsters that appear at Outer Braiken Castle, 
+you have to catch <color=fdb602>10 Spiders</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Sword Mastery, Mace Mastery, or Axe</color>
+<color=00ff00>Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+You have caught <COUNT1>/10 Spiders.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the spiders.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full, and there is
+no space to put this. Empty your bag and come
+back to me.
+}
+
+code 10000 #Quest issue dialogue
+{
+As you know, Spider Larvas are quite weak, and
+therefore not a threat to us. There are lots more
+of monsters outside this castle that harass the
+people. Out of those horrible monsters, I want
+you to kill some Spiders.
+
+They often appear at North Ares, but there
+aren't
+too many of them near the castle.
+
+You won't have to kill all of them. Maybe just 10.
+Can you do that? Kill 10 Spiders?
+
+}
+
+code 10001 #Accept
+{
+I can kill 10 Spiders in my sleep.
+}
+
+code 10002 #Reject
+{
+It sounds gross. Find someone else.
+}
+
+code 10010 #Accept Dialogue
+{
+I am expecting much from you, brave soldier.
+Have you felt some bright light wrapping around 
+your body during the last battle, by any chance?
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yes, I felt it.
+}
+
+code 10020 #Reject Dialogue
+{
+I guess you are not very skillful yet. Or maybe
+you're scared.... Anyway, strengthen yourself
+and
+come back when you have a tiny bit of courage.
+
+I will assign you something then.
+
+
+}
+
+code 10100 #Level-up description
+{
+That means you have leveled up. In other words,
+you have grown a little. Once you level up, you can
+fight monsters more easily.
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+However, you don't instantly become stronger
+even if you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>".
+
+Then, you will see the <color=fdb602>Character Status Window</color>on
+the screen. In the center of it, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's characteristics change as you
+distribute the points to different attributes.
+
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, actual effect on
+the characters may vary depending on the class.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to raise them
+with caution.
+
+}
+
+code 11000 #Urge Dialogue
+{
+You can see the Spiders if you go outside of the
+castle little bit. There aren't too many of them,
+though. They usually appear on the south of
+North
+Morte, but some actually come near the castle
+and attack the people sometimes.
+
+That's why I think we should reduce their
+numbers, just for the sake of people's safety.
+You can go to North Ares and stop them from
+coming here, also. The choice is up to you.
+
+Good luck.
+
+}
+
+code 20000 #Complete Dialogue
+{
+Good work. Oh... I think you got a little spider
+poop on you. No matter. We don't judge you on
+neatness, only on you ability to kill, and you did
+that.
+
+Keep up the good work, and one day perhaps
+there
+won't be any more monsters to fight. Then we
+can
+all go on vacation.
+
+You did pretty well, so I'll offer you a small
+reward. Choose what you like.
+}
+
+code 20001 #Reward 1
+{
+Sword Mastery
+}
+
+code 20002 #Reward 2
+{
+Mace Mastery
+}
+
+code 20003 #Reward 3
+{
+Axe Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Learn to fight smart, not just wildly attacking.
+That's why you learn new skills, so you will
+survive, and the monsters won't. Do you get my
+drift?
+
+So, come to me any time you want to learn any
+new skills. But save up your money. I'll help get
+you started, but remember, it costs money to
+learn skills and to get good equipment. Here, use
+it wisely.
+
+
+}
+
+code 21001 #Last Line
+{
+You bet. I'll just become a killing machine.
+}
+
+</cate>
+
+<cate> 1845 #[Lv 1] Defending Ares
+code 1 #Title
+{
+[Lv 1] Defending Ares
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+</cate>
+
+<cate> 1846 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Qualification Test
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Ares is overrun by monsters spat out from the Abyss
+when Abaddon came through.
+
+The <color=fdb602>Skill Masters</color> are trying to gather as many people as
+possible to defend Braiken Castle.
+
+However, the masters can't just take anyone, so they
+have devised a simple test. It's designed to elminate
+arachnophobics and at the same time see if new recruits
+can manage to kill something without getting killed
+themselves. Ingenious, huh?
+
+You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
+<color=fdb602>Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Spider Larvas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Spider Larvas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Braiken Castle is located in the center of the
+Ares forest.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+I suppose it's time to find out what you're made
+of, rookie. Limber up your bow hand and clean
+the
+dust out of your eyes. Time to start poking
+things
+with sticks - flying deadly sticks...
+
+Not funny? Well f*ck you, too. Just go kill 10
+spider larvae outside the castle walls and come
+back here so I can look to see if you still have all
+your body parts... Then we'll see who's laughing.
+
+Of course, I can't get all weepy if one or two of
+my recruits bites it before they even learn basic
+skills, but I try not to be wasteful. That's why I
+ask you to take some simple tests.
+
+You just need to kill 10 Spider Larvas in the
+forest, right outside the castle. Wanna give it a
+shot?
+
+}
+
+code 10001 #Accept
+{
+Don't get your hopes up. I'll be right back, with all
+my parts.
+}
+
+code 10002 #Reject
+{
+That sounds nasty. Don't want to do it...
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Good attitude. Now we'll see. Here, let me give
+you some friendly advice about how to fight. I
+am
+Skill Trainer, after all.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+Your mama was right. You ARE a loser!
+
+Come back and talk to me when you grow up and
+lose your training wheels, eh?
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+Come back when you've killed all 10 of them;
+now
+stop wasting my f*cking time. Go on...
+
+If it is difficult for you to fight monsters like
+those, you'll be dead meat when you come up
+against something with real teeth, claws and
+weapons.
+
+Oh well, even if you currently suck, keep trying.
+You're bound to get better. Do not give up. Do
+your best. You can do it. Probably.
+
+Once you squash all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Haha, you've managed to skewer the buggies.
+
+You know, I had my doubts, but aside from some
+unsightly spider guts on your outfit, I think
+you did all right. 
+
+It's time to set you up with a teensy bit bigger
+challenge. What do you say? 
+
+}
+
+</cate>
+
+<cate> 1847 #Spider Hunt
+code 11 #List
+{
+Spider Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Spider Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Braiken Castle has now
+officially kicked off.
+
+Out of the monsters that appear at Outer Braiken Castle, 
+you have to catch <color=fdb602>10 Spiders</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Bow Mastery, Crossbow Mastery,</color>
+<color=00ff00>or Combat Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+You have caught <COUNT1>/10 Spiders.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the spiders.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full, and there is
+no space to put this. Empty your bag and come
+back to me.
+}
+
+code 10000 #Quest issue dialogue
+{
+So you killed a couple spider larvae. It's not
+really a big f*ckin' deal. Spider larvae are the 
+weakest of the weak, so do go crowing about
+what a great warrior you are. Not yet. 
+
+There are lots more of monsters outside 
+this castle that can bite you in half, but 
+I'll go easy on you. Your next target is
+Spiders - you know, the grown-up versions.
+
+Spiders often appear in North Ares, but there 
+aren't a few of them near the castle.
+
+You won't have to kill all of them. Maybe just 10. 
+Can you do that? Kill 10 Spiders? 
+
+
+}
+
+code 10001 #Accept
+{
+More bug guts. Lovin' it! (aack)
+}
+
+code 10002 #Reject
+{
+I'm sorry, but I feel bad for the poor spiders.
+}
+
+code 10010 #Accept Dialogue
+{
+Good attitude. Love them guts, I say. Now, tell
+me...
+
+Did you see a yellow light around your body
+when
+last you fought?
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yes, I felt it.
+}
+
+code 10020 #Reject Dialogue
+{
+You'll be feeling sorry for yourself soon enough
+when some Pitborn motherf*cker is biting your
+head off and you don't know how to fight back.
+Think about it. Maybe you'll have second
+thoughts
+and stop feeling sorry for nasty insects.
+
+
+
+}
+
+code 10100 #Level-up description
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these goddamn Pitborn mutants that're
+plaguing Haran.
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+However, you don't instantly become stronger
+even if you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>".
+
+Then, you will see the <color=fdb602>Character Status Window</color>on
+the screen. In the center of it, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's characteristics change as you
+distribute the points to different attributes.
+
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, actual effect on
+the characters may vary depending on the class.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to raise them
+with caution.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Spiders are wily little buggers. If you're not
+careful, they'll poison the sh*t out of you and
+use
+your body to lay their eggs in. So what are you
+waiting for? Go outside the castle or thin their
+numbers in North Ares. Whatever you like.
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Trieste almighty, but it took you goddamn long
+enough. Here's your reward anyway.
+
+Wipe off those spider guts and take this reward.
+It isn't much, but then ten Spiders isn't much,
+either, now is it?
+
+Keep up the good work, and one day perhaps
+there
+won't be any more monsters to fight. Then we
+can
+all go on vacation.
+
+Make a choice...
+}
+
+code 20001 #Reward 1
+{
+Bow Mastery
+}
+
+code 20002 #Reward 2
+{
+Crossbow Mastery
+}
+
+code 20003 #Reward 3
+{
+Combat Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Learn to fight smart, not just wildly attacking.
+That's why you learn new skills, so you will
+survive, and the monsters won't. Do you get my
+drift?
+
+So, come to me any time you want to learn any
+new skills. But save up your money. I'll help get
+you started, but remember, it costs money to
+learn skills and to get good equipment. Here, use
+it wisely.
+
+}
+
+code 21001 #Last Line
+{
+Sure. Whatever.
+}
+
+</cate>
+
+<cate> 1850 #Defending Ares
+code 1
+{
+Defending Ares
+}
+
+code 13
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+</cate>
+
+<cate> 1851 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Qualification Test
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Ares is overrun by monsters spat out from the Abyss
+when Abaddon came through.
+
+The <color=fdb602>Skill Masters</color> are trying to gather as many people as
+possible to defend Braiken Castle.
+
+However, the masters can't just take anyone, so they
+have devised a simple test. It's designed to elminate
+arachnophobics and at the same time see if new recruits
+can manage to kill something without getting killed
+themselves. Ingenious, huh?
+
+You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
+<color=fdb602>Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Spider Larvas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Spider Larvas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Braiken Castle is located in the center of the
+Ares forest.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+So it's time to see if you have even the most
+rudimentary of skills, recruit. We do not expect
+you to grasp the finer points of our traditions...
+No, quite the contrary. Honestly, we expect you
+to
+get chewed up and spit out, but if you do
+survive,
+we expect you to do some killing. Got that?
+
+Here's what I want you to do: Go outside the
+castle walls and kill 10 spider larvae. If you can
+manage that, we'll talk.
+
+Of course, I can't get all weepy if one or two of
+my recruits bites it before they even learn basic
+skills, but I try not to be wasteful. That's why I
+ask you to take some simple tests.
+
+You just need to kill 10 Spider Larvas in the
+forest, right outside the castle. Wanna give it a
+shot?
+
+}
+
+code 10001 #Accept
+{
+How about I just use my foot to squish 'em?
+}
+
+code 10002 #Reject
+{
+I think maybe I need to study a little more first.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+All we ask is that you kill them. How you do it is
+up to you.
+
+But let me just give you a few pointers, since
+you
+obviously haven't much of a clue about battle
+technique.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+I can see you're going to be a real asset to our
+cause... if you ever get off your ass, that is.
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+Are you having some kind of problem?
+
+Listen to me. If it is difficult for you to fight 
+monsters like those, you'll be dead meat when 
+you come up against something with real 
+teeth, claws and weapons.
+
+Oh well, even if you currently suck, keep trying.
+Our arts are not easy to master, so I'll give you
+another chance. Trieste knows, we're
+desperate.
+
+Once you squash all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+You have felt some of the power of the Incar. 
+Oooh. But you have a little bug splatter on your
+shoes. Neatness counts.
+
+Take this.
+
+It's time to set you up with a teensy bit bigger
+challenge. What do you say? 
+
+}
+
+code 20001 #Reward
+{
+Thanks... and I'll get cleaned up right away.
+}
+
+</cate>
+
+<cate> 1852 #Spider Hunt
+code 11 #List
+{
+Spider Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Spider Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Braiken Castle has now
+officially kicked off.
+
+Out of the monsters that appear at Outer Braiken Castle, 
+you have to catch <color=fdb602>10 Spiders</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Energy Mastery, Fire Mastery, Ice</color>
+<color=00ff00>Mastery, or Lightning Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+You have caught <COUNT1>/10 Spiders.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the spiders.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full, and there is
+no space to put this. Empty your bag and come
+back to me.
+}
+
+code 10000 #Quest issue dialogue
+{
+You have tasted the smallest portion of your
+power. Merely a trickle sufficient to destroy the
+basest of creatures. Now, go try to increase
+your
+power in small steps. Spiders next. The grown
+ones this time...
+
+They often appear at North Ares, but there
+aren't
+too many of them near the castle.
+
+You won't have to kill all of them. Maybe just 10.
+Can you do that? Kill 10 Spiders?
+
+}
+
+code 10001 #Accept
+{
+That still doesn't sound very hard.
+}
+
+code 10002 #Reject
+{
+I think my mana bar is broken. Sorry.
+}
+
+code 10010 #Accept Dialogue
+{
+Your confidence is expemplary, recruit, even if
+misguided. But perhaps you are improving. 
+
+Did you experience a bright light wrapping 
+around your body during the last battle, 
+by any chance?
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yes, I felt it.
+}
+
+code 10020 #Reject Dialogue
+{
+Something's broken, but it's not your mana bar.
+Get a clue. Or get lost.
+
+Come back with a better attitude and I might
+have something for you to do.
+
+
+}
+
+code 10100 #Level-up description
+{
+That means you've leveled up.
+Once you level up, it will be easier for you to
+fight the invaders from the Abyss.
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+However, you don't instantly become stronger
+even if you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>".
+
+Then, you will see the <color=fdb602>Character Status Window</color>on
+the screen. In the center of it, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's characteristics change as you
+distribute the points to different attributes.
+
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, actual effect on
+the characters may vary depending on the class.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to raise them
+with caution.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Concentrate your energies and blast those
+spiders apart. And this time, try to keep the 
+bug juice from splattering all over you.
+}
+
+code 20000 #Complete Dialogue
+{
+You are improving. That's what we seek, the 
+slow but steady path. Good... Although I think
+you got a little spider poop on you. No matter. 
+We'll deal with neatness later. For now, if you
+can kill and not get maimed in the process, you
+pass the test. 
+
+And you did that. 
+
+Keep up the good work, and one day perhaps 
+there won't be any more monsters to fight. 
+Then we can all go on vacation.
+
+Here, take your pick of rewards. 
+}
+
+code 20001 #Reward 1
+{
+Energy Mastery
+}
+
+code 20002 #Reward 2
+{
+Fire Mastery
+}
+
+code 20003 #Reward 3
+{
+Ice Mastery
+}
+
+code 20004 #Reward4
+{
+Lightning Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Learn to fight smart, not just wildly attacking.
+That's why you learn new skills, so you will
+survive, and the monsters won't. Do you get my
+drift?
+
+So, come to me any time you want to learn any
+new skills. But save up your money. I'll help get
+you started, but remember, it costs money to
+learn skills and to get good equipment. Here, use
+it wisely.
+
+}
+
+code 21001 #Last Line
+{
+I get it. Efficiently applied force. That's me.
+}
+
+</cate>
+
+<cate> 1855 #[Lv 1] Defending Ares
+code 1 #Title
+{
+[Lv 1] Defending Ares
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+</cate>
+
+<cate> 1856 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Qualification Test
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Ares is overrun by monsters spat out from the Abyss
+when Abaddon came through.
+
+The <color=fdb602>Skill Masters</color> are trying to gather as many people as
+possible to defend Braiken Castle.
+
+However, the masters can't just take anyone, so they
+have devised a simple test. It's designed to elminate
+arachnophobics and at the same time see if new recruits
+can manage to kill something without getting killed
+themselves. Ingenious, huh?
+
+You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
+<color=fdb602>Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Spider Larvas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Spider Larvas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+You? A recruit? Why you're nothing but a boy, 
+and frail at that. You would not have the
+fortitude to become a Summoner. Trust me. This
+path is the most dangerous of all. Your soul will
+cry for release before you are done. You will
+die, twisted and deranged by greater forces
+than you can imagine in your innocence. Do not
+insist. To continue is death.
+
+Have I not dissuaded you? Ha ha! That is good.
+Most young hopefuls suddenly remember
+some important errand about this time. But you
+are still here. All right, then. Here's a task. Do
+this and I will consider you...
+
+Kill 10 of the vile spider larvae that
+swarm outside the castle walls. When you are
+done, we can talk some more.
+
+
+}
+
+code 10001 #Accept
+{
+That doesn't sound very hard.
+}
+
+code 10002 #Reject
+{
+Twisted and deranged? Hmm. Maybe not.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Yes, well we shall see, eh? Do you have the true
+makings of a first-class Summoner, or simply
+another casualty?
+
+Let me offer you some advice, though sometimes
+I wonder why I waste my breath on hopeless
+cases such as you. Oh well. Listen up.
+
+Then, let me briefly tell you about the battle
+styles. There are two types of battle styles: A
+Type and B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>,
+and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+You have no idea. None at all.
+
+Come back when you have found your courage. 
+I'll be right here... waiting. <grin>
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+Well? It seems that something has delayed your
+performance of the small test I have set before
+you. Have we got a small problem?
+
+Well, whatever it is, get moving. Listen, even if
+you currently bite, you have to keep trying. It's
+not that hard. Come on. Suck it up. 
+
+Once you squash all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Oh. You show promise, and I can feel the dark
+energies beginning to swirl, ever so faintly
+within your young and unformed aura. 
+
+I will offer you a small reward, and I will give
+you another opportunity to prove yourself. Just
+a small step forward to see if you can master
+death and darkness. Eh?
+
+}
+
+code 20001 #Reward
+{
+No more insects, please.
+}
+
+</cate>
+
+<cate> 1857 #Spider Hunt
+code 11 #List
+{
+Spider Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Spider Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Braiken Castle has now
+officially kicked off.
+
+Out of the monsters that appear at Outer Braiken Castle, 
+you have to catch <color=fdb602>10 Spiders</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Vicious Mastery or Twin Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+You have caught <COUNT1>/10 Spiders.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the spiders.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full, and there is
+no space to put this. Empty your bag and come
+back to me.
+}
+
+code 10000 #Quest issue dialogue
+{
+Back again? Good. Tell me what you have
+learned from hacking apart baby spiders. Do
+you know which end of a blade to use now? 
+Good. At least you do not appear to be covered
+in little baby spider bites, so I assume you have
+managed to hack them to pieces, or stomp on
+them.... perhaps you simply scared them to
+death. I care not.
+
+For now, we will keep this easy. Your second
+test will involve spiders again, but this time not
+the babies. Kill 10 spiders and return to me
+when you are ready.
+
+You can find some Spiders near the castle, and
+more of them in North Ares. Take your pick. I 
+don't care where you kill them, as long as you 
+take out 10 of them. 
+
+Can you do that? Kill 10 Spiders? 
+
+}
+
+code 10001 #Accept
+{
+If I must.
+}
+
+code 10002 #Reject
+{
+I really don't know what I'm doing here. Sorry.
+}
+
+code 10010 #Accept Dialogue
+{
+Must? It is your priviledge to do as I tell you. 
+Don't forget that I am going to help you become
+a survivor, not a statistic. Got that?
+
+So, tell me. Did you experience a bright light 
+wrapping around your body during the last 
+battles, by any chance?
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yes, I felt it.
+}
+
+code 10020 #Reject Dialogue
+{
+Wow. What a genius. You're supposed to be 
+fighting. Maybe killing something, moron. 
+
+Think it over and come back if you figure out
+what you're doing.
+
+
+}
+
+code 10100 #Level-up description
+{
+That means you've leveled up.
+Once you level up, it will be easier for you to
+fight the Pitborn menace.
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+However, you don't instantly become stronger
+even if you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>".
+
+Then, you will see the <color=fdb602>Character Status Window</color>on
+the screen. In the center of it, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's characteristics change as you
+distribute the points to different attributes.
+
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, actual effect on
+the characters may vary depending on the class.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to raise them
+with caution.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Practice agility while slashing apart the Spiders.
+Prepare for greater things to come.
+
+Kill the Spiders and experience new levels. Soon
+you'll have some idea what it is to wield power.
+Try to survive until then.
+
+}
+
+code 20000 #Complete Dialogue
+{
+You are making small steps toward becoming
+useful, but of course, the path ahead is long
+and dangerous. You may never know the power
+and the joy of a true summoning. Only by hard
+work and true dedication will you succeed.
+
+For now, put this to good use... Here.
+}
+
+code 20001 #Reward 1
+{
+Vicious Mastery
+}
+
+code 20002 #Reward 2
+{
+Twin Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Learn to fight smart, not just wildly attacking.
+That's why you learn new skills, so you will
+survive, and the monsters won't. Do you get my
+drift?
+
+So, come to me any time you want to learn any
+new skills. But save up your money. I'll help get
+you started, but remember, it costs money to
+learn skills and to get good equipment. Here, use
+it wisely.
+
+}
+
+code 21001 #Last Line
+{
+When do I get to summon something?
+}
+
+</cate>
+
+<cate> 1860 #[Lv 1] Defending Ares
+code 1 #Title
+{
+[Lv 1] Defending Ares
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+</cate>
+
+<cate> 1861 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Qualification Test
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Ares is overrun by monsters spat out from the Abyss
+when Abaddon came through.
+
+The <color=fdb602>Skill Masters</color> are trying to gather as many people as
+possible to defend Braiken Castle.
+
+However, the masters can't just take anyone, so they
+have devised a simple test. It's designed to elminate
+arachnophobics and at the same time see if new recruits
+can manage to kill something without getting killed
+themselves. Ingenious, huh?
+
+You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
+<color=fdb602>Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Spider Larvas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Spider Larvas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Braiken Castle is located in the center of the
+Ares forest.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+Oh.... Yes, I think you'll do. Nice and young. We
+like
+the young ones... You will learn from me. I will
+teeech you well. We will get along veeery well, I
+think. Yes, I hunger for... your success.
+
+Go, child and kill 10 spider larvae outside the
+castle walls. Practice your skills and come back
+to me when you have a feeling of power within
+you.
+
+You just need to kill 10 Spider Larvas in the
+forest, right outside the castle. Will you try?
+
+}
+
+code 10001 #Accept
+{
+I can handle that. I'm all over it.
+}
+
+code 10002 #Reject
+{
+You're kind of creepy. I think I'll pass.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+You have some potential... yes. I would like to
+see
+you fill out... your skills. As opposed to dying,
+you
+see.
+
+So, listen to me. I will tell you about combat.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+Creeeeeepy am I? You have no clue, child. 
+Come back whenever you are ready. I will
+still be here.
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+Spider larvae are outside the castle walls. Come,
+child. You must be alert, a vessel from which
+flows the source of... pow....er....
+
+Once you fragment all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Oh. That feels very good. You have done well,
+my child. Perhaps it is time to test your luscious
+new powers still more?
+
+Oh, but I almost forgot. A little gift, from me...
+to you. 
+
+We can progress now. You are ready for yet
+another small, but pleasurable test.
+
+}
+
+code 20001 #Reward
+{
+The whip cuts 'em to ribbons. Guts everywhere.
+}
+
+</cate>
+
+<cate> 1862 #Spider Hunt
+code 11 #List
+{
+Spider Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Spider Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Braiken Castle has now
+officially kicked off.
+
+Out of the monsters that appear at Outer Braiken Castle, 
+you have to catch <color=fdb602>10 Spiders</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Healing Mastery or Curse Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+You have caught <COUNT1>/10 Spiders.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the spiders.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full, and there is
+no space to put this. Empty your bag and come
+back to me.
+}
+
+code 10000 #Quest issue dialogue
+{
+Spider larvae, though disgusting, represent no
+real threat. But then, we wouldn't want to mar
+the smoothness of your skin with terrible scars,
+now would we?
+
+But you must progress. I hunger for... er... I
+mean, it is in the best interests of Haran that 
+you become strong and able to handle yourself
+in the face of danger.
+
+There are spiders, adult ones, also roaming the 
+castle walls, lying in wait for the unwary
+passerby. Go now, and kill 10 spiders and return
+for more instructions. And be careful, my pretty.
+
+Can you do that? Kill 10 Spiders? 
+
+
+}
+
+code 10001 #Accept
+{
+I'm not your pretty, but I can sure kill spiders.
+}
+
+code 10002 #Reject
+{
+You should seriously try to get normal.
+}
+
+code 10010 #Accept Dialogue
+{
+Pretty, pretty. You will kill in the most lovely
+manner. Yesssss. 
+
+Tell me, did you see a yellow light
+around you when you were fighting?
+
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yes, I felt it.
+}
+
+code 10020 #Reject Dialogue
+{
+I will show you normal, little bitch. Come taste
+my lash! 
+
+Oh well, perhaps you will find out what normal
+means among the Segnale, and you can come
+back to me whenever you are ready. Does that
+seem normal enough, my sweet?
+
+
+}
+
+code 10100 #Level-up description
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these goddamn Pitborn mutants that're
+plaguing Haran.
+
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+However, you don't instantly become stronger
+even if you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>".
+
+Then, you will see the <color=fdb602>Character Status Window</color>on
+the screen. In the center of it, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's characteristics change as you
+distribute the points to different attributes.
+
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, actual effect on
+the characters may vary depending on the class.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to raise them
+with caution.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Practice your agility training and timing with the 
+whip, and try to cut the Spiders neatly in half.
+
+Oh, to hell... Kill 10 of them wherever you find
+them. Good luck. 
+}
+
+code 20000 #Complete Dialogue
+{
+Yes.... let me sniff you. Good. You are making
+small steps forward... 
+
+Perhaps one day we will find the leisure to
+explore the other Segnale arts - those that do
+not involve combat. But we must kill all these
+disgusting monsters first. 
+
+Don't think you have been truly tested, yet,
+child. No... but the aura of battle is... so
+appealing. Indeed, battle is your nature, as
+you will discover. Here.... take one of these... 
+use them to better yourself.
+}
+
+code 20001 #Reward 1
+{
+Healing Mastery
+}
+
+code 20002 #Reward 2
+{
+Curse Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Learn to fight smart, not just wildly attacking.
+That's why you learn new skills, so you will
+survive, and the monsters won't. Do you get my
+drift?
+
+So, come to me any time you want to learn any
+new skills. But save up your money. I'll help get
+you started, but remember, it costs money to
+learn skills and to get good equipment. Here, use
+it wisely.
+
+}
+
+code 21001 #Last Line
+{
+Whatever you say, lady.
+}
+
+</cate>
+
+<cate> 1865 #[Lv 1] Defending Ares
+code 1 #Title
+{
+[Lv 1] Defending Ares
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+</cate>
+
+<cate> 1866 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Qualification Test
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Ares is overrun by monsters spat out from the Abyss
+when Abaddon came through.
+
+The <color=fdb602>Skill Masters</color> are trying to gather as many people as
+possible to defend Braiken Castle.
+
+However, the masters can't just take anyone, so they
+have devised a simple test. It's designed to elminate
+arachnophobics and at the same time see if new recruits
+can manage to kill something without getting killed
+themselves. Ingenious, huh?
+
+You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
+<color=fdb602>Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Spider Larvas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Spider Larvas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Ah, another raw one - dumb and stupid, no 
+doubt. What are you here for? Money? Glory? 
+Killing?
+
+You better be here for killing because that's 
+what we need you for. We don't care if you're a 
+genius as long as you can smash the crap out of 
+our enemies? Are we good here? 
+
+You look like you have all the basic equipment, 
+but you need some training. You're wet behind 
+the ears and I'm not going to waste a lot of 
+effort on a toad like you until I see that you 
+can follow some really simple orders. 
+
+So go out and do serious damage to some of the 
+Spider Larvae outside the castle. Kill, smash, 
+crush or eat them. I don't care. Just don't come 
+back here until you've done what I tell you. 
+
+Are we good now? Kill 10 Spider Larvae.
+
+}
+
+code 10001 #Accept
+{
+Bah. Is that all?
+}
+
+code 10002 #Reject
+{
+Sounds boring. I want to fight a boss.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Don't get ahead of yourself. You are a foolish
+weakling, and only maybe you will become a true
+warrior.
+
+You will need some basic combat skills, however.
+I
+will instruct you now.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+I AM YOUR BOSS, FOOL! 
+
+You will fight what I
+tell you to fight if you wish to follow the path of
+the Bagi!
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+You're not going to find the Spider Larvae 
+standing around here. Get going.
+
+If it is difficult for you to fight monsters like 
+those, you'll be dead meat when you come up 
+against something with real teeth, claws and 
+weapons.
+
+Once you squash all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Well, you actually did it! It wasn't a hard task, 
+but looking at you I had my doubts you could 
+even manage something so simple. I'll get you 
+another job - something that won't kill you, but 
+maybe a little harder? How's that? 
+
+Oh, and here.... take this reward.
+
+}
+
+code 20001 #Reward
+{
+What washes off bug guts?
+}
+
+</cate>
+
+<cate> 1867 #Spider Hunt
+code 11 #List
+{
+Spider Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Spider Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Braiken Castle has now
+officially kicked off.
+
+Out of the monsters that appear at Outer Braiken Castle, 
+you have to catch <color=fdb602>10 Spiders</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Martial Arts Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+They want me to kill Spider Larvas. What kind of test is
+this? Qualification, my ass. It's squishing bugs.
+
+<color=c1c1ff>Spider Hunt</color>
+
+More bugs. At least these ones are a little bigger, but
+they still squish. I don't like all the spider guts on my
+clothing though. I can't wait to fight something that
+bleeds instead of oozes.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+You have caught <COUNT1>/10 Spiders.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the spiders.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full, and there is
+no space to put this. Empty your bag and come
+back to me.
+}
+
+code 10000 #Quest issue dialogue
+{
+You're still a scrawny excuse for a warrior, but 
+you did what I told you to do, so let's see if you 
+can keep it up. I won't waste time on you if you 
+don't. Just kill 10 Spiders, I don't give a lizard 
+fart how. Got it?
+
+}
+
+code 10001 #Accept
+{
+Got it. I hope I grow up to be just like you.
+}
+
+code 10002 #Reject
+{
+I'm still digesting those larvae. Maybe later.
+}
+
+code 10010 #Accept Dialogue
+{
+Calm down, now, boy. Now answer me. Did you 
+feel yellow light covering your whole body while 
+you were fighting?
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yes, I felt it.
+}
+
+code 10020 #Reject Dialogue
+{
+You'll need to cultivate a stronger stomach, 
+then. I can eat 100 Spider Larvae and not so
+much as a stomach rumble. Good belches, 
+though. 
+
+Well, I recommend a puree of blaverus guts
+from Loa as a cure, but suit yourself. Come 
+back when you are ready.
+
+
+}
+
+code 10100 #Level-up description
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these goddamn Pitborn mutants that're
+plaguing Haran.
+
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+However, you don't instantly become stronger
+even if you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>".
+
+Then, you will see the <color=fdb602>Character Status Window</color>on
+the screen. In the center of it, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's characteristics change as you
+distribute the points to different attributes.
+
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, actual effect on
+the characters may vary depending on the class.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to raise them
+with caution.
+
+}
+
+code 11000 #Urge Dialogue
+{
+You will have to work harder to find and kill the 
+Spiders. Do not fail. I have no patience for 
+failure. And show no fear. The Bagi do not know 
+fear. Better death than cowardice. Remember 
+that, youngling. 
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+You have done a passable job. 
+Did you know fear? 
+Did you miss your momma? 
+
+No? Then take your reward.
+}
+
+code 20001 #Reward 1
+{
+Martial Arts Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Learn to fight smart, not just wildly attacking.
+That's why you learn new skills, so you will
+survive, and the monsters won't. Do you get my
+drift?
+
+So, come to me any time you want to learn any
+new skills. But save up your money. I'll help get
+you started, but remember, it costs money to
+learn skills and to get good equipment. Here, use
+it wisely.
+
+}
+
+code 21001 #Last Line
+{
+You bet. I'll just become a killing machine.
+}
+
+</cate>
+
+<cate> 1870 #[Lv 1] Defending Morte
+code 1 #Title
+{
+[Lv 1] Defending Morte
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete a
+simple test to hunt Blaveruses and see if they can qualify
+as warriors.
+
+Could I do it? F*ck yeah!
+
+<color=c1c1ff>Mofa Hunt</color>
+
+I passed the qualification test so easily, catching Mofas
+should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+
+I'll ground the flying menaces for good!
+}
+
+</cate>
+
+<cate> 1871 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+Haran is filled with creatures from the Abyss.
+
+The <color=fdb602>Skill Master</color> is trying to gather as many people as
+possible to defend Loa.
+
+Not everyone has what it takes to be a warrior. The
+qualifying test is to kill <color=fdb602>10 blaveruses</color>.
+
+Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete
+a simple test to hunt Blaveruses and see if they can 
+qualify as warriors.
+
+Could I do it? F*ck yeah!
+<color=c1c1ff></color>
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have bashed <COUNT1>/10 Blaverus.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have beaten the Blaverus.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Loa Castle is on the edge of the wildlands of
+North Morte.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+Will you fight for the honor and glory of Haran?
+We're desperate. Well... not desperate enough
+to
+take on a bunch of weaklings or morons. Good
+way
+to get the whole squad killed, you know? So...
+we
+need to see which you are... weakling, moron or
+soldier?
+
+Of course, I can't get all weepy if one or two of
+my recruits bites it before they even learn basic
+skills, but I try not to be wasteful. That's why I
+ask you to take some simple tests.
+
+Oh, my tests aren't much, but at least they
+prove
+whether you know the business end of a weapon
+and the toothy end of a monster. So have at it,
+and try not to trail a lot of spider guts back with
+you.
+
+You just need to kill 10 right outside the castle.
+Wanna give it a shot?
+
+}
+
+code 10001 #Accept
+{
+Sure. I'll do my best.
+}
+
+code 10002 #Reject
+{
+I'm not much into tests.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Good for you! That is the attitude we seek!
+
+So, let me give you a few pointers to help you
+develop as a fighter and knight.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+Coward. You're not worth the energy it would
+take to strangle you.
+
+Ah, is that so? I guess I can't force you to show
+some balls. If you can't fight the monsters, you
+surely can't join us to defend the castle. Come
+back when you're finished shivering in a corner
+somewhere... and change your underwear. It's
+probaby all yellow.
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+Blaveruses are outside the city. 
+You're not off to a great start.
+
+If it is difficult for you to fight monsters like 
+those, you'll be dead meat when you come up 
+against something with real teeth, claws and 
+weapons.
+
+All right. Enough talk. More action.
+
+Once you squash all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+You could have been a little faster but I guess
+this'll due. No limbs missing.  
+
+You know, I had my doubts, but aside from some
+unsightly spider guts on your outfit, I think
+you did all right. 
+
+It's time to set you up with a teensy bit bigger
+challenge. What do you say? 
+
+}
+
+code 20001 #Reward
+{
+No more insects, please.
+}
+
+</cate>
+
+<cate> 1872 #Mofa Hunt
+code 11 #List
+{
+Mofa Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Mofa Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Loa Castle has now officially
+kicked off.
+
+Out of the monsters that appear at Outer Loa Castle, 
+you have to catch <color=fdb602>10 Mofas</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Sword Mastery, Mace Mastery, Axe Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete a
+simple test to hunt Blaveruses and see if they can qualify
+as warriors.
+
+Could I do it? F*ck yeah!
+
+<color=c1c1ff>Mofa Hunt</color>
+
+I passed the qualification test so easily, catching Mofas
+should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+
+I'll ground the flying menaces for good!
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have caught <COUNT1>/10 Mofas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the Mofas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+take this with you. Empty your bag out and come
+again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Back for more? Good. That's a good sign. I was
+afraid I'd worn you out with the Blaverus task,
+but here you are again! Let me see... why don't
+you go out and kill some of those flying menaces,
+you know - the Mofas... Yep. They're all over
+the
+damn place outside the castle.
+
+Kill 10 Mofas. Can yo handle that?
+
+Anyway, go outside the castle, or if you prefer, 
+to North Morte. Kill 10 Mofas and come back to 
+me. This will get you started on your killing 
+career. Sound good to you?
+
+}
+
+code 10001 #Accept
+{
+They won't know what hit 'em.
+}
+
+code 10002 #Reject
+{
+I've had about enough of insects, thank you.
+}
+
+code 10010 #Accept Dialogue
+{
+It's not much, but you have bloodied yourself
+in battle, soldier, even if... well, there wasn't
+any real blood involved - unless it was yours,
+of course. Ah, what was I saying? Good job,
+but you could do better. 
+
+By the way, did you feel a bright light around
+you
+during the last battle, by any chance?
+
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yeah, I thought I was spacing out.
+}
+
+code 10020 #Reject Dialogue
+{
+We have no place for the willful fool, youngling.
+A knight does as he is told, and does not ask
+questions, asks no quarter from the enemy, and
+fights the good fight at all times. 
+
+Go think it over. When you're ready, come
+back to get your assignment. 
+
+}
+
+code 10100 #Level-up description
+{
+That means you've leveled up.
+Once you level up, it will be easier for you to
+fight the invaders from the Abyss.
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+Well, you don't instantly become stronger even
+when you level up. You have to click on the Status
+Window icon on the bottom of the screen, or
+press the shortcut key "<color=fdb602>C</color>". Then, you will see the
+<color=fdb602>Character Status Window </color>on the screen.
+
+In the center of the status window, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's abilities change as you distribute the
+points to different attributes.
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, the actual
+effect on the characters may vary.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to spend them
+with caution.
+
+
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't yet completed your task. Come
+now, boy, this is no way to become a Knight.
+
+Get out there and kill 10 Mofas and make me
+proud. No more lollygagging around town. Get
+to it!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Hey, not bad, son.
+
+Oh... What's that? Hmm, a bit of wing with some
+gristle still attached. Not too tidy, I'm afraid,
+but the important thing is, you killed all 10 of the
+Mofas. Hehe.
+
+Imagine, some day maybe we can all relax and
+all
+the monsters will be gone. Not any time soon,
+mind you, but that's what we are hoping, so we
+can enjoy our old age in peace.
+
+What do you say, keep up the good fight? Haha.
+
+Oh well, take one of my skill books. Which one do
+you want?
+
+}
+
+code 20001 #Reward 1
+{
+Sword Mastery
+}
+
+code 20002 #Reward 2
+{
+Mace Mastery
+}
+
+code 20003 #Reward 3
+{
+Axe Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Use your skills instead of wailing away like a mad
+monkey.
+
+It's time for you to begin to learn how your skills
+work so that, just maybe, you'll survive when you
+encounter real monsters with teeth, claws and
+weapons, instead of some weak-ass insects.
+
+Hey, and no worries. Come to me any time you
+want to learn any new skills.
+
+You'll need money, too. Here, take a little. It's
+not much, but it's a start.
+
+
+}
+
+code 21001 #Last Line
+{
+Ok. I'm set for now. What's next?
+}
+
+</cate>
+
+<cate> 1875 #[Lv 1] Defending Morte
+code 1 #Title
+{
+[Lv 1] Defending Morte
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete a
+simple test to hunt Blaveruses and see if they can qualify
+as warriors.
+
+Could I do it? F*ck yeah!
+
+<color=c1c1ff>Mofa Hunt</color>
+
+I passed the qualification test so easily, catching Mofas
+should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+
+I'll ground the flying menaces for good!
+}
+
+</cate>
+
+<cate> 1876 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+Haran is filled with creatures from the Abyss.
+
+The <color=fdb602>Skill Master</color> is trying to gather as many people as
+possible to defend Loa.
+
+Not everyone has what it takes to be a warrior. The
+qualifying test is to kill <color=fdb602>10 blaveruses</color>.
+
+Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete
+a simple test to hunt Blaveruses and see if they can 
+qualify as warriors.
+
+Could I do it? F*ck yeah!
+<color=c1c1ff></color>
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Blaverus.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Blaverus.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Loa Castle is on the edge of the wildlands of
+North Morte.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+Sure, we're desperate. The dark menace is
+everywhere, and we need all the strong arms
+and
+keen eyes we can find. But you... you're not
+very
+impressive so far. Sorry if I hurt your feelings,
+but all jokes aside, you really haven't a prayer.
+
+Well, all right. I'll give you a chance. It's only
+fair, and you might surprise me, eh rookie?
+
+Of course, I can't get all weepy if one or two of
+my recruits bites it before they even learn basic
+skills, but I try not to be wasteful. That's why I
+ask you to take some simple tests.
+
+Go kill 10 blaveruses and, if you don't end up
+chewed to pieces, I'll conjure up some other way
+to get you killed. The longer you last, the better
+I'll like you. Deal?
+
+
+}
+
+code 10001 #Accept
+{
+I can't wait.
+}
+
+code 10002 #Reject
+{
+Sounds gross. Not for me.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Alright! I hope that you pass the test, so we can
+work together to drive out those monsters.
+Then, let me briefly tell you about the battle
+styles. There are two types of battle styles: A
+Type and B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>,
+and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+Ah, is that so? I guess I can't force you to show
+some balls. If you can't fight the monsters, you
+surely can't join us to defend the castle. Come
+back when you're finished shivering in a corner
+somewhere... and change your underwear. It's
+probaby all yellow.
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't gotten all the Blaverus. If it is
+difficult for you to fight monsters like those,
+you'll be dead meat when you come up against
+something with real teeth, claws and weapons.
+
+Oh well, even if you currently suck, keep trying.
+You're bound to get better. Do not give up. Do
+your best. You can do it.
+
+Once you squash all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Haha, you've managed to squish the buggies
+You know, I had my doubts, but aside from some
+unsightly spider guts on your outfit, I think
+you did all right. 
+
+It's time to set you up with a teensy bit bigger
+challenge. What do you say? 
+
+}
+
+code 20001 #Reward
+{
+No more insects, please.
+}
+
+</cate>
+
+<cate> 1877 #Mofa Hunt
+code 11 #List
+{
+Mofa Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Mofa Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Loa Castle has now officially
+kicked off.
+
+Out of the monsters that appear at Outer Loa Castle, 
+you have to catch <color=fdb602>10 Mofas</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Bow Mastery, Crossbow Mastery,</color>
+<color=00ff00>or Combat Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete a
+simple test to hunt Blaveruses and see if they can qualify
+as warriors.
+
+Could I do it? F*ck yeah!
+
+<color=c1c1ff>Mofa Hunt</color>
+
+I passed the qualification test so easily, catching Mofas
+should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+
+I'll ground the flying menaces for good!
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have caught <COUNT1>/10 Mofas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the Mofas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+take this with you. Empty your bag out and come
+again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Beetles can give you a nasty welt if the latch
+onto your pinkie, but they are pretty easy to 
+skewer with a well-aimed shaft. On the other 
+hand, there's flying critters that can f*ck up
+your aim something fierce. 
+
+You have to start somewhere, and there are 
+hordes of monsters out there, and some of them 
+don't nibble - they devour! 
+
+So, I'm letting you off easy. Don't complain. Your 
+next challenge is to kill some Mofas. Watch out, 
+though. Mofas fly around and can be a bit more 
+elusive than the baby Blaverus you just 
+squashed. 
+
+Oh, I forgot to mention, there are bits of green 
+slime and fragments of carapace stuck to your 
+feet. Maybe try cleaning up next time you come 
+to see me, eh?
+
+Anyway, go outside the castle, or if you prefer, 
+to North Morte. Kill 10 Mofas and come back to 
+me. This will get you started on your killing 
+career. Sound good to you?
+}
+
+code 10001 #Accept
+{
+I might as well wear some moth guts, too.
+}
+
+code 10002 #Reject
+{
+A moth saved my life when I was little. Sorry.
+}
+
+code 10010 #Accept Dialogue
+{
+Your aim is improving, though it is serously sub-
+standard. Perhaps you just need to keep
+focusing. 
+
+By the way, did you feel a bright light around
+you
+during the last battle, by any chance?
+
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yeah, I thought I was spacing out.
+}
+
+code 10020 #Reject Dialogue
+{
+Well, there's nothing in this world's going to 
+save your life now, idiot. Just you. Kill the mofas
+or go join the beggars on the street. Either way,
+it's ok with me.
+
+There is no place for sympathy in war, soldier.
+It's time to fire and forget, not dwell in some 
+imaginary past. The moth that saved you once, 
+if such a story is even true, is long dead and 
+those who live will eat your liver as soon as spit. 
+Got me?
+
+Go think it over. Have a good cry, and come
+back to get your assignment. 
+}
+
+code 10100 #Level-up description
+{
+That means you have leveled up. In other words,
+you have grown a little. Once you level up, you can
+fight monsters more easily.
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+Well, you don't instantly become stronger even
+when you level up. You have to click on the Status
+Window icon on the bottom of the screen, or
+press the shortcut key "<color=fdb602>C</color>". Then, you will see the
+<color=fdb602>Character Status Window </color>on the screen.
+
+In the center of the status window, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's abilities change as you distribute the
+points to different attributes.
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, the actual
+effect on the characters may vary.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to spend them
+with caution.
+
+
+}
+
+code 11000 #Urge Dialogue
+{
+Mofas should be easily found outside of the
+castle, although they are bastards to get a good
+bead on. Do your best and don't be discouraged
+if
+you miss a few shots. You'll get better. I mean
+what kind of self-respecting warrior would get
+killed by f*cking Mofas, anyway?
+
+Go outside the castle walls, where you found the
+blaverus. You should find some Mofas nearby. If
+you want to find a lot more Mofas, go north to
+the teleport and look in North Morte. There are
+lots of monsters there, farther from the castle.
+Be careful. Some of those monsters will attack
+you on sight.
+
+So, go get 'em. If you get them here or there, it
+doesn't much matter. Just kill, kill, kill. Right?
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Somehow I thought you'd manage to master the
+mofas, but that's not too great a feat. Still there
+was a chance you'd die and I'd have a good
+laugh
+about it. Oh well, there's time...
+
+Oh... What's that? Hmm, a bit of wing with some
+gristle still attached. Not too tidy, I'm afraid,
+but the important thing is, you killed all 10 of the
+flying mofo Mofas. Hehe.
+
+What do you say, keep up the good fight? Haha.
+
+Oh well, take one of my skill books. Which one do
+you want?
+
+
+}
+
+code 20001 #Reward 1
+{
+Bow Mastery
+}
+
+code 20002 #Reward 2
+{
+Crossbow Mastery
+}
+
+code 20003 #Reward 3
+{
+Combat Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Use your skills instead of wailing away like a mad
+monkey.
+
+It's time for you to begin to learn how your skills
+work so that, just maybe, you'll survive when you
+encounter real monsters with teeth, claws and
+weapons, instead of some weak-ass insects.
+
+Hey, and no worries. Come to me any time you
+want to learn any new skills.
+
+You'll need money, too. Here, take a little. It's
+not much, but it's a start.
+
+
+}
+
+code 21001 #Last Line
+{
+You're right. It's not much!
+}
+
+</cate>
+
+<cate> 1880 #[Lv 1] Defending Morte
+code 1 #Title
+{
+[Lv 1] Defending Morte
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked a simple 
+test to hunt Blaveruses to see if they would 
+qualify as warriors.
+
+Could I do it?
+
+<color=c1c1ff>Mofa Hunt</color>
+
+For me who passed the qualification test so easily,
+catching Mofas should be a breeze.
+I know they are stronger than Blaveruses,
+but I have no fear.
+
+I'll show them who the boss is!
+}
+
+</cate>
+
+<cate> 1881 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+Haran is filled with creatures from the Abyss.
+
+The <color=fdb602>Skill Master</color> is trying to gather as many people as
+possible to defend Loa.
+
+Not everyone has what it takes to be a warrior. The
+qualifying test is to kill <color=fdb602>10 blaveruses</color>.
+
+Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete
+a simple test to hunt Blaveruses and see if they can 
+qualify as warriors.
+
+Could I do it? F*ck yeah!
+<color=c1c1ff></color>
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Blaverus.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Blaverus.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Loa Castle is on the edge of the wildlands of
+North Morte.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+If you seek the way of the Incar, you must
+cultivate a pure presence and a deadly will.
+Though
+we are perhaps the most vulnerable of all
+Haran's
+warriors, we are also among the most deadly.
+Those who take the Incar lightly often end up
+lighter themselves - with no head or body...
+hehe.
+We are not entirely humorless, you see. Just
+mostly so.
+
+To prove yourself worthy of taking the first step
+in your journey of knowledge, go kill 10
+Blaveruses. Perhaps then we can begin to take
+you
+slightly seriously.
+
+}
+
+code 10001 #Accept
+{
+I'm pretty sure I can handle that.
+}
+
+code 10002 #Reject
+{
+I think I need long pants. Those things bite!
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Be not too eager. Your skills are decidedly weak
+and your mana is even weaker.
+
+Here, let me give you a little basic instruction.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+You probably think you are funny, but the
+costume
+of the Incar is a matter of sacred pride. Do not
+laugh at what you do not understand.
+
+Think it over, and if you still wish to join our
+order, you may come back and speak to me
+again.
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+Remember. You are to kill them, preferably
+without getting killed yourself. So keep your
+distance and use your brains... Without brains
+a magician is nothing. If it is difficult for you to 
+fight monsters like those, you'll be dead meat 
+when you come up against something with real 
+teeth, claws and weapons.
+
+Oh well, even if you currently suck, keep trying.
+You're bound to get better. Do not give up. Do 
+your best. You can do it.
+
+Once you burn all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Good. There's some hope for you... not much
+yet, but some.
+
+It's time to set you up with a teensy bit bigger
+challenge. What do you say? 
+
+Meanwhile, take this meager reward.
+
+}
+
+code 20001 #Reward
+{
+You did say "meager." No lie.
+}
+
+</cate>
+
+<cate> 1882 #Mofa Hunt
+code 11 #List
+{
+Mofa Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Mofa Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Loa Castle has now officially
+kicked off.
+
+Out of the monsters that appear at Outer Loa Castle, 
+you have to catch <color=fdb602>10 Mofas</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Energy Mastery, Fire Mastery, Ice</color>
+<color=00ff00>Mastery, or Lightning Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete a
+simple test to hunt Blaveruses and see if they can qualify
+as warriors.
+
+Could I do it? F*ck yeah!
+
+<color=c1c1ff>Mofa Hunt</color>
+
+I passed the qualification test so easily, catching Mofas
+should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+
+I'll ground the flying menaces for good!
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have caught <COUNT1>/10 Mofas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the Mofas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+take this with you. Empty your bag out and come
+again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Mastery of the powers is not immediate, even in
+the gifted, and I'm afraid you are not the
+brightest of our recruits. Perhaps you can
+succeed however where others fail, by taking it
+slow, staying out of the way of sharp objects,
+and practicing your elemental tables.
+
+As you know, Blaveruses are quite weak, and
+therefore more of a nuisance than a real threat.
+But you have to start somewhere, and there are
+hordes of monsters out there, and some of them
+don't bite - they devour!
+
+So, I'm letting you off easy. Don't complain. Your
+next challenge is to kill some Mofas. Watch out,
+though. Mofas fly around and can be a bit more
+elusive than the baby blaverus you just fried.
+
+Watch out for splatter. You have soiled your
+pretty outfit, and that's a real shame. Bug guts
+are hard to clean once they dry. So please try
+cleaning up next time you come to see me, eh?
+
+Anyway, go outside the castle, or if you prefer,
+to
+North Morte. Kill 10 Mofas and come back to me.
+This will get you started on your killing career.
+Sound good to you?
+
+}
+
+code 10001 #Accept
+{
+Fried moth sounds quite good right now.
+}
+
+code 10002 #Reject
+{
+Skills, elemental charts. Sounds boring.
+}
+
+code 10010 #Accept Dialogue
+{
+Well, I can't comment on your tastes, but as
+long as you learn your skills. Speaking of that,
+did you feel a bright light around you
+during the last battle, by any chance?
+
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yeah, I thought I was spacing out.
+}
+
+code 10020 #Reject Dialogue
+{
+Teaching you not to kill yourself is also proving
+boring. 
+
+}
+
+code 10100 #Level-up description
+{
+That means you've leveled up.
+Once you level up, it will be easier for you to
+fight the invaders from the Abyss.
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+Well, you don't instantly become stronger even
+when you level up. You have to click on the Status
+Window icon on the bottom of the screen, or
+press the shortcut key "<color=fdb602>C</color>". Then, you will see the
+<color=fdb602>Character Status Window </color>on the screen.
+
+In the center of the status window, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's abilities change as you distribute the
+points to different attributes.
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, the actual
+effect on the characters may vary.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to spend them
+with caution.
+
+
+}
+
+code 11000 #Urge Dialogue
+{
+Concentrate your energies and blast those
+Mofas apart. You'll find plenty of them outside
+the castle walls, or in North Morte. 
+
+And this time, try to keep the bug juice from 
+splattering all over you.
+
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+You are learning... slowly. We Incar are deadly,
+and we kill very well. But unlike the other warrior
+classes of Haran, we kill with style. Remember 
+that. Style counts among the Incar.... hahaha
+
+Oh well, take one of my skill books. Which one do
+you want?
+
+}
+
+code 20001 #Reward 1
+{
+Energy Mastery
+}
+
+code 20002 #Reward 2
+{
+Fire Mastery
+}
+
+code 20003 #Reward 3
+{
+Ice Mastery
+}
+
+code 20004 #Reward4
+{
+Lightning Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Use your skills instead of wailing away like a mad
+monkey.
+
+It's time for you to begin to learn how your skills
+work so that, just maybe, you'll survive when you
+encounter real monsters with teeth, claws and
+weapons, instead of some weak-ass insects.
+
+Hey, and no worries. Come to me any time you
+want to learn any new skills.
+
+You'll need money, too. Here, take a little. It's
+not much, but it's a start.
+
+
+}
+
+code 21001 #Last Line
+{
+Thanks. Oops. I just got some bug guts on you!
+}
+
+</cate>
+
+<cate> 1885 #[Lv 1] Defending Morte
+code 1
+{
+[Lv 1] Defending Morte
+}
+
+code 13
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked a simple test to
+hunt Blaveruses to see if they would qualify as warriors.
+Could I do it?
+
+<color=c1c1ff>Mofa Hunt</color>
+
+For me who passed the qualification test so easily,
+catching Mofas should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+I'll show them who the boss is!
+}
+
+</cate>
+
+<cate> 1886 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+Haran is filled with creatures from the Abyss.
+
+The <color=fdb602>Skill Master</color> is trying to gather as many people as
+possible to defend Loa.
+
+Not everyone has what it takes to be a warrior. The
+qualifying test is to kill <color=fdb602>10 blaveruses</color>.
+
+Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete
+a simple test to hunt Blaveruses and see if they can 
+qualify as warriors.
+
+Could I do it? F*ck yeah!
+<color=c1c1ff></color>
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Blaverus.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Blaverus.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Loa Castle is on the edge of the wildlands of
+North Morte.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+Men, women, lizards... I don't care. We need
+some
+goddamn natural born killers and we need 'em
+fast.
+
+Of course, I can't get all weepy if one or two of
+my recruits bites it before they even learn basic
+skills, but I try not to be wasteful. That's why I
+ask you to take some simple tests.
+
+Here's what I need you to do. I need you to go
+out
+and murder 10 Blaverus. Do that and I'll know
+you
+at least can kill something. There's a lot more to
+it, and being a Summoner is a dark path, indeed,
+but that's all I ask for now....
+
+Just kill 10 Blaverus.
+
+just need to kill 10 right outside the castle.
+Wanna give it a shot?
+
+}
+
+code 10001 #Accept
+{
+Killing is easy. It's living that's hard.
+}
+
+code 10002 #Reject
+{
+Sounds gross. Not for me.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Interesting philosophy, boy. Where did you learn
+that? Oh, on second thought, never mind. You'll
+find that it's staying alive that's hard, and that
+reminds me. I'm supposed to give you some basic
+combat instruction. So listen up.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+You have got to be kidding! What kind of f*cked
+up
+pussies are they sending me now?
+
+Listen, we need killers, not kittens. Give it some
+thought and come back if you decide to get
+yourself dirty. Otherwise, stay out of my way.
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+Come back when you've killed all 10 of them
+and don't want to waste my f*cking time.  
+
+If you're having a hard time fighting monsters 
+like those, you'll be dead meat when you come
+up
+against something with real teeth, claws and 
+weapons.
+
+Come on. Get moving and get back real quick.
+I want to get on with this and find out if you
+have the depth a Summoner needs.
+
+}
+
+code 20000 #Complete Dialogue
+{
+Good. Now that you've got some bug guts stuck
+in
+your fingernails, you're ready for more. You are
+ready for more, right? How about just a little
+step up to something a little jucier, eh?
+
+Oh, don't worry, those bug guts will come out if
+you use a little argama blood to wash your
+hands.
+Sure fire solution, though it does tend to burn
+away your fingerprints at the same time. No
+worries.
+
+Here. You earned a small reward.
+
+
+
+}
+
+code 20001 #Reward
+{
+You weren't kidding about the small part.
+}
+
+</cate>
+
+<cate> 1887 #Mofa Hunt
+code 11 #List
+{
+Mofa Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Mofa Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Loa Castle has now officially
+kicked off.
+
+Out of the monsters that appear at Outer Loa Castle, 
+you have to catch <color=fdb602>10 Mofas</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Vicious Mastery or Twin Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete a
+simple test to hunt Blaveruses and see if they can qualify
+as warriors.
+
+Could I do it? F*ck yeah!
+
+<color=c1c1ff>Mofa Hunt</color>
+
+I passed the qualification test so easily, catching Mofas
+should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+
+I'll ground the flying menaces for good!
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have caught <COUNT1>/10 Mofas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the Mofas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+take this with you. Empty your bag out and come
+again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Are you feeling proud? Have you felt the swelling
+in your breast as you hacked those creepy
+crawlies to bits? Well then, knock it off. You
+haven't even started to know what it's like to
+master your power. So get over it and go kill
+something else.... Let's see, what do we have
+that's about your speed....
+
+As you know, Blaveruses are quite weak, and
+therefore more of a nuisance than a real threat.
+I have just the thing. Kill 10 mofas and come
+back
+without too many bruises. Can do?
+
+Go outside the castle, or if you prefer, to North
+Morte. Kill 10 Mofas and come back to me.
+
+Sound good to you?
+
+}
+
+code 10001 #Accept
+{
+As condescending as you are, I'll do it.
+}
+
+code 10002 #Reject
+{
+I think I'll just bask in my blaverus-killing glory.
+}
+
+code 10010 #Accept Dialogue
+{
+Condescending? You think I'm condescending?
+I have news for you, son. You are a mere
+whelp - a turd of a warrior, fit for little more
+than slowing down a real monster for a half a
+second while a real master takes it out. 
+
+But you'll learn, because you have attitude, 
+and that will help you - assuming I don't smack
+you down first... ha ha. Oh relax. 
+
+By the way, did you feel a bright light around
+you
+while you were fighting, by any chance?
+
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yeah, I thought I was spacing out.
+}
+
+code 10020 #Reject Dialogue
+{
+Right. And while you're at it why don't you just
+bask yourself right out of here.
+
+}
+
+code 10100 #Level-up description
+{
+That means you've leveled up.
+Once you level up, it will be easier for you to
+fight the invaders from the Abyss.
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+Well, you don't instantly become stronger even
+when you level up. You have to click on the Status
+Window icon on the bottom of the screen, or
+press the shortcut key "<color=fdb602>C</color>". Then, you will see the
+<color=fdb602>Character Status Window </color>on the screen.
+
+In the center of the status window, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's abilities change as you distribute the
+points to different attributes.
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, the actual
+effect on the characters may vary.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to spend them
+with caution.
+
+
+}
+
+code 11000 #Urge Dialogue
+{
+Go kill some Mofas. You'll find 'em flying
+around outside the city. Try not to overexert
+yourself. That is, if you don't mind getting to
+the point. Or would you rather just keep
+procrastinating? 
+
+You'll never make a Summoner at this rate.
+
+Just kill, kill, kill. Right? 
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+You think I'm hard on you. Wait until you see
+what I have in store for you next.
+
+Well, you took care of the Mofas, so choose
+your
+reward and use it well.
+
+}
+
+code 20001 #Reward 1
+{
+Vicious Mastery
+}
+
+code 20002 #Reward 2
+{
+Twin Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Use your skills instead of wailing away like a mad
+monkey.
+
+It's time for you to begin to learn how your skills
+work so that, just maybe, you'll survive when you
+encounter real monsters with teeth, claws and
+weapons, instead of some weak-ass insects.
+
+Hey, and no worries. Come to me any time you
+want to learn any new skills.
+
+You'll need money, too. Here, take a little. It's
+not much, but it's a start.
+
+
+}
+
+code 21001 #Last Line
+{
+I'm no monkey. Oh, the hell with it!
+}
+
+</cate>
+
+<cate> 1890 #[Lv 1] Defending Morte
+code 1 #Title
+{
+[Lv 1] Defending Morte
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked a simple test to
+hunt Blaveruses to see if they would qualify as warriors.
+Could I do it?
+
+<color=c1c1ff>Mofa Hunt</color>
+
+For me who passed the qualification test so easily,
+catching Mofas should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+I'll show them who the boss is!
+}
+
+</cate>
+
+<cate> 1891 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+Haran is filled with creatures from the Abyss.
+
+The <color=fdb602>Skill Master</color> is trying to gather as many people as
+possible to defend Loa.
+
+Not everyone has what it takes to be a warrior. The
+qualifying test is to kill <color=fdb602>10 blaveruses</color>.
+
+Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete
+a simple test to hunt Blaveruses and see if they can 
+qualify as warriors.
+
+Could I do it? F*ck yeah!
+<color=c1c1ff></color>
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Blaverus.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Blaverus.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Come. Come closer. Let me see your hands.
+Yesssss. I think you will do. You must have the
+first stage of power to join us. I think you may
+work out. It is soon to tell, but we shall see, 
+shall we not? Ha ha. You should smile more, 
+dear child.
+
+So here is the proposition. You do a few little 
+tasks for me - small tests to evaluate your
+progress, as it were, and to help you develop
+your skills... all in good time, of course. It's
+always such a great pity when one of our fresh
+young recruits ends up disfigured... or worse.
+
+Here's the first tests... little more than some 
+calisthenics for your whip hand, dear. 
+
+Go kill 10 itty bitty blaveruses. Then come back.
+I will see if you are growing or withering 
+inside.  
+}
+
+code 10001 #Accept
+{
+Sure. Sure. Don't get all worked up, ok?
+}
+
+code 10002 #Reject
+{
+I wonder if the Knights pay better than this.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+I'll get you worked up. I will indeed. You need to
+be worked up to be a proper fighter, sweetie,
+and
+your passions need to be released. But we'll get
+to
+that later.
+
+To begin with, perhaps I can tell you a little
+about
+fighting. Listen carefully.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+Ah, so it is pay that you wish? I can pay you, 
+but you will not like the pain, child.
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+The little Blaveruses have tiny, but painful bites.
+Find them outside the castle walls, child.
+
+Have you met your match already? Truly, child,
+If
+it is difficult for you to fight monsters like
+those, you'll be a pretty, mangled corpse if you
+ever meet something with real teeth, claws and
+weapons.
+
+Practice your skills. Go and slice up those bugs,
+but watch out for splatter. And clean your
+weapon when you're done. There's nothing
+uglier
+than a whip covered in bug juices.
+
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Come closer, dear. Yes, you have just begun to
+bud. The battle sits well with you. I have a little
+something for you. And then it will be time set 
+you up with a teensy bit bigger challenge. 
+
+What do you say? 
+
+}
+
+code 20001 #Reward
+{
+You're still creepy. But I'll bite... er... you know.
+}
+
+</cate>
+
+<cate> 1892 #Mofa Hunt
+code 11 #List
+{
+Mofa Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Mofa Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Loa Castle has now officially
+kicked off.
+
+Out of the monsters that appear at Outer Loa Castle, 
+you have to catch <color=fdb602>10 Mofas</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Select one of Healing Mastery or Curse Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete a
+simple test to hunt Blaveruses and see if they can qualify
+as warriors.
+
+Could I do it? F*ck yeah!
+
+<color=c1c1ff>Mofa Hunt</color>
+
+I passed the qualification test so easily, catching Mofas
+should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+
+I'll ground the flying menaces for good!
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have caught <COUNT1>/10 Mofas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the Mofas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+take this with you. Empty your bag out and come
+again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Ah. You have returned. Come tell me, how did
+you
+fare with the little biters? Let me see your
+hands... your toes.... You seem, well enough
+and
+still with the battle air about you. Come, it is
+time to conquer the air, child.
+
+Take your blood and fury and use them to kill 10
+of the flying Mofas. They aren't really very
+dangerous but for you, they will provide
+sufficient challenge to test your will and your
+skill.
+
+Remember, you have to start somewhere, and
+there are hordes of monsters out there, and
+some
+of them don't bite - they devour!
+
+So, I'm letting you off easy. Don't complain,
+dear.
+
+Oh, I just noticed the bits of green slime and
+fragments of carapace stuck to you. It's not an
+attractive look for you, dear. I advise against it.
+
+Anyway, go outside the castle, or if you prefer,
+to
+North Morte. Kill 10 Mofas and come back to me.
+
+Can you do it?
+
+}
+
+code 10001 #Accept
+{
+I'll snap them right out of the air.
+}
+
+code 10002 #Reject
+{
+I'll sit this one out. Mofas sound boring.
+}
+
+code 10010 #Accept Dialogue
+{
+That was a snappy comeback, child. That's the 
+spirit! 
+
+You are a feisty little wench, and I like that. You 
+will make a dandy little fighter, I'm sure. 
+
+By the way, did you feel a bright light around
+you
+during the last battle, by any chance?
+
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yeah, I thought I was spacing out.
+}
+
+code 10020 #Reject Dialogue
+{
+Sad to see such a waste, but will is as important
+as skill, child. Apparently you are lacking in each.
+
+Nothing in the life of a Segnale is boring. You just
+don't know how to release your passion for life...
+and death. Come now, think it over and return
+when you're ready to join the world of blood,
+pain,
+pleasure and death!
+
+}
+
+code 10100 #Level-up description
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these acursed Pitborn mutants that're
+plaguing Haran.
+
+
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+Well, you don't instantly become stronger even
+when you level up. You have to click on the Status
+Window icon on the bottom of the screen, or
+press the shortcut key "<color=fdb602>C</color>". Then, you will see the
+<color=fdb602>Character Status Window </color>on the screen.
+
+In the center of the status window, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's abilities change as you distribute the
+points to different attributes.
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, the actual
+effect on the characters may vary.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to spend them
+with caution.
+
+
+}
+
+code 11000 #Urge Dialogue
+{
+Mofas are swarming outside the castle. 
+Warm your battle lust on these ill-tempered
+moths. Them come back so I may... enjoy your
+company, as it were. 
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Ah, the fresh smell of battle yet lingers. Step
+closer, my dear. We Segnales are different, as
+you will learn, and our senses are keen. You are
+fresh, and bring energy that I....
+
+Never mind all that. I prattle on. Please accept
+this small remuneration for your efforts.
+
+}
+
+code 20001 #Reward 1
+{
+Healing Mastery
+}
+
+code 20002 #Reward 2
+{
+Curse Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Use your skills instead of wailing away like a mad
+monkey.
+
+It's time for you to begin to learn how your skills
+work so that, just maybe, you'll survive when you
+encounter real monsters with teeth, claws and
+weapons, instead of some weak-ass insects.
+
+Hey, and no worries. Come to me any time you
+want to learn any new skills.
+
+You'll need money, too. Here, take a little. It's
+not much, but it's a start.
+
+
+}
+
+code 21001 #Last Line
+{
+Why do you keep sniffing me? F*cking weird.
+}
+
+</cate>
+
+<cate> 1895 #[Lv 1] Defending Morte
+code 1
+{
+[Lv 1] Defending Morte
+}
+
+code 13
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked a simple test to
+hunt Blaveruses to see if they would qualify as warriors.
+Could I do it?
+
+<color=c1c1ff>Mofa Hunt</color>
+
+For me who passed the qualification test so easily,
+catching Mofas should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+I'll show them who the boss is!
+}
+
+</cate>
+
+<cate> 1896 #Qualification Test
+code 11 #List
+{
+Qualification Test
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+Haran is filled with creatures from the Abyss.
+
+The <color=fdb602>Skill Master</color> is trying to gather as many people as
+possible to defend Loa.
+
+Not everyone has what it takes to be a warrior. The
+qualifying test is to kill <color=fdb602>10 blaveruses</color>.
+
+Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete
+a simple test to hunt Blaveruses and see if they can 
+qualify as warriors.
+
+Could I do it? F*ck yeah!
+<color=c1c1ff></color>
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot complete the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have squished <COUNT1>/10 Blaverus.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You have squished all the Blaverus.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+carry any more. Empty your bag out and try again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Loa Castle is on the edge of the wildlands of
+North Morte.
+
+After the contamination from the Abyss began,
+the forest started filling up with fierce
+monsters of all kinds.
+
+Many people abandoned the forest since then,
+but
+not me. I refuse to leave this place to the
+monsters.
+
+So here I am, recruiting soldiers who want to
+fight and protect the land.
+
+I watched you swagger up here, youngster, like
+you are some scary dude, eh? I'll let you in on a
+secret. You are lower than the lowest worm in a
+rotten apple. You're beneath the scum on a
+pisspot. Got that?
+
+So if you want training, you'll do as I say, and
+maybe you'll live long enough to be what you
+think
+you already are.
+
+Because you are so inexperienced, I will be easy
+on you. I don't think you are going to make it,
+though. Tell you what, do you think you could
+manage to kill 10 Blaveruses? Or would you
+rather
+just take out the garbage? It smells worse - a
+little - but it's not as dangerous to a fledgling
+like you.
+
+Of course, I won't lose any sleep if you bite it
+before you even learn basic skills, but a warrior
+doesn't waste what can be used. That's why I
+ask
+you to take some simple tests.
+
+You just need to kill 10 little Blaverus, right
+outside the castle. Wanna give it a shot?
+}
+
+code 10001 #Accept
+{
+I'll kill the blaveruses, whatever they are.
+}
+
+code 10002 #Reject
+{
+The whole deal is garbage. Forget it.
+}
+
+code 10010 #Battle style explanation dialogue
+{
+Good. You will kill, and I will help you kill better.
+
+To get you started, let me briefly tell you about
+different battle styles.
+
+There are two types of battle styles: A Type and
+B Type <color=fdb602>A Type</color> refers to <color=fdb603>auto attack</color>, and
+<color=fdb602>B Type</color> refers to <color=fdb603>manual attack</color>.
+
+
+}
+
+code 10011 #Dialogue Choice 1
+{
+What is A Type?
+}
+
+code 10012 #Dialogue Choice 2
+{
+What is B Type?
+}
+
+code 10020 #Reject Dialogue
+{
+All that swagger and flabby muscle, but not an
+ounce of sense. Too bad. The Bagi do not think a
+lot. We prefer action. But we decide, and you
+have
+just decided wrong. So, try to think, if you are
+capable, and decide right next time.
+
+
+}
+
+code 10100 #A Type description
+{
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
+button</color> will attackthe target.
+
+When using this method, click on the <color=fdb602>skill icon</color> in
+one of your shortcut slots on the bottom of the
+screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
+on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+
+The best feature of this type is that, when you
+want to use a wide range attack skill, you don't
+have to click on the target. The skill will be
+executed when you click an area where want to
+use the skill.
+
+}
+
+code 10101 #answer 1
+{
+Then, what is B Type?
+}
+
+code 10200 #B Type description
+{
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
+order to attack the monster.You can select the
+target by clicking once on the monster with <color=fdb602>left
+mouse button</color>. Click again to attack the target.
+You may also press "<color=fdb602> ~</color> " after selecting a target
+to attack.
+
+When you are using a skill, the target must be
+selected. After selecting the monster with left
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
+desired skill to execute it.
+
+}
+
+code 10201 #answer 2
+{
+Then, what is A Type?
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't gotten all the Blaverus. If it is
+difficult for you to fight monsters like those,
+you'll be dead meat when you come up against
+something with real teeth, claws and weapons.
+
+Oh well, even if you currently suck, keep trying.
+If you work hard, you can succeed. If not, you
+can
+become the bouncer at the local tavern, though
+I
+think you will not do well at that, either. What is
+it going to be? Will you squash some bugs?
+
+Once you squash all 10 of them, come to me!
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Well, you're covered in insect crap. What did you
+do, hold them in one hand and smash them with
+the
+other? You know, that's actually pretty cool.
+
+Did you taste them? They are pretty good, with
+a
+touch of spice - I think it's the acid in their
+poison that gives them that nice peppery taste.
+
+I have a small reward for you, and a new
+assignment when you are ready. It involves
+more
+killing. I told you I would go easy on you.
+
+}
+
+code 20001 #Reward
+{
+Dammit. I didn't taste a single one.
+}
+
+</cate>
+
+<cate> 1897 #Mofa Hunt
+code 11 #List
+{
+Mofa Hunt
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Mofa Hunt
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Driving out the monsters in Loa Castle has now officially
+kicked off.
+
+Out of the monsters that appear at Outer Loa Castle, 
+you have to catch <color=fdb602>10 Mofas</color> 
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Martial Arts Mastery</color>
+<color=00ff00>Exp, 200 DIL</color>
+}
+
+code 13 # Journal
+{
+<color=c1c1ff>Qualification Test</color>
+
+It looks like the new volunteers are asked to complete a
+simple test to hunt Blaveruses and see if they can qualify
+as warriors.
+
+Could I do it? F*ck yeah!
+
+<color=c1c1ff>Mofa Hunt</color>
+
+I passed the qualification test so easily, catching Mofas
+should be a breeze.
+I know they are stronger than Blaveruses, but I have no
+fear.
+
+I'll ground the flying menaces for good!
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #add count
+{
+[message] You have caught <COUNT1>/10 Mofas.
+}
+
+code 201 #Finish counting
+{
+[message] Congratulations. You've caught all of the Mofas.
+}
+
+code 1100 #Inefficient inventory dialogue
+{
+It seems like your inventory is full and you can't
+take this with you. Empty your bag out and come
+again.
+}
+
+code 10000 #Quest issue dialogue
+{
+Oh... I think you have a little blaverus butt stuck
+in your belly button. No matter. At least you got
+through that, though my garbage still needs to
+be
+taken out.
+
+But we do have a little Mofa problem, so I'm
+going
+to send you out to squash a few of them. Nasty
+biting giant moths will nibble fools like you to
+death. Watch your back, sonny. I'll make it easy
+on you. Just kill ten of the mofos... er.....
+Mofas.
+
+So go outside the castle, or if you prefer, to
+North Morte. Kill 10 Mofas and come back to me.
+This will get you started on your killing career.
+
+Sound good to you?
+
+}
+
+code 10001 #Accept
+{
+Very funny. I'll squish me a few flappers.
+}
+
+code 10002 #Reject
+{
+I'm waiting for something red-blooded. No.
+}
+
+code 10010 #Accept Dialogue
+{
+That's the Bagi attitude. Oh, but don't eat the
+wings. They get stuck in your craw... The bodies
+are nice and juicy, though. 
+
+By the way, did you feel a bright light around
+you
+during the last battle, by any chance?
+
+
+
+}
+
+code 10011 #Continuing dialogue
+{
+Yeah, I thought I was spacing out.
+}
+
+code 10020 #Reject Dialogue
+{
+You wouldn't know what to do with something
+red- blooded. Stick to insects for now. They
+probably won't kill you too fast, and anyway,
+they
+taste quite good. Think it over and come back
+when you have gotten it through your thick skull.
+You do as I say, or you do nothing. Got it?
+
+}
+
+code 10100 #Level-up description
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these goddamn Pitborn mutants that're
+plaguing Haran.
+
+
+}
+
+code 10101 #Continuing dialogue
+{
+So I became stronger?
+}
+
+code 10110 #Stats description
+{
+Well, you don't instantly become stronger even
+when you level up. You have to click on the Status
+Window icon on the bottom of the screen, or
+press the shortcut key "<color=fdb602>C</color>". Then, you will see the
+<color=fdb602>Character Status Window </color>on the screen.
+
+In the center of the status window, there are
+sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
+<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
+level up, you are given <color=fdb602>5</color> stat points. The
+character's abilities change as you distribute the
+points to different attributes.
+
+
+}
+
+code 10111 #Continuing dialogue
+{
+I see.
+}
+
+code 10120 #Continued description
+{
+You need to remember that how much one stat
+point affects the character varies according to
+the character's class. Even if same number of
+stat points are put in same stat, the actual
+effect on the characters may vary.
+
+Also, it is very difficult to retrieve stat points
+once you distribute them. You need to spend them
+with caution.
+
+
+}
+
+code 11000 #Urge Dialogue
+{
+You can't miss the Mofas. They are flying around
+all over the freaking place. Just ground a few of
+them... into the dirt if possible. I'll be waiting, if
+you actually manage to survive the challenge.
+Mofas may not look dangerous, but for a
+beginner
+like you, they can bite harder than blaveruses.
+
+Got that? Just go outside the castle, or north to
+the teleport and look in North Morte. There are
+lots of monsters there, farther from the castle.
+Be careful. Some of those monsters will attack
+you on sight and f*ck you up. Don't say I didn't
+warn you...
+
+Kill Mofas. Ten of them. Kill...
+
+
+}
+
+code 20000 #Complete Dialogue
+{
+Gods. You can really make a mess of yourself,
+can't you? You're even more covered in slime and
+guts than before. I like your style. Here, I have
+something for you. Come back when you're
+ready
+for more.
+
+}
+
+code 20001 #Reward 1
+{
+Martial Arts Mastery
+}
+
+code 21000 #Final Dialogue
+{
+Use your skills instead of wailing away like a mad
+monkey.
+
+It's time for you to begin to learn how your skills
+work so that, just maybe, you'll survive when you
+encounter real monsters with teeth, claws and
+weapons, instead of some weak-ass insects.
+
+Hey, and no worries. Come to me any time you
+want to learn any new skills.
+
+You'll need money, too. Here, take a little. It's
+not much, but it's a start.
+
+
+}
+
+code 21001 #Last Line
+{
+Well, I learned something. Mofas taste yummy.
+}
+
+</cate>
+

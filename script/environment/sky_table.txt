@@ -1,0 +1,11 @@
+INDEX,SKYTEX,CLOUDTEX,FLARE,DESC
+0,Environment/Sky/sky_dawn.dds,Environment/Sky/cloud01.dds,0,NONE
+1,Environment/Sky/sky_dawn.dds,Environment/Sky/cloud01.dds,1,DOWN
+2,Environment/Sky/sky_noon.dds,Environment/Sky/cloud01.dds,2,NOON
+3,Environment/Sky/sky_darknoon.dds,Environment/Sky/cloud01.dds,3,DARKNOON
+4,Environment/Sky/sky_evening.dds,Environment/Sky/cloud01.dds,4,EVENING
+5,Environment/Sky/sky_night.dds,Environment/Sky/cloud01.dds,5,NIGHT
+6,Environment/Sky/sky_darknight.dds,Environment/Sky/cloud01.dds,6,DARKNIGHT
+7,Environment/Sky/sky_dead.dds,Environment/Sky/cloud02.dds,7,DEADFRONT
+8,Environment/Sky/sky_pilgrimage_01.dds,Environment/Sky/cloud_pilgrimage_01.dds,7,pilgrimage1
+9,Environment/Sky/sky_pilgrimage_02.dds,Environment/Sky/cloud_pilgrimage_02.dds,7,pilgrimage2

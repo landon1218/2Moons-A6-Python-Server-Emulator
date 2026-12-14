@@ -1,0 +1,4 @@
+load_map		norak.map
+load_object		norak.mol
+load_effect		norak.mel
+load_attribute		norak.mal

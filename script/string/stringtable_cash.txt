@@ -1,0 +1,4476 @@
+<cate> 900
+code 1
+{
+Charging Coins
+}
+
+code 10
+{
+Purchase Item
+}
+
+code 11
+{
+Current Coin
+}
+
+code 12
+{
+Item Price
+}
+
+code 13
+{
+Remaining
+Coins
+}
+
+code 14
+{
+Confirm Item Purchase
+}
+
+code 15
+{
+Price
+}
+
+code 20
+{
+Gift Item
+}
+
+code 21
+{
+Confirm Gift Item
+}
+
+code 22
+{
+Gift Item Sent
+}
+
+code 23
+{
+Receiving
+Character
+}
+
+code 24
+{
+Gift
+}
+
+code 30
+{
+Confirm Password
+}
+
+code 31
+{
+Confirm Charater
+}
+
+code 32
+{
+Purchase Warning
+}
+
+code 36
+{
+Cash access at DB failed.
+}
+
+code 37
+{
+Cash access for billing failed.
+}
+
+code 38
+{
+You may not use the cash shop in the test server.
+}
+
+code 50
+{
+Item Shop
+}
+
+code 51
+{
+Disposable
+}
+
+code 52
+{
+Functional
+}
+
+code 53
+{
+Misc. goods
+}
+
+code 54
+{
+Costume
+}
+
+code 55
+{
+Price
+}
+
+code 56
+{
+Type
+}
+
+code 57
+{
+Detail Info
+}
+
+code 58
+{
+Description
+}
+
+code 59
+{
+Coins
+}
+
+code 60
+{
+Name
+}
+
+code 61 #Deka Shop Tab (Deka Shop Home)
+{
+Home
+}
+
+code 100
+{
+Confirm
+}
+
+code 101
+{
+Purchase
+}
+
+code 102
+{
+Cancel
+}
+
+code 103
+{
+Give as Gift
+}
+
+code 104
+{
+Preview
+}
+
+code 105 #Deka Charging Method
+{
+Charging
+}
+
+code 106
+{
+Units/Usage time
+}
+
+code 107 #Deka Shop Announcement
+{
+<color=ffff00><font=4>Welcome to the 2Moons Shop.</color></font>
+<color=ffff00><font=4>Use Acclaim Coins to buy potions,</color></font>
+<color=ffff00><font=4>costumes, and special items here.</color></font>
+<color=ffff00></color>
+Improve your gaming experience with
+special potions and items to boost your
+experience.
+Dress up your characters with unique gear
+made especially for each class.
+Increase your chances of success with
+special items like the Blacksmith's Talisman.
+}
+
+code 108
+{
+Recommended Items
+}
+
+code 201
+{
+Would you like to purchase the item(s) above?
+}
+
+code 202
+{
+You have purchased the item(s) above.
+}
+
+code 203
+{
+Would you like to send the item(s)
+above as a gift?
+Warning: Timed items start on purchase.
+}
+
+code 204
+{
+You have sent item(s) above as gifts.
+The user can receive gift at the mail box
+near teleport area.
+}
+
+code 205
+{
+Incorrect Password.
+
+Purchase has been cancelled.
+}
+
+code 206
+{
+In order for secure transaction
+
+please enter the password.
+}
+
+code 207
+{
+The character you entered
+does not exist.
+}
+
+code 208
+{
+The item(s) will be deleted
+when thrown away.
+
+Would you like to throw
+away the item(s)?
+}
+
+code 209
+{
+In order for secure transaction
+
+please enter the password.
+}
+
+code 230
+{
+<color=ffcc00>1. What are Acclaim Coins?</color>
+   Acclaim Coins are the universal currency that allows
+   you to purchase items in any of Acclaim's games to 
+   enhance your gaming experience.  Purchase Acclaim
+   Coins for any one of our games and use them in all
+   our games.
+
+<color=ffcc00>2. How Do I Obtain Acclaim Coins?</color>
+   Players can easily purchase Acclaim Coins using a 
+   variety of payment methods including credit card,
+   bank account, and more.   It's really fast, safe, and
+   easy!
+
+   Just click the <color=ffff00><font=4>MY ACCOUNT</color></font> button on the
+   upper-right corner of any Acclaim website.   This will
+   take you to your personal Account page.  Choose
+   the <color=ffff00>"Purchase Acclaim Coins"</color> option and select your
+   region.  Next you will be asked to choose a secure
+   billing service.  Then just choose the amount of coins
+   you want to purchase and complete the secure 
+   online transaction.  Your account will automatically
+   be updated with the Acclaim Coins you just
+   purchased.
+
+   <color=ff0000>Warning : We recommend that you exit 2Moons </color>
+<color=ff0000>   before visiting the Acclaim website to charge your</color>
+<color=ff0000>   coins.</color>
+
+<color=ffcc00>3. How Do I Use Acclaim Coins?</color>
+   Whenever you purchase an item in the 2Moons Shop
+   or other Acclaim game, you can simply select the
+   item you want to purchase, click <color=ffff00>"Buy"</color> and required
+   amount of Acclaim Coins will be deducted from your
+   account.
+
+<color=ffcc00>4. What if I Don't Have Enough Acclaim Coins?</color>
+   If you do not have enough Acclaim Coins to complete
+   a purchase, you will get a message telling you how
+   to get more Acclaim Coins.  We recommend that you
+   exit the game and recharge your Acclaim Coins and
+   return to your shopping.
+
+}
+
+code 4010
+{
+Siege Guard Item [Warrior]
+
+<color=ffcc00>HP: </color>300000
+<color=ffcc00>Attack Power: </color>2000~2200
+
+<color=74aee4>[Warrior]Dolemai</color> has abundant health as a
+warrior he will knock back enemies with his power.
+
+<color=f000ff>This item can only be used in Siege Battles,</color>
+<color=f000ff>This item will be disappeared when the Siege</color>
+<color=f000ff>Battle ends.</color>
+}
+
+code 4011
+{
+Siege Guard Item [Magician]
+
+<color=ffcc00>HP: </color>150000
+<color=ffcc00>Attack Power: </color>2000~2200
+
+<color=74aee4>[Magician]Chloe</color> will seize the enemy from long
+distance with magic. She will electrocute the
+enemy with strong lightning attack.
+<color=f000ff></color>
+<color=f000ff>This item can only be used in Siege Battles,</color>
+<color=f000ff>This item will disappear when the Siege Battle</color>
+<color=f000ff>ends.</color>
+}
+
+code 4012
+{
+Siege Guard Item [Magician]
+
+<color=ffcc00>HP: </color>150000
+<color=ffcc00>Attack Power: </color>2000~2200
+
+<color=74aee4>[Magician]Grania</color> will seize the enemy from long
+distance with magic. She will freeze the enemy
+with strong ice attack.
+<color=f000ff></color>
+<color=f000ff>This item can only be used in Siege Battles,</color>
+<color=f000ff>This item will be disappeared when the Siege</color>
+<color=f000ff>Battle ends.</color>
+}
+
+code 4013
+{
+Siege Guard Item [Magician]
+
+<color=ffcc00>HP: </color>150000
+<color=ffcc00>Attack Power: </color>2000~2200
+
+<color=74aee4>[Magician]Shavi</color> will seize the enemy from long
+distance with magic. She will burn the enemy
+with strong fire attack.
+<color=f000ff></color>
+<color=f000ff>This item can only be used in Siege Battles,</color>
+<color=f000ff>This item will disappear when the Siege Battle</color>
+<color=f000ff>ends.</color>
+}
+
+code 4014
+{
+Siege Guard Item [Knight]
+
+<color=ffcc00>HP: </color>250000
+<color=ffcc00>Attack Power: </color>2000~2200
+
+<color=74aee4>[Knight]Ethan</color> performs the moderate moves of
+knights. He will stun the enemy using his shield.
+<color=f000ff></color>
+<color=f000ff>This item can only be used in Siege Battles,</color>
+<color=f000ff>This item will be disappeared when the Siege</color>
+<color=f000ff>Battle ends.</color>
+}
+
+code 4015
+{
+Siege Guard Item [Hunter]
+
+<color=ffcc00>HP: </color>200000
+<color=ffcc00>Attack Power: </color>2000~2200
+
+<color=74aee4>[Hunter]Aris</color> uses the arrow to seize the enemy.
+He can penetrate the enemy with his arrows.
+<color=f000ff></color>
+<color=f000ff>This item can only be used in Siege Battles,</color>
+<color=f000ff>This item will be disappeared when the Siege</color>
+<color=f000ff>Battle ends.</color>
+}
+
+code 57002
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57003
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57004
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57005
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57006
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57007
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57008
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57009
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57010
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57011
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57012
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57013
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57014
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57015
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57016
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57017
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57018
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57019
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the Costume Slot.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+
+}
+
+code 57216
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57217
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57218
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57219
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57220
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57221
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57222
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features
+of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57223
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features
+of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57224
+{
+Place this item in the Costume Slot.  Only Knights can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features
+of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57225
+{
+Place this item in the Costume Slot.  The <color=827bf8>Knight's Formal Suit</color> is used
+especially at formal occasions, such as events dedicated to Trieste and
+weddings, where it is said to bring good fortune.  Only Knights can use
+this item.  To use, click on the Costume tab and drag the item into the 
+Costume Slot. Wearing a costume does not affect the protection and
+features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57226
+{
+Place this item in the Costume Slot.  The <color=827bf8>Knight's Formal Suit</color> is used
+especially at formal occasions, such as events dedicated to Trieste and
+weddings, where it is said to bring good fortune.  Only Knights can use
+this item.  To use, click on the Costume tab and drag the item into the 
+Costume Slot. Wearing a costume does not affect the protection and
+features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57227
+{
+Place this item in the Costume Slot.  The <color=827bf8>Knight's Formal Suit</color> is used
+especially at formal occasions, such as events dedicated to Trieste and
+weddings, where it is said to bring good fortune.  Only Knights can use
+this item.  To use, click on the Costume tab and drag the item into the 
+Costume Slot. Wearing a costume does not affect the protection and
+features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57431
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57432
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57433
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57434
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57435
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57436
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57437
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57438
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57439
+{
+Place this item in the Costume Slot.  Only Hunters can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57440
+{
+Place this item in the Costume Slot.  Even the hot and sexy Hunter
+sometimes likes to wear something a little more formal, such as the
+<color=827bf8>Hunter's Formal Outfit</color>.  Only Hunters can use this item.  To use, click on
+the Costume tab and drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features ot your equipped
+armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57441
+{
+Place this item in the Costume Slot.  Even the hot and sexy Hunter
+sometimes likes to wear something a little more formal, such as the
+<color=827bf8>Hunter's Formal Outfit</color>.  Only Hunters can use this item.  To use, click on
+the Costume tab and drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features ot your equipped
+armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57442
+{
+Place this item in the Costume Slot.  Even the hot and sexy Hunter
+sometimes likes to wear something a little more formal, such as the
+<color=827bf8>Hunter's Formal Outfit</color>.  Only Hunters can use this item.  To use, click on
+the Costume tab and drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features ot your equipped
+armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57646
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57647
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57648
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57649
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57650
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57651
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57652
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57653
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57654
+{
+Place this item in the Costume Slot.  Only Magicians can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57655
+{
+Place this item in the Costume Slot.  The powerful Incar may dress as
+they please, but the <color=827bf8>Magician's Arcane Robes </color>represent the best of the
+magic guild's formal attire.  Only Magicians can use this item.  To use, 
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume  does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57656
+{
+Place this item in the Costume Slot.  The powerful Incar may dress as
+they please, but the <color=827bf8>Magician's Arcane Robes </color>represent the best of the
+magic guild's formal attire.  Only Magicians can use this item.  To use, 
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume  does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57657
+{
+Place this item in the Costume Slot.  The powerful Incar may dress as
+they please, but the <color=827bf8>Magician's Arcane Robes </color>represent the best of the
+magic guild's formal attire.  Only Magicians can use this item.  To use, 
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume  does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57861
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57862
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57863
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57864
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.  
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57865
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.  
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57866
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.  
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57867
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.  
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57868
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.  
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57869
+{
+Place this item in the Costume Slot.  Only Summoners can use this item.
+To use, click on the Costume tab and drag the item into the Costume Slot.  
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 57870
+{
+Place this item in the Custume Slot.  The<color=827bf8> Summoner's Occasion </color>is the
+formal attire often worn at special functions, such as guild meeting and
+those dedicated to Trieste.  Only Summoners can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57871
+{
+Place this item in the Custume Slot.  The<color=827bf8> Summoner's Occasion </color>is the
+formal attire often worn at special functions, such as guild meeting and
+those dedicated to Trieste.  Only Summoners can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 57872
+{
+Place this item in the Custume Slot.  The<color=827bf8> Summoner's Occasion </color>is the
+formal attire often worn at special functions, such as guild meeting and
+those dedicated to Trieste.  Only Summoners can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58076
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58077
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58078
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58079
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58080
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58081
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58082
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58083
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58084
+{
+Place this item in the Costume Slot.  Only Segnales can use this item.  To
+use, click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58085
+{
+Place this item in the Costume Slot.  The Segnale love to flaunt their
+agility and grace, and the <color=827bf8>Segnale Sashay </color>is a favorite outfit for special
+occasions that do not necessarily involve whips.  Only Segnales can use
+this item.  To use, click on the Costume tab and drag the item into the
+Costume Slot.  Wearing a costume does not affect the protection and
+features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58086
+{
+Place this item in the Costume Slot.  The Segnale love to flaunt their
+agility and grace, and the <color=827bf8>Segnale Sashay </color>is a favorite outfit for special
+occasions that do not necessarily involve whips.  Only Segnales can use
+this item.  To use, click on the Costume tab and drag the item into the
+Costume Slot.  Wearing a costume does not affect the protection and
+features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58087
+{
+Place this item in the Costume Slot.  The Segnale love to flaunt their
+agility and grace, and the <color=827bf8>Segnale Sashay </color>is a favorite outfit for special
+occasions that do not necessarily involve whips.  Only Segnales can use
+this item.  To use, click on the Costume tab and drag the item into the
+Costume Slot.  Wearing a costume does not affect the protection and
+features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58291
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58292
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58293
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58294
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58295
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58296
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58297
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58298
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 58299
+{
+Place this item in the Costume Slot.  Only Bagi can use this item.  To use,
+click on the Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and features of your
+equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58300
+{
+Place this item in the Costume Slot.  The <color=827bf8>Bagi Compromise</color> is the outfit
+the crude Bagi wear to appease others, based in a famous deal once
+struck between the Bagi and the Azure Knights.  There is also a famous
+story of a Bagi who wore this outfit when proposing to an arms dealer at
+Loa castle.  Only Bagi can use this item.  To use, click on the Costume tab
+and drag the item into the Costume Slot.  Wearing a costume does not
+affect the protections and features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58301
+{
+Place this item in the Costume Slot.  The <color=827bf8>Bagi Compromise</color> is the outfit
+the crude Bagi wear to appease others, based in a famous deal once
+struck between the Bagi and the Azure Knights.  There is also a famous
+story of a Bagi who wore this outfit when proposing to an arms dealer at
+Loa castle.  Only Bagi can use this item.  To use, click on the Costume tab
+and drag the item into the Costume Slot.  Wearing a costume does not
+affect the protections and features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58302
+{
+Place this item in the Costume Slot.  The <color=827bf8>Bagi Compromise</color> is the outfit
+the crude Bagi wear to appease others, based in a famous deal once
+struck between the Bagi and the Azure Knights.  There is also a famous
+story of a Bagi who wore this outfit when proposing to an arms dealer at
+Loa castle.  Only Bagi can use this item.  To use, click on the Costume tab
+and drag the item into the Costume Slot.  Wearing a costume does not
+affect the protections and features of your equipped armor.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58303 #Knight's Adventurer Attire 15
+{
+Place this item in the Costume Slot.  The <color=8080ff>Knight's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Knights</color> can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58304 #Knight's Adventurer Attire 30
+{
+Place this item in the Costume Slot.  The <color=8080ff>Knight's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Knights</color> can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58305 #Knight's Adventurer Attire
+{
+Place this item in the Costume Slot.  The <color=8080ff>Knight's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Knights</color> can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58306 #Hunter Adventurer Attire 15
+{
+Place this item in the Costume Slot.  The <color=8080ff>Hunter's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Hunter</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58307 #Hunter Adventurer Attire 30
+{
+Place this item in the Costume Slot.  The <color=8080ff>Hunter's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Hunter</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58308 #Hunter Adventurer Attire
+{
+Place this item in the Costume Slot.  The <color=8080ff>Hunter's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Hunter</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58309 #Magician Adventurer Attire 15
+{
+Place this item in the Costume Slot.  The <color=8080ff>Magician's Adventure Suit </color>is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Magician</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, not</color>
+<color=ff8040>game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58310 #Magician Adventurer Attire 30
+{
+Place this item in the Costume Slot.  The <color=8080ff>Magician's Adventure Suit </color>is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Magician</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, not</color>
+<color=ff8040>game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58311 #Magician Adventurer Attire
+{
+Place this item in the Costume Slot.  The <color=8080ff>Magician's Adventure Suit </color>is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Magician</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, not</color>
+<color=ff8040>game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58312 #Summoner Adventurer Attire 15
+{
+Place this item in the Costume Slot.  The <color=8080ff>Summoner's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Summoner</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58313 #Summoner Adventurer Attire 30
+{
+Place this item in the Costume Slot.  The <color=8080ff>Summoner's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Summoner</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58314 #Summoner Adventurer Attire
+{
+Place this item in the Costume Slot.  The <color=8080ff>Summoner's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Summoner</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58315 #Segnale Adventurer Attire 15
+{
+Place this item in the Costume Slot.  The <color=8080ff>Segnale's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Segnale</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58316 #Segnale Adventurer Attire 30
+{
+Place this item in the Costume Slot.  The <color=8080ff>Segnale's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Segnale</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58317 #Segnale Adventurer Attire
+{
+Place this item in the Costume Slot.  The <color=8080ff>Segnale's Adventure Suit</color> is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Segnale</color>s can use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a costume does not affect 
+the protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, </color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58318 #Bagi Warrior Adventurer Attire 15
+{
+Place this item in the Costume Slot.  The <color=8080ff>Bagi's Adventure Suit </color>is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Bagi</color> can use this item.  To use, click on the Costume tab and drag 
+the item into the Costume Slot.  Wearing a costume does not affect the 
+protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, not</color>
+<color=ff8040>game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58319 #Bagi Warrior Adventurer Attire 30
+{
+Place this item in the Costume Slot.  The <color=8080ff>Bagi's Adventure Suit </color>is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Bagi</color> can use this item.  To use, click on the Costume tab and drag 
+the item into the Costume Slot.  Wearing a costume does not affect the 
+protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, not</color>
+<color=ff8040>game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 58320 #Bagi Warrior Adventurer Attire
+{
+Place this item in the Costume Slot.  The <color=8080ff>Bagi's Adventure Suit </color>is 
+light-weight and made of high-quality material, perfect for exploring the 
+wild places of Haran.
+Only <color=ffff00>Bagi</color> can use this item.  To use, click on the Costume tab and drag 
+the item into the Costume Slot.  Wearing a costume does not affect the 
+protection and features of your equipped armor.
+
+<color=ff8040>Note that time limits begin upon purchase and are based on real time, not</color>
+<color=ff8040>game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60001
+{
+....
+}
+
+code 60002
+{
+<color=827bf8>Soul of Alchemist</color> adds an <color=ffff00>18% </color>chance of success when creating a socket
+in a weapon or armor item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60003
+{
+The <color=827bf8>Master's Mistake</color> gives you another chance to reset all your skills and
+gain your skill points back.  Usually, your skill master will only reset your
+skills once, but after using <color=827bf8>Master's Mistake</color> you can go back to your skill
+master and reset your skills, even if you already did it once.
+You will have to purchase all your skill books again after using <color=827bf8>Master's</color>
+<color=827bf8>Mistake</color>.  Right-click the mouse to use this disposable item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60004
+{
+Use the <color=827bf8>Strength Regenerator</color> to redistribue your character's Helath
+points.  Remember, you can also redistribute all your stat points by going
+to Kata in Parca Temple, but you can only do it once!  Right-click the
+mouse to use this disposable item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60005
+{
+Use the <color=827bf8>Health Regenerator</color> to redistribue your character's Helath points.
+Remember, you can also redistribute all your stat points by going to Kata
+in Parca Temple, but you can only do it once!  Right-click the mouse to
+use this disposable item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 60006
+{
+Use the <color=827bf8>Dexterity Regenerator</color> to redistribue your character's Dexterity
+points.  Remember, you can also redistribute all your stat points by going
+to Kata in Parca Temple, but you can only do it once!  Right-click the
+mouse to use this disposable item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 60007
+{
+Use the <color=827bf8>Spirit Regenerator</color> to redistribue your character's Sprit points.
+Remember, you can also redistribute all your stat points by going to Kata
+in Parca Temple, but you can only do it once!  Right-click the mouse to
+use this disposable item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 60008
+{
+Use the <color=827bf8>Veteran's Amulet</color> to gain a veteran's skills, boosting your
+experience gain by <color=ffff00>20%</color>.  As an added bonus you get auto-fishing!
+Use like any amulet by placing in one of equipment slots next to your
+helmet.
+<color=ff8040>Note that time limits begin upon purchase and are based on real time,</color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60009
+{
+The <color=827bf8>Blacksmith's Talisman</color> adds an <color=ffff00>18% </color>chance of success when
+attempting to insert a gem into a weapon or armor socket.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60010
+{
+<color=827bf8>Soul of Alchemist</color> adds an <color=ffff00>18% </color>chance of success when creating a socket
+in a weapon or armor item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60011
+{
+<color=827bf8>Soul of Alchemist</color> adds an <color=ffff00>18% </color>chance of success when creating a socket
+in a weapon or armor item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60012
+{
+The <color=827bf8>Blacksmith's Talisman</color> adds an <color=ffff00>18% </color>chance of success when
+attempting to insert a gem into a weapon or armor socket.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60013
+{
+The <color=827bf8>Blacksmith's Talisman</color> adds an <color=ffff00>18% </color>chance of success when
+attempting to insert a gem into a weapon or armor socket.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60014
+{
+Use the <color=827bf8>Veteran's Amulet</color> to gain a veteran's skills, boosting your
+experience gain by <color=ffff00>20%</color>.  As an added bonus you get auto-fishing!
+Use like any amulet by placing in one of equipment slots next to your
+helmet.
+<color=ff8040>Note that time limits begin upon purchase and are based on real time,</color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60015
+{
+Use the <color=827bf8>Veteran's Amulet</color> to gain a veteran's skills, boosting your
+experience gain by <color=ffff00>20%</color>.  As an added bonus you get auto-fishing!
+Use like any amulet by placing in one of equipment slots next to your
+helmet.
+<color=ff8040>Note that time limits begin upon purchase and are based on real time,</color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60016
+{
+Use the <color=827bf8>Veteran's Amulet</color> to gain a veteran's skills, boosting your
+experience gain by <color=ffff00>20%</color>.  As an added bonus you get auto-fishing!
+Use like any amulet by placing in one of equipment slots next to your
+helmet.
+<color=ff8040>Note that time limits begin upon purchase and are based on real time,</color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60017
+{
+Effect : When you take this, a mysterious force that can cause masters
+to mistake will flow.  Skill reset count will be decreased by 1.
+
+<color=ffcc00>Disposable Item</color> : Use it by right clicking on the item.
+}
+
+code 60018
+{
+Effect : When you take this, a mysterious force that can cause masters
+to mistake will flow.  Skill reset count will be decreased by 1.
+
+<color=ffcc00>Disposable Item</color> : Use it by right clicking on the item.
+}
+
+code 60019
+{
+Use the <color=827bf8>Magic Health Pack</color> to recover <color=ffff00>480 HP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60020
+{
+Use the <color=827bf8>Magic Health Pack</color> to recover <color=ffff00>480 HP </color>manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60021
+{
+Use the <color=827bf8>Magic Mana Pack</color> to recover <color=ffff00>480 MP </color>manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60022
+{
+Use the <color=827bf8>Magic Mana Pack</color> to recover <color=ffff00>480 MP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60023
+{
+Use the <color=827bf8>Noble Health Pack</color> to recover <color=ffff00>820 HP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60024
+{
+Use the <color=827bf8>Noble Health Pack</color> to recover <color=ffff00>820 HP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60025
+{
+Use the <color=827bf8>Noble Mana Pack</color> to recover <color=ffff00>820 MP </color>manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60026
+{
+Use the <color=827bf8>Noble Mana Pack</color> to recover <color=ffff00>820 MP</color> manually either by
+right-clicking or by placing in one of the<color=ff8040> F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60027
+{
+Use the <color=827bf8>Divine Health Pack</color> to recover <color=ffff00>1600 HP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6</color> slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60028
+{
+Use the <color=827bf8>Divine Health Pack</color> to recover <color=ffff00>1600 HP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6</color> slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60029
+{
+Use the <color=827bf8>Divine Mana Pack</color> to recover <color=ffff00>1600 MP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60030
+{
+Use the <color=827bf8>Divine Mana Pack</color> to recover <color=ffff00>1600 MP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6</color> slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60031
+{
+Use the <color=827bf8>Magic Health Pack</color> to recover <color=ffff00>480 HP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6</color> slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60032
+{
+Use the <color=827bf8>Magic Mana Pack</color> to recover <color=ffff00>480 MP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6</color> slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60033
+{
+Use the <color=827bf8>Noble Health Pack</color> to recover <color=ffff00>820 HP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60034
+{
+Use the <color=827bf8>Noble Mana Pack</color> to recover <color=ffff00>820 MP</color> manually either by
+right-clicking or by placing in one of the <color=ff8040>F1-F6 </color>slots and pressing the
+appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60035
+{
+Use<color=827bf8> Portal Scrolls</color> to travel quickly from your current location back to your
+designated saved point.  Use it again within 30 minutes to return to your
+original location.  Perfect for a quick trip to town and back.  <color=827bf8>Portal Scrolls</color>
+are only good for one round trip.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60037
+{
+Effect : This is a special firecracker made by a poet to relieve Dekarons
+burdened with battles. When used, various effects and songs will echo.
+<color=827bf8>Blessing</color>: you get <color=ffff00>+10% EXP</color> for 30 minutes.
+* Takes up 1 space in inventory / bundle of 5
+
+<color=ffcc00>Disposable Item</color>
+}
+
+code 60038
+{
+Effect : This is a special firecracker made by a poet to relieve Dekarons
+burdened with battles. When used, various effects and songs will echo.
+<color=827bf8>Welcome</color>: select another player first, then use it -
+both of you get <color=ffff00>+10% EXP</color> for 30 minutes.
+* Takes up 1 space in inventory / bundle of 5
+
+<color=ffcc00>Disposable Item</color>
+}
+
+code 60039
+{
+The <color=827bf8>Traveler's Backpack</color> increases your inventory space by <color=ffff00>50 cells</color>.  You
+can now use up to three <color=827bf8>Traveler's Backpack </color>for a total inventory increase
+of <color=ffff00>150 cells</color>!
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60040
+{
+                                                  <img screen=Helper index=1105 width=40 height=40>
+
+
+<color=827bf8>Guild Mark Effects</color> : Accessory items used to create special effects on a
+guild's mark.  The effect is purely cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply one of the Guild Mark
+Effects to enhance the guild mark of all members of the guild.  This effect
+remains as long as the guild exist.  Guild Mark Effects occupy 1 cell of the
+guild master's inventory space, and only one can be in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60041
+{
+Use<color=827bf8> Portal Scrolls</color> to travel quickly from your current location back to your
+designated saved point.  Use it again within 30 minutes to return to your
+original location.  Perfect for a quick trip to town and back.  <color=827bf8>Portal Scrolls</color>
+are only good for one round trip.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60042
+{
+Use<color=827bf8> Portal Scrolls</color> to travel quickly from your current location back to your
+designated saved point.  Use it again within 30 minutes to return to your
+original location.  Perfect for a quick trip to town and back.  <color=827bf8>Portal Scrolls</color>
+are only good for one round trip.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60043
+{
+Effect : This is a special firecracker made by a poet to relieve Dekarons
+burdened with battles. When used, various effects and songs will echo.
+<color=827bf8>Blessing</color>: you get <color=ffff00>+10% EXP</color> for 30 minutes.
+* Takes up 1 space in inventory / bundle of 10
+
+<color=ffcc00>Disposable Item</color>
+}
+
+code 60044
+{
+Effect : This is a special firecracker made by a poet to relieve Dekarons
+burdened with battles. When used, various effects and songs will echo.
+<color=827bf8>Welcome</color>: select another player first, then use it -
+both of you get <color=ffff00>+10% EXP</color> for 30 minutes.
+* Takes up 1 space in inventory / bundle of 10
+
+<color=ffcc00>Disposable Item</color>
+}
+
+code 60045
+{
+Effect : Item that can cancel Guild of Glory effect.
+* Takes up 1 space in inventory / bundle of 10
+
+<color=FFCC00>Disposable Item</color>
+<color=FF0000>Application : Only the guild master can use this.</color>
+
+}
+
+code 60046
+{
+Effect : Auto Fishing (temporary description)
+* Takes up 1 space in inventory
+
+<color=FFCC00>Equipment Item</color>
+<color=FF0000>Application : Must be equipped to be used.</color>
+
+}
+
+code 60047
+{
+                                                  <img screen=Helper index=1104 width=40 height=40>
+
+
+<color=827bf8>Guild Mark Effects</color> : Accessory items used to create special effects on a
+guild's mark.  The effect is purely cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply one of the Guild Mark
+Effects to enhance the guild mark of all members of the guild.  This effect
+remains as long as the guild exist.  Guild Mark Effects occupy 1 cell of the
+guild master's inventory space, and only one can be in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60048
+{
+                                                  <img screen=Helper index=1103 width=40 height=40>
+
+
+<color=827bf8>Guild Mark Effects</color> : Accessory items used to create special effects on a
+guild's mark.  The effect is purely cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply one of the Guild Mark
+Effects to enhance the guild mark of all members of the guild.  This effect
+remains as long as the guild exist.  Guild Mark Effects occupy 1 cell of the
+guild master's inventory space, and only one can be in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60049
+{
+<set=154><img screen=Helper index=1103 width=40 height=40>
+
+
+Effect : When used by the guild master, all guild members will be able to
+show off fancy appearance.
+* Takes up 1 space in inventory
+
+<color=FFCC00>Disposable Item</color>
+
+<color=FF0000>Application : This will be continued until the game service termination.</color>
+<color=FF0000>The effect above will be applied to the guild emblem.</color>
+<color=FF0000>Use guild master NPC if you wish to undo.</color>
+}
+
+code 60050
+{
+                                                  <img screen=Helper index=1102 width=40 height=40>
+
+
+<color=827bf8>Guild Mark Effects</color> : Accessory items used to create special effects on a
+guild's mark.  The effect is purely cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply one of the Guild Mark
+Effects to enhance the guild mark of all members of the guild.  This effect
+remains as long as the guild exist.  Guild Mark Effects occupy 1 cell of the
+guild master's inventory space, and only one can be in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60051
+{
+<set=154><img screen=Helper index=1105 width=40 height=40>
+
+
+Effect : When used by the guild master, all guild members will be able to
+show off fancy appearance.
+* Takes up 1 space in inventory
+
+<color=FFCC00>Disposable Item</color>
+
+<color=FF0000>Application : This will be continued until the game service termination.</color>
+<color=FF0000>The effect above will be applied to the guild emblem.</color>
+<color=FF0000>Use guild master NPC if you wish to undo.</color>
+}
+
+code 60052
+{
+                                                  <img screen=Helper index=1101 width=40 height=40>
+
+
+<color=827bf8>Guild Mark Effects</color> : Accessory items used to create special effects on a
+guild's mark.  The effect is purely cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply one of the Guild Mark
+Effects to enhance the guild mark of all members of the guild.  This effect
+remains as long as the guild exist.  Guild Mark Effects occupy 1 cell of the
+guild master's inventory space, and only one can be in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60053
+{
+<set=154><img screen=Helper index=1107 width=40 height=40>
+
+
+Effect : When used by the guild master, all guild members will be able to
+show off fancy appearance.
+* Takes up 1 space in inventory
+
+<color=FFCC00>Disposable Item</color>
+
+<color=FF0000>Application : This will be continued until the game service termination.</color>
+<color=FF0000>The effect above will be applied to the guild emblem.</color>
+<color=FF0000>Use guild master NPC if you wish to undo.</color>
+}
+
+code 60054
+{
+                                                  <img screen=Helper index=1100 width=40 height=40>
+
+
+<color=827bf8>Guild Mark Effects</color> : Accessory items used to create special effects on a
+guild's mark.  The effect is purely cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply one of the Guild Mark
+Effects to enhance the guild mark of all members of the guild.  This effect
+remains as long as the guild exist.  Guild Mark Effects occupy 1 cell of the
+guild master's inventory space, and only one can be in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60055
+{
+Use the <color=827bf8>Super Magic Health Pack</color> for instant automatic recovery of <color=ffff00>480</color>
+<color=ffff00>HP</color>.  Right-click or place in <color=ff8040>F1-F6 </color>slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60056
+{
+Use the <color=827bf8>Super Magic Health Pack</color> for instant automatic recovery of <color=ffff00>480</color>
+<color=ffff00>HP</color>.  Right-click or place in <color=ff8040>F1-F6 </color>slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60057
+{
+Use the <color=827bf8>Super Magic Mana Pack </color>for instant automatic recovery of <color=ffff00>480</color>
+<color=ffff00>MP</color>.  Right-click or place in <color=ff8040>F1-F6 </color>slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60058
+{
+Use the <color=827bf8>Super Magic Mana Pack </color>for instant automatic recovery of <color=ffff00>480</color>
+<color=ffff00>MP</color>.  Right-click or place in <color=ff8040>F1-F6 </color>slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60059
+{
+Use the <color=827bf8>Super Noble Health Pack</color> for instant automatic recovery of <color=ffff00>820</color>
+<color=ffff00>HP</color>.  Right-click or place in <color=ff8040>F1-F6 </color>slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60060
+{
+Use the <color=827bf8>Super Noble Health Pack</color> for instant automatic recovery of <color=ffff00>820</color>
+<color=ffff00>HP</color>.  Right-click or place in <color=ff8040>F1-F6 </color>slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60061
+{
+Use the <color=827bf8>Super Noble Mana Pack </color>for instant automatic recovery of <color=ffff00>820</color>
+<color=ffff00>MP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60062
+{
+Use the <color=827bf8>Super Noble Mana Pack </color>for instant automatic recovery of <color=ffff00>820</color>
+<color=ffff00>MP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60063
+{
+Use the <color=827bf8>Super Divine Health Pack</color> for instant automatic recovery of <color=ffff00>1600</color>
+<color=ffff00>HP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60064
+{
+Use the <color=827bf8>Super Divine Health Pack</color> for instant automatic recovery of <color=ffff00>1600</color>
+<color=ffff00>HP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60065
+{
+Use the <color=827bf8>Super Divine Mana Pack </color>for instant automatic recovery of <color=ffff00>1600</color>
+<color=ffff00>MP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60066
+{
+Use the <color=827bf8>Super Divine Mana Pack </color>for instant automatic recovery of <color=ffff00>1600</color>
+<color=ffff00>MP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60067
+{
+Use the <color=827bf8>Super Magic Health Pack</color> for instant automatic recovery of <color=ffff00>480</color>
+<color=ffff00>HP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60068
+{
+Use the <color=827bf8>Super Magic Mana Pack </color>for instant automatic recovery of <color=ffff00>480</color>
+<color=ffff00>MP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60069
+{
+Use the <color=827bf8>Super Noble Health Pack</color> for instant automatic recovery of <color=ffff00>820</color>
+<color=ffff00>HP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60070
+{
+Use the <color=827bf8>Super Noble Mana Pack </color>for instant automatic recovery of <color=ffff00>820</color>
+<color=ffff00>MP</color>.  Right-click or place in <color=ff8040>F1-F6 </color>slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60079
+{
+                                                  <img screen=Helper index=1106 width=40 height=40>
+
+
+<color=827bf8>Guild Mark Effects</color> : Accessory items used to create special effects on a
+guild's mark.  The effect is purely cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply one of the Guild Mark
+Effects to enhance the guild mark of all members of the guild.  This effect
+remains as long as the guild exist.  Guild Mark Effects occupy 1 cell of the
+guild master's inventory space, and only one can be in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60080
+{
+<set=154><img screen=Helper index=1107 width=40 height=40>
+
+
+Effect : When used by the guild master, all guild members will be able to
+show off fancy appearance.
+* Takes up 1 space in inventory
+
+<color=FFCC00>Disposable Item</color>
+
+<color=FF0000>Application : This will be continued until the game service termination.</color>
+<color=FF0000>The effect above will be applied to the guild emblem.</color>
+<color=FF0000>Use guild master NPC if you wish to undo.</color>
+}
+
+code 60081
+{
+Effect : Mysterious force will flourish when worn, and you can gain 20%
+more Exp points when hunting. At the same time, you can automatically
+fish.
+
+<color=F000FF>Usate Time: 7 Days(Can't be Traded)</color>
+
+<color=FFCC00>Equipment Item</color> : You need to wear this on the empty spaces left and
+right of the helmet in inventory.
+
+<color=FF0000>Application : This is only for personal users and will not be overlapped</color>
+<color=FF0000>with PC Cafe advangates.</color>
+<color=FF0000>Ex: When you play Dekaron in registered PC Cafe while equipping</color>
+<color=FF0000>Skilled Battle, only 20% advantage will be applied.)</color>
+}
+
+code 60082 #Experienced Battle (1 Day)
+{
+Use the <color=827bf8>Veteran's Amulet</color> to gain a veteran's skills, boosting your
+experience gain by <color=ffff00>20%</color>.  As an added bonus you get auto-fishing!
+Use like any amulet by placing in one of equipment slots next to your
+helmet.
+<color=ff8040>Note that time limits begin upon purchase and are based on real time,</color>
+<color=ff8040>not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60083 #Breath of a Mason
+{
+Use the <color=827bf8>Gemcraft Booster</color> to increase your probability of success when
+removing a gem from a socket.  Normally, you risk losing both the gem
+and the socket.  The <color=827bf8>Gemcraft Booster</color> increases your rate of success
+(without socket loss) by <color=ffff00>70%</color>.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60084 #Breath of a Mason 5
+{
+Use the <color=827bf8>Gemcraft Booster</color> to increase your probability of success when
+removing a gem from a socket.  Normally, you risk losing both the gem
+and the socket.  The <color=827bf8>Gemcraft Booster</color> increases your rate of success
+(without socket loss) by <color=ffff00>70%</color>.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60085 #Breath of a Mason 10 (not sold)
+{
+Explanation: There are very few artisans in Trieste
+who can take out the gem inserted into an item. Even those artisans are likely to fail
+without this Breath of a Mason.
+Effect: Increases the success rate of socket stone removal to 70%.
+
+<color=ffcc00>bundle of 10 : 10% discount</color>
+<color=ffcc00>Disposable Item</color> : Insert it on the socket stone removal window.
+}
+
+code 60086 #Experienced Battle 15 (Event)
+{
+Effect : A mysterious force will flow through you when worn, and you
+can gain 20 % more Exp points when hunting. At the same time, you
+can automatically fish.
+
+<color=f000ff>Usage Time: 15 Days</color>
+
+<color=ffcc00>Equipment Item</color> : You need to wear this on the empty spaces left and
+right of the helmet in inventory.
+
+<color=ff0000>* Event item cannot be traded with others.</color>
+
+<color=ff0000>Application : This is only for personal users and will not be overlapped</color>
+<color=ff0000>with PC Cafe advantages; </color>
+<color=ff0000>Example: When you play Dekaron in registered PC Cafe while equipping</color>
+<color=ff0000>Skilled Battle, you receive only the 20% advantage</color>.
+}
+
+code 60087 #Guild of Glory (Best Guild)
+{
+                        <img screen=Helper index=1109 width=40 height=40>
+
+
+When used by the guild master, all guild members will be able to show 
+off that they are the best guild.
+* Takes up 1 space in the inventory
+
+<color=ffcc00>Disposable Item</color>
+
+<color=ff0000>Application : This is a permanent effect, and will be applied on the guild</color>
+<color=ff0000>emblem.</color> <color=ff0000>Use the Guild NPC if you wish to remove the effect.</color> <color=ff0000>The effect</color>
+<color=ff0000>will automatically be removed when the guild is disbanded.</color>
+}
+
+code 60088 #Stash Holder's Dream
+{
+<color=8080ff>Storage Mastery</color> increases your storage capacity in the warehouses by 
+<color=ffff00>50 cells</color>.  If you purchase two <color=8080ff>Storage Mastery </color>items you can expand
+by a maximum of 100 extra cells
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60089 #Okarina of Awakening
+{
+Awaken a sleeping pet by using the <color=8080ff>Awakening Ocarina</color>.  This item 
+occupies 1 cell of inventory space.  You can use this item when you have 
+a sleeping pet in your inventory.
+The <color=8080ff>Awakening Ocarina</color> can only be used once, and will disappear from
+inventory after use.  An awakened pet will live for <color=ffff00>30 days </color>before going 
+back to the egg again to sleep.  Purchase another <color=8080ff>Awakening Ocarina </color>to 
+awaken the pet again
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60090 #Egg Item (Woody)
+{
+This is an <color=8080ff>Egg</color> for a pet item.  When you purchase this cash item, it will be
+an <color=8080ff>Egg</color>.
+Right-click the <color=8080ff>Egg</color> in your inventory window to hatch Woody.
+Pets will live for <color=ffff00>30 days</color>, and then return to sleep.  To awaken the pet
+again, use the <color=8080ff>Awakening Ocarina</color> cash item.  To summon the pet, equip the
+Pet Coin in an accessory slot and click the Pet Summon button.
+
+<color=ff8040>Note that you can own multiple pet eggs, but only 1 hatched pet can be</color>
+<color=ff8040>owned at a time.  Once an egg has hatched, it cannot return to an egg.</color>
+<color=ff8040>Time limits begin when the pet is hatched and are based on real time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60091 #Pet Coin (Woody)
+{
+<color=8080ff>Woody</color>, a playful pet, wants to have an awesome adventure while exploring
+Haran with its owner.  Automatically collects DIL and loot based on your
+pet filter settings and stores items in the pet inventory first.
+
+<color=f000ff>Usage time: 30 days</color>
+<color=ffcc00>Accessory slot item</color> : Equip in an accessory slot, then click the
+Pet Summon button on the main bar to summon or unsummon.
+
+<color=ff0000>Warning : A hatched pet's 30-day life starts when hatched.</color>
+<color=ff0000>Hatched pets are bound to the owner and cannot be traded or stashed.</color>
+}
+
+code 60092 #Pet Coin (Woody Sleeping)
+{
+<color=8080ff>Woody</color> is currently in a <color=ffff00>sleeping</color> state.
+Use an <color=8080ff>Awakening Ocarina</color> to awaken Woody from deep sleep for another
+30 days.
+
+<color=ffcc00>Accessory slot item</color> : Equip in an accessory slot.
+<color=ff0000>Warning : You cannot summon a sleeping pet or place new items into its</color>
+<color=ff0000>inventory, though existing items may still be withdrawn.</color>
+}
+
+code 60093 #Egg Item (Wiki)
+{
+This is an <color=8080ff>Egg</color> for a pet item.  When you purchase this cash item, it will be
+an <color=8080ff>Egg</color>.
+Right-click the <color=8080ff>Egg</color> in your inventory window to hatch Wiki.
+Pets will live for <color=ffff00>30 days</color>, and then return to sleep.  To awaken the pet
+again, use the <color=8080ff>Awakening Ocarina</color> cash item.  To summon the pet, equip the
+Pet Coin in an accessory slot and click the Pet Summon button.
+
+<color=ff8040>Note that you can own multiple pet eggs, but only 1 hatched pet can be</color>
+<color=ff8040>owned at a time.  Once an egg has hatched, it cannot return to an egg.</color>
+<color=ff8040>Time limits begin when the pet is hatched and are based on real time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60094 #Pet Coin (Wiki)
+{
+<color=8080ff>Wiki</color>, a pet possessing great curiosity, wants to have an awesome adventure
+while traveling Haran with its owner.  Automatically collects DIL and loot
+based on your pet filter settings and stores items in the pet inventory first.
+
+<color=f000ff>Usage time: 30 days</color>
+<color=ffcc00>Accessory slot item</color> : Equip in an accessory slot, then click the
+Pet Summon button on the main bar to summon or unsummon.
+
+<color=ff0000>Warning : A hatched pet's 30-day life starts when hatched.</color>
+<color=ff0000>Hatched pets are bound to the owner and cannot be traded or stashed.</color>
+}
+
+code 60095 #Pet Coin (Wiki Sleeping)
+{
+<color=8080ff>Wiki</color> is currently in a <color=ffff00>sleeping</color> state.
+Use an <color=8080ff>Awakening Ocarina</color> to awaken Wiki from deep sleep for another
+30 days.
+
+<color=ffcc00>Accessory slot item</color> : Equip in an accessory slot.
+<color=ff0000>Warning : You cannot summon a sleeping pet or place new items into its</color>
+<color=ff0000>inventory, though existing items may still be withdrawn.</color>
+}
+
+code 60096 #Egg Item (Ariel)
+{
+This is an <color=8080ff>Egg</color> for a pet item.  When you purchase this cash item, it will be
+an <color=8080ff>Egg</color>.
+Right-click the <color=8080ff>Egg</color> in your inventory window to hatch Ariel.
+Pets will live for <color=ffff00>30 days</color>, and then return to sleep.  To awaken the pet
+again, use the <color=8080ff>Awakening Ocarina</color> cash item.  To summon the pet, equip the
+Pet Coin in an accessory slot and click the Pet Summon button.
+
+<color=ff8040>Note that you can own multiple pet eggs, but only 1 hatched pet can be</color>
+<color=ff8040>owned at a time.  Once an egg has hatched, it cannot return to an egg.</color>
+<color=ff8040>Time limits begin when the pet is hatched and are based on real time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60097 #Pet Coin (Ariel)
+{
+<color=8080ff>Ariel</color>, a cute little pet, wants to have an awesome adventure while traveling
+Haran with its owner.  Automatically collects DIL and loot based on your
+pet filter settings and stores items in the pet inventory first.
+
+<color=f000ff>Usage time: 30 days</color>
+<color=ffcc00>Accessory slot item</color> : Equip in an accessory slot, then click the
+Pet Summon button on the main bar to summon or unsummon.
+
+<color=ff0000>Warning : A hatched pet's 30-day life starts when hatched.</color>
+<color=ff0000>Hatched pets are bound to the owner and cannot be traded or stashed.</color>
+}
+
+code 60098 #Pet Coin (Ariel Sleeping)
+{
+<color=8080ff>Ariel</color> is currently in a <color=ffff00>sleeping</color> state.
+Use an <color=8080ff>Awakening Ocarina</color> to awaken Ariel from deep sleep for another
+30 days.
+
+<color=ffcc00>Accessory slot item</color> : Equip in an accessory slot.
+<color=ff0000>Warning : You cannot summon a sleeping pet or place new items into its</color>
+<color=ff0000>inventory, though existing items may still be withdrawn.</color>
+}
+
+code 60099 #Experienced Battle  10
+{
+Effect : A mysterious force will flow through you when worn, and 
+you can gain 20 % more Exp points when hunting. At the same time, 
+you can automatically fish.
+
+<color=f000ff>Usage Time: 10 Days</color>
+
+<color=ffcc00>Equipment Item</color> : You need to wear this on the empty spaces left and 
+right of the helmet in inventory.
+
+<color=ff0000>* Event item cannot be traded with others.</color>
+<color=ff0000>Application : This is only for personal users and will not be overlapped with </color>
+<color=ff0000>PC Cafe advantagesL Example: When you play Dekaron in registered </color>
+<color=ff0000>PC Cafe</color> <color=ff0000>while equipping Skilled Battle, you receive only the 20% advantage</color>.
+}
+
+code 62501 #Equus Token
+{
+Purchase your very own mount and ride in style.  This <color=827bf8>Equus </color>will get you
+where you're going <color=ffff00>32% </color>faster than your own two feet.  To activate,
+place the <color=827bf8>Equus Token </color>in one of your accessory slots. (to either side of
+your helmet slot in the inventory)
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+<color=ff0000>* Wearing level is 30+</color>
+}
+
+code 62502 #Sylphid Token
+{
+Purchase your very own mount and ride in style.  This <color=827bf8>Sylphid </color>will get you
+where you're going <color=ffff00>28% </color>faster than your own two feet.  To activate,
+place the <color=827bf8>Sylphid Token </color>in one of your accessory slots. (to either side of
+your helmet slot in the inventory)
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 62503 #ventus Token
+{
+Purchase your very own mount and ride in style.  This <color=827bf8>Ventus </color>will get you
+where you're going <color=ffff00>28% </color>faster than your own two feet.  To activate,
+place the <color=827bf8>Ventus Token </color>in one of your accessory slots. (to either side of
+your helmet slot in the inventory)
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 62504 #Divine Equus Special
+{
+Purchase your very own mount and ride in style.  This <color=8080ff>Divine </color><color=827bf8>Equus </color>will 
+get you where you're going <color=ffff00>32% </color>faster than your own two feet.  To 
+activate, place the <color=8080ff>Divine</color> <color=827bf8>Equus Token </color>in one of your accessory slots. 
+(to either side of your helmet slot in the inventory)
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+<color=ff0000>* Wearing level is 30+</color>
+}
+
+code 62505 #Divine Sylphid Special
+{
+Purchase your very own mount and ride in style.  This <color=8080ff>Divine </color><color=827bf8>Sylphid </color>will 
+get you where you're going <color=ffff00>32% </color>faster than your own two feet.  To 
+activate, place the <color=8080ff>Divine </color><color=827bf8>Sylphid Token </color>in one of your accessory slots. 
+(to either side of your helmet slot in the inventory)
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+<color=ff0000>* Wearing level is 30+</color>
+}
+
+code 62506 #Divine Ventus Special
+{
+Purchase your very own mount and ride in style.  This <color=8080ff>Divine </color><color=827bf8>Ventus </color>will 
+get you where you're going <color=ffff00>32% </color>faster than your own two feet.  To 
+activate, place the <color=8080ff>Divine </color><color=827bf8>Ventus Token </color>in one of your accessory slots. 
+(to either side of your helmet slot in the inventory)
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+<color=ff0000>* Wearing level is 30+</color>
+}
+
+code 62507 #Aquira Latis Special
+{
+Purchase your very own mount and ride in style.  This <color=8080ff>Lattice</color> will get you 
+where you're going <color=ffff00>32%</color> faster than your own two feet.  To activate, 
+place the <color=8080ff>Lattice Token</color> in one of your accessory slots (to either side of 
+your helmet slot in the inventory)
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+<color=ff0000>* Required level is 30 and above</color>
+}
+
+code 62600 #Dust of Fairies A Pack
+{
+Use <color=827bf8>Trieste Water</color> to increase physical defence power by <color=ffff00>5% </color>for 5 mins.
+Right-click or place in <color=ff8040>F1-F6 </color>slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 62601 #Dust of Fairies B Pack
+{
+Use <color=827bf8>Trieste Water</color> to increase physical defence power by <color=ffff00>5% </color>for 5 mins.
+Right-click or place in <color=ff8040>F1-F6 </color>slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 62602 #Dust of the Devil A Pack
+{
+Use <color=827bf8>Abaddon Powder</color> to increases attack power by <color=ffff00>5% </color>for 5 mins.
+Right-click or place in <color=ff8040>F1-F6 </color>slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 62603 #Dust of the Devil B Pack
+{
+Use <color=827bf8>Abaddon Powder</color> to increases attack power by <color=ffff00>5% </color>for 5 mins.
+Right-click or place in<color=80ff80> </color><color=ff8040>F1-F6 </color>slots to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 62604 #Abaddon Dust B-Pack (Event)
+{
+<color=8080ff>Effect</color>: Abaddon Dust that increases physical  attack by <color=ffff00>5% </color><color=ffffff>for</color><color=ffff00> 5 minutes</color>.
+
+ Takes up 1 space in the inventory 
+2,500 piece bundle
+
+<color=ffcc00>Disposable Item</color>.
+<color=ff0000></color>
+<color=ff0000>* Event item cannot be gifted or traded.</color>
+<color=ff0000>* Warning : The effect is removed when your character logs out or quits.</color>
+}
+
+code 62605 #Super Magic Health Potion Mini Pack
+{
+<color=8080ff>Effect</color>: Automatically recovers <color=ffff00>480 </color>of character's health (HP).
+
+ Takes up 1 space in the inventory 
+50 piece bundle
+
+<color=ffcc00>Disposable Item</color>
+}
+
+code 62606 #Super Noble Health Potion Mini Pack
+{
+<color=8080ff>Effect</color>: Automatically recovers <color=ffff00>820</color> of character's health (HP).
+
+ Takes up 1 space in the inventory  
+100 piece bundle
+<color=ffcc00></color>
+<color=ffcc00>Disposable Item</color>
+}
+
+code 62607 #Super Divine Health Potion Mini Pack
+{
+<color=8080ff>Effect</color>: Automatically recovers <color=ffff00>1,600 </color>of character's health (HP).
+
+ Takes up 1 space in the inventory 
+100 piece bundle
+
+<color=ffcc00>Disposable Item</color>
+}
+
+code 62608 #Portal Scroll 10 (Event)
+{
+<color=8080ff>Effect</color>: Lets you create a portal to move to your spawn point and back.
+The portal will be maintained for <color=ffff00>30 </color>minutes.
+<color=ffffff></color>
+<color=ffffff> Takes up 1 space in the inventory </color>
+<color=ffffff>10 piece bundle</color>
+
+<color=ff0000>Application : One scroll  can be used by a single character to travel </color>
+<color=ff0000>between a remot area and town (or the current spawn point). </color>
+<color=ff0000>Niete (PK)characters cannot use this item. </color>
+
+<color=ffcc00>Disposable Item</color>
+}
+
+code 62609 #Experienced Battle 3 (Event)
+{
+<color=8080ff>Effect</color> : A mysterious force will flow through you when worn, and 
+you can gain <color=ffff00>20% more Exp</color> points when hunting. At the same time, 
+you can automatically fish.
+
+<color=f000ff>Usage Time: 3 Days</color>
+
+<color=ffcc00>Equipment Item</color> : You need to wear this on the empty spaces left and 
+right of the helmet in inventory.
+
+<color=ff0000>* Event item cannot be gifted or traded.</color>
+<color=ff0000>* Application : This is only for personal users and will not be overlapped </color>
+<color=ff0000>with PC Cafe advantagesL Example: When you play Dekaron in </color>
+<color=ff0000>registered PC Cafe</color> <color=ff0000>while equipping Skilled Battle, you receive only the </color>
+<color=ff0000>20% advantage</color>.
+}
+
+</cate>
+
+code 60071
+{
+<color=827bf8>Guild Mark Effect</color>: a cosmetic effect for your guild's mark.
+Only the guild master can apply it (right-click); it stays
+while the guild exists and replaces the previous effect.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60072
+{
+<color=827bf8>Guild Mark Effect</color>: a cosmetic effect for your guild's mark.
+Only the guild master can apply it (right-click); it stays
+while the guild exists and replaces the previous effect.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60073
+{
+<color=827bf8>Guild Mark Effect</color>: a cosmetic effect for your guild's mark.
+Only the guild master can apply it (right-click); it stays
+while the guild exists and replaces the previous effect.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60074
+{
+<color=827bf8>Guild Mark Effect</color>: a cosmetic effect for your guild's mark.
+Only the guild master can apply it (right-click); it stays
+while the guild exists and replaces the previous effect.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60075
+{
+<color=827bf8>Guild Mark Effect</color>: a cosmetic effect for your guild's mark.
+Only the guild master can apply it (right-click); it stays
+while the guild exists and replaces the previous effect.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60076
+{
+<color=827bf8>Guild Mark Effect</color>: a cosmetic effect for your guild's mark.
+Only the guild master can apply it (right-click); it stays
+while the guild exists and replaces the previous effect.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60077
+{
+<color=827bf8>Guild Mark Effect</color>: a cosmetic effect for your guild's mark.
+Only the guild master can apply it (right-click); it stays
+while the guild exists and replaces the previous effect.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 60078
+{
+<color=827bf8>Guild Mark Effect</color>: a cosmetic effect for your guild's mark.
+Only the guild master can apply it (right-click); it stays
+while the guild exists and replaces the previous effect.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+<cate> 910 #Deka Shop Description
+code 1 #* Guild of Glory A Pack
+{
+<color=827bf8>Guild Mark Effects </color>: Accessory items used to create
+special effects on a guild's mark.  The effect is purely
+cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply
+one of the Guild Mark Effects to enhance the guild mark
+of all members of the guild.  This effect remains as long
+as the guild exist.  Guild Mark Effects occupy 1 cell of
+the guild master's inventory space, and only one can be
+in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 2 #* Portal Scroll
+{
+Use<color=827bf8> Portal Scrolls</color> to travel quickly from your current
+location back to your designated saved point.  Use it
+again within 30 minutes to return to your original 
+location.  Perfect for a quick trip to town and back.
+<color=827bf8>Portal Scrolls </color>are only good for one round trip.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 3 #* Blacksmith's Talisman
+{
+The <color=827bf8>Blacksmith's Talisman</color> adds an <color=ffff00>18% </color>chance of
+success when attempting to insert a gem into a weapon
+or armor socket.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 4 #* Soul of Alchemist
+{
+<color=827bf8>Soul of Alchemist</color> adds an <color=ffff00>18% </color>chance of success when
+creating a socket in a weapon or armor item.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 5 #* Regenerator Series
+{
+Use the <color=827bf8>Regenerator</color> to redistribute your character's
+Stat Points.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 6 #* Master's Mistake
+{
+The <color=827bf8>Master's Mistake</color> gives you another chance to
+reset all your skills and gain your skill points back.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 7 #* Token
+{
+Use the <color=827bf8>Token</color> to improve your mount's speed by 
+28% where speed boots are allowed.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 8 #* Veteran's Amulet
+{
+Use the <color=827bf8>Veteran's Amulet</color> to gain a veteran's skills, 
+boosting your experience gain by <color=ffff00>20%.  </color>As an 
+added bonus you get auto-fishing!  Use like any
+amulet by placing in one of equipment slots next to
+your helmet.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 9 #* Guild of Glory B Pack
+{
+<color=827bf8>Guild Mark Effects</color> : Accessory items used to create
+special effects on a guild's mark.  The effect is purely
+cosmetic and doesn't affect any stats.
+
+<color=ff8040>Usage</color> : Only a guild master may purchase and apply
+one of the Guild Mark Effects to enhance the guild mark
+of all members of the guild.  This effect remains as long
+as the guild exist.  Guild Mark Effects occupy 1 cell of
+the guild master's inventory space, and only one can be
+in effect at a time
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 10 #* Gemcraft Booster
+{
+Use the <color=827bf8>Gemcraft Booster</color> to increase your probability 
+of success when removing a gem from a socket. 
+Normally, you risk losing both the gem and the socket.
+The <color=827bf8>Gemcraft Booster</color> increases your rate of success
+(without socket loss) by <color=ffff00>70%</color>.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 11 #* Traveler's Backpack
+{
+The <color=827bf8>Traveler's Backpack</color> increases your inventory
+space by <color=ffff00>50 cells</color>.  You can add one extra <color=827bf8>Traveler's</color>
+<color=827bf8>Backpack </color>for a maximum of 100 extra inventory cells.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 12 #* Abaddon Powder
+{
+Use <color=827bf8>Abaddon Powder</color> to increases attack power by
+<color=ffff00>5%</color> for 5 mins.  Right-click or place in <color=ff8040>F1-F6 </color>slots to
+use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 13 #* Trieste Water
+{
+Use <color=827bf8>Trieste Water</color> to increase physical defence power
+by <color=ffff00>5%</color> for 5 mins.  Right-click or place in <color=ff8040>F1-F6</color> slots
+and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 21 #* Super Magic Health Potion
+{
+Use the <color=827bf8>Super Magic Health Pack</color> for instant automatic
+recovery of <color=ffff00>480 HP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots
+and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 22 #* Super Magic Mana Potion
+{
+Use the <color=827bf8>Super Magic Mana Pack </color>for instant automatic
+recoveryt of <color=ffff00>480 MP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots
+to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 23 #* Super Noble Health Potion
+{
+Use the <color=827bf8>Super Noble Health Pack</color> for instant automatic
+recovery of <color=ffff00>820 HP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots
+and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 24 #* Super Noble Mana Potion
+{
+Use the <color=827bf8>Super Noble Mana Pack </color>for instant automatic
+recoveryt of <color=ffff00>820 MP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots
+to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 25 #* Super Divine Health Potion
+{
+Use the <color=827bf8>Super Divine Health Pack</color> for instant automatic
+recovery of <color=ffff00>1600 HP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots
+and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 26 #* Super Divine Mana Potion
+{
+Use the <color=827bf8>Super Divine Mana Pack </color>for instant automatic
+recoveryt of <color=ffff00>1600 MP</color>.  Right-click or place in <color=ff8040>F1-F6</color> slots
+to use.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 31 #* Magic Health Potion
+{
+Use the <color=827bf8>Magic Health Pack</color> to recover <color=ffff00>480 HP</color> manually
+either by right-clicking or by placing in one of the <color=ff8040>F1-F6</color>
+slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 32 #* Magic Mana Potion
+{
+Use the <color=827bf8>Magic Mana Pack</color> to recover <color=ffff00>480 MP</color> manually
+either by right-clicking or by placing in one of the <color=ff8040>F1-F6</color>
+slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 33 #* Noble Health Potion
+{
+Use the <color=827bf8>Noble Health Pack</color> to recover <color=ffff00>820 HP</color> manually
+either by right-clicking or by placing in one of the <color=ff8040>F1-F6</color>
+slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 34 #* Noble Mana Potion
+{
+Use the <color=827bf8>Noble Mana Pack</color> to recover <color=ffff00>820 MP</color> manually
+either by right-clicking or by placing in one of the <color=ff8040>F1-F6</color>
+slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 35 #* Divine Health Potion
+{
+Use the <color=827bf8>Divine Health Pack</color> to recover <color=ffff00>1600 HP</color>
+manually either by right-clicking or by placing in one of
+the <color=ff8040>F1-F6</color> slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 36 #* Divine Mana Potion
+{
+Use the <color=827bf8>Divine Mana Pack</color> to recover <color=ffff00>1600 MP</color> manually
+either by right-clicking or by placing in one of the <color=ff8040>F1-F6</color>
+slots and pressing the appropriate key.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 41 #* Knight's Formal Suit
+{
+Place this item in the Costume Slot.  The <color=827bf8>Knight's</color>
+<color=827bf8>Formal Suit</color> is used especially at formal occasions, such
+as events dedicated to Trieste and weddings, where it
+is said to bring good fortune.  Only Knights can use this
+item.  To use, click on the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 42 #* Hunter's Formal Outfit
+{
+Place this item in the Costume Slot.  Even the hot and 
+sexy Hunter sometimes likes to wear something a little
+more formal, such as the <color=827bf8>Hunter's Formal Outfit</color>.  
+Only Hunters can use this item.  To use, click on the
+Costume tab and drag the item into the Costume Slot.
+Wearing a costume does not affect the protection and
+features ot your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 43 #* Magician's Arcane Robes
+{
+Place this item in the Costume Slot.  The powerful Incar
+may dress as they please, but the <color=827bf8>Magician's Arcane</color>
+<color=827bf8>Robes </color>represent the best of the magic guild's formal
+attire.  Only Magicians can use this item.  To use, click
+on the Costume tab and drag the item into the Costume
+Slot.  Wearing a costume  does not affect the
+protection and features of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 44 #* Summoner's Occasion
+{
+Place this item in the Custume Slot.  The<color=827bf8> Summoner's</color>
+<color=827bf8>Occasion </color>is the formal attire often worn at special
+functions, such as guild meeting and those dedicated
+to Trieste.  Only Summoners can use this item.  To use,
+click on the Costume tab and drag the item into the 
+Costume Slot.  Wearing a costume does not affect the 
+protection and features of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 45 #* Segnale Sashay
+{
+Place this item in the Costume Slot.  The Segnale love 
+to flaunt their agility and grace, and the <color=827bf8>Segnale</color>
+<color=827bf8>Sashay </color>is a favorite outfit for special occasions that do
+not necessarily involve whips.  Only Segnales can use
+this item.  To use, click on the Costume tab and drag
+the item into the Costume Slot.  Wearing a costume
+does not affect the protection and features of your
+equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 46 #* Bagi Compromise
+{
+Place this item in the Costume Slot.  The <color=827bf8>Bagi</color>
+<color=827bf8>Compromise</color> is the outfit the crude Bagi wear to
+appease others, based in a famous deal once struck
+between the Bagi and the Azure Knights.  There is also
+a famous story of a Bagi who wore this outfit when
+proposing to an arms dealer at Loa castle.  Only Bagi
+can use this item.  To use, click on the Costume tab
+and drag the item into the Costume Slot.  Wearing a
+costume does not affect the protections and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 51 #* Tider Knight Set
+{
+Place this item in the Costume Slot.  Only Knights can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 52 #* Floe Hunter Set
+{
+Place this item in the Costume Slot.  Only Hunters can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 53 #* Fallenbishop Magician Set
+{
+Place this item in the Costume Slot.  Only Magicians can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 54 #* Agathion Summoner Set
+{
+Place this item in the Costume Slot.  Only Summoners
+can use this item.  To use, click on the Costume tab
+and drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 55 #* Echidna Segnale Set
+{
+Place this item in the Costume Slot.  Only Segnale can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 56 #* Cetus Bagi Set
+{
+Place this item in the Costume Slot.  Only Bagi can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 61 #* Viking Hat (male)
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the
+Costume Slot.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 62 #* Viking Hat (female)
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the
+Costume Slot.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 63 #* Hunter Hat (female)
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the
+Costume Slot.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 64 #* Hunter Hat (male)
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the
+Costume Slot.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 65 #* Chiwoo Heaven King's Mask
+{
+<color=827bf8>Accessories </color>: a hat 
+Click on the Costume tab and then place the item in the
+Costume Slot.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 66 #* Eagle Chief Hat
+{
+<color=827bf8>Accessories</color> : a hat 
+Click on the Costume tab and then place the item in the
+Costume Slot.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 71 #* Knight Swimming Suit
+{
+Place this item in the Costume Slot.  Only Knights can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 72 #* Hunter Swimming Suit
+{
+Place this item in the Costume Slot.  Only Hunters can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 73 #* Magician Swimming Suit
+{
+Place this item in the Costume Slot.  Only Magicians can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 74 #* Summoner Swimming Suit
+{
+Place this item in the Costume Slot.  Only Summoners
+can use this item.  To use, click on the Costume tab
+and drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 75 #* Segnale Swimming Suit
+{
+Place this item in the Costume Slot.  Only Segnales can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 76 #* Bagi Swimming Suit
+{
+Place this item in the Costume Slot.  Only Bagi can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 81 #* Blade Knight Set
+{
+Place this item in the Costume Slot.  Only Knights can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 82 #* Valkyrie Hunter Set
+{
+Place this item in the Costume Slot.  Only Hunters can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 83 #* Rasputin Magician Set
+{
+Place this item in the Costume Slot.  Only Magicians can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 84 #* Desair Summoner Set
+{
+Place this item in the Costume Slot.  Only Summoners
+can use this item.  To use, click on the Costume tab
+and drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 85 #* Succubus Segnale Set
+{
+Place this item in the Costume Slot.  Only Segnales can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 86 #* Freezkhan Bagi Set
+{
+Place this item in the Costume Slot.  Only Bagi can 
+use this item.  To use, click on the Costume tab and 
+drag the item into the Costume Slot.  Wearing a
+costume does not affect the protection and features
+of your equipped armor.
+<color=ff8040>Note that time limits begin upon purchase and are</color>
+<color=ff8040>based on real time, not game time.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+
+}
+
+code 87 #Segnale Adventurer Attire
+{
+The <color=8080ff>Segnale's Adventure Suit</color> is light-weight and made of high-quality
+materials, perfect for exploring the wild places of Haran.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 88 #Knight's Adventurer Attire
+{
+The <color=8080ff>Knight's Adventure Suit</color> is light-weight and made of high-quality
+materials, perfect for exploring the wild places of Haran.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 89 #Hunter Adventurer Attire
+{
+The <color=8080ff>Hunter's Adventure Suit</color> is light-weight and made of high-quality
+materials, perfect for exploring the wild places of Haran.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 90 #Summoner Adventurer Attire
+{
+The <color=8080ff>Summoner's Adventure Suit</color> is light-weight and made of high-quality
+materials, perfect for exploring the wild places of Haran.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 91 #Magician Adventurer Attire
+{
+The <color=8080ff>Magician's Adventure Suit</color> is light-weight and made of high-quality
+materials, perfect for exploring the wild places of Haran.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 92 #Bagi Warrior Adventurer Attire
+{
+The <color=8080ff>Bagi's Adventure Suit</color> is light-weight and made of high-quality
+materials, perfect for exploring the wild places of Haran.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 93 #Stash Holder's Dream
+{
+<color=8080ff>Storage Mastery</color> increases your storage capacity in the
+warehouses by<color=ffff00> 50 cells</color>. If you purchase two <color=8080ff>Storage Mastery</color>
+items you can expand by a maximum of 100 extra cells.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 94 #Deka-pet series
+{
+This is an Egg for a pet item.
+<color=ff8040>Pets will live for 30 days, and the return to the Egg</color>
+<color=ff8040>to sleep.</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 95 #Okarina of Awakening
+{
+Awaken a sleeping pet by using the <color=8080ff>Awakening Ocarina</color>.
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+</cate>
+
+<cate> 920
+code 57225 #Knight Formal (15) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Knights can equip it.</color>
+}
+
+code 57226 #Knight Formal (30) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Knights can equip it.</color>
+}
+
+code 57227 #Knight Formal (P) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Knights can equip it.</color>
+}
+
+code 57440 #Hunter Formal (15) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Hunters can equip it.</color>
+}
+
+code 57441 #Hunter Formal (30) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Hunters can equip it.</color>
+}
+
+code 57442 #Hunter Formal (P) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Hunters can equip it.</color>
+}
+
+code 57655 #Magician Formal (15) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Magicians can equip it.</color>
+}
+
+code 57656 #Magician Formal (30) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Magicians can equip it.</color>
+}
+
+code 57657 #Magician Formal (P) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Magicians can equip it.</color>
+}
+
+code 57870 #Summoner Formal (15) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Summoners can equip it.</color>
+}
+
+code 57871 #Summoner Formal (30) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Summoners can equip it.</color>
+}
+
+code 57872 #Summoner Formal (P) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Summoners can equip it.</color>
+}
+
+code 58085 #Segnale Formal (15) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Segnales can equip it.</color>
+}
+
+code 58086 #Segnale Formal (30) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Segnales can equip it.</color>
+}
+
+code 58087 #Segnale Formal (P) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only</color>
+<color=ff0000>Segnales can equip it.</color>
+}
+
+code 58300 #Bagi Warrior Formal (15) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only Bagi</color>
+<color=ff0000>Warriors can equip it.</color>
+}
+
+code 58301 #Bagi Warrior Formal (30) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only Bagi</color>
+<color=ff0000>Warriors can equip it.</color>
+}
+
+code 58302 #Bagi Warrior Formal (P) Purchase Warning Window
+{
+<color=ff0000>Warning: This Item cannot be</color>
+<color=ff0000>traded with others, only Bagi</color>
+<color=ff0000>Warriors can equip it.</color>
+}
+
+code 58303 #Knight's Adventurer Attire 15 purchase warning window
+{
+Place this item in the Costume
+Slot. The Knight's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Knights
+can use this item. To use, click
+on the Costume Slot. Wearing
+a costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58304 #Knight's Adventurer Attire 30 purchase warning window
+{
+Place this item in the Costume
+Slot. The Knight's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Knights
+can use this item. To use, click
+on the Costume Slot. Wearing
+a costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58305 #Knight's Adventurer Attire  purchase warning window
+{
+Place this item in the Costume
+Slot. The Knight's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Knights
+can use this item. To use, click
+on the Costume Slot. Wearing
+a costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58306 #Hunter Adventurer Attire 15 purchase warning window
+{
+Place this item in the Costume
+Slot. The Hunter's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Hunters
+can use this item. To use, click
+on the Costume Slot. Wearing
+a costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58307 #Hunter Adventurer Attire 30 purchase warning window
+{
+Place this item in the Costume
+Slot. The Hunter's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Hunters
+can use this item. To use, click
+on the Costume Slot. Wearing
+a costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58308 #Hunter Adventurer Attire purchase warning window
+{
+Place this item in the Costume
+Slot. The Hunter's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Hunters
+can use this item. To use, click
+on the Costume Slot. Wearing
+a costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58309 #Magician Adventurer Attire 15 purchase warning window
+{
+Place this item in the Costume
+Slot. The Magician's
+Adventure Suit is light-weight
+and made of high-quality
+materials, perfect for
+exploring the wild places of
+Haran. Only Magicians can use
+this item. To use, click on the
+Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58310 #Magician Adventurer Attire 30 purchase warning window
+{
+Place this item in the Costume
+Slot. The Magician's
+Adventure Suit is light-weight
+and made of high-quality
+materials, perfect for
+exploring the wild places of
+Haran. Only Magicians can use
+this item. To use, click on the
+Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58311 #Magician Adventurer Attire purchase warning window
+{
+Place this item in the Costume
+Slot. The Magician's
+Adventure Suit is light-weight
+and made of high-quality
+materials, perfect for
+exploring the wild places of
+Haran. Only Magicians can use
+this item. To use, click on the
+Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58312 #Summoner Adventurer Attire 15 purchase warning window
+{
+Place this item in the Costume
+Slot. The Summoner's
+Adventure Suit is light-weight
+and made of high-quality
+materials, perfect for
+exploring the wild places of
+Haran. Only Summoners can
+use this item. To use, click on
+the Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58313 #Summoner Adventurer Attire 30 purchase warning window
+{
+Place this item in the Costume
+Slot. The Summoner's
+Adventure Suit is light-weight
+and made of high-quality
+materials, perfect for
+exploring the wild places of
+Haran. Only Summoners can
+use this item. To use, click on
+the Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58314 #Summoner Adventurer Attire purchase warning window
+{
+Place this item in the Costume
+Slot. The Summoner's
+Adventure Suit is light-weight
+and made of high-quality
+materials, perfect for
+exploring the wild places of
+Haran. Only Summoners can
+use this item. To use, click on
+the Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58315 #Segnale Adventurer Attire 15 purchase warning window
+{
+Place this item in the Costume
+Slot. The Segnale's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only
+Segnales can use this item. To
+use, click on the Costume Slot.
+Wearing a costume does not
+affect the protection and
+features of your equipped
+armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58316 #Segnale Adventurer Attire 30 purchase warning window
+{
+Place this item in the Costume
+Slot. The Segnale's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only
+Segnales can use this item. To
+use, click on the Costume Slot.
+Wearing a costume does not
+affect the protection and
+features of your equipped
+armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58317 #Segnale Adventurer Attire purchase warning window
+{
+Place this item in the Costume
+Slot. The Segnale's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only
+Segnales can use this item. To
+use, click on the Costume Slot.
+Wearing a costume does not
+affect the protection and
+features of your equipped
+armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58318 #Bagi Warrior Adventurer Attire 15 purchase warning window
+{
+Place this item in the Costume
+Slot. The Bagi's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Bagi can
+use this item. To use, click on
+the Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58319 #Bagi Warrior Adventurer Attire 30 purchase warning window
+{
+Place this item in the Costume
+Slot. The Bagi's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Bagi can
+use this item. To use, click on
+the Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 58320 #Bagi Warrior Adventurer Attire purchase warning window
+{
+Place this item in the Costume
+Slot. The Bagi's Adventure
+Suit is light-weight and made
+of high-quality materials,
+perfect for exploring the wild
+places of Haran. Only Bagi can
+use this item. To use, click on
+the Costume Slot. Wearing a
+costume does not affect the
+protection and features of
+your equipped armor.
+
+Note that time limits begin
+upon purchase and are based
+on real time, not game time.
+
+* This item cannot be gifted
+or traded
+}
+
+code 60001
+{
+DO NOT BUY !!
+}
+
+code 60002
+{
+DO NOT BUY !!
+}
+
+code 60003
+{
+DO NOT BUY !!
+}
+
+code 60004
+{
+DO NOT BUY !!
+}
+
+code 60005
+{
+DO NOT BUY !!
+}
+
+code 60006
+{
+DO NOT BUY !!
+}
+
+code 60007
+{
+DO NOT BUY !!
+}
+
+code 60008
+{
+<color=FF0000>Warning: This item's effect</color>
+<color=FF0000>will not be overlapped even</color>
+<color=FF0000>when two or more are</color>
+<color=FF0000>equipped.</color>
+}
+
+code 60009
+{
+DO NOT BUY !!
+}
+
+code 60010
+{
+DO NOT BUY !!
+}
+
+code 60011
+{
+DO NOT BUY !!
+}
+
+code 60012
+{
+DO NOT BUY !!
+}
+
+code 60013
+{
+DO NOT BUY !!
+}
+
+code 60014
+{
+<color=FF0000>Warning: This item's effect</color>
+<color=FF0000>will not be overlapped even</color>
+<color=FF0000>when two or more are</color>
+<color=FF0000>equipped.</color>
+}
+
+code 60015
+{
+<color=FF0000>Warning: This item's effect</color>
+<color=FF0000>will not be overlapped even</color>
+<color=FF0000>when two or more are</color>
+<color=FF0000>equipped.</color>
+}
+
+code 60016
+{
+<color=FF0000>Warning: This item's effect</color>
+<color=FF0000>will not be overlapped even</color>
+<color=FF0000>when two or more are</color>
+<color=FF0000>equipped.</color>
+}
+
+code 60017
+{
+DO NOT BUY !!
+}
+
+code 60018
+{
+DO NOT BUY !!
+}
+
+code 60019
+{
+DO NOT BUY !!
+}
+
+code 60020
+{
+DO NOT BUY !!
+}
+
+code 60021
+{
+DO NOT BUY !!
+}
+
+code 60022
+{
+DO NOT BUY !!
+}
+
+code 60023
+{
+DO NOT BUY !!
+}
+
+code 60024
+{
+DO NOT BUY !!
+}
+
+code 60025
+{
+DO NOT BUY !!
+}
+
+code 60026
+{
+DO NOT BUY !!
+}
+
+code 60027
+{
+DO NOT BUY !!
+}
+
+code 60028
+{
+DO NOT BUY !!
+}
+
+code 60029
+{
+DO NOT BUY !!
+}
+
+code 60030
+{
+DO NOT BUY !!
+}
+
+code 60031
+{
+DO NOT BUY !!
+}
+
+code 60032
+{
+DO NOT BUY !!
+}
+
+code 60033
+{
+DO NOT BUY !!
+}
+
+code 60034
+{
+DO NOT BUY !!
+}
+
+code 60035
+{
+<color=FFCC00>Warning: Portal scrolls cannot</color>
+<color=FFCC00>be used by Niete (Chaos)</color>
+<color=FFCC00>users.</color>
+}
+
+code 60039
+{
+Warning: This item can be
+used <color=FF0000>maximum twice</color>.
+}
+
+code 60040
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60041
+{
+<color=FFCC00>Warning: Portal scrolls cannot</color>
+<color=FFCC00>be used by Niete (Chaos)</color>
+<color=FFCC00>users.</color>
+}
+
+code 60042
+{
+<color=FFCC00>Warning: Portal scrolls cannot</color>
+<color=FFCC00>be used by Niete (Chaos)</color>
+<color=FFCC00>users.</color>
+}
+
+code 60045
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60047
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60048
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60049
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60050
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60051
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60052
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60053
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60054
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60079
+{
+<color=FFCC00>Warning: Guild of Glory can</color>
+<color=FFCC00>only be used by the guild</color>
+<color=FFCC00>master.</color>
+}
+
+code 60082 #Experienced Battle (1 Day)
+{
+<color=FF0000>Warning: This item's effect</color>
+<color=FF0000>won't overlap even when 2 or</color>
+<color=FF0000>more are equipped.</color>
+}
+
+code 60087 #Guild of Glory (best guild) warning window
+{
+<color=ffcc00>Warning: Only the Guild</color>
+<color=ffcc00>Master can use the Guild of</color>
+<color=ffcc00>Glory.</color>
+}
+
+code 60088 #Stash Holder's Dream warning window
+{
+Warning: This item can be
+used <color=ff0000>a maximum of 2 times</color>.
+}
+
+code 60089 #Okarina of Awakening warning window
+{
+<color=ffcc00>Warning: You need a pet that</color>
+<color=ffcc00>is sleeping in order to use this</color>
+<color=ffcc00>item.</color>
+}
+
+code 60090 #Pet Item (Woody) Warning window
+{
+<color=ff0000>Warning: This item will enter</color>
+<color=ff0000>a sleeping state 30 days after</color>
+<color=ff0000>hatching.</color>
+}
+
+code 60093 #Pet Item (Wiki) Warning window
+{
+<color=ff0000>Warning: This item will enter</color>
+<color=ff0000>a sleeping state 30 days after</color>
+<color=ff0000>hatching.</color>
+}
+
+code 60096 #Pet Item (Ariel) warning window
+{
+<color=ff0000>Warning: This item will enter</color>
+<color=ff0000>a sleeping state 30 days after</color>
+<color=ff0000>hatching.</color>
+}
+
+</cate>
+

@@ -1,0 +1,241 @@
+<window>
+	name			itemBeltwnd
+	enable			true
+	visible			true
+	layer			100
+	position		left bottom
+	rect			726 -87 844 -9 
+	titlerect 		107 29 118 70
+	alwaysontop		true
+	<panel>
+		id			panel_layer1
+		enable		true
+		visible		true
+		layer		100
+		rect		0 0 113 41
+		<image>
+			key		none
+			screen	newMainbar
+			index	4
+		</image>
+		<panel>
+			id			pan_numF1
+			enable		true
+			visible		true
+			intersect	false
+			layer		1
+			rect		7 7 15 10
+			<image>
+				key		none
+				screen	newMainbar
+				index	5
+			</image>
+		</panel>
+		<panel>
+			id			pan_numF2
+			enable		true
+			visible		true
+			intersect	false
+			layer		1
+			rect		43 7 15 10
+			<image>
+				key		none
+				screen	newMainbar
+				index	6
+			</image>
+		</panel>
+		<panel>
+			id			pan_numF3
+			enable		true
+			visible		true
+			intersect	false
+			layer		1
+			rect		79 7 15 10
+			<image>
+				key		none
+				screen	newMainbar
+				index	7
+			</image>
+		</panel>
+		
+		<item>
+			id			item0
+			enable		true
+			visible		true
+			layer		1
+			rect		5 5 31 31
+			cellsize	31 31
+			align 		center
+		</item>
+		<label>
+			id			lbl_item0
+			enable		true
+			visible		true
+			layer		1
+			align		right
+			rect		5 24 30 11
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<item>
+			id			item1
+			enable		true
+			visible		true
+			layer		1
+			rect		41 5 31 31
+			cellsize	31 31
+			align 		center
+		</item>
+		<label>
+			id			lbl_item1
+			enable		true
+			visible		true
+			layer		1
+			align		right
+			rect		41 24 30 11
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<item>
+			id			item2
+			enable		true
+			visible		true
+			layer		1
+			rect		77 5 31 31
+			cellsize	31 31
+			align 		center
+		</item>
+		<label>
+			id			lbl_item2
+			enable		true
+			visible		true
+			layer		1
+			align		right
+			rect		77 24 30 11
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+	</panel>
+	<panel>
+		id			panel_layer2
+		enable		true
+		visible		true
+		layer		101
+		rect		0 36 118 41
+		<image>
+			key		none
+			screen	newMainbar
+			index	2
+		</image>
+		<panel>
+			id			pan_numF4
+			enable		true
+			visible		true
+			intersect	false
+			layer		1
+			rect		7 7 15 10
+			<image>
+				key		none
+				screen	newMainbar
+				index	8
+			</image>
+		</panel>
+		<panel>
+			id			pan_numF5
+			enable		true
+			visible		true
+			intersect	false
+			layer		1
+			rect		43 7 15 10
+			<image>
+				key		none
+				screen	newMainbar
+				index	9
+			</image>
+		</panel>
+		<panel>
+			id			pan_numF6
+			enable		true
+			visible		true
+			intersect	false
+			layer		1
+			rect		79 7 15 10
+			<image>
+				key		none
+				screen	newMainbar
+				index	10
+			</image>
+		</panel>
+		<item>
+			id			item3
+			enable		true
+			visible		true
+			layer		1
+			rect		5 5 31 31
+			cellsize	31 31
+			align 		center
+		</item>
+		<label>
+			id			lbl_item3
+			enable		true
+			visible		true
+			layer		1
+			align		right
+			rect		5 24 30 11
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<item>
+			id			item4
+			enable		true
+			visible		true
+			layer		1
+			rect		41 5 31 31
+			cellsize	31 31
+			align 		center
+		</item>
+		<label>
+			id			lbl_item4
+			enable		true
+			visible		true
+			layer		1
+			align		right
+			rect		41 24 30 11
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<item>
+			id			item5
+			enable		true
+			visible		true
+			layer		1
+			rect		77 5 31 31
+			cellsize	31 31
+			align 		center
+		</item>
+		<label>
+			id			lbl_item5
+			enable		true
+			visible		true
+			layer		1
+			align		right
+			rect		77 24 30 11
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+
+	</panel>
+</window>

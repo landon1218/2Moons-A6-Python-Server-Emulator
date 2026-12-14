@@ -1,0 +1,2370 @@
+<cate> 1700
+code 1
+{
+[Lv 115] A New Discovery
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A New Entrance</color></font>
+
+ After hearing Lassaron's story, I decided that I must go
+ there. To find him the Sword of the Land that he wants, I
+ started a new journey. The first stop was Braiken Castle.
+I visited Ishtar first because I heard that he has the
+information.
+
+<color=c1c1ff><font=4>Material for Sword of the Earth</color></font>
+
+Ishtar told me how to restore the
+Sword of the Land. He first asked me to get fortified
+Obsidian and a heavily damaged handle of a sword. I got
+the fortified Obsidian from a fake god, Vine, living inside
+the Nunvice Shrine. I got the handle from Aquarius and
+handed them to Ishtar.
+
+<color=c1c1ff><font=4>Blade of the Ancient</color></font>
+
+Ishtar then told me that he needs the Blade of the
+Ancient. He said he is selling that blade, and asked me to
+buy the Blade of the Ancient from him.
+
+<color=c1c1ff><font=4>Searching for the Creator</color></font>
+
+ Ishtar told me to visit the blacksmith
+Axion in Braiken with the three materials. Ishtar said
+Axion is skilled enough to restore the Sword of the
+Earth with those materials.
+
+<color=c1c1ff><font=4>Strong Fire Power</color></font>
+
+ Blacksmith Axion told me that it was impossible for him to
+ restore the sword with those three materials. The fire
+ was not hot enough to melt them together. Axion asked
+ me to find a fire crystal that can raise the fire
+ temperature in the Avalon Island.
+At Avalon, I found the crystal from a corpse of an
+unknown man. Axion said there was a man who asked
+Axion about the fire crystal; it must be him.
+
+<color=c1c1ff><font=4>Sword of the Land</color></font>
+
+ With 3 materials and the fire crystal,
+Axion successfully restored the Sword of the Land and
+handed it to me. It was a very beautiful sword.
+I went to Lassaron with the sword.
+Lassaron thanked me and explained to me about the
+Abyss of Magic Field of
+Crevice. He also helped me to get there.
+}
+
+</cate>
+
+<cate> 1701
+code 11
+{
+A New Entrance
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A New Discovery
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+A New Entrance
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Lassaron</color> wants you to go to
+<color=fdb602>Braiken Castle</color> and visit <color=fdb602>Ishtar</color> who can make the <color=fdb602>Sword of
+Earth</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Ishtar.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A New Entrance</color></font>
+
+Lassaron's story, made me think. If there's some new
+area nobody has really explored, who knows what could
+be hidden down there? The way I figure it, I should be the
+one to find out. But if Lassaron wants the Sword of Earth,
+in exchange for the secret, I guess that's a fair trade.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given
+are 20 including commissioned and
+normal quests.
+}
+
+code 500
+{
+[message]Cannot continue the quest because 
+your level is too low.
+}
+
+code 5000
+{
+You should know by now that you can't just do
+any quest you want... not until you're ready,
+anyway. Go prepare yourself and give me a
+break for once.
+
+<color=fdb602>[Req. Level] 115</color>
+}
+
+code 10000
+{
+Stranger... you look like someone who can take
+care of business. Maybe you'd be interested in
+this story... I mean, there could be something
+in it for you... it's a great story, too. 
+
+You see.... you listening? Ok, so me and a 
+bunch of my comrades were down around 
+Python Castle... We'd heard about this really
+awesome sword... the Sword of Earth. We 
+were looking for clues about it and we found a 
+place called Magical Field of Crevice. 
+That's what it was called... for real.
+
+Well, while we were exploring we found an 
+even stranger place than usual... and then
+we came to another crevice. Hmmm, we thought
+maybe something really rare is down there...
+maybe even the Sword of Earth itself.
+
+So, down we went, but damn me, the monsters
+were bad... I mean totally badass. They 
+whipped us real good, I tell you, and I don't 
+think everyone escaped. I barely made it out
+with all my parts... I'm not planning on going
+back there again, either. Not on your life...
+
+The real irony of this story is that the Sword of
+Earth wasn't there, after all. The supreme
+irony is that I ran into this guy while I was
+recovering from my wounds who knew someone
+who had heard a story about a guy who had the
+sword... or at least he knew something about it. 
+
+But I can't travel... not for a while. I'm mentally
+scarrred from all the death... the pain... the, 
+horror, don't you see? I plan on resting for quite
+some time. But I can tell you where to look if
+you're interested.
+
+
+
+}
+
+code 10001
+{
+You're kind of a drama queen, but ok.
+}
+
+code 10010
+{
+Really? You're not just saying that? Wow. You 
+are a brave one, aren't you? That's great. 
+Maybe you'll find my friends. Or at least get 
+some revenge. Of course, if you die in there, 
+it's ok... just as long as it isn't me. 
+
+But before I tell you about the Crevasses, I 
+want you to bring me the Sword of the Land. 
+That's what I have been looking for. Bring me
+that sword and I will tell you about these secret
+places. Then you can find out what they are 
+hiding. What do you say?
+
+
+
+}
+
+code 10011
+{
+I said I'd do it. 
+}
+
+code 10012
+{
+I don't know much about the 
+<color=fdb602>Sword of Earth</color>, so I won't be very
+helpful to you. But from a rumor that
+I've heard, a man by the name of
+<color=fdb602>Ishtar</color> at <color=fdb602>Braiken</color> seems to know about
+the sword.
+
+May be it'll be a help if you go to him.
+
+}
+
+code 10020
+{
+You kidding? I outta beat it out of you, bitch.
+}
+
+code 10030
+{
+With an attitude like that, I hope you DO find 
+the crevasses. And I hope you get your ass 
+kicked real good.
+
+So there!
+}
+
+code 11000
+{
+I don't know much about the 
+<color=fdb602>Sword of Earth</color>, so I won't be very
+helpful to you. But from a rumor that
+I've heard, a man by the name of
+<color=fdb602>Ishtar</color> at <color=fdb602>Braiken</color> seems to know about
+the sword.
+
+May be it'll be a help if you go to him.
+}
+
+code 20000
+{
+Do you have something to say? You 
+look like you have a question.
+
+
+}
+
+code 20001
+{
+Perceptive of you. I do.
+}
+
+</cate>
+
+<cate> 1702
+code 11
+{
+The Broken Sword
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A New Discovery
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Broken Sword
+
+<color=c1c1ff><font=4>Details</color></font>
+You need to bring <color=fdb602>1 fortified Obsidian</color> and <color=fdb602>a heavily </color>
+<color=fdb602>damaged handle</color> to <color=fdb602>Ishtar</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've acquired <COUNT1>/1 fortified Obsidian.</color>
+<color=fdb602>You've acquired <COUNT2>/ heavily damaged handle.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A New Entrance</color></font>
+
+Lassaron's story, made me think. If there's some new
+area nobody has really explored, who knows what could
+be hidden down there? The way I figure it, I should be the
+one to find out. But if Lassaron wants the Sword of Earth,
+in exchange for the secret, I guess that's a fair trade.
+
+<color=c1c1ff><font=4>The Broken Sword</color></font>
+
+Ishtar seems to know something about the Sword of
+Earth. Of course, he didn't tell me everything I had to
+know, but I got the damaged handle and the damned
+stone from that vile creature, Vine.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given
+are 20 including commissioned and
+normal quests.
+}
+
+code 100
+{
+[message]Cannot start the quest because you lack in DIL or certain item.
+}
+
+code 110
+{
+[message]Cannot continue the quest because
+your inventory is full.
+}
+
+code 1100
+{
+Your inventory is full.
+Why don't you take care of it first.
+}
+
+code 5000
+{
+[message]You've acquired <COUNT1>/1 fortified Obsidian.
+}
+
+code 5001
+{
+[message]You've acquired <COUNT2>/ heavily damaged handle.
+}
+
+code 5100
+{
+I was thinking you were going to bring me those
+items, but I don't see them. What's the matter
+with you?  
+
+Go and bring the items; then we'll talk.
+}
+
+code 10000
+{
+What? Did you say the Sword of Earth?
+That's nothing but a rumor, seeker. It's nothing
+but a myth. 
+
+Hey... Hey, come back. I was just kidding. I'm 
+a kidder, you see. But seriously... you are 
+really looking for that ancient hunk of junk? 
+Well, it turns out that you're in luck. I have the
+very thing... Well... I don't really HAVE it 
+precisely. Let me tell you a story... No... I'll 
+keep it short.
+
+The Sword of Earth is said to have been a
+remarkable item of amazing power. But it was
+lost in a great shipwreck... you know, storm,
+wind, lightning and thunder and all that. 
+Goddam mast fell right across the sword and
+snapped it in two, just like that. Snapped the 
+owner, too, 'cause he was wearing it at the 
+time... Bit of bad luck, that.
+
+Anyway, the two pieces were washed away
+and... well, that would seem to be that. 
+
+However... 
+
+
+
+}
+
+code 10001
+{
+However what?
+}
+
+code 10002
+{
+You're full of sh*t. Stop jerking me off.
+}
+
+code 10003
+{
+Come on... Tell me...
+}
+
+code 10010
+{
+Look. I figure the <color=fdb602>damaged handle </color>should be
+somewhere deep within <color=fdb602>Aquarius</color>. That's where
+the ship sank, after all. It's gotta be somewhere.
+
+Go into the ocean and look around the sunken
+ship.
+It should be there.
+
+Next, you gotta find some <color=fdb602>Fortified Obsidian</color>, a
+rare mineral that will help with restoring the
+hilt. It'll be a little bit waterlogged and corroded,
+I imagine.
+
+You might look for a spider named <color=fdb602>Vine </color>that lives
+in the <color=fdb602>Nunvice Shrine.</color> Vine might be able to help
+you with the Fortified Obsidian.
+
+Hey, don't give me that kind of look. If it was
+easy, do you think I'd need you to do it? Just go
+and get these two items. Then we'll see.
+}
+
+code 10020
+{
+Your loss, piss drinker.
+}
+
+code 11000
+{
+Look. I figure the <color=fdb602>damaged handle </color>should be
+somewhere deep within <color=fdb602>Aquarius</color>. That's where
+the ship sank, after all. It's gotta be somewhere.
+
+Go into the ocean and look around the sunken
+ship.
+It should be there.
+
+Next, you gotta find some <color=fdb602>Fortified Obsidian</color>, a
+rare mineral that will help with restoring the
+hilt. It'll be a little bit waterlogged and corroded,
+I imagine.
+
+You might look for a spider named <color=fdb602>Vine </color>that lives
+in the <color=fdb602>Nunvice Shrine.</color> Vine might be able to help
+you with the Fortified Obsidian.
+
+Hey, don't give me that kind of look. If it was
+easy, do you think I'd need you to do it? Just go
+and get these two items. Then we'll see.
+}
+
+code 20000
+{
+Well, I'll be.... You got the handle, all right. 
+Oh. And the obsidian, too? Nice job, stranger. 
+I bet it was one pain in the you-know-what, eh?
+
+How was Vine? Mean as I expected? I didn't
+want to scare you off by telling you about the
+spider. But then, you probably knew that spiders
+aren't the cuddly kind, eh? Hey! I told you I was
+a kidder. Have a sense of humor, eh?
+
+Well, I'll take those items and keep them while
+you continue your search for the blade. Ok?
+
+}
+
+code 20001
+{
+Sure, but don't get any bright ideas..
+}
+
+code 30000
+{
+I think I see something.
+
+
+
+}
+
+code 30001
+{
+Search.<guage,sec 5000,text Searching a sand
+pile...
+}
+
+code 31000
+{
+Der... My inventory's full.
+}
+
+code 40000
+{
+Nothing seems to be there.
+}
+
+code 41000
+{
+WOOT! I found a <color=fdb602>heavily damaged handle</color> 
+inside the sand pile.
+}
+
+code 45000
+{
+If you're serious about the <color=fdb602>Sword of Earth</color>, 
+then you need to restore it. Ha... You can't 
+very well restore it if you don't have it, can
+you, eh? Listen. You'll need to find both the 
+<color=fdb602>heavily damaged handle</color>, and the <color=fdb602>Blade of the </color>
+<color=fdb602>Ancient</color>. Well... First things first, eh? Bring the 
+damaged handle to me first. We'll deal with the 
+blade later. Oh, and I almost forgot. We'll need
+a mineral called <color=fdb602>Fortified Obsidian</color> to restore
+So bring those two items first, eh? We'll deal 
+with the Blade later. 
+
+What do you say? Can you do that?
+
+
+
+}
+
+</cate>
+
+<cate> 1703
+code 11
+{
+Blade of the Ancient
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A New Discovery
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Blade of the Ancient
+
+<color=c1c1ff><font=4>Details</color></font>
+You need to bring <color=fdb602>1 Blade of the </color>
+<color=fdb602>Ancient</color> to <color=fdb602>Ishtar</color> in <color=fdb602>Braiken</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Acquired <COUNT1>/1 Blade of the Ancient.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A New Entrance</color></font>
+
+Lassaron's story, made me think. If there's some new
+area nobody has really explored, who knows what could
+be hidden down there? The way I figure it, I should be the
+one to find out. But if Lassaron wants the Sword of Earth,
+in exchange for the secret, I guess that's a fair trade.
+
+<color=c1c1ff><font=4>The Broken Sword</color></font>
+
+Ishtar seems to know something about the Sword of
+Earth. Of course, he didn't tell me everything I had to
+know, but I got the damaged handle and the damned
+stone from that vile creature, Vine.
+
+<color=c1c1ff><font=4>Blade of the Ancient</color></font>
+
+Ishtar, the rat, was holding out on me. He had the
+goddamn blade all along. The Blade of the Ancient. And
+he made me pay for it. At first I was ready to make him
+pay... with something more precious than dil. But I
+decided he's harmless, and the price is nothing I can't
+handle. Imagine if he hadn;'t had the blade? Then where
+would
+I be? Fighting some horde of horrors, no doubt.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given
+are 20 including commissioned and
+normal quests.
+}
+
+code 10000
+{
+Well now. We're doing quite well now, eh? 
+The handle should fit ok, with a little buffing
+out. 'Course the thing's not much use without 
+the sharp pointy part, is it. Eh? You know, the
+blade part of the <color=fdb602>Blade of the</color> <color=fdb602>Ancient?</color>
+
+I guess you figure I'm going to send you out
+who the hell knows where, again, eh? Well, I
+got to admit something... I mean, first, let me
+ask you. What good is a famous blade without
+a famous handle? Eh? So... don't be pissed. 
+
+See, actually have the <color=fdb602>Blade of the Ancient</color>
+right here. I bought it from this odd fellow
+I met - a merchant whose wares were the 
+most absolute junk you ever saw, eh? But 
+he had this crusty old blade and... Well,
+ever since I plopped down 5000 dil, I've been
+trying to sell it again. It might have been hot
+sh*t once, but it's not much to look at now
+and damn near worthless without the handle.
+
+So, stranger. You got the handle and the
+obsidian. How about buying the blade from 
+me? I mean, maybe now you can put it all
+together and restore it to past glory!
+
+
+}
+
+code 10001
+{
+All this just to sell me the blade? What the...?
+
+}
+
+code 10002
+{
+All that handle and blade malarky. No chance.
+}
+
+code 10010
+{
+I hope you understand. I gotta make a profit,
+eh? Just go to the shop and let me known when
+you have it. I have more to tell you.
+}
+
+code 10020
+{
+It's not malarky, fool. But you'll never know the
+truth, eh?
+}
+
+code 11000
+{
+Hey, I mean it. I mean... why should I feel bad
+if I make a little profit? You know, you scratch 
+my back and I... You'll get what you want, eh?
+
+Go buy the damned rusted hunk of metal and 
+I'll tell you the rest of the story. 
+}
+
+code 20000
+{
+Thanks, stranger. I really needed the money. 
+It's never good to let the rubes know you're 
+desperate, eh? But now I can buy those magic
+stones I need for my alchemical experiments. 
+It's all good, eh?
+
+
+}
+
+code 20001
+{
+Right now I have two pieces of junk. WTF?
+}
+
+</cate>
+
+<cate> 1704
+code 11
+{
+Restoration
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A New Discovery
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Restoration
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Ishtar</color> at <color=fdb602>Braiken</color> wants you to go to the <color=fdb602>blacksmith Axion</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Axion.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A New Entrance</color></font>
+
+Lassaron's story, made me think. If there's some new
+area nobody has really explored, who knows what could
+be hidden down there? The way I figure it, I should be the
+one to find out. But if Lassaron wants the Sword of Earth,
+in exchange for the secret, I guess that's a fair trade.
+
+<color=c1c1ff><font=4>The Broken Sword</color></font>
+
+Ishtar seems to know something about the Sword of
+Earth. Of course, he didn't tell me everything I had to
+know, but I got the damaged handle and the damned
+stone from that vile creature, Vine.
+
+<color=c1c1ff><font=4>Blade of the Ancient</color></font>
+
+Ishtar, the rat, was holding out on me. He had the
+goddamn blade all along. The Blade of the Ancient. And
+he made me pay for it. At first I was ready to make him
+pay... with something more precious than dil. But I
+decided he's harmless, and the price is nothing I can't
+handle. Imagine if he hadn;'t had the blade? Then where
+would
+I be? Fighting some horde of horrors, no doubt.
+
+<color=c1c1ff><font=4>Restoration</color></font>
+
+Ishtar told me to visit the blacksmith Axion in Braiken and
+hand him the three pieces I have. Axion is supposed to
+know how to restore the Sword of the Earth. Hope he's
+right.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given
+are 20 including commissioned and
+normal quests.
+}
+
+code 10000
+{
+Easy there. I'm not leaving you high and dry,
+so to speak. I'm gonna make this worth your
+while. I'm a kdder, like I said, but I'm not a 
+cheat. 
+
+Here's how it works. I have the brains and
+you have the braun. So take the <color=fdb602>damaged</color>
+<color=fdb602>handle</color> and <color=fdb602>Fortified Obsidian</color> back. See? I 
+just kept them for you, safe like, eh? 
+
+With those items and the <color=fdb602>Blade of</color> <color=fdb602>the Ancient</color> 
+I just sold you, go see the  <color=fdb602>blacksmith Axion</color>. 
+That's it. Simple as a lizardman's brain. 
+
+Go on. Axion is the man.
+
+
+}
+
+code 10001
+{
+This had better work.
+}
+
+code 10002
+{
+F8ck. I'm done with this wild mofa chase.
+}
+
+code 10010
+{
+Go see <color=fdb602>blacksmith Axion</color>. It's as good as done.
+}
+
+code 10020
+{
+Suit yourself, stranger. It's no skin off me. 
+I have your money... but I'm true to my word
+even if you are something of a d#ckhead. 
+I'll keep these items for you. I won't even sell
+them. Well, I wouldn't get much for them,
+anyway, but I'll have them here, and you 
+can pick them up from me any time you change
+your mind. Fair enough?
+
+}
+
+code 110
+{
+[message]Cannot continue the quest because
+your inventory is full.
+}
+
+code 1100
+{
+Don't you ever empty your bags?
+Empty your inventory and then come back.
+}
+
+code 11000
+{
+Go see <color=fdb602>blacksmith Axion</color>. It's as good as done.
+}
+
+code 20000
+{
+What! I'm very busy right now, so talk
+to me later. Got some work to do. 
+
+Hmm?
+
+You came to restore the <color=fdb602>Sword of Earth?</color> Well, 
+did you bring the materials? Let me see them!
+
+
+
+}
+
+code 20001
+{
+This is what I have.
+}
+
+code 30000
+{
+There's something missing. Check again.
+}
+
+</cate>
+
+<cate> 1705
+code 11
+{
+Fire Is Hot!
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A New Discovery
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fire Is Hot!
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Braiken's blacksmith Axion</color> wants you to bring <color=fdb602>a fire crystal
+from Avalon Island</color> and <color=fdb602>500,000 DIL</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've acquired <COUNT1>/1 fire crystal.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A New Entrance</color></font>
+
+Lassaron's story, made me think. If there's some new
+area nobody has really explored, who knows what could
+be hidden down there? The way I figure it, I should be the
+one to find out. But if Lassaron wants the Sword of Earth,
+in exchange for the secret, I guess that's a fair trade.
+
+<color=c1c1ff><font=4>The Broken Sword</color></font>
+
+Ishtar seems to know something about the Sword of
+Earth. Of course, he didn't tell me everything I had to
+know, but I got the damaged handle and the damned
+stone from that vile creature, Vine.
+
+<color=c1c1ff><font=4>Blade of the Ancient</color></font>
+
+Ishtar, the rat, was holding out on me. He had the
+goddamn blade all along. The Blade of the Ancient. And
+he made me pay for it. At first I was ready to make him
+pay... with something more precious than dil. But I
+decided he's harmless, and the price is nothing I can't
+handle. Imagine if he hadn;'t had the blade? Then where
+would
+I be? Fighting some horde of horrors, no doubt.
+
+<color=c1c1ff><font=4>Restoration</color></font>
+
+Ishtar told me to visit the blacksmith Axion in Braiken and
+hand him the three pieces I have. Axion is supposed to
+know how to restore the Sword of the Earth. Hope he's
+right.
+
+<color=c1c1ff><font=4>Fire Is Hot!</color></font>
+
+Axion seems a little strange, with his stories about
+mysterious Incar strangers and fire stones and all that
+other blather. But maybe he's not all crazy. But he wasn't
+totally crazy, after all.
+
+The Incar might not have gotten back to Axion, but he did
+me a big favor and got the stone. All I had to do was loot
+it off his corpse...
+Beats running all over the island looking for this hot little
+item.
+}
+
+code 99
+{
+[message]The maximum number of quests given
+are 20 including commissioned and
+normal quests.
+}
+
+code 100
+{
+[message]Cannot start the quest because you lack in DIL or certain item.
+}
+
+code 110
+{
+[message]Cannot continue the quest because
+your inventory is full.
+}
+
+code 1000
+{
+You need several items. Check carefully before
+you waste my time again. 
+
+No. I'm too busy to go over it all again. Stop
+wasting my time, noob.
+}
+
+code 1100
+{
+Is your back getting tired from carrying all that
+stuff? Well, there's no way I give you anything
+more until you get rid of some crap.
+}
+
+code 5000
+{
+[message]You've acquired <COUNT1>/1 fire crystal.
+}
+
+code 10000
+{
+Here... Over here. Show me what you've 
+brought. 
+
+Hmmm. Handle and blade and obsidian. Not
+bad. You've done your work, stranger, and
+I figger you want me to restore the sword
+to it's former glory.... No can do.
+
+Wait! Don't go all freakish mad and start
+making threats. 
+
+<font=4>Silence dumsh*t!</font>
+
+There is a way to do it, ok? But you might
+want to consider it real good, 'cause the
+way I figger it, this sword ain't worth 
+dyin' fer. But I'll tell you what needs doin'
+and you tell me if you'll do it. Right?
+
+See, <color=fdb602>Fortified Obsidian </color>doesn't melt in any
+ordinary forge. There's not a blacksmith in
+Haran could do that. Now you could take
+the sucker down into the bowels of the 
+Abyss, and maybe there it'd melt, but you'd
+be fair toasted yourself. Right?
+
+There is one thing that could heat up this
+here rock hot enough to do the job... a <color=fdb602>fire </color>
+<color=fdb602>crystal</color> from <color=fdb602>Avalon Island</color>. But, while I grant 
+you that Avalon Island is a damn sight more 
+hospitable than the Abyss, that's not sayin' 
+much, now is it? So if you want to risk it, bring 
+me a fire stone from Avalon Island and as sure 
+as my name is Axion, I'll get that sword of yours
+bright and shiny in no time. 
+
+Ah, forgot to tell you one more thing. It's cost
+you a small blacksmithin' fee of <color=fdb602>500,000 DIL</color> 
+for the work. Is you in or is you out? 
+
+
+
+}
+
+code 10001
+{
+I'll get that bloody fire stone. Count on it.
+}
+
+code 10002
+{
+I think I'll go fishing. I crave the simple life.
+}
+
+code 10010
+{
+Good... very good. You go find that fire crystal,
+and don't worry if maybe it's a little challenging.
+I mean, there was this man - I think from his
+badge that he was from the Incar Order. Well
+he was going after a fire crystal, too. Told him
+I'd inspect it for him, but he never returned. 
+It's been a fair bit of time... I figger he come
+to a bad end, he did. 
+
+Right.
+
+So off you go, and keep your eyes peeled for
+our Incar friend, will you? I had in mind a right
+dandy fee for inspectin' the stone. 
+
+Ok. Off ya go. I'll be gettin' these other items
+in shape for when you return. 
+
+Go and get <color=fdb602>1 fire crystal</color> ... and don't forget
+the <color=fdb602>500,000 DIL</color>.
+}
+
+code 10020
+{
+Sure thing, stranger. I like the simple life,
+my own self... but if somehow catchin' 
+perch 'n mullets starts to wear on you, come
+on back. I'll be here.
+}
+
+code 11000
+{
+Good... very good. You go find that fire crystal,
+and don't worry if maybe it's a little challenging.
+I mean, there was this man - I think from his
+badge that he was from the Incar Order. Well
+he was going after a fire crystal, too. Told him
+I'd inspect it for him, but he never returned. 
+It's been a fair bit of time... I figger he come
+to a bad end, he did. 
+
+Right.
+
+So off you go, and keep your eyes peeled for
+our Incar friend, will you? I had in mind a right
+dandy fee for inspectin' the stone. 
+
+Ok. Off ya go. I'll be gettin' these other items
+in shape for when you return. 
+
+Go and get <color=fdb602>1 fire crystal</color> ... and don't forget
+the <color=fdb602>500,000 DIL</color>.
+}
+
+code 20000
+{
+Hoe dee-yoh, hoe doh. Hoe dee-yoh, hoe doh.
+
+Oh... I didn't hear you come in. You're like a 
+cat, you are. Well, what do you want, stranger? 
+
+
+}
+
+code 20001
+{
+I brought the fire crystal.
+}
+
+code 30000
+{
+.............................
+[He looks like an Incar]
+
+
+
+}
+
+code 30001
+{
+Maybe I should just search this guy.
+}
+
+code 31000
+{
+.............................
+
+You have discovered a <color=fdb602>Fire Crystal</color>.
+}
+
+code 32000
+{
+There's nothing else of interest.
+}
+
+</cate>
+
+<cate> 1706
+code 11
+{
+Sword of Earth
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A New Discovery
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Sword of Earth
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Axion</color> wants you to go to <color=fdb602>Lassaron</color> at
+<color=fdb602>Draco Desert</color> with the <color=fdb602>Sword of Earth</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Lassaron.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A New Entrance</color></font>
+
+Lassaron's story, made me think. If there's some new
+area nobody has really explored, who knows what could
+be hidden down there? The way I figure it, I should be the
+one to find out. But if Lassaron wants the Sword of Earth,
+in exchange for the secret, I guess that's a fair trade.
+
+<color=c1c1ff><font=4>The Broken Sword</color></font>
+
+Ishtar seems to know something about the Sword of
+Earth. Of course, he didn't tell me everything I had to
+know, but I got the damaged handle and the damned
+stone from that vile creature, Vine.
+
+<color=c1c1ff><font=4>Blade of the Ancient</color></font>
+
+Ishtar, the rat, was holding out on me. He had the
+goddamn blade all along. The Blade of the Ancient. And
+he made me pay for it. At first I was ready to make him
+pay... with something more precious than dil. But I
+decided he's harmless, and the price is nothing I can't
+handle. Imagine if he hadn;'t had the blade? Then where
+would
+I be? Fighting some horde of horrors, no doubt.
+
+<color=c1c1ff><font=4>Restoration</color></font>
+
+Ishtar told me to visit the blacksmith Axion in Braiken and
+hand him the three pieces I have. Axion is supposed to
+know how to restore the Sword of the Earth. Hope he's
+right.
+
+<color=c1c1ff><font=4>Fire Is Hot!</color></font>
+
+Axion seems a little strange, with his stories about
+mysterious Incar strangers and fire stones and all that
+other blather. But maybe he's not all crazy. But he wasn't
+totally crazy, after all.
+
+The Incar might not have gotten back to Axion, but he did
+me a big favor and got the stone. All I had to do was loot
+it off his corpse...
+Beats running all over the island looking for this hot little
+item.
+
+<color=c1c1ff><font=4>Sword of Earth</color></font>
+
+Well, Axion actually managed to make this pile of
+corrosion look pretty nice. At first, I was thinking, "Why
+give this back to Lassaron? Why not keep it for myself?"
+But then Axion let me in on a little secret. The sword
+looked impressive, sure. But it was nothing but a hollow
+shell of its former self. Maybe some things weren't meant
+to return to the world.
+
+But Lassaron seemed satisfied, and I didn't have to tell
+him the whole story. I did my part, and, lameass that he
+is, he did tell me how to find the secret crevice. Weirdo
+had a truly stupid name for it, but that's of no importance.
+I can go check it out whenever I want now.
+}
+
+code 99
+{
+[message]The maximum number of quests given
+are 20 including commissioned and
+normal quests.
+}
+
+code 100
+{
+[message]Cannot start the quest because you lack in DIL or certain item.
+}
+
+code 10000
+{
+Whew... I'm sweatin' like a 3-dil whore, and
+twice as tired. This here stone could burn the 
+balls right off Abaddon his self. Make no mistake.
+But the deed's done, stranger. Twasn;t no
+stroll through the park, mind you. Old sh*t you
+had there. But I've restored your trinket and 
+it's all yours. 
+
+I might have to put somethin' soothin' on my 
+face, though. Burned all to hell. But hey, 
+500,000 dil will buy a lot of healing salve, right?
+And a pretty wench to slather it on... ha ha. Oh,
+a blacksmith's life.
+
+Take it back to your friend or throw it in the 
+sea again. All the same to me.
+
+Hoe dee-yoh, hoe doh.
+
+
+}
+
+code 10001
+{
+Crazy coot. Well, thanks.
+}
+
+code 10002
+{
+I've lost interest in this crazy quest. See ya.
+}
+
+code 10010
+{
+Go on then. Look at it. Bright and shiny. The
+work of a master. Right? 
+
+Well, if I was you... and I'm not, I know... but
+if I was you, I'd take this bright shiny thing to 
+your friend <color=fdb602>Lassaron</color> and get whatever he 
+promised you, because I want to tell you
+a secret... The <color=fdb602>Sword of Earth</color> is pretty, 
+it is, but it's a worthless hunk of junk outside of
+that. If there was ever power in this relic, it's
+long gone. Don't tell yer friend, though. You've
+earned whatever he promised you. This is the
+real article, friend, but it's just not all it was 
+cracked up to be. Right? 
+
+Go now.
+}
+
+code 10020
+{
+Your loss, stranger. You can still get something
+out of it. I mean, what kind of numbnut goes
+to all that effort, risks life and limb, and then
+just gives up when everything is all but done?
+
+Tell you what... I'll keep the trinket for you. 
+Come back any time if you change yer mind.
+}
+
+code 110
+{
+[message]Cannot continue the quest because
+your inventory is full.
+}
+
+code 1100
+{
+Drop some crap. Make some room, goon.
+
+Ha ha. I really crack myself up.
+}
+
+code 1200
+{
+You were going to bring me something, weren't
+you? Maybe you forgot. Next time, take notes!
+}
+
+code 11000
+{
+Go on then. Look at it. Bright and shiny. The
+work of a master. Right? 
+
+Well, if I was you... and I'm not, I know... but
+if I was you, I'd take this bright shiny thing to 
+your friend <color=fdb602>Lassaron</color> and get whatever he 
+promised you, because I want to tell you
+a secret... The <color=fdb602>Sword of Earth</color> is pretty, 
+it is, but it's a worthless hunk of junk outside of
+that. If there was ever power in this relic, it's
+long gone. Don't tell yer friend, though. You've
+earned whatever he promised you. This is the
+real article, friend, but it's just not all it was 
+cracked up to be. Right? 
+
+Go now.
+}
+
+code 20000
+{
+You're back from Axion? Something of a miracle
+worker, aren't you? No, really. I'm totally
+impressed, eh? F8ckin' awesome. You brought 
+me the <color=fdb602>Sword of Earth</color>. Best thing, is, I
+didn't have to bust my ass or even shell out
+a measly dil. You're really great, you know!
+
+Ok. I'm going to tell you what you came for, 
+'cause that was the bargain, wasn't it?
+
+Here, have a seat. let me tell you all about
+this <color=fdb602>new crevice</color>.
+
+
+
+}
+
+code 20001
+{
+Get on with it before I grow old and die.
+}
+
+code 21000
+{
+Ha ha. I don't think growing old and dying is
+going to be your problem, friend. You've got
+"violent freakin' death" written all over your
+face, eh? 
+
+But you want someplace to die that's worth it,
+don't you? So here's the very place. It's at the 
+<color=fdb602>Magic Field of Crevice</color>. Plenty of people know
+about that place, but what they don't know
+is, if you look at the entrance, there's a deep
+hold nearby. Me and my friends, we discovered
+the sucker, and we got to name it. That's how
+it works. So we called it the <color=fdb602>Magic Field of </color>
+<color=fdb602>Crevice</color> <color=fdb602>Abyss</color>. 
+
+<font=4>It IS NOT a stupid name, so shut up.</font> 
+
+Well, you might want to call it, "My Place to Die," 
+for all I care. Go quick, though. You might not 
+be the first to find it, but you have a chance to
+explore it before it gets all piled up with corpses 
+of thrill seekers like you. 
+
+
+}
+
+code 21001
+{
+You and your friends are real lameasses. 
+}
+
+code 22000
+{
+Yeah? Well I suppose you're so good at naming
+things... Anyway, you'll find out what's waiting
+there. Name it then. It might be the last thing
+you ever do.
+
+
+}
+
+code 22001
+{
+Keep trying to scare me. It's amusing.
+}
+
+code 23000
+{
+You're very tough, I see, and possibly very
+stupid. But no matter. Just give me the <color=fdb602>Sword </color>
+<color=fdb602>of Earth</color>.
+
+I lived up to my part. Your turn.
+
+}
+
+code 23001
+{
+Fine.
+}
+
+</cate>
+
+<cate> 1721
+code 11
+{
+[Rabble] Fortress Map
+}
+
+code 1000
+{
+You do not have enough Fortress Vouchers
+[Rabble]
+}
+
+code 2000
+{
+Cannot exchange items because the inventory is
+full.
+}
+
+code 3000
+{
+Item exchange successful - (Fortress Map
+[Rabble])
+}
+
+code 10000
+{
+You've chosen<color=fdb602>Fortress Map [Rabble]</color>.
+Do you really wish to exchange them?
+
+[Level] <color=fdb602>21~45</color>
+[Req. Item] <color=fdb602>Fortress Vouchers [Rabble]</color>
+[Req. #] <color=fdb602>20</color>
+
+
+
+}
+
+code 10001
+{
+Yes, I'll exchange them.
+}
+
+code 10002
+{
+No, I won't.
+}
+
+</cate>
+
+<cate> 1731
+code 11
+{
+[Common] Fortress Map
+}
+
+code 1000
+{
+You do not have enough Fortress Vouchers
+[Common].
+}
+
+code 2000
+{
+Cannot exchange items because the inventory is
+full.
+}
+
+code 3000
+{
+Item exchange successful - (Fortress Map
+[Common])
+}
+
+code 10000
+{
+You've chosen<color=fdb602>Fortress Map [Common]</color>.
+Do you really wish to exchange them?
+
+[Level] <color=fdb602>46~70</color>
+[Req. Item] <color=fdb602>Fortress Vouchers [Common]</color>
+[Req. #] <color=fdb602>20</color>
+
+
+
+}
+
+code 10001
+{
+Yes, I'll exchange them.
+}
+
+code 10002
+{
+No, I won't.
+}
+
+</cate>
+
+<cate> 1741
+code 11
+{
+[Baron] Fortress Map
+}
+
+code 1000
+{
+You do not have enough Fortress Vouchers
+[Baron].
+}
+
+code 2000
+{
+Cannot exchange items because the inventory is
+full.
+}
+
+code 3000
+{
+Item exchange successful - (Fortress Map
+[Baron])
+}
+
+code 10000
+{
+You've chosen<color=fdb602>Fortress Map [Baron]</color>.
+Do you really wish to exchange them?
+
+[Level] <color=fdb602>71~90</color>
+[Req. Item] <color=fdb602>Fortress Vouchers [Baron]</color>
+[Req. #] <color=fdb602>20</color>
+
+
+
+}
+
+code 10001
+{
+Yes, I'll exchange them.
+}
+
+code 10002
+{
+No, I won't.
+}
+
+</cate>
+
+<cate> 1751
+code 11
+{
+[Earl] Fortress Map
+}
+
+code 1000
+{
+You do not have enough Fortress Vouchers
+[Earl].
+}
+
+code 2000
+{
+Cannot exchange items because the inventory is
+full.
+}
+
+code 3000
+{
+Item exchange successful - (Fortress Map [Earl])
+}
+
+code 10000
+{
+You've chosen<color=fdb602>Fortress Map [Earl]</color>.
+Do you really wish to exchange them?
+
+[Level] <color=fdb602>91~110</color>
+[Req. Item] <color=fdb602>Fortress Vouchers [Earl]</color>
+[Req. #] <color=fdb602>20</color>
+
+
+
+}
+
+code 10001
+{
+Yes, I'll exchange them.
+}
+
+code 10002
+{
+No, I won't.
+}
+
+</cate>
+
+<cate> 1761
+code 11
+{
+[Duke] Fortress Map
+}
+
+code 1000
+{
+You do not have enough Fortress Vouchers
+[Duke].
+}
+
+code 2000
+{
+Cannot exchange items because the inventory is
+full.
+}
+
+code 3000
+{
+Item exchange successful - (Fortress Map [Duke])
+}
+
+code 10000
+{
+You've chosen<color=fdb602>Fortress Map [Duke]</color>.
+Do you really wish to exchange them?
+
+[Level] <color=fdb602>111~</color>
+[Req. Item] <color=fdb602>Fortress Vouchers [Duke]</color>
+[Req. #] <color=fdb602>20</color>
+
+
+
+}
+
+code 10001
+{
+Yes, I'll exchange them.
+}
+
+code 10002
+{
+No, I won't.
+}
+
+</cate>
+
+<cate> 1771
+code 11
+{
+[Arc] Fortress Map
+}
+
+code 1000
+{
+You do not have enough Fortress Vouchers
+[Arc].
+}
+
+code 2000
+{
+Cannot exchange items because the inventory is
+full.
+}
+
+code 3000
+{
+Item exchange successful - (Fortress Map [Arc])
+}
+
+code 10000
+{
+You've chosen<color=fdb602>Fortress Map [Arc]</color>.
+Do you really wish to exchange them?
+
+[Level] <color=fdb602>131~</color>
+[Req. Item] <color=fdb602>Fortress Vouchers [Arc]</color>
+[Req. #] <color=fdb602>20</color>
+
+
+
+}
+
+code 10001
+{
+Yes, I'll exchange them.
+}
+
+code 10002
+{
+No, I won't.
+}
+
+</cate>
+
+<cate> 15400
+code 1 #Title 
+{
+Check Braiken Contribution Points
+}
+
+</cate>
+
+<cate> 15401 #SupplyPoint_01
+code 11 #Title
+{
+Check Braiken Contribution Points
+}
+
+code 10001 #NPC Choice 1
+{
+Check Braiken Contribution Points
+}
+
+code 10002 #NPC Choice 1
+{
+Confirm
+}
+
+code 11000 #Contribution Pts. Confirmation Window
+{
+Your current Contribution points for Braiken is <color=fdb602><CHIPPOINT></color>
+pts.
+
+
+
+}
+
+</cate>
+
+<cate> 15500
+code 1 #Title 
+{
+Providing Fortress Vouchers
+}
+
+</cate>
+
+<cate> 15501 #SupplyPoint
+code 11 #Title
+{
+Providing Fortress Vouchers
+}
+
+code 10000 #NPC Normal Conversation Window
+{
+So how are you going to provide the
+Fortress Vouchers?
+
+Well, how you do it is not important.
+Regardless of your level, your
+contribution to Braiken will be weighed
+the same.
+
+
+
+}
+
+code 10002 #NPC Choice 2
+{
+Fortress Vouchers [Rabble]
+}
+
+code 10003 #NPC Choice 3
+{
+Fortress Vouchers [Common]
+}
+
+code 10004 #NPC Choice 4
+{
+Fortress Vouchers [Baron]
+}
+
+code 10005 #NPC Choice 5
+{
+Fortress Vouchers [Earl]
+}
+
+code 10006 #NPC Choice 6
+{
+Fortress Vouchers [Duke]
+}
+
+code 10007 #NPC Choice 7
+{
+Fortress Vouchers [Arc]
+}
+
+code 12000 #Rabble Conversation Window
+{
+Are you going to give <color=fdb602>Fortress Vouchers [Rabble]</color>?
+
+Then tell me how many you will give.
+Your contribution point will increase by <color=fdb602>1</color>
+for each Supply Good you provide.
+
+
+ 
+}
+
+code 12001 #1 [Rabble] Choice
+{
+I will give 1.
+}
+
+code 12002 #5 [Rabble] Choice
+{
+I will give 5.
+}
+
+code 12003 #10 [Rabble] Choice
+{
+I will give 10.
+}
+
+code 12004 # Return to Main Window
+{
+I'll provide other Fortress Vouchers.
+}
+
+code 12100 #1 [Rabble] Conversation Window
+{
+Will you really give <color=fdb602>1 Supply Good [Rabble]</color>?
+
+
+
+
+
+}
+
+code 12101 #1 [Rabble] Confirmation Window
+{
+Sure thing.
+}
+
+code 12102 #1 [Rabble] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 12200 #5 [Rabble] Conversation Window
+{
+Will you really give <color=fdb602>5 Fortress Vouchers [Rabble]</color>?
+
+
+
+
+
+}
+
+code 12201 #5 [Rabble] Confirmation Window
+{
+Sure thing.
+
+}
+
+code 12202 #5 [Rabble] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 12300 #10 [Rabble] Conversation Window
+{
+Will you really give <color=fdb602>10 Fortress Vouchers
+[Rabble]</color>?
+
+
+
+
+
+}
+
+code 12301 #10 [Rabble] Confirmation Window
+{
+Sure thing.
+}
+
+code 12302 #10 [Rabble] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 12500 #Insufficient Message
+{
+[message]You don't have enough Fortress Vouchers [Rabble]
+}
+
+code 13000 #Common Conversation Window
+{
+Are you going to give <color=fdb602>Fortress Vouchers
+[Common]</color>?
+
+Then tell me how many you will give. Your
+contribution point will increase by <color=fdb602>1</color> for every
+Supply Good you provide.
+
+
+
+}
+
+code 13001 #1 [Common] Choice
+{
+I will give 1.
+}
+
+code 13002 #5 [Common] Choice
+{
+I will give 5.
+}
+
+code 13003 #10 [Common] Choice
+{
+I will give 10.
+}
+
+code 13004 # Return to Main Window
+{
+I'll provide other Fortress Vouchers.
+}
+
+code 13100 #1 [Common] Conversation Window
+{
+Will you really give <color=fdb602>1 Fortress Vouchers
+[Common]</color>?
+
+
+
+
+
+}
+
+code 13101 #1 [Common] Confirmation Window
+{
+Sure thing.
+}
+
+code 13102 #1 [Common] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 13200 #5 [Common] Conversation Window
+{
+Will you really give <color=fdb602>5 Fortress Vouchers
+[Common]</color>?
+
+
+
+
+
+}
+
+code 13201 #5 [Common] Confirmation Window
+{
+Sure thing.
+}
+
+code 13202 #5 [Common] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 13300 #10 [Common] Conversation Window
+{
+Will you really give <color=fdb602>10 Fortress Vouchers
+[Common]</color>?
+
+
+
+
+
+}
+
+code 13301 #10 [Common] Confirmation Window
+{
+Sure thing.
+}
+
+code 13302 #10 [Common] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 13500 #Insufficient Message
+{
+[message]You don't have enough Fortress Vouchers [Common]
+}
+
+code 14000 #Baron Conversation Window
+{
+Are you going to give <color=fdb602>Fortress Vouchers [Baron]</color>?
+
+Then tell me how many you will give.
+Your contribution point will increase by <color=fdb602>1</color>
+for every Supply Good you provide.
+
+
+ 
+}
+
+code 14001 #1 [Baron] Choice
+{
+I will give 1.
+}
+
+code 14002 #5 [Baron] Choice
+{
+I will give 5.
+}
+
+code 14003 #10 [Baron] Choice
+{
+I will give 10.
+}
+
+code 14004 # Return to Main Window
+{
+I'll provide other Fortress Vouchers.
+}
+
+code 14100 #1 [Baron] Conversation Window
+{
+Will you really give <color=fdb602>1 Fortress Vouchers [Baron]</color>?
+
+
+
+
+
+}
+
+code 14101 #1 [Baron] Confirmation Window
+{
+Sure thing.
+}
+
+code 14102 #1 [Baron] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 14200 #5 [Baron] Conversation Window
+{
+Will you really give <color=fdb602>5 Fortress Vouchers [Baron]</color>?
+
+
+
+
+
+}
+
+code 14201 #5 [Baron] Confirmation Window
+{
+Sure thing.
+
+}
+
+code 14202 #5 [Baron] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 14300 #10 [Baron] Conversation Window
+{
+Will you really give <color=fdb602>10 Fortress Vouchers [Baron]</color>?
+
+
+
+
+
+}
+
+code 14301 #10 [Baron] Confirmation Window
+{
+Sure thing.
+}
+
+code 14302 #10 [Baron] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 14500 #Insufficient Message
+{
+[message]You don't have enough Fortress Vouchers [Baron]
+}
+
+code 15000 #Earl Conversation Window
+{
+Are you going to give <color=fdb602>Fortress Vouchers [Earl]</color>?
+
+Then tell me how many you will give.
+Your contribution point will increase by <color=fdb602>1</color>
+for every Supply Good you provide.
+
+
+ 
+}
+
+code 15001 #1 [Earl] Choice
+{
+I will give 1.
+}
+
+code 15002 #5 [Earl] Choice
+{
+I will give 5.
+}
+
+code 15003 #10 [Earl] Choice
+{
+I will give 10.
+}
+
+code 15004 # Return to Main Window
+{
+I'll provide other Fortress Vouchers.
+}
+
+code 15100 #1 [Earl] Conversation Window
+{
+Will you really give <color=fdb602>1 Fortress Vouchers [Earl]</color>?
+
+
+
+
+
+}
+
+code 15101 #1 [Earl] Confirmation Window
+{
+Sure thing.
+}
+
+code 15102 #1 [Earl] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 15200 #5 [Earl] Conversation Window
+{
+Will you really give <color=fdb602>5 Fortress Vouchers [Earl]</color>?
+
+
+
+
+
+}
+
+code 15201 #5 [Earl] Confirmation Window
+{
+Sure thing.
+
+}
+
+code 15202 #5 [Earl] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 15300 #10 [Earl] Conversation Window
+{
+Will you really give <color=fdb602>10 Fortress Vouchers [Earl]</color>?
+
+
+
+
+
+}
+
+code 15301 #10 [Earl] Confirmation Window
+{
+Sure thing.
+}
+
+code 15302 #10 [Earl] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 15500 #Insufficient Message
+{
+[message]You don't have enough Fortress Vouchers [Earl]
+}
+
+code 16000 #Duke Conversation Window
+{
+Are you going to give <color=fdb602>Fortress Vouchers [Duke]</color>?
+
+Then tell me how many you will give.
+Your contribution point will increase by <color=fdb602>1</color>
+for every Supply Good you provide.
+
+
+ 
+}
+
+code 16001 #1 [Duke] Choice
+{
+I will give 1.
+}
+
+code 16002 #5 [Duke] Choice
+{
+I will give 5.
+}
+
+code 16003 #10 [Duke] Choice
+{
+I will give 10.
+}
+
+code 16004 # Return to Main Window
+{
+I'll provide other Fortress Vouchers.
+}
+
+code 16100 #1 [Duke] Conversation Window
+{
+Will you really give <color=fdb602>1 Fortress Vouchers [Duke]</color>?
+
+
+
+
+
+}
+
+code 16101 #1 [Duke] Confirmation Window
+{
+Sure thing.
+}
+
+code 16102 #1 [Duke] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 16200 #5 [Duke] Conversation Window
+{
+Will you really give <color=fdb602>5 Fortress Vouchers [Duke]</color>?
+
+
+
+
+
+}
+
+code 16201 #5 [Duke] Confirmation Window
+{
+Sure thing.
+
+}
+
+code 16202 #5 [Duke] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 16300 #10 [Duke] Conversation Window
+{
+Will you really give <color=fdb602>10 Fortress Vouchers [Duke]</color>?
+
+
+
+
+
+}
+
+code 16301 #10 [Duke] Confirmation Window
+{
+Sure thing.
+}
+
+code 16302 #10 [Duke] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 16500 #Insufficient Message
+{
+[message]You don't have enough Fortress Vouchers [Duke]
+}
+
+code 17000 #Arc Conversation Window
+{
+Are you going to give <color=fdb602>Fortress Vouchers [Arc]</color>?
+
+Then tell me how many you will give.
+Your contribution point will increase by <color=fdb602>1</color>
+for every Fortress Voucher you provide.
+
+
+ 
+}
+
+code 17001 #1 [Arc] Choice
+{
+I will give 1.
+}
+
+code 17002 #5 [Arc] Choice
+{
+I will give 5.
+}
+
+code 17003 #10 [Arc] Choice
+{
+I will give 10.
+}
+
+code 17004 # Return to Main Window
+{
+I'll provide other Fortress Vouchers.
+}
+
+code 17100 #1 [Arc] Conversation Window
+{
+Will you really give <color=fdb602>1 Fortress Vouchers [Arc]</color>?
+
+
+
+
+
+}
+
+code 17101 #1 [Arc] Confirmation Window
+{
+Sure thing.
+}
+
+code 17102 #1 [Arc] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 17200 #5 [Arc] Conversation Window
+{
+Will you really give <color=fdb602>5 Fortress Vouchers [Arc]</color>?
+
+
+
+
+
+}
+
+code 17201 #5 [Arc] Confirmation Window
+{
+Sure thing.
+
+}
+
+code 17202 #5 [Arc] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 17300 #10 [Arc] Conversation Window
+{
+Will you really give <color=fdb602>10 Fortress Vouchers [Arc]</color>?
+
+
+
+
+
+}
+
+code 17301 #10 [Arc] Confirmation Window
+{
+Sure thing.
+}
+
+code 17302 #10 [Arc] Cancel Window
+{
+No, I changed my mind.
+}
+
+code 17500 #Insufficient Message
+{
+[message]You don't have enough Fortress Vouchers [Arc]
+}
+
+code 20000 #1 Contribution Pts Message
+{
+[message]Your Contribution to Braiken increased by 1 Pt.
+}
+
+code 21000 #5 Contribution Pts Message
+{
+[message]Your Contribution to Braiken increased by 5 Pts.
+}
+
+code 22000 #10 Contribution Pts Message
+{
+[message]Your Contribution to Braiken increased by 10 Pts.
+}
+
+</cate>
+
+

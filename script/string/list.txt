@@ -1,0 +1,141 @@
+# 0
+NORMAL,string/stringtable_Conv.txt
+
+# 120
+NORMAL,string/stringtable_HelpMenu.txt
+
+# 20
+NORMAL,string/stringtable_Item.txt
+
+# 10
+NORMAL,string/stringtable_Job.txt
+
+# 230, 50
+NORMAL,string/stringtable_Chat.txt
+
+# 240
+NORMAL,string/stringtable_Pcpop.txt
+
+# 250
+NORMAL,string/stringtable_mail.txt
+
+# 260
+NORMAL,string/stringtable_inven.txt
+
+# 270
+NORMAL,string/stringtable_charwin.txt
+
+# 275
+NORMAL,string/stringtable_servermove.txt
+
+# 280
+NORMAL,string/stringtable_pvp.txt
+
+# 290,320
+NORMAL,string/stringtable_siegeUI.txt
+
+# 310
+NORMAL,string/stringtable_itemUpgrade.txt
+
+# 30,40,60,70,80,90,100,110,200,210,220,300,400,800,999,1000,1001,1002,1003,1004,1005,1008,1009,1010
+NORMAL,string/stringtable_Message.txt
+
+# 130
+NORMAL,string/stringtable_guild.txt
+
+# 1006
+NORMAL,string/stringtable_messenger.txt
+
+# 900
+NORMAL,string/stringtable_Cash.txt
+
+# 1007
+NORMAL,string/stringtable_loginmsg.txt
+
+# 2000
+NORMAL,string/stringtable_button.txt
+
+# 2001
+NORMAL,string/StringTable_option.txt
+
+#2002,2003
+NORMAL,string/StringTable_storetab.txt
+
+#2004
+NORMAL,string/StringTable_Dungeon.txt
+
+#2005
+NORMAL,string/StringTable_Vehicle.txt
+
+#2006
+NORMAL,string/StringTable_Exchange.txt
+
+#2007
+NORMAL,string/StringTable_Exchangetooltip.txt
+
+# 2008
+NORMAL,string/stringtable_partywarUI.txt
+
+# 0,100,200
+COMMON,string/stringtable_com.txt
+
+# 1101,1102,1103,1104,1105,1106,1107,1201,1202,1203,1204,2101,2102,2103,2104,2105,2106,2107,2108,2109,2111,2113,3101,3102,3103,3104,3105,3106,3107,3108,3109,3110,3111,3112,3113,3114,3115,
+HELPER,string/stringtable_helper.txt
+
+# 0,1,2,3,4,5,6,7,,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,
+MINIHELP,string/stringtable_minihelp.txt
+QUEST,string/stringtable_quest.txt
+QUEST,string/stringtable_quest1.txt
+QUEST,string/stringtable_quest2.txt
+QUEST,string/stringtable_quest3.txt
+QUEST,string/stringtable_quest4.txt
+QUEST,string/stringtable_quest5.txt
+QUEST,string/stringtable_quest6.txt
+QUEST,string/stringtable_quest7.txt
+QUEST,string/stringtable_quest8.txt
+QUEST,string/stringtable_quest9.txt
+QUEST,string/stringtable_quest10.txt
+QUEST,string/stringtable_quest12.txt
+QUEST,string/stringtable_quest13.txt
+QUEST,string/stringtable_quest14.txt
+QUEST,String/Stringtable_quest15.txt
+QUEST,String/Stringtable_quest16.txt
+QUEST,String/Stringtable_quest17.txt
+QUEST,String/Stringtable_quest18.txt
+QUEST,String/Stringtable_quest19.txt
+QUEST,string/StringTable_request_01.txt
+QUEST,string/StringTable_request_02.txt
+QUEST,string/StringTable_request_03.txt
+QUEST,string/stringtable_quest_custom.txt
+
+# 100,101,400,500,600,
+SYSTEM,string/stringtable_system.txt
+
+# 130,140
+SYSTEM,string/StringTable_fishing.txt
+
+# 1200
+SYSTEM,string/stringtable_account.txt
+
+# 101,102,103,104,105,106,107,108,109,110,111,127
+TELEPORT,string/stringtable_teleport.txt
+
+DUNGEON,string/StringTable_Dungeon_01.txt
+DUNGEON,string/StringTable_Dungeon_02.txt
+DUNGEON,string/StringTable_DeadFront.txt
+DUNGEON,string/StringTable_Map_String_01.txt
+DUNGEON,string/StringTable_Map_String_02.txt
+# 100, 200, 300, 400, 500, 510, 700, 800
+SIEGE,string/stringtable_siege.txt
+
+# 100, 200, 300
+PARTYWAR,string/stringtable_partywar.txt
+
+# 107
+SYSTEM,string/Stringtable_Toxicprevent.txt
+
+# 100, 200, 300 
+PET,string/Stringtable_Pet.txt
+
+# 330
+NORMAL,string/Stringtable_PetUI.txt

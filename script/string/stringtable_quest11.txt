@@ -1,0 +1,1465 @@
+<cate> 1450
+code 1
+{
+[Lv 65] The Riot
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Prisoner Riot</color></font>
+
+There has been an uproar at the prison.
+I went to see what happened, and I heard from <color=fdb602>Ricardo</color>
+that the prisoners were rebelling. He told me to go to
+<color=fdb602>Adelio</color> to suppress the rebels, and I moved quickly to help
+out.
+
+<color=c1c1ff><font=4>Suppressing Prisoner Clay</color></font>
+
+I came to the prison to suppress the rebels, and the
+situation was a total clusterf*ck. However, I was able to
+calm the rebellion a little. Knocking a few heads does
+wonders to get their attention.
+
+<color=c1c1ff><font=4>Suppressing the Riot</color></font>
+
+The riot was finally suppressed, and I went to <color=fdb602>Ricardo</color>. He
+told me how thankful he was till I was ready to puke, and
+finally I told him not to be a dumbass next time and left.
+}
+
+</cate>
+
+<cate> 1451
+code 11
+{
+Prisoner Riot
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Riot
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Rebellion of Prisoners
+
+<color=c1c1ff><font=4>Details</color></font>
+The prisoners have rebeled. In order to suppress 
+the prisoners, <color=fdb602>Ricardo</color> asked you to go to <color=fdb602>Adelio</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<font=4><color=c1c1ff>Rebellion of Prisoners</font></color>
+
+There has been an uproar at the prison.
+I went to see what happened, and I heard from <color=fdb602>Ricardo</color>
+that the prisoners were rebelling. He told me to go to
+<color=fdb602>Adelio</color> to suppress the rebels, and I moved quickly to help
+out.
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 10000
+{
+Crap. What in all the blazing hells do I do now?
+
+
+
+}
+
+code 10001
+{
+Something wrong?
+}
+
+code 10010
+{
+Abaddon's balls, there is. While I was away for a 
+while today, the f8cking prisoners started a riot.
+If this is reported to my superiors.... I am 
+finished. I love this job.
+ Listen stranger, could you help me out?
+
+
+
+}
+
+code 10011
+{
+Well, I've got a few spare cycles. 
+}
+
+code 10020
+{
+Oh thank you so much. You look like someone 
+who can take charge. I don't know how this 
+bullsh*t started, but I think Adelio probably 
+does. Would you go ask him?
+
+
+
+}
+
+code 10021
+{
+That's pathetic. Can't even go ask him yourself?
+}
+
+code 10022
+{
+Hey, I'll kill things, but I don't do stupid errands.
+}
+
+code 10030
+{
+Thanks. Please go to Adelio.
+He's in the southwest area.
+I told you that already, didn't I? 
+F8ck. I'm an idiot.
+}
+
+code 10040
+{
+If you have time, please help me.
+}
+
+code 11000
+{
+Time is running out. They'll learn what happened. 
+Hurry, go to Adelio.
+He should be working in the southwest area
+of this prison.
+}
+
+code 20000
+{
+Oh, man.
+There are just too many freakin' mad prisoners.
+I can't do this by myself.
+
+
+
+}
+
+code 20001
+{
+So I figured. Just point the way. I'm in a killing
+mood.
+}
+
+</cate>
+
+<cate> 1452
+code 11
+{
+Suppressing Prisoner Clay
+}
+
+code 12
+{
+<font=4><color=c1c1ff>Main Quest Title</font></color>
+The Riot
+
+<font=4><color=c1c1ff>Sub Quest Title</font></color>
+Suppressing Prisoner Clay
+
+<font=4><color=c1c1ff>Details</font></color>
+<color=fdb602>Adelio</color> has requested you to kill 100 Clays in the
+northeast area where the riot is.
+
+<font=4><color=c1c1ff>Progress</font></color>
+<color=fdb602>You've killed <COUNT1>/100 Clays.</color>
+
+<font=4><color=c1c1ff>Rewards</color></font>
+}
+
+code 13
+{
+<font=4><color=c1c1ff>Rebellion of Prisoners</font></color>
+
+There has been an uproar at the prison.
+I went to see what happened, and I heard from <color=fdb602>Ricardo</color>
+that the prisoners were rebelling. He told me to go to
+<color=fdb602>Adelio</color> to suppress the rebels, and I moved quickly to help
+out.
+
+<font=4><color=c1c1ff>Suppressing Prisoner Clay</font></color>
+
+I came to the prison to suppress the rebels, and the
+situation was a total clusterf*ck. However, I was able to
+calm the rebellion a little. Knocking a few heads does
+wonders to get their attention.
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Clays.
+}
+
+code 201
+{
+[message]You've killed all the Clays.
+}
+
+code 10000
+{
+Wadderu doin' here. What? Oh that jerkoff
+Ricardo send you. F8ckin' moron lets a riot break
+out. Well, why don't you do somethun useful and
+go
+give them stupid prisoners a whompin'? Me, I
+don't give a flyin' f8ck if that asshole Ricardo
+loses his job, but sure as it smells like sh*t down
+here, I'll take the blame. Ain't it always that
+way?
+F8ck.
+
+Anyway, just kill 100 prisoner Clays.
+
+
+
+}
+
+code 10001
+{
+You've got a pleasant demeanor. I'll do it.
+}
+
+code 10002
+{
+Well, f8ck. I don't give a rat's ass.
+}
+
+code 10010
+{
+Yer a regoolar saint. My heeero. So, whadderya 
+standin' around fer? Scared? F8ck.
+}
+
+code 10020
+{
+F8ck. That douchebag Ricardo can't even send 
+me someone with balls.
+}
+
+code 11000
+{
+Yer a regoolar saint. My heeero. So, whadderya 
+standin' around fer? Scared? F8ck.
+}
+
+code 20000
+{
+Hey, some nice killin' there, stranger. We should 
+go out drinkin' some time. Whaddya say?
+
+
+
+}
+
+code 20001
+{
+Yeah, I'll be sure to look you up. 
+}
+
+</cate>
+
+<cate> 1453
+code 11
+{
+Suppressing the Riot
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Riot
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Suppressing the Riot
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Adelio</color> told you that <color=fdb602>Ricardo</color> was looking for you. 
+Adelio wants you to go to him.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Rebellion of Prisoners</color></font>
+
+There has been an uproar at the prison.
+I went to see what happened, and I heard from <color=fdb602>Ricardo</color>
+that the prisoners were rebelling. He told me to go to
+<color=fdb602>Adelio</color> to suppress the rebels, and I moved quickly to help
+out.
+
+<color=c1c1ff><font=4>Suppressing Prisoner Clay</color></font>
+
+I came to the prison to suppress the rebels, and the
+situation was a total clusterf*ck. However, I was able to
+calm the rebellion a little. Knocking a few heads does
+wonders to get their attention.
+
+<color=c1c1ff><font=4>Suppressing the Riot</color></font>
+
+The riot was finally suppressed, and I went to <color=fdb602>Ricardo</color>. He
+told me how thankful he was til I was ready to puke, and
+finally I told him not to be a dumbass next time and left.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 10000
+{
+Yeah. Good job on that riot. Yer not half bad at
+killin', though I think you're one of them uppity 
+heroic types. 
+
+Makes me sick. 
+
+I get this sh*t job and you get to run around 
+lookin' all dressed up and dangerous. Get paid 
+pretty good, too, I reckon. 
+Well, get the hell out of here. Go tell that 
+simpleton Ricardo that he's in the clear.
+
+I'm sure he'll be all I'm relieved and give you the 
+usual sickening grateful slobbering you always 
+get bein' the heroic type. Well, screw it. I'll take 
+the simple comforts of this place. Steady work, 
+steady booze and women when I can run faster 
+than her. Ha ha.
+
+
+
+}
+
+code 10001
+{
+Nice meeting you, too.
+}
+
+code 10010
+{
+Hurry up.
+}
+
+code 11000
+{
+Get going. I'm tired of your face.
+}
+
+code 20000
+{
+Thank you. Thank you. You've saved my ass, 
+for sure. Hey, how do you like Adelio. 
+Great guy, huh? Oh, I can't thank you enough. 
+I really want to keep this job, maybe one day 
+have Adelio's position. What do you think? 
+Hey... thanks a lot. I mean, really. 
+You saved my....
+
+
+
+}
+
+code 20001
+{
+Ass, I know. Don't be a dumbsh*t next time. 
+}
+
+</cate>
+
+<cate> 1460
+code 1
+{
+[Lv 75] Ralph's Request
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+<color=fdb602>Ricardo</color> told me that a guard named <color=fdb602>Ralph</color> had been
+slipping onto some kind of depression lately. For some
+reason, he thought I could cheer him up. Well, <color=fdb602>Ralph</color> did
+seem to brighten up a little when he saw me.
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+<color=fdb602>Ralph</color> seems to be having problems with his digestion, and
+it's really bringing him down. Not that I care all that much,
+but I have a bit of free time, so I guess I can help the
+poor guy out. He says he needs some <color=fdb602>special food</color> to
+settle his stomach. He'll be happier, he says, if I can get
+him what he needs. So, I say to myself, why not?
+
+<color=c1c1ff><font=4>Ingredients for the Meal</color></font>
+
+<color=fdb602>Assam</color> at Parca Temple knows all about Ralph's
+gastrointestinal issues, but he just doesn't have the
+ingredients. That's where I come in. It seems that the
+secret ingredient is <color=fdb602>Laker's Liver</color>, which sounds disgusting
+to me. As it turns out, killing Lakers was no big deal, but
+cutting the livers out of them was more than just a little
+disgusting.
+
+<color=c1c1ff><font=4>Delivery</color></font>
+
+After receiving the food from <color=fdb602>Assam</color> at
+Parca Temple, I delivered it to <color=fdb602>Ralph</color> and I guess he
+probably felt better after eating it. I didn't stick around to
+see, just in case he offered me any of the foul slop. To
+each his own, they say. And to Ralph, his livers. Ugh.
+}
+
+</cate>
+
+<cate> 1461
+code 11
+{
+A Worn Out Guard
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ralph's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delicious Meal
+
+<color=fdb602>Ricardo</color> told me that a guard named <color=fdb602>Ralph</color> had 
+been slipping onto some kind of depression lately. 
+For some reason, he thought I could cheer him 
+up. Well, <color=fdb602>Ralph</color> did seem to brighten up a little 
+when he saw me.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+<color=fdb602>Ricardo</color> told me that a guard named <color=fdb602>Ralph</color> had 
+been slipping onto some kind of depression lately. 
+For some reason, he thought I could cheer him 
+up. 
+Well, <color=fdb602>Ralph</color> did seem to brighten up a little 
+when he saw me.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 10000
+{
+Ralph is really looking down these days. I think
+he's got some problems... maybe family issues or
+something with his health. Anyway, I'm too busy
+to do much about it, and anyway, I hate dealing
+with other people's problems. Know what I
+mean?
+But if he doesn't pull his weight, it means extra
+duties for me, and I really need my down time,
+you know?
+
+I like to spend time raising mutant insects and
+then seeing them fight!
+If I don't spend enought time with them, they
+start chewing through their cages. You ever
+raise
+mutant insects? It's pretty fun - especially the
+poisonous ones.
+
+
+
+}
+
+code 10001
+{
+Uh. I can see you're a busy guy. So?
+}
+
+code 10010
+{
+Well it'd be great if you can help. I mean, maybe 
+go talk to Ralph and find out what he needs. 
+You look like the sensitive, caring type.
+
+Well... you could be if you tried. I'm sure of it.
+
+
+
+}
+
+code 10011
+{
+We'll I'm bored and out of mutant insects. OK.
+}
+
+code 10012
+{
+Why don't I feed your insects and you do it?
+}
+
+code 10020
+{
+You'll find him standing guard outside.
+}
+
+code 10030
+{
+You? Take care of the insects. Unthinkable. 
+You have no idea how we've bonded. They 
+wouldn't take well to a stranger. 
+And, come to think of it, neither do I. 
+Why don't you just get lost?
+}
+
+code 11000
+{
+What? You're still hanging around? 
+He's outside somewhere.
+}
+
+code 20000
+{
+What? Go away. 
+
+Oh, you spoke to Ricardo, did you?
+
+
+
+}
+
+code 20001
+{
+I just came to ask, like, what's up?
+}
+
+</cate>
+
+<cate> 1462
+code 11
+{
+Delicious Meal
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ralph's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delicious Meal
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Ralph</color> hasn't been able to get off guard duty for
+months because Ricardo works him constantly. 
+He's feeling sick from the crappy guard's food 
+and wants some sickening concoction made from
+liver. He says that Assam in Parca Temple knows 
+how to fix it. Sounds easy. Just go ask Assam for 
+some Liver Stew takeout.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+<color=fdb602>Ricardo</color> told me that a guard named <color=fdb602>Ralph</color> had been
+slipping onto some kind of depression lately. For some
+reason, he thought I could cheer him up.
+Well, <color=fdb602>Ralph</color> did seem to brighten up a little when he saw
+me.
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+<color=fdb602>Ralph</color> seems to be having problems with his digestion, and
+it's really bringing him down. Not that I care all that much,
+but I have a bit of free time, so I guess I can help the
+poor guy out. He says he needs some <color=fdb602>special food</color> to
+settle his stomach. He'll be happier, he says, if I can get
+him what he needs. So, I say to myself, why not?
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 10000
+{
+Oh, really? That pr*ck Ricardo send you, did he?
+Well, it's because of him I'm feeling like sh*t. I
+can't live on this crap food they serve the
+guards,
+and Ricardo doesn't give me any time at all. I
+just
+stand here with my stomach killing me, but if I
+don't do my job, he'll send me somewhere even
+worse, if you can imagine, or maybe just feed
+me
+to his f8cking insects.
+
+If Ricardo sent you, then you're probably a
+pr*ck,
+too. So get lost.
+
+Wait... If you want to help, I'm desperate
+enough
+to give it a try. Sorry... you have no idea.
+
+So, just go talk to Assam in the Parca Temple
+and
+tell Assam. He knows what I need.
+
+
+
+}
+
+code 10001
+{
+Nothing's that easy around here, but ok.
+}
+
+code 10002
+{
+What do I look like, a waiter? Screw it.
+}
+
+code 10010
+{
+Really? Ricardo, that freak, didn't just send you
+to set me up? Well, if you'll do it, I'd sure be
+glad.
+I'm starting to feel better already.
+}
+
+code 10020
+{
+Thanks for nothing. Another pr*ck. 
+}
+
+code 11000
+{
+Hurry up. My poor stomach is starting to freak 
+out again. Assam is at Parca Temple.
+}
+
+code 20000
+{
+Ah, did that guard ask for food? Again? I used 
+to feed him because he's got some weird tastes 
+and an intestinal condition. But when he got 
+transferred, I didn't see much of him after that. 
+I thought maybe he found someone else to make 
+his special meals. Apparently I was wrong!
+
+
+
+}
+
+code 20001
+{
+I'm in a hurry to save the world. Can we hurry?
+}
+
+</cate>
+
+<cate> 1463
+code 11
+{
+Ingredients for the Meal
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ralph's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Ingredients for the Meal
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Assam</color> at Parca Temple wants you to get him the
+ingredient for a special dish.
+He says that the food needs <color=fdb602>liver</color> taken from 
+recently killed <color=fdb602>Lakers</color>.
+He asked you to get <color=fdb602>50 Laker Livers</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/50 livers of Lakers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+<color=fdb602>Ricardo</color> told me that guard <color=fdb602>Ralph</color> looks really worn out
+these days, and he asked me to go cheer him up.
+<color=fdb602>Ralph</color> seemed so happy when he saw me.
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+<color=fdb602>Ricardo</color> told me that a guard named <color=fdb602>Ralph</color> had been
+slipping onto some kind of depression lately. For some
+reason, he thought I could cheer him up. Well, <color=fdb602>Ralph</color> did
+seem to brighten up a little when he saw me.
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+<color=fdb602>Ralph</color> seems to be having problems with his digestion, and
+it's really bringing him down. Not that I care all that much,
+but I have a bit of free time, so I guess I can help the
+poor guy out. He says he needs some <color=fdb602>special food</color> to
+settle his stomach. He'll be happier, he says, if I can get
+him what he needs. So, I say to myself, why not?
+
+<color=c1c1ff><font=4>Ingredients for the Meal</color></font>
+
+<color=fdb602>Assam</color> at Parca Temple knows all about Ralph's
+gastrointestinal issues, but he just doesn't have the
+ingredients. That's where I come in.
+It seems that the secret ingredient is
+<color=fdb602>Laker's Liver</color>, which sounds disgusting to me. As it turns
+out, killing Lakers was no big deal, but cutting the livers
+out of them was more than just a little disgusting.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 200
+{
+You've collected <COUNT1>/50 livers of Lakers.
+}
+
+code 201
+{
+[message]You've collected all the livers.
+}
+
+code 10000
+{
+Stranger, I know you are just doing this poor 
+guard a favor, but I will have to ask your help 
+for a slightly more challenging task. I'm 
+completely out of the special ingredient that he 
+wants. So, if you wouldn't mind could you get 
+me 50 Laker livers? If you get those livers, I can
+ make that special dish, lickety split. 
+
+
+
+}
+
+code 10001
+{
+How much do they cost and who sells them?
+}
+
+code 10010
+{
+Oh... dear. You can't buy Laker livers anywhere.
+You have to harvest them from freshly killed
+Lakers. I guess you didn't quite understand. I'm
+going to need you to go kill 50 of ill-tempered
+beasts and carve out their livers. You see, Laker
+liver has a specific fragrance and taste. Until it's
+cooked, though, it does resemble a combination
+of
+vomit and old boots, but once it's properly
+prepared and spiced up, some people find it
+quite
+delicious. So, if you wouldn't mind, can you get
+me
+50 fresh Laker livers?
+
+
+
+}
+
+code 10011
+{
+Oh well. I'm sure I'll regret this, but ok.
+}
+
+code 10012
+{
+This simple job just got very unpleasant.
+}
+
+code 10020
+{
+Thank you so much.
+I'll start making food with other ingredients, so 
+come to me right away when you get all of the 
+livers. Just hold your nose. It helps.
+}
+
+code 10030
+{
+To be honest, friend, I'm relieved. I never like  
+dealing with those horrible livers. But, unlike you, 
+I'm too nice to say no.
+}
+
+code 11000
+{
+Mmmm.... There you go. Doesn't it smell good?
+Of course, I haven't added the livers yet, 
+because you haven't gotten them yet. 
+Go find get the livers. 
+
+Hurry before I have to start this batch over 
+again.
+}
+
+code 20000
+{
+You've got 'em all! Well, let's hold our noses and 
+dump them into the stew. It only takes about 
+2 hours for the fetid odor to dissipate. Wait 
+around with me and tell me your tales. I hate 
+breathing Laker livers alone. How about it?
+
+
+
+}
+
+code 20001
+{
+I'm going out for some fresh air before I vomit.
+}
+
+code 20010
+{
+It'll be done before you know it. 
+Hey... you don't have to leave...
+
+
+
+
+}
+
+code 20011
+{
+Right. Enjoy yourself.
+}
+
+</cate>
+
+<cate> 1464
+code 11
+{
+Delivery
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ralph's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delivery
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Assam</color> at Parca Temple has made food for <color=fdb602>Ralph</color>, 
+and he wants you to deliver the food to Ralph
+before it spoils.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+<color=fdb602>Ricardo</color> told me that a guard named <color=fdb602>Ralph</color> had been
+slipping onto some kind of depression lately. For some
+reason, he thought I could cheer him up. Well, <color=fdb602>Ralph</color> did
+seem to brighten up a little when he saw me.
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+<color=fdb602>Ralph</color> seems to be having problems with his digestion, and
+it's really bringing him down. Not that I care all that much,
+but I have a bit of free time, so I guess I can help the
+poor guy out. He says he needs some <color=fdb602>special food</color> to
+settle his stomach. He'll be happier, he says, if I can get
+him what he needs. So, I say to myself, why not?
+
+<color=c1c1ff><font=4>Ingredients for the Meal</color></font>
+
+<color=fdb602>Assam</color> at Parca Temple knows all about Ralph's
+gastrointestinal issues, but he just doesn't have the
+ingredients. That's where I come in. It seems that the
+secret ingredient is <color=fdb602>Laker's Liver</color>, which sounds disgusting
+to me. As it turns out, killing Lakers was no big deal, but
+cutting the livers out of them was more than just a little
+disgusting.
+
+<color=c1c1ff><font=4>Delivery</color></font>
+
+After receiving the food from <color=fdb602>Assam</color> at
+Parca Temple, I delivered it to <color=fdb602>Ralph</color> and I guess he
+probably felt better after eating it. I didn't stick around to
+see, just in case he offered me any of the foul slop. To
+each his own, they say. And to Ralph, his livers. Ugh.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+I can't give you this delicious food because your
+inventory is full.
+}
+
+code 10000
+{
+Here, stranger. The food is ready.
+I can say that this is the best liver stew I've 
+ever made. I can give you a little, too, if you
+like. 
+Deliver this to Ralph before this spoils.
+He's going to love it.
+
+
+
+}
+
+code 10001
+{
+None for me, thanks. I'll take Ralph's.
+}
+
+code 11000
+{
+The food is getting cold. It won't be as
+tasty, cold. Get it to Ralph quickly.
+}
+
+code 12000
+{
+Did you lose the food?
+This is the last of it, so be careful not
+to lose it.
+}
+
+code 13000
+{
+Did you talk to Assam? Do you have the food? 
+Please say you do... F8ck. I'm dying here. 
+Can't you speed it up a little? 
+}
+
+code 20000
+{
+Liver Stew! Oh, you don't know what a f8cking 
+relief this is. Hey, you wouldn't like to stick 
+around and get me liver stew every week, 
+would you? 
+
+
+
+}
+
+code 20001
+{
+Not a chance. Bon apetit. I'm out of here.
+}
+
+</cate>
+
+<cate> 1470
+code 1
+{
+[Lv 85] Wright Guard
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Trouble with Harry</color></font>
+
+<color=fdb602>Ricardo</color> told me about a guard named <color=fdb602>Hollis</color> who's been
+writing stories in his spare time. He seems to think this guy
+is the greatest writer since Gothric, and his character,
+Harry Pudder, the greatest hero since Trieste herself.
+But Hollis has stopped writing. Ricardo asked me to go find
+out what's stopping the frequent flow of fiction and the
+continued production of prose.
+
+
+<color=c1c1ff><font=4>Reams of Skin</color></font>
+
+<color=fdb602>Hollis</color> says he has writer's block, and the only way he can
+keep writing is to use the special paper that inspires him.
+He's a screwy, superstitious character. I mean, paper's
+paper, right? But this guy has to write on paper made
+from Treguard monsters. So he asked me to get the skins
+for him. Of course you can't just go purchase Treguard
+monster skin paper at the local merchant. That would be
+far too easy. No, you have to rip the skin off the stinking
+creatures fresh after killing them.
+Not fun, I can tell you.
+
+<color=c1c1ff><font=4>The Muse Strikes Back</color></font>
+
+<color=fdb602>Hollis</color> seemed to be getting all creative on me, and so I
+went to tell Ricardo his favorite author was back in
+business, hoping he'd be the generous type when he's
+happy. Well, I can tell you, I won't ever do any skinning
+for him again.
+
+}
+
+</cate>
+
+<cate> 1471
+code 11
+{
+The Trouble with Harry
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Wright Guard
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Trouble with Harry
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Ricardo</color> wants you to go find out why 
+<color=fdb602>Hollis has stopped writing </color>and help him out.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Trouble with Harry</color></font>
+
+<color=fdb602>Ricardo</color> told me about a guard named
+<color=fdb602>Hollis</color> who's been writing stories in his spare time. He
+seems to think this guy is the greatest writer since
+Gothric, and his character, Harry Pudder, the greatest
+hero since Trieste herself. But Hollis has stopped writing.
+Ricardo asked me to go find out what's stopping the
+frequent flow of fiction and the continued production of
+prose.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 10000
+{
+Hey. Wait one sec. I want to ask you a small
+favor. It really means a lot to me, you see. Have
+you met Hollis? He's one of our guards. A real
+f8ck-up when he first got here. Always doing
+something stupid, but somehow it was always
+something you would never expect someone to
+do.
+We figured out that he was a strange duck, and
+it
+turned out to be true. It turns out he's a story
+teller - a writer, you know? And pretty damned
+good. He writes these amazing tales about a
+hero
+called Harry Pudder and his gang. Well, the men
+are riveted to his stories and it makes passing
+the time in this bloody place a whole lot easier.
+
+Then suddeny he stopped producing stories and
+just sort of clammed up. Doesn't talk about it,
+and, well, like I said, he's pretty weird. But I was
+thinking maybe you could go find out what's
+stoppin' they guy, and, maybe convince him, you
+know, to keep writing? What do you say?
+
+
+
+}
+
+code 10001
+{
+Do I look like a patron of the arts? Bah. 
+}
+
+code 10002
+{
+Harry Pudder's a dumbass name. Not interested.
+}
+
+code 10010
+{
+You should read some of the stories. I'll lend 
+them to you. You won't regret helping. I
+promise.
+}
+
+code 10020
+{
+Don't be a fool. This guy could be the next 
+Gorthic. You could help make history here. 
+}
+
+code 11000
+{
+Listen, we're all waiting for the next 
+Harry Pudder adventure. 
+Come on. He's over to the west. 
+}
+
+code 20000
+{
+The flashing blade.... No. The slashing blade. 
+Sh*t. How about "the smashing blade knocked 
+the snot out of Harry..." No. Crap. I can't get 
+it right. 
+
+
+
+}
+
+code 20001
+{
+How about "He dug a booger from his nose"?
+}
+
+</cate>
+
+<cate> 1472
+code 11
+{
+Reams of Skin
+}
+
+code 12
+{
+<font=4><color=c1c1ff>Main Quest Title</font></color>
+Write Guard
+
+<font=4><color=c1c1ff>Sub Quest Title</font></color>
+Reams of Skin
+
+<font=4><color=c1c1ff>Details</font></color>
+<color=fdb602>Hollis</color> needs <color=fdb602>50 sheets of monster</color> <color=fdb602>skin</color> for his writing.
+
+<font=4><color=c1c1ff>Progress</font></color>
+<color=fdb602>You've collected <COUNT1>/50 Treguard hides.</color>
+
+<font=4><color=c1c1ff>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Trouble with Harry</color></font>
+
+<color=fdb602>Ricardo</color> told me about a guard named <color=fdb602>Hollis</color> who's been
+writing stories in his spare time. He seems to think this guy
+is the greatest writer since Gothric, and his character,
+Harry Pudder, the greatest hero since Trieste herself. But
+Hollis has stopped writing. Ricardo asked me to go find out
+what's stopping the frequent flow of fiction and the
+continued production of prose.
+
+
+<color=c1c1ff><font=4>Reams of Skin</color></font>
+
+<color=fdb602>Hollis</color> says he has writer's block, and the only way he can
+keep writing is to use the special paper that inspires him.
+He's a screwy, superstitious character. I mean, paper's
+paper, right? But this guy has to write on paper made
+from Treguard monsters. So he asked me to get the skins
+for him. Of course you can't just go purchase Treguard
+monster skin paper at the local merchant. That would be
+far too easy. No, you have to rip the skin off the stinking
+creatures fresh after killing them. Not fun, I can tell you.
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 200
+{
+You've collected <COUNT1>/50 Treguard' hides.
+}
+
+code 201
+{
+[message]You've collected all the Treguard hides.
+}
+
+code 10000
+{
+What? Harry never had a booger.... wait. Who
+in all
+the Abyss-infected hells are you? Why do you
+sully
+my inconsolable solitude with your lackluster
+presence and eggregious attire?
+
+I am a guard, 'tis true... a sentinel against
+apocryphal forces that excoriate our hallowed
+walls with incorrigible effusions of malignant
+emanations. It sucks major ass.
+
+See, I'm writing these stories. It cheers up the
+troops and keeps me from getting into all kinds of
+trouble. But the f8cking vessel that carries my
+words on paper-thin wings - in short, paper - has
+become extinct within my purview.
+
+But it is my secret, and known only within this
+secret cerebellum, that the paper made of
+Treguard skin opens the muse within me. Is it the
+sulphurous vapors that affect the mind with
+fanciful delusions and dreams, or is it some
+magical quality of the skin itself that draws out
+the pulchritudinous prose that so puissantly
+powers the emotions and lends fertile compost to
+feed then grammarian's skill? The answer, I know
+not, but I am cognizant of the effect, and so I
+ask you, amici, to obtain me 50 hides of the
+Treguard monster. I will dedicate a chapter to
+your honor.
+
+
+
+}
+
+code 10001
+{
+F8ck, I didn't follow any of that. But I'll do it.
+}
+
+code 10002
+{
+I contest your query with a negative rejoinder!
+}
+
+code 10010
+{
+Search you to the northeast of this locale and 
+there you may encounter Treguards in 
+numerous array. 
+}
+
+code 10020
+{
+Yeah? Well your mother was a snake. So there!
+}
+
+code 11000
+{
+I have a scarcity of hides and a masterpiece to 
+produce. Hurry, before my memory absconds 
+with what I have just hypothesized. It's really 
+killer stuff.
+}
+
+code 20000
+{
+Oh, malodorous one, with the stink and 
+exhalations of the freshly murdered upon 
+your very person, you have brought those 
+very leathern sheets I so required. Carpe diem, 
+hallelujah and huevos rancheros, I'm back in 
+business. 
+
+
+
+}
+
+code 20001
+{
+Whatever you said...
+}
+
+</cate>
+
+<cate> 1473
+code 11
+{
+The Muse Strikes Back
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Wright Guard
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Muse Strikes Back
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Hollis</color> is in a world of his own, so you go back to
+<color=fdb602>Ricardo</color> to let him get excited again about 
+Harry Pudder's upcoming adventures.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Trouble with Harry</color></font>
+
+<color=fdb602>Ricardo</color> told me about a guard named <color=fdb602>Hollis</color> who's been
+writing stories in his spare time. He seems to think this guy
+is the greatest writer since Gothric, and his character,
+Harry Pudder, the greatest hero since Trieste herself.
+But Hollis has stopped writing. Ricardo asked me to go find
+out what's stopping the frequent flow of fiction and the
+continued production of prose.
+
+
+<color=c1c1ff><font=4>Reams of Skin</color></font>
+
+<color=fdb602>Hollis</color> says he has writer's block, and the only way he can
+keep writing is to use the special paper that inspires him.
+He's a screwy, superstitious character. I mean, paper's
+paper, right? But this guy has to write on paper made
+from Treguard monsters. So he asked me to get the skins
+for him. Of course you can't just go purchase Treguard
+monster skin paper at the local merchant. That would be
+far too easy. No, you have to rip the skin off the stinking
+creatures fresh after killing them. Not fun, I can tell you.
+
+<color=c1c1ff><font=4>The Muse Strikes Back</color></font>
+
+<color=fdb602>Hollis</color> seemed to be getting all creative on me, and so I
+went to tell Ricardo his favorite author was back in
+business, hoping he'd be the generous type when he's
+happy. Well, I can tell you, I won't ever do any skinning
+for him again.
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 10000
+{
+Ah... "the great winged Streth swooped from
+the
+battlements with a bloodcurdling banshee wail
+that threw coronary tremors through the very
+soul of our hero, yet tall did he remain in his
+defiant determination to defeat the dastardly
+demon...." Good huh? I'm back at it... now go
+away.
+I mean, "Become ambulatory toward any cardinal
+point of location that is not coincident with this
+specific locus of time and space and abandon this
+auteur to his muse and inspiration." Scram.
+
+
+
+}
+
+code 10001
+{
+I'm ambulating already. 
+}
+
+code 10010
+{
+................(Writing)
+}
+
+code 11000
+{
+Amble on. Join Ricardo and the other lesser 
+beings who await my greatness.
+}
+
+code 20000
+{
+Stranger, are you telling me he just ran out of 
+paper? Well, that stinkin' skin he likes is the 
+weirdest paper I've ever seen, but you should 
+read what he writes. He's like a freakin' poet, 
+and he can describe a thousand ways to die and 
+a thousand and one ways to make love. Great 
+freakin' writer. I'm telling you, Harry Pudder's 
+going to be famous all the way to the central hell 
+of the Abyss. I'm thinking of being his agent, 
+you know. 
+
+
+
+}
+
+code 20001
+{
+It takes all kinds of malapropisms...
+}
+
+</cate>
+

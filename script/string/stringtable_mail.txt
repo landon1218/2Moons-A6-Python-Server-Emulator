@@ -1,0 +1,68 @@
+<cate> 250
+
+code 1
+{
+Mailbox
+}
+
+code 2
+{
+Mail
+}
+
+code 3
+{
+Item
+}
+
+code 4
+{
+Attachment
+}
+
+code 5
+{
+Attachment
+}
+
+code 6
+{
+Delete
+}
+
+code 7
+{
+Recipient
+}
+
+code 8
+{
+Tax
+}
+
+code 9
+{
+Title
+}
+
+code 10
+{
+Item to Attach
+}
+
+code 11
+{
+Attach DIL
+}
+
+code 12
+{
+Send
+}
+
+code 13
+{
+Receive DIL
+}
+
+</cate>

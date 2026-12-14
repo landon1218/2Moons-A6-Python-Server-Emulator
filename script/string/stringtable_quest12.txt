@@ -1,0 +1,3526 @@
+<cate> 1480
+code 1
+{
+Defending Ares
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I have to go squash some spider babies. Are they kidding?
+What do they think I am, some weak-ass Incar?
+
+<color=c1c1ff>Wiping Out Spiders</color>
+
+I hope they send me after something with red meat on its
+bones. Crushing spiders don't even make me breathe
+hard.
+
+<color=c1c1ff>Introduction Letter</color>
+
+At last I have left the boring castle and can start busting
+heads and causing a little carnage in Ares.
+}
+
+</cate>
+
+<cate> 1481
+code 11
+{
+Qualifying Exam
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+Everyone knows the whole land has gone to 
+sh*t, with the most screwed-up assortment of 
+monsters everywhere. Lots of grumbling going 
+on... I've heard it. But they tell me Ares is 
+getting out of hand. The <color=fdb602>Skill Master</color> is trying to 
+gather as many people as possible to defend 
+Braiken castle from these creatures.
+
+I guess they don't want to waste their time 
+training weaklings and fools, so they have to 
+test everyone. I could just tell them. I mean, 
+look at me. But they want me to go squash 
+<color=fdb602>10 Spider Larvae</color> around the castle before they 
+trust me with any heavy hitting. So be it. 
+A warrior is a warrior, and kills what needs killing. 
+
+So I'm off to smash <color=fdb602>10 Spider Larvae</color> and show 
+the <color=fdb602>Skill Master</color> their guts.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You've hunted <COUNT1>/10 Spider Larvae.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Qualifying Exam</color></font>
+
+I have to go squash some spider babies. Are they kidding?
+What do they think I am, some weak-ass Incar?
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+You're just not ready. Level up.
+}
+
+code 150
+{
+Abaddon's balls! Even baby spiders would feast 
+on your blood. Get a little experience before you 
+ask me to consider you. Live and we'll make a 
+warrior out of you. Or, the alternative is clear. 
+Die... Hahaha.
+
+[Req. Level] <color=fdb602>Level 2</color>
+}
+
+code 200
+{
+You've smashed <COUNT1>/10 Spider Larvae.
+}
+
+code 201
+{
+[message]You've killed all the Spider Larvae.
+}
+
+code 10000
+{
+Ah, another raw one - dumb and stupid, no 
+doubt. What are you here for? Money? Glory? 
+Killing?
+
+You better be here for killing because that's 
+what we need you for. We don't care if you're 
+a genius as long as you can smash the crap out 
+of our enemies? Are we good here? 
+
+You look like you have all the basic equipment, 
+but you need some training. But you're wet 
+behind the ears and I'm not going to waste a lot 
+of effort on a toad like you until I see that you 
+can follow some really simple orders. 
+
+So go out and do serious damage to some of 
+the Spider Larvae outside the castle. Kill, smash, 
+crush or eat them. I don't care. Just don't come 
+back here until you've done what I tell you. Are 
+we good now?
+
+
+}
+
+code 10001
+{
+Bah. Is that all?
+}
+
+code 10002
+{
+Sounds boring. I want to fight a boss.
+}
+
+code 10010
+{
+There are two types of fighting method:
+Mode A and Mode B type. There are some 
+differences between them.
+
+
+
+
+}
+
+code 10011
+{
+What is Mode A?
+}
+
+code 10012
+{
+What is Mode B?
+}
+
+code 10020
+{
+Your mama was right. You ARE a loser!
+}
+
+code 10100
+{
+In Mode A, initiate attacks by
+<color=fdb602>double-left-clicking</color> a monster, or by
+<color=fdb602>right-clicking </color>to initiate an attack with a
+selected skill. You will have to click again to begin
+auto-attacking.
+
+You can also press the "<color=fdb602>~</color>" key to begin auto-
+attacking any current target.
+
+To use skills in Mode A, first click the <color=fdb602>icon of</color> <color=fdb602>the
+skill</color> you wish to use, or select the <color=fdb602>shortcuts
+(1~6)</color> and <color=fdb602>right click </color>to initiate the selected skill.
+Note that some skills require a target to be
+selected before they will work, but skills that
+work on your character will be initiated when you
+right-click.
+}
+
+code 10200
+{
+For Mode B you can <color=fdb602>double-left click</color> on a 
+monster, or click once to select, then press the 
+"<color=fdb602>~</color>" key to begin attacking.
+
+To use skills in Mode B, press one of the 
+<color=fdb602>shortcut keys (1~6)</color> to initiate the skill.
+
+Note: If you begin an attack with a skill, you will
+have to click again or press "<color=fdb602>~</color>" to start the 
+auto-attack.
+}
+
+code 11000
+{
+You're not going to find the Spider Larvae 
+standing around here. Get going.
+
+Do you wish to hear about the attack method
+once more?
+
+
+
+}
+
+code 20000
+{
+Well, you actually did it! It wasn't a hard task, 
+but looking at you I had my doubts you could 
+even manage something so simple. I'll get you 
+another job - something that won't kill you, but 
+maybe a little harder? How's that? Oh, and 
+here.... take this reward. 
+
+
+
+}
+
+code 20001
+{
+What washes off bug guts?
+}
+
+</cate>
+
+<cate> 1482
+code 11
+{
+Wiping Out Spiders
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Wiping Out Spiders
+
+<color=c1c1ff><font=4>Details</color></font>
+No sense smashing babies, when the parents 
+are running around free. Time to kill <color=fdb602>10 Spiders</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You've wiped out <COUNT1>/10 Spiders.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Spine Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Qualifying Exam</color></font>
+
+I had to kill a bunch of baby spiders. Big deal. 
+I'm glad that is over. I had to lick my hands 
+clean, after.
+
+<color=c1c1ff><font=4>Wiping Out Spiders</color></font>
+
+After the babies, I get to kill the adults. 
+Messier, but more fun. I like the way they splat 
+when I hammer my fist down on them!
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+You're not ready for Spiders. Level up some.
+}
+
+code 110
+{
+You're going to have to learn to manage inventory.
+Make room.
+}
+
+code 150
+{
+I'm not ready to give you a task this dangerous... 
+yet.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 200
+{
+You've obliterated <COUNT1>/10 Spiders.
+}
+
+code 201
+{
+[message]You've eliminated all the Spiders.
+}
+
+code 1100
+{
+Make some damn room, fool. You can't carry 
+anthing more.
+}
+
+code 10000
+{
+You're still a scrawny excuse for a warrior, 
+but you did what I told you to do, so let's see 
+if you can keep it up. I won't waste time on you 
+if you don't. Just kill 10 Spiders, I don't give a 
+lizard fart how. Got it?
+
+
+
+}
+
+code 10001
+{
+Got it. I hope I grow up to be just like you.
+}
+
+code 10002
+{
+I'm still digesting those larvae. Maybe later.
+}
+
+code 10010
+{
+Calm down, now, boy. Now answer me. Did you 
+feel yellow light covering your whole body while 
+you were fighting?
+
+
+
+}
+
+code 10011
+{
+Yes, I did.
+}
+
+code 10020
+{
+You'll be feeling sorry for yourself soon enough.
+}
+
+code 10100
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these goddamn Pitborn mutants that're
+plaguing Haran.
+
+
+
+}
+
+code 10101
+{
+That means I became stronger, right?
+}
+
+code 10110
+{
+Here's how it works, rookie:
+
+If you look on the bottom of the screen, you
+will see an icon labeled "Status."
+Click on that, or press the shortcut "<color=fdb602>C</color>."
+
+The <color=fdb602>Character Status Window</color> should appear.
+Do you see it?
+In the center, there are gauges <color=fdb602>Strength</color>,
+<color=fdb602>Dexterity</color>,<color=fdb602>Health</color>, <color=fdb602>Spirit</color>. They are called <color=fdb602>Stats,</color>
+<color=ffffff>and what they display are your</color><color=fdb602> Stat points.</color>
+<color=fdb602>Every time you level up, you gain 5 </color>Stat points.
+You can change your character's effectiveness
+in various ways by how you distribute those
+points.  
+
+
+
+}
+
+code 10111
+{
+Okay.
+}
+
+code 10120
+{
+Oh, and the important thing is...
+the effect of each applied Stat point differs by
+character class. You can never retrieve your
+Stat points once you've distributed them.
+
+Well.... there is a way, but it can only happen 
+once... so don't think about it right now.
+}
+
+code 11000
+{
+You will have to work harder to find and kill the 
+Spiders. Do not fail. I have no patience for 
+failure. And show no fear. The Bagi do not know 
+fear. Better death than cowardice. Remember 
+that, youngling. 
+}
+
+code 20000
+{
+You have done a passable job. 
+Did you know fear? 
+Did you miss your momma? 
+
+No? Then take your reward.
+
+
+
+}
+
+code 20001
+{
+Come on. Give me more.
+}
+
+</cate>
+
+<cate> 1483
+code 11
+{
+Introduction Letter
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Introduction Letter
+
+<color=c1c1ff><font=4>Details</color></font>
+
+
+Visit <color=fdb602>Adrian</color> at <color=fdb602>North Ares</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Martial Arts Mastery</color>
+
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I have to go squash some spider babies. Are they 
+kidding? What do they think I am, some weak-
+ass Incar?
+
+<color=c1c1ff>Wiping Out Spiders</color>
+
+I hope they send me after something with red 
+meat on its bones. Crushing spiders don't even 
+make me breathe hard.
+
+<color=c1c1ff>Introduction Letter</color>
+
+At last I have left the boring castle and can 
+start busting heads and causing a little carnage 
+in Ares. 
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 150
+{
+I want to ask you of this...
+but you are not ready for what I want to ask.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100
+{
+I don't think the reward I'm about to give will fit
+because your bag is full.
+
+Get rid of some loads and come back to me.
+}
+
+code 10000
+{
+You have gotten your hands sticky with the
+juices
+of the spiders and their young. But these posed
+no
+real threat, and you have yet to prove your
+worth. Do you understand me? You are nothing
+more than a maggot with delusions until you truly
+prove yourself. But you've earned your chance
+to
+show your worth.... to kill or to die.
+
+You will go to North Ares, and there you will seek
+the soldier named Adrian. Do as he tells you, and
+if
+you survive his tests, you may come back to me
+for further training. If not, of course, you will
+be dead.
+
+
+
+}
+
+code 10001
+{
+You worry like a woman. I'll do it.
+}
+
+code 10002
+{
+No. Got a spider leg stuck in my throat.
+}
+
+code 10010
+{
+You fight like an Incar, but you'll learn. Go to 
+Ares and find Adrian.
+}
+
+code 10020
+{
+You have to learn to chew, sonny. Then you 
+can learn to fight.
+}
+
+code 11000
+{
+Once you get to Ares, you'll be out of the 
+}
+
+code 20000
+{
+What the hell are you? Another half-assed
+weakling the skill master sent along to get killed?
+Not my problem. Step on up. Tell you what, I'll
+toss you a bone. Try this, it might make you hit
+sh*t a little harder. You'll need it!
+
+
+
+}
+
+code 20001
+{
+Martial Arts Mastery
+}
+
+</cate>
+
+<cate> 1490
+code 1
+{
+Defending Morte
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+They told me to kill some squishy bugs that 
+crunch when you punch 'em. Makes a mess and 
+smells bad, but I don't care. Killin' is killin'. 
+
+<color=c1c1ff>Wiping Out Mofas</color>
+
+Now that was a total pain in the ass, swatting 
+at those flying Mofas. But they squish even 
+easier than the blaveruses.
+
+<color=c1c1ff>Introduction Letter</color>
+
+Whew. Finally I can stretch my legs and do 
+some serious killing in Morte. Castles are too 
+tame and they smell like humans, and worse.
+}
+
+</cate>
+
+<cate> 1491
+code 11
+{
+Qualifying Exam
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+The whole f-ing world is full of monsters. Some say it's
+from a pit or something. Big hole in the ground. I don't
+know, but if there's something to kill, I'm in. I heard the
+<color=fdb602>Skill Master</color> is trying to gather as many people as possible
+to defend Loa castle. So here I am.
+
+He doesn't know who I am, so he puts me to a stupid
+test... killing <color=fdb602>10 Blaveruses</color>, crunchy little bugs that try to
+nibble your ankles. Nothing to bother me, but he seems to
+think it's going to show him what I'm made of. What a
+fool.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've caught <COUNT1>/10 Blaveruses.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+They told me to kill some squishy bugs that 
+crunch when you punch 'em. Makes a mess and 
+smells bad, but I don't care. Killin' is killin'. 
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+You're not hot sh*t yet. Level up, fool.
+}
+
+code 150
+{
+You couldn't out-punch a fart. Come back later.
+
+[Req. Level] <color=fdb602>Level 2</color>
+}
+
+code 200
+{
+You've killed <COUNT1>/10 Blaveruses.
+}
+
+code 201
+{
+[message]You've destroyed all the Blaveruses.
+}
+
+code 10000
+{
+I watched you swagger up here, youngster, 
+like you are some scary dude, eh? I'll let you in 
+on a secret. You are lower than the lowest
+ worm in a rotten apple. You're beneath the 
+scum on a pisspot. Got that? 
+
+So if you want training, you'll do as I say, and 
+maybe you'll live long enough to be what you 
+think you already are. 
+
+Because you are so inexperienced, I will be easy
+ on you. I don't think you are going to make it, 
+though. Tell you what, do you think you could 
+manage to kill 10 Blaveruses? Or would you 
+rather just take out the garbage? It smells 
+worse - a little - but it's not as dangerous to a 
+fledgling like you. 
+
+
+
+}
+
+code 10001
+{
+I'll kill the blaveruses, whatever they are.
+}
+
+code 10002
+{
+The whole deal is garbage. Forget it.
+}
+
+code 10010
+{
+There are two types of fighting method:
+Mode A and Mode B type. There are some 
+differences between them.
+
+
+
+
+}
+
+code 10011
+{
+What is Mode A?
+}
+
+code 10012
+{
+What is Mode B?
+}
+
+code 10020
+{
+Your mama was right. You ARE a loser!
+}
+
+code 10100
+{
+In Mode A, initiate attacks by
+<color=fdb602>double-left-clicking</color> a monster, or by
+<color=fdb602>right-clicking </color>to initiate an attack with a
+selected skill. You will have to click again to begin
+auto-attacking.
+
+You can also press the "<color=fdb602>~</color>" key to begin auto-
+attacking any current target.
+
+To use skills in Mode A, first click the <color=fdb602>icon of</color> <color=fdb602>the
+skill</color> you wish to use, or select the <color=fdb602>shortcuts
+(1~6)</color> and <color=fdb602>right click </color>to initiate the selected skill.
+Note that some skills require a target to be
+selected before they will work, but skills that
+work on your character will be initiated when you
+right-click.
+}
+
+code 10200
+{
+For Mode B you can <color=fdb602>double-left click</color> on a 
+monster, or click once to select, then press the 
+"<color=fdb602>~</color>" key to begin attacking.
+
+To use skills in Mode B, press one of the 
+<color=fdb602>shortcut keys (1~6)</color> to initiate the skill.
+
+Note: If you begin an attack with a skill, you will
+have to click again or press "<color=fdb602>~</color>" to start the 
+auto-attack.
+}
+
+code 11000
+{
+Blaveruses should be easily found outside of
+the town.
+Hurry and catch them.
+
+Do you wish to hear about the attack method
+once more?
+
+
+
+}
+
+code 20000
+{
+Good work.
+Now I can assign you to bigger works.
+But before that, I will reward you for your work.
+
+Take it.
+
+
+
+}
+
+code 20001
+{
+Thank you.
+}
+
+</cate>
+
+<cate> 1492
+code 11
+{
+Wiping Out Mofas
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Wiping Out Mofas
+
+<color=c1c1ff><font=4>Details</color></font>
+Moths! I have to kill moths. They call them 
+Mofas, and they're pretty big, but get real. 
+What can a moth do to me, other than get its 
+guts all over me? Ugh. I hate bugs. But I have 
+to go kill <color=fdb602>10 Mofas</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=fdb602>You've caught <COUNT1>/10 Mofas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Cestus</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+They told me to kill some squishy bugs that 
+crunch when you punch 'em. Makes a mess and 
+smells bad, but I don't care. Killin' is killin'. 
+
+<color=c1c1ff>Wiping Out Mofas</color>
+
+Now that was a total pain in the ass, swatting at 
+those flying Mofas. But they squish even easier 
+than the blaveruses.
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+You need to build up your skills before I give you 
+another test.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've caught <COUNT1>/10 Mofas.
+}
+
+code 201
+{
+[message]You've caught all Mofas.
+}
+
+code 1100
+{
+You need to learn about your inventory. You can't
+get a reward if it's full already.
+}
+
+code 10000
+{
+Oh... I think you have a little blaverus belly 
+stuck in your belly button. No matter. At least 
+you got through that, though my garbage still 
+needs to be taken out. 
+
+But we do have a little Mofa problem, so I'm 
+going to send you out to squash a few of them. 
+Nasty biting giant moths will nibble fools like you 
+to death. Watch your back, sonny. I'll make it 
+easy on you. Just kill ten of the mofos... er..... 
+Mofas. 
+
+
+
+}
+
+code 10001
+{
+Very funny. I'll squish me a few flappers.
+}
+
+code 10002
+{
+I'm waiting for something red-blooded. No.
+}
+
+code 10010
+{
+Mofos. Get it? Never mind. Just tell me, did you 
+feel yellow light covering your whole
+body while you were fighting?
+
+
+
+}
+
+code 10011
+{
+Yes, I did.
+}
+
+code 10020
+{
+You'll be feeling sorry for yourself soon enough.
+}
+
+code 10100
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these goddamn Pitborn mutants that're
+plaguing Haran.
+
+
+
+}
+
+code 10101
+{
+That means I became stronger, right?
+}
+
+code 10110
+{
+Here's how it works, rookie:
+
+If you look on the bottom of the screen, you
+will see an icon labeled "Status."
+Click on that, or press the shortcut "<color=fdb602>C</color>."
+
+The <color=fdb602>Character Status Window</color> should appear.
+Do you see it?
+In the center, there are gauges <color=fdb602>Strength</color>,
+<color=fdb602>Dexterity</color>,<color=fdb602>Health</color>, <color=fdb602>Spirit</color>. They are called <color=fdb602>Stats,</color>
+<color=ffffff>and what they display are your</color><color=fdb602> Stat points.</color>
+<color=fdb602>Every time you level up, you gain 5 </color>Stat points.
+You can change your character's effectiveness
+in various ways by how you distribute those
+points.  
+
+
+
+}
+
+code 10111
+{
+Okay.
+}
+
+code 10120
+{
+Oh, and the important thing is...
+the effect of each applied Stat point differs by
+character class. You can never retrieve your
+Stat points once you've distributed them.
+
+Well.... there is a way, but it can only happen 
+once... so don't think about it right now.
+}
+
+code 11000
+{
+You can't miss the Mofas. They are flying around 
+all over the freaking place. Just ground a few of 
+them... into the dirt if possible. I'll be waiting, if 
+you actually manage to survive the challenge. 
+Mofas may not look dangerous, but for a 
+beginner like you, they can bite harder than 
+blaveruses. 
+}
+
+code 20000
+{
+Well, you're covered in insect crap. What did 
+you do, hold them in one hand and smash them 
+with the other? You know, that's actually pretty 
+cool. Here. Take your reward.
+
+
+
+}
+
+code 20001
+{
+Thank you.
+}
+
+</cate>
+
+<cate> 1493
+code 11
+{
+Introduction Letter
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Introduction Letter
+
+<color=c1c1ff><font=4>Details</color></font>
+Wow. I proved I could handle beetles and moths. 
+Now I am finally getting out to see the world. 
+I'm supposed to find some soldier in North Morte. 
+He's called Julian. Wonder what he wants. 
+
+Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Martial Arts Mastery</color>
+
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+They told me to kill some squishy bugs that 
+crunch when you punch 'em. Makes a mess and 
+smells bad, but I don't care. Killin' is killin'. 
+
+<color=c1c1ff>Wiping Out Mofas</color>
+
+Now that was a total pain in the ass, swatting 
+at those flying Mofas. But they squish even 
+easier than the blaveruses.
+
+<color=c1c1ff>Introduction Letter</color>
+
+Whew. Finally I can stretch my legs and do 
+some serious killing in Morte. Castles are too 
+tame and they smell like humans, and worse.
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+You can't walk before you crawl. Get some levels.
+}
+
+code 150
+{
+I'm busy. I'll give you someting new when you've
+gained some more experience.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 110
+{
+How hard is it to drop something every once in a
+while and clear your inventory?
+}
+
+code 1100
+{
+What are you doing carrying all that crap? Make
+some room if you want this.
+}
+
+code 10000
+{
+Don't think you've proved anything yet, rookie. 
+The next step will take you out of the cradle and 
+into the big, bad dangerous world. Are you 
+ready? Yes? No? Doesn't matter to me. Succeed 
+or die. Return or don't. 
+
+What? Oh... yes.... go to North Morte and find 
+Julian. He will tell you what to do next. 
+
+
+
+}
+
+code 10001
+{
+Big bad dangerous... that's for me.
+}
+
+code 10002
+{
+I like it here near the castle. Maybe later.
+}
+
+code 10010
+{
+Once you arrive at Morte forest, head West.
+Look for Julian. Beat it!
+
+
+
+}
+
+code 10020
+{
+Are you sure your mother wasn't a weakling 
+Incar?
+}
+
+code 11000
+{
+You'll find Morte is far more wild than Loa. Keep 
+your eyes open and your fists closed. Try not to
+die.
+}
+
+code 20000
+{
+You have to be kidding? A skill master sent you? 
+Look at you? You wouldn't scare a lizardman 
+grandfather with no teeth and a wooden tail. 
+Hey, I tell you what. You got a kinda stupid, lost 
+expression on your face. Makes me feel like your 
+gods be damned parent. Here, take this.
+
+
+
+}
+
+code 20001
+{
+Martial Arts Mastery
+}
+
+</cate>
+
+<cate> 1500
+code 1
+{
+Secret Letter of Zodiac (B)
+}
+
+code 13
+{
+<color=c1c1ff>The Truth Revealed</color>
+
+I saw some intriguing references in the letter Berks
+showed me.
+
+"Relics of Foreign Realms" contains some hints about the
+location of a gateway that connects Haran with the outer
+reaches of the Abyss. It also mentions some powerful
+artifacts that have been catalogued by scholars, including
+Rondeau Deva, the "Helm of Firmament" which is said to
+have the gods' own powers and the names of 12 gods
+inscribed on its circumference.
+
+Finally, there was mention of one Davich, known as "the
+Devil of Terror." This letter suggests that Davich is not a
+legend, after all, but a real horror of the Abyss.
+Unfortunately, it is this same "Devil of Terror" that I had
+to meet and defeat.
+
+I have survived the horror the terror that this monster
+inflicts on his victims. Well, the motherf8cker won't be
+scaring anybody again, but I've got a few new scars to
+remember him by. Screw it. He's toast and the helm will
+hide the scars!
+}
+
+</cate>
+
+<cate> 1501
+code 11
+{
+The Truth Revealed
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Secret Letter of Zodiac
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Truth Revealed
+
+<color=c1c1ff><font=4>Details</color></font>
+Helicita, from the Order of the Incar, has sent 
+the Secret Letter of Zodiac to Loa. Being secret, 
+of course, it is only to be shown to those few 
+chosen heroes who are deemed trustworthy 
+and stable enough to help us in our secret 
+missions. This letter is of particular sensitivity, 
+Bagi, because it contains the kill order for 
+Davich, known as the "Devil of Terror." Only a
+killer such as you could face such a terrible 
+nemesis. He is no mere enemy, but a captain of 
+the Abyss. 
+
+Your mission will be to kill the monster, Davich, 
+and retrieve the magical artifact, mentioned in 
+the letter - the Rondeau Deva, also known as 
+the Helm of Firmament. It is said to be imbued 
+with godlike powers. If you should succeed, the 
+Incar will grant you the helm as it is the removal 
+of Davich that they desire. 
+
+Kill <color=fdb602>Davich</color>, the Devil of Terror, in the <color=fdb602>second </color>
+<color=fdb602>floor of Castor Cave</color>, and return to <color=fdb602>me</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Davich.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Helmet of Firmament (Rondeau Deva)</color>
+
+
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Truth Revealer</color></font>
+I saw some intriguing references in the letter Berks
+showed me.
+
+"Relics of Foreign Realms" contains some hints about the
+location of a gateway that connects Haran with the outer
+reaches of the Abyss. It also mentions some powerful
+artifacts that have been catalogued by scholars, including
+Rondeau Deva, the "Helm of Firmament" which is said to
+have the gods' own powers and the names of 12 gods
+inscribed on its circumference.
+
+Finally, there was mention of one Davich, known as "the
+Devil of Terror." This letter suggests that Davich is not a
+legend, after all, but a real horror of the Abyss.
+Unfortunately, it is this same "Devil of Terror" that I had
+to meet and defeat.
+
+I have survived the horror the terror that this monster
+inflicts on his victims. Well, the motherf8cker won't be
+scaring anybody again, but I've got a few new scars to
+remember him by. Screw it. He's toast and the helm will
+hide the scars!
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+You are not even qualified to know about this
+quest. Gain some experience.
+}
+
+code 102
+{
+You've finished the Davich Quest.
+}
+
+code 103
+{
+By now you should know you can't add to a full
+inventory.
+}
+
+code 1000
+{
+The Incar and the Bagi make peace rarely, 
+but in this case you go with the full blessing 
+of the magical order and their special gods. 
+
+
+
+}
+
+code 1010
+{
+Your bravery is only matched by your foolish 
+self-confidence. However, your chances of 
+success in this venture are below the horizon 
+of feasibility.
+
+[Req. Level] <color=fdb602>Level 60</color>
+}
+
+code 1020
+{
+You Bagi have little regard for the material 
+world, it is true, but surely you would drop 
+something from your overloaded inventory to 
+accept this godly helm? 
+}
+
+code 10000
+{
+All right. Are you looking for a chance to be
+useful, bagi? You will have to pay attention. Can
+you read? Yes? Marvellous. You are rare among
+your savage race, then.
+
+I will show you Helcita's letter, but first I will
+explain something of what you must know. This
+letter is from the Secret Order of the Incar. It
+is not to be seen by just anyone. If you agree to
+this request, you will risk your life in a battle of
+extreme consequences to Haran. You must be
+ready to face the darkest of forces. Shall I
+proceed, bagi?
+
+
+
+}
+
+code 10001
+{
+The bagi know no fear.
+}
+
+code 10002
+{
+Why help the white flesh of the Incars? I will
+not.
+}
+
+code 10010
+{
+You are indeed as brave as you are ugly. 
+Please, take no offense, for that is quite a 
+compliment. Take this letter and open the seal. 
+It is only for the true hero who has chosen the 
+path of service to Haran. 
+
+
+
+}
+
+code 10011
+{
+Reading the letter.
+}
+
+code 10020
+{
+You bagi can't see past your own dicks 
+sometimes. You had the chance to be a hero, 
+and now you are only a brutal fool. 
+}
+
+code 10100
+{
+This letter is for the chosen. We are the 
+Guardians of Trieste, and we speak to the 
+descendants of the heros who overcame the 
+curse of Karon! Though no love exists between
+your kind and ours in the world, we Zodiac of 
+Incar have always
+remembered your courage and sacrifice, and 
+we seek that courage and sacrifice once again in 
+the service of all that is good.
+
+The past speaks of the glory of your misshapen 
+race, but it is now that you will prove it again. 
+In our researches, we have discovered a 
+weakness in the barriers that keep the Abyss 
+forever closed to us, and it is that weakness we 
+seek. The "Relics of the Foreign Realm" speaks 
+of this place, of Davich, the "Devil of Terror" 
+and of the Rondeau Deva, also called the "Helm 
+of Firmament." 
+
+The Helm carries the secret, and its secret will 
+reveal the location we seek. But to obtain the 
+Rondeau Deva, it will be necessary to face 
+Davich and destroy him. Terror is his weapon, 
+and most mortals would quiver and fall before 
+him, but your kind have great fortitude and 
+know no fear. We are counting on your courage 
+and your powerful weapons to defeat Davich 
+and bring us the Rondeau Deva. 
+
+When we have read the inscriptions hidden in 
+the Helm, it will be yours, with our gratitude. 
+
+With Davich removed from our path, we will 
+mount a great campaign against the immortal 
+Karon himself. 
+
+Do not go with too much confidence, however. 
+The path ahead may be the darkest path 
+known - a pit of fire that
+will burn your soul.
+
+Davich is the overseer of the relic in Castor, and
+has armed himself with the eyes of Karon. He 
+maintains a world of fear, lies and illusion.
+Destroy this Lord of Darkness and clear out all
+the lies that have bewildered us so far.
+
+
+May Helion's blessing be with the hero who
+stands for the truth, justice, and peace of this
+realm!
+
+- Zodiac, Iron Teracle
+}
+
+code 20000
+{
+You have proved that your race was not a 
+terrible accident, but part of great Helion's plan 
+for Haran. Have you found the secret of the 
+Helm? 
+
+
+
+}
+
+code 20001
+{
+This is what you seek. Here, take it.
+}
+
+code 20010
+{
+              <img screen=questwin index=97 width=100 height=100>
+
+
+
+
+
+
+   In the center of the relic, the word <color=fdb602>Crespo</color> is
+  written.
+
+
+
+}
+
+code 20011
+{
+So this is the secret of the relic. Surely the 
+Zodiac will understand its meaning.
+}
+
+code 20100
+{
+We have continually searched for Karon's Gate,
+ but it remained hidden from us. I believe the 
+clue on this relic will allow us to search and find 
+it's location. You have given us a sliver of hope, 
+bagi, and we extend our gratitude and the 
+Rondeau Deva, the "Helm of Firmament."
+
+
+}
+
+code 20101
+{
+It is good. 
+}
+
+</cate>
+
+<cate> 1510
+code 1
+{
+Secret Letter of Zodiac (L)
+}
+
+code 13
+{
+<color=c1c1ff>The Truth Revealed</color>
+
+I saw some intriguing references in the letter Berks
+showed me.
+
+"Relics of Foreign Realms" contains some hints about the
+location of a gateway that connects Haran with the outer
+reaches of the Abyss. It also mentions some powerful
+artifacts that have been catalogued by scholars, including
+Casque Lie Deva, the "Helm of Firmament" which is said to
+have the gods' own powers and the names of 12 gods
+inscribed on its circumference.
+
+Finally, there was mention of one Mevshuta, known as
+"the Devil of Terror." This letter suggests that Mevshuta is
+not a legend, after all, but a real horror of the Abyss.
+Unfortunately, it is this same "Devil of Terror" that I had
+to meet and defeat.
+
+I have survived the horror the terror that this monster
+inflicts on his victims. Well, the motherf8cker won't be
+scaring anybody again, but I've got a few new scars to
+remember him by. Screw it. He's toast and the helm will
+hide the scars!
+}
+
+</cate>
+
+<cate> 1511
+code 11
+{
+The Truth Revealed
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Secret Letter of Zodiac (L)
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Truth Revealed
+
+<color=c1c1ff><font=4>Details</color></font>
+Helicita, from the Order of the Incar, has sent 
+the Secret Letter of Zodiac to Loa. Being secret, 
+of course, it is only to be shown to those few 
+chosen heroes who are deemed trustworthy and 
+stable enough to help us in our secret missions. 
+This letter is of particular sensitivity, Bagi, 
+because it contains the kill order for Mevshuta, 
+known as the "Devil of Terror." Only a killer 
+such as you could face such a terrible nemesis. 
+He is no mere enemy, but a captain of the Abyss. 
+
+Your mission will be to kill the monster, Mevshuta, 
+and retrieve the magical artifact, mentioned in 
+the letter - the Casque Lie Deva, also known as 
+the Helm of Firmament. It is said to be imbued 
+with godlike powers. If you should succeed, the 
+Incar will grant you the helm as it is the removal 
+of Davich that they desire. 
+
+Kill <color=fdb602>Mevshuta</color>, the Devil of Terror, in the <color=fdb602>second </color>
+<color=fdb602>floor of Castor Cave</color>, and return to <color=fdb602>me</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Mevshuta.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Helmet of Firmament (Casque Lie Deva)</color>
+
+
+}
+
+code 13
+{
+<color=c1c1ff>The Truth Revealed</color>
+
+I saw some intriguing references in the letter Berks
+showed me.
+
+"Relics of Foreign Realms" contains some hints about the
+location of a gateway that connects Haran with the outer
+reaches of the Abyss. It also mentions some powerful
+artifacts that have been catalogued by scholars, including
+Casque Lie Deva, the "Helm of Firmament" which is said to
+have the gods' own powers and the names of 12 gods
+inscribed on its circumference.
+
+Finally, there was mention of one Mevshuta, known as
+"the Devil of Terror." This letter suggests that Mevshuta is
+not a legend, after all, but a real horror of the Abyss.
+Unfortunately, it is this same "Devil of Terror" that I had
+to meet and defeat.
+
+I have survived the horror the terror that this monster
+inflicts on his victims. Well, the motherf8cker won't be
+scaring anybody again, but I've got a few new scars to
+remember him by. Screw it. He's toast and the helm will
+hide the scars!
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+You are not even qualified to know about this
+quest. Gain some experience.
+}
+
+code 102
+{
+You've finished the Mevshuta Quest.
+}
+
+code 103
+{
+By now you should know you can't add to a full
+inventory.
+}
+
+code 1000
+{
+The Incar and the Bagi make peace rarely, but
+in this case you go with the full blessing of the 
+magical order and their special gods. 
+
+
+
+}
+
+code 1010
+{
+Your bravery is only matched by your foolish 
+self-confidence. However, your chances of 
+success in this venture are below the horizon 
+of feasibility.
+
+[Req. Level] <color=fdb602>Level 60</color>
+}
+
+code 1020
+{
+You Bagi have little regard for the material 
+world, it is true, but surely you would drop 
+something from your overloaded inventory to 
+accept this godly helm? 
+}
+
+code 10000
+{
+All right. Are you looking for a chance to be
+useful, bagi? You will have to pay attention. Can
+you read? Yes? Marvellous. You are rare among
+your savage race, then.
+
+I will show you Helcita's letter, but first I will
+explain something of what you must know. This
+letter is from the Secret Order of the Incar. It
+is not to be seen by just anyone. If you agree to
+this request, you will risk your life in a battle of
+extreme consequences to Haran. You must be
+ready to face the darkest of forces. Shall I
+proceed, bagi?
+
+
+
+}
+
+code 10001
+{
+The bagi know no fear.
+}
+
+code 10002
+{
+Why help the white flesh of the Incars? I will
+not.
+}
+
+code 10010
+{
+You are indeed as brave as you are ugly. 
+Please, take no offense, for that is quite a 
+compliment. Take this letter and open the seal. 
+It is only for the true hero who has chosen the 
+path of service to Haran. 
+
+
+
+
+
+}
+
+code 10011
+{
+Reading the letter.
+}
+
+code 10020
+{
+You bagi can't see past your own dicks 
+sometimes. You had the chance to be a hero, 
+and now you are only a brutal fool. 
+}
+
+code 10100
+{
+This letter is for the chosen. We are the 
+Guardians of Trieste, and we speak to the 
+descendants of the heros who overcame the 
+curse of Karon! Though no love exists between 
+your kind and ours in the world, we Zodiac of 
+Incar have always
+remembered your courage and sacrifice, and 
+we seek that courage and sacrifice once again 
+in the service of all that is good.
+
+The past speaks of the glory of your misshapen 
+race, but it is now that you will prove it again. 
+In our researches, we have discovered a 
+weakness in the barriers that keep the Abyss 
+forever closed to us, and it is that weakness 
+we seek. The "Relics of the Foreign Realm" 
+speaks of this place, of Mevshuta, the "Devil of 
+Terror" and of the Casque Lie Deva, also called 
+the "Helm of Firmament." 
+
+The Helm carries the secret, and its secret will 
+reveal the location we seek. But to obtain the 
+Casque Lie Deva, it will be necessary to face 
+Mevshuta and destroy him. Terror is his weapon, 
+and most mortals would quiver and fall before 
+him, but your kind have great fortitude and 
+know no fear. We are counting on your courage 
+and your powerful weapons to defeat Mevshuta 
+and bring us the Casque Lie Deva. 
+
+When we have read the inscriptions hidden in 
+the Helm, it will be yours, with our gratitude. 
+
+With Mevshuta removed from our path, we will 
+mount a great campaign against the immortal 
+Karon himself. 
+
+Do not go with too much confidence, however. 
+The path ahead may be the darkest path 
+known - a pit of fire that
+will burn your soul.
+
+Mevshuta is the overseer of the relic in Castor, 
+and has armed himself with the eyes of Karon. 
+He maintains a world of fear, lies and illusion.
+Destroy this Lord of Darkness and clear out all
+the lies that have bewildered us so far.
+
+
+May Helion's blessing be with the hero who
+stands for the truth, justice, and peace of this
+realm!
+
+- Zodiac, Iron Teracle
+}
+
+code 20000
+{
+You have proved that your race was not a 
+terrible accident, but part of great Helion's plan 
+for Haran. Have you found the secret of the 
+Helm? 
+
+
+}
+
+code 20001
+{
+This is what you seek. Here, take it.
+}
+
+code 20010
+{
+              <img screen=questwin index=97 width=100 height=100>
+
+
+
+
+
+
+   In the center of the relic, the word <color=fdb602>Crespo</color> is
+  written.
+
+
+
+
+}
+
+code 20011
+{
+So this is the secret of the relic. Surely the 
+Zodiac will understand its meaning.
+}
+
+code 20100
+{
+We have continually searched for Karon's Gate, 
+but it remained hidden from us. I believe the 
+clue on this relic will allow us to search and find 
+it's location. You have given us a sliver of hope, 
+bagi, and we extend our gratitude and the 
+Casque Lie Deva, the "Helm of Firmament."
+
+
+
+}
+
+code 20101
+{
+It is good. 
+}
+
+</cate>
+
+<cate> 1520
+code 1
+{
+What is a Commissioned Quest?
+}
+
+</cate>
+
+<cate> 1521
+code 11
+{
+What is a Commissioned Quest?
+}
+
+code 1000
+{
+Sometimes there are tasks that must be done, 
+but perhaps the person who needs the task 
+done is busy or hard to find. So they list their 
+task at the Commission Center. Any hero can 
+visit the Commission Center to find quests that 
+match their level and experience. 
+
+Most Commissioned Quests involve hunting or 
+collecting items, however it is always good to 
+watch the Commission Center in case something 
+new comes up. 
+
+How It Works
+First, <color=fdb602>you pay certain amount of DIL</color>
+<color=fdb602> to receive the quest</color>.
+If you resign the quest, <color=fdb602>your commission </color>
+<color=fdb602>payment will not be refunded back</color>.
+
+Note that Commissioned Quests are not 
+recorded in the quest journal.
+
+
+
+}
+
+code 1010
+{
+When you have successfully completed a quest, 
+you can receive random rewards for completion 
+by returning to the Commission Center from 
+which the quest originated. 
+
+
+
+}
+
+code 1020
+{
+Random rewards refers to a system in which
+the user will randomly receive 1 of 4 rewards.
+
+
+
+}
+
+code 1001
+{
+Where do I get the reward?
+}
+
+code 1002
+{
+Random rewards?
+}
+
+code 1003
+{
+To main
+}
+
+</cate>
+
+<cate> 1530
+code 1
+{
+What is a Commissioned Quest?
+}
+
+</cate>
+
+<cate> 1531
+code 11
+{
+What is a Commissioned Quest?
+}
+
+code 1000
+{
+Sometimes there are tasks that must be done, 
+but perhaps the person who needs the task 
+done is busy or hard to find. So they list their 
+task at the Commission Center. Any hero can 
+visit the Commission Center to find quests that 
+match their level and experience. 
+
+Most Commissioned Quests involve hunting or 
+collecting items, however it is always good to 
+watch the Commission Center in case something 
+new comes up. 
+
+How It Works
+First, <color=fdb602>you pay certain amount of DIL</color>
+<color=fdb602> to receive the quest</color>.
+If you resign the quest, <color=fdb602>your commission </color>
+<color=fdb602>payment will not be refunded back</color>.
+
+Note that Commissioned Quests are not 
+recorded in the quest journal.
+
+
+
+
+}
+
+code 1010
+{
+When you have successfully completed a quest, 
+you can receive random rewards for completion 
+by returning to the Commission Center from 
+which the quest originated. 
+
+
+
+
+}
+
+code 1020
+{
+Random rewards refers to a system in which
+the user will randomly receive 1 of 4 rewards.
+
+
+
+}
+
+code 1001
+{
+Where do I get the reward?
+}
+
+code 1002
+{
+Random rewards?
+}
+
+code 1003
+{
+To main
+}
+
+</cate>
+
+<cate> 1540
+code 1
+{
+[Lv 102] Redistribution of Wings
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Redistribution of Wings</color></font>
+
+OK. As soon as I lost my wings, I knew it was a 
+big mistake. I went back to Hosea and asked if 
+I could get a new set. Well, he said I could, but 
+it would cost me <color=fdb601>25,000,000 DIL</color>. I would have 
+paid twice as much, so I said yes, but he told 
+me this was a one-time offer, and if I screwed 
+up again, I could forget it. No more wings for 
+me. So, I am going to be sure I don't lose these. 
+
+}
+
+</cate>
+
+<cate> 1541
+code 11
+{
+Redistribution of Wings
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Redistribution of Wings
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Redistribution of Wings
+
+<color=c1c1ff><font=4>Details</color></font>
+It's hard to imagine how dumb you have to be 
+to lose your wings, especially considering how 
+hard you worked for them, but there you go. 
+You were just that dumb, and it's lucky for you 
+that Hosea is pretty generous. For the paltry 
+price of  <color=fdb602>offering of 25,000,000 DIL</color>, he said 
+you could buy a replacement pair, but only this 
+once. Lose them again and you're sh*t out of 
+luck.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Hosea.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Wings of Holiness</color>
+<color=01ff00>Segita Hunter: Wings of the Wind</color>
+<color=00ff00>Incar Magician: Wings of the Sun</color>
+<color=01ff00>Vicious Summoner: Wings of Evil Spirit</color>
+<color=00ff00>Segnale : Wings of Spirit</color>
+<color=01ff00>Bagi Warrior: Wings of the Beast</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Redistribution of Wings</color></font>
+
+OK. As soon as I lost my wings, I knew it was a 
+big mistake. I went back to Hosea and asked if 
+I could get a new set. Well, he said I could, but 
+it would cost me <color=fdb601>25,000,000 DIL</color>. I would have 
+paid twice as much, so I said yes, but he told me 
+this was a one-time offer, and if I screwed up 
+again, I could forget it. No more wings for me. 
+So, I am going to be sure I don't lose these. 
+
+}
+
+code 99
+{
+[message]The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+Level alert. Too low to continue!
+}
+
+code 110
+{
+Inventory alert! Out of space!
+}
+
+code 300
+{
+Cash alert! Not enough dil.
+}
+
+code 1000
+{
+The sun god Helion has instructed me to tell you
+ that your level is too low for his blessing in this 
+case.
+
+[Req. Level] 102
+}
+
+code 1100
+{
+I wonder how badly you really want these wings, 
+if you can't even make a little space for them in 
+your inventory. Are you really serious?
+}
+
+code 3000
+{
+What? Are you trying to short change me? 
+Bring the required amount of go wingless.
+
+[Req. DIL] 25,000,000 DIL
+}
+
+code 10000
+{
+Fools who lose their wings may have one 
+chance for redemption, but one only. Have 
+you lost your wings? Do you wish them to be 
+replaced this once?
+
+
+
+}
+
+code 10001
+{
+I'm not exactly flying here. I want my wings
+back!
+}
+
+code 10002
+{
+I'm fine.
+}
+
+code 10010
+{
+How in all the 12 hells of the Abyss did you lose 
+your wings?
+I'll give you one more opportunity.
+
+[You need <color=fdb601>25,000,000 DIL</color> for wing
+redistribution.]
+
+
+
+}
+
+code 10020
+{
+You have your wings, don't you?
+Make no mistakes and you will 
+keep them. Do not lose your wings.
+
+
+
+}
+
+code 10011
+{
+I need my wings. Give them to me.
+}
+
+code 10021
+{
+Forget it.
+}
+
+code 11000
+{
+You don't need them?
+}
+
+code 12000
+{
+You may be worthy of one more set of wings, 
+but only if you have received the name of 
+Angelos.
+
+[You must complete "Dispatched Priest" quest
+first.]
+}
+
+code 20000
+{
+The wings have been redistributed.
+They will not be distributed again.
+}
+
+code 21000
+{
+The wings have been redistributed.
+They will not be distributed again.
+}
+
+code 22000
+{
+The wings have been redistributed.
+They will not be distributed again.
+}
+
+code 23000
+{
+The wings have been redistributed.
+They will not be distributed again.
+}
+
+code 24000
+{
+The wings have been redistributed.
+They will not be distributed again.
+}
+
+code 25000
+{
+The wings have been redistributed.
+They will not be distributed again.
+}
+
+</cate>
+
+<cate> 1550
+code 1
+{
+What is a Commissioned Quest?
+}
+
+</cate>
+
+<cate> 1551
+code 11
+{
+What is a Commissioned Quest?
+}
+
+code 1000
+{
+Sometimes there are tasks that must be done, 
+but perhaps the person who needs the task 
+done is busy or hard to find. So they list their 
+task at the Commission Center. Any hero can 
+visit the Commission Center to find quests that 
+match their level and experience. 
+
+Most Commissioned Quests involve hunting or 
+collecting items, however it is always good to 
+watch the Commission Center in case something 
+new comes up. 
+
+How It Works
+First, <color=fdb602>you pay certain amount of DIL</color>
+<color=fdb602> to receive the quest</color>.
+If you resign the quest, <color=fdb602>your commission </color>
+<color=fdb602>payment will not be refunded back</color>.
+
+Note that Commissioned Quests are not 
+recorded in the quest journal.
+
+
+
+
+}
+
+code 1010
+{
+When you have successfully completed a quest, 
+you can receive random rewards for completion 
+by returning to the Commission Center from 
+which the quest originated. 
+
+
+
+
+}
+
+code 1020
+{
+Random rewards refers to a system in which
+the user will randomly receive 1 of 4 rewards.
+
+
+
+}
+
+code 1001
+{
+Where do I get the reward?
+}
+
+code 1002
+{
+Random rewards?
+}
+
+code 1003
+{
+To main
+}
+
+</cate>
+
+<cate> 1560
+code 1
+{
+What is a Commissioned Quest?
+}
+
+</cate>
+
+<cate> 1561
+code 11
+{
+What is a Commissioned Quest?
+}
+
+code 1000
+{
+Sometimes there are tasks that must be done, 
+but perhaps the person who needs the task 
+done is busy or hard to find. So they list their 
+task at the Commission Center. Any hero can 
+visit the Commission Center to find quests that 
+match their level and experience. 
+
+Most Commissioned Quests involve hunting or 
+collecting items, however it is always good to 
+watch the Commission Center in case something 
+new comes up. 
+
+How It Works
+First, <color=fdb602>you pay certain amount of DIL</color>
+<color=fdb602> to receive the quest</color>.
+If you resign the quest, <color=fdb602>your commission </color>
+<color=fdb602>payment will not be refunded back</color>.
+
+Note that Commissioned Quests are not 
+recorded in the quest journal.
+
+
+
+
+}
+
+code 1010
+{
+When you have successfully completed a quest, 
+you can receive random rewards for completion 
+by returning to the Commission Center from 
+which the quest originated. 
+
+
+
+
+}
+
+code 1020
+{
+Random rewards refers to a system in which
+the user will randomly receive 1 of 4 rewards.
+
+
+
+}
+
+code 1001
+{
+Where do I get the reward?
+}
+
+code 1002
+{
+Random rewards?
+}
+
+code 1003
+{
+To main
+}
+
+</cate>
+
+<cate> 1570
+code 1
+{
+What is a Commissioned Quest?
+}
+
+</cate>
+
+<cate> 1571
+code 11
+{
+What is a Commissioned Quest?
+}
+
+code 1000
+{
+Sometimes there are tasks that must be done, 
+but perhaps the person who needs the task 
+done is busy or hard to find. So they list their 
+task at the Commission Center. Any hero can 
+visit the Commission Center to find quests that 
+match their level and experience. 
+
+Most Commissioned Quests involve hunting or 
+collecting items, however it is always good to 
+watch the Commission Center in case something 
+new comes up. 
+
+How It Works
+First, <color=fdb602>you pay certain amount of DIL</color>
+<color=fdb602> to receive the quest</color>.
+If you resign the quest, <color=fdb602>your commission </color>
+<color=fdb602>payment will not be refunded back</color>.
+
+Note that Commissioned Quests are not 
+recorded in the quest journal.
+
+
+
+
+}
+
+code 1001
+{
+Where do I get the reward?
+}
+
+code 1002
+{
+Random rewards?
+}
+
+code 1003
+{
+To main
+}
+
+code 1010
+{
+When you have successfully completed a quest, 
+you can receive random rewards for completion 
+by returning to the Commission Center from 
+which the quest originated. 
+
+
+
+
+}
+
+code 1020
+{
+Random rewards refers to a system in which
+the user will randomly receive 1 of 4 rewards.
+
+
+
+}
+
+</cate>
+
+<cate> 1600
+code 1
+{
+[Lv 5] Rookie Maze
+}
+
+code 13
+{
+<color=c1c1ff><font=4>First Gate</color></font>
+
+I met this guard, Adrian, who seems to have
+taken a dislike to me. I'm going to have to
+prove to him I have what it takes. This old
+Maze doesnt look too bad...
+ 
+<color=c1c1ff><font=4>Second Gate</color></font>
+
+Well, the first one wasn't too hard. And I think
+Adrian was pretty surprised. I've heard rumors
+this second gate is tough, but I have to show 
+this town I can be just as good a soldier as 
+anyone else...
+ 
+<color=c1c1ff><font=4>Last Gate</color></font> 
+
+Well, Adrian didn't think he would see me again.
+I'm glad I proved him wrong. Who does he think
+he is being such a pain in the ass to me? Doesn't
+he know who I am? Well, I'm going to get this 
+Maze cleared if its the last thing I do! I just
+hope it isn't the last thing I do...
+
+}
+
+</cate>
+
+<cate> 1601
+code 11
+{
+First Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Rookie Maze
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+First Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+So, I hear you want to be a Soldier of Braiken?
+Let me look at you a moment... hmm... well, 
+you don't do much for me, but maybe you have
+some hidden talent... very well hidden.
+
+Head out to the <color=fdb602>Rookie Maze</color>, through the
+First Gate, and hunt <color=fdb602>50 Fear Argamas</color> and the
+<color=fdb602>Argama Boss</color>, then get your sorry butt back to
+<color=fdb602>Adrian</color>. And step on it!
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Reward</color></font>
+- <color=fdb602>You will be rewarded after finishing the Last Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff><font=4>First Gate</color></font>
+
+I met this guard, Adrian, who seems to have
+taken a dislike to me. I'm going to have to
+prove to him I have what it takes. This old
+Maze doesnt look too bad...
+}
+
+code 99
+{
+You cannot receive anymore quests because you
+have more than 20 quests.
+}
+
+code 100
+{
+Cannot start the quest because your level is too
+low.
+}
+
+code 1000
+{
+You may not need to be a high level to enter
+the dungeon, but you seem like you are much 
+weaker than required.
+Go and get some more experience, then come 
+back to me.
+
+<color=fdb602>[Req. Level: 5]</color>
+}
+
+code 10000
+{
+Are you ready? You sure?
+Once you get in there, you can't come out
+before you kill the last boss.
+And you can't buy any potions in there, so 
+you should get them ready somewhere else 
+and enter.
+
+After hunting 50 Fear Argamas and Argama
+Boss, come back to me.
+
+If you still have your legs...
+
+
+
+}
+
+code 10001
+{
+Erm... ok, I guess. 'Gulp'
+}
+
+code 10010
+{
+Okay, good luck.
+I'll be cheering for you back here... a long way 
+back here!
+}
+
+code 10002
+{
+I'm scared... I think I'll come back later.
+}
+
+code 10020
+{
+Ha! That doesn't surprise me. Come back when
+you've grown a spine!
+}
+
+code 11000
+{
+I thought I told you to kill stuff in there? Hard
+of hearing as well as a coward?! You new
+recruits are pathetic. Not like when I was 
+in training.
+}
+
+code 20000
+{
+You did it? Woah, I thought I'd have to
+come in and fish you out in pieces. Well, that
+was the easiest one... give me a shout when
+you're ready for something harder!
+}
+
+code 20001
+{
+I am ready. What's your problem?
+}
+
+</cate>
+
+<cate> 1602
+code 11
+{
+Second Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Rookie Maze
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Second Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+Any rookie with a sword and a gleam in their eye could
+waltz through the First Gate.
+Let's see how you do with something a little tougher.
+
+Go back to the <color=fdb602>Rookie Maze</color> and kill <color=fdb602>50 Fear Dark Zombies</color>
+and the <color=fdb602>Fear </color> <color=fdb602>Dark Zombie Boss</color> and return to <color=fdb602>Adrian</color>.
+
+If you can...
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=fdb602>You will be rewarded after finishing the Last Gate.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>First Gate</color></font>
+
+I met this guard, Adrian, who seems to have
+taken a dislike to me. I'm going to have to
+prove to him I have what it takes. This old
+Maze doesnt look too bad...
+ 
+<color=c1c1ff><font=4>Second Gate</color></font>
+
+Well, the first one wasn't too hard. And I think
+Adrian was pretty surprised. I've heard rumors
+this second gate is tough, but I have to show 
+this town I can be just as good a soldier as 
+anyone else...
+}
+
+code 99
+{
+You cannot receive anymore quests because you
+have more than 20 quests.
+}
+
+code 10000
+{
+Your ready? You sure? In that shirt? 
+OK, it's your life. Get your sorry butt in there
+and kill 50 Dark Zombies and the Dark Zombie
+Boss.
+
+And if you manage that without p*ssing your-
+self and running, then come back and see me.
+
+Got it?
+
+
+
+}
+
+code 10001
+{
+You don't need to be quite so rude. I'm ready.
+}
+
+code 10010
+{
+Rude? You ain't heard nothing yet, f8cker.
+}
+
+code 10002
+{
+What's wrong with my shirt?! I'll go later.
+}
+
+code 10020
+{
+Doesn't surprise me. I'll see you when you've
+grown a backbone.
+}
+
+code 11000
+{
+Found it a bit tough in there did you? Maybe
+you should go and play with my kid sister's toys.
+
+Don't feel too bad. If everyone managed
+to complete it first time, we wouldn't have
+anyone to clean the Castle toilets.
+}
+
+code 20000
+{
+Hey, I didnt expect to see you back here so
+fast. Well, It's not often I'm impressed, and 
+today is no exception. 
+
+There's still one more stage of training left, 
+give me a shout when your ready, and we'll
+see if you really do have what it takes to be
+a soldier.
+
+
+
+}
+
+code 20001
+{
+I'm ready now! Get a clue.
+}
+
+</cate>
+
+<cate> 1603
+code 11
+{
+Last Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Rookie Maze
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Last Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+You made it to the Final Gate!
+Of course, I don't think you'll manage to get
+any further, especially if the stains on your
+trousers are anything to go by.
+
+Head inside and hunt down <color=fdb602>50 Fear Devil</color>
+<color=fdb602>Workers and the Fear Devil Worker Boss</color> in the
+<color=fdb602>Rookie Maze</color>, then go back and speak to
+<color=fdb602>Adrian</color> outside.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>- Choosing Reward 1 -</color>
+<color=00ff00>1000 DIL</color>
+<color=00ff00>Pendant of Cure</color>
+<color=00ff00>Berserker's Ring</color>
+<color=00ff00>Max Rhombus</color>
+
+<color=00ff00>- Choosing Reward 2 -</color>
+<color=00ff00>1000 DIL</color>
+<color=00ff00>St. Rosario</color>
+<color=00ff00>Berserker's Ring</color>
+<color=00ff00>Max Pyramid</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>First Gate</color></font>
+
+I met this guard, Adrian, who seems to have
+taken a dislike to me. I'm going to have to
+prove to him I have what it takes. This old
+Maze doesnt look too bad...
+ 
+<color=c1c1ff><font=4>Second Gate</color></font>
+
+Well, the first one wasn't too hard. And I think
+Adrian was pretty surprised. I've heard rumors
+this second gate is tough, but I have to show 
+this town I can be just as good a Soldier as 
+anyone else...
+ 
+<color=c1c1ff><font=4>Last Gate</color></font> 
+
+Well, Adrian didn't think he would see me again.
+I'm glad I proved him wrong. Who does he think
+he is being such a pain in the ass to me? Doesn't
+he know who I am? Well, I'm going to get this 
+Maze cleared if its the last thing I do! I just
+hope it isn't the last thing I do...
+}
+
+code 99
+{
+You cannot receive anymore quests because you
+have more than 20 quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Hmm, I was trying to give you the reward, but
+there's no space in your inventory.
+Make some room and come back to me,
+d*ckwad.
+}
+
+code 10000
+{
+OK, you got everything? Armor, weapon and
+something to dry your tears when you start
+blubbing like an infant halfway through? Good.
+
+Well if you do this, I might actually be impressed
+and find you a decent reward. If you do it...
+
+I have a feeling my rewards are safe for now.
+Remember, 50 Fear Devil Workers and the 
+Devil Worker Boss. And no slacking!
+Ready to die?
+
+
+}
+
+code 10001
+{
+I'll be back! And yes I'm ready.
+}
+
+code 10010
+{
+Well, nice knowing you. Ok ok. Good Luck.
+Just get moving already.
+}
+
+code 10002
+{
+I don't want to die! I'll do this another time.
+}
+
+code 10020
+{
+Why doesn't that surprise me? Come back
+when you've grown some balls.
+}
+
+code 11000
+{
+Ha ha, you failed. What a c*mstain!
+Told you my rewards were safe. Unless you
+think we reward slackers and wimps now?
+
+Yer, well they might do in other castles, but
+not here.
+
+}
+
+code 20000
+{
+What? You did it? Are you sure?
+
+Was the boss having a bad day? Well, I guess
+congratulations are in order.
+
+
+
+}
+
+code 20001
+{
+Thanks, it was nothing.
+}
+
+code 20010
+{
+Really? Oh well, if it was nothing I guess I can
+forget the reward huh? Yep, back into my
+pockets they go...
+
+Ah, I'm just kiddin' you Rookie. That was a 
+pretty decent job you did. We might just make
+a Soldier of Braiken out of you yet.
+
+Here, you have a choice of two rewards. Which
+would you like?
+
+<color=fdb602>- Choosing Reward 1 -</color>
+<color=fdb602>1000 DIL</color>
+<color=fdb602>Pendant of Cure</color>
+<color=fdb602>Berserker's Ring</color>
+<color=fdb602>Max Rhombus</color>
+
+<color=fdb602>- Choosing Reward 2 -</color>
+<color=fdb602>1000 DIL</color>
+<color=fdb602>St. Rosario</color>
+<color=fdb602>Berserker's Ring</color>
+<color=fdb602>Max Pyramid</color>
+
+
+
+}
+
+code 20011
+{
+Choose reward 1
+}
+
+code 20012
+{
+Choose reward 2
+}
+
+</cate>
+
+<cate> 1610
+code 1
+{
+[Lv 5] Rookie Maze
+}
+
+code 13
+{
+<color=c1c1ff><font=4>First Gate</color></font>
+
+I was sent to this Maze outside of the Castle,
+where I met a friendly guard! I knew there had
+to be one somewhere in this place. He's asked 
+me to head into the Maze, and seems to think I
+will have no problem. Come to think of it, he
+did seem a little too friendly...
+ 
+<color=c1c1ff><font=4>Second Gate</color></font>
+
+Well, the first one wasn't so bad, and my new
+friend seems impressed. With my new found
+skills and confidence I'm going to risk the second
+one. Lets hope it's as simple as this guy makes
+out...
+ 
+<color=c1c1ff><font=4>Last Gate</color></font> 
+
+The second one was tough, but not as bad as 
+I feared. Although it turns out my new 
+'friend' has been betting against me! I knew it
+was too good to last. Well, I'm going to get this
+third Gate cleared and teach him a lesson. 
+Hurt them in the wallet, and they wont forget
+my name in a hurry!
+}
+
+</cate>
+
+<cate> 1611
+code 11
+{
+First Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Rookie Maze
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+First Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+Hey there Rookie, welcome to hell!
+Nah, I'm just pulling your leg my friend. This old
+Maze ain't so bad. Honest! Or at least this
+first part isn't. 
+
+Well... As long as your not scared of Argamas.
+
+You need to get in there, and hunt <color=fdb602>50 Fear </color>
+<color=fdb602>Argamas</color> and the <color=fdb602>Argama Boss</color>, then come back
+and speak to <color=fdb602>Julian</color>.
+And in case you were in any doubt, we call it
+the <color=fdb602>Rookie Maze</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/50 Fear Argama.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+- <color=fdb602>You will be rewarded after finishing the Last Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff><font=4>First Gate</color></font>
+
+I was sent to this Maze outside of the Castle,
+where I met a friendly guard! I knew there had
+to one somewhere in this place. He's asked me
+to head into the Maze, and seems to think I
+will have no problem. Come to think of it, he
+did seem a little too friendly...
+}
+
+code 99
+{
+You cannot receive anymore quests because you
+have more than 20 quests.
+}
+
+code 100
+{
+Cannot start the quest because your level is too
+low.
+}
+
+code 1000
+{
+You're pretty low for this old Dungeon. Go and
+get some more experience, then come back
+and see me.
+
+<color=fdb602>[Req. Level: 5]</color>
+}
+
+code 10000
+{
+You all set my friend? Ha ha, you'll be fine. I'm
+sure you're tougher than those fools from 
+Braiken anyway, and I heard even they 
+managed to fight through here once!
+
+Remember, just get the 50 Fear Argamas and 
+the Fear Argama Boss, then head on back to
+me. 
+
+If you need help, just shout. Not that anyone
+will come, but its fun to hear the screams!
+
+Ready?
+
+
+
+}
+
+code 10001
+{
+Yes, I'm ready. Thanks for the confidence.
+}
+
+code 10010
+{
+Okay, good luck champ! I'll get the bandages
+ready for later.
+}
+
+code 10002
+{
+I think I'll leave it for now, thanks.
+}
+
+code 10020
+{
+Suit yourself friend. Give me a shout when you
+change your mind.
+}
+
+code 11000
+{
+Hey, you didn't finish? Problems? Don't worry,
+most people wuss out. Have you thought about
+being a farmer instead?
+}
+
+code 20000
+{
+Hey, there you are! Nice work! Hardly any cuts
+and bruises either! Still, that was the easiest 
+one... 
+
+Give me a call when you want to head into the
+next one.
+
+
+
+}
+
+code 20001
+{
+I'm ready now, lets do this!
+}
+
+</cate>
+
+<cate> 1612
+code 11
+{
+Second Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Rookie Maze
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Second Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+My friend the Rookie! Welcome back! Ready for
+some more pai... I mean fun? 'Course you are!
+Well, dont expect this one to be quite so simple!
+
+I need you to get in there and hunt <color=fdb602>50 Fear </color>
+<color=fdb602>Mollusks and Fear Mollusk Boss</color> and then get 
+your backside over to <color=fdb602>Julian</color>. Presuming you
+still have a backside when the Mollusks are done
+with you!
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/50 Mollusk.</color>
+<color=fdb602>Defeated <COUNT2>/1 Mollusk Boss.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+- <color=fdb602>You will be rewarded after finishing the Last Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff><font=4>First Gate</color></font>
+
+I was sent to this Maze outside of the Castle,
+where I met a friendly guard! I knew there had
+to one somewhere in this place. He's asked me
+to head into the Maze, and seems to think I
+will have no problem. Come to think of it, he
+did seem a little too friendly...
+ 
+<color=c1c1ff><font=4>Second Gate</color></font>
+
+Well, the first one wasn't so bad, and my new
+friend seems impressed. With my new found
+skills and confidence I'm going to risk the second
+one. Let's hope its as simple as this guy makes
+out...
+}
+
+code 99
+{
+You cannot receive anymore quests because you
+have more than 20 quests.
+}
+
+code 10000
+{
+You all set? Great! So, you just need to kill 
+50 Mollusks and one Mollusk Boss.
+After that, return to me.
+
+So thats 51 versus 1. The odds could be
+worse...
+
+
+
+}
+
+code 10001
+{
+Never tell me the odds! I'm ready.
+}
+
+code 10010
+{
+Okay, you're the boss. If you think you can 
+handle it solo, then who am I to argue? See you 
+on the other side.
+}
+
+code 10002
+{
+Actually, I think I have another appointment.
+}
+
+code 10020
+{
+Sure, sure. I understand. Don't fall
+over as you run home will you?
+}
+
+code 11000
+{
+Hey, what are you doing back here? Have you
+done it already? I guess not. I know, it's pretty
+scary in there huh? Well, maybe another time.
+}
+
+code 20000
+{
+My friend! You're back! And in one piece. Guess
+I lost the bet then. 
+
+Still, good job. No seriously, those little devils
+can be a pain in the ass sometimes. Especially
+when their whiskers tickle you.
+
+This next one though.. well, it's not for the
+weak and feeble. You're not weak and feeble
+are you?
+
+
+
+}
+
+code 20001
+{
+No! I'm ready for anything!
+}
+
+</cate>
+
+<cate> 1613
+code 11
+{
+Last Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Rookie Maze
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Last Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+Well here it is. This is the last of them. You did
+good so far, but I gotta be honest, this one
+might be too much even for you! I mean I
+like you and all, and I'd hate for you to mess
+up your hair. And then I'd have to go in and 
+find it for you. With a bucket.
+
+Still, if you think you can cope, then who am I
+to stop you? Just get in there and hunt <color=fdb602>50 Fear </color>
+<color=fdb602>Cerberuses</color> and the <color=fdb602>Fear Cerberus Boss</color> then 
+come back and speak to <color=fdb602>Julian</color> for your final 
+reward!
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/50 Cerberus.</color>
+<color=fdb602>Defeated <COUNT2>/1 Cerberus Boss.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>- Choosing Reward 1 -</color>
+<color=00ff00>1000 DIL</color>
+<color=00ff00>Pendant of Cure</color>
+<color=00ff00>Berserker's Ring</color>
+<color=00ff00>Max Rhombus</color>
+
+<color=00ff00>- Choosing Reward 2 -</color>
+<color=00ff00>1000 DIL</color>
+<color=00ff00>St. Rosario</color>
+<color=00ff00>Berserker's Ring</color>
+<color=00ff00>Max Pyramid</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>First Gate</color></font>
+
+I was sent to this Maze outside of the Castle,
+where I met a friendly guard! I knew there had
+to one somewhere in this place. He's asked me
+to head into the Maze, and seems to think I
+will have no problem. Come to think of it, he
+did seem a little too friendly...
+ 
+<color=c1c1ff><font=4>Second Gate</color></font>
+
+Well, the first one wasn't so bad, and my new
+friend seems impressed. With my new found
+skills and confidence I'm going to risk the second
+one. Lets hope it's as simple as this guy makes
+out...
+ 
+<color=c1c1ff><font=4>Last Gate</color></font> 
+
+The second one was tough, but not as bad as 
+I feared. Although it turns out my new 
+'friend' has been betting against me! I knew it
+was too good to last. Well, I'm going to get this
+third Gate cleared and teach him a lesson. 
+Hurt them in the wallet, and they wont forget
+my name in a hurry!
+}
+
+code 99
+{
+You cannot receive anymore quests because you
+have more than 20 quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Don't you want the reward? Make some space in
+your inventory then come back to me.
+}
+
+code 10000
+{
+Ha ha, my friend! You made it this far!
+You know, I'm pretty surprised. I thought 
+you would have run off home by now, but it 
+seems you have a taste for adventure now, 
+yes?
+
+So, you think you have what it takes to be a 
+Loa Guard? This last task might test even you!
+If you can do it, I have a reward here waiting
+for you... and if you can't... well, then I win
+my bet and can retire from this pig swill of a 
+job! So just shout when you've had enough
+and I'll stand by and laugh! Only kidding of
+course!
+
+But seriously, are you ready for this?
+
+
+
+}
+
+code 10001
+{
+Your betting against me? I'll prove you wrong!
+}
+
+code 10010
+{
+Of course you will!
+I'll get the stretcher ready just in case.
+
+}
+
+code 10002
+{
+You know, its getting late, I might head off..
+}
+
+code 10020
+{
+Yes, its at least 6pm, must be past your
+bedtime eh? Ha ha, go sleep well. Dream of
+teddy bears. Pink ones.
+
+When you want to pretend to be tougher,
+give me a call.
+}
+
+code 11000
+{
+Ha! I win my bet! I knew you would fail!
+
+If you want to try again, let me know. I could
+do with the cash!
+}
+
+code 20000
+{
+What?! You did it?!
+
+Sh*t now I owe that pig Maurice some more dil.
+Dammit. Still, I guess we have one new guard 
+worthy to defend Loa to the death, so that
+makes up for it. Someone's gotta die, and I 
+prefer it be you, not me. Got that?
+
+
+
+}
+
+code 20001
+{
+Thank you. So, you mentioned a reward?
+}
+
+code 20010
+{
+Reward? I did? 
+
+Ha ha, I'm only kidding, of
+course, the reward is yours.
+
+You did pretty well you know? I thought you'd
+be slaughtered in the first dungeon, but you
+came through and deserve this. Which would
+you prefer?
+
+<color=fdb602>- Choosing Reward 1 -</color>
+<color=fdb602>1000 DIL</color>
+<color=fdb602>Pendant of Cure</color>
+<color=fdb602>Berserker's Ring</color>
+<color=fdb602>Max Rhombus</color>
+
+<color=fdb602>- Choosing Reward 2 -</color>
+<color=fdb602>1000 DIL</color>
+<color=fdb602>St. Rosario</color>
+<color=fdb602>Berserker's Ring</color>
+<color=fdb602>Max Pyramid</color>
+
+
+
+}
+
+code 20011
+{
+Choose reward 1
+}
+
+code 20012
+{
+Choose reward 2
+}
+
+</cate>
+
+<cate> 4992
+code 1
+{
+[Lv 115] Road to Aquarius
+}
+
+code 11
+{
+[Lv 115] Road to Aquarius
+}
+
+code 100
+{
+Cannot enter. Check your level. 
+}
+
+code 300
+{
+More dil required for entry.
+}
+
+code 1000
+{
+If I let you pass, 
+you'll get your ass 
+handed to you, fast.
+
+[Req. Level] 115
+}
+
+code 3000
+{
+Oh no!
+You may not enter without leaving an offering to 
+Kahanamoku!
+
+[Req. DIL] 50,000DIL
+}
+
+code 10000
+{
+So you've heard about Aquarius, have you?
+You must make an offering to Kahanamoku, god
+of the waves, to get there. It's very dangerous
+there, so you must be serious.
+
+
+[Req. Level] 115
+[Req. DIL] 50,000DIL
+
+
+
+}
+
+code 10001
+{
+Just get out of my way.
+}
+
+</cate>
+

@@ -1,0 +1,33 @@
+<cate> 1200
+
+code 1
+
+{
+Connection end time <TIME>
+}
+
+code 2
+
+{
+<DAY> day(s) <HOUR> hour(s) and <MIN> minutes(s) left until expiration
+}
+
+code 3
+
+{
+<HOUR>hour(s) <MIN>minutes(s) left until expiration
+}
+
+code 4
+
+{
+<MIN>minutes(s) left until expiration
+}
+
+code 5
+
+{
+The account will be expired soon.
+}
+
+</cate>

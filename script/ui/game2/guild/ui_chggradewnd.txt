@@ -1,0 +1,199 @@
+<window>
+	name			chgGradewnd
+	enable			true
+	visible			true
+	modal 			true
+	layer			100
+	rect			0  0 232 157
+	titlerect		0 0 211 20
+
+	<panel>
+		id			pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 232 157
+		<image>
+			key		none
+			screen	guild_02
+			index	2
+		</image>
+		
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		10
+			align		center
+			rect		0 3 235 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		130 169
+			</title>
+		</label>
+		
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		211 3 13 13
+			sound  0
+			<image>
+				key		none
+				screen	etc_01
+				index	3
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	4
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	5
+			</image>
+		</button>
+	</panel>
+	
+	<label>
+		id			lbl_msg
+		enable		true
+		visible		true
+		layer		100
+		align		center
+		rect		11 38 209 14
+		<title>
+			color		ffffffff
+			fontIndex	2
+			text2 		130 170
+		</title>
+	</label>
+		
+	<label>
+		id			lbl_memberName
+		enable		true
+		visible		true
+		layer		100
+		align		center
+		rect		44 65 143 14
+		<title>
+			color		ffffffff
+			fontIndex	2
+		</title>
+	</label>
+	
+	<combobox>
+		id			combo_grade
+		enable		true
+		visible		true
+		border 		false
+		layer		100
+		rect		44 88 145 20
+		
+		<iteminfo>		
+			rect 	0 2 129 18
+		</iteminfo>
+
+		<nodeinfo>
+			selrect	0 2 129 18 
+			btnrect	129 6 16 14
+			
+			<image>
+				key	board_body
+				screen	guild_01
+				index	4
+			</image>
+			<image>
+				key	board_tag
+				screen	guild_01
+				index	5
+			</image>
+			<image>
+				key	btn_none
+				screen	etc_01
+				index	15
+			</image>
+			<image>
+				key	btn_over
+				screen	etc_01
+				index	16
+			</image>
+			<image>
+				key	btn_down
+				screen	etc_01
+				index	17
+			</image>
+		</nodeinfo>	
+	</combobox>
+	
+	<button>
+		id			btn_ok
+		enable		true
+		visible		true
+		layer		150
+		rect		37 132 56 18
+		align		center
+		sound  0
+		<image>
+			key		none
+			screen	new_guild
+			index	11
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	4
+			position	0 3
+			text2		130 171
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	4
+			position	0 3
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	4
+			position	1 4
+		</title>
+	</button>
+	
+	<button>
+		id			btn_cancel
+		enable		true
+		visible		true
+		layer		150
+		rect		138 132 56 18
+		align		center
+		sound  0
+		<image>
+			key		none
+			screen	new_guild
+			index	11
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	4
+			position	0 3
+			text2 		2001 8
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	4
+			position	0 3
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	4
+			position	1 4
+		</title>
+	</button>	
+</window>

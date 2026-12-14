@@ -1,0 +1,281 @@
+<window>
+	name			storage
+	enable			true
+	visible			true
+	layer			100
+	rect			0 0 333 430
+	titlerect		0 0 310 20
+	
+	<panel>
+		id			pan_storage
+		enable		true
+		visible		true
+		layer		1
+		rect		0 0 333 430
+		<image>
+			key		0
+			screen	new_storage
+			index	1
+		</image>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		50
+			align		center
+			rect		0 3 333 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		300 4
+			</title>
+		</label>
+		<label>
+			id			lbl_name
+			enable		true
+			visible		true
+			layer		101
+			rect		14 25 82 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+				text2		2001 54
+			</title>
+		</label>
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		317 3 13 13
+			sound  0
+			<image>
+				key			0
+				screen		etc_01
+				index		3
+			</image>
+			<image>
+				key			over
+				screen		etc_01
+				index		4
+			</image>
+			<image>
+				key			down
+				screen		etc_01
+				index		5
+			</image>
+		</button>
+		<button>
+			id			btn_tab0
+			enable		true
+			visible		true
+			layer		100
+			rect		106 23 55 22
+			<image>
+				key			0
+				screen		etc_01
+				index		61
+			</image>
+			<image>
+				key			check
+				screen		etc_01
+				index		60
+			</image>
+			<title>
+				state		none
+				color		ff929292
+				fontIndex	4
+				text		"I"
+				position	27 8
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	4
+			</title>
+			<title>
+				state		down
+				color		ff929292
+				fontIndex	4
+				position	29 10
+			</title>
+			<title>
+				state		check
+				color		ffffffff
+				fontIndex	4
+			</title>
+			
+		</button>
+		<button>
+			id			btn_tab1
+			enable		true
+			visible		true
+			layer		100
+			rect		161 23 55 22
+			<image>
+				key			0
+				screen		etc_01
+				index		61
+			</image>
+			<image>
+				key			check
+				screen		etc_01
+				index		60
+			</image>
+			<title>
+				state		none
+				color		ff929292
+				fontIndex	4
+				text		"II"
+				position	25 7
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	4
+			</title>
+			<title>
+				state		down
+				color		ff929292
+				fontIndex	4
+				position	27 9
+			</title>
+			<title>
+				state		check
+				color		ffffffff
+				fontIndex	4
+			</title>
+		</button>
+		<button>
+			id			btn_tab2
+			enable		true
+			visible		false
+			layer		100
+			rect		216 23 55 22
+			<image>
+				key			0
+				screen		etc_01
+				index		61
+			</image>
+			<image>
+				key			check
+				screen		etc_01
+				index		60
+			</image>
+			<title>
+				state		none
+				color		ff929292
+				fontIndex	4
+				text		"III"
+				position	25 7
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	4
+			</title>
+			<title>
+				state		down
+				color		ff929292
+				fontIndex	4
+				position	27 9
+			</title>
+			<title>
+				state		check
+				color		ffffffff
+				fontIndex	4
+			</title>
+		</button>
+		<button>
+			id			btn_tab3
+			enable		true
+			visible		false
+			layer		100
+			rect		271 23 55 22
+			<image>
+				key			0
+				screen		etc_01
+				index		61
+			</image>
+			<image>
+				key			check
+				screen		etc_01
+				index		60
+			</image>
+			<title>
+				state		none
+				color		ff929292
+				fontIndex	4
+				text		"IV"
+				position	25 7
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	4
+			</title>
+			<title>
+				state		down
+				color		ff929292
+				fontIndex	4
+				position	27 9
+			</title>
+			<title>
+				state		check
+				color		ffffffff
+				fontIndex	4
+			</title>
+		</button>
+		<itemslot>
+			id			slotitem
+			enable		true
+			visible		true
+			layer		100
+			rect		7 49 319 319
+			cellsize	32 32
+		</itemslot>
+		
+		<button>
+			id			btn_payment
+			enable		true
+			visible		true
+			layer		100
+			rect		138 405 57 19
+			<image>
+				key			0
+				screen		etc_01
+				index		2
+			</image>
+			<title>
+				state		none
+				color		ff929292
+				fontIndex	4
+				text2		90 10
+				position	17 3
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	4
+			</title>
+			<title>
+				state		down
+				color		ff929292
+				fontIndex	4
+			</title>
+		</button>
+		
+		<label>
+			id			lbl_money
+			enable		true
+			visible		true
+			layer		101
+			rect		115 378 122 12
+			<title>
+				color		ffffffff
+				fontIndex	2
+				text		"500000000000"
+			</title>
+		</label>
+	</panel>
+</window>

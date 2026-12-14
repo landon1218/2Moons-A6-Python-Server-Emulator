@@ -1,0 +1,278 @@
+<cate> 1007
+code 1
+{
+
+<font=7><center>Azure Knight</font>
+
+<font=6>Knights </font>are filled with 
+the  spirit of the sword, forged
+at Genoa, the land of destruction.
+Knights have abandoned other
+martial arts, such as archery
+or the skills of combat magic.
+These skills, they have decided,
+are cowardly and unnecessary.
+
+However, as descendants of
+Undo Mazokie, they have no
+quarrel with the land or the other
+defenders of Haran. They seek
+harmony with the world around
+them, and in harmony they find
+strength, power and enhanced
+abilities. 
+}
+
+code 2
+{
+
+<font=7><center>Segita Hunter</font>
+
+<font=6>Hunters were the first to start</font>
+<font=6>the trade between Helicita and</font>
+<font=6>other cities, and they spread.</font>
+<font=6>from place to place.</font>
+
+The Segita took archery as their skill
+and their passion, and they have 
+learned deadly arts with arrow and bolt.
+
+They seek the protection of the ancient
+and obscure goddess, Cun, who 
+grants them with their special powers.
+
+Segita are tactical fighters and 
+rarely get close to their enemies, 
+preferring to keep them at distance.
+}
+
+code 3
+{
+
+<font=7><center>Incar Magician</font>
+
+<font=6>They are known as priestesses of</font>
+<font=6>Zodiac or Incar... magicians.</font>
+<font=6>They are filled with </font>a great passion 
+for the exploration and practice 
+of magic.
+
+Their magic draws from the
+very elements themselves - 
+based in nature and not in the 
+Dark Arts. They work to prevent 
+another Great Fall and fight
+ceaselessly against the Pitborn 
+of the Abyss.
+}
+
+code 4
+{
+
+<font=7><center>Vicious Summoner</font>
+
+The culture of summoners 
+existed long before current magic 
+was discovered, at the
+time when Alokeneses ruled
+the land. It is mysterious and 
+dangerous magic, that has 
+been labeled a "Dark Art" under
+the Order of Incar, who disdain
+the Summoner's arts. 
+
+Summoners care little for the 
+opinions of the Incar, or of any
+other group. They know that
+when the battle begins, all are
+equal and all will kill with
+ferocity. Summoners, with 
+summoned creatures and
+fearsome skills, are always
+welcome when the battle
+heats up.
+}
+
+code 5
+{
+
+<font=7><center>Segnale</font>
+
+Segnale are connected still to 
+the Abyss, yet they have one
+foot in the human realms. They
+have mastered the art of the 
+Blood Whip, and their taste for
+blood makes them outcasts
+among other people. But their
+healing ability is praised and 
+welcomed by most wounded
+and dead. Their fighting abilities
+are also appreciated, as they
+can cause great devastation
+among the enemy with their
+wide range of powers. 
+
+All healing and attacks are 
+based on controlling the
+opponent's blood, and they
+always leave marks when they
+murder. 
+}
+
+code 6
+{
+
+<font=7><center>Bagi Warrior</font>
+
+They were contaminated
+at the time of Grand Fall, their
+bodies attaining supernatural 
+strength. Within their bodies lives
+the "spirit of Caron," the source
+of their power, and the curse
+of their transformation.
+
+Bagi Warriors must control
+the Caron's power within them
+and battle the rage that can
+overcome them seemingly
+without a moment's notice.
+
+Yet, for all their brute
+strength and savage demeanor,
+the Bagi are noble and dedicated
+to fighting the evil of the Abyss.
+}
+
+code 11
+{
+<center>Braiken Castle
+
+
+
+
+
+
+
+
+
+
+<center>This is the northern defense line
+<center>of Kashmir mountain range.
+<center>Since there is no way to pass
+<center>the contamination as of
+<center>now, the fall of Braiken would
+<center>mean fall of Haran's
+<center>defenses.
+}
+
+code 12
+{
+<center>Loa Castle
+
+
+
+
+
+
+
+
+
+
+<center>Loa castle is located on the
+<center>west of Moirai. It is the front
+<center>defense line along with
+<center>Braiken. Some remaining 
+<center>believers in the bonereavers
+<center> still live inside, so there
+<center>is always danger.
+}
+
+code 16
+{
+Classes
+}
+
+code 17
+{
+OK
+}
+
+code 18
+{
+Back
+}
+
+code 19
+{
+Select Start Area
+}
+
+code 20
+{
+Servers
+}
+
+code 21
+{
+Characters
+}
+
+code 22
+{
+New
+}
+
+code 23
+{
+Delete
+}
+
+code 24
+{
+Connect
+}
+
+code 25
+{
+Log Out
+}
+
+code 26
+{
+Log in
+}
+
+code 27
+{
+User Name
+}
+
+code 28
+{
+Password
+}
+
+code 29
+{
+Server
+}
+
+code 30
+{
+Exit
+}
+
+code 31
+{
+Server Group
+}
+
+code 32 #added 10.9
+{
+<font=6>Change Password</font>
+}
+
+</cate>
+

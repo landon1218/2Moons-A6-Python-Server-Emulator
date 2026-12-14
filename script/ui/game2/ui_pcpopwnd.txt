@@ -1,0 +1,367 @@
+<window>
+	name			pcpop
+	enable			true
+	visible			true
+	layer			100
+	position		center top
+	rect			66 0 159 141
+	alwaysontop		true
+	
+	<panel>
+		id			pan_pcpop
+		enable		true
+		visible		true
+		layer		100
+		rect		0 0 53 141
+		<button>
+			id		btn_follow
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			align 		center
+			rect		0 0 53 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 5
+				text2		240 3
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	0 6
+			</title>
+		</button>
+		<button>
+			id		btn_friend
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			align 		center
+			rect		0 20 53 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 5
+				text2		240 2
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	0 6
+			</title>
+		</button>
+		<button>
+			id			btn_trade
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			align 		center
+			rect		0 40 53 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 5
+				text2		240 1
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	0 6
+			</title>
+		</button>
+		<button>
+			id		btn_whisper
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			align 		center
+			rect		0 60 53 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 5
+				text2		240 4
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	0 6
+			</title>
+		</button>
+		<button>
+			id		btn_party
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			align 		center
+			rect		0 80 53 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 5
+				text2		240 5
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	0 6
+			</title>
+		</button>
+		<button>
+			id			btn_pvp
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			align 		center
+			rect		0 100 53 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 5
+				text2		240 6
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	0 6
+			</title>
+		</button>
+		<button>
+			id		btn_inviteguild
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			align 		center
+			rect		0 120 53 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 5
+				text2		240 7
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	0 6
+			</title>
+		</button>
+	</panel>	
+	<panel>
+		id			pan_sentrypop
+		enable		true
+		visible		false
+		layer		100
+		rect		0 0 53 141
+		<button>
+			id		btn_recall
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			rect		0 0 53 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	12 5
+				text2		240 8
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	12 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	13 6
+			</title>
+		</button>
+	</panel>
+</window>

@@ -1,0 +1,170 @@
+<window>
+	name			noticewnd
+	enable			true
+	visible			true
+	layer			100
+	rect			600  300 953 473
+	titlerect		0 0 287 24
+	alwaysontop		true
+
+	<panel>
+		id			pan_back
+		enable		true
+		visible		false
+		layer		1
+		rect		0  0 353 173
+		<image>
+			key		none
+			screen	notice
+			index	1
+		</image>
+		
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		10
+			align		center
+			rect		28 2 295 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		130 236
+			</title>
+		</label>
+		
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		337 3 13 13
+			sound  0
+			<image>
+				key		none
+				screen	etc_01
+				index	3
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	4
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	5
+			</image>
+		</button>
+		<textbox>
+			id			textbox
+			enable		true
+			visible		true
+			layer		100
+			rect		23 31 360 104
+			lineheight	16
+			inputmode 	true
+			input_type 	0
+			maxlength 	511
+			margin		0 1
+			fonttype	2
+			autoline 	true
+			widthcut	60
+			maxline		6
+			color		FFFFFFFF	
+		
+		</textbox>		
+		<button>
+			id			btn_send
+			enable		true
+			visible		true
+			layer		100
+			rect		98 148 56 18
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	12 3
+				text2 		130 237
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	12 3
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	13 4
+			</title>
+			<image>
+				key	none
+				screen	etc_01
+				index	2
+			</image>
+		</button>
+		<button>
+			id			btn_delete
+			enable		true
+			visible		true
+			layer		100
+			rect		198 148 56 18
+			align		center
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 3
+				text2 		130 238
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 3
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	1 4
+			</title>
+			<image>
+				key	none
+				screen	etc_01
+				index	2
+			</image>
+		</button>
+	</panel>	
+	<button>
+		id			btn_view
+		enable		true
+		visible		true
+		layer		100
+		rect		200 0 100 15
+		<image>
+			key		0
+			color	ffffffff
+			screen	InitScreen
+			index	1
+		</image>
+		<title>
+			state		none
+			color		FF000000
+			fontIndex	2
+			text2		110 121
+		</title>
+		<title>
+			state		over
+			color		ffFFB900
+			fontIndex	2
+		</title>
+		<title>
+			state		down
+			color		FF000000
+			fontIndex	2
+		</title>
+	</button>
+</window>

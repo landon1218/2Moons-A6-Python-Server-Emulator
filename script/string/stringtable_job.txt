@@ -1,0 +1,1759 @@
+<cate> 10
+code 100
+{
+Berks (Fortress Captain, Return Master)
+}
+
+code 200
+{
+Easton (Royal Guard)
+}
+
+code 300
+{
+Zarzamus (Royal Guard)
+}
+
+code 400
+{
+Embarco
+}
+
+code 500
+{
+Germo (Eastern Guard)
+}
+
+code 600
+{
+Luker (Eastern Guard)
+}
+
+code 700
+{
+Tanzawa (Western Guard)
+}
+
+code 800
+{
+Clio (Western Guard)
+}
+
+code 900
+{
+Bilt (Southern Guard)
+}
+
+code 1000
+{
+Andras (Southern Guard)
+}
+
+code 1100
+{
+Dean (Northern Guard)
+}
+
+code 1200
+{
+Stephan (Northern Guard)
+}
+
+code 1300
+{
+Axion (Blacksmith, Additional Armor Merchant)
+}
+
+code 1400
+{
+Luxy (Knight Armor Merchant)
+}
+
+code 1500
+{
+Holde (Stashkeeper)
+}
+
+code 1600
+{
+Yauze (Magician Skill Master)
+}
+
+code 1700
+{
+Morte (Beggar)
+}
+
+code 1800
+{
+Juschini (Hunter)
+}
+
+code 1900
+{
+Britten (Hunter)
+}
+
+code 2000
+{
+Bebero (Farmer)
+}
+
+code 2100
+{
+Jerome (Teleporter)
+}
+
+code 2200
+{
+Alley (Hunter Armor Merchant)
+}
+
+code 2300
+{
+Nicole (Summoner Armor Merchant)
+}
+
+code 2400
+{
+Dorothy (Magician Armor Merchant)
+}
+
+code 2500
+{
+Duncan (Knight Skill Master)
+}
+
+code 2600
+{
+Tanesia (Hunter Skill Master)
+}
+
+code 2700
+{
+Ingrim (Summoner Skill Master)
+}
+
+code 2800
+{
+Alice (Knight Weapon Merchant)
+}
+
+code 2900
+{
+Bella (Hunter Weapon Merchant)
+}
+
+code 3000
+{
+Celestene (Magician Weapon Merchant)
+}
+
+code 3100
+{
+Daisy (Summoner Weapon Merchant)
+}
+
+code 3200
+{
+Robert (Guard)
+}
+
+code 3300
+{
+Waldo (Guard)
+}
+
+code 3400
+{
+Monette (Guard)
+}
+
+code 3500
+{
+Manthalena (Accessories)
+}
+
+code 3600
+{
+Aaron (Norak Believer)
+}
+
+code 3700
+{
+Noire (Denebe Village Chief, Return Master)
+}
+
+code 3800
+{
+Asray (Accessories)
+}
+
+code 3900
+{
+Geoffrey (Teleporter)
+}
+
+code 4000
+{
+Jericho (Farmer)
+}
+
+code 4100
+{
+Agatha (Farmer's Wife)
+}
+
+code 4200
+{
+Burbachi (Hunter)
+}
+
+code 4300
+{
+Rauf (Hunter)
+}
+
+code 4400
+{
+Kata (Female Priest, Return Master)
+}
+
+code 4500
+{
+Maurice (Guard)
+}
+
+code 4600
+{
+Ricardo (Guard)
+}
+
+code 4700
+{
+Assam (Accessories)
+}
+
+code 4800
+{
+Tinto (Hunter)
+}
+
+code 4900
+{
+Conrad (Teleporter)
+}
+
+code 5000
+{
+Delkador (Consul, Return Master)
+}
+
+code 5100
+{
+Marielle (Madam)
+}
+
+code 5200
+{
+Yuki (Girl)
+}
+
+code 5300
+{
+Yachi (Drunkard)
+}
+
+code 5400
+{
+Dustin (Eastern Guard)
+}
+
+code 5500
+{
+Fidelio (Eastern Guard)
+}
+
+code 5600
+{
+Gino (Western Guard)
+}
+
+code 5700
+{
+Sanson (Western Guard)
+}
+
+code 5800
+{
+Gilbert (Southern Guard)
+}
+
+code 5900
+{
+Mighty (Southern Guard)
+}
+
+code 6000
+{
+Hurichelle (Northern Guard)
+}
+
+code 6100
+{
+Rika (Northern Guard)
+}
+
+code 6200
+{
+Pablos (Blacksmith, Additional Armor Merchant)
+}
+
+code 6300
+{
+Sonia (Knight Weapon Merchant)
+}
+
+code 6400
+{
+Gerrard (Stashkeeper)
+}
+
+code 6500
+{
+Eloi (Magician Skill Master)
+}
+
+code 6600
+{
+Goofy (Beggar)
+}
+
+code 6700
+{
+Lobo (Hunter)
+}
+
+code 6800
+{
+Othelia (Gypsy)
+}
+
+code 6900
+{
+Kenneth (Teleporter)
+}
+
+code 7000
+{
+Audrey (Hunter Weapon Merchant)
+}
+
+code 7100
+{
+Katie (Magician Weapon Merchant)
+}
+
+code 7200
+{
+Isabelle (Summoner Weapon Merchant)
+}
+
+code 7300
+{
+Judene (Knight Skill Master)
+}
+
+code 7400
+{
+Bruna (Hunter Skill Master)
+}
+
+code 7500
+{
+Giovanni (Summoner Skill Master)
+}
+
+code 7600
+{
+Emily (Hunter Armor Merchant)
+}
+
+code 7700
+{
+Florence (Magician Armor Merchant)
+}
+
+code 7800
+{
+Gemma (Summoner Armor Merchant)
+}
+
+code 7900
+{
+Hestia (Knight Armor Merchant)
+}
+
+code 8000
+{
+Valencia (Guard)
+}
+
+code 8100
+{
+Pluto (Guard)
+}
+
+code 8200
+{
+Simba (Guard)
+}
+
+code 8300
+{
+Barthol (Accessories)
+}
+
+code 8400
+{
+Buravo Lander (Warrior)
+}
+
+code 8500
+{
+Baron (Royal Guard)
+}
+
+code 8600
+{
+Oscar (Secretary, Accessories)
+}
+
+code 8700
+{
+Jackson (Outer Castle Guard)
+}
+
+code 8800
+{
+Andrew (Inner Castle Guard)
+}
+
+code 8900
+{
+Amos (Check Point)
+}
+
+code 9000
+{
+Lowell (Check Point)
+}
+
+code 9100
+{
+Gorraine (Mayor)
+}
+
+code 9200
+{
+Helmut (Miner)
+}
+
+code 9300
+{
+Varula (Fortuneteller)
+}
+
+code 9400
+{
+Guiness (Historian)
+}
+
+code 9500
+{
+Matthew (Teleporter)
+}
+
+code 9600
+{
+Chase (Check Point)
+}
+
+code 9700
+{
+Woody (Check Point)
+}
+
+code 9800
+{
+Silvester (Check Point)
+}
+
+code 9900
+{
+Dario (Check Point)
+}
+
+code 10000
+{
+Blake (Guild Master)
+}
+
+code 10100
+{
+Cain (Guild Master)
+}
+
+code 10200
+{
+Orpheus (Poet)
+}
+
+code 10300
+{
+Esteban (Poet)
+}
+
+code 10400
+{
+Makaio (Teleporter)
+}
+
+code 10500
+{
+Alvin (Teleporter)
+}
+
+code 10600
+{
+Barbal (Teleporter)
+}
+
+code 10700
+{
+Hamon (Village Chief)
+}
+
+code 10800
+{
+Zemaraim (Merchant)
+}
+
+code 10900
+{
+Guila (Daughter of Village Chief)
+}
+
+code 11000
+{
+Gate of Flame
+}
+
+code 11100
+{
+Gate of Ice
+}
+
+code 11200
+{
+Gate of Lightning
+}
+
+code 11300
+{
+Gate of Qualification
+}
+
+code 11400
+{
+Jordan (Stashkeeper)
+}
+
+code 11500
+{
+Salvator (Stashkeeper)
+}
+
+code 11600
+{
+Gate of Iron
+}
+
+code 11700
+{
+Gate of Venom
+}
+
+code 11800
+{
+Gate of Dreams
+}
+
+code 11900
+{
+Amie (Segnale Skill Master)
+}
+
+code 12000
+{
+Valerie (Segnale Skill Master)
+}
+
+code 12100
+{
+Leopold (Teleporter)
+}
+
+code 12200
+{
+Savinne (Segnale Weapon Merchant)
+}
+
+code 12300
+{
+Beatrix (Segnale Armor Merchant)
+}
+
+code 12400
+{
+Anais (Segnale Weapon Merchant)
+}
+
+code 12500
+{
+Damien (Segnale Armor Merchant)
+}
+
+code 12600
+{
+Cooper (Accessories)
+}
+
+code 12700
+{
+Gengrea
+}
+
+code 12800
+{
+Tishbite
+}
+
+code 12900
+{
+Lassaron
+}
+
+code 13000
+{
+Boses
+}
+
+code 13100
+{
+Horonaim
+}
+
+code 13200
+{
+Avid (Guard)
+}
+
+code 13300
+{
+Pelo (Prison Guard)
+}
+
+code 13400
+{
+Bailey (Prison Guard)
+}
+
+code 13500
+{
+Klaus (Prison Guard)
+}
+
+code 13600
+{
+Gregory (Teleporter)
+}
+
+code 13700
+{
+Bingo (Fisher)
+}
+
+code 13800
+{
+Carmen (Alchemist)
+}
+
+code 13900
+{
+Isadora (Alchemist)
+}
+
+code 14000
+{
+Solomon (Alchemist)
+}
+
+code 14100
+{
+Mailbox
+}
+
+code 14200
+{
+Lorca (Guard)
+}
+
+code 14300
+{
+Adrian (Soldier)
+}
+
+code 14400
+{
+Alexis (Soldier)
+}
+
+code 14500
+{
+Benjamin (Soldier)
+}
+
+code 14600
+{
+Bernard (Soldier)
+}
+
+code 14700
+{
+Charles (Soldier)
+}
+
+code 14800
+{
+Daniel (Soldier)
+}
+
+code 14900
+{
+Dennis (Soldier)
+}
+
+code 15000
+{
+Gabriel (Soldier)
+}
+
+code 15100
+{
+Gustav (Soldier)
+}
+
+code 15200
+{
+Julian (Soldier)
+}
+
+code 15300
+{
+Rick (Soldier)
+}
+
+code 15400
+{
+Marcel (Soldier)
+}
+
+code 15500
+{
+Paul (Soldier)
+}
+
+code 15600
+{
+Phillippe (Soldier)
+}
+
+code 15700
+{
+Raymond (Soldier)
+}
+
+code 15800
+{
+Tristan (Soldier)
+}
+
+code 15900
+{
+Bensan (Soldier)
+}
+
+code 16000
+{
+Xavier (Soldier)
+}
+
+code 16100
+{
+Bingo (Sailor)
+}
+
+code 16200
+{
+Molokai (Sailor)
+}
+
+code 16300
+{
+Sumatra Choi
+}
+
+code 16400
+{
+Python Gate
+}
+
+code 16500
+{
+Python Gate Exit
+}
+
+code 16600
+{
+Hell Gate
+}
+
+code 16700
+{
+Hell Gate Exit
+}
+
+code 16800
+{
+Sealed Gate
+}
+
+code 16900
+{
+Sealed Gate Exit
+}
+
+code 17000
+{
+Sumatra Choi
+}
+
+code 17100
+{
+Gate of Secret
+}
+
+code 17200
+{
+Gate of Secret Exit
+}
+
+code 17300
+{
+Choi's Gate
+}
+
+code 17400
+{
+Chois' Gate Exit
+}
+
+code 17500
+{
+Carlyle
+}
+
+code 17600
+{
+Tuban (Crimson Lord)
+}
+
+code 17700
+{
+Rodbal (Fisher)
+}
+
+code 17800
+{
+Bilardo (Fisher)
+}
+
+code 17900
+{
+Sacred Altar (Gate)
+}
+
+code 18000
+{
+Carvin (Corpse)
+}
+
+code 18100
+{
+Oread's Gate
+}
+
+code 18200
+{
+Oread's Gate Exit
+}
+
+code 18300
+{
+Hosea (Prophet)
+}
+
+code 18400
+{
+Boxter (Guard)
+}
+
+code 18500
+{
+Ithis (Sorceress)
+}
+
+code 18600
+{
+Fire Pot of Hell 1 (Firepot)
+}
+
+code 18700
+{
+Fire Pot of Hell 2 (Firepot)
+}
+
+code 18800
+{
+Fire Pot of Hell 3 (Firepot)
+}
+
+code 18900
+{
+Fire Pot of Hell 4 (Firepot)
+}
+
+code 19000
+{
+Return Portal
+}
+
+code 19100
+{
+Stone Statue at Maze
+}
+
+code 19200
+{
+Illipia's Gate Exit
+}
+
+code 19300
+{
+Illipia's Gate
+}
+
+code 19400
+{
+Quest Commission Center (Beginner)
+}
+
+code 19500
+{
+Quest Commission Center (Intermediate)
+}
+
+code 19600
+{
+Quest Commission Center (Advanced)
+}
+
+code 19700
+{
+Tatiana (Warrior Weapon Merchant)
+}
+
+code 19800
+{
+Naste (Warrior Armor Merchant)
+}
+
+code 19900
+{
+Virakocha (Warrior Skill Master)
+}
+
+code 20000
+{
+Kilu (Warrior Weapon Merchant)
+}
+
+code 20100
+{
+Poia (Warrior Armor Merchant)
+}
+
+code 20200
+{
+Natos (Warrior Skill Master)
+}
+
+code 20300
+{
+Siege Tunnel
+}
+
+code 20400
+{
+Siege Return
+}
+
+code 20500
+{
+Siege Request Seal
+}
+
+code 20600
+{
+Cursed Maze Commission Center
+}
+
+code 20700
+{
+Parka Commission Center
+}
+
+code 20800
+{
+Draco Commission Center
+}
+
+code 20900
+{
+Loa Commission Center
+}
+
+code 21000
+{
+Braiken Commission Center
+}
+
+code 21100
+{
+Siege Repair
+}
+
+code 21200
+{
+Tomb of Black Dragon Commission Center
+}
+
+code 21300
+{
+Repair Gate
+}
+
+code 21400
+{
+Juto
+}
+
+code 21500
+{
+Regena
+}
+
+code 21600
+{
+Altar
+}
+
+code 21700
+{
+Corpse of a Thief
+}
+
+code 21800
+{
+Lever
+}
+
+code 23300
+{
+Treasure of Crespo (Instanced Dungeon)
+}
+
+code 23400
+{
+Magic Field of Crevice (Instanced Dungeon)
+}
+
+code 23500
+{
+Bastian (Request for Siege Battle)
+}
+
+code 23600
+{
+Guard (Start Dungeon)
+}
+
+code 23700
+{
+Sealed Door
+}
+
+code 23800
+{
+Gate of Test of Seal
+}
+
+code 23900
+{
+Sealed Door
+}
+
+code 24000
+{
+Chamber of Lever
+}
+
+code 24100
+{
+Chamber of Lever Exit
+}
+
+code 24200
+{
+Lever
+}
+
+code 24300
+{
+To C Area
+}
+
+code 24400
+{
+To B Area
+}
+
+code 24500
+{
+Key Box 1
+}
+
+code 24600
+{
+Key Box 2
+}
+
+code 24700
+{
+To D Area
+}
+
+code 24800
+{
+To C Area
+}
+
+code 24900
+{
+Lever 2
+}
+
+code 25000
+{
+Altar of Tribulation
+}
+
+code 25100
+{
+Gate of the Boss
+}
+
+code 25200
+{
+To Chamber of Boss
+}
+
+code 25300
+{
+Chamber of Boss Exit
+}
+
+code 25400
+{
+Cave of Abyss (Instanced Dungeon)
+}
+
+code 25500
+{
+Maze of Newbies (Instanced Dungeon)
+}
+
+code 25600
+{
+Requies Commission Center
+}
+
+code 25700
+{
+Valtur (Teleporter)
+}
+
+code 25800
+{
+Rocky (Teleporter)
+}
+
+code 25900
+{
+Sandoval (Stable Keeper)
+}
+
+code 26000
+{
+Jundo (Stable Keeper)
+}
+
+code 26100
+{
+Ishtar (Exchange Center)
+}
+
+code 26200
+{
+Nunvice Shrine (Instanced Dungeon)
+}
+
+code 26300
+{
+Regena
+}
+
+code 26400
+{
+Underground Monastery (Entrance)
+}
+
+code 26500
+{
+Training Ground of Space (Entrance)
+}
+
+code 26600
+{
+Inner Shrine (Entrance)
+}
+
+code 26700
+{
+Chamber of Sacrifice (Entrance)
+}
+
+code 26800
+{
+Chamber of Sacrifice (Exit)
+}
+
+code 26900
+{
+Laboratory (Entrance)
+}
+
+code 27000
+{
+Laboratory (Exit)
+}
+
+code 27100
+{
+Underground Monastery (Exit)
+}
+
+code 27200
+{
+Training Stone
+}
+
+code 27300
+{
+Training Ground of Space (Exit)
+}
+
+code 27400
+{
+Statue of Seal
+}
+
+code 27500
+{
+Inner Shrine (Exit)
+}
+
+code 27600
+{
+Throne of the Goddess	
+}
+
+code 27700 #Karon's Transport Ship[InDun]
+{
+Karon's Transport Ship[InDun]
+}
+
+code 27800 #3 Fl. Door
+{
+3 Fl. Door
+}
+
+code 27900 #Candlestand of Soul
+{
+Candlestand of Soul
+
+}
+
+code 28000 #Desk
+{
+Desk
+}
+
+code 28100 #Stairs 1
+{
+Stairs 1
+}
+
+code 28200 #3 Fl. Door
+{
+3 Fl. Door
+}
+
+code 28300 #3 Fl. Door
+{
+3 Fl. Door
+}
+
+code 28400 #3 Fl. Door
+{
+3 Fl. Door
+}
+
+code 28500 #3 Fl. Door
+{
+3 Fl. Door
+}
+
+code 28600 #3 Fl. Door
+{
+3 Fl. Door
+}
+
+code 28700 #Stairs 2
+{
+Stairs 2
+}
+
+code 28800 #Stairs 3
+{
+Stairs 3
+}
+
+code 28900 #Stairs 4
+{
+Stairs 4
+}
+
+code 29000 #2nd Fl. Storage Room Door
+{
+2nd Fl. Storage Room Door
+}
+
+code 29100 #2nd Fl. Storage Room Door
+{
+2nd Fl. Storage Room Door
+}
+
+code 29200 #2nd Fl. Storage Room Door
+{
+2nd Fl. Storage Room Door
+}
+
+code 29300 #2nd Fl. Storage Room Door
+{
+2nd Fl. Storage Room Door
+}
+
+code 29400 #Prison Gate Lever
+{
+Prison Gate Lever
+}
+
+code 29500 #Prison Gate Lever
+{
+Prison Gate Lever
+}
+
+code 29600 #Prison Gate Lever
+{
+Prison Gate Lever
+}
+
+code 29700 #Prison Gate Lever
+{
+Prison Gate Lever
+}
+
+code 29800 #Stairs 5
+{
+Stairs 5
+}
+
+code 29900 #2nd Fl. Cabin Door
+{
+2nd Fl. Cabin Door
+}
+
+code 30000 #2nd Fl. Cabin Door
+{
+2nd Fl. Cabin Door
+}
+
+code 30100 #2nd Fl. Cabin Door
+{
+2nd Fl. Cabin Door
+}
+
+code 30200 #2nd Fl. Cabin Door
+{
+2nd Fl. Cabin Door
+}
+
+code 30300 #Desk
+{
+Desk
+}
+
+code 30400 #Communication Pipe
+{
+Communication Pipe
+}
+
+code 30500 #Stairs 6
+{
+Stairs 6
+}
+
+code 30600 #Stairs 7
+{
+Stairs 7
+}
+
+code 30700 #Stairs 8
+{
+Stairs 8
+}
+
+code 30800 #Merril
+{
+Merril
+}
+
+code 30900 #Richard
+{
+Richard
+}
+
+code 31000 #Taylor
+{
+Taylor
+}
+
+code 31100 #Locking Device
+{
+Locking Device
+}
+
+code 31200 #Locking Device
+{
+Locking Device
+}
+
+code 31300 #Locking Device
+{
+Locking Device
+}
+
+code 31400 #Ladder
+{
+Ladder
+}
+
+code 31500 #Regena
+{
+Regena
+}
+
+code 31600 #Lever of Seal
+{
+Lever of Seal
+}
+
+code 31700
+{
+Stairs to 2nd Fl. Cabins
+}
+
+code 31800
+{
+Stacy (Exchange Center)
+}
+
+code 31900
+{
+Pan (Captive)
+}
+
+code 32000
+{
+Stairs to 1st Fl. Cabins
+}
+
+code 32100
+{
+Stairs to 2nd Fl. Cabins
+}
+
+code 32200
+{
+Prison Gate
+}
+
+code 33000
+{
+Tes (Fortress Voucher Supplier)
+}
+
+code 33100
+{
+Grina (Fortress Voucher Supplier)
+}
+
+code 33200
+{
+1st Supply Depot
+}
+
+code 33300
+{
+2nd Supply Depot
+}
+
+code 33400
+{
+3rd Supply Depot
+}
+
+code 33500
+{
+Lever
+}
+
+code 33600
+{
+Slate
+}
+
+code 33700
+{
+Ancient Spellbook
+}
+
+code 33800
+{
+Wall
+}
+
+code 34000
+{
+Deacon (Commander)
+}
+
+code 34100
+{
+Hermes (General)
+}
+
+code 34200
+{
+Imoen (Merchant)
+}
+
+code 34300
+{
+Dupre (Rabble Commander)
+}
+
+code 34400
+{
+Olsen (Fear Commander)
+}
+
+code 34500
+{
+Shamino (Baron Commander)
+}
+
+code 34600
+{
+Kiva (Earl Commander)
+}
+
+code 34700
+{
+Iolo (Duke Commander)
+}
+
+code 34800
+{
+Nadon (Arc Commander)
+}
+
+code 34900
+{
+Sand Pile
+}
+
+code 35000 #Naima
+{
+Naima (Knight Clan Leader)
+}
+
+code 35100 #Mystra
+{
+Mystra (Grand Sorceress)
+}
+
+code 35200 #Manuel
+{
+Manuel (Knight)
+}
+
+code 35300 #Coerth
+{
+Coerth (Regent)
+}
+
+code 35400 #Sky Map Teleport
+{
+Silentium of Space
+}
+
+code 35500 #Boss Room Entrance
+{
+Door of the Chosen (Entrance)
+}
+
+code 35600 #Sky Map Teleport
+{
+Door of the Chosen (Exit)
+}
+
+code 35700 #First Chamber of Test
+{
+Chamber of Test (Entrance)
+}
+
+code 35800 #Second Chamber of Test
+{
+Chamber of Test (Entrance)
+}
+
+code 35900 #Third Chamber of Test
+{
+Chamber of Test (Entrance)
+}
+
+code 36000 #Lever Room Entrance
+{
+Lever Room Entrance
+}
+
+code 36100 #Lever Room Exit
+{
+Lever Room Exit
+}
+
+code 36200 #Lever
+{
+Lever
+}
+
+code 36300 #Giselle
+{
+Giselle (Azure Knight Commander)
+}
+
+code 36400 #Blocked Metal Bars (Aquiarius)
+{
+Blocked Metal Bars
+}
+
+code 36500 #Chains of Seal (Aquirai)
+{
+Chains of Seal
+}
+
+code 36600 #Statue of Seal (Aquirai)
+{
+Statue of Seal
+}
+
+code 36700 #Lever(For Incarnation of Helion event)
+{
+(Incarnation of Helion event trigger)
+}
+
+code 36800 #Incarnation of Helion
+{
+Incarnation of Helion
+}
+
+code 36900 #Undo Mazokie
+{
+Undo Mazokie
+}
+
+code 37000 #Seal Stone of Hades
+{
+Seal Stone of Hades
+}
+
+code 37100 #Seal of Quilue (Entrance)
+{
+Seal of Quilue
+}
+
+code 37200 #Seal of Quilue (Exit)
+{
+Seal of Quilue
+}
+
+code 37300 #Space of Pilgrimage
+{
+Space of Pilgrimage Commission Center
+}
+
+</cate>
+

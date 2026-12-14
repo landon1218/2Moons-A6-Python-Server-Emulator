@@ -1,0 +1,4 @@
+Index,Name,Rank,ShapeInfo,DescriptionInfo,EnterEffect,LeaveEffect,LeaveEffectTime,LeaveSceneID,WalkSpeed,AIKey
+60090,Woody,2,pet01,0,3185,3185,1000,1,6,21
+60093,Wiki,2,pet02,0,3185,3185,1000,1,6,21
+60096,Ariel,2,pet03,0,3187,3187,1000,1,6,21

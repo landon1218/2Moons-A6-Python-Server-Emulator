@@ -1,0 +1,4 @@
+load_map		darkhole_1.map
+load_object		darkhole_1.mol
+load_effect		darkhole_1.mel
+load_attribute		darkhole_1.mal

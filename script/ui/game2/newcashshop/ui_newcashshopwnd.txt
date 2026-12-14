@@ -1,0 +1,629 @@
+<window>
+	name			newcashshopWnd
+	enable			true
+	visible			true
+	layer			100
+	rect			0 0 564 473
+	titlerect			0 0 564 24
+	<panel>
+		id			pan_main
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 564 473
+		<image>
+			key		none
+			screen	itemshop_01
+			index	1
+		</image>
+		<button>
+			id			btn_exit
+			enable		true	
+			visible		true
+			layer		100
+			rect		548 3 13 13
+			sound  0
+			<image>
+				key			0
+				screen		etc_01
+				index		3
+			</image>
+			<image>
+				key			over
+				screen		etc_01
+				index		4
+			</image>
+			<image>
+				key			down
+				screen		etc_01
+				index		5
+			</image>
+		</button>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		28 2 506 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		900 50
+			</title>
+		</label>
+		<button>
+			id			btn_tab_0
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		9 21 70 22
+			<image>
+				key		none
+				screen	etc_01
+				index 	55
+			</image>
+			<image>
+				key		check
+				screen	etc_01
+				index 	54
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	2
+				position	0 6
+				text2 		900 61
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	2
+				position	0 6
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	2
+				position	1 7
+			</title>
+			<title>
+				state 		check
+				color		ffffffff
+				fontIndex	2
+				position	0 4
+			</title>
+		</button>
+		<button>
+			id			btn_tab_1
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		79 21 70 22
+			<image>
+				key		none
+				screen	etc_01
+				index 	55
+			</image>
+			<image>
+				key		check
+				screen	etc_01
+				index 	54
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	2
+				position	0 6
+				text2 		900 51
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	2
+				position	0 6
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	2
+				position	1 7
+			</title>
+			<title>
+				state 		check
+				color		ffffffff
+				fontIndex	2
+				position	0 4
+			</title>
+		</button>
+		<button>
+			id			btn_tab_2
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		149 21 70 22
+			<image>
+				key		none
+				screen	etc_01
+				index 	55
+			</image>
+			<image>
+				key		check
+				screen	etc_01
+				index 	54
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	2
+				position	0 6
+				text2 		900 52
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	2
+				position	0 6
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	2
+				position	1 7
+			</title>
+			<title>
+				state 		check
+				color		ffffffff
+				fontIndex	2
+				position	0 4
+			</title>
+		</button>
+		<button>
+			id			btn_tab_3
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		219 21 70 22
+			<image>
+				key		none
+				screen	etc_01
+				index 	55
+			</image>
+			<image>
+				key		check
+				screen	etc_01
+				index 	54
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	2
+				position	0 6
+				text2 		900 53
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	2
+				position	0 6
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	2
+				position	1 7
+			</title>
+			<title>
+				state 		check
+				color		ffffffff
+				fontIndex	2
+				position	0 4
+			</title>
+		</button>
+		<button>
+			id			btn_tab_4
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		289 21 70 22
+			<image>
+				key		none
+				screen	etc_01
+				index 	55
+			</image>
+			<image>
+				key		check
+				screen	etc_01
+				index 	54
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	2
+				position	0 6
+				text2 		900 54
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	2
+				position	0 6
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	2
+				position	1 7
+			</title>
+			<title>
+				state 		check
+				color		ffffffff
+				fontIndex	2
+				position	0 4
+			</title>
+		</button>
+		<panel>
+			id			pan_goods1
+			enable		true
+			visible		true
+			layer		1
+			rect		6 46 552 395
+			<panel>
+				id			pan_Text
+				enable		true
+				visible		true
+				layer		100
+				rect		28 34 225 180
+				<image>
+					key		none
+					screen	itemshop_01
+					index	22
+				</image>
+				<textbox>
+					id			textbox_notice
+					enable		true
+					visible		true
+					layer		100
+					rect		0 2 206 184
+					lineheight	15
+					margin		10 4
+					fonttype	2
+					color		FFFFFFFF
+				</textbox>	
+			</panel>
+			<button>
+				id			btn_banner1
+				enable		true
+				visible		true
+				layer		100
+				rect		271 34 242 86
+				<image>
+					key			0
+					screen		dekashopicon_banner_01
+				</image>
+			</button>
+			<button>
+				id			btn_banner2
+				enable		true
+				visible		true
+				layer		100
+				rect		271 127 242 86
+				<image>
+					key			0
+					screen		dekashopicon_banner_01
+				</image>
+			</button>
+			<panel>
+				id			pan_bar
+				enable		true
+				visible		true
+				layer		1
+				rect		40  250 474 2
+				<image>
+					key		none
+					screen	itemshop_01
+					index	20
+				</image>
+			</panel>
+			<label>
+			id			lbl_tagrecommand
+			enable		true
+			visible		true
+			layer		100
+			rect		218 244 121 15
+			<title>
+				color		fff4be3d
+				fontIndex	4
+				text2 		900 108
+			</title>
+			</label>
+			<buttonlist>
+				id		btnlist_1
+				enable		true
+				visible		true			
+				layer		100
+				rect		40 280 552 200
+				count		4 1
+				distance		126 100
+				textpos-size 	-31 74 140 14
+				normal		64 64
+				deco 		0 4 39 20
+				decoresize  3 3
+				over		68 68
+				click		68 68
+				check		68 68
+				topmargin	6
+				overbacksize	8	
+				<iconimage>
+					key		0
+					screen	CashItemIcon
+					index	0
+				</iconimage>
+				<icontext>
+					color		ffffffff
+					fontIndex	2
+					text2 		1007 31
+				</icontext>
+				<button>
+					id			listcontent
+					enable		true
+					visible		false
+					type		1
+					intersect	false
+				</button>	
+				<label>
+					id			lbl_listcontent
+					enable		true
+					visible		false
+					align 		center
+					autoline		true
+				</label>
+				<panel>
+					id			pan_listcontent
+					enable		true
+					visible		true
+					<image>
+						key			0
+						screen		itemshop_01
+						index		3
+					</image>
+					<image>
+						key			over
+						screen		Itemshop_03
+						index		4
+					</image>
+				</panel>
+				<panel>
+					id			pan_listdeco
+					enable		true
+					visible		true
+					layer		100
+					<image>
+						key			0
+						screen		itemshop_01
+					</image>
+				</panel>
+			</buttonlist>	
+		</panel>
+		<panel>
+			id			pan_goods2
+			enable		true
+			visible		true
+			layer		1
+			rect		6 46 552 395
+			<buttonlist>
+				id			btnlist_2
+				enable		true
+				visible		true			
+				layer		100
+				rect		40 40 552 395
+				deco 		0 0 39 20
+				decoresize  3 3
+				count		4 50
+				distance		126 120
+				textpos-size 	-31 74 140 14
+				normal		64 64
+				over		68 68
+				click		68 68
+				check		68 68
+				topmargin	6
+				overbacksize	8	
+				<iconimage>
+					key		0
+					screen	CashItemIcon
+					index	0
+				</iconimage>
+				<icontext>
+					color		ffffffff
+					fontIndex	2
+					text2 		1007 31
+				</icontext>
+				<button>
+					id			listcontent
+					enable		true
+					visible		false
+					type		1
+					intersect	false
+				</button>	
+				<label>
+					id			lbl_listcontent
+					enable		true
+					visible		false
+					align 		center
+					autoline		true
+					
+				</label>	
+				<panel>
+					id			pan_listcontent
+					enable		true
+					visible		true
+					<image>
+						key			0
+						screen		itemshop_01
+						index		3
+					</image>
+					<image>
+						key			over
+						screen		Itemshop_03
+						index		4
+					</image>
+				</panel>
+				<panel>
+					id			pan_listdeco
+					enable		true
+					visible		true
+					layer		100
+					<image>
+						key			0
+						screen		itemshop_01
+					</image>
+				</panel>
+				<vscroll>
+					id			btnlist_2_scroll
+					enable		true
+					visible		true
+					layer		1
+					rect		500 0 12 335
+					maxvalue	0
+					buttontick  1
+					<button>
+						id			btnlist_2_scroll_upbtn
+						enable		true
+						visible		true
+						layer		100
+						rect		0 0 12 12
+						<image>
+							key		0
+							screen	etc_01
+							index	19
+						</image>
+						<image>
+							key		over
+							screen	etc_01
+							index	20
+						</image>
+						<image>
+							key		down
+							screen	etc_01
+							index	21
+						</image>
+						<image>
+							key		disable
+							screen	etc_01
+							index	18
+						</image>
+					</button>
+					<button>
+						id			btnlist_2_scroll_downbtn
+						enable		true
+						visible		true
+						layer		100
+						rect		0 323 12 12
+						<image>
+							key		0
+							screen	etc_01
+							index	15
+						</image>
+						<image>s
+							key		over
+							screen	etc_01
+							index	16
+						</image>
+						<image>
+							key		down
+							screen	etc_01
+							index	17
+						</image>
+						<image>
+							key		disable
+							screen	etc_01
+							index	14
+						</image>
+					</button>
+					<panel>
+						id			btnlist_2_scroll_bar
+						enable		true
+						visible		true
+						layer		100
+						rect		0 0 12 19
+						moveable	true
+						<image>
+							key		0
+							screen	etc_01
+							index	24
+						</image>
+						<image>
+							key		over
+							screen	etc_01
+							index	25
+						</image>
+					</panel>
+				</vscroll>
+			</buttonlist>
+		</panel>
+		<button>
+			id			btn_buyInfo
+			enable		true
+			visible		true
+			align 		center
+			layer		100
+			blink 		true
+			blinktime	1000
+			rect		19 448 83 18
+			<title>
+				state		none
+				color		FFFFFFFF
+				fontIndex	2
+				position 	0 3
+				text2 		900 105		
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	2
+				position 	2 4
+			</title>
+			<title>
+				state		blink
+				color		FFB7B7B7
+				fontIndex	2
+			</title>
+		</button>
+		<label>
+			id			lbl_curMycash
+			enable		true
+			visible		true
+			layer		100
+			align		right
+			rect		401 449 119 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+				position	0 0
+			</title>
+		</label>
+		<label>
+			id			lbl_tagDeca
+			enable		true
+			visible		true
+			layer		100
+			rect		523 449 30 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				position	0 0
+				text2 		900 59
+			</title>
+		</label>
+	</panel>
+</window>

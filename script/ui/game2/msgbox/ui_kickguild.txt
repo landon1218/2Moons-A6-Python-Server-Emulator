@@ -1,0 +1,155 @@
+<window>
+	name			kickguild
+	enable			true
+	visible			true
+	modal 			true
+	layer			110
+	rect			0  0 232 157
+	titlerect		0 0 211 20
+	alwaysontop		true
+
+	<panel>
+		id		pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 232 157
+		<image>
+				key	none
+				screen	guild_03
+				index	2
+		</image>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		10
+			align		center
+			rect		0 3 235 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		130 208
+			</title>
+		</label>	
+	</panel>
+	<button>
+		id			btn_exit
+		enable		true
+		visible		true
+		layer		100
+		rect		211 3 13 13
+		sound  0
+		<image>
+			key		none
+			screen	etc_01
+			index	3
+		</image>
+		<image>
+			key		over
+			screen	etc_01
+			index	4
+		</image>
+		<image>
+			key		down
+			screen	etc_01
+			index	5
+		</image>
+	</button>
+			
+	<label>
+		id			lbl_text
+		enable		true
+		visible		true
+		layer		100
+		align		center
+		rect		44 54 143 14
+		<title>
+			color		ff00ff00
+			fontIndex	3
+			position	0 0
+		</title>
+	</label>
+	<label>
+			id			lbl_kickMsg
+			enable		true
+			visible		true
+			layer		60
+			rect		12 82 207 14
+			multiline 	true
+			align 		center
+			<title>
+				color		ffffffff
+				fontIndex	3
+				position	0 0	
+				text2 		130 49
+			</title>
+	</label>	
+
+	<button>
+		id		btn_yes
+		enable		true
+		visible		true
+		layer		100
+		rect		37 132 56 18
+		align		center
+		<image>
+			key		none
+			screen	new_guild
+			index	11
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	4
+			position	0 3
+			text2		130 228
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	4
+			position	0 3
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	4
+			position	1 4
+		</title>
+	</button>
+	<button>
+		id			btn_no
+		enable		true
+		visible		true
+		layer		150
+		rect		138 132 56 18
+		align		center
+		sound  0
+		<image>
+			key		none
+			screen	new_guild
+			index	11
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	4
+			position	0 3
+			text2 		130 229
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	4
+			position	0 3
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	4
+			position	1 4
+		</title>
+	</button>	
+	
+</window>

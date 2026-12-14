@@ -1,0 +1,839 @@
+<window>
+	name			state
+	enable			true
+	visible			true
+	layer			100
+	rect			0 0 283 415
+	titlerect		0 0 267 24
+	<panel>
+		id			pan_state
+		enable		true
+		visible		true
+		layer		103
+		rect		0 0  283 415
+		<image>
+			key		0
+			screen	state
+			index	1
+		</image>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		50
+			align		center
+			rect		122 2 36 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 1
+			</title>
+		</label>
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		267 3 13 13
+			sound  0
+			<image>
+				key		0
+				screen	etc_01
+				index	3
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	4
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	5
+			</image>
+		</button>
+		<label>
+			id			lbl_tagName
+			enable		true
+			visible		true
+			layer		101
+			rect		8 34 32 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 2
+			</title>
+		</label>
+		<label>
+			id			lbl_name
+			enable		true
+			visible		true
+			layer		101
+			rect		42 34 143 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagLevel
+			enable		true
+			visible		true
+			layer		101
+			rect		190 34 29 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 3
+			</title>
+		</label>
+		<label>
+			id			lbl_level
+			enable		true
+			visible		true
+			layer		101
+			rect		223 34 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagPeerage
+			enable		true
+			visible		true
+			layer		101
+			rect		8 56 32 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 4
+			</title>
+		</label>
+		<label>
+			id			lbl_peerage
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		42 56 143 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagGuild
+			enable		true
+			visible		true
+			layer		101
+			rect		8 78 32 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 5
+			</title>
+		</label>
+		<label>
+			id			lbl_guild
+			enable		true
+			visible		true
+			layer		101
+			rect		42 78 143 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagGuildMark
+			enable		true
+			visible		true
+			layer		101
+			multiline 	true
+			rect		190 58 29 30
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 6
+			</title>
+		</label>
+		<panel>
+			id			pan_guildmarkbg
+			enable		true
+			visible		true
+			layer		100
+			rect		225 52 40 40
+			<image>
+				key		0
+				screen	guildbg_s
+			</image>
+		</panel>
+		<panel>
+			id			pan_guildmark
+			enable		true
+			visible		true
+			layer		103
+			rect		225 52 40 40
+			<image>
+				key		0
+				screen	guildicon_s
+			</image>
+		</panel>
+		
+		<label>
+			id			lbl_tagStr
+			enable		true
+			visible		true
+			layer		101
+			rect		16 110 46 14
+			align		center
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 7
+			</title>
+		</label>
+		<label>
+			id			lbl_str
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		16 127 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagDex
+			enable		true
+			visible		true
+			layer		101
+			rect		67 110 46 14
+			align		center
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 8
+			</title>
+		</label>
+		<label>
+			id			lbl_dex
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		67 127 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagCon
+			enable		true
+			visible		true
+			layer		101
+			rect		118 110 46 14
+			align		center
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 9
+			</title>
+		</label>
+		<label>
+			id			lbl_con
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		118 127 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagSpr
+			enable		true
+			visible		true
+			layer		101
+			rect		169 110 46 14
+			align		center
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 10
+			</title>
+		</label>
+		<label>
+			id			lbl_spr
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		169 127 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_statpoint
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		220 127 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<button>
+			id			btn_statpoint
+			enable		true
+			visible		true
+			layer		100
+			blink 		true
+			rect		220 108 57 19
+			align		center
+			<image>
+				key		0
+				screen	etc_01
+				index	2
+			</image>
+			<title>
+				state		none
+				color		FFFFFFFF
+				fontIndex	4
+				position 	0 3
+				text2 		270 1		
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	4
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	4
+				position 	2 4
+			</title>
+			<title>
+				state		blink
+				color		FFB7B7B7
+				fontIndex	4
+			</title>
+		</button>
+		
+		<label>
+			id			lbl_tagDamage
+			enable		true
+			visible		true
+			layer		101
+			rect		8 161 34 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 12
+			</title>
+		</label>	
+		<label>
+			id			lbl_damage
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		52 161 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagMagicDamage
+			enable		true
+			visible		true
+			layer		101
+			rect		137 161 56 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 13
+			</title>
+		</label>
+		<label>
+			id			lbl_magicdamage
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		197 161 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagDefense
+			enable		true
+			visible		true
+			layer		101
+			rect		8 180 34 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 14
+			</title>
+		</label>
+		<label>
+			id			lbl_defense
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		52 180 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagDamagerate
+			enable		true
+			visible		true
+			layer		101
+			rect		137 180 57 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 15
+			</title>
+		</label>
+		<label>
+			id			lbl_damagerate
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		197 180 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagAdvPoint
+			enable		true
+			visible		true
+			layer		101
+			rect		8 199 34 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 16
+			</title>
+		</label>
+		<label>
+			id			lbl_advpoint
+			enable		true
+			visible		true
+			align		center
+			layer		101
+			rect		52 199 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagExp
+			enable		true
+			visible		true
+			layer		101
+			rect		8 218 34 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 17
+			</title>
+		</label>
+		<label>
+			id			lbl_exp
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		52 218 214 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagHp
+			enable		true
+			visible		true
+			layer		101
+			rect		8 237 34 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 18
+			</title>
+		</label>
+		<panel>
+			id			pan_hp
+			enable		true
+			visible		true
+			layer		100
+			rect		52 241 120 8
+			<image>
+				key		0
+				screen	state
+				index	3
+			</image>
+			<processbar>	
+				id			pro_hp
+				enable		true
+				visible		true
+				layer		100
+				rect		1 1 117 6
+				maxsize     117	
+				<image>
+					key		0
+					screen	state
+					index	4
+				</image>				
+			</processbar>
+		</panel>
+		<label>
+			id			lbl_hp
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		187 237 89 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagMp
+			enable		true
+			visible		true
+			layer		101
+			rect		8 256 34 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 19
+			</title>
+		</label>
+		<panel>
+			id			pan_mp
+			enable		true
+			visible		true
+			layer		100
+			rect		52 260 120 8
+			<image>
+				key		0
+				screen	state
+				index	5
+			</image>
+			<processbar>	
+				id			pro_mp
+				enable		true
+				visible		true
+				layer		100
+				rect		1 1 117 6
+				maxsize     117	
+				<image>
+					key		0
+					screen	state
+					index	6
+				</image>				
+			</processbar>
+		</panel>
+		<label>
+			id			lbl_mp
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		187 256 89 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagFire
+			enable		true
+			visible		true
+			layer		101
+			rect		8 275 72 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 20
+			</title>
+		</label>
+		<label>
+			id			lbl_fire
+			enable		true
+			visible		true
+			layer		101
+			rect		90 275 43 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagLightning
+			enable		true
+			visible		true
+			layer		101
+			rect		136 275 83 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 21
+			</title>
+		</label>
+		<label>
+			id			lbl_lightning
+			enable		true
+			visible		true
+			layer		101
+			rect		223 275 43 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagIce
+			enable		true
+			visible		true
+			layer		101
+			rect		8 294 72 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 22
+			</title>
+		</label>
+		<label>
+			id			lbl_ice
+			enable		true
+			visible		true
+			layer		101
+			rect		90 294 43 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagCurse
+			enable		true
+			visible		true
+			layer		101
+			rect		136 294 83 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 23
+			</title>
+		</label>
+		<label>
+			id			lbl_curse
+			enable		true
+			visible		true
+			layer		101
+			rect		223 294 43 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagPoison
+			enable		true
+			visible		true
+			layer		101
+			rect		8 313 72 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 24
+			</title>
+		</label>
+		<label>
+			id			lbl_poison
+			enable		true
+			visible		true
+			layer		101
+			rect		90 313 43 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagMelee
+			enable		true
+			visible		true
+			layer		101
+			rect		136 313 83 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 25
+			</title>
+		</label>
+		<label>
+			id			lbl_melee
+			enable		true
+			visible		true
+			layer		101
+			rect		223 313 43 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagShield
+			enable		true
+			visible		true
+			layer		101
+			rect		8 346 37 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 26
+			</title>
+		</label>
+		<panel>
+			id			pan_shield
+			enable		true
+			visible		true
+			layer		100
+			rect		52 350 120 8
+			<image>
+				key		0
+				screen	state
+				index	7
+			</image>
+			<processbar>	
+				id			pro_shield
+				enable		true
+				visible		true
+				layer		100
+				rect		1 1 117 6
+				maxsize     117	
+				<image>
+					key		0
+					screen	state
+					index	8
+				</image>				
+			</processbar>
+		</panel>
+		<label>
+			id			lbl_shield
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		177 346 89 13
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagDisPosition
+			enable		true
+			visible		true
+			layer		101
+			rect		8 365 34 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 27
+			</title>
+		</label>
+		<label>
+			id			lbl_disposition
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		52 365 214 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagPK
+			enable		true
+			visible		true
+			layer		101
+			rect		8 385 22 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 28
+			</title>
+		</label>
+		<label>
+			id			lbl_pk
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		52 384 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagPVP
+			enable		true
+			visible		true
+			layer		101
+			rect		155 385 34 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 29
+			</title>
+		</label>
+		<label>
+			id			lbl_pvp
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		197 384 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+	</panel>
+</window>

@@ -1,0 +1,1159 @@
+<cate> 38
+code 1
+{
+Karon's Transport Ship
+}
+
+code 2
+{
+Rescue the prisoners and kill Captain Desayer!
+}
+
+code 3
+{
+40 Minutes
+}
+
+code 4
+{
+Listen to explanation.
+}
+
+code 5
+{
+Look around.
+}
+
+code 6
+{
+Talk.
+}
+
+code 7
+{
+Open the door..
+}
+
+code 8
+{
+Move.
+}
+
+code 9
+{
+Escape.
+}
+
+code 10
+{
+Listen to Regena's explanation about the
+transport ship.
+}
+
+code 11
+{
+Look for a way to open the captain's cabin.
+}
+
+code 12
+{
+Kill the prison guard to obtain the key.
+}
+
+code 13
+{
+Unlock all security devices. (Total of 3)
+}
+
+code 14
+{
+Open the captain's cabin with the password.
+}
+
+code 15
+{
+Sub-mission: Rescue the captives in the prison.
+               (Total of 4)
+}
+
+code 16
+{
+Sub-mission(Richard's request): Kill 5
+Slaughterers
+}
+
+code 17
+{
+Sub-mission(Merril's Request): Find Merril's
+necklace
+}
+
+code 18
+{
+Open the captain's cabin.
+}
+
+code 19
+{
+Go to the 3rd Floor Prison in 10 minutes.
+}
+
+code 30
+{
+<color=fdb602>Time Limit:</color>
+}
+
+code 31
+{
+Waiting for the Start:
+}
+
+code 32
+{
+Waiting for Termination:
+}
+
+code 33
+{
+<color=fdb602>Creating Barrier:</color>
+}
+
+code 34
+{
+NOTEXT
+}
+
+code 35
+{
+NOTEXT
+}
+
+code 36
+{
+NOTEXT
+}
+
+code 39
+{
+Waiting for Termination:
+}
+
+code 1000
+{
+<effectsound>22,1009,25,10
+}
+
+code 1100
+{
+[message]- Transport Ship 1st Fl. Upperdeck -@<effectui>2023,1,2000,1@<effectsound>22,1024,25,25@<sound>0,2009
+}
+
+code 1200
+{
+[message]- Transport Ship 2nd Fl. Storage Room Area -@<sound>0,2009
+}
+
+code 1300
+{
+[message]- Transport Ship 3rd Fl. Prison -@<sound>0,2008
+}
+
+code 1400
+{
+<effectsound>22,1022,25,23
+}
+
+code 1500
+{
+[message]You've obtained the prison key.
+}
+
+code 1600
+{
+[message] Your inventory is full and the prison key will be dropped to the floor..
+}
+
+code 1700
+{
+[message]- Transport Ship 2nd Fl. Cabin Area -@<sound>0,2008
+}
+
+code 1800
+{
+[message]- Captain's Cabin -@<sound>0,2010
+}
+
+code 1900
+{
+[message]- Transport Ship 1st Fl. Cabin Area -@<sound>0,2008
+}
+
+code 2000
+{
+[message]- Transport Ship 3rd Fl. Guard's Cabin -@<sound>0,2008
+}
+
+code 2100
+{
+[message]You've told the incorrect password for 3 times. The Instance Dungeon ended in a failure. (The Dungeon will end in 30 seconds.)@<effectui>2019,1,4000,1
+}
+
+code 2200
+{
+[message] You've killed Captain Desayer. The Dungeon will end in 2 minutes.@<effectui>2026,1,4000,1@<sound>1,2010
+}
+
+code 2300
+{
+[message]You've obtained Merril's necklace from Lizardman the Sorcerer.
+}
+
+code 2400
+{
+[message]After you've killed Lizardman the Sorcerer, Merril's necklace was dropped on the floor.
+}
+
+code 2500
+{
+[message] You've killed <MAP_COUNT_12>/5 Lizardman Slaughterers.
+}
+
+code 2600
+{
+[message]It is time for the ship to sail out. Your mission failed, and the Instance Dungeon will end in 30 seconds.@<effectui>2019,1,4000,1
+}
+
+code 2700
+{
+[message]- Transport Ship 1st Fl. Upperdeck -@<effectui>2023,1,2000,1@<effectsound>22,1024,25,25@<sound>0,2009
+}
+
+code 2800
+{
+[message] As you pulled the lever using 6 Beads of Seal, the Gate of Seal opened.@<effectsound>22,1024,25,25
+}
+
+code 2900
+{
+[message]A Security Device has been unlocked.(Total of 3)@<effectsound>22,1023,25,24
+}
+
+code 3000
+{
+<effectsound>22,1024,25,25
+}
+
+code 3100
+{
+[message]- Transport Ship 2nd Fl. Cabin Area -@<sound>0,2008
+}
+
+code 3200
+{
+[message]You've acquired the guard's key.@<effectsound>22,1029,25,30
+}
+
+code 3300
+{
+[message]As you have opened the door forcefully, the security device went off. It looks like the Lizardmen will come rushing soon.@<effectui>2020,1,1000,1@<effectsound>22,1027,25,28
+}
+
+code 3400
+{
+[message]You've killed all of Lizardmen Slaughterers (Richard's Request completed)
+}
+
+code 3500
+{
+[message]All captives have been rescued.
+}
+
+code 3600
+{
+[message]- Transport Ship 3rd Fl. Inside of Prison -@<effectsound>22,1022,25,23@<sound>0,2008
+}
+
+code 3700
+{
+[message][Announcement]Start the game using the door next to you.
+}
+
+code 3800
+{
+[message][Announcement]Listen to Regena's explanation and start the dungeon.
+}
+
+code 3900
+{
+[message]Sub-mission Event (Richard's Request): Kill 5 Lizardman Slaughterers.
+}
+
+code 4000
+{
+[message]Sub-mission Event (Merril's Request): Kill the Great Sorcerer in 2nd Floor cabin and get Merril's Necklace.
+}
+
+code 4100
+{
+[message]Security devices have all been unlocked. The alarm will not ring anymore, and you can now enter the captain's cabin.
+}
+
+code 4200
+{
+[message]It looks like I could open the captain's cabin by unlocking the security devices at 3rd floor prison, 2nd floor cabin, and 1st floor cabin.
+}
+
+code 4300
+{
+[message]10 minutes have passed, and a barrier has been formed on the stairs to the Guard's Cabin. Instance Dungeon will end in 30 seconds.@<effectui>2019,1,4000,1
+}
+
+code 5000
+{
+[message]Regena's Tip: It's a good idea to slow down the enemy with stun skill or movement decreasing skill.
+}
+
+code 5100
+{
+[message]Regena's Tip: Lizardmen are slow, overall. Speed is useful against them.
+}
+
+code 5200
+{
+[message]Regena's Tip: Lizardmen have narrow eyesight. Move with certain distance.
+}
+
+code 5300
+{
+[message]Regena's Tip: You can find treasure boxes, but you must look carefully.
+}
+
+code 5400
+{
+[message]Regena's Tip: Gather some information from the captives at the prison.
+}
+
+code 5500
+{
+[message]Regena's Tip: The guard's key will be a great help for this dungeon.
+}
+
+code 5600
+{
+[message]Regena's Tip: Lizardman Archers have skills to slow you down. Be careful.
+}
+
+code 5700
+{
+[message]Regena's Tip: You may want to avoid encountering enemies in order to make it to the prison within 10 minutes.
+}
+
+code 5800
+{
+[message]Regena's Tip: You can get rewards if you rescue the captives in the 3rd floor prison area.
+}
+
+code 5900
+{
+[message]Regena's Tip: It's a good idea to slow down the enemy with stun skill or movement decreasing skill.
+}
+
+code 10000
+{
+Don't ask why, stranger.  Hush, there. 
+
+Just listen.  There is one thing, and only one
+thing that I really need you to do:
+
+You need to kill <color=fdb602>Captain Desayer</color>.
+
+If you can accomplish this simple task, you will
+be well rewarded.  However, if you are able
+please try to rescue the captives and find out
+why that ship came all the way here.
+
+One last thing before you leave.  The ship will
+leave in <color=fdb602>40 minutes</color>.  You must complete your
+tasks before the ship leaves.  So you have 40
+minutes to do whatever you can. 
+
+First of all, go to the Guard's Cabin on 3rd floor.
+Get there within the next <color=fdb602>10 minutes</color>.
+
+
+
+}
+
+code 10001
+{
+Must I get there in 10 minutes?
+}
+
+code 11000
+{
+Yes. That's what I said... 10 minutes.
+
+You must reach <color=fdb602>the Guard's Cabin on the</color> <color=fdb602>3rd </color>
+<color=fdb602>floor in 10 minutes</color>.
+
+To get there, go down to the 1st Floor 
+Upperdeck and pass the 2nd floor storage room. 
+
+In 10 minutes, the stairs leading to the Guard's
+Cabin will be blocked and you will not be able to
+pass.  The stairs will only open again tomorrow. 
+
+To get there in time, I advise you avoid fighting
+and wasting your time.  Ten minutes can go by
+very fast.
+}
+
+code 11001
+{
+Okay. So where is the Captain's Cabin?
+}
+
+code 11100
+{
+Ah, Captain Desayer is located on the 1st floor
+where we are at now.
+But he is in the cabin area, which is not
+accessible directly from here.  I know, this boat
+was designed by morons from some lunatic
+academy, but what can you do?  I can tell you
+how to find him, though:
+
+From the Guard's Cabin, go to the end of the
+ship and look for the stairs to the 2nd floor
+cabins.  Then find another stairway to the 1st
+floor cabins .
+
+I understand that the Captain always keeps his
+cabin locked, so you may want to consider how
+you might get into a locked room.  Perhaps
+some solution will present itself along the way.
+
+<color=fdb602>[You can now exit to the door next to you and</color>
+<color=fdb602>start the dungeon.]</color>
+}
+
+code 12000
+{
+1
+}
+
+code 13000
+{
+The door is securely locked.
+May be I should listen to Regena's explanation.
+
+<color=fdb602>[You need to finish the conversation with</color>
+<color=fdb602>Regena.]</color>
+
+
+
+}
+
+code 14000
+{
+The lever has already been operated.
+}
+
+code 15000
+{
+There no longer seems to be anything useful on
+the desk.
+}
+
+code 16000
+{
+As the lever was operated, another floor's door
+opened.
+}
+
+code 17000
+{
+There is a bundle of keys that looks quite old.
+
+Maybe I could open the doors with security 
+devices.
+
+<color=fdb602>[Pull the lever to open the doors with security</color>
+<color=fdb602>devices.]</color>
+
+
+}
+
+code 18000
+{
+I don't think I could take the keys because my
+inventory is full.
+}
+
+code 19000
+{
+If I use the guard captain's key, the door should
+open without any problem.
+
+
+
+}
+
+code 19001
+{
+Open the door.. <guage,sec 5000,text opening the door...,snd 22 1028 25 29>
+}
+
+code 20000
+{
+I wonder if there is any kind of alarm or trap on
+this door.  If I open it, I'm pretty sure
+something bad will happen. 
+
+<color=fdb602>[If the alarm goes off, monsters will appear</color>
+<color=fdb602>around you.]</color>
+
+
+
+}
+
+code 20001
+{
+I won't open.
+}
+
+code 20002
+{
+I'll open it by force. <color=ff0000>[Alarm goes off] </color><guage,sec 5000,text Opening the door,snd 22 1028 25 29>
+}
+
+code 20100
+{
+I tried to use the guard captain's key, but it
+broke because it was too old.
+
+<color=fdb602>[You need the key that you obtained from this</color>
+<color=fdb602>dungeon.</color>  <color=fdb602>A key from previous dungeon will be</color>
+<color=fdb602>destroyed.]</color>
+
+}
+
+code 21000
+{
+I should get the key to open the door.
+}
+
+code 22000
+{
+Maybe I can open the gate with the key I got 
+from the guard.
+
+
+
+}
+
+code 22001
+{
+Open the door with the key... <guage,sec 5000,text opening the door,snd 22 1028 25 29>
+}
+
+code 23000
+{
+May be I need the prison key to open the gate.
+
+I'll find the prison guard and get the <color=fdb602>prison key</color>.
+}
+
+code 23100
+{
+I tried to use the guard captain's key, but it
+broke because it was too old.
+
+<color=fdb602>[You need the key that you obtained from this</color>
+<color=fdb602>dungeon.</color>  <color=fdb602>A key from previous dungeon will be</color>
+<color=fdb602>destroyed.]</color>
+}
+
+code 24000
+{
+A key?
+Where do you use it?
+When you open the prison.
+
+}
+
+code 25000
+{
+<color=c1c1ff>Taylor says..</color>
+
+Are you here to save me?  You are?   How 
+fabulous.  Oh, be a love and help out the
+others?  There are four of us altogether.
+
+<color=fdb602>[You can get Exp as reward when you rescue</color>
+<color=fdb602>the captives]</color>
+}
+
+code 26000
+{
+<color=c1c1ff>Richard says..</color>
+
+Who are you?  Are you one of the
+slaughterers?!!
+
+Ah... no... You are someone else.  Thank the
+goddess.
+
+You finally came.
+
+<color=fdb602>[You can get Exp as reward when you rescue</color>
+<color=fdb602>the captives]</color>
+}
+
+code 27000
+{
+<color=c1c1ff>Merril says..</color>
+
+Oh, it has been horrible.  Horrible, I tell you.
+Please, do not leave me to rot here among
+these savages and monsters.  I've done
+nothing to deserve this fate.  And who are they
+to judge, anyway? 
+
+<color=fdb602>[You can get Exp as reward when you rescue</color>
+<color=fdb602>the captives]</color>
+}
+
+code 28000
+{
+<color=c1c1ff>Pan says..</color>
+
+Finally... finally...
+I can get out of here..
+
+I was so close to death.  You have no idea.
+
+<color=fdb602>[You can get Exp as reward when you rescue</color>
+<color=fdb602>the captives]</color>
+}
+
+code 29000
+{
+The message says I should say the password
+<color=fdb602>666234 </color>to the communication pipe.
+}
+
+code 30000
+{
+Something's written. Let me read it...
+
+------------------
+To. Action Leader
+
+Due to continuous infiltration of the unwelcome
+citizens of Haran, I have instituted new security
+measures. 
+
+The following password will be required for
+access to my cabin.  Speak it into the
+communication pipe before attempting to enter.
+
+<color=fdb602>"666234"</color>
+
+- Captain Desayer
+}
+
+code 31000
+{
+May be this is the communication pipe
+mentioned in the letter.
+
+I should just say the <color=fdb602>password</color>...
+
+<color=fdb602>[If you say the incorrect password for more</color>
+<color=fdb602>than 3 times, you will fail the dungeon.] </color>
+
+
+
+}
+
+code 31001
+{
+Say 666234.
+}
+
+code 31002
+{
+Say 698284.
+}
+
+code 31003
+{
+Say 668284.
+}
+
+code 31004
+{
+Say 766234.
+}
+
+code 32000
+{
+As I said the password, a thick voice spoke from 
+the pipe.
+
+"Come. State your business. The cabin is open."
+
+}
+
+code 33000
+{
+As I said the password, a thick voice spoke from 
+the pipe.  I guessed it was Captain Desayer.
+
+"Apparently you did not read the memo, moron.
+I'll let you try again, but do not test my
+patience."
+
+<color=fdb602>[If you say the incorrect password for more</color>
+<color=fdb602>than 3 times, you will fail the dungeon.] </color>
+}
+
+code 34000
+{
+I don't think I could use this pipe anymore.
+}
+
+code 35000
+{
+As I said the password, a thick voice spoke from 
+the pipe.
+
+"What in all the ten thousand hells of the Abyss!
+Can't you read the memo, you idiot. 
+Never mind.
+My cabin door is permanently locked.  Fool."
+
+<color=fdb602>[The Instance Dungeon failed.]</color>
+}
+
+code 36000
+{
+It seems to be there for communication between 
+the floors.
+}
+
+code 37000
+{
+<color=c1c1ff>Captain Desayer says..</color>
+
+Ugh.. did I lose...?
+
+Don't gloat, ass.  It is not a sporting way to win. 
+
+
+}
+
+code 38000
+{
+Thank you for saving me.  I had despaired of
+ever escaping.  But... before you go... before
+I leave this ship... would you...?
+
+I hesitate to ask... you have done so much for
+me already, don't you know, love, but just one
+more thing?
+
+I had a precious necklace... well, precious to
+me, at least.  It had the most beautiful shell on
+it, and I wore it all the time.  But this nasty
+creature who calls himself  Lizardman the 
+Sorceror took it from me, the brute! I don't 
+think he had great interest in its beauty, as I
+did, but in some evil experiment he had in mind.
+I don't know... but if you would be willing, I
+have heard that he is somewhere among the
+2nd floor cabins. 
+
+
+
+}
+
+code 38001
+{
+I have to see.  What a jerkoff.
+}
+
+code 38002
+{
+Sorry.  I have a very important date.
+}
+
+code 39000
+{
+Thanks ever so much, lovey.
+
+I'll reward you for sure when you come back.
+
+I'll be waiting for you.
+}
+
+code 40000
+{
+Oh no... You are quite cruel... If you should
+change your mind... I'll be here. 
+}
+
+code 41000
+{
+You could not find the necklace yet?
+
+It's more precious to me than anything.
+
+Please find it for me.
+}
+
+code 42000
+{
+Those monsters! They did it. 
+
+<color=fdb602>Lizardman Slaughterers.</color>
+
+They are terrible and deadly, even with crude
+weapons like those big kitchen knives and hooks.
+They have killed many people already.  One of
+them was my friend.  I saw him die... I could
+not help, and I hate them so.  He was a good
+friend, and I can never replace him. 
+
+Please, help me gain some revenge.  Kill at least
+five of those monsters for me.  I will reward you
+for your effort. 
+
+
+
+}
+
+code 42001
+{
+Only five? 
+}
+
+code 42002
+{
+I'm a little busy, in case you haven't noticed.
+}
+
+code 43000
+{
+Thanks... thanks so much.
+
+Please kill <color=fdb602>5 Lizardman Slaughterers</color>.
+
+When you come back to me, I'll reward you.
+}
+
+code 44000
+{
+Oh...
+Come back to me if you change your mind.
+}
+
+code 45000
+{
+You killed all five of them!  Thank you.
+
+I'm sure this is not much to one such as you,
+but please accept it.  It's all I have left. 
+}
+
+code 46000
+{
+Please kill at least 5 of the filthy murderers.
+}
+
+code 47000
+{
+Ah... stranger.  Allow me to introduce myself.
+I am a knight of Haran, and I have come here
+to... well, to see what was going on.  But I was
+careless and got caught in a trap, as you can,
+perhaps, see. 
+
+}
+
+code 47001
+{
+Do you know where the Captain is?
+}
+
+code 47002
+{
+Have you heard anything about this ship?
+}
+
+code 48000
+{
+Yeah I have found out a few useful bits.
+
+The Captain at in the 1st Floor Captain's Cabin,
+which is, as you can imagine, in the cabin area.
+The Captain's Cabin door is always locked.
+You cannot open it by force.
+
+However, you may be able to open it if you are
+clever.  There are several security devices, one
+on each of the three floors.  Look in the:
+<color=fdb602>3rd floor prison area</color>
+<color=fdb602>2nd floor cabin area</color>
+<color=fdb602>1st floor cabin area</color>
+
+Find those security devices and unlock them.
+
+Uh... I have also heard a rumor that there is
+some sort of password, but I have no details. 
+
+}
+
+code 49000
+{
+This ship is Karon's ship from the Foreign Realm.
+
+It was made by humans from the port city of
+Elta, I believe. 
+
+The people in Elta... greedy pigs... they made 
+the ship for a group of Karon freaks, you know?
+They worship Karon.
+
+Of course, these Lizardmen are just the
+subordinates of the Karon freaks, but they
+manage to do a lot of the dirty work.
+
+The ship's destination was Achercia, where they
+planned to block the route to Avalon.  The plan
+failed, of course, but that didn't stop them from
+making trouble.  Nasty people, those who 
+worship Karon.
+}
+
+code 50000
+{
+This security device has already been unlocked.
+}
+
+code 50100
+{
+This should be easily unlocked by turning the
+handle.
+
+
+
+}
+
+code 50101
+{
+Unlock the device. <guage,sec 5000,text Unlocking the device,snd 22 1028 25 29>
+}
+
+code 50200
+{
+This should be easily unlocked by turning the
+handle.
+
+
+
+
+}
+
+code 50201
+{
+Unlock the device. <guage,sec 5000,text Unlocking the device,snd 22 1028 25 29>
+}
+
+code 50300
+{
+This should be easily unlocked by turning the
+handle.
+
+
+
+
+}
+
+code 50301
+{
+Unlock the device. <guage,sec 5000,text Unlocking the device,snd 22 1028 25 29>
+}
+
+code 51000
+{
+The security devices have been all unlocked.
+
+Now I can open the door to the Captain's cabin.
+
+<color=fdb602>[The alarm will not go off anymore.]</color>
+}
+
+code 52000
+{
+The security device has been unlocked.
+
+<color=fdb602>[You need to unlock total of 3 Security</color>
+<color=fdb602>Devices.]</color>
+}
+
+code 53000
+{
+This security device has already been unlocked.
+}
+
+code 54000
+{
+The security devices have been all unlocked.
+
+Now I can open the door to the Captain's cabin.
+
+<color=fdb602>[The alarm will not go off anymore.]</color>
+}
+
+code 55000
+{
+The security device has been unlocked.
+
+<color=fdb602>[You need to unlock total of 3 Security</color>
+<color=fdb602>Devices.]</color>
+}
+
+code 56000
+{
+The security device has been unlocked.
+
+<color=fdb602>[You need to unlock total of 3 Security</color>
+<color=fdb602>Devices.]</color>
+}
+
+code 57000
+{
+The security devices have been all unlocked.
+
+Now I can open the door to the Captain's cabin.
+
+<color=fdb602>[The alarm will not go off anymore.]</color>
+}
+
+code 58000
+{
+This security device has already been unlocked.
+}
+
+code 59000
+{
+The door is tightly locked.
+
+Maybe I should use some kind of tool to open it.
+}
+
+code 60000
+{
+I don't have enough Beads of Seal.
+
+I need to collect <color=fdb602>6</color> of them.
+}
+
+code 61000
+{
+3 of security devices have been unlocked
+
+Now I can open doors without the alarm going
+off and <color=ffffff>Captain Desayer's cabin's door</color> <color=ffffff>has</color>
+<color=ffffff>opened.</color>
+}
+
+code 62000
+{
+To open the door safely, I should unlock the 
+security devices.
+}
+
+code 63000
+{
+This door is already open.
+}
+
+code 64000
+{
+Uh... hello?  You did listen to me just now, right?
+
+Did you forget what I said?  What a start! 
+
+Let me repeat this real slow, so you have some
+chance of getting it....
+
+Go... Out... The... Door....It's...Right... 
+Next... To... You....
+
+START... THE.... MISSION... NOW!
+}
+
+code 65000
+{
+You are a wonder, don't you know, love?  You
+have brought back my precious... my ever so
+precious necklace. 
+
+Thank you.  Thank you.  You are such a love...
+
+Please accept this smal token...
+
+}
+
+code 65100
+{
+Thanks so much.  Appreciated. 
+
+I should get out of here while I can.  Don't
+worry about me.  Just go complete your
+mission.
+
+}
+
+code 65200
+{
+You have made my friend's soul rest easier, and
+you have eased my pain.  Now, I must escape
+while I can. 
+
+Go, stranger. Killl Captain Desayer.
+I'll lead the other captives to safety.
+}
+
+code 65300
+{
+May be I could open this door with the key I
+got from the prison guard.
+
+<color=fdb602>[You cannot come back once you pass this</color>
+<color=fdb602>door.]</color>
+
+
+
+}
+
+code 65301
+{
+Pass the door. <guage,sec 5000,text opening the door,snd 22 1028 25 29>
+}
+
+code 65400
+{
+I should never go near Guard's Cabin.
+}
+
+code 65500
+{
+The door is securely locked.  I cannot go back.
+}
+
+</cate>
+

@@ -1,0 +1,6 @@
+fade_out		0 255 500 5
+mode	out
+wait fade == 0
+volume			out
+bgm			stop_all 0 0
+scene end

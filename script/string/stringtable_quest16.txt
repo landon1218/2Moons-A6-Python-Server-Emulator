@@ -1,0 +1,4659 @@
+<cate> 205 #Hunters' Preparation for a Festival
+code 1 #Title
+{
+[Lv 17] Hunters' Preparation for a Festival
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff>Village Chief Noire's Request </color>
+
+Village Chef Noire seems to be occupied with 
+preparation of the food for the annual hunters' 
+festival. But Noire forgot to prepare the special 
+sauce that goes in the dishes. 
+Luckily, merchant Asray is selling the special 
+sauce. I can get the special sauce for Noire.
+
+<color=c1c1ff>Whereabouts of Special Seasoning Sauce</color>
+
+How unfortunate. The special sauce is sold out. 
+Luckily, Asray told me that Agatha, the farmer's 
+wife, has the special seasoning for the sauce. 
+I heard that lady has her strange ways. I hope 
+she doesn't put a hex on me or something. 
+
+<color=c1c1ff>Winning Agatha's Favor</color>
+
+Well, it all started with cooking, but wouldn't you 
+know it would end up in killing eventually. I had 
+to take care of a gaggle of Mantises that invaded 
+Agatha's farm in order get her cooperation. Well, 
+I don't much mind killing Mantises, anyway. 
+Nasty beasts. 
+
+I killed them and now I have the special sauce.
+
+
+<color=c1c1ff>Delivering the Special Sauce</color>
+
+Whew. Who knew this grocery shopping errand 
+would be such a pain in the ass. But I killed the 
+Mantises, got the bottle of sauce, and now I can 
+deliver it to Village Chef Noire quickly. 
+Then I can rest until the feast. 
+
+I can't wait to try that special sauce.
+}
+
+</cate>
+
+<cate> 206 #Village Chief Noire's Request
+code 1 #Title
+{
+Village Chief Noire's Request 
+}
+
+code 5 #Completion message
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been finished.
+</font></color><center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11 #Window Title
+{
+Village Chief Noire's Request
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 17] Hunters' Preparation for a Festival
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Village Chef Noire's Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Every year at Deneve, hunters from all around the world
+gather and have a festival.
+
+Noire has been preparing for the food for the festival,
+and he ran out of the special sauce that is used in the
+food. Since he needs the special sauce to make the food,
+he has asked you to get the special sauce for him from
+Deneve's merchant, Asray.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Asray.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Village Chef Noire's Request </color>
+
+Village Chef Noire seems to be occupied with preparation
+of the food for the annual hunters' festival. But Noire
+forgot to prepare the special sauce that goes in the
+dishes. Luckily, merchant Asray is selling the special
+sauce. I can get the special sauce for Noire.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 1000 #Insufficient level dialogue
+{
+I would like to ask you a favor...
+But you are not ready to take my request yet.
+
+[Req. Level] <color=fdb602>Level 17</color>
+}
+
+code 10000 #Issue Dialogue
+{
+They call me the Village Chief, you know, but I
+am
+also the Village Chef. I'm working hard on food
+for the annual hunter's festival. It's taking place
+in Deneve this year, and I think the best part of
+any festival is the food. Don't you agree?
+
+Well, I've worked my little behind off to get all
+the food I need, but wouldn't you know it, I've
+run out of the special sauce that these hunters
+love so much.
+I mean, they won't even call it food if it doesn't
+have the special sauce.
+
+The sauce is easy to make if you have the
+ingredients, but the ingredients are rare in these
+parts. I think Asray has some.
+Listen I'm really busy gutting and deboning
+argamas and peeling blood taters. Would you be
+a
+total gift from Trieste and go run over to Asray
+to get me more of the special sauce? Please?
+}
+
+code 10001 #Choice: Accept
+{
+I'd rather get the sauce than debone argamas.
+}
+
+code 10002 #Choice: Reject
+{
+If the sauce is so special, get it yourself.
+}
+
+code 10010 #Accept dialogue
+{
+Oh, that is truly stellar of you. You will have a 
+nice place at the table, indeed. Wait until you 
+taste braised succubus with this sauce on it. 
+Gods, it is a piece of heaven. 
+
+Listen, I sure hope Asray still has some. Please 
+hurry, just in case. I'll just get back to work...
+now where was that haunch of antares?
+
+}
+
+code 10020 #Reject dialogue
+{
+Well, I'm flustered. You have no manners. No 
+feasting for you. Well, perhaps you'll change
+your
+mind. My carcer fricasee is to die for.
+
+Come back when your mouth starts to water. 
+}
+
+code 11000 #Urge Dialogue
+{
+Please hurry if you can. The festival will start
+soon. Thanks.
+}
+
+code 20000 #Completed dialogue
+{
+Oh my, why are you gasping?
+Do you need me for something?
+Here here, take a deep breath and talk to me
+slowly.
+
+}
+
+code 20001 #Connecting to next quest
+{
+Oh my. But I still need the special seasoning
+sauce.
+}
+
+</cate>
+
+<cate> 207 #Whereabouts of Special Seasoning Sauce
+code 1 #Title
+{
+Whereabouts of Special Seasoning Sauce
+}
+
+code 5 #Completed dialogue
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been finished.
+</font></color><center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11 #List
+{
+Whereabouts of Special Seasoning Sauce
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 17] Hunters' Preparation for a Festival
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Whereabouts of Special Seasoning Sauce
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Asray has said that his special seasoning sauce was sold
+out. Luckily, the special sauce that Asray buys is from
+<color=fdb602>Agatha</color>'s farm in Deneve. <color=fdb602>Agatha</color> is little strange, and had
+requested Asray not to tell anyone where she bought the
+sauce from. Let's win <color=fdb602>Agatha</color>'s favor, get the special
+sauce, and help Chef Noire.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Agatha.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Village Chef Noire's Request </color>
+
+Village Chef Noire seems to be occupied with preparation
+of the food for the annual hunters' festival. But Noire
+forgot to prepare the special sauce that goes in the
+dishes. Luckily, merchant Asray is selling the special
+sauce. I can get the special sauce for Noire.
+
+<color=c1c1ff>Whereabouts of Special Seasoning Sauce</color>
+
+How unfortunate. The special sauce is sold out. Luckily,
+Asray told me that Agatha, the farmer's wife, has the
+special seasoning for the sauce. I heard that lady has her
+strange ways. I hope she doesn't put a hex on me or
+something.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 10000 #Issue Dialogue
+{
+It's sold out, I tell you. I don't have any more
+special sauce. You know, Noire isn't the only one
+who uses it. In fact, I use it on occasion myself.
+It really livens up a hunk of salamander toe.
+
+Anyway, I would really love to help Noire out,
+but...
+
+Hmm... and I can't just ignore that fact that the
+sauce is for the festival...
+
+Ah! There is a way, actually, but it's a secret...
+If
+I tell you this, you must keep it to yourself. I
+would hate to have to hunt you down and strip
+the
+flesh from your bones... Okay?
+
+Okay... The one who has the ingredients to
+make
+the special sauce is none other than our own
+Agatha, who owns the Deneve farm. She is
+strange and picky, so I really wouldn't have
+bought the sauce from her if it wasn't so
+popular.
+But she's your best bet.
+
+Listen, the way to get the sauce from Agatha is
+to get on her good side. Can you do that?
+}
+
+code 10001 #Accept
+{
+I can be as charming, or forceful, as I need.
+}
+
+code 10002 #Reject
+{
+You already know her. Why don't you go?
+}
+
+code 10010 #Dialogue after issuing
+{
+Ah, and please keep it a secret that I told you 
+this.
+If people start talking about a merchant who 
+cannot keep a secret, they would no longer want 
+to do business with them. I just gave you the 
+information for Noire's sake, got that?
+
+Okay. Now please go to Agatha.
+
+}
+
+code 10020 #Dialogue after rejecting
+{
+Do I look like I have time to go running around 
+right now?
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't gone to Agatha yet?
+Hurry. The festival is going to start soon.
+
+}
+
+</cate>
+
+<cate> 208 #Winning Agatha's Favor
+code 1 #Title
+{
+Winning Agatha's Favor
+}
+
+code 5 #Completed dialogue
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been finished.
+</font></color><center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11 #List
+{
+Winning Agatha's Favor
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 17] Hunters' Preparation for a Festival
+
+<color=c1c1ff><font=4>Sub Quest Title</font> </color>
+Winning Agatha's Favor
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+To protect her farm, Agatha has asked to kill the <color=fdb602>Mantises</color>
+that started to appear near her farm.
+
+Kill the <color=fdb602>Mantises</color> that appear at <color=fdb602>North of Deneve</color> and win
+Agatha's favor.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have caught <COUNT1>/20 Mantises.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00> Agatha's "Special Seasoning Sauce"</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Village Chef Noire's Request </color>
+
+Village Chef Noire seems to be occupied with preparation
+of the food for the annual hunters' festival. But Noire
+forgot to prepare the special sauce that goes in the
+dishes. Luckily, merchant Asray is selling the special
+sauce. I can get the special sauce for Noire.
+
+<color=c1c1ff>Whereabouts of Special Seasoning Sauce</color>
+
+How unfortunate. The special sauce is sold out. Luckily,
+Asray told me that Agatha, the farmer's wife, has the
+special seasoning for the sauce. I heard that lady has her
+strange ways. I hope she doesn't put a hex on me or
+something.
+
+<color=c1c1ff>Winning Agatha's Favor</color>
+
+Well, it all started with cooking, but wouldn't you know it
+would end up in killing eventually. I had to take care of a
+gaggle of Mantises that invaded Agatha's farm in order
+get her cooperation. Well, I don't much mind killing
+Mantises, anyway. Nasty beasts.
+
+I killed them and now I have the special sauce.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 200 #counter of how many monsters killed
+{
+[message] You have caught <COUNT1>/20 Mantises.
+}
+
+code 201 #message for killing all the monsters
+{
+[message] Congratulations. You've caught all the Mantises.
+}
+
+code 10000 #Issue Dialogue
+{
+What the Abyss do you want? You have the look
+of
+someone trying to sell me something, and I'm not
+buyin'. (spit) So off with you afore I smack you
+with a hoe right between the eyeballs. Ha ha.
+
+What? You want some of my secret sauce? It's
+for the festival? Well, I don't give a rat's ass
+about the festival, but if you do me a small
+favor,
+I might be able to accomodate you.
+
+You see, those cursed Mantises keep tromping all
+over my farm, and, well they give me the
+heebee
+jeebees. So here's what I propose. You go kill a
+few of them giant insects, and you've got
+yourself a deal.
+
+Most of Mantises live on North from here. Just
+kill <color=fdb602>20 Mantises</color> for me.
+
+Can you do it?
+
+
+}
+
+code 10001 #Choice: Accept
+{
+What? Is that all you want? You got it.
+}
+
+code 10002 #Choice: Reject
+{
+The festival is important, but so is my health.
+}
+
+code 10010 #dialogue after accepting
+{
+Well, you're a plucky one, aren't you? Just see
+that you kill 20 of those f*ckers.
+}
+
+code 10020 #Dialogue after rejecting
+{
+Hey, a deal's a deal. If you're not gonna help me
+out then why should I give you the time of day?
+
+Get off my farm.
+}
+
+code 11000 #Urge Dialogue
+{
+What, are you lost? Go north, into the wilds. 
+There are plenty of them Mantis nests up a
+ways.
+
+Watch your back, though. There's other nasty 
+critters out there in the wildlands. You want to 
+get that secret sauce, right? You don't want to 
+be the secret sauce. Ha ha ha. Am I right? 
+}
+
+code 20000 #Completed dialogue
+{
+You have already killed them all? Well I'll be a 
+lizard's uncle. 
+
+So what is it that you wanted? A bargain's a 
+bargain.
+
+}
+
+code 20001 #Accepting the reward
+{
+I need your special sauce for the festival.
+}
+
+</cate>
+
+<cate> 209 #Delivering the Special Sauce
+code 1 #Title
+{
+Delivering the Special Sauce
+}
+
+code 5 #Completed dialogue
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been finished.
+</font></color><center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11 #List
+{
+Delivering the Special Sauce 
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Hunters' Preparation for a Festival
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Delivering the Special Sauce
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Agatha knows that Noire is suffering because he ran out
+of the sauce. Take the sauce you received from Agatha,
+and deliver it to <color=fdb602>Noire</color> safely.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Noire.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Pristine Gold Ring or Pristine Indigo Ring,
+Exp</color>
+
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Village Chef Noire's Request </color>
+
+Village Chef Noire seems to be occupied with preparation
+of the food for the annual hunters' festival. But Noire
+forgot to prepare the special sauce that goes in the
+dishes. Luckily, merchant Asray is selling the special
+sauce. I can get the special sauce for Noire.
+
+<color=c1c1ff>Whereabouts of Special Seasoning Sauce</color>
+
+How unfortunate. The special sauce is sold out. Luckily,
+Asray told me that Agatha, the farmer's wife, has the
+special seasoning for the sauce. I heard that lady has her
+strange ways. I hope she doesn't put a hex on me or
+something.
+
+<color=c1c1ff>Winning Agatha's Favor</color>
+
+Well, it all started with cooking, but wouldn't you know it
+would end up in killing eventually. I had to take care of a
+gaggle of Mantises that invaded Agatha's farm in order
+get her cooperation. Well, I don't much mind killing
+Mantises, anyway. Nasty beasts.
+
+I killed them and now I have the special sauce.
+
+
+<color=c1c1ff>Delivering the Special Sauce</color>
+
+Whew. Who knew this grocery shopping errand would be
+such a pain in the ass. But I killed the Mantises, got the
+bottle of sauce, and now I can deliver it to Village Chef
+Noire quickly. Then I can rest until the feast.
+
+I can't wait to try that special sauce.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+You inventory is full.
+Please clear up your inventory and come back.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
+}
+
+code 2000 #dialogue when item is lost (issued NPC)
+{
+You haven't delivered the special sauce yet?
+Please hurry and give it to Noire.
+The festival is right around the corner.
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 3000 #dialogue when item is lost (receiving NPC)
+{
+You still haven't brought the special seasoning
+sauce? Please hurry.
+The festival will start soon.
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 10000 #Issuing dialogue
+{
+Hey, I was just joshing you all along, you know.
+I
+would have given you the sauce. I'm not a total
+bitch, you know. I like the festival as much as
+the
+next gal. But, you know, them Mantises was
+really
+pokin' my pissy bone, and I just figured a
+strappin' fighter like you would make short work
+of 'em.
+
+So, we made a bargain, and I'm right happy to
+keep my end, seein' as you already held up
+yours.
+
+I actually made fresh sauce in case the chef
+might run out of it. So you're in luck. Go head.
+Take it and run.
+
+
+}
+
+code 10001 #Accept dialogue
+{
+Yep. A bargain's a bargain, you old fox.
+}
+
+code 10002 #Reject dialogue
+{
+What? You lied to me? Forget it.
+}
+
+code 10010 #dialogue after accepting the quest
+{
+Maybe I'll see you over some argama tail.
+}
+
+code 10020 #Dialogue after rejecting
+{
+You really are a loser, aren't you? You whine like
+a
+little girl. I'll take it to Noire myself. Pfft.
+}
+
+code 11000 #Urge Dialogue
+{
+Hey, get it to the Chef while it's fresh, eh?
+}
+
+code 20000 #Completed dialogue
+{
+Oh, this is so marvelous. You've done such a
+good
+job, I just can't thank you enough. The festival is
+bound to be a rousing success, thanks to you.
+Oh,
+I'm gushing, aren't I?
+
+Well, I haven't much to offer - you can see how
+impoverished Denebe is, in reality, but please
+pick
+something to take as a reward for your good
+work.
+
+Here. Pick one.
+
+
+}
+
+code 20001 #Reward 1
+{
+Pristine Gold Ring (Physical attack power
+increased)
+}
+
+code 20002 #Reward 2
+{
+Pristine Indigo Ring (Magical attack power
+increased)
+}
+
+</cate>
+
+<cate> 485 #Manthalena's Will
+code 1 #Title
+{
+[Lv 25] Manthalena's Will
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff>Evil of the Foreign Realm</color>
+
+<color=c1c1ff> </color>This dungeon gives me the creeps whenever I come.
+I have no idea when the monsters will appear, 
+and it's always dark.
+
+I wouldn't have taken this work if Manthalena's reward 
+wasn't good enough.
+
+<color=c1c1ff>Manthalena's Will</color>
+
+After all that effort killing monsters, who would've thought
+ that Manthalena had such a devious agenda? Oh, who
+am I kidding? She's a wily old coot. 
+
+Still, while I understand her position as a merchant,
+she should have told the truth from the beginning.
+}
+
+</cate>
+
+<cate> 486 #Evil of the Foreign Realm
+code 1 #Title
+{
+Evil of the Foreign Realm
+}
+
+code 5 #Completed quest notification window
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been finished.
+</font></color><center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11 #List
+{
+Evil of the Foreign Realm
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 25] Manthalena's Will
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Evil of the Foreign Realm
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+With the effort of Deux Marble and Sumatra Choi, the
+Norak believers are gone, but there still are many
+monsters. Manthalena's carrying on a business in a really
+dangerous place. She needs you to kill some monsters for
+her.
+
+Go to Manthalena after catching <color=fdb602>20 Ukovachis</color> in <color=fdb602>Norak</color>
+<color=fdb602>Dungeon</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've caught <COUNT1>/20 Ukovachis.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+
+
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Evil of the Foreign Realm</color>
+
+This dungeon gives me the creeps whenever I come.
+I have no idea when the monsters will appear, 
+and it's always dark.
+
+I wouldn't have taken this work if Manthalena's reward 
+wasn't good enough.
+
+}
+
+code 99 #exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient level dialogue
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 101 #Insufficient Inventory Message
+{
+[message] Cannot continue the quest because your inventory is full.
+}
+
+code 102 #increasing count message
+{
+[message] You've killed  <COUNT1>/20 Ukovachis.
+}
+
+code 103 #count completion message
+{
+[message] Congratulations. You've killed all 20 Ukovachis.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You're too weak to do any good here.
+Come back after you beef up some.
+
+[Req. Level] <color=fdb602>Level 25</color>
+}
+
+code 1010 #Urge Dialogue
+{
+The Ukovachis should be near here.
+You should be able to find them easily.
+Please kill them and help me to relax.
+}
+
+code 1020 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Empty your bag and come back.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+You a payin' customer?
+
+Pah. Useless sack of lizard dung.
+
+I can't sell a f*ckin' thing in this place. Why?
+Well, part of it MIGHT be that it's swarmin' with
+monsters, genius. The customers can't get here
+if
+they're already dead, now can they? Flayed
+corpses aint the biggest damn spenders.
+
+It's too gods-be-damned expensive to open a
+shop
+in the castle. That's why I have a shop down
+here
+in Norak Dungeon. I am saving up money for my
+mother's hospital fee. You can't get more noble
+than that, now can you?
+
+But the monsters... the damned f*cking
+monsters
+are ruining my business. Especially, monsters
+called <color=fdb602>Ukovachis</color>. They are everywhere, it
+seems.
+
+Can you just do me a small favor and kill <color=fdb602>20 of
+them</color>......
+
+Maybe they'll get a hint and get lost. Right?
+
+}
+
+code 10001 #Choice: Accept
+{
+Hey, anything to help your sick mother.
+}
+
+code 10002 #Choice: Reject
+{
+Hospital bills, my ass. Don't try to snow me.
+}
+
+code 10010 #dialogue after accepting the quest
+{
+Oh, you're such a dear sweet, well muscled,
+soul.
+
+You can easily find the <color=fdb602>Ukovachis</color> inside the
+dungeon. In fact, you can't miss 'em. You just
+need to off <color=fdb602>20</color> of them. How hard is that?
+}
+
+code 10020 #Dialogue after rejecting
+{
+What? You doubt me? Well, screw you. I'll find
+another suck.... uh, hero. That I will. 
+}
+
+code 11000 #Urge Dialogue
+{
+Be careful because the <color=fdb602>Ukovachis</color> shoot fire from
+long distance. Now get to it. I can't wait all day,
+though come to think of it there's really no day
+or
+night down here.
+}
+
+code 20000 #Completed dialogue
+{
+Great work. You're not bad. 
+
+So now, just one more thing. Could you do me
+another favor?
+
+
+}
+
+code 20001 #answer to completed dialogue
+{
+What is it?
+}
+
+</cate>
+
+<cate> 487 #Hidden Intentions
+code 1 #Title
+{
+Hidden Intentions 
+}
+
+code 5 #complete indication window
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been finished.
+</font></color><center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11 #List
+{
+Hidden Intentions
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 25] Manthalena's Will
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Hidden Intentions
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Well, Manthalena was jerking my chain just a bit. She
+wanted me to kill the monsters, it's true, but not too many
+of them. It seems that she views Norak Cave as sort of a
+theme park atmosphere, where a healthy balance of
+blood-sucking fiends is just what the doctor ordered for
+her business. Not too many, not too few.
+
+So now she wants me to thin another population.
+
+Here's how it works in Manthalena's world: There need to
+be a certain amount of monsters in order to have the
+soldiers come in. And when soldiers come, they will buy
+products from her.
+
+Oh, what the hell. Even if she is something of a cheat and
+a liar, I kind of like her. And I like killing monsters, no
+doubt about that. I think I'll help the old bird out. It'll be
+fun.
+
+Kill <color=fdb602>15 Kundas</color> on <color=fdb602>Norak Dungeon 1st Floor</color>, then return to
+<color=fdb602>Manthalena</color>.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have killed <COUNT1>/15 Kundas.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp, 5000 DIL</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Evil of the Foreign Realm</color>
+
+<color=c1c1ff> </color>This dungeon gives me the creeps whenever I come.
+I have no idea when the monsters will appear, 
+and it's always dark.
+
+I wouldn't have taken this work if Manthalena's reward 
+wasn't good enough.
+
+<color=c1c1ff>Manthalena's Will</color>
+
+After all that effort killing monsters, who would've thought
+ that Manthalena had such a devious agenda? Oh, who
+am I kidding? She's a wily old coot. 
+
+Still, while I understand her position as a merchant,
+she should have told the truth from the beginning.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #increasing count message
+{
+[message] You have killed <COUNT1>/15 Kundas.
+}
+
+code 101 #count completion message
+{
+[message] Congratulations. You've killed all 15 Kundas.
+}
+
+code 102 #Insufficient inventory dialogue
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Urge Dialogue
+{
+Kundas are evil monsters that look like demons,
+and kill like them, too.
+
+You should be careful.
+
+Good luck.
+}
+
+code 1010 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Please empty your bag and come back.
+}
+
+code 10000 #Issue Dialogue
+{
+Well, you are an impressive piece of work, aren't
+you? You did a nice job on those Ukovachis for
+me.
+Just right, in fact. You see, I didn't want you to
+wipe them out. That would be bad for business.
+Without some of the monsters, the soldiers won't
+come to fight them, and who will buy my goods?
+
+Hey, don't give me all that shocked look! I may
+look like a crazy old woman, but I'm smarter than
+you think. If there are too many monsters...
+well,
+dead soldiers don't buy stuff. But too few and
+nobody comes.
+
+I thought about making Norak Caves an
+attraction
+for bored teenagers, but these days, there's not
+much profit in it. Nobody's bored, you see.
+
+So you helped me get the population under
+control,
+and there is one more favor I'd l ike to ask.
+
+Hey, don't look at me like that. I'm sorry I lied to
+you, but please forgive me for my sick mother's
+sake. Are we okay?
+
+Good, then just go out and kill a few more
+monsters - this time they're called Kunda. Kill 15
+Kundas and I'll reward you well. Deal?
+
+}
+
+code 10001 #Choice: Accept
+{
+If there's killin', I'm willin'. Ha!
+}
+
+code 10002 #Choice: Reject
+{
+I'm sick of being used and I don't trust you.
+}
+
+code 10010 #dialogue after accepting
+{
+You have the makin's of a savvy business
+person, I
+can tell. You understand that the purpose may
+be
+different, but the profit's the same.
+
+And once you slice 'n' dice 15 Kundas, come to
+me.
+You won't be dissatisfied with the reward.
+}
+
+code 10020 #dialogue after rejecting
+{
+Oh, don't take it all so hard. Get over it and get
+busy. Just think it over... the offer still stands. 
+
+}
+
+code 11000 #Urge Dialogue
+{
+<color=fdb602>Kundas</color> are stronger than you may think, so be
+wary. And be especially careful of their mutant
+forms, called Lord Kundas. They are even
+stronger
+than Kundas.
+
+If you need to prepare, my shop is always open.
+}
+
+code 20000 #Completed dialogue
+{
+Nice. That'll teach those pit-spawned bastards 
+to cut in on my profits. So, ya buyin' or what?
+
+}
+
+code 20001 #answer to completed dialogue
+{
+Um... Is anything on sale?
+}
+
+</cate>
+
+<cate> 495 # Hero of All Ages
+code 1 #Title
+{
+[Lv 25] Hero of All Ages
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Disappearance of Amor Judius</color>
+
+It is awful how a man like Amor Judius is infected 
+with the contamination. I fight monsters like everyday, 
+and there is no guarantee that I won't contract it...
+I should really be careful.
+
+}
+
+</cate>
+
+<cate> 496 # DIsappearance of Amor Judius
+code 5 #Completed quest notification window
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been finished.
+</font></color><center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11 #List
+{
+Disappearance of Amor Judius
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 25] Hero of All Ages
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+DIsappearance of Amor Judius
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+According to the will of Amor Judius, who disappeared
+after chasing Knutshine, only those of who pass Assam's
+test will be given items made by Amor Judius.
+
+Kill <color=fdb602>40 Skeleton Bishop</color> at <color=fdb602>Castor Dungeon</color>, and get the
+reward from <color=fdb602>Barthol</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have caught <COUNT1>/40 Skeleton Bishops.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp, 5000 DIL</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Disappearance of Amor Judius</color>
+
+It is awful how a man like Amor Judius is infected 
+with the contamination. I fight monsters like everyday, 
+and there is no guarantee that I won't contract it...
+I should really be careful.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 200 #increasing count message
+{
+[message] You have killed <COUNT1>/40 Skeleton Bishops.
+}
+
+code 201 #count completion message
+{
+[message] You have killed all 40 Skeleton Bishops.
+}
+
+code 1000 #Insufficient level dialogue
+{
+If I let you do this, you'll surely die, and I'll have
+to have your death on my conscience.
+
+Please come back later.
+
+[Req. Level]<color=fdb602> Level 25</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Your inventory is full, so I can't give you the
+reward. Please empty it and come back again.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
+in order to put the item inside the bag.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Do you know what happens when people are 
+stricken with the contamination known as Abyss
+Rot? They either die, or they turn into something 
+that looks like a Bagi, smells worse, and has no
+conscience. You must have a very strong will to
+resist the infection that is carried by some
+creatures. if not, you will lose yourself. 
+
+Amor Judius, who was once the hero of Haran, 
+was unfortunately infected with the Abyss Rot.
+While enduring the unbearable pain, though he 
+could no longer fight in battles, he spent his time
+constructing weapons and armor to distribute to
+other soldiers.Then he just disappeared, leaving
+all the weapons and armor behind.
+
+Rumor has it that he was spotted with 
+Knutshine... but it's only rumor.
+
+With Amor Judius gone now, I am continuing the 
+job of distributing his items to warriors. Only to 
+brave warriors, however. Are you a brave 
+warrior? Can you prove it?
+
+Tell you what, if you can prove your bravery 
+by destroying  <color=fdb602>40 Skeleton Bishops </color>, I will give 
+you a reward. Are you ready?
+
+}
+
+code 10001 #Choice: Accept
+{
+I'll checkmate those bishops, you watch.
+}
+
+code 10002 #Choice: Reject
+{
+I have nothing to prove. Forget it.
+}
+
+code 10010 #Accept dialogue
+{
+Don't get too cocky. You're just a pawn like the 
+rest of us. But if you can do what you say, you
+will gain my respect. Make your move - oh, and
+try not to lose any of your pieces. Ha ha ha.
+}
+
+code 10020 #Reject dialogue
+{
+You may not think you have anything to prove,
+but
+you have proved yourself a coward just now.
+What a waste - all that armor... and the
+weapons... and all for show.
+
+Listen, if you think you can prove me wrong,
+come
+back and I'll be listening.
+}
+
+code 11000 #Urge Dialogue
+{
+Skeleton Bishops are spread apart in the east
+and
+northeast side of Castor Dungeon.
+
+Hurry, please kill them off.
+}
+
+code 20000 #Completed dialogue
+{
+You have done well. Now I recommend that you
+check your body for small purple spots, about
+the
+size of an argama's eye, that grow over two or
+three days to the size of a lizardman's paw. If
+you have anything like that on you, well, all I can
+say is, "Don't come back."
+
+Oh, but in case you do live through this, you
+might
+appreciate this reward, and the knowledge that
+the great Amor Judius would have offered his
+thanks... if he weren't dead, that is.
+
+
+}
+
+code 20001 #answer to completed dialogue
+{
+The size of an argama's eyes? Set it to music!
+}
+
+</cate>
+
+<cate> 525 #A Bet with Jericho
+code 1 #Title
+{
+[Lv 15] A Bet with Jericho
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>A Strange Sort of a Farmer</color>
+
+I heard there was this randy old drunk living out
+here that made bets with passersby. Wish I 
+could remember whether he always wins or 
+always loses.
+}
+
+</cate>
+
+<cate> 526 #A Strange Sort of a Farmer
+code 5 #completed quest notification window
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been finished.
+</font></color><center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11 #List
+{
+A Strange Sort of a Farmer
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 15] A Bet with Jericho
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+A Strange Sort of a Farmer
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+<color=fdb602>Jericho</color> used to work as a weaponsmith. He retired to
+farm and now he passes his time boozing, gambling, and
+tumbling his lush of a wife. What a life!
+
+To win the bet with Jericho, you have to kill <color=fdb602>50 Lizardman</color>
+<color=fdb602>Knights</color> in
+<color=fdb602>Denebe</color>.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed<COUNT1>/50 Lizardman Knights.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp, 1000 DIL</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>A Strange Sort of a Farmer</color>
+
+ I heard there was this randy old drunk living out
+here that made bets with passersby. Wish I 
+could remember whether he always wins or 
+always loses.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 101 #Insufficient Inventory Message
+{
+[message] Cannot continue the quest because your inventory is full.
+}
+
+code 102 #increasing count message
+{
+[message] You've killed<COUNT1>/50 Lizardman Knights.
+}
+
+code 103 #count completion message
+{
+[message] You've finished killing Lizardman Knights.
+}
+
+code 1000 #Insufficient level dialogue
+{
+I can't wager with a Cerb pup like you! Come
+back when you're old enough to drink! Ha ha!
+
+[Req. Level] <color=fdb602>Level 15</color>
+}
+
+code 1010 #Urge Dialogue
+{
+I know you didn't kill 50 of them! Nice try, but
+I'm not THAT drunk. Yet. Ha ha! Go on, get to
+it, or I'll swill it all down before you get back!
+}
+
+code 1020 #Insufficient inventory dialogue
+{
+You want this, you're gonna have to make more
+room. You've a jug in each hand! Ha ha!
+}
+
+code 10000 #Issue Dialogue
+{
+Hey friend, how did ya happen by? Oh... they
+told ya about me, eh? Ha ha! Can't be a tenth
+of the truth, they wouldn't know it if it bit their
+balls!
+
+Okay, it's like this. I was once one of the 
+greatest weaponsmiths in all of Haran, but
+ahhh... how I longed for the open air and the
+scent of the harvest! One can only work before
+a flame and anvil for so long... 
+
+Oh, who am I sh*tting, ha ha! There's the 
+hooch... yeah, and the gambling. And the, uh,
+plowing. And .... you know... herding. It's the
+farmer's life for me, I tell ya! Ha ha!
+
+Nowadays I like to pass the time jerking around
+wanderers like ya with bets. It's a nice break
+from, uh, herding the two-backed beast. Benefit
+of being a farmer, if ya know what I mean. Ask
+the wife when she's sober enough to talk, ha ha!
+
+Want a swig? No? Eh, your loss.
+
+Let's cut to the chase. I don't have much money
+to show, but I've got magic items galore. I'll bet
+ya a magic ring that ya can't kill fifty Lizardman 
+Knights.
+
+}
+
+code 10001 #Choice: Accept
+{
+You got a bet, plowman.
+}
+
+code 10002 #Choice: Reject
+{
+Have you completely lost your mind?
+}
+
+code 10010 #dialogue after accepting
+{
+Good luck... Ha. You'll need it.
+}
+
+code 10020 #dialogue after rejecting
+{
+I knew ya didn't have it in ya. I win!
+}
+
+code 20000 #Completed dialogue
+{
+Well, I'll be a bald-balled Aramon, you did it! I've
+never welched on a bet in my life. Here ya go!
+And here's to ya! (glug)
+
+
+}
+
+code 20001 #answer to completed dialogue
+{
+Yeah, have another drink on me!
+}
+
+</cate>
+
+<cate> 1035 #Nightmare
+code 1 #Title
+{
+[Lv 20] Nightmare
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Orpheus's Dream Interpretation Letter</color>
+
+Orpheus is gifted at interpreting dreams, and his
+reputation has spread into many parts of Haran.
+Manthalena, a shopkeeper who eeks out a living in Norak
+Dungeon, is waiting for a dream interpratation letter from
+Orpheus that will provide some insight into the nightmares
+she's been having - as if living in Norak Dungeon wasn't
+enough of an explanation by itself!
+
+Anyway, I'm to deliver Orpheus' interpretation letter to
+Manthalena in Norak Dungeon.
+
+<color=c1c1ff>Getting Rid of the Threat</color>
+
+According to Orpheus' letter, Manthalena's dream was
+foreshadowing an attack by the Yetarians, though
+Orpheus' interpretation wasn't precise as to when that
+attack would occur. But it's true that the number of
+Yetarians in the dungeon has increased lately, and the
+threat is certainly believable - in fact predictable, even
+without dream interpretation. But Manthalena wanted
+confirmation and she got it. Now she wants me to reduce
+the Yetarian population to more manageable levels.
+
+I can do that.
+}
+
+</cate>
+
+<cate> 1036 #Orpheus's Dream Interpretation Letter
+code 1 #Title
+{
+[Lv 20] Nightmare
+}
+
+code 11 #List
+{
+Orpheus's Dream Interpretation Letter
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv.20] Nightmare
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Orpheus's Dream Interpretation Letter
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Manthalena at Norak Dungeon has sent a letter to
+<color=fdb602>Orpheus</color> to interpret her dreams. <color=fdb602>Orpheus</color> has asked you
+to deliver the interpretation letter to <color=fdb602>Manthalena</color>.
+
+You need to deliever <color=fdb602>Orpheus</color>'s interpretation letter to
+<color=fdb602>Manthalena</color> at <color=fdb602>Norak Dungeon</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Manthalena.</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Orpheus's Dream Interpretation Letter</color>
+
+Orpheus is gifted at interpreting dreams, and his
+reputation has spread into many parts of Haran.
+Manthalena, a shopkeeper who eeks out a living
+in Norak Dungeon, is waiting for a dream interpratation 
+letter from Orpheus that will provide some insight
+into the nightmares she's been having - as if
+living in Norak Dungeon wasn't enough of an
+explanation by itself! 
+
+Anyway, I'm to deliver Orpheus' interpretation letter to 
+Manthalena in Norak Dungeon.
+<color=c1c1ff></color>
+}
+
+code 99 #exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+I've got a little job, but you're too little even for
+that, so I guess you'll have to come back when
+you're a little more grown up. Okay?
+
+[Req. Level] <color=fdb602>Level 20</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Please come back after emptying your bag.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
+}
+
+code 2000 #dialogue when item is lost(issued NPC)
+{
+You have to be kidding. You lost it? I should
+charge you, because now I have to do it all over
+again.
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 3000 #dialogue when item is lost(receiving NPC)
+{
+What are you doing here? If you don't have my
+letter, then why bother coming at all?
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 10000 # issuing dialogue
+{
+A while ago, I received a letter from Manthalena,
+a shopkeeper who has set herself up in the
+Norak
+Dungeon. She wanted me to interpret her
+dreams.
+Well, that's one of my specialties, so I did as she
+asked, and... well, the interpretation shows that
+Manthalena is in considerable danger. She needs
+to
+know about the threat right away, so I need
+someone to hustle over to Norak Dungeon and
+bring her the interpretation letter. If she moves
+fast, she might be able to avoid the fate
+suggested by her dream.
+
+Well, nobody in their right minds goes to Norak
+Dungeon... It's not exactly a tourist spot, you
+know. So I need to find someone who may be
+slightly off-kilter - not totally in their right
+mind. You, for instance.
+
+How about it. Want to play postal worker and
+take
+this letter to Manthalena?
+
+}
+
+code 10001 #Choice: Accept
+{
+Yes. I've heard the stalactites are nice.
+}
+
+code 10002 #Choice: Reject
+{
+(Spit) I hear the dungeon stinks. No thanks.
+}
+
+code 10010 #dialogue after accepting the quest
+{
+Umm. Yes, I'm sure there are many delightful
+sights to be enjoyed in Norak Dungeon. I
+mean...
+I've never been there, but it may prove to be as
+you suggest. In any case, the errand involves
+you
+staying alive and delivering the letter, so try not
+to get distracted by the pretty stalactites and
+pay attention to the nasty monsters that want
+your skin. Oh, and thank you and good luck.
+
+Now hurry before anything happens to her.
+}
+
+code 10020 #Dialogue after rejecting
+{
+I predict that you will visit many fetid lairs in
+the future, so why not get used to it now?
+Manthalena could use your help. Think it over
+and
+come back if you change your mind.
+}
+
+code 11000 #Urge Dialogue
+{
+What are you waiting for? If you just wait
+around like this, Manthalena could be dead by
+the
+time you get there. You said you would do it, so
+do
+it!
+
+}
+
+code 20000 #Completed dialogue
+{
+Hey. Hello stranger. What can I do you for?
+
+What? You're not shopping? Well, screw it. I
+don't
+have time. . . what, a letter?
+
+Well, how impressive is that? A fine warrior like
+you comes all the way here to deliver me a
+letter.
+Gads, I can't remember the last time I got any
+mail. It's not a bill, is it? No? But judging from
+your facial expression, it isn't a good news, is it?
+
+Should I read it now, or just go sit in a corner
+and wait for death? Ha ha. I'm not that easily
+scared.
+
+
+}
+
+code 20001 #following the completed dialogue
+{
+What does the letter say?
+}
+
+</cate>
+
+<cate> 1037 #Getting Rid of the Threat
+code 1 #Title
+{
+Getting Rid of the Threat
+}
+
+code 11 #List
+{
+Getting Rid of the Threat
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv.20] Nightmare
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Getting Rid of the Threat
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+According to Orpheus' interpretation, Manthalena is in
+danger of being attacked by the <color=fdb602>Yetarians</color>.
+
+So <color=fdb602>Manthalena</color> asks you to kill the <color=fdb602>Yetarians</color> that live near
+here.
+
+You need to kill <color=fdb602>20 Yetarians</color> that appear in <color=fdb602>Norak</color>
+<color=fdb602>Dungeon</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Yetarians.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1500DIL, Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Orpheus's Dream Interpretation Letter</color>
+
+Orpheus is gifted at interpreting dreams, and his
+reputation has spread into many parts of Haran.
+Manthalena, a shopkeeper who eeks out a living in Norak
+Dungeon, is waiting for a dream interpratation letter from
+Orpheus that will provide some insight into the nightmares
+she's been having - as if living in Norak Dungeon wasn't
+enough of an explanation by itself!
+
+Anyway, I'm to deliver Orpheus' interpretation letter to
+Manthalena in Norak Dungeon.
+
+<color=c1c1ff>Getting Rid of the Threat</color>
+
+According to Orpheus' letter, Manthalena's dream was
+foreshadowing an attack by the Yetarians, though
+Orpheus' interpretation wasn't precise as to when that
+attack would occur. But it's true that the number of
+Yetarians in the dungeon has increased lately, and the
+threat is certainly believable - in fact predictable, even
+without dream interpretation. But Manthalena wanted
+confirmation and she got it. Now she wants me to reduce
+the Yetarian population to more manageable levels.
+
+I can do that.
+}
+
+code 99 #exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 200 #increasing count message
+{
+[message] You've killed <COUNT1>/20 Yetarians.
+}
+
+code 201 #count completion message
+{
+[message] Congratulations. You've killed all the Yetarians.
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Please come back after emptying the bag.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Well, you wanted to know what's in the letter,
+my
+personal mail carrier, so this is it.
+
+According to Orpheus' dream interpretation, I am
+in great danger from a massive attack by the
+<color=fdb602>Yetarians</color> that live in this dungeon.
+
+That's really quite astute of Orpheus, even if he
+doesn't know it, because the damned Yetarians
+have been growing in number recently. It was
+worrying me, to be honest. Maybe that's why I
+had those dreams.
+
+Anyway, Orpheus has always been dead on in
+the
+past, and I don't want him to be too dead on this
+time, or I'll be the one that's dead.
+
+Tell you what, we'll make the prediction nothing
+but the dream it came from. All you have to do,
+my friend, is kill 20 of those nasty critters. That
+will bring them down to manageable numbers.
+What do you say?
+
+Can you kill <color=fdb602>20</color> of <color=fdb602>Yetarians</color> that you find around
+here?
+
+}
+
+code 10001 #Choice: Accept
+{
+I used to have nightmares. Sucked. I'll do it.
+}
+
+code 10002 #Choice: Reject
+{
+Hey, it was only a dream. Lighten up. 
+}
+
+code 10010 #dialogue after accepting the quest
+{
+Thank you. The Yetarians live not too far from
+here. Please be careful... At this point, I'd hate
+to
+lose you, at least not until you off those creepy
+"Yetis" as I like to call them.
+}
+
+code 10020 #Dialogue after rejecting
+{
+You're a right heartless one, aren't you? You'd
+leave me here to live in constant fear, not
+knowing when I will be attacked and killed by
+these cruel, relentless beasts? I do hope you'll
+change your mind and come back.
+}
+
+code 11000 #Urge Dialogue
+{
+What in the seven bloody hells of the Abyss are
+you waiting for? If you don't kill those Yetarians,
+I'm dead meat? You're not thinking of stealing my
+shop, are you? I'll curse you if you do...
+
+I may be gruff and not too polished, but my
+heart
+is true. So don't be cruel. Please change your
+mind
+and come back.
+}
+
+code 20000 #Completed dialogue
+{
+Well, you've made my nightmare an impossible
+dream, and I'm feeling relieved. This is really
+small, but please accept it.
+
+
+}
+
+code 20001 #following the completed dialogue
+{
+Small... but better than nothing, I guess.
+}
+
+</cate>
+
+<cate> 2000 #Zombies at Ares
+code 1 #Title
+{
+[Lv 7] Zombies at Ares
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Killing the Zombies</color>
+
+Adrian asked me to kill the Zombies that threaten the
+travelers of Ares. I'll go kill 20 of them and get a reward
+from Adrian.
+}
+
+</cate>
+
+<cate> 2001 #Zombies at Ares
+code 11 #Title
+{
+Killing the Zombies
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv.7] Zombies at Ares
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Killing the Zombies
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Berks is worried that the increasing number of Zombies
+pose a threat to travelers in the region. He has given
+some special items to the guards as incentive to kill
+Zombies, but one of the guards, Adrian, wants to get out
+of it and he wants you to do the job. At least he's willing
+to give you part of the payment.
+
+If you kill <color=fdb602>20 Dark Zombies</color> in Ares area, you can get the
+reward from <color=fdb602>Adrian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Dark Zombies.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Bone Gold Ring or Bone Indigo Ring, Exp</color>
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff>Killing the Zombies</color>
+
+Adrian asked me to kill the Zombies that threaten the
+travelers of Ares. I'll go kill 20 of them and get a reward
+from Adrian.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 200 #Monster kill count
+{
+[message] You've killed <COUNT1>/20 Dark Zombies.
+}
+
+code 201 #monster kill Completion message
+{
+[message] Congratulations. You've killed all the Dark Zombies.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Boy would I like to give you this job, but it would
+be plain, unadulterated murder. Come back
+when
+you're strong enough to fight hordes of Zombies.
+
+[Req. Level] <color=fdb602>Level 7</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Hmm, isn't your bag heavy?
+You need to clear your inventory to get the
+reward.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
+in order to put the item inside the bag.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Hey, you look like quite the fighter, eh? Want to
+earn something nice? I've got some good booty
+that the captain gave us guards for going and
+killing Dark Zombies, but, to be honest, I don't
+have the stomach for it. Ack. Have you ever
+smelled a Dark Zombie's guts up close? Once was
+enough for me. I puked for an hour afterward.
+
+So, maybe you have a lousy sense of smell or
+something. At any rate, you should take the job.
+I
+mean, I'm a guard, so I get pretty good salary,
+plus benefits. What do you get? Bupkis, is my
+guess, so this is a good opportunity for you to
+be
+a little more upwardly mobile.
+
+So here's my proposition:
+
+If you can kill <color=fdb602>20 Dark Zombies</color>, I will give you a
+reward.
+
+You want in?
+
+}
+
+code 10001 #Choice: Accept
+{
+You've got some weird notions, but I'll do it.
+}
+
+code 10002 #Choice: Reject
+{
+I'm horizontally mobile, and I'm out of here.
+}
+
+code 10010 #Accept dialogue
+{
+Well, there are a lot of travelers being accosted
+by the nasty Dark Zombies, so I think the captain
+would appreciate it if you hurry. Me, I don't
+care.
+I'm doing fine, thanks.
+
+Anyway, kill at least 20 of the stinking buggers -
+more if you like - and this beautiful reward is all
+yours.
+
+You should run into some Dark Zombies if you go
+north from here.
+
+Good luck.
+}
+
+code 10020 #Reject dialogue
+{
+Hey, don't take me too seriously. I just like to
+hear myself talk. Really, don't pass up this
+opportunity. Come back if you change your
+mind.
+Okay?
+}
+
+code 11000 #Urge Dialogue
+{
+Hey, the captain is going to be all over my ass.
+Can't you speed it up a little and go kill those
+Dark
+Zombies like you promised?
+
+}
+
+code 11010 #Dialogue after issuing
+{
+I'm sure you can do it. You have the look of a
+hero. I thought I might be a hero once, but I
+realized that it took too much courage, and a
+stronger stomach than I have. So, I'm just going
+to help out the heros and stay safe.
+
+So what do you say? Can you get moving and kill <color=fdb602>20
+Dark Zombies</color>. It shouldn't be too difficult.
+}
+
+code 20000 #Completed dialogue
+{
+Oh, that was quick! I actually had a moment of
+worry. What if I sent the poor schlub off to die.
+I mean, were you ready for Dark Zombies,
+really?
+You thought you were, but I've seen confident
+men become lizard meat in seconds when they
+didn't know what they were doing. And forgive
+me,
+but you really don't look like you know what
+you're
+doing - which is why I chose you in the first
+place. But huzzah! You did it after all. So, please
+take your pick for a reward.
+
+I have two items.
+<color=fdb602>Bone Gold Ring</color> that increases Physical attack
+power and <color=fdb602>Bone Indigo Ring </color> that increases
+Magical attack power. Which ring would you like
+to
+get?
+
+
+}
+
+code 20001 #Item Choice 1
+{
+I'll take the Bone Gold Ring.
+}
+
+code 20002 #Item Choice 2
+{
+That Bone Indigo Ring would come in handy.
+}
+
+</cate>
+
+<cate> 2010 #Cerberuses at Morte
+code 1 #Title
+{
+[Lv 7] Cerberuses at Morte
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Killing the Cerberuses</color>
+
+Julian asked me to kill the Cerberuses that threaten the 
+travelers around Morte.
+
+I'll kill 20 of them and get the reward from Julian.
+}
+
+</cate>
+
+<cate> 2011 #Cerberuses at Morte
+code 11 #Title
+{
+Killing the Cerberuses
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv.7] Cerberuses at Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Killing the Cerberuses
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Apparently there are too many Cerberuses, and they're
+wreaking havoc on the travel routes through the Morte
+area. Julian wants to propose that you help thin the
+heard, so to speak, in exchange for a nice reward.
+
+If you kill <color=fdb602>20 Cerberuses</color> in Morte area, you can get a
+decent reward from <color=fdb602>Julian</color>.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Cerberuses.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Bone Gold Ring or Bone Indigo Ring, Exp</color>
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff>Killing the Cerberuses</color>
+
+Julian asked me to kill the Cerberuses that threaten the 
+travelers around Morte.
+
+I'll kill 20 of them and get the reward from Julian.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 200 #Monster kill count
+{
+[message] You've killed <COUNT1>/20 Cerberuses.
+}
+
+code 201 #monster kill Completion message
+{
+[message] Congratulations. You've killed all the Cerberuses.
+}
+
+code 1000 #Insufficient level dialogue
+{
+One day, your time wil come, but it's not today. 
+Come back when you've trained yourself.
+
+[Req. Level] <color=fdb602>Level 7</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+If you want the reward, empty your inventory.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Hey listen. Adrian over in Ares and I are
+supposed
+to be doing some hunting - it's part of a guard's
+job, you know. But Adrian bet me that I couldn't
+find someone to do my job for me.
+
+Well, I told him I would have no problem finding
+some fool.... er... hero to go out and thin the
+Cerberus herd while I go have a drink at the local
+tavern. He's over there trying to hustle some
+passerby to go kill Dark Zombies. Good luck with
+that, I say.
+
+But, seriously, I don't expect to win that bet
+without putting out some effort, so I tell you
+what. I have some nifty rings here, and one of
+them can be yours if you do the job.
+
+What do you say? You'll be doing a good deed,
+earning a reward, and winning me a bet.
+
+Just go kill <color=fdb602>20 Cerberuses</color>, I will give you a
+reward.
+
+Are you in?
+}
+
+code 10001 #Choice: Accept
+{
+Let's show Adrian what Morte folks are like.
+}
+
+code 10002 #Choice: Reject
+{
+You're a lazy freak. Do it yourself.
+}
+
+code 10010 #Accept dialogue
+{
+Just go north. You can't miss 'em. But watch
+your
+back. Cerberuses are kind of nasty when you
+turn
+your back on them. Anyway, I'm sure you'll do it
+and I'll win the bet. It would really suck if you
+failed, but then there's a sucker born every
+min...
+er. You know what I mean. Good luck.
+}
+
+code 10020 #Reject dialogue
+{
+Think of all the good you'd do. I'm not lazy, I'm
+just enterprising. It's different. If you change
+your mind, I'll make it worth your while.
+}
+
+code 11000 #Urge Dialogue
+{
+Hey, as you waste time talking to me, some poor
+traveler is having their ass bitten by a Cerberus.
+How about thinking of someone else for a
+change?
+}
+
+code 20000 #Completed dialogue
+{
+Wow. You really did it, didn't you? Well, I wasn't
+sure you would come back in once piece, but it
+was
+worth the risk... Er. Well, there wasn't much risk
+for me, was there?
+
+Anyway, I wasn't lying. Here, look at these
+beautiful rings. Which one do you want?
+
+<color=fdb602>Bone Gold Ring</color> that increases Physical attack
+power and <color=fdb602>Bone Indigo Ring </color> that increases
+Magical attack power. Which ring would you like
+to
+get?
+
+
+
+}
+
+code 20001 #Item Choice 1
+{
+I think I like the Bone Gold Ring.
+}
+
+code 20002 #Item Choice 2
+{
+Give me the Bone Indigo Ring. That'll do.
+}
+
+</cate>
+
+<cate> 2020 #Road to Deneve (B)
+code 1 #Title
+{
+[Lv 15] Road to Deneve (B)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Request</color>
+Holde asked me to pass a message along to his
+friend Jericho in Deneve. Apparently he hasn't
+picked up some stuff he left with Holde in the
+warehouse. The two seem to be good friends.
+
+}
+
+</cate>
+
+<cate> 2021 #Road to Deneve (B)
+code 11 #Title
+{
+Holde's Request
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv.15] Road to Deneve (B)
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Holde's Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Holde asked me to pass along a message to his friend
+Jericho, who hasn't picked up his items for months.
+
+I need to find Jericho in Deneve and deliver Holde's
+message.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Jericho.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff>Holde's Request</color>
+Holde asked me to pass a message along to his
+friend Jericho in Deneve. Apparently he hasn't
+picked up some stuff he left with Holde in the
+warehouse. The two seem to be good friends.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+I don't think you're the right person for this job.
+Come back, though, when you've gained some
+more
+experience.
+
+[Req. Level] <color=fdb602>Level 15</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Empty your inventory if you want to be rewarded.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Hello there. Can you spare a working man a
+moment of your time? You see, my very close
+friend Jericho entrusted me with some valuable
+goods, but now I haven't heard back from him
+for
+several months. If you were to head out Deneve
+way, say in the next day or so, would you mind
+very much delivering a message to Jericho. Tell
+him, "Hey, you old rascal, come get your sh*t.
+And
+have a drink of the good stuff with me while
+you're at it." Tell him Holde said it.
+
+Jericho's a fine fellow. You should get to know
+him. So, what about it? Would you mind a trip to
+Deneve?
+
+
+
+
+}
+
+code 10001 #Choice: Accept
+{
+Well, you can't have too many friends. Sure.
+}
+
+code 10002 #Choice: Reject
+{
+I was in Deneve once. A real pit. Not this time.
+}
+
+code 10020 #Reject dialogue
+{
+Oh, come on. You haven't seen the real Deneve.
+Ask
+Jericho to show you around. There's some real
+show stoppers in that town if you know where to
+look.
+
+Think it over, and if you change your mind, come
+back.
+}
+
+code 10010 #Dialogue after issuing
+{
+Oh, that's excellent. I work so hard, I never
+have
+time to go visit my friends. You're doing me a real
+solid favor, friend. I know it doesn't seem like
+much, but it helps a lot.
+
+You see, I was reorganizing the warehouse
+when
+I ran across Jericho's stuff, and well, I really
+don't want to store it any longer, and anyway it
+might get the old fellow to come have a few
+drinks with me.
+}
+
+code 11000 #Urge Dialogue
+{
+You still haven't gone? Could you, maybe, get
+moving? I have to finish reorganizing the
+warehouse, and this is hanging me up something
+fierce.
+
+}
+
+code 20000 #Completed dialogue
+{
+Oh, that stuff? Holde always thinks everything is
+real important, but it's just junk I didn't want
+to carry around anymore. Gods. I guess I owe
+him
+a visit. Maybe we can have a little yard sale and
+get rid of my crap. Could be fun, eh?
+
+Anyway, you came a long ways to help my
+friend,
+so I guess you have my thanks.
+
+
+
+}
+
+code 20001 #Item Choice 1
+{
+Don't mention it.
+}
+
+</cate>
+
+<cate> 2030 #Road to Deneve (L)
+code 1 #Title
+{
+[Lv 15] Road to Deneve (L)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Gerrard's Worries</color>
+
+Gerrard seems all worked up because he can't go visit his
+sister Asray in Denebe this month. I guess that's real
+family loyalty, but I'm not really sure why he picked me to
+be the messenger. Maybe he thinks I need to get out
+more. Anyway, it's an easy task, and I suppose it might
+exand my horizons a little. So I said yes.
+}
+
+</cate>
+
+<cate> 2031 #Road to Deneve (L)
+code 11 #Title
+{
+Gerrard's Worries
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv.15] Road to Deneve (L)
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Gerrard's Worries
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Gerrard likes to visit his sister in Denebe at least once a
+month, but this month he's stuck in Loa Castle and can't
+make the trip. I'm supposed to go tell Asray what the
+scoop is.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Asray.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff>Gerrard's Worries</color>
+
+Gerrard seems all worked up because he can't go visit his
+sister Asray in Denebe this month. I guess that's real
+family loyalty, but I'm not really sure why he picked me to
+be the messenger. Maybe he thinks I need to get out
+more. Anyway, it's an easy task, and I suppose it might
+exand my horizons a little. So I said yes.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Oh, I don't think I would bother you with this
+task just yet. But come back when you're a bit
+more experienced. I might have something for
+you
+then.
+
+[Req. Level] <color=fdb602>Level 15</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Empty your inventory if you want to get the
+reward.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
+in order to put the item inside the bag.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Hey there. You know, I'm working so hard these
+days, I just don't have any time to spare. It's a
+royal drag, you know. I mean, they have me
+patrolling this, and cleaning that, and reporting
+this and... well, you get the idea.
+
+So now I can't go visit my sister, Asray. She lives
+all the way in Denebe, and I just don't have time
+to go see her. I usually see her at least once a
+month, and it's important to both of us since our
+parents... Well, that's another story.
+
+Listen, I'm just swamped here. Could you do me
+a
+big favor and go tell Asray that I can't make it
+and w hy? I don't want her to worry or sit
+around
+waiting for me.
+
+What do you say? It would mean a lot to me if
+you
+could just go to Denebe and tell her.
+
+}
+
+code 10001 #Choice: Accept
+{
+You need time off. You're hyper. But ok.
+}
+
+code 10002 #Choice: Reject
+{
+Do I look like a messenger to you? No way.
+}
+
+code 10010 #Dialogue after issuing
+{
+Well, that's mighty friendly of you. I know you're
+some kind of warrior, so it's probably beneath
+your notice to help someone with a simple
+problem
+like mine. So you have my thanks. I'm sure Asray
+will be grateful, too.
+
+You might like her. She has some fabulous wings.
+}
+
+code 10020 #Reject dialogue
+{
+Well, I just asked a simple favor. No need to bite
+my head off. Just let me know if you change
+your
+mind. Okay?
+}
+
+code 11000 #Urge Dialogue
+{
+Asray will be waiting for me in Denebe. Do you
+think you could maybe step on it a little and go
+tell her? I mean I don't mean to be pushy, but I
+worry about my little sister.
+}
+
+code 20000 #Completed dialogue
+{
+He called me his "little sister," did he? Well,
+that's rich. Gerrard has a vivid imagination. But I
+was expecting him, and it's good to know he's
+not
+going to make it. You see, I have other
+"brothers"
+who might come visit, too. If you get what I'm
+saying. Anyway, if you see him, tell Gerrard I'm
+ok and to come see me when he can.
+
+}
+
+code 20001 #Item Choice 1
+{
+Um. Sure thing, lady. Oh... nice wings.
+}
+
+</cate>
+
+<cate> 2040 #Agatha's Letter
+code 1 #Title
+{
+[Lv 27] Agatha's Letter
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Agatha's Letter</color>
+I need to deliver Agatha's letter to Burbachi, who is a
+guard in Heiharp. I better dress warm, because I hear
+Heiharp is cold as an ice giant's testicles - or so they
+say. Anyway, I'll have to be careful. Cold isn't the only
+enemy I'll face. 
+}
+
+</cate>
+
+<cate> 2041 #Agatha's Letter
+code 11 #Title
+{
+Agatha's Letter
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv.27] Agatha's Letter
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Agatha's Letter
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Agatha at Deneve wants to send a letter to Burbachi.
+Burbachi is Agatha's older brother who works at Heiharp
+as a guard.
+
+Take the letter from Agatha to Burbachi who is guarding
+the Temple's entrance in Northern Heiharp.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Burbachi.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff>Agatha's Letter</color>
+I need to deliver Agatha's letter to Burbachi, who is a
+guard in Heiharp. I better dress warm, because I hear
+Heiharp is cold as an ice giant's testicles - or so they
+say. Anyway, I'll have to be careful. Cold isn't the only
+enemy I'll face. 
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You don't have a death wish, do you? Then don't
+ask me to give you this task just yet.
+
+[Req. Level] <color=fdb602>Level 7</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Empty your inventory to be rewarded.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Holdjerhorses there, friend. You look like just the
+one to do me a small favor. Would you happen
+to be
+heading off toward <color=fdb602>Heiharp</color> by any chance?
+Well,
+no matter if you are or if you aren't. I'm gonna
+ask you to go there anyway. What do you think
+of
+that?
+
+Why? Well, I'm glad you asked. You see, I have
+this here letter addressed to my very dear older
+brother - well, dearie, of course he's older. Do I
+look old to you?
+
+Anyways, what was I sayin'? Oh yes... I have
+this
+here letter and I want you to take it to him. It's
+a nasty, dangerous journey, I won't try to pull
+the wool over you. It's a bitch of a trip. But you
+look like someone who can take a little danger.
+
+His name's Burbachi - my older brother - but I
+like to call him Burbie. Pisses him off for some
+reason, which is why I like to call him that. Well,
+Burbie, he's guardin' the Temple there in the
+north of Heiharp. I'm sure you'll enjoy the trip,
+so what do you say?
+
+
+}
+
+code 10001 #Choice: Accept
+{
+Hmm. I hear it's cold. Maybe I'll go skiing.
+}
+
+code 10002 #Choice: Reject
+{
+I forgot my long johns, and Heiharp's cold. No.
+}
+
+code 10010 #Dialogue after issuing
+{
+Well, ain't you the picture of a hero in need?
+When
+they made you, I'm sure they broke the old
+mold,
+you know?
+
+So go find Parca Temple. That's where my
+brother
+hangs out. He's got his hands full with all those
+nasty things that lives in the neighborhood, but
+he's a scrappy fellow, my Burbachi - er... Berbie.
+Good luck and get home safe.
+}
+
+code 10020 #Reject dialogue
+{
+I know, Heiharp is a scary place. Don't blame you
+for chickenin' out. Maybe you need a good
+strong
+drink of hard liquor. Liquid courage, I call it. Go
+have a couple of drinks and come back. I can still
+use you.
+}
+
+code 11000 #Urge Dialogue
+{
+You know, letter writing is a sort of immediate
+expression of a body's personal feelin's in a
+particular moment of time and space. It would be
+just dandy if you could get a move on and
+deliver
+it before the paper decays. Okay?
+}
+
+code 20000 #Completed dialogue
+{
+What? A letter from my sister Agatha? Now
+that's something new. I wonder what she wants.
+She never writes me letters. She sounded all
+friendly like? She called me what? I hate that
+name. Berbie. Sounds like some kind of lame bird
+or something. Anyway, I better open this thing
+and find out what she's after.
+
+But for your troubles, I think you, stranger. It
+was a good job you made it this far. Be careful
+on
+your way back.
+
+
+}
+
+code 20001 #Item Choice 1
+{
+Um. Good luck with... whatever it says.
+}
+
+</cate>
+
+<cate> 2050 #Bebero's Request
+code 1 #Title
+{
+[Lv 6] Bebero's Request
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Bebero's Request</color></font>
+
+Bebero had heard that land in Ares area is fertile, and
+bought some farming land there. He has asked North
+Ares' guard Adrian to manage it.
+
+To me, it seems strange that Bebero is trying to farm in a
+land like North Ares, that is so overrun with monsters. But
+that's his problem. My only problem is to get his letter to
+Adrian, which I agreed to do... Oh, and kill off a few
+marauding argamas while I'm at it.
+}
+
+</cate>
+
+<cate> 2051 #Bebero's Request
+code 11 #Title
+{
+Bebero's Request
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv.6] Bebero's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Bebero's Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Bebero has asked Adrian, who is a guard in North Ares to
+watch over the land he recently purchased in that area.
+
+Bebero is worried that Adrian might plant the wrong
+vegetation on his land, and ruin his future plans for it. His
+letter requests that Adrian not plant anything, but simply
+keep the land safe.
+
+Along the way, he wants you to kill off some of the
+Argamas that are defiling his new plot of land.
+
+Go to <color=fdb602>North Ares</color> and kill <color=fdb602>10 Argamas</color>.
+Then, deliver Bebero's letter to <color=fdb602>Adrian</color> in the <color=fdb602>southwest of</color>
+<color=fdb602>North Ares</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Argamas.</color>
+
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp, 500 DIL</color>
+
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff><font=4>Bebero's Request</color></font>
+
+Bebero had heard that land in Ares area is fertile, and
+bought some farming land there. He has asked North
+Ares' guard Adrian to manage it.
+
+To me, it seems strange that Bebero is trying to farm in a
+land like North Ares, that is so overrun with monsters. But
+that's his problem. My only problem is to get his letter to
+Adrian, which I agreed to do... Oh, and kill off a few
+marauding argamas while I'm at it.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 200 #counter of how many monsters killed
+{
+[message] You've killed <COUNT1>/10 Argamas.
+}
+
+code 201 #message for killing all the monsters
+{
+[message] Congratulations. You've killed all the Argamas.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You don't look quite ready for what I have in
+mind. Come back when you've been further
+bloodied by experience and have learned a few
+new
+lessons.
+
+[Req. Level] <color=fdb602>Level 6</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Hmm. Isn't your bag too heavy?
+You need to empty your inventory to get the
+reward.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
+in order to put the item inside the bag.]</color>
+}
+
+code 2000 #dialogue when item is lost1
+{
+My friend, there's a time in every person's life
+when the wind blows, and the rain is heavy. It is
+that time when a strong man stands tall and does
+his duty. Right how you're not standing tall. It's a
+right pity you lost that letter, and I think you'll
+have to live with the shame.
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 3000 #dialogue when item is lost 2
+{
+Did you have something you wanted to say to me?
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Didya ever see such dirt? I've spent 30 years on
+this dirt, and to me it's like gold. Better, because,
+stranger, you can't eat gold. Dirt is a miracle
+that few people truly appreciate. I'm tellin' you.
+
+That's why I saved up and bought some land out
+North Ares way. It was good land, and cheaper
+than the land around these parts. My nephew
+Adrian is looking after it for me, but I'm entirely
+sure about him.
+
+If he starts planting some of that silly weed that
+he likes, it will poison the soil and make it hard
+for me to grow the good crops I have in mind. He
+and his foolish friends might like the silly weed,
+but I've no time for such frivolities. I have a
+dream of a new strain of yellow... well you don't
+need to know that, do you?
+
+Anyways, my letter says what it needs to say,
+and
+not a lot more. My nephew should get the
+message
+loud and clear. So will you please do this old
+farmer a service and you deliver my letter to
+Adrian?
+
+
+
+}
+
+code 10001 #Choice: Accept
+{
+Hey, I like dirt, too. It will be my pleasure.
+}
+
+code 10002 #Choice: Reject
+{
+What's wrong with silly weed? This isn't for me.
+}
+
+code 10010 #Dialogue after issuing
+{
+Well, I rightly thank you, friend. You put an old
+man's heart at ease. Go ahead and take the
+letter
+to him, but, before you see him, could you do me
+one more favor. I hear there's a pack of
+argamas
+roaming all over my land. That Pitborn scum
+leaves skanky slime all over everything, and
+poisons the soil worse'n silly weed. So, I assume
+you're right handy with your weapons, so you
+wouldn't mind takin' out, say, ten of those
+argamas to drive them off, would you?
+
+Just kill 10 of them argamas will do the trick.
+
+Thanks.
+}
+
+code 10020 #Reject dialogue
+{
+Hmm, if you can't do it, then you can't do it.
+When a seed's a bad one, you can't make it
+sprout. That's what I say. But I still need to
+get that letter to my nephew Adrian. Think it
+over, and if you find yourself headin' North Ares
+way, let me know. 
+
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't gone yet?
+He could be planting silly weed while you lollygag
+around here. There's no time like the present. 
+}
+
+code 20000 #Completed dialogue
+{
+Oh, I know. You have a letter for me, don't you?
+It's from Uncle Bebero. Right?
+
+How do I know? Well, the old man is going a bit
+crazy lately. I guess he's had a little too much of
+that silly weed he likes so much. That land... It's
+nothing but steaming, venomous waste, thanks
+to
+the monsters. But in his poor delusional mind, the
+old man still thinks he's going to grow some
+magical crop there. He really doesn't know what
+he's talking about anymore. It's a pity, really.
+
+I don't blame him. He's had a hard life, and he
+was
+always a good uncle when I was a kid. Here, you
+came a long way to deliver his message, this is
+the least I can do. And don't feel bad for him. He
+lives in a world of his own making, and he still has
+his dreams, even if they are false.
+
+
+}
+
+code 20001 #Item Choice 1
+{
+Remind me to stay away from silly weed.
+}
+
+</cate>
+
+<cate> 2060 #Pablos' Request
+code 1 #Title
+{
+[Lv 6] Pablos' Request
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Pablos' Request</color></font>
+
+North Morte guard Jillia asked Pablos, the blacksmith at
+Loa Castle, to repair his spear. Pablos has done the
+repair, but just doesn't have time to deliver it.
+
+Pablos has asked me to deliver the repaired spear to
+Julian, and take the spare change as my reward. I should
+go deliver the spear quickly, and take in the sights of
+North Morte while I'm at it.
+}
+
+</cate>
+
+<cate> 2061 #Pablos' Request
+code 11 #Title
+{
+Pablos' Request
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 6] Pablos' Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Pablos' Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Pablos the blacksmith has so much work these days, and
+cannot afford to give Julian his spear back himself.
+Therefore, Pablos has asked you to deliver the spear for
+him, and take the spare change for the work.
+Also, for the safety of passersby of North Morte, you
+need to kill 10 Argamas.
+
+After killing 10 Argamas at North Morte, visit Julian in
+southwest of North Morte and give him his spear.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Argamas.</color>
+
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp, 500 DIL</color>
+
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff><font=4>Pablos' Request</color></font>
+
+North Morte guard Jillia asked Pablos, the blacksmith at
+Loa Castle, to repair his spear. Pablos has done the
+repair, but just doesn't have time to deliver it.
+
+Pablos has asked me to deliver the repaired spear to
+Julian, and take the spare change as my reward. I should
+go deliver the spear quickly, and take in the sights of
+North Morte while I'm at it. <color=c1c1ff></color>
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 200 #counter of how many monsters killed
+{
+[message] You've killed <COUNT1>/10 Argamas.
+}
+
+code 201 #message for killing all the monsters
+{
+[message] Congratulations. You've killed all the Argamas.
+}
+
+code 1000 #Insufficient level dialogue
+{
+I would like to ask you a favor...
+But you aren't ready for it. No way. 
+I mean, do you want to die?
+
+[Req. Level] <color=fdb602>Level 6</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Empty your inventory if you want to get the
+reward.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
+in order to put the item inside the bag.]</color>
+}
+
+code 2000 #dialogue when item is lost (issued NPC)
+{
+You've lost the spear?
+What the hell was I thinking, to trust a complete
+nebbish like you with such an important task. Get
+lost.
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+
+}
+
+code 3000 #dialogue when item is lost (receiving NPC)
+{
+I thought Pablos was gonna give me my spear
+back. Did he give it to you?
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Hey, wait just a second. How would you like to
+take a little stroll over to North Morte? I've got
+a small favor to ask of you. What do you say?
+
+Well, at least listen to what I'm proposing before
+you start to walk off.
+
+See this spear? It looks pretty good, huh? Well,
+it
+was a complete mess a few days ago, but I
+repaired it better than new. I even carved my
+initials in the butt.
+
+The problem is, I have no time to deliver it. How
+about it? Would you take the spear to Julian in
+North Morte? I'm sure he will be quite grateful
+to have it back, especially out there in the wilds.
+
+What do you say?
+
+
+
+}
+
+code 10001 #Choice: Accept
+{
+Can I skewer a few things along the way?
+}
+
+code 10002 #Choice: Reject
+{
+I see a couple of scratches on it. Better wait.
+}
+
+code 10010 #dialogue after accepting the quest
+{
+Hey, I really appreciate that. You'll find Julian
+working as a guard in North Morte - toward the
+southwest, to be exact. Go give him the spear.
+He
+already paid most of the cost, so you just keep
+whatever he gives you.
+
+Oh, wait just a moment. Could you do one more
+thing while you're there? See, a while back, I had
+to pass through North Morte to get to Deneve,
+and I was almost killed by a pack of wild
+Argamas.
+Pissed me off, I can tell you - well, it scared the
+crap out of me, if truth be told.
+
+Listen, I'm good at repairing weapons, but I'm no
+warrior. But you look like you know the business
+end of a weapon, so would you, maybe, go kill
+some
+of those cursed Pitborn monsters. Kill 10
+Argamas and I'll sleep a little better at night.
+Okay?
+
+}
+
+code 10020 #Dialogue after rejecting
+{
+Scratches? This spear is pristine - better than it
+was when it was first crafted. Nonsense.
+
+I assure you, Jillian will be thrilled to get the
+spear back and so if you change your mind,
+come
+back and we can talk about it again.
+
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't delivered the spear yet?
+Julian is guarding that hellhole North Morte
+without his spear. Please hurry.
+}
+
+code 20000 #Completed dialogue
+{
+Whoa there, stranger. Don't come any closer...
+
+Hey, that's a nice looking spear you've got
+there.
+I have one a lot like it.
+
+What? That's MY SPEAR? Wow! Pablos is a
+genius.
+It was only a cheap, standard issue pointed
+piece
+of wood when I first got it, but not it looks
+pretty sharp - in more ways than one... ha ha.
+
+What's this? Oh, he carved his initials in the butt.
+That's pretty loony, but it's ok with me. I mean,
+this damned spear is a piece of art now.
+
+I paid him most of the fee in advance, so I only
+owe him a little more. Maybe you can take it to
+him. What? He said to just give it to you to keep?
+Well, it's not my problem. If he said that, then
+take it... and thanks.
+
+Watch your back, stranger. There are some
+mean
+monsters here in North Morte, so don't let your
+guard down.
+
+}
+
+code 20001 #Item Choice 1
+{
+I think there are still some scratches on it.
+}
+
+</cate>
+
+<cate> 2070 #A Secret Letter to the Militiamen
+code 1 #Title
+{
+[Lv 20] A Secret Letter to the Militiamen
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Delivering the Secret Letter</color>
+
+Who do I give Delkador's letter to? He said that I will know
+when I got to Castor Dungeon... I'll have to keep my eyes
+open and avoid all those monsters in the dungeon.
+
+<color=c1c1ff>Barthol's Request</color>
+
+Oh, once again I'm killing monsters. Suits my personality, I
+guess. Those Skeleton Knights are going to give me a
+hard fight though. I think I had better be prepared.
+}
+
+</cate>
+
+<cate> 2071 #Delivering the Secret Letter
+code 1 #Title
+{
+Delivering the Secret Letter
+}
+
+code 11 #List
+{
+Delivering the Secret Letter
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 20] A Secret Letter to the Militiamen
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Delivering the Secret Letter
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Deliver the letter which you have received from Delkador
+to a militiaman in Castor Dungeon. You will be able to find
+him once you get to Castor Dungeon.
+
+You can go through North Morte to get to Castor Cave.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Barthol.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Delivering the Secret Letter</color>
+
+Who do I give Delkador's letter to? He said that I will know
+when I got to Castor Dungeon... I'll have to keep my eyes
+open and avoid all those monsters in the dungeon.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+This is a really important letter.
+I can't trust you to do this yet.
+
+[Req. Level] <color=fdb602>Level 20</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Empty your inventory if you want to get the
+reward.
+
+<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
+in order to put the item inside the bag.]</color>
+}
+
+code 2000 #dialogue when item is lost(issued NPC)
+{
+You've lost the letter?!
+
+Do you realize what kind of a mistake you've
+made? Now I have to write it all over again and
+find someone more trustworthy than you.
+
+You may go.
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 3000 #dialogue when item is lost(receiving NPC)
+{
+I am expecting something from Delkador... It
+hasn't come yet.
+
+<color=fdb602>[If you have lost the quest item, you need to
+resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 10000 #Issue Dialogue
+{
+You have been making progress, warrior, and I
+think perhaps it's now time to offer you a real
+warroir's challenge. Are you ready to apply your
+skills in service of Haran and in defiance of
+Abbadon's Pitborn minions?
+
+If so, I will entrust you with a confidential
+mission. Can you keep this to yourself?
+
+.
+
+
+}
+
+code 10001 #Choice: Accept
+{
+If it means I get to kill stuff, I'm in.
+}
+
+code 10002 #Choice: Reject
+{
+I'm feeling a bit lethargic right now. No thanks.
+}
+
+code 10010 #dialogue after accepting the quest
+{
+Excellent. You have a bright future.
+
+Now here is what I need you to do:
+
+Right now, the the forces of Haran are engaged
+in
+a life or death struggle against the minions of
+Abaddon, sprung from the Abyss... the Pitborn
+we
+call them.
+
+Our two castles, Loa and Braiken, are our main
+bastions against the Pitborn onslaught, and if
+either one were to fall, the land and its people
+would suffer a huge setback.
+
+One of the conduits from the Abyss that is
+constantly spawning new monsters is Castor
+Dungeon, which is why many soldiers risk their
+lives fighting the monsters there. However,
+Castor Dungeon lacks resources, and is in a
+great
+danger.
+
+We would like to supply weapons from Loa, but it
+takes too long to deliver them.That's why I
+wrote this letter to teach our forces the
+techniques of the elders so they can make better
+weapons.
+
+This letter is secret, so you must not lose it or
+reveal its contents. Go to Castor Dungeon by
+going
+north from Loa. It will not be an easy journey,
+but you must succeed.
+}
+
+code 10020 #Dialogue after rejecting
+{
+You have done so well up to this point, but now
+you fail me. Please reconsider. Your bright future
+is becoming far more murky all of a sudden.
+}
+
+code 11000 #Urge Dialogue
+{
+Hurry. May Helion's blessing be with you.
+}
+
+code 20000 #Completed dialogue
+{
+Ah... Delkador sent you, didn't he?
+
+He had promised to send us something that
+would
+help in our struggle. He has access to ancient
+lore... let me look... Oh, this is quite complex,
+but
+if I read it correctly, it will allow us to make
+more effective weapons using ancient
+techniques.
+Yes, this will save many lives, and destroy more
+of the Pitborn.
+
+Listen, it will take some time to implement
+Delkador's instructions. Meanwhile, can you
+perhaps help us in our fight?
+
+
+
+}
+
+code 20001 #answer to completed dialogue
+{
+I thought you'd never ask. What do I kill?
+}
+
+code 20002 #rejecting
+{
+Hey, I delivered the letter. I'm done.
+}
+
+code 20020 #dialogue after rejecting
+{
+How can you ignore our needs? Our struggle will
+determine the future of Haran.
+}
+
+</cate>
+
+<cate> 2072 #Barthol's Request
+code 1 #Title
+{
+Barthol's Request
+}
+
+code 11 #List
+{
+Barthol's Request
+}
+
+code 12 #Menu
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 20] A Secret Letter to the Militiamen
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Barthol's Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You need to kill 20 Skeleton Knights according to Barthol's
+instructions. Skeleton Knights are often found in south
+central area of the dungeon.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Skeleton Knights.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Full Moon Gold Necklace, Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Delivering the Secret Letter</color>
+
+Who do I give Delkador's letter to? He said that I will know
+when I got to Castor Dungeon... I'll have to keep my eyes
+open and avoid all those monsters in the dungeon.
+
+<color=c1c1ff>Barthol's Request</color>
+
+Oh, once again I'm killing monsters. Suits my personality, I
+guess. Those Skeleton Knights are going to give me a
+hard fight though. I think I had better be prepared.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message]You cannot execute the quest because your inventory is full.
+}
+
+code 200 #increasing count message
+{
+[message] You've killed <COUNT1>/20 Skeleton Knights.
+}
+
+code 201 #increasing count completion message
+{
+[message] Congratulation. You've killed all the Skeleton Knights.
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Please come back after emptying the bag.
+}
+
+code 10000 #Issue Dialogue
+{
+We are in a fight for our lives against the
+Skeleton Knights. They are literally pouring out
+of
+a rift in the fabric of the land. Our separation
+from the Abyss is weak here in the dungeon, and
+there are places where the monsters can come
+into our world.
+
+Please help us by killing 20 Skeleton Knights.
+
+
+}
+
+code 10001 #Choice: Accept
+{
+I'm go rattle some bones.
+}
+
+code 10002 #Choice: Reject
+{
+What? Do I look crazy?
+}
+
+code 10010 #dialogue after accepting
+{
+Thanks for helping us.
+Your efforts will help buy us some time while I
+interpret the letter you brought. Just help us
+hold the line a little longer. If you could kill 20
+Skeleton Knights, we will be okay.
+
+Ah, the Skeleton Knights are grouped together
+near the central section of the dungeon.
+}
+
+code 10020 #dialogue after rejecting
+{
+You are giving up after coming all the way here?
+What is it? You miss your mommy? And I thought
+you were a warrior with a strong heart. Pity.
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't killed the monsters yet?
+Please hurry.
+}
+
+code 20000 #Completed dialogue
+{
+I have mastered the techniques that Delkador
+sent us, and the soldiers are already making
+modifications. Thanks to you, we will now be able
+to take the upper hand.
+
+Please accept this small reward for your efforts.
+
+
+}
+
+code 20001 #following the completed dialogue
+{
+It was a blast.
+}
+
+</cate>
+
+<cate> 2080 #[Lv 28] Request in Faith
+code 1 #Title
+{
+[Lv 28] Request in Faith
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Delivering the Supply Goods</color>
+
+I'm supposed to deliver some supply goods to the Chain of
+Fire. Doesn't sound like anything too dangerous. Are
+those famous last words, I wonder?
+
+<color=c1c1ff>Getting Rid of the Threat</color>
+
+Sometimes one thing leads to another, and that's a good
+thing, but going from delivering some supply goods to
+taking on a monster like Opucus is not the chain of events
+I would have anticipated. I hope I can handle this job. It's
+a doozy.
+
+}
+
+</cate>
+
+<cate> 2081 #Delivering the Supply Goods
+code 11 #List
+{
+Delivering the Supply Goods
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 28] Request in Faith
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Delivering the Supply Goods
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Jericho has been making bets with people to see if they
+are strong enough to face the some monsters. He already
+won with you a couple of times and so he's going to test
+you again. But he's not saying it right out. His devious
+plan is to send you to deliver some supplies [Rabble] to
+Dupre at the Chain of Fire. Sounds easy?
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Dupre.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Fortress Map [Rabble], Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Delivering the Supply Goods</color>
+
+I'm supposed to deliver some supply goods to the Chain
+of Fire. Doesn't sound like anything too dangerous. Are
+those famous last words, I wonder?
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot receive the item because your inventory is full.
+}
+
+code 1100 #Insufficient inventory dialogue (Jericho)
+{
+It seems like your inventory is full and cannot
+take this with you. Why don't you lighten up a bit?
+}
+
+code 1200 #Insufficient inventory dialogue (Dupre)
+{
+Ah! Your inventory is full. You have no more room
+to take this Fortress Map with you.
+
+Empty your bag and come back.
+
+
+}
+
+code 2000 #dialogue when item is lost (Jericho)
+{
+What? You lost the Supplies?
+What a dufus. I'm sure you can do
+better than that! Maybe I put too
+much faith in a f*ckup like you.
+
+}
+
+code 3000 #dialogue when item is lost (Dupre)
+{
+Where are the supplies? You couldn't have lost
+them...
+
+Are you kidding me? I have no time for jokes
+right now. You're not kidding, are you. Abbadon's
+Balls! What I have to put up with...
+
+What? You're still here? I have a battle to fight...
+WITH NO SUPPLIES... See you!
+
+}
+
+code 10000 #Issue Dialogue
+{
+You know, you've been pretty good lately. You
+may
+not realize it, but I've been testing you. Hey,
+don't take an attitude. So what if I've been a
+little tricky. How else was I to see what you
+were made of? And you haven't lost in the deal
+either, now have you?
+
+But now I have an easy task for you. I was
+informed by the leadership at Braiken that the
+Chain of Fire is in danger. There's a ton of
+Serpents bearing down on the little spot there,
+and the situation looks a bit dire, I'm told.
+
+Well, they really need supplies there - badly - so
+I
+thought of you. It's just a simple delivery
+mission, okay? I'm sure you can do it without
+breaking a sweat.
+
+What do you say?
+
+}
+
+code 10001 #Accept
+{
+Why do I think there's a catch. But okay.
+}
+
+code 10002 #Reject
+{
+I think not. I don't really trust you, dude.
+}
+
+code 10010 #Accept dialogue
+{
+I knew you wouldn't disappoint me. It's a cake
+run, really. Have a good time and say hello to
+Dupre.
+
+Really, though, the supplies you're bringing will
+be
+a big help, so don't think this is a pointless task.
+It's anything but.
+
+}
+
+code 10020 #Reject dialogue
+{
+You take everything so personally. You gotta
+learn
+to lighten up.
+
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't left yet? What the bloody Abyss are
+you waiting for. Hopefully, you know how to get
+to the Chain of Fire in North Ares. Right?
+
+Remeber, the Serpents are coming. 
+
+The Serpents are coming.
+
+
+}
+
+code 20000 #Completed dialogue
+{
+Ah! Jericho sent you, right?
+The Serpents are gathered at the Dead Front,
+aiming to come to Chain of Fire.
+
+It is only a matter of time before they attack us
+here.
+
+Here, I will give you the Fortress Map. Take this
+and go to the Dead Front to stop them.
+
+
+}
+
+code 20001 #Reward dialogue
+{
+Dead Front?
+}
+
+code 21000 #Completed dialogue2
+{
+Yes. You need to help us. I can give you a Fortress
+Map [Rabble]. But you can't get into Dead Front
+right now. Whenever you get the chance though,
+do help us out.
+
+}
+
+code 21001 #Reward dialogue2
+{
+Um. I don't like the sound of "Dead Front."
+}
+
+</cate>
+
+<cate> 2082 #Getting Rid of the Threat
+code 11 #List
+{
+Getting Rid of the Threat
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 28] Request in Faith
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Getting Rid of the Threat
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+We have recently discovered the existence of new
+monster called Opucus. Ever since the Serpents entered
+Haran through the crevice in Crespo, they have been
+trying to invade Braiken. One of the main lieutenants of
+the Serpents has been identified. He is called Opucus.
+
+For the safety of Braiken and the land, please go to Dead
+Front and get rid of this Opucus. He is currently our
+greatest threat, then visit Hermes at the Chain of Fire.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/1 Opucus.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp, 10000 DIL</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Delivering the Supply Goods</color>
+
+I'm supposed to deliver some supply goods to the Chain of
+Fire. Doesn't sound like anything too dangerous. Are
+those famous last words, I wonder?
+
+<color=c1c1ff>Getting Rid of the Threat</color>
+
+Sometimes one thing leads to another, and that's a good
+thing, but going from delivering some supply goods to
+taking on a monster like Opucus is not the chain of events
+I would have anticipated. I hope I can handle this job. It's
+a doozy.
+
+}
+
+code 201 #killed Opucus
+{
+[message] Congratulation. You've killed Opucus.
+}
+
+code 10000 #Issue Dialogue
+{
+We have identified one of the senior lieutenants
+of the Serpents, a formidable monster called
+Opucus. This gives us an opportunity to severely
+weaken the Serpent army that is gathering to
+attack us. It's really quite simple, you know. Just
+kill Opucus.
+
+What do you say? Are you up for it?
+
+}
+
+code 10001 #Accept
+{
+I- I guess I am. I mean, you only live once.
+}
+
+code 10002 #Reject
+{
+Are you kidding me? I didn't sign up for this.
+}
+
+code 10010 #Accept dialogue
+{
+I knew I could count on you. So we have to
+succed
+here.
+
+There should be many people around the Chain
+of
+Fire who have gathered to kill Opucus. But you
+have to wait until the Dead Front opens. Then, if
+you are one of the chosen heroes, you and your
+friends will go into the fortress. Remember, only
+the chosen ones will gain access to the inner
+fortress and have an opportunity to fight
+Opucus.
+
+
+}
+
+code 10011 #continuing dialogue
+{
+Will I be one of those chosen?
+}
+
+code 10020 #Reject dialogue
+{
+I thought you signed up to be a hero, but
+forgive
+me if I was thinking of someone else.
+}
+
+code 10100 #notification dialogue
+{
+You might be among the chosen. We really don't
+know why some get chosen one time and some
+another, but even if you are not chosen one time,
+it does not mean you won't be next time.
+
+If you ask me, it is up to the gods, and if you have
+enough faith, you'll be chosen. But of course, I
+could be wrong.
+
+I'm rooting for you, anyway, so go to it. Go to
+Dead Front, kill Opucus and come back reasonably
+intact. Tell me the story of your adventures if
+you have time. .
+
+If- er... When you succeed, go see Hermes at the
+Chain of Fire and report. He will probably reward
+you lavishly.
+}
+
+code 11000 #Urge Dialogue
+{
+You haven't left yet?
+Dead Front [Rabble] only allows those who are
+under Level 45. You need to finish up before
+that.
+Please hurry and kill Opucus.
+}
+
+code 12000 #past level limit
+{
+Oh no!
+It is too late now.
+You can't enter Dead Front [Rabble] now.
+You can't complete your mission.
+I will look for someone else.
+
+<color=fdb602>[Req. Level] Level 45 and under </color>
+}
+
+code 20000 #Completed dialogue
+{
+Oh! Are you the one that defeated Opucus?
+
+Fantastic job.
+
+I know that monster won't be gone forever, but
+you have at least suppressed its powers and
+bought us some time.
+
+We are seeking an alternate route into Dead
+Front, so we can mount a full-scale attack, but
+we have not found one, and the current gate
+only
+allows a few at at ime. But we will keep fighting
+as long as we have breath.
+
+
+}
+
+code 20001 #Reward
+{
+Thanks. Now remind me never to trust Jericho.
+}
+
+</cate>
+
+<cate> 2090 #Efforts for Fertile Land
+code 1 #Title
+{
+[Lv 5] Efforts for Fertile Land
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Reports on the Research</color></font>
+
+Farmer Bebero is on a mission to restore the fertility of
+the vast farmlands that have been destroyed by the
+poisons of the Pitborn monsters that have invaded the
+land. He went to one of our esteemed alchemists to seek
+a solution to the problem.
+
+Alchemist Carmen thinks she is on track to find that
+solution, and she wants me to let Farmer Bebero know, so
+he can come take the first sample and do some tests.
+
+Sounds easy enough.
+}
+
+</cate>
+
+<cate> 2091 #Reports on the Research
+code 11 #Title
+{
+Reports on the Research
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Efforts for Fertile Land
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Reports on the Research
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Alchemist Carmen is working on an alchemical solution to
+the land poisoning that results from the invasion of
+Pitborn monsters from the Abyss. She thinks she is close
+to a solution, and wants Farmer Bebero to do some clinical
+trials.
+
+You need to go tell Bebero that Carmen is waiting to give
+him the first test sample.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Bebero.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff><font=4>Reports on the Research</color></font>
+
+Farmer Bebero is on a mission to restore the fertility of
+the vast farmlands that have been destroyed by the
+poisons of the Pitborn monsters that have invaded the
+land. He went to one of our esteemed alchemists to seek
+a solution to the problem.
+
+Alchemist Carmen thinks she is on track to find that
+solution, and she wants me to let Farmer Bebero know, so
+he can come take the first sample and do some tests.
+
+Sounds easy enough.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 1000 #Insufficient level dialogue
+{
+I suppose your heart is in the right place, but it's
+likely your weapons you'll need. So, practice and
+get more skillful. Then I might have something
+for you to do.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Ah, warrior. If you aren't too busy, I would like
+to ask you a favor. I have been working on a
+special formula for that old farmer, Bebero. He's
+a bit odd, but I think his mission is a good one -
+to
+restore the fertility of the lands that have been
+tainted and spoiled by the abominations from the
+Abyss that now overrun the land.
+
+We have to feed people, and we're losing good
+farmland at a terrible rate. This is a bigger
+threat than most people realize. In fact, it's not
+really talked about much. It's almost as if people
+can't really grasp that something other than the
+most obvious threat can be just as dangerous.
+
+But I have made progress in my research, and
+I'm
+ready to start some tests. Please, if you have
+some spare time, could you go to Farmer Bebero
+and tell him I'm ready to give him a test batch?
+I'm ready to do what we, in the alchemical
+professions, call "clinical trials."
+
+Nevermind. It's technical stuff a warrior like you
+need not consider. Just deliver the message,
+could
+you?
+
+}
+
+code 10001 #Accept
+{
+I like my veggies fresh. Sure, I'll do it.
+}
+
+code 10002 #Reject
+{
+No. I think we can just eat the monsters.
+}
+
+code 10010 #Accept dialogue
+{
+Oh, that is most excellent. Sometimes it takes a
+madman to make real changes, for better or for
+worse. I think Bebero is a bit wacked, to be
+honest, but he's got the right idea, and he works
+like a fiend.
+
+You'll probably find him in his field in the
+southeast area of the outer castle.
+}
+
+code 10020 #Reject dialogue
+{
+People of little vision cannot see past their small
+minds. Too bad your perspective is as limited as
+your skills.
+}
+
+code 11000 #Urge Dialogue
+{
+Have you told Bebero yet? We really should get
+the
+trials started before the weather turns.
+}
+
+code 20000 #Completed dialogue
+{
+Hey, don't step there. What are you, a dumb
+lizardman?
+
+What? Carmen said that? That's fantastic news,
+even if you do tromp all over my crops like that.
+
+I'll go see Carmen right away, as soon as I finish
+hoeing this row. Ah... a farmer's life.
+
+Well, anyway, thanks a lot.
+}
+
+code 20001 #Reward
+{
+I think I learned something, so good luck.
+}
+
+</cate>
+
+<cate> 2095 #For Stronger Warehouse
+code 1 #Title
+{
+[Lv 5] For Stronger Warehouse
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Demanding Request</color></font>
+
+Gerrard is trying to repair his old, dilapidated warehouse,
+but for some reason, he's not getting the materials he
+requested from Pablos. He wants me to go ask Pablos
+what's up.
+}
+
+</cate>
+
+<cate> 2096 #Demanding Request
+code 11 #Title
+{
+Demanding Request
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] For Stronger Warehouse
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Demanding Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Gerrard the stashholder asked Pablos to supply him with
+some materials he needed to repair his old warehouse,
+but he hasn't heard anything from Pablos since then. Go
+talk to Pablos on Gerrard's behalf and find out what's
+going on.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Pablos.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal Archive
+{
+<color=c1c1ff><font=4>Demanding Request</color></font>
+
+Gerrard is trying to repair his old, dilapidated warehouse,
+but for some reason, he's not getting the materials he
+requested from Pablos. He wants me to go ask Pablos
+what's up.
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You don't look all that trustworthy, and I don't
+want this task to be screwed up by someone
+inexperienced. How about you come back when
+you've proved yourself a little more...
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 10000 #Issue Dialogue
+{
+Groan. Oh... Hey there, can you lend me hand
+and
+help me carry this beam over there?
+
+Hey, you're pretty strong. Thanks.
+
+Listen, while you're being helpful, maybe you
+would consider doing me a small favor?
+
+You see, my old warehouse is falling apart. I've
+been using it a fair number of years, and those
+years have taken their toll on both me and the
+building.
+
+So, I'm fixing the old place up so it'll last another
+100 years. I asked Pablos to get me some of the
+materials I need to complete the work, and I
+thought everything was fine, but then I haven't
+seen a bloody thing from him since.
+
+I really think it would be awkward for me to go
+pester him. I mean, maybe he has a good
+excuse,
+but who knows? You know what I mean?
+
+So, listen stranger. How about you go ask Pablos
+for me. Find out what's going on with my
+materials. Okay?
+
+}
+
+code 10001 #Accept
+{
+No problem. If they're ready, I'll fetch 'em, too.
+}
+
+code 10002 #Reject
+{
+Hey, I carried your beam, but that's it for me.
+}
+
+code 10010 #Accept dialogue
+{
+Haha! Thanks.
+
+You seem to have a good heart, and a knack for
+helping people out. Our world needs more people
+who will lend a hand, you know. Keep up what 
+you're doing, and you could end up being a real
+hero to our world. 
+
+So, please go see Pablos for me. You'll find him
+working at his forge, as usual. 
+}
+
+code 10020 #Reject dialogue
+{
+Okay.. I guess I mistook you for someone who
+gave a sh*t. Must have been thinking about 
+someone else. 
+
+Have a good life, however short it turns out.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Hey, I need those materials before the rains
+come. Can you maybe go see Pablos sometime
+soon.
+I see clouds gathering.
+}
+
+code 20000 #Completed dialogue
+{
+Poor Gerrard. He started his rennovations a little
+too soon, and the rains are coming. Between
+you
+and me, though, that rickety warehouse should
+have been torn down when his father ran it, but
+the family seems to have a soft spot for the old
+place. It's been patched up so many times, I
+wonder how many of the original parts still exist.
+
+Anyway, if you're going back that way, just tell
+him that I'll have all his materials ready in three
+days, and to put up a tarp for the night. Looks
+like
+a squall coming.
+
+Ah... don't bother. I'll go over myself and bring
+him a nice stiff drink to calm his nerves. Thanks
+for taking the trouble, friend.
+
+}
+
+code 20001 #Reward
+{
+No bother. Good luck to you both.
+}
+
+</cate>
+

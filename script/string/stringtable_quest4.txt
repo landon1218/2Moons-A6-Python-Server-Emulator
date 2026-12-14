@@ -1,0 +1,4473 @@
+<cate> 830
+code 1
+{
+[Lv 40] The Shining One
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Rauf's Past</color></font>
+
+Young fools are always getting themselves in
+trouble, but the story of the Wolf Pack is a sad
+one - a freakin' tragedy, really. For what she
+did to these boys, I will turn out the lights on
+the Shining One. She'll be the Maimed and
+Broken one before I'm through.  
+}
+
+</cate>
+
+<cate> 831
+code 11
+{
+Rauf's Past
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Shining One
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Rauf's Past
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Parasites.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Might Gold Ring (Phy Atk + 14)</color>
+<color=00ff00>Might Indigo Ring (Mag Atk + 12)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Rauf was once a member of the Wolf Pack. They were
+young hunters, and foolish as well. He is the only one of
+them who survived. All the rest were transformed into
+Parasites by Cerastine The Fallen.
+
+Kill <color=fdb602>50 Parasites</color> in the <color=fdb602>underground dungeon of Parca</color>
+<color=fdb602>Temple</color> and return to <color=fdb602>Rauf</color>.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Rauf's Past</color></font>
+
+Young fools are always getting themselves in
+trouble, but the story of the Wolf Pack is a sad
+one - a freakin' tragedy, really. For what she
+did to these boys, I will turn out the lights on
+the Shining One. She'll be the Maimed and
+Broken one before I'm through.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Parasites.
+}
+
+code 201
+{
+[message]You've finished hunting Parasites.
+}
+
+code 1000
+{
+You're reaching far above your capabilities, 
+young one. Come back when you've gained
+the maturity this task requires.
+
+[Req. Level] <color=fdb602>Level 40</color>
+}
+
+code 1100
+{
+You need to drop something if you want to
+take another item.
+}
+
+code 10000
+{
+Stranger, mine is a sad tale, and reluctant as I
+am to relive those past horrors, I seek your help
+because I see in you something I myself do not
+have - the ability to destroy the enemy who has
+all but destroyed me. 
+
+It started long ago when I, and a band of young
+and foolish friends, formed what we called the
+Wolf Pack. We were all hunters, and we roamed
+the Heiharp, falling like a plague upon the Pitborn
+wherever we found them. 
+
+We were invincible, or so we thought. Then, on
+a misty morning, where the swirling wind carried
+strange far-off cries and screams, we came 
+across her tracks - clearly the footprints of a 
+woman left recently in the fresh snow. 
+
+"A woman in distress," yelled Frainar, the most 
+impetuous of us. We all saw ourselves as  
+heroes bound to save the damsel, who we
+imagined was alone and in danger.
+
+Her tracks led us all the way to Crespo, and we
+were amazed that we could not overtake her.
+But finally, when we were far from any possible
+help, there she was... and she was hardly a
+damsel in distress. Cerastine she called herself, 
+the Shining One.
+
+
+
+}
+
+code 10001
+{
+Cerastine The Fallen?
+}
+
+code 10002
+{
+Boring. I'd rather watch moldy fruit rot.
+}
+
+code 10010
+{
+The same, though we did not recognize her
+at the time. We were young and blind.
+
+In our defense, her charms can burst your
+heart. She is like the sun... she blinds you,
+yet you can still see. It's beyond explaining, in
+truth. But those who fall into her embrace are 
+lost... corrupted into abominations of the flesh,
+twisted and blackened to the very soul.
+
+Cerastine told us she was fleeing the White 
+Blades, who she described as "craven killers."
+But she had lost them when she passed out of
+their domain. Smiling, she approached us, and 
+not one of us had a thought other than that she
+should choose me. 
+
+One by one she embraced my friends, and they
+each seemed to fall into a dream, smiles on
+their faces, and I kept thinking... Here... I'm 
+here... Come to me!
+
+I still live only because I was the last to whom 
+she came. I witnessed a horror the like of which
+I will never see again, as my fair young mates,
+the Wolf Pack, turned one by one into snarling,
+revolting beasts with a look of great suffering
+in their eyes, and slaver dripping from their
+distorted mouths. 
+
+Oh... I can't go on. I have not the will to live,
+in truth... but I beg of you, go to the dungeons
+of the Parca Temple and free them of their 
+torturous existence. Death is the only release 
+they will ever know. Help them. 
+}
+
+code 10020
+{
+You would die on the spot were I to have any 
+taste for death left in me. The mold you so
+love would grow upon your corpse.
+}
+
+code 11000
+{
+<color=fdb602>Parasites</color> are found in the <color=fdb602>underground</color>
+<color=fdb602>dungeon of Parca Temple.</color>
+
+Ah, Cerastine! Only horror and despair do you
+give.
+}
+
+code 20000
+{
+It is done then, is it? Good. I would grieve for 
+my lost friends, but all my grieving was done
+long ago. Now I feel only relief. Thank you, 
+friend. The curse of Cerastine is broken. 
+
+Please take what you can use. 
+
+
+
+}
+
+code 20001
+{
+Might Gold Ring (Phy Atk + 14)
+}
+
+code 20002
+{
+Might Indigo Ring (Mag Atk + 12)
+}
+
+</cate>
+
+<cate> 840
+code 1
+{
+[Lv 41] Working for The Man
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Sh*t Job</color></font>
+
+That sucked ass. But not as much as what 
+Burbarchi has to do. I guess, when I think about
+it, I'll take killing sh*t any time over guarding and 
+f8cking with floors like he has to do.
+
+
+}
+
+</cate>
+
+<cate> 841
+code 11
+{
+Sh*t Job
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Working for The Man
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Sh*t Job
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Rock Pressures.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Attack Cube (Ice Atk +%5)</color>
+<color=00ff00>Attack Bead (Fire Atk +%5)</color>
+<color=00ff00>Attack Spear (Lightning Atk +%5)</color>
+<color=00ff00>Attack Skull (Poison Atk +%5)</color>
+<color=00ff00>Attack Crystal (Curse Atk +%5)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Burbarchi's job sucks ass. He has to polish the temple
+floors after he's done with his guard duty. Do him a favor
+and kill <color=fdb602>100</color> <color=fdb602>Rock Pressures</color> <color=fdb602>in the west dungeon of Parca
+Temple</color>.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Sh*t Job</color></font>
+
+That sucked ass. But not as much as what 
+Burbarchi has to do. I guess, when I think about
+it, I'll take killing sh*t any time over guarding and 
+f8cking with floors like he has to do.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20 including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Rock Pressures.
+}
+
+code 201
+{
+[message]You've finished hunting Rock Pressures.
+}
+
+code 1000
+{
+How should I say this? You would be the
+ultimate
+moron if you tried to do this right now. You don't
+want to be the ultimate moron, do you?
+
+[Req. Level]<color=fdb602> Level 41</color>
+}
+
+code 1100
+{
+You're hauling around way too much f8cking 
+crap. Drop something, or just waste your
+time with all that worthless sh*t..  
+}
+
+code 10000
+{
+I tell you these religious types work you to the
+f-ing bone. And for what? Room and board and
+an earful of piety. It's enough to make you
+want to go somewhere and scream your bloody
+head off. But it beats being back in Braiken, 
+bedding the bitches for 20 dil. 
+
+I mean, guard duty... that's nothin' much. Can
+do that in my sleep, if you catch my drift... 
+but then, there's no, like 'You're off duty, have
+a good time with the temple prostitutes' or
+anything civilized. It's 'ok, now polish a few
+miles of stone floors on your hands and knees'
+bullsh*t. All the while, they drone on about
+Trieste this and Trieste that. Makes me f-in'
+loony, you know what I mean?
+
+And the worst of it is these gods-be-damned 
+Rock Pressures tromping all over the floor, 
+scratchin' and dentin' my nice polish job all the 
+freakin' time. Not much I can do about my life,
+but I'll pay well if you'll do me a favor and knock
+of polish off a few of them Rock Pressure 
+nuisances. Kill 100 of the bastards and I'll
+breathe a sigh of relief. I'll make it worth your
+while, friend.
+
+
+}
+
+code 10001
+{
+Sure. Why not?
+}
+
+code 10002
+{
+Sounds like your sort of drudgery. Not for me.
+}
+
+code 10010
+{
+Trieste's tits! That's some good righteous news.  
+}
+
+code 10020
+{
+And you're some high and mighty lord? Look at
+you? Nothing but a killer, and don't even do
+the one thing you're good at. Loser.
+}
+
+code 11000
+{
+<color=fdb602>Rock Pressures are in the west of Parca</color>
+<color=fdb602>Temple</color>.
+}
+
+code 20000
+{
+Hey! Good f-in' job. Real nice work. Tell you
+what. You want a job with me? I mean, I'll polish
+floors in my off time if you'll stick around and 
+dust off a few of them f-in' monsters. Whaddya
+say? Deal? 
+
+Well, I guess I owe you thinks, anyway. Pick
+what you want.
+
+}
+
+code 20001
+{
+Attack Cube (Ice Atk +%5)
+}
+
+code 20002
+{
+Attack Bead (Fire Atk +%5)
+}
+
+code 20003
+{
+Attack Spear (Lightning Atk +%5)
+}
+
+code 20004
+{
+Attack Skull (Poison Atk +%5)
+}
+
+code 20005
+{
+Attack Crystal (Curse Atk +%5)
+}
+
+</cate>
+
+<cate> 850
+code 1
+{
+[Lv 65] Archivist of the Past
+}
+
+code 13
+{
+<color=c1c1ff>History Writers (1)</color>
+
+Hamon is a wise and determined man. Of all
+those I've encountered in my travels, I respect
+him most.  
+
+<color=c1c1ff>History Writers (2)</color>
+
+I've done my piece to preserve the history of
+Haran. If my generation fails to wipe the
+Pitborn scourge from the land, the next might
+have a chance.
+}
+
+</cate>
+
+<cate> 851
+code 11
+{
+History Writers (1)
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Archivist of the Past
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+History Writers (1)
+
+<color=c1c1ff><font=4>Details</color></font>
+Hamon has been putting to paper a history and log of the
+Draco Desert. Delkador is gathering information from all
+corners of Haran.
+
+Take the <color=fdb602>archives</color> from <color=fdb602>Hamon</color> to <color=fdb602>Delkador</color>, the Consul of
+<color=fdb602>Loa</color>.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Mithril Red Ring (Fire Atk +40)</color>
+<color=00ff00>Mithril Sky Ring (Lightning Atk +40)</color>
+<color=00ff00>Mithril Blue Ring (Ice Atk +40)</color>
+<color=00ff00>Mithril Green Ring (Poison Atk +40)</color>
+<color=00ff00>Mithril Purple Ring (Curse Atk +40)</color>
+}
+
+code 13
+{
+<color=c1c1ff>History Writers (1)</color>
+
+Hamon is a wise and determined man. Of all
+those I've encountered in my travels, I respect
+him most.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+You're not strong enough to handle such a
+task yet.  
+
+[Req. Level] <color=fdb602>Level 65</color>
+}
+
+code 1100
+{
+You don't have any room for what I wish to
+give you. Clear some space in your inventory
+and come back.  
+}
+
+code 2100
+{
+You don't have any room for what I wish to
+give you. Clear some space in your inventory
+and come back.  
+}
+
+code 10000
+{
+Stranger, I hope you are not like most of your
+kind, blind to the legacy we leave to the future
+generations - if there will be any. As an historian
+I delve into the meaning of past events, but
+from my research, I can all but predict the
+future. 
+
+It is clear that fools and tyrants have brought
+us to the current crisis. The Abyss has been
+opened to threaten the entire world of Haran,
+and the blind still lead the blind without solutions.
+
+If we are to survive this age of despair, we must
+know what transpires in all corners of Haran.  
+
+I am the only one in Draco with the knowledge
+to set such things down for posterity. I have
+compiled all my notes, musings, weather
+histories, tales and conclusions from my time in 
+the Draco.
+
+Delkador, consul of Loa, is putting together a
+comprehensive archive and sealing it away in a
+safe place. Life is cheap in the Draco, and apt
+to get cheaper. I cannot endeavor to bring this
+great work to safety. I would surely die along
+the way and all the future would be 
+impoverished as a result. Please. You must take 
+this tome... this treasure I have bought with my
+blood and labor, and present it only to Delkador.
+Tell me you will do so. I beg of you.
+
+
+
+}
+
+code 10001
+{
+Since you put it that way.
+}
+
+code 10002
+{
+My motto: Look out for number 1. Sorry. 
+}
+
+code 10010
+{
+You are wise to value the written word; it is the
+only thing that stretches beyond our limited
+time on this plane.
+}
+
+code 10020
+{
+Then it seems my secrets will die with me. 
+I always hope for better, but am never
+surprised at the short-sightedness that runs
+rampant through the so-called intelligent races. 
+}
+
+code 11000
+{
+Take what I have given you to Delkador before
+he seals the archive.
+}
+
+code 12000
+{
+You lost all it? How could you... knowing as you
+did its great importance? Your carelessness may
+have doomed our race.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 13000
+{
+If you've nothing to say, leave me to my own
+devices.  
+}
+
+code 20000
+{
+Ah the record of Hamon. He is a wise man,
+and a stubborn one. None have ever sought
+to tame the Draco, but he may yet do it. He
+has set down here a record of that vast desert
+that no other writing has ever approached in
+such detail. I am sure there is much that can
+be l earned here.
+
+Will you take this something back to Hamon for
+me?
+
+
+
+}
+
+code 20001
+{
+What is it?
+}
+
+</cate>
+
+<cate> 852
+code 11
+{
+History Writers (2)
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Archivist of the Past
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+History Writers (2)
+
+<color=c1c1ff><font=4>Details</color></font>
+You've given Delkador the archives, now Delkador wants
+you to give the letter that he's written to Hamon.
+
+Take the letter from <color=fdb602>Delkador</color> to <color=fdb602>Hamon</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Mithril Red Ring (Fire Atk +40)</color>
+<color=00ff00>Mithril Sky Ring (Lightning Atk +40)</color>
+<color=00ff00>Mithril Blue Ring (Ice Atk +40)</color>
+<color=00ff00>Mithril Green Ring (Poison Atk +40)</color>
+<color=00ff00>Mithril Purple Ring (Curse Atk +40)</color>
+}
+
+code 13
+{
+<color=c1c1ff>History Writers (1)</color>
+
+Hamon is a wise and determined man. Of all
+those I've encountered in my travels, I respect
+him most.  
+
+<color=c1c1ff>History Writers (2)</color>
+
+I've done my piece to preserve the history of
+Haran. If my generation fails to wipe the
+Pitborn scourge from the land, the next might
+have a chance.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Your inventory is full. Drop something and
+come back.
+}
+
+code 10000
+{
+Hamon and I once studied together at Parca.
+He was always the smartest one, and the
+wisest. Take this letter from me back to him.
+
+
+
+}
+
+code 10001
+{
+If it will help our future, I will.
+}
+
+code 10002
+{
+Do I look like postal worker? I need a drink.
+}
+
+code 10010
+{
+Ah, you show the rudiments of wisdom, yourself,
+stranger. Thank you.
+}
+
+code 10020
+{
+Your way is your own. Far be it from me to
+blame you for being too great a coward to return
+to the Draco.  
+}
+
+code 11000
+{
+Hamon's brilliance amazes me still. Tell my old
+friend I send my best.  
+}
+
+code 20000
+{
+My, my. You ARE an energetic sort... all the way
+there and back so soon? And Delkador, that old 
+devil. Fond memories, eh... good times ... 
+like that night, we ran into a traveling group of 
+Denebian Prostitutes and.... Oh! Well, never 
+mind. Thanks for helping out.
+
+
+
+}
+
+code 20001
+{
+Whatever I can do... Oh... thanks.
+}
+
+</cate>
+
+<cate> 860
+code 1
+{
+[Lv 74] Looking For Trouble
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Kill 'Em Good</color></font>
+
+This desert dries up everything in it, except for the
+Pitborn, anyway. What anything even generally close to
+human is doing here is beyond me. Totally f8cked up, is
+what it is.
+}
+
+</cate>
+
+<cate> 861
+code 11
+{
+Kill 'Em Good
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Looking For Trouble
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Kill 'Em Good
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Antares.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Dominance Gold Ring(PhyAtk +34)</color>
+<color=00ff00>Dominance Indigo Ring(MagAtk +28))</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+
+Hamon sent some fellas out to see if they could find some
+ancient ruins in the desert.
+They're all dead now. The chief seems to think that having
+you kill some beasties is going to help.
+
+Kill <color=fdb602>100 Antares</color> in the <color=fdb602>northwest area of Draco Desert</color>,
+and return to <color=fdb602>Hamon</color>.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Kill 'Em Good</color></font>
+
+This desert dries up everything in it, except for the
+Pitborn, anyway. What anything even generally close to
+human is doing here is beyond me. Totally f8cked up, is
+what it is.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Antares.
+}
+
+code 201
+{
+[message]You've finished hunting Antares.
+}
+
+code 1000
+{
+The Draco will eat you alive, fool. Come back
+when you can walk on sand without crying like
+a baby.
+
+[Req. Level] <color=fdb602>Level 74</color>
+}
+
+code 1100
+{
+I can't give you anything because you're
+dragging too much sh*t around with you.  
+}
+
+code 10000
+{
+Argh! Every inch we gain against this desert
+and the Pitborn, it seems we lose two. When
+will I get a break from this relentless sense
+of failure? I despair, stranger.  
+
+The days are brutally hot, the nights unbearably 
+cold, the water tainted, the sand crawls into 
+every accursed nook and cranny of
+every place in our tents and our bodies. And 
+now we have an infestation of Antares... a 
+poisonous, two-legged, murderous bastard 
+of a freak of nature that's right at home here 
+in the desert. They've already killed a team 
+of excavators I had sent out. We heard there 
+was a lost city somewhere. But now.... dead, 
+all of them. A traveling White Blade found their 
+poisoned bodies.  
+
+Kill 100 Antares for me to clear the way.  
+You know I reward richly.
+
+
+
+}
+
+code 10001
+{
+I can help you. Lost city, you said?
+}
+
+code 10002
+{
+Naw. I like water with my sand. Like Requies.
+}
+
+code 10010
+{
+Ward yourself well. Antares are swift and
+poisonous. Their touch can kill.  
+}
+
+code 10020
+{
+This desert will one day be a great oasis, and
+you will be unwelcome.
+}
+
+code 11000
+{
+Are you waiting for the Antares to come to you?
+Get going.
+
+}
+
+code 20000
+{
+Excellent. Now maybe we can find those ruins
+and learn the secrets of the Ancient Ones.
+Choose your reward.
+
+
+
+}
+
+code 20001
+{
+Dominance Gold Ring (PhyAtk +34)
+}
+
+code 20002
+{
+Dominance Indigo Ring (MagAtk +28)
+}
+
+</cate>
+
+<cate> 870
+code 1
+{
+[Lv 54] A Dream
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Request of The White Lady</color></font>
+
+Dream requests, pah! This guy's totally batsh*t.
+But hey, I kill, he pays, and that's the name of 
+the game.
+}
+
+</cate>
+
+<cate> 871
+code 11
+{
+Request of The White Lady
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Dream
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Request of The White Lady
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Prauses.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Rhombus (Phy Atk +24)</color>
+<color=00ff00>Pyramid (Mag Atk +20)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Maurice says Trieste came to him in a dream and told him
+to find someone to do some killing for him.
+
+Kill <color=fdb602>100 Praus</color> and return to <color=fdb602>Maurice</color>.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Request of The White Lady</color></font>
+
+Dream requests, pah! This guy's totally batsh*t.
+But hey, I kill, he pays, and that's the name of 
+the game.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Praus.
+}
+
+code 201
+{
+[message]You've finished hunting Praus.
+}
+
+code 1000
+{
+Enthusiasm will get you somewhere, but in this
+case, it will get you dead without the firepower
+to back it up.
+
+[Req. Level] <color=fdb602>Level 54</color>
+}
+
+code 1100
+{
+Get rid of something and come back. You're
+packing too much gear.  
+}
+
+code 10000
+{
+You may think this odd, for I am only a guard
+and no great man of wisdom or accomplishments.
+I strive for humility, which is the path to 
+enlightenment, or so I'm told. And yet the White
+Lady, the goddess Trieste herself, came to me
+in a dream. I'm serious. She carried two white 
+swords of purest eldritch light and she spoke.
+
+I am still shaking, stranger. She told me to find
+a great warrior - someone to rid the temple of 
+certain beasts. I admit, I have often found
+these creatures to be among the most foul,
+myself, so I am not surprised at the Lady's
+request. 
+
+Are you such a warrior? Could you do what the
+White Lady has asked? 
+}
+
+code 10001
+{
+I suppose.
+}
+
+code 10002
+{
+Not today.
+}
+
+code 10010
+{
+Excellent. Kill 100 Praus in the east dungeon of
+the temple. May the hand of The White Lady
+rest upon you.  
+}
+
+code 10020
+{
+What! You think I'm crazy? Is that it?  
+You talking to me? Are you talking to me?
+}
+
+code 11000
+{
+<color=fdb602>Praus</color> are in the <color=fdb602>east dungeon of the temple</color>.
+Trieste be with you.  
+}
+
+code 20000
+{
+You have done well; Trieste is pleased.
+
+
+
+}
+
+code 20001
+{
+Pyramid (Mag Atk +20)
+}
+
+code 20002
+{
+Rhombus (Phys Atk + 24)
+}
+
+</cate>
+
+<cate> 880
+code 1
+{
+[Lv 55] Ricardo's Request
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Before The Temple</color></font>
+
+So the legends of the old dragons are true.
+I've heard tell there are a few who yet live
+in Haran.  
+}
+
+</cate>
+
+<cate> 881
+code 11
+{
+Before The Temple
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ricardo's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Before The Temple
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Carcers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Medial (Def +13)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Ricardo asked you to kill <color=fdb602>100 Carcers</color>. Carcers are in the
+<color=fdb602>eastern</color> <color=fdb602>dungeon of Parca Temple</color>.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Before The Temple</color></font>
+
+So the legends of the old dragons are true.
+I've heard tell there are a few who yet live
+in Haran.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Carcers.
+}
+
+code 201
+{
+[message]You've finished hunting Carcers.
+}
+
+code 1000
+{
+My recommendation? Come back when your
+chances of survival are at least equal to your
+chance of dying. Right now, you're on the wrong
+end of the scale...
+
+[Req. Level] <color=fdb602>Level 55</color>
+}
+
+code 1100
+{
+You don't have room for anything more. Ditch
+something so you can actually take this.
+}
+
+code 10000
+{
+That Parca Temple looks pretty old and solid, 
+doesn't it? It's true... it IS old, but there was 
+a world that existed before it, long before the 
+Haran we know today. Righteously old, they
+say. I mean before even The Old Ones, there 
+were mighty rulers of Haran - great fearsome
+dragons, they say. Imagine that! Dragons.
+
+Back in the Dragon Days, Heiharp, this frozen 
+waste, was a prison, they say. Aye, because
+even back then Abaddon was clambering
+to wrench Haran from the Dragons and open
+the Abyss to his Pitborn minions. 
+
+When the Abyss did open, it was ages later... in 
+the time of men. And it was a man who broke 
+the enchantments placed by the ancient dragon 
+lords. 
+
+Well.... enough history lessons, eh? But I sure
+would give my right nut to see a real live 
+Dragon... 
+
+Oh, well, don't worry. I'm not sending you out 
+after dragons. Would if I knew where they could
+be found. I would... No, but you can serve the
+temple more directly if you could just go thrash 
+a few Carcers. What are they? Vile creatures 
+that steal your soul and drink your blood. Such 
+abominations should not be permitted inside the
+house of Trieste.  
+
+Eliminate them and you will have the gratitude 
+of the temple.  
+
+
+
+}
+
+code 10001
+{
+They sound horrid. It'll be a pleasure.
+}
+
+code 10002
+{
+I'm rather attached to my soul... and my blood.
+}
+
+code 10010
+{
+Thank you, warrior. The blessings of Trieste
+guide you.
+
+<color=fdb602>100 Carcers are in the eastern dungeon of</color>
+<color=fdb602>Parca Temple</color>.
+}
+
+code 10020
+{
+You coward. Trieste will spit upon you when
+your judgment comes.
+}
+
+code 11000
+{
+<color=fdb602>Carcers are found inside the eastern dungeon</color>
+<color=fdb602>of Parca Temple</color>.
+}
+
+code 20000
+{
+A thousand blessings from the lips of Trieste to
+your brow!
+
+
+
+}
+
+code 20001
+{
+Whatever. 
+}
+
+</cate>
+
+<cate> 890
+code 1
+{
+[Lv. 79] Evil Sees Far
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Eye of the Beast</color></font>
+
+Barbal wasn't kidding about those Syphs.
+Badasses each and every one. I don't much 
+like the idea of getting snatched right out of
+a teleport. That would totally suck. Can they
+really do that? Hope I never find out.
+}
+
+</cate>
+
+<cate> 891
+code 11
+{
+Eye of the Beast
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Evil Sees Far
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Eye of the Beast
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've acquired <COUNT1>/50 Eyes of Syph.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Medial (Def +25)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+The Augur need your help to protect travelers as they
+teleport them.
+
+Gather <color=fdb602>50 eyes of Syph</color> from <color=fdb602>Syphs</color> in <color=fdb602>south Draco</color>. Then,
+hand them to <color=fdb602>Barbal</color>.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Eye of the Beast</color></font>
+
+Barbal wasn't kidding about those Syphs.
+Badasses each and every one. I don't much 
+like the idea of getting snatched right out of
+a teleport. That would totally suck. Can they
+really do that? Hope I never find out. 
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've acquired <COUNT1>/50 eyes of Syph.
+}
+
+code 201
+{
+[message]You've acquired all 50 eyes of Syph.
+}
+
+code 1000
+{
+The Augur see far. And they see that you are 
+a disaster waiting to happen. What we ask of
+you would mean your death and a great
+disturbance to the forces of the Shifting.
+
+[Req. Level] <color=fdb602>Level 79</color>
+}
+
+code 1100
+{
+You are overburdened. Let go some of your
+possessions and return.  
+}
+
+code 10000
+{
+We are the Augur; those who see far. Our sight
+is our gift gained from service, and the price we
+pay. It is our vision that allows us to shift 
+wanderers like you from place to place - you
+call it teleportation. We call it Shifting. 
+
+For long ages, our kind has moved your kind
+safely without incident. Um... we did lose a few
+back when the sunspots were especially bad,
+but we've managed to correct that problem.
+Er...
+The problem today is far worse, however, for
+you see, are no longer the only ones 
+who see far.  
+
+From the Abyss have come creatures with the 
+gift of sight, but without our, shall we say, 
+gentle natures. I speak of the Ellipse of Crespo, 
+and here, in the Draco, the Syph.  
+
+If enough of these creatures should gather and
+combine their energies, they can be a match for
+the Augur. If such a calamity were to happen,
+these Pitborn creatures might pull travelers
+out of the Shift, where they would immediately
+be torn apart and die screaming in agony. 
+We cannot allow such a transgression.
+
+There is a way to prevent this, but the magic is
+not ours. 
+
+
+
+}
+
+code 10001
+{
+What do you mean it's not yours?
+}
+
+code 10010
+{
+There is magic that you, in your way, 
+might think evil. It is Bonereaver magic. But
+to the Augur, there is no side... in all there is
+balance, and, in simple terms you may
+understand, the good of living things is always
+offset against the bad. In every shred of the 
+phenomenal world, there is both the positive
+force and the negative. We see it, even if you
+do not. 
+
+However, to enact this ritual, which may save
+the lives of your fellow travelers, we must have
+certain ingredients. Bring us the eyes of 50 
+Syphs. We will prepare for your return.  
+
+
+
+}
+
+code 10011
+{
+You want a bag full of eyes? Sounds awesome.
+}
+
+code 10012
+{
+That's the grossest thing I've ever heard. 
+}
+
+code 10100
+{
+Prepare well before you go to confront the
+Syphs in the south of Draco. They are
+powerful and their blades cut deep.  
+}
+
+code 10200
+{
+These are not the times, nor the places, for the
+squeamish or the weak.
+}
+
+code 11000
+{
+Go to the south and harvest the eyes of the
+dread Syph, wanderer. The Augur are
+watching.
+}
+
+code 20000
+{
+The Augur are in your debt, wanderer.
+With these Syph eyes and the magic of the
+Bonereavers, we can bind the Pitborn from
+entering into the Shift. 
+
+
+
+}
+
+code 20001
+{
+I feel better already. I think I'll get going
+though. I'd rather not see what you do with all
+those bloody eyes.
+}
+
+</cate>
+
+<cate> 900
+code 1
+{
+[Lv 40] Legendary Wanderer
+}
+
+code 13
+{
+<color=c1c1ff>Adventure of Klovis</color>
+
+Okay, well that sucked Pitborn balls. 
+Froze my ass off, damn near got killed, almost
+starved to death and what thanks do I get? A
+necklace. That's just f8cking outstanding. Oh,
+wait, and I got the respect of the guards. Now
+I can die content. 
+
+Next time I'm just going to have a beer and call
+it a night.  
+}
+
+</cate>
+
+<cate> 901
+code 11
+{
+Adventure of Klovis
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Legendary Wanderer
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Adventure of Klovis
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Ishuma Fighters.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Glory Gold Necklace (Def +9)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+As a test of your worth, you've been invited to attempt
+the right of passage of the guards of Parca.
+
+Kill <color=fdb602>100 Ishuma Fighters</color> in <color=fdb602>The Frozen Valley of</color>
+<color=fdb602>Vengeance</color>, then return to <color=fdb602>Maurice</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Adventure of Klovis</color>
+
+Okay, well that sucked Pitborn balls. 
+Froze my ass off, damn near got killed, almost
+starved to death and what thanks do I get? A
+necklace. That's just f8cking outstanding. Oh,
+wait, and I got the respect of the guards. Now
+I can die content. 
+
+Next time I'm just going to have a beer and call
+it a night.   
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Ishuma Fighters.
+}
+
+code 201
+{
+[message]You've finished hunting Ishuma Fighters.
+}
+
+code 1000
+{
+Forget it! Come back when you
+don't suck quite so bad.  
+
+[Req. Level] <color=fdb602>Level 40</color>
+}
+
+code 1100
+{
+Your inventory's too full for me to give you
+anything.  
+}
+
+code 10000
+{
+You have done well to make it this far,
+wanderer. But Parca Temple is not the end...
+it's more like a waystation to far more dangerous
+places.  
+
+Beyond lies The Frozen Valley of Vengeance,
+realm
+of the Saint of Blades. He sleeps now, but once
+he was the mightiest of all warriors.  
+
+It is to that frozen pit that all Parca guards are
+sent to prove themselves. They say the heart 
+of the Saint is so cold that it has transformed 
+the Revenge into the desolation that it is today. 
+Only the White Blades, the followers of the 
+Saint, have the strength to remain in the 
+blistering cold of Revenge... well, and various 
+Pitborn menaces that thrive on such unholy
+frigid air.  
+
+Your mission, stranger, should you choose to
+accept it, is to travel to the the Frozen Valley of 
+Vengeance and slay there 100 Ishuma Fighters.
+You will find this training prepares you well for
+the rigors to come. 
+
+Know this, however. Only the guards of Parca
+have ever completed this challenge, and you 
+would be the first outsider to succeed - if you
+do succeed, of course. Do this task and we 
+will count you among us and reward you as 
+a fellow of the guard. 
+
+
+
+}
+
+code 10001
+{
+I'm like small challenges. Count me in.
+}
+
+code 10002
+{
+If I fail will you disavow all knowledge of me?
+}
+
+code 10010
+{
+Take Trieste's blessing with you, as we all have 
+done before you. Go north of Heiharp, to the 
+Frozen Valley of Vengeance. There, you'll need
+to
+make your way deep into the realm of the Saint 
+of Blades, where you'll find Ishuma Fighters.  
+}
+
+code 10020
+{
+There's no need to be embarrassed if your guts
+turn to jelly at the very thought. Not everyone
+is cut out for greatness. Be content with your
+ordinary nature. It is all you will ever have.
+}
+
+code 11000
+{
+Get going. I'm not going to sit around
+answering your lame questions all day.  
+}
+
+code 20000
+{
+You have done well. All of Heiharp recognizes
+your bravery and valor. The guards got
+together and bought this for you.
+
+
+
+}
+
+code 20001
+{
+I guess you guys don't get paid much, do you?
+}
+
+</cate>
+
+<cate> 910
+code 1
+{
+[Lv 73] Another Path from The Abyss
+}
+
+code 13
+{
+<color=c1c1ff>Power of the Ellipse</color>
+
+What in the holy hell was I thinking when I took
+on that job? Gorraine wasn't joking around.
+These are some grotty gobblers out here.
+Maybe I should look into some better gear 
+before I do something that stupid again.  
+}
+
+</cate>
+
+<cate> 911
+code 11
+{
+Power of the Ellipse
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Another Path from The Abyss
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Power of the Ellipse
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Ellipses.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Silver Agate</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+The Ellipse has the power to transport other Pitborn from
+The Abyss to Haran. They must be stopped.
+
+Kill <color=fdb602>50 Ellipses</color> in <color=fdb602>Crespo</color> and return to <color=fdb602>Gorraine</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Power of the Ellipse</color>
+
+What in the holy hell was I thinking when I took
+on that job? Gorraine wasn't joking around.
+These are some grotty gobblers out here.
+Maybe I should look into some better gear 
+before I do something that stupid again.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Ellipses.
+}
+
+code 201
+{
+[message]You've finished hunting Ellipses.
+}
+
+code 1000
+{
+Ha! You wouldn't last two seconds out in this
+wasteland. You're not even remotely close to
+handling this sh*t.
+
+[Req. Level]<color=fdb602> Level 73</color>
+}
+
+code 1100
+{
+Your inventory's full, I can't give anything to
+you. Haven't you goddamn figured that out
+by now? Geez.... 
+}
+
+code 10000
+{
+You are either very brave and strong or 
+completely beyond stupid to have traveled to 
+Crespo, wanderer. Seriously. This place is a 
+veritable menagerie of the darkest, evilist, 
+f8cked-up-est foul-breathed monstrosities this
+side of the Abyss itself. And no wonder. The 
+Ellipses can carry them magically, using their
+powers, directly here. No door, no gate,
+nothing.
+Just PAM! There they are all of a f8ckin' sudden.
+
+Way I figure it, we don't do nothin' and we end
+up on the wrong side of the creek, if you follow
+me. Those creatures will just as soon cover all 
+of Crespo in a wriggling, writhing, ravenous
+carpet of human-eating furballs and scalies and
+whatever else they have down in that infernal
+pit. 
+
+So what do you say? Are you very brave or
+very stupid? Either way, this job is for you.
+
+}
+
+code 10001
+{
+Brave, bitch. Don' forget it.
+}
+
+code 10002
+{
+Not stupid enough for this crap. No thanks.
+}
+
+code 10010
+{
+The only difference between the brave and the
+stupid is who manages to stay alive longer.
+The way I figure it, brave or stupid, it doesn't 
+matter. Your outlook is quite f8cking grim, and
+that's a fact. 
+
+Go, kill 50 Ellipses, if you can.
+}
+
+code 10020
+{
+You have a point, stranger.
+}
+
+code 11000
+{
+Either do the job or get our of my face. It's
+been a real joy talking to you, but I've got
+to endure the disappointment of ending our
+conversation and getting on with something 
+that matters.
+
+Anyway, we don't have enough food here to 
+nurse slackers.
+}
+
+code 20000
+{
+Holy sh*t, I can't believe you're still alive! 
+I'll be damned. Brave. Stupid? Who cares. 
+You did it. Here you are then; 
+I'm a man of my word.
+
+
+
+}
+
+code 20001
+{
+Brave or stupid, my ass. At least I'm alive.
+}
+
+</cate>
+
+<cate> 920
+code 1
+{
+[Lv 55] Historian
+}
+
+code 13
+{
+<color=c1c1ff>Guinness's Test</color>
+
+I passed that little bitch's test. Now maybe I can
+make some damn money off her.
+
+<color=c1c1ff>Guinness's Request</color>
+
+I sure hope these sheepskins are worth the 
+trouble. I don't understand half of what this 
+weird lady says, and it's a long damn way from 
+here to Crespo.  
+
+<color=c1c1ff>The Return</color>
+
+Well, she's got her skins now. Even though it
+was a royal pain getting them and bringing them 
+back, I guess she's right. It can't be bad to
+leave behind some record of our existence. As
+long as I'm in it, of course.  
+}
+
+</cate>
+
+<cate> 921
+code 11
+{
+Guinness's Test
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Historian
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Guinness's Test
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Clays.</color>
+<color=fdb602>You've killed <COUNT2>/50 Captain Rock Pressures.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Copper Agate</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Guinness is one of the last historians left in Haran. She's
+run out of the things she needs to make her record. Pass
+her test so she knows you can handle fetching new
+materials for her.
+
+Kill <color=fdb602>10 Clays</color> and <color=fdb602>50 Captain Rock pressures</color>, then return
+to <color=fdb602>Guinness</color>.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Guinness's Test</color>
+
+I passed that little bitch's test. Now maybe I can
+make some damn money off her.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 105
+{
+[message]You've finished hunting Clays and Captain Rock Pressures.
+}
+
+code 200
+{
+You've killed <COUNT1>/10 Clays.
+}
+
+code 201
+{
+[message]You've finished hunting Clays.
+}
+
+code 210
+{
+You've killed <COUNT2>/50 Captain Rock Pressures.
+}
+
+code 211
+{
+[message]You've finished hunting Captain Rock Pressures.
+}
+
+code 1000
+{
+I have pretty high requirements, and you've got
+pretty low qualifications. Sorry. No.
+
+[Req. Level] <color=fdb602>Level 55</color>
+}
+
+code 10000
+{
+Well? Don't bother me when I'm busy... and I'm
+always busy. My work is very....
+
+What? You impudent fool. Can't you see that I
+am
+cataloging what could be the history of our
+people? What will the future know of us if we do
+not set down our history now?
+
+Leave me alone.... Do you hear?
+
+What? You're really interested? Why, you must
+not be as stupid and brutal as you look. This is
+what I do:
+
+I record all that happens here in Crespo, the
+most
+forsaken of all Haran's lands. There is much to
+learn here, though little of it is pleasant.
+
+You look strong and may possibly have enough
+intelligence to comprehend my needs. Perhaps
+you
+can be of service to this great project. You see
+I'm running out of my supplies and, sadly, I have
+no one to go fetch the things I need. (That
+damned
+Frojill and his foolish preoccupation with natural
+history... got him killed, it did.)
+
+The way is perilous, however, and I must be
+positive that you qualify in all manner of
+capabilities. Will you accept a test of your skill?
+
+
+
+}
+
+code 10001
+{
+ If I pass, do I get a paragraph?
+}
+
+code 10002
+{
+Test me? I think not!
+}
+
+code 10010
+{
+Excellent. Kill 10 Clays and 50 Captain Rock
+Pressures. Then, and only then will I be sure
+you've got the true valor and prowess to be of 
+real assistance to me and my pursuit of truth.  
+}
+
+code 10020
+{
+Indeed... I rarely make mistakes, but I was
+clearly mistaken about you.
+}
+
+code 11000
+{
+There's no time for clever banter or weighty
+philosophies. Just get your ass in gear. Hurry!
+}
+
+code 20000
+{
+You've proven your mettle, wanderer.
+Now I must appoint you a task of the utmost
+importance.  
+
+
+
+}
+
+code 20001
+{
+Which is?
+}
+
+</cate>
+
+<cate> 922
+code 11
+{
+Guinness's Request
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Historian
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Guinness's Request
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Assam.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Copper Agate</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Guinness is one of the only historians left. She needs
+sheepskins to write on. Be a pal and go get her some.
+
+Visit <color=fdb602>Assam</color> at <color=fdb602>Parca Temple</color> and tell him about <color=fdb602>Guinness</color>
+and the <color=fdb602>sheepskins</color>.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Guinness's Test</color>
+
+I passed that little bitch's test. Now maybe I can
+make some damn money off her.
+
+<color=c1c1ff>Guinness's Request</color>
+
+I sure hope these sheepskins are worth the 
+trouble. I don't understand half of what this 
+weird lady says, and it's a long damn way from 
+here to Crespo.  
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+Stranger, I am sure you are perspicacious 
+enough to render an informed opinion on the 
+relative merits of writing surfaces, with 
+reference to the degradation coefficient 
+variable that distinguishes flax parchment 
+from sheepskin. 
+
+No? Well, no matter. The sheepskin, in short, 
+weathers far better, and the best quality I have 
+found comes from Assam, in Parca Temple. 
+
+Go to him and tell him I've sent you to retrieve
+them. He will understand.
+
+
+
+}
+
+code 10001
+{
+Sheepskin... Sure thing.
+}
+
+code 10010
+{
+Every moment you waste, time is passing by,
+unrecorded. How can you lollygag around like 
+this when History is being lost with each
+passing second. Make it a fast trip, wanderer,
+and I'll make it more than worth your while.  
+}
+
+code 11000
+{
+When any historian has no paper, he must write
+in the dirt with a sharp stick to preserve the 
+moment. But what is written in the dirt will not 
+last. Please get the sheepskins for me quickly.
+}
+
+code 20000
+{
+In Trieste's name, are you deaf?
+Remember what I said about history being lost
+with every passing second and so on? Well?
+Hurry, the, f8ck, up! Pardon my descent into
+the common vernacular.
+
+
+
+}
+
+code 20001
+{
+You're a crack up, that's for sure... Whatever!
+}
+
+</cate>
+
+<cate> 923
+code 11
+{
+The Return
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Historian
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Return
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Guiness.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Copper Agate</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Bring the <color=fdb602>sheepskins</color> from <color=fdb602>Assam</color> at <color=fdb602>The Parca Temple</color> to 
+<color=fdb602>Guinness</color> in <color=fdb602>Crespo</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Guinness's Test</color>
+
+I passed that little bitch's test. Now maybe I can
+make some damn money off her.
+
+<color=c1c1ff>Guinness's Request</color>
+
+I sure hope these sheepskins are worth the 
+trouble. I don't understand half of what this 
+weird lady says, and it's a long damn way from 
+here to Crespo.  
+
+<color=c1c1ff>The Return</color>
+
+Well, she's got her skins now. Even though it
+was a royal pain getting them and bringing them 
+back, I guess she's right. It can't be bad to
+leave behind some record of our existence. As
+long as I'm in it, of course.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Your inventory is full. You should get rid of some
+stuff.
+}
+
+code 1200
+{
+Your inventory is full. You should get rid of some
+stuff.
+}
+
+code 10000
+{
+I have them packed way in the back of my
+storage room. Right next to the latest Loa
+porn and some real potent Draco brew. Now 
+that's the sh*t. Really get's you some kind of 
+drunk. Now where in all the Abyss are those 
+skins? 
+
+Oh yeah. Here they are. Here you go.  
+
+Take 'em to Guinness straight away or she'll fall
+over in a dead faint from all that History being 
+lost. Ha ha. Historians. What you gonna do? Eh?
+
+
+}
+
+code 10001
+{
+I've come this far, might as well see it through.
+}
+
+code 10002
+{
+Did you have any of that Draco brew left? 
+}
+
+code 10010
+{
+Tell her to loosen up. I got some good brew 
+with her name on it... and the Loa porn.... 
+Well, maybe don't mention that.... Historians
+can be so tight-assed.
+}
+
+code 10020
+{
+I might be able to scrounge up a bottle or two,
+but don't you feel sorry for her? She's waiting
+for you.
+}
+
+code 11000
+{
+Hey. You getting paid for hanging around here?
+Maybe it's time to get your lazy ass in gear
+and trot off to Crespo.
+}
+
+code 12000
+{
+You lost them? 
+
+Oh calamity! Oh cataclysmic 
+failure! 
+
+....
+
+Oh F8CK! 
+
+You are an idiot, after all.  
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 13000
+{
+I'm very busy. I don't have time to chat.
+}
+
+code 20000
+{
+You wouldn't believe all the things that've
+happened since you've been gone. Quickly,
+it looks like rain, and my notes will wash away.
+Give me the skins.
+
+
+
+}
+
+code 20001
+{
+Ahem... There was some matter of a reward?
+}
+
+</cate>
+
+<cate> 930
+code 1
+{
+[Lv 65] Return to Darkness
+}
+
+code 13
+{
+<color=c1c1ff>Cooper's Request</color>
+
+This Cooper guy makes my skin crawl. Can't put my finger
+on it just yet, but there's an unhealthy gleam in his eye
+and, what's that awful scent he's wearing? Well, I did his
+little test. Now maybe I'll find out what he's all about.
+
+<color=c1c1ff>The Dark Blessing</color>
+
+Now I get who this guy is. A Bonereaver. That awful smell
+was him trying to hide the stink of rotting flesh and dark
+magic - sick-sweet, mixed with the sulfurous reek of those
+who traffic with the worship of Abaddon.
+
+Still, what does it matter? They reward well enough. It's
+all the same to me. I'll just hold my nose.
+}
+
+</cate>
+
+<cate> 931
+code 11
+{
+Cooper's Request
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Return to Darkness
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Cooper's Request
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Korigers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Experience</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Cooper has asked you to prove how tough you are before
+he sends you on an adventure.
+
+Kill <color=fdb602>50 Korigers</color> in <color=fdb602>Crespo</color>, and return to <color=fdb602>Cooper</color>.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Cooper's Request</color>
+
+This Cooper guy makes my skin crawl. Can't put
+my finger on it just yet, but there's an unhealthy
+gleam in his eye and, what's that awful scent
+he's wearing? Well, I did his little test. Now 
+maybe I'll find out what he's all about.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Korigers.
+}
+
+code 201
+{
+[message]You've finished hunting Korigers.
+}
+
+code 1000
+{
+Don't you just hate it when the posers and fools
+think they can do whatever they want? Most
+of them die quickly. What about you? You
+seem like one or the other - poser or fool - or
+both. Come back when you're neither.
+
+[Req. Level] <color=fdb602>Level 65</color>
+}
+
+code 10000
+{
+Well... the great wandering mercenary. Your 
+legend proceeds you, hmm... hrph... I'm sure
+that fate has brought you here... hmm? as I
+have a possible task for you of great
+import. Yes....hmm ... I have.
+
+But first... hrph.... gaaag.... I need to know if
+you can live up to your... hmm... reputation.
+
+Go kill 50 Korigers and when you come back... 
+hmm... I' ll offer you one epic adventure...
+haaarrggghhhh 
+
+
+
+}
+
+code 10001
+{
+What's with the tests? I'll kill stuff. Ok?
+}
+
+code 10002
+{
+Hmm. You're a freak. Get some treatment.
+}
+
+code 10010
+{
+Talk is cheap, friend... hmm... And worth it's 
+weight in langarama sh*t, if you know what I 
+mean... hmm... Just do what I've asked.  
+I'll be here waiting... hmmm
+}
+
+code 10020
+{
+Your time will come sooner than you think when
+you will rot in the bowel's of the... hmmm...
+beast.
+}
+
+code 11000
+{
+So far, I'm not impressed... hmmm?
+}
+
+code 20000
+{
+Hmmm. Not bad...hmmm... Not bad... All right,
+perhaps you're not ... hmmm.... aack... an 
+outright impostor. So, are you ready?
+
+
+
+}
+
+code 20001
+{
+I was born ready, freak. Hmm?
+}
+
+</cate>
+
+<cate> 932
+code 11
+{
+The Dark Blessing
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Return to Darkness
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Dark Blessing
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Aaron.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Experience</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Cooper is a Bonereaver, an ancient name for Abaddon. 
+Bonereavers eat the flesh of men and beast alike.  
+
+You've dealt with the likes of him before.  
+
+Take <color=fdb602>Cooper's letter</color> and give it to <color=fdb602>Aaron</color> in <color=fdb602>Norak Cave</color>
+<color=fdb602>1st Fl</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Cooper's Request</color>
+
+This Cooper guy makes my skin crawl. Can't put my finger
+on it just yet, but there's an unhealthy gleam in his eye
+and, what's that awful scent he's wearing? Well, I did his
+little test. Now maybe I'll find out what he's all about.
+
+<color=c1c1ff>The Dark Blessing</color>
+
+Now I get who this guy is. A Bonereaver. That awful smell
+was him trying to hide the stink of rotting flesh and dark
+magic - sick-sweet, mixed with the sulfurous reek of those
+who traffic with the worship of Abaddon.
+
+Still, what does it matter? They reward well enough. It's
+all the same to me. I'll just hold my nose.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 10000
+{
+Ah, praise the Boneweaver... (cough). You'll...
+hmmm... do. Take this letter to... hmm... Aaron.
+He's in the... hrmm....haaack.... Den of Norak.
+Don't worry, mercenary, you'll be rewarded well.
+Bonereavers are misunderstood by the blighted
+followers of the cursed...hmmm.... White Lady. 
+We honor our debts, despite what those Incar 
+scum say. 
+
+Under no circumstances are you to... hmmm....
+open the letter.
+
+
+
+}
+
+code 10001
+{
+Sure, sure. Hail Norak...hmmm... whatever.
+}
+
+code 10010
+{
+You would be a stringy... hmmm... morsel, but 
+edible even so. Go. Or be my dinner...hmm?
+You choose... And keep the letter sealed.  
+}
+
+code 11000
+{
+The bidding of Abaddon must be done!
+Make haste, flesh bag!
+}
+
+code 12000
+{
+Lost? May you burn in a thousand hells...hmm.
+May Abaddon deliver you into the ten thousand
+tortures.... hmmm ... of the ten thousand
+stages of the... hmmm... Abyss!
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 13000
+{
+What is it? DO NOT DISTURB ME!
+
+Oh, you again...
+}
+
+code 20000
+{
+So we meet again, infidel. I will tolerate your
+intrusion. You have been of service to the
+Faithful. And now, perhaps, you see that 
+thousands of us still exist throughout Haran.
+
+But of all the thousands, I alone keep vigil here.
+I am he who watches, waits and prepares. When
+the time comes, I will alert my brethren,
+and when at last the black shadow of Abaddon 
+falls upon Haran, all infidels and followers of the
+White Bitch will die... horribly. Muahaha.
+
+Of course I will reward you with something of 
+substance for your service to us, but in my
+generosity, I offer you something more valuable
+than earthly goods. When Abaddon returns, 
+he will hear of the hero who aided the Bone-
+reavers. Perhaps you will see the mercy of 
+a swift death.
+
+
+
+}
+
+code 20001
+{
+Nifty. And tell me why, exactly, I should be 
+cheering for that?
+}
+
+</cate>
+
+<cate> 940
+code 1
+{
+Defending Ares
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some spider larvae to prove my
+worth. So be it.
+
+<color=c1c1ff>Wiping Out Spiders</color>
+
+The qualifying exam was no sweat. Now
+I have to kill some spiders. 
+
+<color=c1c1ff>Introduction Letter</color>
+
+North Ares is full of Pitborn menace. It's time
+to soak the soil with the blood of these unholy
+sons of bitches.
+}
+
+</cate>
+
+<cate> 941
+code 11
+{
+Qualifying Exam
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+It is well known that Ares is filled with Pitborn.
+
+The <color=fdb602>Skill Master</color> is trying to gather as many people as
+possible to defend Braiken.
+
+Not everyone will qualify. There is a simple qualifying test.
+
+Kill <color=fdb602>10 spider larvae</color> that roam outside the castle walls.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 spider larvae.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100 DIL</color>
+
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some spider larvae to prove my
+worth. So be it.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+Train a little longer, child. You will soon know
+new power. Come share with me then.
+
+[Req. Level] <color=fdb602>Level 2</color>
+}
+
+code 200
+{
+You've killed <COUNT1>/10 spider larvae.
+}
+
+code 201
+{
+[message]Congratulations. You've killed all spider larvae.
+}
+
+code 10000
+{
+Oh.... Yes, I think you'll do. Nice and young. We
+like
+the young ones... You will learn from me. I will
+teeech you well. We will get along veeery well, I
+think. Yes, I hunger for... your success.
+
+Go, child and kill 10 spider larvae outside the
+castle walls. Practice your skills and come back
+to me when you have a feeling of power within
+you.
+
+
+
+}
+
+code 10001
+{
+I think I can handle that.
+}
+
+code 10002
+{
+You're kind of creepy. I think I'll pass.
+}
+
+code 10010
+{
+There are two types of fighting method:
+Mode A and Mode B type. There are some 
+differences between them.
+
+
+
+}
+
+code 10011
+{
+What is Mode A?
+}
+
+code 10012
+{
+What is Mode B?
+}
+
+code 10020
+{
+Creeeeeepy am I? You have no clue, child.
+}
+
+code 10100
+{
+In Mode A, initiate attacks by
+<color=fdb602>double-left-clicking</color> a monster, or by
+<color=fdb602>right-clicking </color>to initiate an attack with a
+selected skill. You will have to click again to begin
+auto-attacking.
+
+You can also press the "<color=fdb602>~</color>" key to begin auto-
+attacking any current target.
+
+To use skills in Mode A, first click the <color=fdb602>icon of</color> <color=fdb602>the
+skill</color> you wish to use, or select the <color=fdb602>shortcuts
+(1~6)</color> and <color=fdb602>right click </color>to initiate the selected skill.
+Note that some skills require a target to be
+selected before they will work, but skills that
+work on your character will be initiated when you
+right-click.
+}
+
+code 10200
+{
+For Mode B you can <color=fdb602>double-left click</color> on a 
+monster, or click once to select, then press the 
+"<color=fdb602>~</color>" key to begin attacking.
+
+To use skills in Mode B, press one of the 
+<color=fdb602>shortcut keys (1~6)</color> to initiate the skill.
+
+Note: If you begin an attack with a skill, you will
+have to click again or press "<color=fdb602>~</color>" to start the 
+auto-attack.
+}
+
+code 11000
+{
+Spider larvae are outside the castle walls. Come,
+child. You must be alert, a vessel from which
+flows the source of... pow....er....
+
+Shall I repeat what I said about the attack 
+methods?
+
+
+
+}
+
+code 20000
+{
+Oh. That feels very good. You have done well,
+my child. Perhaps it is time to test your luscious
+new powers still more?
+
+Oh, but I almost forgot. A little gift, from me...
+to you.
+
+
+
+}
+
+code 20001
+{
+Uh... thanks?
+}
+
+</cate>
+
+<cate> 942
+code 11
+{
+Wiping out Spiders
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Wiping Out Spiders
+
+<color=c1c1ff><font=4>Details</color></font>
+Killing the creatures around Braiken is fun and bloody too.
+
+Kill <color=fdb602>10 Spiders</color>. 
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Spiders.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Rose Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some spider larvae to prove my
+worth. So be it.
+
+<color=c1c1ff>Wiping Out Spiders</color>
+
+The qualifying exam was no sweat. Now
+I have to kill some spiders. 
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+Child. You are not ready. Prepare. Train. Kill.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/10 Spiders.
+}
+
+code 201
+{
+[message]Congratulations. You've killed all the spiders.
+}
+
+code 1100
+{
+Your bag is full. Get rid of some sh*t and come
+back.
+}
+
+code 10000
+{
+Spider larvae, though disgusting, represent no
+real threat. But then, we wouldn't want to mar
+the smoothness of your skin with terrible scars,
+now would we?
+
+But you must progress. I hunger for... er... I
+mean, it is in the best interests of Haran that 
+you become strong and able to handle yourself
+in the face of danger.
+
+There are spiders, adult ones, also roaming the 
+castle walls, lying in wait for the unwary
+passerby. Go now, and kill 10 spiders and return
+for more instructions. And be careful, my pretty.
+
+
+
+
+}
+
+code 10001
+{
+I'm not your pretty, but I can sure kill spiders.
+
+}
+
+code 10002
+{
+You should seriously try to get normal.
+}
+
+code 10010
+{
+Pretty, pretty. You will kill in the most lovely
+manner. Yesssss. 
+
+Tell me, did you see a yellow light
+around you when you were fighting?
+
+
+
+}
+
+code 10011
+{
+Yes, I did.
+}
+
+code 10020
+{
+I will show you normal, little bitch. Come taste
+my lash!
+}
+
+code 10100
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these goddamn Pitborn mutants that're
+plaguing Haran.
+
+
+
+}
+
+code 10101
+{
+That means I became stronger, right?
+}
+
+code 10110
+{
+Here's how it works, rookie:
+.
+If you look on the bottom of the screen, you
+will see an icon labeled "Status."
+Click on that, or press the shortcut "<color=fdb602>C</color>."
+
+The <color=fdb602>Character Status Window</color> should appear.
+Do you see it?
+In the center, there are gauges <color=fdb602>Strength</color>,
+<color=fdb602>Dexterity</color>,<color=fdb602>Health</color>, <color=fdb602>Spirit</color>. They are called <color=fdb602>Stats,</color>
+<color=ffffff>and what they display are your</color><color=fdb602> Stat points.</color>
+<color=fdb602>Every time you level up, you gain 5 </color>Stat points.
+You can change your character's effectiveness
+in various ways by how you distribute those
+points.  
+
+
+
+}
+
+code 10111
+{
+Okay.
+}
+
+code 10120
+{
+Oh, and the important thing is...
+the effect of each applied Stat point differs by
+character class. You can never retrieve your
+Stat points once You've distributed them.
+
+Well.... there is a way, but it can only happen 
+once... so don't think about it right now.
+}
+
+code 11000
+{
+Practice agility while slashing apart the spiders.
+
+ Prepare for greater things to come.
+
+}
+
+code 20000
+{
+Yes.... let me sniff you. Good. You are making
+small steps forward... 
+
+Don't think you have been truly tested, yet,
+child. No... but the aura of battle is... so
+appealing. Indeed, battle is your nature, as
+you will discover. Here.... take this... use it
+to better yourself.
+
+
+
+
+}
+
+code 20001
+{
+Whatever you say, lady.
+}
+
+</cate>
+
+<cate> 943
+code 11
+{
+Introduction Letter
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Introduction Letter
+
+<color=c1c1ff><font=4>Details</color></font>
+You've helped the people of Braiken and wet your
+appetite for destruction by killing spiders. Now it's time to
+go after bigger game and kill the Pitborn in North Ares.
+Find Adrian there and he'll tell you what to do.
+
+Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Healing Mastery</color>
+<color=00ff01>Curse Mastery</color>
+
+<color=00ff01>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some spider larvae to prove my
+worth. So be it.
+
+<color=c1c1ff>Wiping Out Spiders</color>
+
+The qualifying exam was no sweat. Now
+I have to kill some spiders. 
+
+<color=c1c1ff>Introduction Letter</color>
+
+North Ares is full of Pitborn menace. it's time
+to soak the soil with the blood of these unholy
+sons of bitches.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+Come again when your battle smell is stronger.
+	
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Your bag's full. Get rid of some sh*t and come
+back.
+}
+
+code 10000
+{
+You have tasted small successes, and you grow
+more... interesting... with each one. But up to
+this point, you have only managed the most
+pathetic little outpourings of skill, determination
+and energy. You must be tested under more,
+shall we say, rigorous conditions. 
+
+Why? An irrelevant question, but I will answer it.
+You have within you the potential for very dark
+and very arcane powers, but only when you 
+face true danger will you unlock those powers.
+You are not much good to me... to us... if
+you do not risk all to gain more. 
+
+Go now to North Ares and speak to the guard.
+Go... now...
+
+
+
+}
+
+code 10001
+{
+This is all pretty spooky, but I'll play along.
+}
+
+code 10002
+{
+I've had enough "arcane power" for now.
+}
+
+code 10010
+{
+Head west once you enter North Ares and
+you'll find the guard you seek.  
+}
+
+code 10020
+{
+I hold no grudges, child. You will be back. Of
+that you can be certain.
+}
+
+code 11000
+{
+Always nice to inhale your presence, child, but
+do you not have something else to do?  
+}
+
+code 20000
+{
+Oh. Another whip-cracker, I see. Look, your 
+kind tend to be touchy and a little to quick to 
+flick, if follow me. So, just relax. You're a bunch
+of freaks, is what you are, but it sure feels...
+well... It feels damned good when you use that
+healing magic. Wow! Almost worth getting 
+injured. Warms a guy all over everywhere... 
+you know what I mean? 
+
+Whoa. Put the whip away. I'm just, like,
+saying...
+Don't snap my nuts off... geez.
+
+Listen, just to show I'm not such a bad guy...
+Here. Take one of these. On the house.
+
+
+
+}
+
+code 20001
+{
+Healing Mastery
+}
+
+code 20002
+{
+Curse Mastery
+}
+
+</cate>
+
+<cate> 944
+code 11
+{
+Introduction Letter
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Ares
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Introduction Letter
+
+<color=c1c1ff><font=4>Details</color></font>
+You've helped the people of Braiken and wet your
+appetite for destruction by killing spiders. Now it's time to
+go after bigger game and kill the Pitborn in North Ares.
+Find Adrian there and he'll tell you what to do.
+
+Visit <color=fdb602>Adrian</color> at <color=fdb602>North Ares</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Healing Mastery</color>
+<color=00ff01>Curse Mastery</color>
+
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some spider larvae to prove my
+worth. So be it.
+
+<color=c1c1ff>Wiping Out Spiders</color>
+
+The qualifying exam was no sweat. Now
+I have to kill some spiders. 
+
+<color=c1c1ff>Introduction Letter</color>
+
+North Ares is full of Pitborn menace. it's time
+to wet the soil with the blood of these unholy
+sons of bitches.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+Come again when your battle smell is stronger.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Your bag's full. Get rid of some sh*t and come
+back.
+}
+
+code 10000
+{
+You have tasted small successes, and you grow
+more... interesting... with each one. But up to
+this point, you have only managed the most
+pathetic little outpourings of skill, determination
+and energy. You must be tested under more,
+shall we say, rigorous conditions. 
+
+Why? An irrelevant question, but I will answer it.
+You have within you the potential for very dark
+and very arcane powers, but only when you 
+face true danger will you unlock those powers.
+You are not much good to me... to us... if
+you do not risk all to gain more. 
+
+Go now to North Ares and speak to the guard.
+Go... now...
+
+
+
+
+}
+
+code 10001
+{
+This is all pretty spooky, but I'll play along.
+}
+
+code 10002
+{
+I think I've had enough "arcane power" for the
+moment. Thanks anyway.
+}
+
+code 10010
+{
+Head west once you enter North Ares and
+you'll find the guard you seek.  
+}
+
+code 10020
+{
+I hold no grudges, child. You will be back. Of
+that you can be certain.
+}
+
+code 11000
+{
+Always nice to inhale your presence, child, but
+do you not have something else to do?  
+}
+
+code 20000
+{
+Oh. Another whip-cracker, I see. Look, your 
+kind tend to be touchy and a little to quick to 
+flick, if follow me. So, just relax. You're a bunch
+of freaks, is what you are, but it sure feels...
+well... It feels damned good when you use that
+healing magic. Wow! Almost worth getting 
+injured. Warms a guy all over everywhere... 
+you know what I mean? 
+
+Whoa. Put the whip away. I'm just, like,
+saying...
+Don't snap my nuts off... geez.
+
+Listen, just to show I'm not such a bad guy...
+Here. Take one of these. On the house.
+
+
+
+}
+
+code 20001
+{
+Healing Mastery
+}
+
+code 20002
+{
+Curse Mastery
+}
+
+</cate>
+
+<cate> 950
+code 1
+{
+Defending Morte
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some blaveruses to prove my worth.
+
+<color=c1c1ff>Wiping Out Mofas</color>
+
+I passed the qualifying exam no sweat.
+Now I've got to kill a bunch of those winged mofas flying
+around the countryside.
+
+<color=c1c1ff>Introduction Letter</color>
+
+Kill the Pitborn scum in North Morte.
+}
+
+</cate>
+
+<cate> 951
+code 11
+{
+Qualifying Exam
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Qualifying Exam
+
+<color=c1c1ff><font=4>Details</color></font>
+Haran is filled with creatures from the Abyss.
+
+The <color=fdb602>Skill Master</color> is trying to gather as many people as
+possible to defend Loa .
+
+Not everyone has what it takes to be a warrior. The
+qualifying test is to kill <color=fdb602>10 blaveruses</color>.
+
+Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some blaveruses to prove my
+worth.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+Protect yourself at all times. You are not yet
+ready for the next task.
+
+[Req. Level] <color=fdb602>Level 2</color>
+}
+
+code 200
+{
+You've killed <COUNT1>/10 blaveruses.
+}
+
+code 201
+{
+[message]Congratulations. You've killed all blaveruses.
+}
+
+code 10000
+{
+Come. Come closer. Let me see your hands.
+Yesssss. I think you will do. You must have the
+first stage of power to join us. I think you may
+work out. It is soon to tell, but we shall see, 
+shall we not? Ha ha. You should smile more, 
+dear child.
+
+So here is the proposition. You do a few little 
+tasks for me - small tests to evaluate your
+progress, as it were, and to help you develop
+your skills... all in good time, of course. It's
+always such a great pity when one of our fresh
+young recruits ends up disfigured... or worse.
+
+Here's the first tests... little more than some 
+calisthenics for your whip hand, dear. 
+
+Go kill 10 itty bitty blaveruses. Then come back.
+I will see if you are growing or withering 
+inside.  
+
+
+
+}
+
+code 10001
+{
+Sure. Sure. Don't get all worked up, ok?
+}
+
+code 10002
+{
+I wonder if the Knights pay better than this.
+}
+
+code 10010
+{
+There are two types of fighting method:
+Mode A and Mode B type. There are some 
+differences between them.
+
+
+
+}
+
+code 10011
+{
+What is Mode A?
+}
+
+code 10012
+{
+What is Mode B?
+}
+
+code 10020
+{
+Ah, so it is pay that you wish? I can pay you, 
+but you will not like the pain, child.
+}
+
+code 10100
+{
+In Mode A, initiate attacks by
+<color=fdb602>double-left-clicking</color> a monster, or by
+<color=fdb602>right-clicking </color>to initiate an attack with a
+selected skill. You will have to click again to begin
+auto-attacking.
+
+You can also press the "<color=fdb602>~</color>" key to begin auto-
+attacking any current target.
+
+To use skills in Mode A, first click the <color=fdb602>icon of</color> <color=fdb602>the
+skill</color> you wish to use, or select the <color=fdb602>shortcuts
+(1~6)</color> and <color=fdb602>right click </color>to initiate the selected skill.
+Note that some skills require a target to be
+selected before they will work, but skills that
+work on your character will be initiated when you
+right-click.
+}
+
+code 10200
+{
+For Mode B you can <color=fdb602>double-left click</color> on a 
+monster, or click once to select, then press the 
+"<color=fdb602>~</color>" key to begin attacking.
+
+To use skills in Mode B, press one of the 
+<color=fdb602>shortcut keys (1~6)</color> to initiate the skill.
+
+Note: If you begin an attack with a skill, you will
+have to click again or press "<color=fdb602>~</color>" to start the 
+auto-attack.
+}
+
+code 11000
+{
+The little blaveruses have tiny, but painful bites.
+Find them outside the castle walls, child.
+
+Shall I tell you about attack methods once again?
+}
+
+code 20000
+{
+Come closer, dear. Yes, you have just begun to
+bud. The battle sits well with you.
+
+
+
+}
+
+code 20001
+{
+Cripes. Can you be a little more weird?
+}
+
+</cate>
+
+<cate> 952
+code 11
+{
+Wiping Out Mofas
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Wiping Out Mofas
+
+<color=c1c1ff><font=4>Details</color></font>
+Kill <color=fdb602>10 mofas</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 mofas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Galbaria</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some blaveruses to prove my worth.
+
+<color=c1c1ff>Wiping Out Mofas</color>
+
+I passed the qualifying exam no sweat.
+Now I've got to kill a bunch of those winged mofas flying
+around the countryside.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+You need more training. Come back later.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/10 mofas.
+}
+
+code 201
+{
+[message]Congratulations. You've killed all mofas.
+}
+
+code 1100
+{
+Your bag's full. Get rid of some sh*t and come
+back.
+}
+
+code 10000
+{
+Ah. You have returned. Come tell me, how did
+you
+fare with the little biters? Let me see you
+hands... your toes.... You seem, well enough
+and
+still with the battle air about you. Come, it is
+time to conquer the air, child.
+
+Take your blood and fury and use them to kill 10
+of the flying mofas. They aren't really very
+dangerous but for you, they will provide
+sufficient challenge to test your will and your
+skill.
+
+
+
+}
+
+code 10001
+{
+I'll snap them right out of the air.
+}
+
+code 10002
+{
+I'll sit this one out. Mofas sound boring.
+}
+
+code 10010
+{
+That was a snappy comeback, child. But tell me,
+did you see yellow light covering your body
+when last you fought?
+
+
+
+}
+
+code 10011
+{
+Yes, I did.
+}
+
+code 10020
+{
+Sad to see such a waste, but will is as important
+as skill, child. Apparently you are lacking in each.
+}
+
+code 10100
+{
+That means you leveled up.
+Once you level up, it'll be easier for you to kill
+these goddamn Pitborn mutants that're
+plaguing Haran.
+
+
+}
+
+code 10101
+{
+That means I became stronger, right?
+}
+
+code 10110
+{
+Here's how it works, rookie:
+
+If you look on the bottom of the screen, you
+will see an icon labeled "Status."
+Click on that, or press the shortcut "<color=fdb602>C</color>."
+
+The <color=fdb602>Character Status Window</color> should appear.
+Do you see it?
+In the center, there are gauges <color=fdb602>Strength</color>,
+<color=fdb602>Dexterity</color>,<color=fdb602>Health</color>, <color=fdb602>Spirit</color>. They are called <color=fdb602>Stats,</color>
+<color=ffffff>and what they display are your</color><color=fdb602> Stat points.</color>
+<color=fdb602>Every time you level up, you gain 5 </color>Stat points.
+You can change your character's effectiveness
+in various ways by how you distribute those
+points.  
+
+
+
+}
+
+code 10111
+{
+Okay.
+}
+
+code 10120
+{
+Oh, and the important thing is...
+the effect of each applied Stat point differs by
+character class. You can never retrieve your
+Stat points once You've distributed them.
+
+Well.... there is a way, but it can only happen 
+once... so don't think about it right now.
+}
+
+code 11000
+{
+Mofas are swarming outside the castle. 
+Warm your battle lust on these ill-tempered
+moths. Them come back so I may... enjoy your
+company, as it were. 
+}
+
+code 20000
+{
+Ah, the fresh smell of battle yet lingers. Step
+closer, my dear. We Segnales are different, as
+you will learn, and our senses are keen. You are
+fresh, and bring energy that I....
+
+Never mind all that. I prattle on. Please accept
+this small remuneration for your efforts.
+
+
+}
+
+code 20001
+{
+Galbaria
+}
+
+</cate>
+
+<cate> 953
+code 11
+{
+Introduction Letter
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Introduction Letter
+
+<color=c1c1ff><font=4>Details</color></font>
+You've done the people of Loa a great service by killing
+off some of the beasts outside the city walls. Now that
+you've got a taste for the rending of flesh, you must go
+to North Morte and speak to Julian. He'll take you through
+the next round of training.
+
+Visit <color=fdb602>Julian</color> at <color=fdb602>North Morte</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Healing Mastery</color>
+<color=00ff01>Curse Mastery</color>
+
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some blaveruses to prove my worth.
+
+<color=c1c1ff>Wiping Out Mofas</color>
+
+I passed the qualifying exam no sweat.
+Now I've got to kill a bunch of those winged mofas flying
+around the countryside.
+
+<color=c1c1ff>Introduction Letter</color>
+
+Kill the Pitborn scum in North Morte.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+Do not risk your delicate neck just yet. Train and
+grow stronger.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Your bag's full. Get rid of some sh*t and come
+back.
+}
+
+code 10000
+{
+Yes. It is time to risk all to gain all. Step closer,
+child and I will tell you of your next challenge.
+You will go to the land north of here. It is called,
+not surprisingly, North Morte. In that land many
+unfriendly creatures swarm and live unchecked
+by any forces friendly to Haran. 
+
+Find the guard, child. He will instruct you further.
+And return to me often. I will always enjoy
+your visits, and I may be able to offer you 
+continued instruction. Do not die and suffer
+the fate of so many fools today. Thrive and 
+you will become a mistress of the battlegrounds,
+sought after by all other warriors. Heed my
+words. Now go. Find Julian.
+
+
+
+
+}
+
+code 10001
+{
+I had an uncle Morte once, but from the south.
+}
+
+code 10002
+{
+I'm gonna go look for a man who likes whips.
+}
+
+code 10010
+{
+Go to North Morte and head west; you'll find
+guard you seek there.
+}
+
+code 10020
+{
+Men! What in all the great green hells of the
+Abyss could you want with men?
+}
+
+code 11000
+{
+North Morte is teeming with Pitborn.
+Make haste and do not turn your back on them.
+}
+
+code 20000
+{
+What? Another f8cking Segnale? Some sexy 
+creature just like you just passed through here. 
+Threatened to snap off my balls just for telling 
+her... well, it was something about her nether
+parts, if I can be so indelicate. 
+
+No. Not you too! Ok. I give up. Don't f8ck with 
+chicks with whips. Message received. Put that
+thing away, ok? Here... peace offering. Take
+whichever one of these skill books you can use. 
+
+
+
+}
+
+code 20001
+{
+Healing Mastery
+}
+
+code 20002
+{
+Curse Mastery
+}
+
+</cate>
+
+<cate> 954
+code 11
+{
+Introduction Letter
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Defending Morte
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Introduction Letter
+
+<color=c1c1ff><font=4>Details</color></font>
+You've done the people of Loa a great service by killing
+off some of the beasts outside the city walls. Now that
+you've got a taste for the rending of flesh, you must go
+to North Morte and speak to Julian. He'll take you through
+the next round of training.
+
+Visit <color=fdb602>Julian</color> at <color=fdb602>North Morte</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Healing Mastery</color>
+<color=00ff01>Curse Mastery</color>
+
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Qualifying Exam</color>
+
+I've got to kill some blaveruses to prove my worth.
+
+<color=c1c1ff>Wiping Out Mofas</color>
+
+I passed the qualifying exam no sweat.
+Now I've got to kill a bunch of those winged mofas flying
+around the countryside.
+
+<color=c1c1ff>Introduction Letter</color>
+
+Kill the Pitborn scum in North Morte.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 150
+{
+Do not risk your delicate neck just yet. Train and
+grow stronger.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Your bag's full. Get rid of some sh*t and come
+back.
+}
+
+code 10000
+{
+Yes. It is time to risk all to gain all. Step closer,
+child and I will tell you of your next challenge.
+You will go to the land north of here. It is called,
+not surprisingly, North Morte. In that land many
+unfriendly creatures swarm and live unchecked
+by any forces friendly to Haran. 
+
+Find the guard, child. He will instruct you further.
+And return to me often. I will always enjoy
+your visits, and I may be able to offer you 
+continued instruction. Do not die and suffer
+the fate of so many fools today. Thrive and 
+you will become a mistress of the battlegrounds,
+sought after by all other warriors. Heed my
+words. Now go. Find Julian.
+
+
+}
+
+code 10001
+{
+I had an uncle Morte once, but from the south.
+}
+
+code 10002
+{
+I'm gonna look for a man who likes whips.
+}
+
+code 10010
+{
+Go to North Morte and head west; you'll find
+guard you seek there..
+}
+
+code 10020
+{
+Men! What in all the great green hells of the
+Abyss could you want with men?
+}
+
+code 11000
+{
+North Morte is teeming with Pitborn.
+Make haste and do not turn your back on them.
+}
+
+code 20000
+{
+What? Another f8cking Segnale? Some sexy 
+creature just like you just passed through here. 
+Threatened to snap off my balls just for telling 
+her... well, it was something about her nether
+parts, if I can be so indelicate. 
+
+No. Not you too! Ok. I give up. Don't f8ck with 
+chicks with whips. Message received. Put that
+thing away, ok? Here... peace offering. Take
+whichever one of these skill books you can use. 
+
+
+}
+
+code 20001
+{
+Healing Mastery
+}
+
+code 20002
+{
+Curse Mastery
+}
+
+</cate>
+
+<cate> 9000
+code 1
+{
+Festival of Heroes
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Sealed Letters</color></font>
+
+I had a hell of a good time knocking the snot
+out of Trieste knows how many gnarly little 
+bastards to collect those silly tablets. I sure
+hope I win!
+}
+
+</cate>
+
+<cate> 9001
+code 11
+{
+Sealed Letters
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Festival of Heroes
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Sealed Letters
+
+<color=c1c1ff><font=4>Details</color></font>
+The Festival of Heroes is dedicated to all who have died in
+battle protecting Haran. The Incar have magically placed
+small tablets into the beasts of the land. You must kill
+them to collect the tablets.
+
+On the tablets are letters, numbers and symbols. You can
+find: letters. They will spell out a name familiar to you all.
+Keep the tablets with these letters
+
+<color=00ff00>(If you keep these items until the event expires, we will</color>
+<color=00ff00>calculate</color> <color=00ff00>how many secret word sets you have. Then, we
+will rate</color> <color=00ff00>the users</color> <color=00ff00>with the number of sets and give away
+various rewards.)</color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>(Please refer to the website)</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Sealed Letters</color></font>
+
+I had a hell of a good time knocking the snot
+out of Trieste knows how many gnarly little 
+bastards to collect those silly tablets. I sure
+hope I win!
+}
+
+code 10000
+{
+Hey! Come join the festival. It's the Festival of 
+Heroes where we honor the fallen and the
+brave.
+And it's fun for the living, too. Honest. Lost of 
+killing and great prizes. You can't do better than
+that. Come on and join. 
+
+
+}
+
+code 10001
+{
+Prizes? Let's go. What are we waiting for?
+}
+
+code 10002
+{
+It's kind of a sh*tty time for a festival.
+}
+
+code 10010
+{
+Hunt the Pitborn and look for tablets that have
+the letters that spell out <color=fdb602>2,M,O,O,N,S </color>
+
+<color=fdb602>Complete</color> <color=fdb602>"2Moons"</color>with those pieces.
+You will be rated by the number of times 
+you've spelled it, and will be rewarded by 
+your ranking. 
+}
+
+code 10020
+{
+Yeah, well some people were born to be
+spoilsports. Everyone can use a little fun
+once in a while. 
+}
+
+code 11000
+{
+Good luck. You're not going to win any prizes
+sitting around here jawing with me.
+Go! Kill! Spell!
+}
+
+code 20000
+{
+Great heroes of Haran, we thank you for your
+valor and brutality! The Pitborn are dead or
+licking their wounds, and you have prevailed
+mightily. On behalf of Haran, I thank you.  
+
+May Trieste shine upon you.
+
+
+
+}
+
+code 20001
+{
+We now conclude The Festival of Heroes.
+}
+
+</cate>
+
+<cate> 9010
+code 1
+{
+Festival of Heroes
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Sealed Letters</color></font>
+
+I had a hell of a good time knocking the snot
+out of Trieste knows how many gnarly little 
+bastards to collect those silly tablets. I sure
+hope I win!
+}
+
+</cate>
+
+<cate> 9011
+code 11
+{
+Sealed Letters
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Festival of Heroes
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Sealed Letters
+
+<color=c1c1ff><font=4>Details</color></font>
+The Festival of Heroes is dedicated to all who have died in
+battle protecting Haran. The Incar have magically placed
+small tablets into the beasts of the land. You must kill
+them to collect the tablets.
+
+On the tablets are letters, numbers and symbols. You can
+find: letters. They will spell out a name familiar to you all.
+Keep the tablets with these letters
+
+<color=00ff00>(If you keep these items until the event expires, we will</color>
+<color=00ff00>calculate</color> <color=00ff00>how many secret word sets you have. Then, we
+will rate</color> <color=00ff00>the users</color> <color=00ff00>with the number of sets and give away
+various rewards.)</color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>(Please refer to the website)</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Sealed Letters</color></font>
+
+I had a hell of a good time knocking the snot
+out of Trieste knows how many gnarly little 
+bastards to collect those silly tablets. I sure
+hope I win!
+}
+
+code 10000
+{
+Hey! Come join the festival. It's the Festival of 
+Heroes where we honor the fallen and the
+brave.
+And it's fun for the living, too. Honest. Lost of 
+killing and great prizes. You can't do better than
+that. Come on and join. 
+
+
+}
+
+code 10001
+{
+Prizes? Let's go. What are we waiting for?
+}
+
+code 10002
+{
+It's kind of a sh*tty time for a festival.
+}
+
+code 10010
+{
+Hunt the Pitborn and look for tablets that have
+the letters that spell out <color=fdb602>2,M,O,O,N,S </color>
+
+<color=fdb602>Complete</color> <color=fdb602>"2Moons"</color>with those pieces.
+You will be rated by the number of times 
+you've spelled it, and will be rewarded by 
+your ranking. 
+}
+
+code 10020
+{
+Yeah, well some people were born to be
+spoilsports. Everyone can use a little fun
+once in a while. 
+}
+
+code 11000
+{
+Good luck. You're not going to win any prizes
+sitting around here jawing with me.
+Go! Kill! Spell!
+}
+
+code 20000
+{
+Great heroes of Haran, we thank you for your
+valor and brutality! The Pitborn are dead or
+licking their wounds, and you have prevailed
+mightily. On behalf of Haran, I thank you.  
+
+May Trieste shine upon you.
+
+
+}
+
+code 20001
+{
+We now conclude The Festival of Heroes.
+}
+
+</cate>
+

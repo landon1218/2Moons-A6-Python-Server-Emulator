@@ -1,0 +1,148 @@
+<cate> 275
+code 0
+{
+List of Available Servers
+}
+
+code 1
+{
+Allowed to Move
+}
+
+code 2
+{
+Do you agree to move your character?
+}
+
+code 3
+{
+Confirm character movement
+}
+
+code 4
+{
+Would you like to move your character to the server listed above?
+}
+
+code 5
+{
+Move character
+}
+
+code 6
+{
+Unable to Move
+}
+
+code 7
+{
+You must quit your current guild.
+}
+
+code 8
+{
+Result
+}
+
+code 110
+{
+Character Movement Request
+}
+
+code 120
+{
+I agree.
+}
+
+code 200
+{
+1. Selecting servers to combine
+}
+
+code 210
+{
+Select servers to combine.
+}
+
+code 220
+{
+Incorrect server selection.
+}
+
+code 240
+{
+The name has to be at least 4 characters.
+}
+
+code 250
+{
+You may not use blanks.
+}
+
+code 260
+{
+Must be under 20 characters.
+}
+
+code 300
+{
+2. Changing character name
+}
+
+code 310
+{
+Enter a new character name.
+}
+
+code 320
+{
+That name is already in use!! 
+}
+
+code 330
+{
+%s cannot be inserted.
+}
+
+code 340
+{
+Cannot create more characters in the server.
+}
+
+code 400
+{
+Request character movement
+}
+
+code 410
+{
+Confirm 
+}
+
+code 420
+{
+Cancel
+}
+
+code 500
+{
+Move Successful
+}
+
+code 501
+{
+Movement Failed
+}
+
+code 502
+{
+More than 6 characters
+}
+
+code 503
+{
+That name is already in use!!
+}
+
+</cate>
+

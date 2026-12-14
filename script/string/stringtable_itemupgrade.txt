@@ -1,0 +1,88 @@
+<cate> 310
+code 1
+{
+Reinforcement Socket
+}
+
+code 2
+{
+Success Rate
+}
+
+code 3
+{
+Reinforce
+}
+
+code 4
+{
+Cost
+}
+
+code 10
+{
+Item Reinforcement
+}
+
+code 11
+{
+Item
+}
+
+code 12
+{
+Ingredients
+}
+
+code 13
+{
+Required Ingredients by Level
+}
+
+code 14
+{
++1 ~ +3
+}
+
+code 15
+{
++4 ~ +6
+}
+
+code 16
+{
++7 ~ +9
+}
+
+code 21
+{
+Remove Socket Stone
+}
+
+code 22
+{
+Remove
+}
+
+code 23
+{
+Removal Cost
+}
+
+code 24 #Socket Refinement UI Window
+{
+Refine Socket
+}
+
+code 25 #Refine Button Name
+{
+Refine
+}
+
+code 26 #Name for the cost
+{
+Cost of Refinement
+}
+
+</cate>
+

@@ -1,0 +1,3534 @@
+<cate> 470
+code 1
+{
+[Lv 30] The Road to Asceticism
+}
+
+code 2
+{
+
+<center><color=ffff00><font=4>This quest has been completed.</color></font>
+<center><color=ffff00><font=4>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Way Of The Augur</color>
+
+The Auger do far more than teleport people
+across the vastness of Haran. Their eyes may
+see far, but their hands are bound to their
+bodies. I will lend them mine.
+
+<color=c1c1ff>Road of Suffering</color>
+
+That was brutal. The Augur ask no easy tasks.
+
+<color=c1c1ff>Purgation</color>
+
+The Augur are powerful allies, and powerful
+enemies. It would not be wise to piss them off.
+Guess I better get to work.
+}
+
+</cate>
+
+<cate> 471
+code 5
+{
+
+<center><color=ffff00><font=4>This quest has been completed.</color></font>
+<center><color=ffff00><font=4>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Way Of The Augur
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Road to Asceticism
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Way Of The Augur
+
+<color=c1c1ff><font=4>Details</color></font>
+The Auger hide their eyes so that they may see far. Unto
+them are the great mysteries opened. It is said that the
+magic they wield is the most powerful of them all, but that
+they will not use it to harm.
+
+<color=fdb602>Geoffrey</color>, the Augur of <color=fdb602>Denebe</color>, has asked you to travel
+to <color=fdb602>Parka</color> <color=fdb602>Shrine</color> and offer your aid to his comrade,
+<color=00ff80>Conrad</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Conrad.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Way Of The Augur</color>
+
+The Auger do far more than teleport people
+across the vastness of Haran. Their eyes may
+see far, but their hands are bound to their
+bodies. I will lend them mine.
+
+
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 1000
+{
+I cannot ask you to undertake this journey yet.
+Come back to me when you are better
+prepared.
+
+[Req. Level] <color=fdb602>Level 30</color>
+}
+
+code 1010
+{
+Patience is a virtue, but speed is an asset.
+Please, make haste.
+}
+
+code 10000
+{
+I am of the Auger, those who see far. It is we
+who have constructed these teleportation wells
+throughout the lands - such is our power, that
+we harness the pulse that connects the 
+denizens of Haran.
+
+Understand, wanderer, that we do more than
+channel travelers through the Shifting. To us 
+falls the burden of watch and ward, for there 
+are creatures who keep not to the ancient pact.
+
+We uphold the old ways. Of all the lost lore of
+the lost peoples of Haran, only our knowlege
+has persevered. Our path brings power, but
+power is nothing if not tempered with wisdom.
+And true wisdom - it is attained only through
+denial.
+
+My comrade, the Auger Conrad of Parka Shrine,
+has felt a weakening of his Will in his isolation.
+He is beset by adversaries - external and 
+internal. There is much to which he must attend,
+and if his asceticism and abnegation hold not 
+true, we will all suffer.
+
+Will you go to him and give him whatever aid
+you may?
+
+}
+
+code 10001
+{
+I'll do what I can.
+}
+
+code 10002
+{
+Where there's a Will, there's a Won't. No thanks.
+}
+
+code 10010
+{
+Shift well, wanderer. Trieste guide your steps.
+}
+
+code 10020
+{
+Go then, there are others.
+}
+
+code 20000
+{
+Geoffrey sent you, did he? His eyes see far
+indeed. I am glad you have come. I despair!
+
+Why? Well. My own tasks require that I remain
+here, yet there is still much blood to be shed if
+we are to make safe the way for those who
+seek the insight of the Auger.
+
+I have hope that you may be willing to help me.
+Us.
+}
+
+code 20001
+{
+So I gathered. Tell me about the bloodshed.
+}
+
+</cate>
+
+<cate> 472
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Road of Suffering
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Road to Asceticism
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Road of Suffering
+
+<color=c1c1ff><font=4>Details</color></font>
+The Pitborn in Heiharp have been killing travelers. <color=fdb602>Conrad</color>
+has asked you to kill some monsters in <color=fdb602>Heiharp</color>, especially
+the Penril Knights.
+After killing <color=fdb602>15 Penril Knights</color>, return to Conrad and he will
+reward you.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/15 Penril Knights.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Rhombus</color>
+<color=00ff00>Segita Hunter: Rhombus</color>
+<color=00ff00>Incar Magician: Pyramid</color>
+<color=00ff00>Vicious Summoner: Pyramid</color>
+<color=00ff00>Segnale: Pyramid</color>
+<color=00ff00>Bagi Warrior: Rhombus</color>
+}
+
+code 13
+{
+<color=c1c1ff>Augur's Good Deeds</color>
+
+The Auger do far more than teleport people
+across the vastness of Haran. Their eyes may
+see far, but their hands are bound to their
+bodies. I will lend them mine.
+
+<color=c1c1ff>Road of Suffering</color>
+
+That was brutal. The Augur ask no easy tasks.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 101
+{
+You've killed <COUNT1>/15 Penril Knights.
+}
+
+code 102
+{
+You've killed all 15 Penril Knights.
+}
+
+code 1000
+{
+As we talk, people die! Go and slay the Penril
+Knights. Time is precious!
+}
+
+code 1010
+{
+Your inventory is full.
+Empty your bag and return to me.
+}
+
+code 10000
+{
+Ahh, wanderer. Time is precious and I am tired.
+
+What's the problem? Simple, friend. We are
+bedeviled by Pitborn. You saw them on your
+way here, yes?
+
+The horde of Pitborn in Heiharp has doubled in 
+the last weeks. Abominations swarm across this
+frozen land, reaving and slaughering and 
+watering the ice with the blood of the people!
+The snow is red, wanderer, and countless
+travelers die even as they seek rest and succor
+at the shrine.
+
+I ache for the dead; I cannot aid them! Yet,
+mayhaps, with your help, I can do something for
+those that still live.
+
+Yes? My request to you is simple.
+
+My eyes see far and they divine that the Penril
+Knights hunt and slay the supplicants. This,
+now, I ask of you:
+
+   Turn back upon them their way of blood.
+   Kill 15 Penril Knights and return to me.
+
+By all that is holy, will you take this task upon
+yourself in my stead?
+}
+
+code 10001
+{
+Your far-seeing eyes can watch them die.
+}
+
+code 10002
+{
+If you see so far, watch me walk away. No.
+}
+
+code 10010
+{
+Have a care, friend, for Penril Knights do not
+hunt alone. Penril Hunters are with them always
+and their arrows are deadly!
+
+Go you to Heiharp and melt the ice with
+Pitborn blood!
+}
+
+code 10020
+{
+I will watch you walk away and I will watch you
+die. Your weakness disappoints me. I had hoped
+more of you.
+}
+
+code 20000
+{
+Excellent, and well done! The eye of the Auger
+and the blessing of Trieste are upon you. Such 
+benedictions should not be taken lightly!
+
+Hmmm... friend, there is yet another service I
+would ask of you - a task that will take you to
+the Frozen Valley of Vengeance if you choose
+to tread its path.
+}
+
+code 20001
+{
+What is it this time?
+}
+
+</cate>
+
+<cate> 473
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Purgation
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Road to Asceticism
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Purgation
+
+<color=c1c1ff><font=4>Details</color></font>
+There is a problem in the Frozen Valley of Vengeance.
+
+You must slay <color=fdb602>20 Ishuma Warriors</color> in the  <color=fdb602>Frozen Valley of</color>
+<color=fdb602> Vengeance</color>.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Ishuma Warriors</color>.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Miriel</color>
+
+<color=00ff00>1500 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff>Augur's Good Deeds</color>
+
+The Auger do far more than teleport people
+across the vastness of Haran. Their eyes may
+see far, but their hands are bound to their
+bodies. I will lend them mine.
+
+<color=c1c1ff>Road of Suffering</color>
+
+That was brutal. The Augur ask no easy tasks.
+
+<color=c1c1ff>Purgation</color>
+
+The Augur are powerful allies, and powerful
+enemies. It would not be wise to piss them off.
+Guess I better get to work.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+A full inventory, like a full stomach, leaves room
+for nothing new.
+}
+
+code 101
+{
+You've killed <COUNT1>/20 Ishuma Warriors.
+}
+
+code 102
+{
+You've killed all of the Ishuma Warriors.
+}
+
+code 1000
+{
+Eh, you're still here? Do not delay, my friend.
+Make your way north through Heiharp to the
+Frozen Valley of Vengeance. Send the Ishuma
+Warriors back to the Abyss on the tide of their
+own blood!
+}
+
+code 1010
+{
+To accept your reward, you must make room.
+}
+
+code 10000
+{
+The Ishuma Warriors, Trieste curse them, are a
+plague upon the face of Haran. They spew
+from the Abyss bent on destruction, desecration
+and death most vile! Long have they been
+adversaries of the Auger.
+
+We need your help, friend.
+
+Heavy grows the weight of the Abyss on Haran
+as they reave and murder. They seek now to
+overrun the Frozen Valley of Vengeance. Go 
+you to that thrice-cursed vale, slay 20 Ishuma
+Warriors, and return to me.
+}
+
+code 10001
+{
+You are the eyes; I will be your hand.
+}
+
+code 10002
+{
+I've had enough of the cold. Find someone else.
+}
+
+code 10010
+{
+Shift swiftly, my friend.
+}
+
+code 10020
+{
+You wander in darkness. May you live to find
+your way back to the light.
+}
+
+code 20000
+{
+It is well! I have seen the ice turn to red by
+your hand, and I feel the pressure of the
+Abyss abate - without, and within. It pleases
+the Auger. And I am grateful to you.
+
+Thank you, friend. Shift well, and swifly, and 
+Trieste guide you.
+
+Accept you this reward.
+}
+
+code 20001
+{
+Glad to be of service.
+}
+
+</cate>
+
+<cate> 480
+code 1
+{
+[Lv 20] Manthalena's Will
+}
+
+code 13
+{
+<color=c1c1ff>Business Is Bad</color>
+
+Norak Cave seethes with evil. It's a wonder that
+this sour woman can run any kind of business at
+all in this foul place. Oh, hell, I'm always a
+sucker for a reward.
+
+<color=c1c1ff>Killing For Profit</color>
+
+One more round of killing for another reward?
+Who am I to argue with that? It's win-win.
+}
+
+</cate>
+
+<cate> 481
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Business Is Bad
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Manthalena's Will
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Business Is Bad
+
+<color=c1c1ff><font=4>Details</color></font>
+Manthalena's business has dwindled to nothing. There are
+too damned many Pitborn in here for customers to come
+buy from her. Well, then there's her personality... not
+sure which is harder on the customer base, that or the
+location. Eh, she's paying.
+
+Kill <color=fdb602>20 Yetarians</color> in <color=fdb602>Norak Cave</color>, and return to Manthalena.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Yetarians.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Pristine Indigo Ring</color>
+}
+
+code 13
+{
+<color=c1c1ff>Business Is Bad</color>
+
+Norak Cave seethes with evil. It's a wonder that
+this sour woman can run any kind of business at
+all in this foul place. Oh, hell, I'm always a
+sucker for a reward.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+Maybe if you got rid of something, sometimes, you
+could carry more.
+}
+
+code 102
+{
+You've killed <COUNT1>/20 Yetarians.
+}
+
+code 103
+{
+You've killed all 20 Yetarians.
+}
+
+code 1000
+{
+You'd be dead rottin' meat if ya took 'em on
+now. Beef up some an' come back, hero.
+
+[Req. Level] <color=fdb602>Level 20</color>
+}
+
+code 1010
+{
+They're not gonna fall on their own swords,
+jackass. Get out there an' spill Yetarian blood!
+
+}
+
+code 1020
+{
+What the hell you need all that for, hero? Drop
+some crap an' come get this.
+}
+
+code 10000
+{
+You a payin' customer?
+
+Pah. Useless sack of lizard dung.
+
+I can't sell a f8ckin' thing in this place. Why?  
+Well, part of it MIGHT be that it's swarmin' with
+monsters, genius. The customers can't get here
+if they're already dead, now can they? Flayed
+corpses aint the biggest damn spenders.
+
+Heeeey... Wait a sec. If SOMEONE thinned out
+the Yetarian population, I think it'd make a big
+difference. And I know JUST who to stick it to...
+
+C'mon hero, whaddya say? Kill 20 of 'em for me
+an' there's a sweet-ass reward in it for ya...
+}
+
+code 10001
+{
+Dead men don't dole out dil. Right. I'm on it. 
+}
+
+code 10002
+{
+This place and your personality creep me out.
+Sorry.
+}
+
+code 10010
+{
+Kill 20 of those damn things an' come back for
+yer fee. You'll find 'em out in the cave.
+}
+
+code 10020
+{
+F8ckin' weak is what ya are, too snot-nosed
+even to brew into a decent potion. Yer corpse
+will rot where ya fall. Now piss off.
+}
+
+code 20000
+{
+Excellent... now take yer reward an' listen up.
+I'm not gonna repeat this.
+
+
+
+}
+
+code 20001
+{
+I'm listenin'. Uh... listening.
+}
+
+</cate>
+
+<cate> 482
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Killing For Profit
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Manthalena's Will
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Killing For Profit
+
+<color=c1c1ff><font=4>Details</color></font>
+That mercenary git wants me to do some more killing for
+her. Better be worth it.
+
+Kill <color=fdb602>20 Yetarian Bows</color> on the <color=fdb602>1st Floor of Norak Cave </color>and
+return to <color=fdb602>Manthalena</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Yetarian Bows.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Pristine Gold Ring</color>
+
+<color=00ff00>500 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff>Business Is Bad</color>
+
+Norak Cave seethes with evil. It's a wonder that
+this sour woman can run any kind of business at
+all in this foul place. Oh, hell, I'm always a
+sucker for a reward.
+
+<color=c1c1ff>Killing For Profit</color>
+
+One more round of killing for another reward?
+Who am I to argue with that? It's win-win.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+You've killed <COUNT1>/20 Yetarian Bows.
+}
+
+code 101
+{
+You've killed all 20 Yetarian Bows.
+}
+
+code 102
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+Yetarian Bows use ranged attacks, so take care
+ya don't get an arrow stuck in yer skull. Yer 
+almost useless to me dead. Almost.
+}
+
+code 1010
+{
+Get rid of some of that crap, hero. Ya can't
+carry another damn thing.
+}
+
+code 10000
+{
+Hey hero, there's still a little... somethin' ya
+could do fer a upstandin' strugglin' merchant
+like myself. Right up yer f8ckin' alley, hero.
+Want the job?
+}
+
+code 10001
+{
+If there's killin', I'm willin'. Ha!
+}
+
+code 10002
+{
+No, I'm tired of being used.
+}
+
+code 10010
+{
+Off 20 Yetarian Bows fer me. Ya won't be
+disappointed by yer reward, hero.
+}
+
+code 10020
+{
+Yer loss, f8ckwit. Offer expired.
+}
+
+code 20000
+{
+Nice, that'll teach those pit-spawned bastards 
+to cut in on my profits. So, ya buyin' or what?
+}
+
+code 20001
+{
+No thanks...
+}
+
+</cate>
+
+<cate> 490
+code 1
+{
+[Lv 25] Weaponsmith's Wake
+}
+
+code 13
+{
+<color=c1c1ff>Breath of the Abyss</color>
+
+It would suck ass to be infected with some kind of
+Abyss-spawned disease. Hope I don't contract it. Hmm, I
+wonder if it's contagious?
+
+}
+
+</cate>
+
+<cate> 491
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Breath of the Abyss
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Weaponsmith's Wake
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Breath of the Abyss
+
+<color=c1c1ff><font=4>Details</color></font>
+Amor Judius left behind many things when he vanished.
+Noire is giving out the smith's belongings to anyone who
+proves worthy.
+
+Kill <color=fdb602>20 Spider Queens </color>in <color=fdb602>Denebe</color>.
+Then, return to <color=fdb602>Noire</color> and collect your reward.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Spider Queens.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Full Moon Gold Necklace</color>
+
+<color=00ff00>1000 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff>Disappearance of Amor Judius</color>
+
+It would suck ass to be infected with some kind of
+Abyss-spawned disease. Hope I don't contract it. Hmm, I
+wonder if it's contagious?
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 102
+{
+You've killed <COUNT1>/20 Spider Queens.
+}
+
+code 103
+{
+You've killed all 20 Spider Queens.
+}
+
+code 1000
+{
+Spider Queens are scattered around the narrow
+canyon near the entrance to Heiharp.
+}
+
+code 1010
+{
+Make yourself worthy, friend. Improve your
+skills and try again.
+
+[Req. Level] <color=fdb602>Level 25</color>
+}
+
+code 1020
+{
+You carry too much. Make room in your
+inventory and come back.
+}
+
+code 10000
+{
+You look healthy, stranger. Thank Trieste for
+that small mercy, and hope against hope that 
+you stay that way. Why do I mention it? Well,
+because... not everyone does in this thrice-
+damned age. Take Amor Judius.
+
+When the breath of the Abyss steals into the
+body, stranger, a person is irrevocably changed.
+Changed in a most vile manner. If you're lucky,
+you die. If you're like most poor sods, you
+succumb. And change. The Bagi are the only
+race who have the strength and willpower to 
+resist the transformation into a mindless slave
+of Abaddon - a cursed Pitborn.
+
+A time ago, a mighty Bagi weaponsmith dwelled
+here, working our humble ores and forging such
+wonders as were once known only to the
+ancients. Isn't it sad, traveller, that the most
+gifted are always sought out by the foul vapors
+of the Soulrender? Alas. Our smith was no 
+exception.
+
+Amor Judius left us when the pain was too great,
+when the breath of the Abyss flowed from his
+mouth with every exhalation. Think well on that
+curse of life, my traveling friend. Could you be
+so strong?
+
+Where did he flee? Funny you should ask. I do
+not know. Rumor says that he left piles of
+weapons behind, but I've found no such cache.
+Still, I seek it. If it exists, I'll find it.
+
+Amid the belongings that he left scattered in the
+wake of his hasty departure were many things 
+of value. I've taken it upon myself to gift this...
+inheritance... to those worthy of possessing 
+them. Are you such a one, wanderer?
+
+Pitborn arachnids come from the hills to harry my
+townsfolk. Kill 20 Spider Queens in north Denebe
+and prove yourself, wanderer. You'll find them
+near the pass to Heiharp.
+}
+
+code 10001
+{
+Is that a challenge? I accept.
+}
+
+code 10002
+{
+I got nothing to prove. Find another fool.
+}
+
+code 10010
+{
+Well, then. Go now and kill these Spider
+Queens,
+and send them back to the Abyss in pieces.
+}
+
+code 10020
+{
+You think you hide your cowardice well.
+Trieste sees all, stranger.
+}
+
+code 20000
+{
+Use it well, friend. You've earned it. And here's
+a little something extra for your efforts. Take
+this and our thanks.
+}
+
+code 20001
+{
+You're welcome. Keep me in mind if you find
+those weapons...
+}
+
+</cate>
+
+<cate> 500
+code 1
+{
+[Lv 35] A Witness
+}
+
+code 13
+{
+<color=c1c1ff>Assam's Trust</color>
+
+This Assam's such a bookworm... the guy must
+know SOMETHING useful. I'll take on his little
+test and go kill those Sasquatches so that he'll
+share his knowledge.
+
+<color=c1c1ff>Information about Kalibus</color>
+
+Well, looks like Kalibus paid the price for love
+unrequited. And it sounds like he's still paying.
+}
+
+</cate>
+
+<cate> 501
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Assam's Trust
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Witness
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Assam's Trust
+
+<color=c1c1ff><font=4>Details</color></font>
+Assam knows much about Kalibus. I have to gain his
+confidence to get him to share his knowlege with me. In
+order to do that, I have to pass Assam's test.
+
+Kill <color=fdb602>20 Sasquatches</color> in <color=fdb602>Heiharp</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Sasquatches</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Assam's Trust</color>
+
+This Assam's such a bookworm... the guy must
+know SOMETHING useful. I'll take on his little
+test and go kill those Sasquatches so that he'll
+share his knowledge.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 102
+{
+You've killed <COUNT1>/20 Sasquatches.
+}
+
+code 103
+{
+You've killed all 20 Sasquatches.
+}
+
+code 1000
+{
+You will find Sasquatches and their Yetarian
+riders lumbering around in Heiharp to the 
+northeast and northwest. Hmm... they do not
+attack on sight, but I trust that you will...
+}
+
+code 1010
+{
+You haven't yet lived long enough to understand
+the truth of Kalibus and Trieste. Get some
+experience, hmm?  
+
+[Req. Level] <color=fdb602>Level 35</color>
+}
+
+code 1020
+{
+Hmm, is your inventory full? Put some stuff in a
+warehouse or sell it.
+}
+
+code 10000
+{
+So... you've heard of Kalibus? Hmm. I see. And
+you wish to know more? So many spread rumors
+about like so much chaff, but I - I have the truth
+of it.
+
+However... such knowlege is power, and is not
+to be shared with the weak. Hmm... I will tell
+you only if you pass my test.
+
+Are you ready to be tested, stranger?
+}
+
+code 10001
+{
+Bloody test! Ugh, let's get it over with!
+}
+
+code 10002
+{
+I could care less who he is. Screw your test.
+}
+
+code 10010
+{
+Kill 20 Sasquatch and come back, hmm?
+}
+
+code 10020
+{
+Hmmmmm... My voice falls mute upon your deaf
+ears, idiot. I will not share the story with one
+who cannot hear it.
+}
+
+code 20000
+{
+Passed my little test, hmm? Well, I am a man
+of my word.
+
+Hear me now.
+}
+
+code 20001
+{
+Start talking. I'm all ears.
+}
+
+</cate>
+
+<cate> 502
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Information about Kalibus
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Witness
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Information about Kalibus
+
+<color=c1c1ff><font=4>Details</color></font>
+Assam knows much. It would behoove me to here what he
+has to say. The information may be valuable later.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Assam.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Assam's Trust</color>
+
+This Assam's such a bookworm... the guy must
+know SOMETHING useful. I'll take on his little
+test and go kill those Sasquatches so that he'll
+share his knowledge.
+
+<color=c1c1ff>Information about Kalibus</color>
+
+Well, looks like Kalibus paid the price for love
+unrequited. And it sounds like he's still paying.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+Will you hear now of Kalibus the Forsaken?
+
+
+
+}
+
+code 10001
+{
+Yes already! I wait with bated breath...
+}
+
+code 10002
+{
+ No, I'm tired of waiting. You talk a lot, but
+you're not saying anything.
+}
+
+code 10010
+{
+Listen well, seeker, and take heed. See Kalibus
+the
+Mighty, Kalibus the Slayer, he who serves and
+fights in White Army, stalwart at the left hand
+of Trieste, The White Lady! And at her right
+hand,
+see the glory of Asray, the Winged One. And
+behold
+Trieste, beloved of all Haran, the seal and the
+sacrifice, She who will one day return to us.
+
+Lo, the companions sally forth against the dark
+foe, the roiling flow of evil spewed forth from
+the black cauldron of the Abyss! Oh, how the
+armies of the enemy fall before them, torn
+asunder, limbs of the Pitborn spread like a curse
+across the battle-razed landscape of Haran! But
+there are so many of the enemy, so many...
+
+In the blood of Kalibus sings the joy of battle,
+and his heart sings with a love of Trieste. But the
+White Lady will take no husband. Still, on the
+field
+of battle Kalibus rends Pitborn flesh in her honor
+and calls down maledictions onto the Abyss in
+her
+name. And he loves the battlefield. And he loves
+Her.
+
+But when Trieste leaves in secret on that last
+day
+of the old Age... she tells him not.
+
+Seeker... the tragedy. Think of the betrayal and
+loss striking home into the noble heart of Kalibus,
+more powerful and deadly than any blade or
+magic
+wielded by the enemy. The pain.
+
+Ahhh.
+
+Thinking the Lady dead, seeker, Kalibus then
+abandoned all caution, plowing headlong into the
+festering heart of Abaddon's forces and there
+found himself cut off from all aid or succor. So
+was he cursed, so was he infected with the
+breath of the Abyss.
+
+And he lives even yet, a Bagi now. Cursed with
+long
+life and deformed visage, his love for the White
+Lady is still unrequited. The impurity of the Bagi
+is not often welcomed in the shrine, but Kalibus
+comes still to pay homage to the Love who will
+never have him.
+
+Now you know the truth of it, wanderer. For all
+the good it will do you.
+}
+
+code 10011
+{
+I... see. What of Abaddon?
+}
+
+code 10020
+{
+You may return to hear it whenever you wish.
+}
+
+code 10100
+{
+Ahhh... Abaddon. The Dark God. Soulbane, he
+is called by some. The Gnashing One. Among a
+thousand peoples there are a thousand names
+for he whom the thrice-damned King Rictus
+called upon. Their vile sounds wail on the demon
+winds of a thousand nights of terror...
+Bloodrinker, Lifecrusher, Heartrender.
+Boneweaver.
+
+Deep in the heart of the Abyss does Abaddon
+wait, stranger. There does he seethe and roil
+and plot his ascendance! From there do his foul
+troops issue to wreak his will upon Haran, and to
+the Abyss do they return bearing mortal flesh for
+his feasting. The corruption of his breath spews
+forth, infecting the and claiming the weak, and
+destroying the strong.
+
+His name, his every name, is Terror.
+
+With each passing century has his strength
+grown. Long has Trieste's seal of sacrifice 
+prevailed. Long has Abaddon been held in 
+bondage, a prisoner in his own dark realm. But
+he has tasted the free air of Haran; he has
+supped on the blood of infants. His will is fierce!
+And nothing will bar his path.
+
+Stranger, can you not taste his taint on the
+wind, feel his impatient turnings with every
+quake of the land? Can you not sense him 
+reaching for you in your sleep, from the dark
+places, even from the hidden places in your own
+heart?
+
+Pay attention to your blindness, then, ere it
+leads you to pluck out your own eyes and feed
+them to the Soulrender.
+
+We can pray only that Trieste returns to us 
+before it is too late. Pray hard, stranger.
+Pray hard.
+}
+
+code 10101
+{
+Sounds like this guy doesn't f8ck around, eh?
+}
+
+code 20000
+{
+Hmm. You... you would be wise to box the name
+of Abaddon, chain it and bury it in bottom of the
+ocean. To be so flippant with darkness is the
+path of fools and the dead.
+
+
+
+}
+
+code 20001
+{
+Thanks for the history lesson... I think.
+}
+
+</cate>
+
+<cate> 510
+code 1
+{
+[Lv 53] Tormented
+}
+
+code 13
+{
+<color=c1c1ff>Barthol's Fear</color>
+
+This is one crazy ass bitch. If she's so freaked
+out, maybe she shouldn't live in a damned
+dungeon.
+
+<color=c1c1ff>Burbarchi's Face</color>
+
+Well, I guess being shipwrecked on an island
+covered with monsters would f8ck you up but
+good. I kind of feel sorry for her. Wouldn't hurt
+to go let her brother know she's alright.
+
+<color=c1c1ff>A Deal with Burbarchi</color>
+
+Burbarchi needs a hand hacking up some
+Pitspawned thing or another. And I'm just the
+one for the job.
+}
+
+</cate>
+
+<cate> 511
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Barthol's Fear
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Tormented
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Barthol's Fear
+
+<color=c1c1ff><font=4>Details</color></font>
+Barthol's scared out of her mind. Something need to be
+done!
+
+To help Barthol out, you have to kill <color=fdb602>100 Venomoths</color> in
+<color=fdb602>Castor</color> <color=fdb602>Cave 2nd Floor</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Venomoths.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Barthol's Fear</color>
+
+This is one crazy ass bitch. If she's so freaked
+out, maybe she shouldn't live in a damned
+dungeon.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+You've killed <COUNT1>/100 Venomoths.
+}
+
+code 102
+{
+You've finished hunting Venomoths.
+}
+
+code 103
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+You won't even make it to the 2nd floor.
+Please, someone, help me...
+
+[Req. Level] <color=fdb602>Level 53</color>
+}
+
+code 1010
+{
+Please... Kill them... so tired, so tired... 
+Aaagh!
+Is that one over there?
+Behind you!
+}
+
+code 1020
+{
+You can't carry this...
+Clear your inventory and come back.
+}
+
+code 10000
+{
+The darkness is pregnant with bitter fear... it
+births terror! It hisses and it claws and bites and
+breathes and bleeds and eats...
+
+I - I can't sleep, I can't sleep or they'll get me!
+The Venomoths. They call to me even now...
+Help
+me! By Trieste's blood, HELP ME!
+}
+
+code 10001
+{
+Okay, okay, take it easy.
+}
+
+code 10002
+{
+Uh... you need serious help, but not from me.
+}
+
+code 10010
+{
+Kill 100 of them. Silence the darkness. Then
+maybe, just maybe, I'll be able to rest.
+}
+
+code 10020
+{
+They'll come for you too, you know.
+Sooner or later. 
+}
+
+code 20000
+{
+Trieste bless you! Sweet mercy...
+The darkness, how it presses in!
+You know why I'm so scared?
+
+
+
+}
+
+code 20001
+{
+No, but I bet you're going to tell me...
+}
+
+</cate>
+
+<cate> 512
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Burbarchi's Face
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Tormented
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Burbarchi's Face
+
+<color=c1c1ff><font=4>Details</color></font>
+Barthol's all f8cked up because she was shipwrecked
+among the horrors on Avalon and Requies. Her brother
+Burbachi saved her when all hope was lost. He lives in
+Heiharp now.
+
+Meet <color=fdb602>Burbarchi</color> in <color=fdb602>Heiharp</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Burbachi.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Barthol's Fear</color>
+
+This is one crazy ass bitch. If she's so freaked
+out, maybe she shouldn't live in a damned
+dungeon.
+
+<color=c1c1ff>Burbarchi's Face</color>
+
+Well, I guess being shipwrecked on an island
+covered with monsters would f8ck you up but
+good. I kind of feel sorry for her. Wouldn't hurt
+to go let her brother know she's alright.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 1010
+{
+Burbarchi is in Heiharp.
+}
+
+code 10000
+{
+Have you ever taken ship off the Requies Coast?
+Never... NEVER do it, friend. The storms are
+fierce, the rocks are hard, and the waters are
+as hungry as the pitspawned fiends that rule in
+that forsaken place. I went to sleep aboard the
+schooner I'd booked passage on, and awoke in a
+madness of storm and rock, the briny bile of the
+sea crawling down my throat.
+
+I'm the only one that I know of who made it
+ashore, coughed up and spat out by the
+merciless waters. Everyone else was lost. They
+were the lucky ones. I came to, face down in 
+the sand of Requies Beach, the hunting call of
+the Nihilis and Echinda echoing in my head. And
+it was me they were hunting.
+
+A nightmare... only I could not wake. Somehow,
+some way in my delirium, I managed to flee to
+Avalon Island, and... there is a beast there...
+oh Trieste... Just pray, friend, that you never 
+see it!
+
+I fled again, straight into the waiting embrace of
+yet another horror! Teeth as long as my 
+forearm, huge Abyss-black eyes terrifying in
+their madness and palpable intelligence... it let
+me go, played with me for days, keeping
+other fiends away as it hunted me beyond 
+exhaustion and sanity. And then it wearied of
+the game, and closed in for the kill.
+
+Death, friend. Death! I looked into the eyes of
+my own doom and smelled the stench of its foul
+and hungry breath, and it was too much for my 
+wasted mind; and as consciousness faded, my
+last vision was into its steaming gullet... and a
+blossoming splash of green ichor centered
+around a... spear... through its soft palate?...
+and... Burbachi?
+
+You see, friend, my brother had found me. And
+even as I commended my soul to Trieste and
+waited to descend into the Abyss, Burbachi
+saved me, and brought me out again.
+
+Ahh... such a thing, my brother's love. He'd
+never given up. He gave up everything and
+swore to track me down, and he did. He took me
+to Parka Shrine to recuperate and heal, and he
+works there for the priestess as a guard now.
+
+He worries about me to this day. I haven't seen
+him in forever... Friend, I know that it's asking a
+lot, but would you go to Heiharp and tell him
+that I'm okay?
+
+
+}
+
+code 10001
+{
+Yes, of course. Get some sleep, you need it.
+}
+
+code 10002
+{
+The frozen belly of Haran? Screw that! 
+}
+
+code 10010
+{
+Kill every Pitborn beast you can. I hate to think
+of others suffering my fate.
+}
+
+code 10020
+{
+It doesn't matter. I'll die here anyway.
+So will you.
+}
+
+code 20000
+{
+Well now, friend... so you've seen Barthol? It's 
+good to hear that she's alright. Crazy as a 
+flea-infested nihilis, she is, but she's my sister, 
+and that's that.
+
+Once she trust you though she sure is a talker,
+isn't she? Ha ha yes, I can see by the look on 
+your face that you've met that side of her. I 
+guess you HAVE seen her. Thanks for the 
+news, friend.
+
+Say, well, you look like the kind of traveler who
+likes a bit of adventure, am I right?
+}
+
+code 20001
+{
+Hmm... I adventure from time to time...
+}
+
+</cate>
+
+<cate> 513
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+A Deal with Burbarchi
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Tormented
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+A Deal with Burbarchi
+
+<color=c1c1ff><font=4>Details</color></font>
+Burbarchi's having a hell of a time trying to keep the Penril
+from overwhelming his forces. He needs time to recruit
+more men.
+
+Help <color=fdb602>Burbarchi</color>, and kill <color=fdb602>50 Penril Warriors</color> in <color=fdb602>Heiharp</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Penril Warriors.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Crystal Gold Necklace</color>
+
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Barthol's Fear</color>
+
+This is one crazy ass bitch. If she's so freaked out, maybe
+she shouldn't live in a damned dungeon.
+
+<color=c1c1ff>Burbarchi's Face</color>
+
+Well, I guess being shipwrecked on an island covered with
+monsters would f8ck you up but good. I kind of feel sorry
+for her. Wouldn't hurt to go let her brother know she's
+alright.
+
+<color=c1c1ff>A Deal with Burbarchi</color>
+
+Burbarchi needs a hand hacking up some pitspawned thing
+or another. And I'm just the one for the job.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 101
+{
+You've killed <COUNT1>/50 Penril Warriors.
+}
+
+code 102
+{
+You've finished hunting Penril Warriors.
+}
+
+code 103
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1010
+{
+Well, now... the Warriors seek their deaths by 
+your hand - don't keep them waiting!
+}
+
+code 1020
+{
+How can you even move with all that? Yes, well,
+if you want this, you'll have to get rid of 
+something or another.
+}
+
+code 10000
+{
+Well, friend, it's like this. I don't have nearly
+enough men to combat the Penril that are
+encroaching upon the realm of the White Lady.
+If you will kill 50 Penril Warriors while I recruit
+some new men, I will scrounge up a decent
+reward for you.
+
+Well now, what do you think? Uh... just say
+yes. I need the help.
+}
+
+code 10001
+{
+Where there's a kill, there's a will. I'm on it.
+}
+
+code 10002
+{
+Eh, I'm just the messenger here. No thanks.
+}
+
+code 10010
+{
+That's fantastic, friend. Well! You couldn't have
+come at a better time.
+}
+
+code 10020
+{
+Ah, well... I can't really blame you. How am I 
+going to get more men? Trieste's tits, but it's 
+going to be a long day... oh dammit, did the
+priestess hear that? Old habits die hard hehe.
+}
+
+code 20000
+{
+Thank you, friend. My new men should be here
+soon. The blessing of Trieste upon you.  
+
+I managed to find this for your reward -
+use it in good health.
+}
+
+code 20001
+{
+Thanks. Good luck with Barthol.
+}
+
+</cate>
+
+<cate> 520
+code 1
+{
+[Lv 15] A Bet with Jericho
+}
+
+code 13
+{
+<color=c1c1ff>A Strange Sort of Farmer</color>
+
+I heard there was this randy old drunk living out
+here that made bets with passersby. Wish I 
+could remember whether he always wins or 
+always loses.
+}
+
+</cate>
+
+<cate> 521
+code 5
+{
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+A Strange Sort of Farmer
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Bet with Jericho
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+A Strange Sort of Farmer
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Jericho</color> used to work as a weaponsmith. He retired to
+farm and now he passes his time boozing, gambling, and
+tumbling his lush of a wife. What a life!
+
+To win the bet with Jericho, you have to kill <color=fdb602>50 Mantises</color> in
+<color=fdb602>Denebe</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Mantises.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Pristine Indigo Ring</color>
+
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>A Strange Sort of Farmer</color>
+
+I heard there was this randy old drunk living out
+here that made bets with passersby. Wish I 
+could remember whether he always wins or 
+always loses.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 102
+{
+You've killed <COUNT1>/50 Mantises.
+}
+
+code 103
+{
+You've finished killing Mantises.
+}
+
+code 1000
+{
+I can't wager with a Cerb pup like you! Come
+back when you're old enough to drink! Ha ha!
+
+
+[Req. Level] <color=fdb602>Level 15</color>
+}
+
+code 1010
+{
+I know you didn't kill 50 of them! Nice try, but
+I'm not THAT drunk. Yet. Ha ha! Go on, get to
+it, or I'll swill it all down before you get back!
+}
+
+code 1020
+{
+You want this, you're gonna have to make more
+room. You've a jug in each hand! Ha ha!
+}
+
+code 10000
+{
+Hey friend, how did ya happen by? Oh... they
+told ya about me, eh? Ha ha! Can't be a tenth
+of the truth, they wouldn't know it if it bit their
+balls!
+
+Okay, it's like this. I was once one of the 
+greatest weaponsmiths in all of Haran, but
+ahhh... how I longed for the open air and the
+scent of the harvest! One can only work before
+a flame and anvil for so long... 
+
+Oh, who am I sh*tting, ha ha! There's the 
+hooch... yeah, and the gambling. And the, uh,
+plowing. And .... you know... herding. It's the
+farmer's life for me, I tell ya! Ha ha!
+
+Nowadays I like to pass the time jerking around
+wanderers like ya with bets. It's a nice break
+from, uh, herding the two-backed beast. Benefit
+of being a farmer, if ya know what I mean. Ask
+the wife when she's sober enough to talk, ha ha!
+
+Want a swig? No? Eh, your loss.
+
+Let's cut to the chase. I don't have much money
+to show, but I've got magic items galore. I'll bet
+ya a magic ring that ya can't kill fifty Mantises.
+
+
+
+}
+
+code 10001
+{
+You got a bet, plowman.
+}
+
+code 10002
+{
+I don't think so, dirtbag.
+}
+
+code 10010
+{
+Good luck... sucker.
+}
+
+code 10020
+{
+I knew ya didn't have it in ya. I win!
+}
+
+code 20000
+{
+Well, I'll be a bald-balled Aramon, you did it! I've
+never welched on a bet in my life. Here ya go!
+And here's to ya! (glug)
+
+
+}
+
+code 20001
+{
+Yeah, here's to ya... thanks.
+}
+
+</cate>
+
+<cate> 530
+code 1
+{
+[Lv 45] Ominous Rumor
+}
+
+code 13
+{
+<color=c1c1ff>Weakening Barriers</color>
+
+The barriers placed by old magics are weakening
+and greater evils are starting to come through
+the gaps from the Abyss.
+
+}
+
+</cate>
+
+<cate> 531
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Weakening Barriers
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ominous Rumor
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Weakening Barriers
+
+<color=c1c1ff><font=4>Details</color></font>
+The barriers placed by Trieste and the old ones to seal off
+Haran from the Abyss are weakening. Frozen Giants are a
+growing threat to the Shrine.
+
+Kill <color=fdb602>10 Frozen Giants</color> that are trying to come through the
+<color=fdb602>Frozen Valley of Vengeance</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Frozen Giants.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Arondite </color>
+<color=00ff00>Segita Hunter: Salamander </color>
+<color=00ff00>Incar Magician: Helio Marti</color>
+<color=00ff00>Vicious Summoner: Harpas </color>
+<color=00ff00>Segnale: Formalhoute</color>
+<color=00ff00>Bagi Warrior: Taurus</color>
+}
+
+code 13
+{
+<color=c1c1ff>Weakening Barriers</color>
+
+The barriers placed by old magics are weakening
+and greater evils are starting to come through
+the gaps from the Abyss.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+You've killed <COUNT1>/10 Frozen Giants.
+}
+
+code 102
+{
+You've finished hunting Frozen Giants.
+}
+
+code 103
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+I have high hopes for you, but as of yet they
+are
+only hopes. Go forth and gain the strength to
+bear them, and then return.
+
+[Req. Level] <color=fdb602>Level 45</color>
+}
+
+code 1010
+{
+Kill them before it's too late.
+You'll find them to the north, in the Frozen
+Valley of Vengeance.
+}
+
+code 1020
+{
+Your inventory is full and you cannot receive
+what I'm about to give you.
+Empty something from your bag and come back.
+}
+
+code 10000
+{
+Hail, warrior. Old magics are weakening. Can you
+feel it? The barrier that protects the Shrine is
+not what it once was.
+
+As the seal weakens, so weakens the Shrine,
+and
+so the other protections of Haran. Gaps have
+opened in many places, and more and more
+powerful creatures are coming through. Surely
+you have seen them, wanderer.
+
+Of late, we hear rumors of Frozen Giants moving
+through the northlands, intent upon the Shrine.
+
+If a force of Frozen Giants makes it to the
+Shrine the barrier will surely break. Will you aid
+us with a journey to the Frozen Valley of
+Vengeance?
+}
+
+code 10001
+{
+I'll burn 'em good.
+}
+
+code 10002
+{
+This isn't a good time.
+}
+
+code 10010
+{
+Kill 10 Frozen Giants. The are a strange breed
+of beast, and the number 10 is an omen of doom
+to them. Killing precisely that many will stop
+them for months.
+}
+
+code 10020
+{
+The eye of Trieste sees you no matter where
+you hide, coward.
+}
+
+code 20000
+{
+Parka Shrine thanks you, child.
+Trieste hold you from harm.
+}
+
+code 20001
+{
+Yeah, any time. 
+}
+
+</cate>
+
+<cate> 540
+code 1
+{
+[Lv 50] Innocent Virgins
+}
+
+code 13
+{
+<color=c1c1ff>Delkador's Plan</color>
+
+All of the virgin girls have been taken from Loa
+and sacrificed to the Dark God. I have to do
+something!
+
+<color=c1c1ff>Spirits of Virgins</color>
+
+The virgins have all been transformed into 
+Valkyries and the only way to release their souls
+is to kill them. Someday, somewhere, someone
+will pay for this.
+}
+
+</cate>
+
+<cate> 541
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Delkador's Plan
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Innocent Virgins
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delkador's Plan
+
+<color=c1c1ff><font=4>Details</color></font>
+Fallen Bishops have kidnapped all of the virgin daughters
+of Loa. Delkador wants you to find out what has
+happened to them.
+
+Kill 10 <color=fdb602>Fallen Bishops</color> in <color=fdb602>Castor Cave</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Fallen Bishops.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Destiny Helmet </color>
+<color=00ff00>Segita Hunter: Siren Helmet</color>
+<color=00ff00>Incar Magician: Flamer Helmet</color>
+<color=00ff00>Vicious Summoner: Illujankas Helmet </color>
+<color=00ff00>Segnale: Ore Helmet</color>
+<color=00ff00>Bagi Warrior: Manitu Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Delkador's Plan</color>
+
+All of the virgin girls have been taken from Loa
+and sacrificed to the Dark God. I have to do
+something!
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+You've killed <COUNT1>/10 Fallen Bishops.
+}
+
+code 102
+{
+You've killed all the Fallen Bishops.
+}
+
+code 103
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+Thanks for the offer, but you're a whelp yet.
+Come back when you've gained some brass.
+
+[Req. Level] <color=fdb602>Level 50</color>
+}
+
+code 1010
+{
+Go to the first floor of Castor and kill the Fallen
+Bishops. They're generally in the southeast of
+that dreary realm.
+}
+
+code 1020
+{
+I'd love to reward you for your efforts, but you
+can't fit one more damned thing in your bag.
+Get rid of something and come back.
+
+}
+
+code 10000
+{
+Please, wanderer... Bide a moment. All the
+virgins in Loa are disappearing. Our daughters
+are being taken by the Fallen Bishops that dwell
+in Castor Cave. Can you help us?
+}
+
+code 10001
+{
+Disappearing virgins? That's some sick sh*t.
+}
+
+code 10002
+{
+I don't want to know why you need virgins.
+}
+
+code 10010
+{
+Kill 10 Fallen Bishops and see if you can find out
+what has happened to our girls. Please, go
+quickly!
+}
+
+code 10020
+{
+Well, the daughters of Loa are lost. May your...
+rest... be forever, and eternally haunted.
+}
+
+code 20000
+{
+You've scared the Fallen Bishops into staying
+put for awhile, friend. And we have divined 
+what has become of our beloved daughters.
+}
+
+code 20001
+{
+What's happened to them?
+}
+
+</cate>
+
+<cate> 542
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Spirits of Virgins
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Innocent Virgins
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Spirits of Virgins
+
+<color=c1c1ff><font=4>Details</color></font>
+The virgin daughters of Loa have been sacrificed to
+Abaddon and transformed into Valkyries. The only way to
+free their tortured souls is to kill them.
+
+Kill <color=fdb602>20 Valkyries</color> in <color=fdb602>second floor of Castor Cave</color> and give
+them eternal rest.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602><font=4>You've killed <COUNT1>/20 Valkyries.</color></font>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Soul Libier</color>
+<color=00ff00>Segita Hunter: Soul Libier </color>
+<color=00ff00>Incar Magician: Vigorous Necklet</color>
+<color=00ff00>Vicious Summoner: Vigorous Necklet</color>
+<color=00ff00>Segnale: Vigorous Necklet</color>
+<color=00ff00>Bagi Warrior: Soul Libier</color>
+}
+
+code 13
+{
+<color=c1c1ff>Delkador's Plan</color>
+
+All of the virgin girls have been taken from Loa
+and sacrificed to the Dark God. I have to do
+something!
+
+<color=c1c1ff>Spirits of Virgins</color>
+
+The virgins have all been transformed into 
+Valkyries and the only way to release their souls
+is to kill them. Someday, somewhere, someone
+will pay for this.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 101
+{
+You've killed <COUNT1>/20 Valkyries.
+}
+
+code 102
+{
+You've finished hunting Valkyries.
+}
+
+code 103
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1010
+{
+May peace be unto their tormented souls. Oh, our
+children! Trieste help them...
+}
+
+code 1020
+{
+Your inventory is full.
+Empty a slot and come back.
+}
+
+code 10000
+{
+As we now know, those fiends sacrificed our 
+virgin girls to the Soulrender. By doing so, they
+have turned our innocent daughters into
+Valkyries and cursed them to life in Abaddon's
+thrall. Their only release now is death. The
+eternal sleep is the only succor they may ever
+know. Please, you must help us. Help them.
+
+Kill them.
+}
+
+code 10001
+{
+I'll leave for Castor now. What should I pack?
+}
+
+code 10002
+{
+It's too much for me.
+}
+
+code 10010
+{
+You will find them on the 2nd floor of Castor
+Cave. Make their deaths swift, I beg of you.
+}
+
+code 10020
+{
+It's okay. I'm sure that you're fine with the
+eternal misery of our innocent daughters on
+your shoulders for the rest of time.
+}
+
+code 20000
+{
+Trieste bless you and keep you, wanderer. You
+have the gratitude of all Loa.
+
+
+
+}
+
+code 20001
+{
+Thanks... Sucks about your daughters.
+}
+
+</cate>
+
+<cate> 550
+code 1
+{
+[Lv 55] The Malady
+}
+
+code 13
+{
+<color=c1c1ff>Gloomy Screams</color>
+
+It's not like I did it on purpose, but I guess I did
+bring him that poison from Sonia. I don't want to
+bear a Bonereaver curse, either.
+}
+
+</cate>
+
+<cate> 551
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Gloomy Screams
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Malady
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Gloomy Screams
+
+<color=c1c1ff><font=4>Details</color></font>
+Aaron's all f8cked up from the poison you brought him
+from Sonia. He hears the songs of the Succubi and the
+rantings of the Lasputin Knights in his head. Killing's the
+only thing for it.
+
+Go to the second level of <color=fdb602>Norak Cave </color>and kill <color=fdb602>15 Succubi</color>
+and <color=fdb602>15 Lasputin Knights</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/15 Succubi.</color>
+<color=fdb602>You've killed <COUNT1>/15 Lasputin Knights.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Absolute Vain</color>
+<color=00ff00>Segita Hunter: Terrace Main </color>
+<color=00ff00>Incar Magician: Renovare</color>
+<color=00ff00>Vicious Summoner: Neperius</color>
+<color=00ff00>Segnale: Serpens</color>
+<color=00ff00>Bagi Warrior: Phobia</color>
+}
+
+code 13
+{
+<color=c1c1ff>Gloomy Screams</color>
+
+it's not like I did it on purpose, but I guess I did
+bring him that poison from Sonia. I don't want to
+bear a Bonereaver curse, either.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+You've killed <COUNT1>/15 Lasputin Knights.
+}
+
+code 102
+{
+You've finished hunting Lasputin Knights.
+}
+
+code 103
+{
+You've killed <COUNT1>/15 Succubi.
+}
+
+code 104
+{
+You've finished hunting Succubi.
+}
+
+code 105
+{
+You've finished hunting Succubi and Lasputin
+Knights.
+}
+
+code 106
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+Aaauugh! You're too goddamned weak to do
+anything for me!
+
+[Req. Level] <color=fdb602>Level 55</color>
+}
+
+code 1010
+{
+Hurry, you fool! Got to the second level of this
+place and do as your word has bound you, ere I
+summon a demon to f8ck that addlebrained skull
+of yours into paste!
+
+}
+
+code 1020
+{
+You're carrying too much sh*t. Drop something
+and come back.
+}
+
+code 10000
+{
+You know what the poison that bitch Sonia gave
+to you has done to me? Aaaiieee! I should curse
+you to the damnation of a thousand claws! I
+should curse you and laugh as the maggots burst
+from your eyes and your bowels f8cking burst in
+a geyser of sh*t and blood!
+
+I should...! But you are the fortunate one... 
+you still have a chance to earn my forgiveness. 
+My... condition makes me sensitive to the
+whispered calls of the Succubi and the rantings
+of the Lasputin Knights. I cannot sleep, nor can
+I think. And you... YOU are the cause of this!
+Aaaauugh!
+
+You. Kill them for me and you MAY yet be
+forgiven.
+}
+
+code 10001
+{
+I'll see to it. Just keep your pet demons in check.
+}
+
+code 10002
+{
+HELL no, you thrice-damned Pitspawn f8cker!
+}
+
+code 10010
+{
+AAHHH Abaddon, see and remember! May the
+blood of a thousand children shower over you!
+The Bonereavers remember your name!
+}
+
+code 10020
+{
+A pox on your soul! May you and everyone you
+ever loved burn, writhing and screaming until 
+your eyes burst and your throat shatters, in the
+white light of your deceit! May demon steeds 
+drag you to your end by your own entrails ere
+you drown in the burning feces of the 
+bloodworm!
+
+AAAUUUGH ABBADON MAKE IT SO!
+}
+
+code 20000
+{
+Ahhh, the screams are quiet now. Bless the
+Dark God, now I can turn my attentions back to
+praying for the end of the world and feasting on
+the bones of unbelievers.
+
+You are tainted. Rejoice.
+Take your gift and seek always darkness.
+}
+
+code 20001
+{
+Uh, okay then. Darkness it is...
+}
+
+</cate>
+
+<cate> 560
+code 1
+{
+[Lv 55] A Bone To Pick
+}
+
+code 13
+{
+<color=c1c1ff>Succubi Suck You Dry</color>
+
+I think Aaron got some kind of supernatural VD
+from a Succubus. He wants me to go kill some of
+them and their buddies, the Lasputin Knights.
+F8ck it, he's paying, right?
+}
+
+</cate>
+
+<cate> 561
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Gloomy Screams
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Bone To Pick
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Succubi Suck You Dry
+
+<color=c1c1ff><font=4>Details</color></font>
+The Marrowtar helped Aaron out, but now He's got it in
+for the creatures who gave him The Creep in the first
+place.
+
+Kill <color=fdb602>15 Succubi</color> and <color=fdb602>15 Lasputin Knights</color> in <color=fdb602>second level</color> of
+<color=fdb602>Norak</color> <color=fdb602>Cave</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/15 Succubi.</color>
+<color=fdb602>You've killed <COUNT1>/15 Lasputin Knights.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Aquila Armor</color>
+<color=00ff00>Segita Hunter: Astral Armor</color>
+<color=00ff00>Incar Magician: Imperial Armor</color>
+<color=00ff00>Vicious Summoner: Phoenix Armor</color>
+<color=00ff00>Segnale:Lumier Armor</color>
+<color=00ff00>Bagi Warrior: Bagi Warrior: Leo Armor</color>
+}
+
+code 13
+{
+<color=c1c1ff>Succubi Suck You Dry</color>
+
+I think Aaron got some kind of supernatural VD
+from a Succubus. He wants me to go kill some of
+them and their buddies, the Lasputin Knights.
+F8ck it, he's paying, right?
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+You've killed <COUNT1>/15 Lasputin Knights.
+}
+
+code 102
+{
+You've finished hunting Lasputin Knights
+}
+
+code 103
+{
+You've killed <COUNT1>/15 Succubi.
+}
+
+code 104
+{
+You've finished hunting Succubi.
+}
+
+code 105
+{
+You've finished hunting Succubi and Lasputin
+Knights.
+}
+
+code 106
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+You're too weak to be of use to me now!
+
+[Req. Level] <color=fdb602>Level 55</color>
+}
+
+code 1010
+{
+Hurry! I'm not paying you to stand there and
+play with yourself! Besides, with Succubi, that's
+not likely to be a problem... Uh, get a move on!
+}
+
+code 1020
+{
+You're carrying too much crap.
+Get rid of something and come back.
+}
+
+code 10000
+{
+The Marrowtar you brought for me has stopped
+the progress of The Creep. Ah, how the Blood
+of the Abyss soothes this old Bonereaver. F8ck
+yeah, that's the stuff...
+
+Now... I'm sure you wouldn't want anyone else
+to suffer such a sickness, would you?
+
+Of course not, you're a hero in the making. A
+do-gooder even. Attend, then: If you want to
+stop the disease, the only way is to kill the
+Succubi and Lasputin Knights who carry it.
+
+And there's both in Norak Cave, just waiting for
+you to... correct their evil ways.
+
+I know those Succubi look wicked hot, but take
+it from me, they're bad news. And there's
+nothing they hate worse than getting cut in
+half.
+}
+
+code 10001
+{
+15 orders of mayhem and death, coming up.
+}
+
+code 10002
+{
+No. Too much death, too much mayhem.
+}
+
+code 10010
+{
+Aaahhh... Abaddon will remember you when the
+blood tide of his return washes over Haran!
+}
+
+code 10020
+{
+A thousand deaths, each upon you then!
+}
+
+code 20000
+{
+Excellent, now we'll see if those uppity Succubi
+bitches turn down up and coming Bonereavers!
+I mean, uh... just take this and go.
+
+
+
+}
+
+code 20001
+{
+Say no more...
+}
+
+</cate>
+
+<cate> 570
+code 1
+{
+[Lv 60] Take This Job And Shove It
+}
+
+code 13
+{
+<color=c1c1ff>Neverending Shift</color>
+
+Sylvester and his pal are stuck here with no help and no
+chance of getting out. I'm gonna kill some nasties for 'em
+so they can get a messenger through.
+
+<color=c1c1ff>The Consul's Answer</color>
+
+I don't think the Consul's gonna give a sh*t about these
+guys one way or another.
+
+<color=c1c1ff>No Luck</color>
+
+Well, big surprise. Sylvester's f8cked. Welcome to the
+army.
+}
+
+</cate>
+
+<cate> 571
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+Neverending Shift
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Sylvester's Truth
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Neverending Shift
+
+<color=c1c1ff><font=4>Details</color></font>
+Sylvester wants to quit his sh*tty guard job, but he can't
+get a messenger through to tell the Consul to kiss his ass.
+
+Kill <color=fdb602>100 Lasputin Hunters</color> in <color=fdb602>Castor Cave</color> so the messenger
+can get through.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Lasputin Hunter.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Neverending Shift</color>
+
+Sylvester and his pal are stuck here with no help and no
+chance of getting out. I'm gonna kill some nasties for 'em
+so they can get a messenger through.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 101
+{
+You've killed <COUNT1>/100 Lasputin Hunters.
+}
+
+code 102
+{
+You've finished hunting Lasputin Hunters.
+}
+
+code 103
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+Hey... uh, don't take this wrong, but you look a
+little scrawny to take this on. I'd hate to see you
+get yourself deaders. Beef up some and try
+again
+- I'll still be here. More's the pity. Gah.
+
+How the hell did you get down here, anyway?
+
+[Req. Level] <color=fdb602>Level 60</color>
+}
+
+code 1010
+{
+Don't f8ck around, dammit, I want out of here!
+}
+
+code 1020
+{
+Gonna have to drop something if you want this.
+}
+
+code 10000
+{
+This is f8cked six ways from Sunday. Dario and I
+are the only two guards in this whole goddamn
+place! Have you SEEN the sh*t that's running
+around in here? It's f8cking obscene!
+
+We're not even pulling combat pay because
+they've got it booked as "guard duty". Guard 
+duty! You BELIEVE this sh*t?
+
+I've been trying to get a messenger out to
+tell the Consul to send some reinforcements or
+give us a damn day off or something, but all the
+messengers get killed by f8cking Lasputin
+Hunters.
+
+Do us a f8cking favor, will ya? Thin those
+bastards out a bit so that we can get the
+hell out of here?
+}
+
+code 10001
+{
+Abso... f8cking... lutely. Or something.
+}
+
+code 10002
+{
+I think I'll pass. Whiner.
+}
+
+code 10010
+{
+Thanks. You're the only good news this month.
+Hell, you're the only f8cking news down here 
+this month. Dammit.
+}
+
+code 10020
+{
+Trieste's white ass, are you SERIOUS?
+God, what an asswipe.
+}
+
+code 20000
+{
+Now maybe we can get a f8cking messenger
+through.
+
+
+
+}
+
+code 20001
+{
+I don't see any messengers around.
+}
+
+</cate>
+
+<cate> 572
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+The Consul's Answer
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Sylvester's Truth
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Consul's Answer
+
+<color=c1c1ff><font=4>Details</color></font>
+Sylvester wants you to tell the Consul that they need
+help, and that if they don't get it they're going to quit!
+
+Give the message to <color=fdb602>Delkador</color> in <color=fdb602>Loa </color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Delkador.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Neverending Shift</color>
+
+Sylvester and his pal are stuck here with no help and no
+chance of getting out. I'm gonna kill some nasties for 'em
+so they can get a messenger through.
+
+<color=c1c1ff>The Consul's Answer</color>
+
+I don't think the Consul's gonna give a sh*t about these
+guys one way or another.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 1010
+{
+What we need is one of those posh castle
+assignments. Bangin' bitches and drinking wine
+all day... now that's the life. Polished boots.
+
+Yeah... I can see it now.
+}
+
+code 10000
+{
+Uh, yeah. Dario and I wanted to talk with you
+about that. We've kind of used up our
+allotment of messengers.
+
+Well... you know. They had a problem with, uh,
+dying. We've written a letter for you to take to
+Consul Delkador in Loa. Uh. If you would.
+
+We want reinforcements or we're f8cking
+quitting!
+
+Right, Dario? Right? Eh, he never did talk much.
+}
+
+code 10001
+{
+Fine, gimme the damned letter.
+}
+
+code 10002
+{
+Sorry, fellas. No can do.
+}
+
+code 10010
+{
+Good luck and god speed. The sooner the
+f8cking better.
+
+Don't... uh... get yourself killed, okay? At least
+not till after you deliver that...
+}
+
+code 10020
+{
+What the F8CK, you go halfway on us and now
+you're quittin'? Aww, dammit!!... swear to god
+I'm gonna die in this hellhole.
+}
+
+code 20000
+{
+What does he think, we're made of soldiers?
+He's alive enough to have the time to write
+letters and enlist strangers to run errands for
+him. If he deserts, I'll track him down and kill
+him myself. The military isn't about what you
+want to do, it's about what the people of
+Haran need you to do.
+}
+
+code 20001
+{
+It's a soldier's life. I hear that.
+}
+
+</cate>
+
+<cate> 573
+code 5
+{
+
+
+
+
+
+
+
+
+
+
+<center><font=4><color=ffff00>This quest has been completed.</font></color>
+<center><font=4><color=ffff00>Please refer to the Quest Journal for details.</color></font>
+}
+
+code 11
+{
+No Luck
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Sylvester's Truth
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+No Luck
+
+<color=c1c1ff><font=4>Details</color></font>
+You told Delkador about Sylvester's problem. Delkador
+could care less.
+Bring his message back to Sylvester.
+
+Bring his message back to <color=fdb602>Sylvester</color> at <color=fdb602>Castor Cave, Lv.2</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Silvester.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Medial</color>
+
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff>Neverending Shift</color>
+
+Sylvester and his pal are stuck here with no help and no
+chance of getting out. I'm gonna kill some nasties for 'em
+so they can get a messenger through.
+
+<color=c1c1ff>The Consul's Answer</color>
+
+I don't think the Consul's gonna give a sh*t about these
+guys one way or another.
+
+<color=c1c1ff>No Luck</color>
+
+Well, big surprise. Sylvester's f8cked. Welcome to the
+army.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 1010
+{
+Cowards. that's all we have nowadays are a
+bunch of Trieste-be-damned cowards.
+}
+
+code 10000
+{
+Does he think I don't know what kind of
+wretched monstrosities are lurking in Castor?
+Why the hell else would we need men stationed
+there?
+
+Tell him if I hear one more complaint from him,
+he'll be court-martialed and garroted in front of
+his family's home. And give him some cheese
+to go with that whine of his.
+}
+
+code 10001
+{
+I'll, uh, pass it on.
+}
+
+code 10002
+{
+Tell him yourself. I'm not going back there.
+}
+
+code 10010
+{
+
+Bunch of goddamn slackers nowadays. Trieste
+would have them gibbeted, eviscerated, and
+dragged through town by their entrails. All he's
+got to do if he wants out of the army is die.
+}
+
+code 10020
+{
+I can see that you are tired. Take some rest.
+}
+
+code 20000
+{
+Are you f8cking kidding me? This is ridiculous!
+That fat ass sits around back in Loa living the
+easy life while I slave away here day in and day
+out with nothing but this mute motherf8cker
+over here to keep me company!
+
+To top it all off, I'm scared out of my goddamn
+mind 24 hours a day! F8CK, I HATE THIS JOB!
+}
+
+code 20001
+{
+Yeah, welcome to the goddamn army.
+}
+
+</cate>
+
+

@@ -1,0 +1,371 @@
+<cate> 100
+code 1
+{
+Would you like to hatch <NAME>'s egg?
+}
+
+code 2
+{
+* From the moment it hatches, the pet's time of activity will begin to count down.
+}
+
+code 3
+{
+You already own a pet.
+}
+
+code 4
+{
+* If you possess a hatched pet in the stash or inventory, you cannot hatch another pet.
+}
+
+code 5
+{
+You cannot store a hatched pet in a stash.
+}
+
+code 6
+{
+You cannot sell a pet item to a shop.
+}
+
+code 7
+{
+About
+}
+
+code 8
+{
+Pet
+}
+
+code 9
+{
+Remaining Life
+}
+
+code 10
+{
+00 Day(s) 00 Hour(s)
+}
+
+code 11
+{
+Settings
+}
+
+code 12
+{
+Auto Item Pick-Up Function
+}
+
+code 13
+{
+Item Settings
+}
+
+code 14
+{
+Equipable Item Pick-Up Settings
+}
+
+code 15
+{
+Unequipable Item Pick-Up Settings
+}
+
+code 16
+{
+Accessories
+}
+
+code 17
+{
+Normal Item
+}
+
+code 18
+{
+Magic Item
+}
+
+code 19
+{
+Noble Item
+}
+
+code 20
+{
+Divine Noble Item
+}
+
+code 21
+{
+Legend Item
+}
+
+code 22
+{
+Would you like to go with the name you've
+chosen?
+}
+
+code 23
+{
+* You cannot change the name once it is 
+decided until the pet is awakened again.
+}
+
+code 24
+{
+Would you like to wake up [Pet][<NAME>]?
+}
+
+code 25
+{
+* You can reset the name once the pet is awakened again.
+}
+
+code 26
+{
+DIL
+}
+
+code 27
+{
+Name
+}
+
+code 28 #when a player dies, the pet can't be hatched
+{
+You cannot hatch a pet when you are dead.
+}
+
+code 29 #When the selected item does not exist
+{
+Pet item does not exist.
+}
+
+code 30 #IS_NOT_FLYWEIGHT Error
+{
+This is not FLYWEIGHT.
+}
+
+code 31 #IS_NOT_PETAWAKEITEM Error
+{
+This is not an awakening item.
+}
+
+code 32 #IS_NOT_PETHATCHINGITEM Error
+{
+This is not an item for hatching a pet.
+}
+
+code 33 #If it is not a pet item
+{
+This is not a pet item.
+}
+
+code 34 #FLYWEIGHT Error
+{
+FLYWEIGHT Error
+}
+
+code 35 #When user does not own a hatched pet
+{
+You do not own a hatched pet item.
+}
+
+code 36 #Server error
+{
+Server error
+}
+
+code 37
+{
+Hatch
+}
+
+code 38 # pc_is_dead
+{
+The player has died.
+}
+
+code 39 # is_not_changename
+{
+Name has not been changed.
+}
+
+code 40 #ALREADY_PET_IS_CALL
+{
+You already own a hatched pet.
+}
+
+code 41 #Trying to summon a pet when player is dead
+{
+You cannot summon a pet when you are dead.
+}
+
+code 42 #NOT_WEAR_PET
+{
+You have not equipped a pet.
+}
+
+code 43 #entering effect
+{
+entering effect
+}
+
+code 44 # effect when leaving
+{
+leaving effect
+}
+
+code 45 # pet not in FLYWEIGHT
+{
+This pet does not exist in FLYWEIGHT.
+}
+
+code 46 # PET_RESTING
+{
+You cannot load items when the pet is sleeping.
+}
+
+code 47 # fail
+{
+You failed to load the item.
+}
+
+code 48 # fail
+{
+You have not equipped the pet to suit.
+}
+
+code 49 # fail
+{
+This item cannot be inserted.
+}
+
+code 50 #Whent trying to insert an egg
+{
+That item cannot be moved to pet inventory.
+}
+
+code 51 # fail
+{
+You already possess an awakened pet.
+}
+
+code 52
+{
+Please try again.
+}
+
+code 53
+{
+<NAME>
+}
+
+code 54 #Message displayed when entering an area where pets cannot be used
+{
+Since pets cannot be used in this area, your pet has been automatically unequipped.
+}
+
+</cate>
+
+<cate> 200 # Pet name
+code 60090 #Woody's egg name
+{
+Woody's egg
+}
+
+code 60091 #Woody's name
+{
+<NAME>
+}
+
+code 60092 #Woody sleeping
+{
+<NAME> (Sleeping)
+}
+
+code 60093 #Wiki's egg name
+{
+Wiki's egg
+}
+
+code 60094 #Wiki's name
+{
+<NAME>
+}
+
+code 60095 #Wiki sleeping
+{
+<NAME> (Sleeping)
+}
+
+code 60096 #Ariel's egg name
+{
+Ariel's egg
+}
+
+code 60097 #Ariel's name
+{
+<NAME>
+}
+
+code 60098 #Ariel sleeping
+{
+<NAME> (Sleeping)
+}
+
+</cate>
+
+<cate> 300 # Pet description
+code 60090 #Woody's egg discription
+{
+You can get a pet named Woody when you hatch this egg\\<color=ffcc00>Item</color> : Turns into a pet item after being used\\<color=ff0000>Warning : A user may own multiple eggs of pets, </color>\<color=ff0000>but only 1 pet may be equipped at once. After turning into a pet, </color>\<color=ff0000>it cannot go back to an egg. </color>
+}
+
+code 60091 #Woody description
+{
+<NAME>, a playful pet, \wants to have an awesome adventure while exploring\Haran with its owner.\\<color=f000ff>Usage time: 30 days</color>\\<color=ffcc00>Optional socket item</color> : Equip on optional socket window.\\<color=ff0000>Warning : Pet's life is applied the moment it is hatched.</color>\<color=ff0000>The pet can be traded before it hatches. After it hatches, however, </color>\<color=ff0000>it only belongs to the owner. It cannot be</color>\<color=ff0000>traded.</color>
+}
+
+code 60092 #Description of Woody when sleeping
+{
+Current pet <NAME> is in sleeping state. \ You can use Ocarina of Awakening to awaken<NAME>  \from deep sleep.<color=ff0000> </color>\\<color=ffcc00>Optional socket item</color> : Equip on optional socket window.\\<color=ff0000>Warning: A pet in sleeping state can be awakened by \using the </color>\<color=ff0000>Ocarina of Awakening. You cannot summon a pet </color>\<color=ff0000>who is sleeping, and some features will </color>\<color=ff0000>not be available.</color>
+}
+
+code 60093 #Wiki's Egg Description
+{
+You can get a Wiki when you hatch this egg\\<color=ffcc00>Item</color> : Turns into a pet item after being used\\<color=ff0000>Warning : A user may own multiple eggs of pets, </color>\<color=ff0000>but only 1 pet may be equipped at once. After turning into a pet, </color>\<color=ff0000>it cannot go back to an egg. </color>
+}
+
+code 60094 #Wiki's description
+{
+<NAME>, a pet possessing great curiosity...\wants to have an awesome adventure while traveling \Haran with its owner.\\<color=f000ff>Usage time: 30 days</color>\\<color=ffcc00>Optional socket item</color> : Equip on optional socket window.\\<color=ff0000>Warning : Pet's life is applied the moment it is hatched.</color>\<color=ff0000>The pet can be traded before it hatches. After it hatches, however, </color>\<color=ff0000>it only belongs to the owner. It cannot be</color>\<color=ff0000>traded.</color>
+}
+
+code 60095 #Description of Wiki in sleep
+{
+Current pet <NAME> is in sleeping state. \ You can use Ocarina of Awakening to wake <NAME> up \from deep sleep.<color=ff0000> </color>\\<color=ffcc00>Optional socket item</color> : Equip on optional socket window.\\<color=ff0000>Warning: A pet in sleeping state can be awakened by \using the</color>\<color=ff0000>Ocarina of Awakening. You cannot summon a pet </color>\<color=ff0000>who is sleeping, and some features will </color>\<color=ff0000>not be available.</color>
+}
+
+code 60096 #Description of Ariel's egg
+{
+You can get an Ariel when you hatch this egg\\<color=ffcc00>Item</color> : Turns into a pet item after being used\\<color=ff0000>Warning : A user may own multiple eggs of pets, </color>\<color=ff0000>but only 1 pet may be equipped at once. After turning into a pet, </color>\<color=ff0000>it cannot go back to an egg. </color>
+}
+
+code 60097 #Description of Ariel
+{
+<NAME>, a cute little pet, \wants to have an awesome adventure while traveling \Haran with its owner.\\<color=f000ff>Usage time: 30 days</color>\\<color=ffcc00>Optional socket item</color> : Equip on optional socket window.\\<color=ff0000>Warning : Pet's life is applied the moment it is hatched.</color>\<color=ff0000>The pet can be traded before it hatches. After it hatches, however, </color>\<color=ff0000>it only belongs to the owner. It cannot be</color>\<color=ff0000>traded.</color>
+}
+
+code 60098 #Description of Ariel in sleep
+{
+Current pet <NAME> is in sleeping state. \ You can use Ocarina of Awakening to wake <NAME> up \from deep sleep.<color=ff0000> </color>\\<color=ffcc00>Optional socket item</color> : Equip on optional socket window.\\<color=ff0000>Warning: A pet in sleeping state can be awakened by \using </color>\<color=ff0000>Ocarina of Awakening. You cannot summon a pet </color>\<color=ff0000>who is sleeping, and some features will </color>\<color=ff0000>not be available.</color>
+}
+
+</cate>
+

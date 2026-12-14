@@ -1,0 +1,76 @@
+<window>
+	name			test_manWnd
+	enable			true
+	visible			true
+	layer			100
+	rect			0 0 284 109
+	titlerect		0 0 259 30
+	<panel>
+		id			pan_bg
+		enable		true
+		visible		true
+		layer		10
+		rect		0 0 284 109
+		<image>
+			key		none
+			screen	msgbox02
+			index	130
+		</image>
+	</panel>
+	<label>
+		id			lbl_text
+		enable		true
+		visible		true
+		layer		100
+		align		center
+		rect		20 46 240 20
+		<title>
+			color		ffffffff
+			fontIndex	3
+		</title>
+	</label>
+	<button>
+		id			btn_exit
+		enable		true
+		visible		true
+		layer		100
+		rect		259 3 21 21
+		<image>
+			key		none
+			screen	mainbar_minimap
+			index	100
+		</image>
+		<image>
+			key		over
+			screen	mainbar_minimap
+			index	101
+		</image>
+		<image>
+			key		down
+			screen	mainbar_minimap
+			index	102
+		</image>
+	</button>
+	<button>
+		id			btn_cancel
+		enable		true
+		visible		true
+		layer		100
+		rect		93 69 94 32
+		<image>
+			key		none
+			screen	msgbox03
+			index	30
+		</image>
+		<image>
+			key		over
+			screen	msgbox03
+			index	31
+		</image>
+		<image>
+			key		down
+			screen	msgbox03
+			index	32
+		</image>
+	</button>
+</window>

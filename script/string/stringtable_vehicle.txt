@@ -1,0 +1,242 @@
+<cate> 2005
+code 1
+{
+You do not currently have a mount.
+}
+
+code 2
+{
+You may not open an individual shop while mounted.
+}
+
+code 3
+{
+Cannot request a duel while mounted.
+}
+
+code 4
+{
+Action not permitted while mounted. 
+}
+
+code 5
+{
+You cannot move there while mounted.
+}
+
+code 6
+{
+You cannot use the mount in this area.
+}
+
+code 7
+{
+Waiting to use the mount.
+}
+
+code 8
+{
+Waiting to dismount.
+}
+
+code 11
+{
+You do not have a mount.
+}
+
+code 12
+{
+You cannot use a mount in this area.
+}
+
+code 13
+{
+You are already mounted.
+}
+
+code 14
+{
+Failed to mount the creature.
+}
+
+code 15
+{
+Failed to dismount.
+}
+
+code 16
+{
+Mount (J)
+}
+
+code 17
+{
+You may not open an individual shop while mounted.
+}
+
+code 18
+{
+You cannot request a duel while mounted.
+}
+
+code 19
+{
+You cannot trade during the wait time.
+}
+
+code 20
+{
+You cannot use the Cash Shop while mounted.
+}
+
+code 21
+{
+You cannot use the shop while mounted.
+}
+
+code 22
+{
+You cannot get mount while moving.
+}
+
+code 23
+{
+You cannot use skills while mounted.
+}
+
+code 24
+{
+You cannot use your mount while fishing.
+}
+
+code 25 #Attempts to fish while using a mount
+{
+You may not fish while riding a mount.
+}
+
+code 26 #Attempts to use a mount while disarming the pet
+{
+<font=6>You may not summon or unsummon a mount</font>
+<font=6>while doing other activities.</font>
+}
+
+code 30 #road found successfully
+{
+You will be moved to the selected location.
+}
+
+code 31 #road look up failed: buffer over
+{
+You cannot be moved to the selected location.
+}
+
+code 32 #road look up failed: unable to move
+{
+You may not move to the selected location.
+}
+
+code 33
+{
+You cannot move; the distance is too great.
+}
+
+code 34 #road look up failed: time expired
+{
+<font=6>You failed to move because the look up time</font>
+<font=6>has expired.</font>
+}
+
+code 62001
+{
+A racehorse from Foreign Realm that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 01 Day</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62002
+{
+Mount item [Lymparks]\\<color=F000FF>Usage Time: 00 Day</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62003
+{
+A beautiful fox that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 01 Day</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62004
+{
+Mount Item [Alludra]\\<color=F000FF>Usage Time: 00 Day</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62005
+{
+A trained beast that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 01 Day</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62006
+{
+Mount Item [Bellum]\\<color=F000FF>Usage Time: 00 Day</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62007
+{
+A racehorse from Foreign Realm that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 15 Days</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62008
+{
+A beautiful fox that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 15 Days</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62009
+{
+A trained beast that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 15 Days</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62010
+{
+A racehorse from Foreign Realm that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 30 Days</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62011
+{
+A beautiful fox that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 30 Days</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62012
+{
+A trained beast that increases the character's movement speed by 25%\\<color=F000FF>Usage Time: 30 Days</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62013 #Aquira Latis
+{
+A beautiful creature that will increase the
+character's movement speed by 30%. 
+
+<color=f000ff>Usage Time: 30 Days</color>
+
+<color=ffcc00>Option Socket Item</color> : Equip it in the option
+socket window.
+
+<color=ff0000>Warning :</color> There are areas where mounts
+cannot be used.
+And since this item only belongs to the owner, 
+it cannot be traded.
+
+}
+
+code 62501
+{
+A racehorse from Foreign Realm that increases the character's movement speed by 28%\\<color=F000FF>Usage Time: Until the game service is terminated</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62502
+{
+A beautiful fox that increases the character's movement speed by 28%\\<color=F000FF>Usage Time: Until the game service is terminated</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+code 62503
+{
+A trained beast that increases the character's movement speed by 28%\\<color=F000FF>Usage Time: Until the game service is terminated</color>\\<color=FFCC00>Option Socket Item</color> : Equip in the option socket window.\\<color=FF0000>Warning :</color> There can be areas where the\Mount cannot be used, and it cannot be\traded since this item only belongs to buyer.
+}
+
+</cate>
+

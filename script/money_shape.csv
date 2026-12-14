@@ -1,0 +1,6 @@
+Index,game/mesh,tpack,effect,inv/mesh,tpack,skel,anim,time,twoside,field/mesh,tpack,twoside,X,Y,Z,scale,rot-dir,degree,effect
+0,,,0,,,,,0,true,Object\Money\money_01.mesh,Object\Money\money_01.tpack,True,0,0.2,0,1,y,0,4
+1,,,0,,,,,0,true,Object\Money\money_02.mesh,Object\Money\money_02.tpack,True,0,0.2,0,1,y,0,4
+2,,,0,,,,,0,true,Object\Money\money_03.mesh,Object\Money\money_03.tpack,True,0,0.2,0,1,y,0,4
+3,,,0,,,,,0,true,Object\Money\money_04.mesh,Object\Money\money_04.tpack,True,0,0.2,0,1,y,0,4
+4,,,0,,,,,0,true,Object\Money\money_05.mesh,Object\Money\money_05.tpack,True,0,0.2,0,1,y,0,4

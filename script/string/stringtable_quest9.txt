@@ -1,0 +1,1826 @@
+<cate> 1290
+code 1
+{
+[LV 10] Master of Fishing
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Grey Mullet</color></font>
+
+Well, that was a long f8cking day reeling in those sons of
+bitches. Guess I've got a bit of sashimi though. Nothing
+like sashimi after a long day of fishing, eh?
+}
+
+</cate>
+
+<cate> 1291
+code 11
+{
+Grey Mullet
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Master of Fishing
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Grey Mullet
+
+<color=c1c1ff><font=4>Details</color></font>
+Bait is expensive, but hey, I'll will hook you up 
+with some if you catch <color=fdb602>5 grey mullets</color>.
+Hook you up... get it? I'm such a riot. 
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/ 5 grey mullets.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>10 Small Baits</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Grey Mullet</color></font>
+
+Bait sure helps when you're trying to catch
+<color=fdb602>grey mullets</color>.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/ 5 grey mullets.
+}
+
+code 201
+{
+[message]You've caught all the grey mullets.
+}
+
+code 1000
+{
+Fishing takes practice. You need to feel the reel,
+you know? Mind the line. Be one with the rod
+and two with the hook. Three with the fish and
+you're ready to book. Anyway, come back when 
+you've tossed a few more casts from your ass. 
+Haha.
+
+<color=fdb602>[Req. Level] Level 10</color>
+}
+
+code 1100
+{
+Hey, if you don't want the bait, just say so.
+Otherwise, drop some of that crap you're 
+carrying.   
+}
+
+code 1500
+{
+XX month, XX day.
+
+I pulled in 5 of those little grey bastards today.
+Weather was so-so, I've got the sh*ts from some
+bad sashimi, so that sucks, but it worked out, 
+I guess.  
+
+Fish Caught so Far
+You've caught <COUNT1>/ 5 grey mullets.
+}
+
+code 10000
+{
+Alrighty then. A right angler you fancy
+yourself? Ready to try some real fishing?
+Let's do it then. 
+
+Go catch 5 grey mullets. Come back and I'll
+give you some bait on the house. Some of 
+the really smelly stuff. You'll love it...
+
+
+
+}
+
+code 10001
+{
+I'll hook those dirty little f8ckers.
+}
+
+code 10002
+{
+Eh, I'd rather not.
+}
+
+code 10010
+{
+That's the spirit! Come on back when you
+catch those little bastards. Maybe we can
+fry the little suckers up.  
+}
+
+code 10020
+{
+Doesn't matter to me. But when you're
+starving on some deserted island and can't
+catch a f8cking fish, you'll wish you'd listened
+to me.  
+}
+
+code 11000
+{
+They're biting today, or my toes aren't covered
+with warts.
+}
+
+code 12000
+{
+Don't tell me your stupid ass sold the fishing
+journal. You need it to log the fish you've killed
+and to tell you what you should be fishing for.
+Retard.
+Hmm...
+}
+
+code 20000
+{
+You're a born fisher, I knew it straight off!
+Grey mullets aren't the easiest thing in the
+world to catch, Trieste knows.
+
+
+
+}
+
+code 20001
+{
+Thanks, buddy. Have a good one.
+}
+
+</cate>
+
+<cate> 1300
+code 1
+{
+[Lv 85] The Oath
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Goblet of Blood</color></font>
+
+It is good to find myself in the favor of the Saint of
+Blades. Though I am now an enemy of both Incar and
+Azure alike, the Saint will have his revenge, and I with
+him.
+
+<color=c1c1ff><font=4>The Traitor</color></font>
+
+I was ordered to assassinate that traitorous sonofabitch,
+Carbon.
+Unfortunately, the motherf8cker was dead before I got
+there.
+
+<color=c1c1ff><font=4>Letter from Baron</color></font>
+
+Goddamn, those Drakes were a major pain in the ass.
+
+F8cking giant bugs all over the place the whole damn time
+too. F8cked up grunt work for the new guy is what it is.
+}
+
+</cate>
+
+<cate> 1301
+code 11
+{
+Goblet of Blood
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Oath
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Goblet of Blood
+
+<color=c1c1ff><font=4>Details</color></font>
+Baron has asked you to find a traitor.  
+
+<color=fdb602>Bingo</color> in <color=fdb602>Requies</color> has further instructions for you.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Bingo.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=fdb602>[You will be given your rewards below after </color>
+<color=fdb602>finishing the</color> <color=fdb602>last quest.]</color>
+Select one of:
+<color=00ff00>Heaven Gold Necklace</color>
+<color=00ff00>Trail Gold Ring</color>
+<color=00ff00>Trail Indigo Ring</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Goblet of Blood</color></font>
+
+It is good to find myself in the favor of the
+Saint of Blades. Though I am now an enemy of
+both Incar and Azure alike, the Saint will have
+his revenge, and I with him.    
+<color=c1c1ff></color>
+}
+
+code 100
+{
+You know you can't go further without more
+experience. Level up.
+}
+
+code 1000
+{
+There's always a choice in every adventure. 
+The choice is continue and die, or make the 
+wise choice and come back when you're 
+somewhat likely to survive. Maybe that day 
+will come yet. For now, you aren't worthy
+of the honor this task would bestow.
+
+<color=fdb602>[Req. Level] Level 85</color>
+}
+
+code 10000
+{
+Finally, one as drenched in blood as a son of
+the Saint of Blades should be. You have begun
+to master the Art of Death, and many are the
+bloody corpses you have left along your path.
+The Saint sees. He knows. The tip of his blade
+points to you even now. It is time to learn 
+the Art of Vengeance.
+
+To you, in honor of the blood you have shed, 
+it is offered a place among the
+White Blades, that most holy of all
+brotherhoods. The blade of the Saint is held
+out for you to grasp, but know this: 
+We do not walk the path of The Incar or The
+Azure Order. They are now and ever will
+be our enemies.  
+
+To drink from The Goblet of Blood binds you to
+eternal enmity with The Incar, The Azure,
+Abaddon and his minions, and all who would
+stand against or betray the Saint of Blades.  
+
+I have spoken truth. Will you accept the path
+of vengeance?
+
+
+
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10010
+{
+You have taken a holy oath. What is done now
+cannot be undone. Your allegiance is to The
+Saint of Blades and no other.  
+
+Repeat after me:
+My blood for his will
+My life for his honor
+My soul for his service
+My path is vengeance 
+My death is my duty should I ever stray from 
+this path. 
+
+You are one of us now. The White Blades
+welcome you. Now you will prove your fealty
+to The Saint and spill the blood of man.
+
+
+
+}
+
+code 10011
+{
+Blood is Blood. Vengeance is Vengeance.
+}
+
+code 10012
+{
+I drank the Goblet of Blood. Gag... Enough.
+}
+
+code 10100
+{
+The White Blades have long endured this harsh
+realm. It was we who named this place
+Revenge, for that is the meaning of our lives.
+For vengeance bears the cold, it bears hunger, 
+it bears loneliness, it bears solitude. Soon... 
+sooner than even the thrice-damned Incar
+suspect, the Saint of Blades will awaken and 
+his sword will shine like the morning sun even 
+as it cleaves flesh and sinew like wheat before
+a bloody scythe.
+
+The Azure and Incar abandoned us in our
+moment of greatest need. The whore goddess
+Trieste left the Saint of Blades to stand alone
+against the might of the Black Army and all the
+legions of Abaddon. Only the White Blades
+stood with him. We abhor traitors, even more
+than we revile the foulest Pitborn of the Abyss.
+There shall be no forgivenesss but death.  
+
+Go see our brother, Bingo, on the shores of
+Requies. He will direct you to one who has
+dared to betray us. He will tell you what 
+must be done. 
+}
+
+code 10200
+{
+You have pledged your blood to the Saint of
+Blades; there is no choice but to bend your
+knee to his will! I do not ask, I command by
+the power of your oath. 
+
+Obey or die here and now.
+
+
+
+}
+
+code 10201
+{
+I'll do it. Take a chill pill... haha. 
+}
+
+code 11000
+{
+Go to Requies and find our brother in blood,
+Bingo.
+F8ck, I hate that name.
+Bingo? I'd be a real case if I had to grow up with
+a name like that. Seriously. What the hell were
+his
+parents thinking?
+
+Just find him. Tell him "Bingo... I found you." He'll
+get a chuckle out of it. Or he'll bury a steel point
+in your ass.
+
+Enough jocularity. You'll find that we of the
+White Blades are not overly prone to humor.
+Comes with the territory. Vengeance isn't funny
+until your enemy is bleeding to death. Then it's a
+riot.
+
+Go ask Bingo to show you where the traitor
+hides.
+}
+
+code 20000
+{
+You have sworn the oath. Its mark is plain for
+those who can see it. You will deal with the 
+betrayer. He hides in Avalon, so that is where 
+we must go to root him out. You will carve him
+like a craven carrot.
+
+
+
+}
+
+code 20001
+{
+Who is this betrayer?
+}
+
+</cate>
+
+<cate> 1302
+code 11
+{
+The Traitor
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Oath
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Traitor
+
+<color=c1c1ff><font=4>Details</color></font>
+Bingo told you about a traitor named Carbon.  
+Find him and kill him.  
+Then, come back with evidence that he's dead.
+
+Go to <color=fdb602>Avalon</color>, kill <color=fdb602>Carbon</color> and come back to <color=fdb602>Bingo</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Carbon.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=fdb602>[You will receive one of the rewards below after </color>
+<color=fdb602>finishing the last quest.]</color>
+Select one of:
+<color=00ff00>Heaven Gold Necklace</color>
+<color=00ff00>Trail Gold Ring</color>
+<color=00ff00>Trail Indigo Ring</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Goblet of Blood</color></font>
+
+It is good to find myself in the favor of the Saint of
+Blades. Though I am now an enemy of both Incar and
+Azure alike, the Saint will have his revenge, and I with
+him.
+
+<color=c1c1ff><font=4>The Traitor</color></font>
+
+I was ordered to assassinate that traitorous sonofabitch,
+Carbon.
+Unfortunately, the motherf8cker was dead before I got
+there.
+<color=c1c1ff></color>
+}
+
+code 110
+{
+A full inventory is a sad thing. It stops you from
+going forward.
+}
+
+code 1100
+{
+Note to self... My inventory's full. I need to drop
+something so I can take the sword.
+}
+
+code 10000
+{
+Carbon was once the most mighty and deadly of
+the White Blades. His sword arm never tired and
+rivers of blood flowed from its blade as he
+served
+the sleeping Saint. The best among us, was he.
+And, like all of us, he waited for the sleeper to
+awaken.
+Long did he serve, and long did he wait.
+
+And to he, so strong and so proud, the
+corruption
+crept in. Why, he thought, should I wait and not
+take command of these men around me?
+Of all the warrior blades in Haran, am I not the
+most skilled and brave? These men will follow me,
+not the old, sleeping man who will not awaken.
+
+And so he fumed and fretted over his lust for the
+power he believed he deserved until, in his
+eventually madness he did the unthinkable. He
+made a pact with our sworn enemies, the
+betrayers... the Incar.
+
+The Incar, foul witches that they are, would
+rather see our noble Saint of Blades dead than
+face his vengeance. And as it is so often, the
+price
+of treachery is more treachery, and thus was
+Carbon, betrayer, to be the betrayed in his turn.
+
+For the Incar, who professed friendship and
+cooperation, only intended to steal the
+knowledge
+of how to betray the Saint, and had no honor in
+their pact. Cowards.
+
+Bitch-spawn of the worse hell dogs that ever
+emerged from the Abyss. Not wanting to do their
+own dirty deeds, claiming that they "never shed
+the blood of mortals unless forced to do so,"
+they
+put a price on the head of Carbon after they had
+gained the knowledge they sought.
+
+Carbon, unable to defy the Incar alone, and
+shamed
+before his bretheren in the White Blades, fled to
+Avalon and sought to hide. Oh, what an ignoble
+fate awaits the proud and the unfaithful.
+
+Go then to Avalon and spill his traitorous blood.
+Then return to me with proof of his death. We
+will the weep for the fallen hero and rejoice in
+our vengeance.
+
+
+<color=fdb602>[Careful, you'll be warped right away when you</color>
+<color=fdb602>click "accept."]</color>
+
+
+
+}
+
+code 10001
+{
+I'll skewer the douchebag.
+}
+
+code 10002
+{
+Later. That White Blade food gave me the sh*ts.
+}
+
+code 10010
+{
+Do not return without proof that the traitor is
+dead. Do your duty to the Saint who sleeps.   
+}
+
+code 10020
+{
+Fool. You cannot deny that which the Saint
+asks of you. The Oath of the White Blades
+binds you.  
+
+Bring me proof of Carbon's death and 
+be off with you.
+
+
+
+}
+
+code 10021
+{
+You don't have to get all uptight about it.
+}
+
+code 11000
+{
+Why have you come back here without killing
+that treacherous dog, Carbon?
+If you want to go back to Avalon, you must
+pay the price.  
+}
+
+code 15000
+{
+This son of a bitch is already dead. That's a
+f8cking problem. Or maybe not. How are any of
+those White Blade motherf8ckers going to know I
+didn't end this sorry sack of lizard guts?
+
+And lookie here, a sword with his name engraved
+on it. If that' doesn't satisfy that Bingo goon,
+then I might just use it on him.
+
+
+
+}
+
+code 15001
+{
+Go ahead. Pick up the sword.
+}
+
+code 16000
+{
+F8ck, but I wish I would have had the chance
+to skewer the poor fool myself.
+I wonder who did it.
+}
+
+code 20000
+{
+Did he beg for mercy? Did he scream? If only I
+could have been there to see that betraying 
+bastard breathe his last. What proof do you 
+have of his demise?
+
+
+
+}
+
+code 20001
+{
+The broken sword of the traitor.
+}
+
+</cate>
+
+<cate> 1303
+code 11
+{
+Letter from Baron
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Oath
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Letter from Baron
+
+<color=c1c1ff><font=4>Details</color></font>
+According to Baron's letter, Carbon was trying to 
+cut a deal with the drakes to summon all the dead 
+souls of the White Blades that have passed in 
+battle. If that half-mad fool thought of it, 
+someone else is bound to come up the same 
+scheme.  
+
+Go to <color=fdb602>Avalon Island</color>, kill <color=fdb602>100 Drakes</color>, and return 
+to Bingo.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Drakes.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+Select one of:
+<color=00ff00>Heaven Gold Necklace</color>
+<color=00ff00>Trail Gold Ring</color>
+<color=00ff00>Trail Indigo Ring</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Goblet of Blood</color></font>
+
+It is good to find myself in the favor of the Saint of
+Blades. Though I am now an enemy of both Incar and
+Azure alike, the Saint will have his revenge, and I with
+him.
+
+<color=c1c1ff><font=4>The Traitor</color></font>
+
+I was ordered to assassinate that traitorous sonofabitch,
+Carbon.
+Unfortunately, the motherf8cker was dead before I got
+there.
+
+<color=c1c1ff><font=4>Letter from Baron</color></font>
+
+Goddamn, those Drakes were a major pain in the ass.
+
+F8cking giant bugs all over the place the whole damn time
+too. F8cked up grunt work for the new guy is what it is.
+}
+
+code 110
+{
+Even a mighty hero can't carry everything, and
+your inventory is maxed out.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Drakes.
+}
+
+code 201
+{
+[message]You've killed all Drakes.
+}
+
+code 1100
+{
+You can't even fit a f8cking letter in your sack,
+fool. What the hell are you keeping in there?
+}
+
+code 10000
+{
+It says "Carbon"... engraved right on the blade.  
+This sword was a gift from the Saint himself. 
+Impressive! 
+
+Oh, you might want to know about this. 
+A letter came from Baron while you were away.
+If he sent it to this godsforsaken place, it is 
+probably worth reading. 
+If you're not too busy, of course. 
+
+
+
+}
+
+code 10001
+{
+Yeah, yeah. Quit yapping and hand it over.
+}
+
+code 10010
+{
+Here 
+Read it, and talk to me after you're done.
+
+<color=fdb602>[You can read the letter anytime while you are</color>
+<color=fdb602>on the quest. To read the text, right click on</color>
+<color=fdb602>the item.]</color>
+
+
+
+}
+
+code 10011
+{
+Read the letter already.
+}
+
+code 10100
+{
+Letter from Baron:
+
+May this letter find you well, oathbound of the
+White Blades. And may it find you freshly 
+blooded with the traitor's corpse still warm and 
+twitching. Vengeance is life to the White Blades, 
+and traitors must pay the ultimate price.
+
+Treachery has a way of reaching out from the 
+grave, however, and Carbon's treachery has 
+opened up a can of works... or to be more 
+specific, a can of drakes, of which you must be 
+made aware.
+
+
+
+}
+
+code 10101
+{
+Can't stop here. Turn the page.
+}
+
+code 10110
+{
+We all thought that Carbon had run, craven and
+alone, to hide from the wrath of the Incar, but
+perhaps we should have known better. For Carbon
+was not known for cowardice, even if his loyalty
+had surely evaporated. He did not flee to Avalon to
+hide, you see, but for a far more nefarious
+purpose.
+
+You may not know this, but the dread island of
+Avalon is magical in many ways, and for our
+purposes, it is the place where the souls of fallen
+White Blades go to await their resurrection when
+the Saint of Blades does finally awaken.
+
+Every White Blade who has ever died true to his
+oath will return on that day and claim vengeance
+in the last war.
+
+But there's a problem. There are also the Drakes.
+
+
+
+
+}
+
+code 10111
+{
+Don't stop now! Next page
+}
+
+code 10112
+{
+What was that? Previous page
+}
+
+code 10120
+{
+The Drakes, you see, are the soulcatchers. 
+They can pull a soul from the purgatory they 
+inhabit and bring them back among the living. 
+We believe that is what the traitor was about 
+when he fled to Avalon. 
+
+Nobody knows, if the oathbreaker has truly been 
+dispatched, what he intended, but we think he 
+meant to form some alliance with the Drakes to 
+bring back the fallen White Blades as his own 
+private army, to defy the Saint and the living 
+order, and to wage his own private war on all 
+his enemies. Perhaps he actually believed he was 
+doing something useful, arrogant fool that he had 
+become, but it is not for such as he to usurp the 
+position of the Saint. Only the Saint may know 
+the time when the great war may be fought. 
+
+If Carbon had succeded, however, nothing could 
+have stopped him, and so the danger was very 
+real. I pray to the Saint that you have succeeded 
+in your mission, and I have yet one more duty for 
+you to perform in the name of the 
+Saint of Blades. If he thought of it, someone 
+else might also scheme along the same lines. 
+
+We must take some action. 
+
+
+
+}
+
+code 10121
+{
+I hope he gets to the point soon. Next page
+}
+
+code 10122
+{
+What was that? Previous page
+}
+
+code 10130
+{
+You must realize that it is only the Way of the 
+White Blade by which Haran can be saved.  
+It is our mission that will save humanity and only 
+the White Blades can prevail over the enemies 
+of life. 
+
+Drakes are not intelligent, nor do they scheme 
+and plot. They think nothing of their abilities, but 
+use them rarely out of curiosity. They would 
+never be a threat to us if not prompted from 
+another source. 
+
+
+
+}
+
+code 10131
+{
+So? Let's get to the point, ok? Next page
+}
+
+code 10132
+{
+I already forgot what he said. Previous page
+}
+
+code 10140
+{
+Right now, we have determined that the Drakes
+must not be too numerous at any given time, and
+that we must control their numbers for the
+safety of Haran. Realizing the threat they could
+pose, it is but a necessity for a higher purpose.
+You are a killer. That is your skill, and so you will
+not mind, I am certain, if we charge you with the
+duty of killing 100 of the Drakes to preserve the
+future of the White Blades and of Haran itself. If
+we can reduce them by 100, it will disrupt their
+breeding patterns, and from then on we can
+control their populations.
+
+So, back to Avalon with you, comrade of the blade.
+Bingo will help you on your way.
+
+
+
+}
+
+code 10141
+{
+Longwinded bastard. But ok.
+}
+
+code 10142
+{
+Lemme get this straight. Previous page
+}
+
+code 10200
+{
+I should have known Carbon didn't flee to Avalon 
+by mere chance. 
+A traitor, but cunning and ambitous. I will send 
+you, but just this once. If you come back
+without fulfilling your duty to the Saint, you'll
+have to pay to go back. 
+Best for you if you get the job done at once.
+
+
+
+}
+
+code 10201
+{
+So send me already.
+}
+
+code 11000
+{
+Drakes abound in the south of Avalon.  
+}
+
+code 12000
+{
+This is the only copy of the letter.
+Be careful with it and bring it back after you've
+killed enough Drakes.  
+
+[You can't continue the quest if you sell the
+quest item.
+If you do lose the letter, resign the quest and get
+reassigned.]
+
+
+
+}
+
+code 12001
+{
+I'm ready. What are you waiting for?
+}
+
+code 13000
+{
+Letter from Baron:
+
+May this letter find you well, oathbound of the
+White Blades. And may it find you freshly blooded
+with the traitor's corpse still warm and
+twitching. Vengeance is life to the White Blades,
+and traitors must pay the ultimate price.
+
+Treachery has a way of reaching out from the
+grave, however, and Carbon's treachery has
+opened up a can of works... or to be more specific,
+a can of drakes, of which you must be made
+aware.
+
+We all thought that Carbon had run, craven and
+alone, to hide from the wrath of the Incar, but
+perhaps we should have known better. For Carbon
+was not known for cowardice, even if his loyalty
+had surely evaporated. He did not flee to Avalon to
+hide, you see, but for a far more nefarious
+purpose.
+
+You may not know this, but the dread island of
+Avalon is magical in many ways, and for our
+purposes, it is the place where the souls of fallen
+White Blades go to await their resurrection when
+the Saint of Blades does finally awaken.
+
+Every White Blade who has ever died true to his
+oath will return on that day and claim vengeance
+in the last war.
+
+But there's a problem. There are also the Drakes.
+
+The Drakes, you see, are the soulcatchers. They
+can pull a soul from the purgatory they inhabit
+and bring them back among the living. We believe
+that is what the traitor was about to do when he
+fled to Avalon.
+
+Nobody knows, if the oathbreaker has truly been
+dispatched, what he intended, but we think he
+meant to form some alliance with the Drakes to
+bring back the fallen White Blades as his own
+private army, to defy the Saint and the living
+order, and to wage his own private war on all his
+enemies. Perhaps he actually believed he was doing
+something useful, arrogant fool that he had
+become, but it is not for such as he to usurp the
+position of the Saint. Only the Saint may know the
+time when the great war may be fought.
+
+If Carbon had succeded, however, nothing could
+have stopped him, and so the danger was very
+real. I pray to the Saint that you have succeeded
+in your mission, and I have yet one more duty for
+you to perform in the name of the Saint of
+Blades. If he thought of it, someone else might
+also scheme along the same lines. We must take
+some action.
+
+You must realize that it is only the Way of the
+White Blade by which Haran can be saved. It is our
+mission that will save humanity and only the White
+Blades can prevail over the enemies of life.
+
+Drakes are not intelligent, nor do they scheme and
+plot. They think nothing of their abilities, but use
+them rarely out of curiosity. They would never be
+a threat to us if not prompted from another
+source.
+
+Right now, we have determined that the Drakes
+must not be too numerous at any given time, and
+that we must control their numbers for the
+safety of Haran. Realizing the threat they could
+pose, it is but a necessity for a higher purpose.
+You are a killer. That is your skill, and so you will
+not mind, I am certain, if we charge you with the
+duty of killing 100 of the Drakes to preserve the
+future of the White Blades and of Haran itself. If
+we can reduce them by 100, it will disrupt their
+breeding patterns, and from then on we can
+control their populations.
+
+So, back to Avalon with you, comrade of the blade.
+Bingo will help you on your way.
+}
+
+code 20000
+{
+A true killer is the Saint's blessing. You have our 
+gratitude. 
+Choose your reward, and may it assist you in 
+your future duties for the White Blades.
+
+
+
+}
+
+code 20001
+{
+Heaven Gold Necklace
+}
+
+code 20002
+{
+Trail Gold Ring
+}
+
+code 20003
+{
+Trail Indigo Ring 
+}
+
+</cate>
+
+<cate> 10100
+code 11
+{
+To Chamber of Oread
+}
+
+code 10000
+{
+<center>OR..D</center>
+
+(There seems to be a device here.
+I guess I can get inside with this.)
+
+
+
+}
+
+code 10001
+{
+I think I'll try the doohicky.
+}
+
+code 10002
+{
+Better not mess with it.
+}
+
+code 10020
+{
+(Who knows what will happen if I f8ck
+with it. I'd better leave it alone.)
+}
+
+code 20000
+{
+<center>OR..D</center>
+
+(There seems to be a device here.
+I guess I can get inside with this.)
+
+
+
+}
+
+code 20001
+{
+Hey, I'll give it a go.
+}
+
+code 20002
+{
+Not sure about this. I better not.
+}
+
+code 20020
+{
+(Who knows what will happen if I f8ck
+with it. I'd better leave it alone.)
+}
+
+</cate>
+
+<cate> 1310
+code 1
+{
+[Lv 30] Conrad in Trouble
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Winter Wolves</color></font>
+
+I can't believe anything can actually survive in
+this place. It's colder than a Braken whore out
+there and twice as deadly. Maybe that's why it 
+was such a total pain killing those f8cking
+Penril Fighters. 
+Oh well, I suppose I'll be glad I did it when I get
+some feeling back in my fingers and toes.  
+
+<color=c1c1ff><font=4>Attack from Wolves</color></font>
+
+If I get one more f8cking arrow in my ass, I'm
+going to kill everyone in that temple myself.  
+}
+
+</cate>
+
+<cate> 1311
+code 11
+{
+Winter Wolves
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Conrad in Trouble
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Winter Wolves
+
+<color=c1c1ff><font=4>Details</color></font>
+Conrad is predicting the downfall of Parca Temple. 
+He's a Augur, after all, so he knows more than I 
+do. I'm told to slap the Penril around a bit to keep 
+them in line. No problem with that.
+
+Go to <color=fdb602>Haihaff</color> and kill 50 <color=fdb602>Penril Fighters</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Penril Fighters.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>2000 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Winter Wolves</color></font>
+
+I can't believe anything can actually survive in
+this place. It's colder than a Braken whore out
+there and twice as deadly. Maybe that's why it 
+was such a total pain killing those f8cking
+Penril Fighters. Oh well, I suppose I'll be glad I 
+did it when I get some feeling back in my fingers
+and toes.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Don't make me laugh. You could never complete
+this quest. Come back later.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Penril Fighters.
+}
+
+code 201
+{
+[message]You've killed all the Penril Fighters.
+}
+
+code 1000
+{
+The Augur see far and we see your death if you 
+pursue this task, wanderer. Come back when 
+your might and strength can match your 
+foolishness. 
+
+<color=fdb602>[Req. Level] Level 30</color>
+}
+
+code 10000
+{
+The Penril are nasty-tempered louts with big 
+weapons, never very nice. But in recent days 
+something's making them even nastier and more 
+disturbed than ever. have become more and 
+more vicious, and we Augur see that a greater 
+evil has begun to drive them. However, we are 
+oathbound not to use our powers to influence 
+events directly in the mortal realm. We are not
+prevented from enlisting help where we see 
+need, however. 
+
+Go and intimidate the Penril Fighters. Discourage 
+them, or I fear that the temple will fall before 
+their onslaught.
+
+
+
+}
+
+code 10001
+{
+Sure, they're nasty, but I'm worse.
+}
+
+code 10002
+{
+Sounds tragic. Let me know what happens.  
+}
+
+code 10010
+{
+The eyes of the Augur are upon you.  
+}
+
+code 10020
+{
+So be it. You mortals make your own choices.  
+}
+
+code 11000
+{
+Penril Fighters are scattered all over Haihaff.
+Beware the cold, stranger. Death by freezing, 
+they say, is not as unpleasant as other deaths, 
+but it is death nonetheless. 
+Sleep not in the frozen wastes.  
+}
+
+code 20000
+{
+Excellent, my child. You have served the
+your purpose. The Augur see all.
+
+
+
+}
+
+code 20001
+{
+My pleasure. Penril are way too annoying.
+}
+
+</cate>
+
+<cate> 1312
+code 11
+{
+Attack from Wolves
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Conrad in Trouble
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Attack from Wolves
+
+<color=c1c1ff><font=4>Details</color></font>
+The Penril Hunters are about to start an uprising
+and f8ck sh*t up in Haihaff.  
+Freakin' Penril can't take a hint.
+
+Kill 50 <color=fdb602>Penril Hunters</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Penril Hunters.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>3000 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Winter Wolves</color></font>
+
+I can't believe anything can actually survive in
+this place. It's colder than a Braken whore out
+there and twice as deadly. Maybe that's why it 
+was such a total pain killing those f8cking
+Penril Fighters. Oh well, I suppose I'll be glad I 
+did it when I get some feeling back in my fingers 
+and toes.  
+
+<color=c1c1ff><font=4>Attack from Wolves</color></font>
+
+If I get one more f8cking arrow in my ass, I'm
+going to kill everyone in that temple myself.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Penril Hunters.
+}
+
+code 201
+{
+[message]You've killed all the Penril Hunters.
+}
+
+code 10000
+{
+You did well against the Penril Fighers, 
+but in truth, they are weak sisters compared 
+with the Penril Hunters. 
+And now it is the Hunters who defy our peace 
+and safety. They have called you out, hero, 
+saying that you couldn't get within 10 feet of 
+one of them. They say they'll cut you down like 
+a diseased lizardman. 
+What do you say? Can you put the fear of the 
+White Lady into their hearts and vanquish 
+50 of them? 
+
+
+
+}
+
+code 10001
+{
+Cowards hide behind their bows. They're dead.
+}
+
+code 10002
+{
+No interest in becoming a pin cushion. Sorry.
+}
+
+code 10010
+{
+The Augur see far. Return to me when you
+have completed your task.  
+}
+
+code 10020
+{
+It is your choice which realigns the future.
+}
+
+code 11000
+{
+Penril Hunters are scattered all over Haihaff.
+They attack from distance, so ward yourself
+well.  
+}
+
+code 20000
+{
+You have put fear into them, and now the threat 
+against the temple is pushed back into the 
+reaches of time. The Augur see far. 
+Your work has had the desired effect
+
+
+
+}
+
+code 20001
+{
+Glad deal. Was there mention of a reward?  
+}
+
+</cate>
+
+<cate> 1320
+code 1
+{
+[Lv 55] Gorraine and Leopold's Alliance 1
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Balance</color></font>
+
+I love the way those things scream when you kill them.
+And it's nice to help some poor bastard out now and then.
+I hope they all rest in peace.
+}
+
+</cate>
+
+<cate> 1321
+code 11
+{
+The Balance
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Gorraine and Leopold's Alliance 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Balance
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=ffb602>You've killed <COUNT1>/100 Captain Parasites.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Crystal Gold Necklace</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Captain Parasites are to be the leaders of 
+Cerastine's army of parasites.  
+This must not be allowed to happen.  
+
+Kill <color=ffb602>100 </color><color=fdb602>Captain Parasites</color> and come back to 
+Leopold. 
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Balance</color></font>
+
+I love the way those things scream when you kill them.
+And it's nice to help some poor bastard out now and then.
+I hope they all rest in peace.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+You might reconsider this quest. You're a bit
+underpowered still.
+}
+
+code 110
+{
+Clear your inventory. How many times do you need
+to be reminded?
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Captain Parasites.
+}
+
+code 201
+{
+[message]You've killed all the Captain Parasites.
+}
+
+code 1000
+{
+I hate to see a hero die. Come back when you're 
+prepared.
+
+<color=ffb602>[Req. Level] Level 55</color>
+}
+
+code 1100
+{
+Question: Do you ever clear out your inventory? 
+Because if you don't, you will miss out on some
+of life's little treasures. Just a hint.
+}
+
+code 10000
+{
+The Augur see far. We measure the balance
+on the great scales. But we do not determine
+the outcome of the great wars. Even where 
+our own survival is in peril, we will not use
+our powers to alter reality. However, we see
+that which is corrupt and which brings evil
+into the world of Haran.  
+
+I've warned that fool Gorraine many a time,
+but he does not heed my warnings. Have you
+heard of Cerastine The Fallen? Her evil corrupts 
+mortal men and turns them in creatures of the 
+Abyss.
+Her most powerful minions can be found here in 
+Crespo. 
+They are called the Captain Parasites.  
+
+Captain Parasites are to be the commanders of 
+her army. And she is indeed building an army.  
+Man by man, one by one, it is her obsession to 
+corrupt every male soul in Haran. The Augur 
+cannot permit this. She is not born to this realm 
+and it is not hers to have. But neither can we 
+take direct action against her. 
+That is why we have selected you... 
+to do the Augur's bidding and protect your
+realm.
+
+It is a simple mission. Set the human souls 
+trapped within Captain Parasites free.
+
+
+
+}
+
+code 10001
+{
+Kill them, you mean. Not a problem.  
+}
+
+code 10002
+{
+Sounds creepy. Not into ghosts and stuff. I pass.
+}
+
+code 10010
+{
+Show no mercy. Thought they were once of your 
+realm, they are of Celestine's now, and only 
+death can release them.
+}
+
+code 10020
+{
+The Augur will not judge you. But there will
+come a time when your judgment will cut deeply 
+into your soul, and then you will have cause to 
+reflect on your errors in life.
+}
+
+code 11000
+{
+Celestine's power threatens to tip the scales. 
+We watch and we see. We know, but cannot
+act.
+If the balance of the scales of reality breaks, 
+it may be so forever.  
+}
+
+code 20000
+{
+Well have you served your realm and the
+purpose
+of the Augur. Balance is maintained and the
+souls
+of the damned have been returned to their final
+rest. Please accept a small reward for your
+service.
+
+
+
+}
+
+code 20001
+{
+Easy work. I'll be around if you need me.
+}
+
+</cate>
+
+<cate> 1330
+code 1
+{
+[Lv 57] Gorraine and Leopold's Alliance 2
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Chaos in Crespo</color></font>
+
+Man, you try to help someone out and the
+thanks you get is more f8cking work. I guess I 
+asked for it. I said I'd be around. 
+Not sure I meant it though. F8ck. 
+Well, I guess I don't mind. 
+At least the Augur pay up, even if they do give 
+me the creeps.
+}
+
+</cate>
+
+<cate> 1331
+code 11
+{
+Chaos in Crespo
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Gorraine and Leopold's Alliance 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Chaos in Crespo
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=ffb602>You've killed <COUNT1>/100 Captain Frozen Giants.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+Select one of:
+<color=00ff00>Grief Gold Ring</color>
+<color=00ff00>Grief Indigo Ring</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Is there such a thing as doing your work too well? 
+Or can there be consequences even the freakin' 
+Augur don't foresee. 
+In killing the Captain Parasites, you f8cked up the 
+balance between them and their enemies, the 
+Captain Frozen Giants. 
+It's, like basic ecology, fool. 
+Now those frozen freaks of nature are wreaking 
+havoc all over the damned place. 
+You can guess what I am going to ask you!   
+
+Kill <color=ffb602>100 </color><color=fdb602>Captain Frozen Giants</color> and return to 
+Gorraine.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Chaos in Crespo</color></font>
+
+Man, you try to help someone out and the
+thanks you get is more f8cking work. I guess I 
+asked for it. I said I'd be around. Not sure I 
+meant it though. F8ck. Well, I guess I don't mind. 
+At least the Augur pay up, even if they do give 
+me the creeps.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+You're a bit too low for this quest.
+}
+
+code 110
+{
+How do you carry all that inventory? Maybe you
+could lighten your load.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Captain Frozen Giants.
+}
+
+code 201
+{
+[message]You've killed all the Captain Frozen Giants.
+}
+
+code 1000
+{
+The issue of your death is certain should you 
+proceed.  
+
+<color=ffb602>[Req. Level] Level 57</color>
+}
+
+code 1100
+{
+You f8cking moron. How can you not have
+figured out how to manage your inventory by
+now? Drop something and come back. Got it?
+}
+
+code 10000
+{
+You're the one who went around killing all those
+Captain Parasites for that douchebag Leoopold
+over there. Nice going. The Augur think they're 
+such hot sh*t. As me, I think they're in league 
+with Abaddon. What do you think of that? Eh?
+
+While he had you killing those little pussies, the
+Ellipses were summoning one Frozen Giant after
+another. It won't be long until they decide to
+kill us all and use our frozen corpses as some kind 
+of sick popsicle. Do a guy a favor and kill 'em 
+would you?
+
+
+
+}
+
+code 10001
+{
+Only because this popsicle image disturbs me.
+}
+
+code 10002
+{
+I think I've caught a slight chill. Maybe later.  
+}
+
+code 10010
+{
+The Captain Frozen Giants are hybrids of the 
+Frozen Giants you find in Revenge. If something 
+can get more evil, the dark magic of the Ellipses 
+has turned the ordinarily dangerous and 
+unpleasantly cold Frozen Giants into something 
+worse still. I guess I'd be pissed if I was a giant 
+and also frozen! 
+
+But, see, we didn't care if they spent their time 
+slaughtering Captain Parasites. 
+
+Doing us a favor, you know. Ehem... But now 
+that you've wiped out their favorite enemy, 
+the're looking in our direction. So here's the deal. 
+You made this mess, so go clean it iup. Kill a 
+bunch of these icy motherf8ckers and send them 
+back where they belong.
+}
+
+code 10020
+{
+Screw you. I'll laugh when you freeze to death.  
+}
+
+code 11000
+{
+I hate this f8cking job. I don't know why the
+hell I ever took it.  
+}
+
+code 20000
+{
+Well I'll be f8cked. Someone finally did
+something right around here. I guess I ought
+to give you something for being stupid enough
+to come here in the first place.
+
+
+
+}
+
+code 20001
+{
+Grief Gold Ring
+}
+
+code 20002
+{
+Grief Indigo Ring
+}
+
+</cate>
+

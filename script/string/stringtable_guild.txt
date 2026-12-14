@@ -1,0 +1,1245 @@
+<cate> 130
+code 1
+{
+Successfully created a guild. 
+}
+
+code 2
+{
+You have already joined another guild.
+}
+
+code 3
+{
+Not enough DIL to create a guild.
+}
+
+code 4
+{
+Not enough Exp. points to create a guild.
+}
+
+code 5
+{
+Not enough level to create a guild.
+}
+
+code 6
+{
+Not enough ranking to create a guild.
+}
+
+code 7
+{
+The guild name is already in use.
+}
+
+code 8
+{
+The guild name cannot be used.
+}
+
+code 9
+{
+Failed creating a guild.
+}
+
+code 10
+{
+Unknown server error while creating a guild
+}
+
+code 11
+{
+Guild announcement has been changed.
+}
+
+code 12
+{
+Guild does not exist.
+}
+
+code 13
+{
+You have no authority.
+}
+
+code 14
+{
+Server error.
+}
+
+code 15
+{
+Guild emblem has changed.
+}
+
+code 16
+{
+Successfully disbanded the guild.
+}
+
+code 17
+{
+Failed disbanding the guild.
+}
+
+code 18
+{
+Server error - guild disbandment
+}
+
+code 19
+{
+The user rejected joining the guild.
+}
+
+code 20
+{
+The user accepted joining the guild.
+}
+
+code 21
+{
+The user accepted joining the guild.
+}
+
+code 22
+{
+Sent a request to join the guild.
+}
+
+code 23
+{
+You are not in a guild.
+}
+
+code 24
+{
+You are not authorized to send the request.
+}
+
+code 25
+{
+Cannot find the selected user.
+}
+
+code 26
+{
+Selected user is already in another guild.
+}
+
+code 27
+{
+Guild invitation server error.
+}
+
+code 28
+{
+Successfully quit the guild.
+}
+
+code 29
+{
+Failed in quitting the guild.
+}
+
+code 30
+{
+Successfully expelled a member.
+}
+
+code 31
+{
+Failed to expel a member.
+}
+
+code 32
+{
+No guild members exist to be displayed as LOG OUT.
+}
+
+code 33
+{
+ has logged out.
+}
+
+code 35
+{
+Guild Master
+}
+
+code 36
+{
+Vice Guild Master
+}
+
+code 37
+{
+Guild Member
+}
+
+code 38
+{
+Online
+}
+
+code 39
+{
+Offline
+}
+
+code 40
+{
+Manage
+}
+
+code 41
+{
+Functions
+}
+
+code 42
+{
+Gld Name
+}
+
+code 43
+{
+Gld Level
+}
+
+code 44
+{
+<center>Do you wish to quit the guild?
+}
+
+code 45
+{
+<center>There has been an invitation from a guild.
+<center>Would you like to join that guild?
+}
+
+code 46
+{
+ has joined the guild.
+}
+
+code 47
+{
+ has declined join invitation.
+}
+
+code 48
+{
+Do you wish to send join invitation to ?
+}
+
+code 49
+{
+Do you wish to expel from the guild?
+}
+
+code 50
+{
+<NAME> is connected at 
+}
+
+code 51
+{
+
+}
+
+code 52
+{
+Mini List
+}
+
+code 53
+{
+Battle Status
+}
+
+code 54
+{
+Donate Adv
+}
+
+code 55
+{
+Quit
+}
+
+code 56
+{
+Set Privileges
+}
+
+code 57
+{
+Announcement
+}
+
+code 58
+{
+Announcements
+}
+
+code 60
+{
+You've been expelled from the guild.
+}
+
+code 61
+{
+You've quit from the guild.
+}
+
+code 62
+{
+ has connected.
+}
+
+code 63
+{
+ has been expelled from the guild.
+}
+
+code 64
+{
+ has quit from the guild.
+}
+
+code 65
+{
+That user is not connected to the game.
+}
+
+code 66
+{
+The guild does not exist.
+}
+
+code 67
+{
+That user is not the member of the guild.
+}
+
+code 68
+{
+You do not belong to any guilds.
+}
+
+code 69
+{
+Guild announcement has been changed.
+}
+
+code 70
+{
+Guild emblem has been changed.
+}
+
+code 71
+{
+Do you wish to disband the guild?
+}
+
+code 72
+{
+No guild exists
+}
+
+code 73
+{
+Could not find the guild member.
+}
+
+code 74
+{
+Change ranks
+}
+
+code 75
+{
+Expel
+}
+
+code 76
+{
+Whisper
+}
+
+code 77
+{
+Current Location
+}
+
+code 78
+{
+See Info
+}
+
+code 79
+{
+Appoint Guild
+}
+
+code 80
+{
+I appoint
+}
+
+code 81
+{
+<center>Please quit the guild first in order to delete
+<center>the character.
+}
+
+code 82
+{
+Cost for creating the guild has been spent.
+}
+
+code 83
+{
+Cost for changing the guild emblem has been spent.
+}
+
+code 84
+{
+Not enough DIL for changing the guild emblem.
+}
+
+code 85
+{
+Successfully changed names for ranks within the guild.
+}
+
+code 86
+{
+The guild does not exist.
+}
+
+code 87
+{
+You are not a member of the guild.
+}
+
+code 88
+{
+You are not authorized.
+}
+
+code 89
+{
+Server error
+}
+
+code 90
+{
+Successfully changed settings for privileges in the guild.
+}
+
+code 91
+{
+The guild does not exist.
+}
+
+code 92
+{
+You are not authorized.
+}
+
+code 93
+{
+Server error
+}
+
+code 94
+{
+Successfully changed rank names and privileges in the guild.
+}
+
+code 95
+{
+The guild does not exist.
+}
+
+code 96
+{
+You are not a member of the guild.
+}
+
+code 97
+{
+You are not authorized.
+}
+
+code 98
+{
+The guild member cannot change the guild master's name.
+}
+
+code 99
+{
+Server error
+}
+
+code 100
+{
+Successfully gave privileges.
+}
+
+code 101
+{
+The guild does not exist.
+}
+
+code 102
+{
+Cannot assign a rank to the guild master.
+}
+
+code 103
+{
+You do not have the authority to disband the guild.
+}
+
+code 104
+{
+You cannot join the guild because the maximum number has been met.
+}
+
+code 105
+{
+The guild master cannot quit.
+}
+
+code 106
+{
+You have no authority to request an expel.
+}
+
+code 107
+{
+You cannot expel the guild master.
+}
+
+code 108
+{
+Server DB error.
+}
+
+code 109
+{
+ has logged in.
+}
+
+code 110
+{
+ has joined the guild.
+}
+
+code 111
+{
+You cannot disband the guild when there are guild members left in the guild.
+}
+
+code 112
+{
+You have received an inappropriate rank.
+}
+
+code 113
+{
+Guild rank name(s) have been changed.
+}
+
+code 114
+{
+Guild authority setting(s) have been changed.
+}
+
+code 115
+{
+Guild rank name(s) and authority settings(s).
+}
+
+code 116
+{
+'s authority have been changed.
+}
+
+code 117
+{
+pc error
+}
+
+code 118
+{
+Changes about guild cannot be made due to guild server error.
+}
+
+code 119
+{
+The guild member to delete does not exist.
+}
+
+code 120
+{
+You have no authority to invite someone to join.
+}
+
+code 121
+{
+You have no authority to change the guild emblem.
+}
+
+code 122
+{
+Inappropriate authority rank.
+}
+
+code 123
+{
+You can change the name of guild master
+}
+
+code 124
+{
+but cannot change guild master's authority.
+}
+
+code 125
+{
+Authority name is empty.
+}
+
+code 126
+{
+You are trying to assign an inappropriate rank.
+}
+
+code 127
+{
+You cannot assign the guild master's authorities.
+}
+
+code 128
+{
+You cannot change the rank of the guild master.
+}
+
+code 129
+{
+Guild master, guild inviter
+}
+
+code 130
+{
+Successfully appointed a member as the guild master.
+}
+
+code 131
+{
+The user is not in the same channel, or is not connected to the game.
+}
+
+code 132
+{
+The appointee's level has to be at least 50.
+}
+
+code 133
+{
+The appointee is not in the game.
+}
+
+code 134
+{
+ has become the new guild master.
+}
+
+code 135
+{
+You do not have the right to join the staff chat.
+}
+
+code 136
+{
+You are not in "None" status.
+}
+
+code 140
+{
+Knight
+}
+
+code 141
+{
+Hunter
+}
+
+code 142
+{
+Magician
+}
+
+code 143
+{
+Summoner
+}
+
+code 144
+{
+Segnale
+}
+
+code 145
+{
+Warrior
+}
+
+code 146
+{
+Would you like to request the changed\authority setting?
+}
+
+code 147
+{
+Guild invitation failed because the user is busy.
+}
+
+code 148
+{
+Guild invitation failed because the user has blocked invitation.
+}
+
+code 149
+{
+Guild Master
+}
+
+code 150
+{
+Guild Invitee
+}
+
+code 151
+{
+Name
+}
+
+code 152
+{
+Name+
+}
+
+code 153
+{
+Name-
+}
+
+code 154
+{
+Rank
+}
+
+code 155
+{
+Rank+
+}
+
+code 156
+{
+Rank-
+}
+
+code 157
+{
+Class
+}
+
+code 158
+{
+Class+
+}
+
+code 159
+{
+Class-
+}
+
+code 160
+{
+Connect
+}
+
+code 161
+{
+Connect+
+}
+
+code 162
+{
+Connect-
+}
+
+code 163
+{
+Membrs
+}
+
+code 164
+{
+Adv.
+}
+
+code 165
+{
+Guild
+}
+
+code 166
+{
+Member Info
+}
+
+code 167
+{
+Title
+}
+
+code 168
+{
+Level
+}
+
+code 169
+{
+Change Rank
+}
+
+code 170
+{
+Please select the rank to change.
+}
+
+code 171
+{
+Modify
+}
+
+code 172
+{
+Reset
+}
+
+code 173
+{
+Register
+}
+
+code 174
+{
+Apply
+}
+
+code 175
+{
+The guild emblem effect is not applied right now.
+}
+
+code 176
+{
+Do you wish to delete guild emblem effect?
+}
+
+code 177
+{
+Successfully deleted guild emblem effect.
+}
+
+code 178
+{
+Donate
+}
+
+code 179
+{
+Donate Adventure Points to increase
+the Guild Point.
+}
+
+code 180
+{
+Current Guild Point.
+}
+
+code 181
+{
+Adventure Points in
+possession
+}
+
+code 182
+{
+Enter Adventure
+Points to donate
+}
+
+code 183
+{
+You can donate by unit of 1,000 Adventure
+Points. (1,000 Adventure Pts = 1 Guild Pts)
+}
+
+code 184
+{
+Guild Level
+}
+
+code 185
+{
+To raise the guild level to <GUILD_LEV>, <GUILD_POINT> Guild
+Points will be spent.
+
+Do you wish to raise the Guild Level to <GUILD_LEV>?
+}
+
+code 186
+{
+Cancel
+}
+
+code 187
+{
+Confirm
+}
+
+code 188
+{
+,000
+}
+
+code 189
+{
+Donated Adventure Points.
+}
+
+code 190
+{
+Raised the Guild Level.
+}
+
+code 191
+{
+You have been logged out after donating points.
+}
+
+code 192
+{
+You have selected more points to donate than your actual Adventure Points in possession.
+}
+
+code 193
+{
+Cannot connect to guild server.
+}
+
+code 194
+{
+Cannot exceed the max point.
+}
+
+code 195
+{
+The level up failed because of insufficient points.
+}
+
+code 196
+{
+Current guild level is the highest level.
+}
+
+code 197
+{
+ has donated
+}
+
+code 198
+{
+Adventure Points.
+}
+
+code 199
+{
+The guild level was raised to
+}
+
+code 200
+{
+
+}
+
+code 201
+{
+Guild level up confirmation window request failed..
+}
+
+code 202
+{
+<center>Rank Names can be maximum 8 letters.
+<center>New members will begin at rank 10.
+<center>Changes take effect only when you press "Apply".
+}
+
+code 203
+{
+Step
+}
+
+code 204
+{
+Rank
+}
+
+code 205
+{
+Change Rank
+}
+
+code 206
+{
+Invite to Guild
+}
+
+code 207
+{
+Announcement
+}
+
+code 208
+{
+Expel Member
+}
+
+code 209
+{
+Register/Mod
+}
+
+code 210
+{
+Change Rank
+}
+
+code 211
+{
+Use Stash
+}
+
+code 212
+{
+Set Authorities
+}
+
+code 213
+{
+See Stash
+}
+
+code 214
+{
+Look at Battle Conditions
+}
+
+code 215
+{
+See Info
+}
+
+code 216
+{
+View Position
+}
+
+code 217
+{
+Staff Chat
+}
+
+code 218
+{
+Invite to Join
+}
+
+code 219
+{
+Accept
+}
+
+code 220
+{
+Decline
+}
+
+code 221
+{
+Confirm Guild Emblem
+}
+
+code 222
+{
+Guild Name
+}
+
+code 223
+{
+<center>Please enter the Guild Name
+<center>you wish to create.
+<center>Guild Name can be maximum 
+<center><color=F4BE3D>20 letters</color>.
+}
+
+code 224
+{
+Appoint Guild Master
+}
+
+code 225
+{
+<center>To Appoint the Guild Mastership,
+        please enter '<color=F4BE3D>I appoint</color>'.
+}
+
+code 226
+{
+Quit Guild
+}
+
+code 227
+{
+Disband Guild
+}
+
+code 228
+{
+Yes
+}
+
+code 229
+{
+No
+}
+
+code 230
+{
+<center>You've selected the emblem above.
+<center>Would you like to register it?
+}
+
+code 231
+{
+Participate in Siege Battle
+}
+
+code 232
+{
+A guild participating in Siege Battle cannot be disbanded.
+}
+
+code 233
+{
+A guild participating in Siege Battle cannot change the guild emblem.
+}
+
+code 234
+{
+The guild mastership cannot be appointed while participating in Siege Battle.
+}
+
+code 235
+{
+You cannot quit from a guild inside the Seal Instance Dungeon.
+}
+
+code 236
+{
+Write Announcement
+}
+
+code 237
+{
+Send
+}
+
+code 238
+{
+Delete
+}
+
+code 300
+{
+Guild Mark
+}
+
+code 301
+{
+Chosen Mark
+}
+
+code 302
+{
+Background
+}
+
+code 303
+{
+Choice
+}
+
+code 304
+{
+Register
+}
+
+code 305
+{
+ : Type this to appoint the new Guild Master.
+}
+
+code 306
+{
+You need to enter (blank) to appoint the
+Guild Master.
+}
+
+code 307
+{
+Register
+}
+
+code 308
+{
+Select
+}
+
+code 309
+{
+Background
+}
+
+code 310
+{
+Selected Emblem
+}
+
+code 311
+{
+Guild Emblem
+}
+
+</cate>
+

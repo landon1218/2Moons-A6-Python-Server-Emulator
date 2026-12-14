@@ -1,0 +1,1082 @@
+<cate> 100
+code 1
+{
+Click on the location below to move to the
+corempathy tunnel.
+
+
+
+}
+
+code 100
+{
+<MAPNAME>
+}
+
+</cate>
+
+<cate> 200
+code 1
+{
+You may now register to participate in the
+Siege Battle...
+but I do not know if you qualify to participate.
+
+I will ask again.
+
+Do you want to register now?
+
+
+
+}
+
+code 100
+{
+Yes, I will register.
+}
+
+code 101
+{
+I will cancel the registration.
+}
+
+</cate>
+
+<cate> 300
+code 1
+{
+I wonder if you have endured the Seal Ritual?
+
+If you have completed the Seal Ritual, I will
+give you the seal that makes you eligible to
+enter Genoa Castle, the battlefield of heroes.
+
+I will ask again.
+Did you complete the Seal Ritual?
+
+
+
+}
+
+code 100
+{
+Yes, I have completed it.
+}
+
+code 101
+{
+I haven't completed it yet.
+}
+
+</cate>
+
+<cate> 400
+code 1
+{
+You are able to announce the time of Siege
+Battle.
+
+Once it is announced, you cannot change the
+time again.  Please choose the time carefully.
+
+Do you want to announce the time now?
+
+}
+
+code 100
+{
+Yes, I'll announce the time.
+}
+
+code 101
+{
+I'll announce it later.
+}
+
+</cate>
+
+<cate> 500
+code 1
+{
+You can see information related to the Siege
+Battle.
+Would you like to see that?
+
+
+
+}
+
+code 10
+{
+I don't have the assurance that you have what
+it takes to be a hero.
+
+To test your bravery, I would like to test you
+by enduring the Seal Ritual and coming back to
+me.
+
+Would you like to go through the Seal Ritual?
+
+
+
+}
+
+code 11
+{
+Yes.
+}
+
+code 12
+{
+I'm not ready yet.
+}
+
+code 100
+{
+I want to see the information.
+}
+
+code 101
+{
+I don't need it.
+}
+
+code 200
+{
+<set=150><SERVERNAME> : <CHANNELNAME>
+
+[Next Siege Battle Time]
+<NEXT_SIEGETIME>
+
+[Castle Owner Info]
+
+<overlab><img screen=guildbg index=<MARK_BG> width=40 height=40><img screen=guildicon index=<MARK_ICON> width=40 height=40></overlab><set=100>Guild Name : <color=76F756><ATTACKER_GUILD></color>
+<set=100>Castle Owner : <color=76F756><ATTACKER_NAME></color>
+
+[Status on Seal Ritual]
+<SIEGE_STATE>
+<SEAL_LIST>
+}
+
+code 201
+{
+<color=F9B600>20%02d %2d/%2d Sunday %02d:00</color>
+}
+
+code 202
+{
+<color=F9B600>Guilds that have completed Seal Ritual : </color>%d
+}
+
+code 203
+{
+Time for Siege Battle has not been announced
+yet.
+}
+
+code 204
+{
+NPC
+}
+
+code 205
+{
+Seal Ritual can be requested now.
+}
+
+code 206
+{
+
+--------------------------------
+
+<color=F9B600><GUILD_0></color>
+<color=F9B600><GUILD_1></color>
+<color=F9B600><GUILD_2></color>
+}
+
+code 207
+{
+Siege Battle has started.
+}
+
+code 208
+{
+Seal Ritual cannot be requested now.
+}
+
+code 300
+{
+This is not the Siege Channel.
+}
+
+</cate>
+
+<cate> 510
+code 1
+{
+Select the location below to respawn in that
+place.
+
+
+
+}
+
+code 2
+{
+Center of Inner Castle
+}
+
+code 4
+{
+Center of Outer Castle
+}
+
+code 7
+{
+Pendant of Spirit
+}
+
+code 8
+{
+Pendant of Earth
+}
+
+code 9
+{
+Pendant of Water
+}
+
+code 10
+{
+Pendant of Wind
+}
+
+code 11
+{
+Pendant of Fire
+}
+
+code 12
+{
+
+}
+
+</cate>
+
+<cate> 700
+code 1
+{
+[message]Registration for Siege Battle has been completed.
+}
+
+code 2
+{
+Siege Battle Registration fee has been charged.
+}
+
+code 3
+{
+Not enough DIL for registration.
+}
+
+code 4
+{
+You are not a guild member.
+}
+
+code 5
+{
+Only the guild master can register for Siege
+Battle.
+}
+
+code 6
+{
+Insufficient guild level.
+}
+
+code 7
+{
+You cannot register for Siege Battle.
+}
+
+code 8
+{
+You cannot register for Siege Battle now.
+}
+
+code 9
+{
+The server does not exist.
+}
+
+code 10
+{
+Insufficient guild members.
+}
+
+code 11
+{
+The registration has finished.
+}
+
+code 12
+{
+Registration Server Error.
+}
+
+code 13
+{
+[message]Siege Battle participation has been confirmed.
+}
+
+code 14
+{
+You were unable to meet the requirement for
+Seal Ritual.
+}
+
+code 15
+{
+You are unable to register for the seal.
+}
+
+code 16
+{
+This channel has not been set for Siege Battle.
+}
+
+code 17
+{
+The server for seal registration does not exist.
+}
+
+code 18
+{
+[message]Siege Battle registration has been cancelled because there is no more space for seal registration.
+}
+
+code 19
+{
+Failed to register for seal list.
+}
+
+code 20
+{
+Seal registration server error.
+}
+
+code 21
+{
+Guild emblem is required for seal registration.
+}
+
+code 22
+{
+Guild emblem is required for Siege registration.
+}
+
+code 23
+{
+You cannot register for Seal Ritual because of insufficient number of guild members.
+}
+
+code 29
+{
+The Siege Battle has already started.
+}
+
+code 30
+{
+Successfully changed the time for Siege Battle.
+}
+
+code 31
+{
+You are not a guild member.
+}
+
+code 32
+{
+Incorrect time input.
+}
+
+code 33
+{
+It is not the right time period to announce Siege
+Battle.
+}
+
+code 34
+{
+The person requesting for Siege Battle is not
+from the defending guild.
+}
+
+code 35
+{
+The person making the request is not the guild
+master.
+}
+
+code 36
+{
+Defending channel and requesting channel do
+not match.
+}
+
+code 37
+{
+You have already announced the time for Siege
+Battle.
+}
+
+code 38
+{
+Server error: Switching Siege time
+}
+
+code 40
+{
+[message]The time for Siege Battle of %s has been announced.
+}
+
+code 41
+{
+Siege request has been successful.
+}
+
+code 42
+{
+Seal registration has been successful.
+}
+
+code 43
+{
+Siege status has been changed.
+}
+
+code 44
+{
+You are not authorized to participate in the
+Siege Battle.
+}
+
+code 45
+{
+Server Error: Siege Battle Teleport.
+}
+
+code 46
+{
+Fly Error: Siege Battle Teleport
+}
+
+code 47
+{
+Index Error: Siege Battle Teleport
+}
+
+code 48
+{
+Cannot move to selected location.
+}
+
+code 49
+{
+Siege tunnel cannot be used before the Siege
+Battle starts.
+}
+
+code 50
+{
+Siege info does not exist.
+}
+
+code 51
+{
+Cannot make the seal registration right now.
+}
+
+code 52
+{
+Siege Battle has already started.
+}
+
+code 53
+{
+The Siege Battle has been already requested at
+another server; cannot register for Siege
+Battle.
+}
+
+code 54
+{
+Waiting for respawning.
+}
+
+code 55
+{
+[message]Siege Battle has started.
+}
+
+code 56
+{
+You are not in Siege Battle right now.
+}
+
+code 57
+{
+Other guild is empathizing with Juto right now.
+}
+
+code 58
+{
+[message]Empathy with Juto has ended.
+}
+
+code 59
+{
+The defending guild cannot connect.
+}
+
+code 60
+{
+Only the offending guild can empathize with
+Juto.
+}
+
+code 61
+{
+Error: possession of the pendants.
+}
+
+code 62
+{
+You can start empathizing when you possess 2
+or more pendants.
+}
+
+code 71
+{
+[message]<NAME> is too far from Juto and failed to empathize with Juto.
+}
+
+code 72
+{
+[message]<NAME> died and failed to empathize with Juto.
+}
+
+code 73
+{
+Cannot empathize with Juto because you do
+not possess any pendants.
+}
+
+code 74
+{
+[message]<NAME> has failed to empathize with Juto.
+}
+
+code 75
+{
+[message]<GUILDNAME> has won the <CHANNEL> Siege Battle.
+}
+
+code 76
+{
+The guild <GUILDNAME> is empathizing with
+Juto right now.
+}
+
+code 77
+{
+You are not in a guild or you have been
+disconnected with guild server.
+}
+
+code 79
+{
+[message]<NAME> has moved out of the map and failed empathizing with Juto.
+}
+
+code 80
+{
+You cannot retrieve it when you are dead.
+}
+
+code 81
+{
+The guard ID does not match.
+}
+
+code 82
+{
+Failed to create item.
+}
+
+code 83
+{
+Siege server is not ready.
+}
+
+code 84
+{
+Inventory is full.
+}
+
+code 85
+{
+You are not the guild master of defending guild.
+}
+
+code 86
+{
+You are not in the defending guild.
+}
+
+code 87
+{
+In battle.
+}
+
+code 88
+{
+This is not the Siege map.
+}
+
+code 89
+{
+Retrieved the guard.
+}
+
+code 90
+{
+The Siege Server has not been opened yet.
+}
+
+code 91
+{
+This is not the Siege map.
+}
+
+code 92
+{
+Cannot position guard during the battle.
+}
+
+code 93
+{
+Only the defending guild can position guards.
+}
+
+code 94
+{
+Only the master of defending guild can position
+it.
+}
+
+code 95
+{
+Incorrect guard index
+}
+
+code 96
+{
+Siege Battle participation has been ended.
+}
+
+code 97
+{
+Defending guild cannot request Siege Battle.
+}
+
+code 98
+{
+Siege Battle participation has been ended.
+}
+
+code 99
+{
+You are not registered for Siege Battle
+participation.
+}
+
+code 100
+{
+You already have received the Seal and been
+confirmed to participate in Siege Battle.
+}
+
+code 101
+{
+You are not authorized to use the defense
+tunnel.
+}
+
+code 102
+{
+You are not authorized to use the siege tunnel.
+}
+
+code 104
+{
+This did not die during the Siege Battle.
+}
+
+code 105
+{
+The guild is not participating in Siege Battle.
+}
+
+code 106
+{
+Exceeded the max number of guards.
+}
+
+code 107
+{
+Cannot enter the Siege map at this time.
+}
+
+code 108
+{
+Castle owner of other channel cannot request
+the Siege Battle.
+}
+
+code 109
+{
+The max number of Seals for guilds have been
+given out; you cannot participate in Siege
+Battle.
+}
+
+code 110
+{
+The max number of Seals for guilds have been
+given out; Siege Battle request has been
+cancelled.
+}
+
+code 111
+{
+You have already received the Seal
+}
+
+code 112
+{
+The request for Siege Battle participation has
+already been done.
+}
+
+code 113
+{
+You've succeed in Seal report.
+}
+
+code 114
+{
+Seal report has been finished.
+}
+
+code 115
+{
+Seal Ritual has been finished.
+}
+
+code 116
+{
+You've completed the Seal Ritual.
+}
+
+code 117
+{
+You have not done Seal report on this channel.
+}
+
+code 118
+{
+You are in defending guild.
+}
+
+code 119
+{
+You cannot use the Siege tunnel if your party
+member is not in your guild.
+}
+
+code 120
+{
+The Seal Ritual is available now.
+}
+
+code 121
+{
+Dungeon has not been opened yet.
+}
+
+code 122
+{
+You've won the Siege Battle.@<effectsound>22,1005,25,6@<effectui>2029,1,10000,1
+}
+
+code 123
+{
+You've lost from the Siege Battle.@<effectsound>22,1006,25,7@<effectui>2030,1,10000,1
+}
+
+code 124
+{
+The Siege Battle will start now.@<effectsound>22,1019,25,20@<effectui>2028,1,5000,1
+}
+
+code 125
+{
+You are registered for other server's Siege
+Battle.
+}
+
+code 126
+{
+This server has not been registered for Siege
+Battle.
+}
+
+code 127
+{
+[message]<STONENAME> has been destroyed.
+}
+
+code 128
+{
+[message]Guild <GUILD> has started empathizing with Juto.
+}
+
+code 129
+{
+[message]%d seconds left for guild <GUILD>'s empathy with Juto.
+}
+
+code 130
+{
+[message]Guild <GUILD> failed empathizing with Juto.
+}
+
+code 140
+{
+[message]Extra time has been given until the end of empathy.
+}
+
+</cate>
+
+<cate> 800
+code 1
+{
+[
+}
+
+code 2
+{
+] 
+}
+
+code 3
+{
+I am the manager of castle, guarding the
+server.
+}
+
+code 4
+{
+Gate fortification.
+}
+
+code 5
+{
+Fortify side.
+}
+
+code 10
+{
+East
+}
+
+code 11
+{
+West
+}
+
+code 12
+{
+South
+}
+
+code 13
+{
+North
+}
+
+code 20
+{
+Failed to open gate fortification window.
+[ Siege info does not exist ] 
+}
+
+code 21
+{
+Failed to open gate fortification window.
+[ Siege Battle has already started ] 
+}
+
+code 22
+{
+Failed to open gate fortification window.
+[ Incorrect Siege map ] 
+}
+
+code 23
+{
+Failed to open gate fortification window.
+[ Only the defending guild is allowed ] 
+}
+
+code 24
+{
+Failed to open gate fortification window.
+[ Only the master of defending guild is allowed ] 
+}
+
+code 25
+{
+Only the master of defending guild can fortify
+the gate.
+}
+
+code 30
+{
+Durability of the gate has been increased
+successfully.
+}
+
+code 31
+{
+Failed to fortify gate. [ Incorrect Siege info ]
+}
+
+code 32
+{
+Failed to fortify gate.
+[ Incorrect Siege map info ]
+}
+
+code 33
+{
+Failed to fortify gate.
+[ You are not in the defending guild ]
+}
+
+code 34
+{
+Failed to fortify gate.
+[ Only the master of defending guild is allowed ]
+}
+
+code 35
+{
+Failed to fortify gate. [ Insufficient DIL ]
+}
+
+code 36
+{
+You cannot enter amount more than maximum
+gate durability.
+}
+
+code 37
+{
+Failed to fortify gate.
+[ Fortification cost has exceeded ]
+}
+
+code 38
+{
+Failed to fortify gate.
+[ Incorrect info ]
+}
+
+code 39
+{
+ has been spent.
+}
+
+code 40
+{
+Failed to see gate info.
+[ Could not retrieve information from server ]
+}
+
+code 41
+{
+Failed to see gate info.
+[ Cannot see information during Siege Battle ]
+}
+
+code 42
+{
+Failed to see gate info.
+[ Only the defending guild can see the
+information ]
+}
+
+code 43
+{
+Failed to see gate info.
+[ Not the correct server ]
+}
+
+code 44
+{
+Failed to see gate info. 
+}
+
+code 50
+{
+Failed to fortify gate.
+[ Minimum investing amount is 1000 DIL. ]
+}
+
+code 51
+{
+Failed to fortify gate.
+[ Exceeded allowed gate durability. ]
+}
+
+code 60
+{
+Cannot have PvP inside the Siege map.
+}
+
+code 61
+{
+Cannot open individual shop inside the Siege
+map.
+}
+
+code 70
+{
+[message] Work has been successful.
+}
+
+code 71
+{
+[message]Work has been cancelled.
+}
+
+code 72
+{
+[message]Work has been cancelled due to interference.
+}
+
+</cate>
+

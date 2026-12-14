@@ -1,0 +1,7 @@
+index,name,mesh,tpack,effect,Lod
+1,ptolemais,sentry\ptolemais.mesh,sentry\ptolemais.tpack,0,FALSE
+2,chloe,sentry\chloe.mesh,sentry\chloe.tpack,0,FALSE
+3,grania,sentry\chloe.mesh,sentry\grania.tpack,0,FALSE
+4,chavi,sentry\chloe.mesh,sentry\chavi.tpack,0,FALSE
+5,edan,sentry\edan.mesh,sentry\edan.tpack,0,FALSE
+6,aris,sentry\aris.mesh,sentry\aris.tpack,0,FALSE

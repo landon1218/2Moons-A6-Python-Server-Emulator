@@ -1,0 +1,233 @@
+# TalkBox 0.9 - 2005.6.28  23:38:32
+
+
+<cate> 120
+
+code 1
+{
+1. Basic Character Information
+}
+
+code 2
+{
+Basic Movement
+}
+
+code 3
+{
+Battle Modes
+}
+
+code 4
+{
+Leveling Up
+}
+
+code 5
+{
+Stat Points
+}
+
+code 6
+{
+Pick Up/Drop Items
+}
+
+code 7
+{
+Equipping Items
+}
+
+code 8
+{
+Dying and Respawning
+}
+
+code 9
+{
+2. Controls and Shortcuts
+}
+
+code 10
+{
+Using Quickslots
+}
+
+code 11
+{
+Adjusting the View
+}
+
+code 12
+{
+Chat Interface
+}
+
+code 13
+{
+Keyboard Shortcuts
+}
+
+code 14
+{
+1. Guide
+}
+
+code 15
+{
+Using the Map
+}
+
+code 16
+{
+The Main Screen
+}
+
+code 17
+{
+Character Information
+}
+
+code 18
+{
+Inventory
+}
+
+code 19
+{
+Skills
+}
+
+code 20
+{
+Party
+}
+
+code 21
+{
+Quest
+}
+
+code 22
+{
+System Controls
+}
+
+code 23
+{
+Shop
+}
+
+code 24
+{
+1:1 Trade
+}
+
+code 25
+{
+Individual shop
+}
+
+code 26
+{
+Using the stash
+}
+
+code 27
+{
+Reinforced item
+}
+
+code 28
+{
+1. Battle system
+}
+
+code 29
+{
+Combo
+}
+
+code 30
+{
+Defeat
+}
+
+code 31
+{
+Block
+}
+
+code 32
+{
+Guard
+}
+
+code 33
+{
+Critical
+}
+
+code 34
+{
+Guild system
+}
+
+code 35
+{
+Resetting skills
+}
+
+code 36
+{
+Argate system
+}
+
+code 37
+{
+PK system
+}
+
+code 38
+{
+Messenger system
+}
+
+code 39
+{
+Socket refining system
+}
+
+code 40
+{
+Item shop
+}
+
+code 41
+{
+Fishing system
+}
+
+code 50
+{
+Help
+}
+
+code 51
+{
+Basic method
+}
+
+code 52
+{
+Guide
+}
+
+code 53
+{
+Battle system
+}
+
+
+</cate>
+

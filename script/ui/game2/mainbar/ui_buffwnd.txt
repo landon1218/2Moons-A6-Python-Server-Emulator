@@ -1,0 +1,29 @@
+<window>
+	name			buffwnd
+	enable			true
+	visible			true
+	layer			100
+	position		left bottom
+	rect			550 -145 834 -79 
+	<panel>
+		id			pan_buffline_0
+		enable		true
+		visible		false
+		layer		1
+		rect		0 0 274 22
+	</panel>
+	<panel>
+		id			pan_buffline_1
+		enable		true
+		visible		false
+		layer		1
+		rect		0 22 274 22
+	</panel>
+	<panel>
+		id			pan_buffline_2
+		enable		true
+		visible		false
+		layer		1
+		rect		0 44 274 22
+	</panel>
+</window>

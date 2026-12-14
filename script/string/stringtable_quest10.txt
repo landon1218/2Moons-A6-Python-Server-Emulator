@@ -1,0 +1,3255 @@
+<cate> 1340
+code 1
+{
+[Lv 102] God's Object
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Dispatched Priest</color></font>
+
+Well, I truly busted my ass for this guy.
+But it's going to totally freak people out when they see me
+now, so I guess it was worth it. Hope nobody starts a flap
+over it, haha.
+}
+
+</cate>
+
+<cate> 1341
+code 11
+{
+The Dispatched Priest
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+God's Object
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+The Dispatched Priest
+
+<color=c1c1ff><font=4>Details</color></font>
+Hosea, a prophet and priest of dread <color=fdb602>Helion</color>, has 
+the power to bestow wings upon those who bring 
+the proper sacrifice to his altar. 
+How awesome is that?
+
+Get <color=fdb602>50 feathers from Eliaden at Crespo</color>, 
+<color=fdb602>30 fistfuls of light dust from Thunderbulls at </color>
+<color=fdb602>Avalon</color>, <color=fdb602>20 bones of Aeries at Avalon</color>, and
+<color=fdb602>50,000,000 DIL</color>, then return to Hosea to offer 
+these things to Helion.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've gathered <COUNT1>/50 feathers of Eliaden.</color>
+<color=fdb601>You've gathered <COUNT2>/30 fistful of Thunderbulls's light</color>
+<color=fdb601>dusts.</color>
+<color=fdb602>You've gathered <COUNT3>/20 bones of Aeries.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Wings of Holiness</color>
+<color=01ff00>Segita Hunter: Wings of the Wind</color>
+<color=00ff00>Incar Magician: Wings of the Sun</color>
+<color=01ff00>Vicious Summoner: Wings of Evil Spirit</color>
+<color=00ff00>Segnale : Wings of Spirit</color>
+<color=01ff00>Bagi Warrior: Wings of the Beast</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Dispatched Priest</color></font>
+
+
+Well, I truly busted my ass for this guy.
+But it's going to totally freak people out when they see me
+now, so I guess it was worth it. Hope nobody starts a flap
+over it, haha.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Sorry, you're grounded on this quest until you
+level up some.
+}
+
+code 110
+{
+Make some room, by Trieste. Your inventory is
+full.
+}
+
+code 200
+{
+You've gathered <COUNT1>/50 feathers of Eliaden.
+}
+
+code 201
+{
+You've gathered all the feathers of Eliaden.
+}
+
+code 210
+{
+You've gathered <COUNT2>/30 fistful of Thunderbulls's light
+dust.
+}
+
+code 211
+{
+You've gathered all the light dust.
+}
+
+code 220
+{
+You've gathered <COUNT3>/20 bones of Aeries.
+}
+
+code 221
+{
+You've gathered all the bones of Aeries.
+}
+
+code 250
+{
+You've gathered all the ingredients to make an
+offering to Helion.
+}
+
+code 300
+{
+Offerings are not free. You'll need some more dil
+to show your piety.
+}
+
+code 1000
+{
+You are not strong enough to receive the
+blessing
+of Helion.
+
+<color=fdb602>[Req. Level] 102</color>
+}
+
+code 1100
+{
+I would have thought someone who really wanted
+their wings would have made room in their
+inventory. Yours is in a sad state of neglect.
+}
+
+code 3000
+{
+You have gathered all that Helion has asked, but
+one thing.
+Surely you've not traveled all this way to insult
+the holy father of Trieste by showing up without
+the offering price? Bring the dil Helion's offering
+demands, or be damned!
+
+<color=fdb602>[Req. DIL] 50,000,000 DIL</color>
+}
+
+code 10000
+{
+I, Hosea, last prophet of Helion, last keeper of
+the old ways, have this message from Helion,
+The Eternal Light, father of Trieste and
+wellspring of the river ever-flowing:
+
+You mortal wretches for whom my daughter 
+sacrificed her immortality; you for whom she 
+stayed; you whom she trained and taught to 
+survive in this harsh realm, heed me.  
+For I am Helion, father of Trieste, and my word 
+is law. And this I promise. Those who prove 
+themselves worthy will receive my blessing.  
+Should you bring what I demand and I shall place 
+the mark of the gods upon you, and all who see 
+you will know you have great Helion's blessing 
+and favor.
+
+Will you seek Helion's boon? Speak up. 
+Can you prove yourself before great Helion's 
+gaze?
+
+
+
+}
+
+code 10001
+{
+I'm sure I can manage. 
+}
+
+code 10002
+{
+I bow to no pompous windbag, or his priest.
+}
+
+code 10010
+{
+Then hear you Helion's demands!
+Bring: 
+<color=ffffff>50 Feathers of Eliaden</color>
+<color=ffffff>30 fistfuls of Thunderbulls's light dust </color>
+<color=ffffff>20 Bones of Aeries </color>
+And as a sign of your faithfulness, an offering
+of <color=ffffff>50,000,000 dil.</color>  Come back to me with all
+Helion asks and I shall gift you with the wings
+of the god's sign.
+}
+
+code 10020
+{
+Helion is not a patient god. Deny him and learn
+what it is to be well and truly reamed by a god.  
+}
+
+code 11000
+{
+You have heard the words of Helion. 
+Return only when you have completed your
+mission. Do not waste my time, or Helion's.  
+}
+
+code 20000
+{
+Praise be to Helion! You have answered his
+call and brought that which he has demanded
+of you. His blessing will shine upon you.  
+
+Those of The Azure Order are known for their
+strength and fealty. Helion favors you and
+remembers how you fought beside Trieste in
+her hour of need.  
+
+Unto you, He gives the Wings of Holiness.
+From this day forth shall you be known to all
+as an Arcane Knight!
+
+
+
+}
+
+code 20001
+{
+Thank you.
+}
+
+code 21000
+{
+Praise be to Helion! You have answered his
+call and brought that which he has demanded
+of you. His blessing will shine upon you.  
+
+Ah, the dignified and righteous Segita. 
+You are strong of will and swift of foot. 
+Helion bestows upon you the Wings of the
+Wind. From this day forth, let those who see
+you know you as an Angel Hunter!
+
+
+
+}
+
+code 21001
+{
+Thank you.
+}
+
+code 22000
+{
+Praise be to Helion! You have answered his
+call and brought that which he has demanded
+of you. His blessing will shine upon you.  
+
+You of The Incar Order have held true to the
+way of Trieste all these long centuries.
+You are as a beacon to those lost at sea.
+Thus does Helion give unto you The Wings of
+the Sun. From this day forth you shall be a
+White Magician!
+
+
+
+}
+
+code 22001
+{
+Thank you.
+}
+
+code 23000
+{
+Praise be to Helion! You have answered his
+call and brought that which he has demanded
+of you. His blessing will shine upon you.  
+
+Vicious Summoner, you of the Black Path.
+You traffic with darkness, yet you fight for the
+people of Haran. Helion does not approve of
+your ways. Nevertheless, his word is his bond.  
+
+Unto you He gives The Wings of Evil Spirit.
+Let all who cast their gaze upon you now know
+you as a Wicked Summoner.   
+
+
+
+}
+
+code 23001
+{
+Thank you.
+}
+
+code 24000
+{
+Praise be to Helion! You have answered his
+call and brought that which he has demanded
+of you. His blessing will shine upon you.  
+
+Segnale, you who have turned against your
+kith and kin to join blood in the war against
+Abaddon. Helion recognizes your sacrifice
+and blesses you with The Wings of Spirit.
+Henceforth shall you be called Blessed
+Segnale!
+
+
+
+}
+
+code 24001
+{
+Thank you.
+}
+
+code 25000
+{
+Praise be to Helion! You have answered his
+call and brought that which he has demanded
+of you. His blessing will shine upon you.  
+
+Bagi Warriors, you corrupted flesh of Haran.
+The plague of the Abyss has spread its
+darkness into you, yet you survive and strive
+for greatness and glory in battle. Helion gives
+unto you The Wings of the Beast. Henceforth,
+you shall be called Brutal Bagi!
+
+
+
+}
+
+code 25001
+{
+Yo yo yo. I got wings! 
+}
+
+</cate>
+
+<cate> 1350
+code 1
+{
+[Lv 97] Abaddon's Contract
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Fire Pot of Hell</color></font>
+
+How do I get myself into these things? 
+Fire Pot of Hell, my ass. Usually it sounds pretty 
+easy, and ends up hard. This one sounded hard 
+and ended up insane. Oh well, I will probably 
+never learn 'cause I'm a glutton for punishment. 
+But in retrospect, I think I should have left that 
+f8cking contract be. 
+
+<color=c1c1ff><font=4>Echoes of a Sorceress</color></font>
+
+Are you f8cking kidding me? That was insane!
+I must have hit that thing about a million times.
+I cant believe I actually killed it.  
+}
+
+</cate>
+
+<cate> 1351
+code 11
+{
+Fire Pot of Hell
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Abaddon's Contract
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fire Pot of Hell
+
+<color=c1c1ff><font=4>Details</color></font>
+Ithis?one true love, Oread, has been resurrected 
+as a Black Dragon. She wants you to find the 
+pieces of the contract she signed with Abaddon 
+and destroy them.  
+
+Get <color=fdb602>1st piece of Abaddon's Contract from Looper</color>, 
+<color=fdb601>2nd piece from Bellita</color>, and <color=fdb602>3rd from Adonion</color>.  
+Then, click on the Fire Pot of Hell in the Chamber 
+of Fire to throw away the contract.
+Return to <color=fdb602>Ithis </color>afterwards.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've gathered <COUNT1>/1 piece of 1st piece of Abaddon's</color>
+<color=fdb602>Contract.</color>
+<color=fdb601>You've gathered <COUNT2>/1 piece of 2nd piece of Abaddon's </color>
+<color=fdb602>Contract.</color>
+<color=fdb602>You've gathered <COUNT3>/1 piece of 3rd piece of Abaddon's</color>
+<color=fdb602>Contract.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Ring of Black Dragon</color>
+
+<color=fdb601>[You will be rewarded after finishing the last quest.]</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Fire Pot of Hell</color></font>
+
+How do I get myself into these things? 
+Fire Pot of Hell, my ass. Usually it sounds pretty 
+easy, and ends up hard. This one sounded hard 
+and ended up insane. Oh well, I will probably 
+never learn 'cause I'm a glutton for punishment. 
+But in retrospect, I think I should have left that 
+f8cking contract be. 
+}
+
+code 100
+{
+This is no stroll in the park. You're not ready.
+}
+
+code 110
+{
+Your inventory is weighing you down. Lighten up.
+}
+
+code 201
+{
+You've collected all the pieces of Abaddon's
+contract.
+}
+
+code 300
+{
+You've thrown away all the pieces of Abaddon's
+contract.
+}
+
+code 1000
+{
+You have work yet to do before you are ready
+for
+such a mission.
+
+<color=fdb602>[Req. Level] Level 97</color>
+}
+
+code 10000
+{
+Why are you here? No matter. You look
+reasonably
+strong... in a larval sort of way... yes, but
+serviceable. I have need, and do not interrupt
+me
+or attempt to refuse my request. I am Ithis, she
+who has plagued your nightmares from birth and
+who has walked the Black Path to its very
+source.
+I am a witch, and the worst enemy you could
+ever
+have. But am not the enemy of all, and those
+who
+are true need not fear me. What are you,
+stranger?
+
+Never mind. If you tell me truth, I will know it,
+and if you lie, I will also know it. I will tell you
+something of my story, and then you will do me a
+favor.
+
+Once, I was content with power of any kind, and
+I
+was not very scrupulous about how I obtained it.
+Power was everything I worshiped. Then came
+Oread, the one, the only true love I have ever
+known. He destroyed something black within me,
+and yet... he was taken from me. How long ago,
+I
+do not recall. A thousand years? Two? I can only
+tell you that it was that bitch goddess Trieste
+who took Oread's life and left me bitter and
+alone.
+
+I took the only road I could find to get him back,
+and it led straight to Abaddon himself.
+
+
+
+
+}
+
+code 10001
+{
+Why would Abaddon, the Souleater, help?
+}
+
+code 10010
+{
+Abaddon helps no one. But he can promise
+anything,
+and I, in my grief and anger, too his offer. In
+exchange for harvesting souls for his dark army,
+he promised Oread's resurrection. For each year
+of my service, Oread would live that year, also.
+So, I signed the Lifecrusher's contract... and
+learned that true Evil has no honor. Oh... If I
+had
+only known. He is not only the Lord of the
+Abyss,
+but the Lord of Treachery, as well.
+
+Oh, he did not lie. He is far too cruel to deceive
+with simple lies when tearing out your heart will
+do the trick. And so he kept his word, but with a
+twist. Yes, he brought Oread back from death,
+but
+not my Oread. The creature he revived has a
+form
+alien from my beloved's, and is inhabited by a
+captive mind with no control over the beast it
+inhabits. No, my Oread is the Black Dragon,
+which
+lives for ever, but trapped in that damnable
+form,
+he is helpless and mad.
+
+
+
+}
+
+code 10011
+{
+Sounds like he screwed you. So what?
+}
+
+code 10100
+{
+Do not test my patience. You will do my bidding. 
+I will not hear any argument. You must find the 
+contract I signed so long ago. It was taken and 
+ripped into three pieces by Abaddon's servants. 
+I have not found them, but you may succeed, for 
+Abaddon has not shielded the fragments from 
+your sight as he has from mine. 
+
+Put the three pieces together. You must do that 
+first. Then, you must take the assembled 
+contract to the Fire Pot of Hell in the Chamber 
+of Fire. I am dangerous to refuse, but I can also 
+be generous to those who offer their help.  
+
+
+
+}
+
+code 10101
+{
+Sounds like hot work, but it's a slow day.
+}
+
+code 10102
+{
+You're a bossy bitch. Next time say "Please."
+}
+
+code 10110
+{
+Good. Then listen to me carefully. I don't want
+you dying in there. I would have to find another
+fool like you to do this, and I am losing patience
+with you already. If I had to deal with others of
+your sort, I am certain I would simply boil and
+eat them.
+
+I have learned this much, though it came at the
+cost of more of your kind. Perhaps you will be the
+first to succeed. Listen then. There are three
+monsters called Looper, Bellita, and Adonion. Each
+has a piece of the contract. They will not simply
+hand you the pieces, however. You will have to pry
+it from their stiffened, dead claws. And they will
+show you no mercy.
+
+Take the contract, when you have all three pieces
+and find the Chamber of Fire. Be wary. South of
+this location are four chambers of identical
+appearance. Only one is the true Chamber of Fire,
+and even I do now know which it is. Look for the
+fire pots and seek the middle one. If you find it,
+then you can destroy the contract. Only the real
+Pot of Fire can destroy the contract, so do not
+fail.
+}
+
+code 10120
+{
+The attachment of you to your soul is growing 
+weaker with your every response. I advise you 
+to think again, mortal.
+}
+
+code 11000
+{
+Listen to me carefully. I don't want you dying in
+there. I would have to find another fool like you
+to do this, and I am losing patience with you
+already. If I had to deal with others of your
+sort, I am certain I would simply boil and eat
+them.
+
+I have learned this much, though it came at the
+cost of more of your kind. Perhaps you will be
+the
+first to succeed. Listen then. There are three
+monsters called Looper, Bellita, and Adonion.
+Each
+has a piece of the contract. They will not simply
+hand you the pieces, however. You will have to
+pry
+it from their stiffened, dead claws. And they will
+show you no mercy.
+
+Take the contract, when you have all three
+pieces
+and find the Chamber of Fire. Be wary. South of
+this location are four chambers of identical
+appearance. Only one is the true Chamber of
+Fire,
+and even I do now know which it is. Look for the
+fire pots and seek the middle one. If you find it,
+then you can destroy the contract. Only the real
+Pot of Fire can destroy the contract, so do not
+fail.
+}
+
+code 14000
+{
+(I don't have any business here since I don't
+have the contract.)
+}
+
+code 15000
+{
+(So I should throw the contract in here?)
+
+
+
+}
+
+code 15001
+{
+Throw the contract pieces here.
+}
+
+code 16000
+{
+(I guess I should return to Ithis since I 
+threw the contract away.)
+}
+
+code 20000
+{
+Curse the black heart of Abaddon!
+He has cheated me again. Nothing has changed.  
+The spell remains. My beloved remains trapped. 
+Oh.... I will soon lose control of myself. 
+Protect yourself, for my rage grows. Blasted 
+Abaddon's stinking balls. I would rip them from 
+their roots, if only I had that power! 
+
+I have been deceived again. 
+
+
+
+}
+
+code 20001
+{
+What do we do now? Is there no other way?
+}
+
+</cate>
+
+<cate> 1352
+code 11
+{
+Echoes of a Sorceress
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Abaddon's Contract
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Echoes of a Sorceress
+
+<color=c1c1ff><font=4>Details</color></font>
+Ithis has asked you to kill <color=fdb601>Oread</color> for her.
+
+Pass <color=fdb601>Oread's Door</color> in the north of the Tomb of 
+Black Dragon, and kill <color=fdb601>Oread</color><color=ffffff>.</color> 
+Then, return to <color=fdb601>Ithis</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Oread.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Ring of Black Dragon</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Fire Pot of Hell</color></font>
+
+How do I get myself into these things? Fire Pot of 
+Hell, my ass. Usually it sounds pretty easy, and 
+ends up hard. This one sounded hard and ended 
+up insane. Oh well, I will probably never learn 
+'cause I'm a glutton for punishment. But in 
+retrospect, I think I should have left that f8cking 
+contract be. 
+
+<color=c1c1ff><font=4>Echoes of a Sorceress</color></font>
+
+Are you f8cking kidding me? That was insane!
+I must have hit that thing about a million times.
+I can't believe I actually killed it.  
+}
+
+code 110
+{
+Make room. Make room. You're carrying too much.
+}
+
+code 201
+{
+You have succeeded killing Oread.
+}
+
+code 1100
+{
+If you wish to receive the reward I offer
+then make room in your pack.
+}
+
+code 10000
+{
+My hope and my grief must end together. 
+There is only one last solution. Death. 
+Death will remove the pain for us both. Kill me, 
+then kill the dragon that imprisons my beloved 
+Oread. We will live in death together... 
+wherever death takes us. 
+
+
+
+}
+
+code 10001
+{
+That's cowardly. I won't kill you.
+}
+
+code 10010
+{
+Perhaps you are right, though I would not like to 
+admit a mortal could think of what I have not. 
+Still, there is no vengeance in dying, and I would 
+give all I have to defeat Abaddon's foul 
+treachery. And the only way to do so is to set 
+my beloved free, and at the same time 
+destroying one of the Evil Lord's most powerful 
+creatures.   
+}
+
+code 11000
+{
+Kill the Black Dragon.  
+}
+
+code 20000
+{
+Is Oread free? Did you destroy his living prison? 
+What? No... he must be free. You mean... he 
+died with the dragon? I thought his noble soul 
+would prevail. He must.... but no. You are right. 
+He is gone. My Oread.... (sobs). 
+
+Tell me, stranger... Did he leave peacefully? 
+Was there even a moment when he was himself 
+again? Oh...
+
+I am without purpose in life. You have done what 
+I demanded, and I will reward you. But then, 
+perhaps I will end this long and miserable life. 
+
+
+
+}
+
+code 20001
+{
+Well, you can't win them all. Sorry.
+}
+
+</cate>
+
+<cate> 1360
+code 1
+{
+[Lv 85] Road to Avalon
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Letter of Introduction</color></font>
+
+Lucas is a lying sack of sh*t. His letter wasnt 
+worth the time it would take to slit his worthless 
+throat. 
+
+<color=c1c1ff><font=4>Lucas' Demand</color></font>
+
+Man, I hate bees. I mean, I hate all bees. Nasty 
+little bugs that like to sting you. But these giant 
+bastards are something else. They don't sting, 
+they skewer right through your guts and leave 
+you dying on the ground in unspeakable pain. 
+Man, I really hate bees.  
+
+<color=c1c1ff><font=4>To Gregory</color></font>
+
+This letter better not be bullsh*t, or heads are 
+gonna roll. And what's this about an Augur's seal? 
+
+<color=c1c1ff><font=4>The Augurs Seal</color></font>
+
+Gregory was as good as his word. Turns out
+Lucas wasnt entirely full of sh*t after all.  
+}
+
+</cate>
+
+<cate> 1361
+code 0
+{
+
+}
+
+code 11
+{
+Letter of Introduction
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Road to Avalon
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Letter of Introduction
+
+<color=c1c1ff><font=4>Details</color></font>
+Lucas gave you a letter that he swears will give 
+you free passage to Avalon. Take the letter to 
+Bingo.
+
+[If you resign the quest in the middle, you need 
+to return to Lucas.]
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Bingo.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Letter of Introduction</color></font>
+
+Lucas is a lying sack of sh*t. His letter wasnt 
+worth the time it would take to slit his worthless 
+throat. 
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Sorry, but you couldn't qualify for this quest yet.
+}
+
+code 110
+{
+Inventory full. Something of a problem, don't you
+think?
+}
+
+code 1000
+{
+You would get your ass handed to you in Avalon.
+Maybe later.
+
+<color=fdb602>[Req. Level] 85</color>
+}
+
+code 1100
+{
+Hey, your inventory is full. Throw something
+away and come back.
+}
+
+code 10000
+{
+I stand here alone every day and I just know I'm
+going to die some horrible f8cking death, but
+nobody comes to relieve me and I figure I'm
+toast no matter what. So... well the scenery isn't
+so bad, right? Always look on the bright side, I
+say, even if its only to stop from having the
+shakes and the sh*ts. I used to be a basket
+case.
+Now I just wait for death to come.
+
+Bad as it is here, it's worse on the Isle of Avalon,
+but you can take the ship, Achercia, and see for
+yourself.
+
+
+
+}
+
+code 10001
+{
+Dude, you should get a grip. So, tell me more.
+}
+
+code 10010
+{
+What? Oh. Well, the island is really controlled by
+the Segnale, but for some reason you won't see
+much of them. They keep out of sight. I only
+know
+'cause I once fought with them on a campaign
+and,
+well, I killed a lot of stuff and they were
+impressed. So they think I'm worth talking to
+sometimes. Oh, and I f8cked a couple of them
+and
+I guess I wan't bad... They didn't try to kill me!
+
+Anyway, Avalon is a creepy place, dangerous
+and
+full of the dead souls of the White Blades. Yeah,
+I
+know it sounds like a real f8cking paradise,
+doesn't it? Anyway, they say that when a White
+Blade does finally die, that's where their soul
+ends up, waiting for the Saint of Blades to wake
+up and call them back from the dead and start
+some massive bastard of a war on everything
+they don't like, which is a lot of stuff.
+
+
+
+}
+
+code 10011
+{
+What a load of horsesh*t.
+}
+
+code 10020
+{
+What? You think Im lying?  
+Okay, smartass, take this and give it to Bingo.
+See what happens. I'm telling you, he'll give you 
+free passage to Avalon. I might be semi-suicidal 
+from standing here forever, but I'm somebody to 
+recon with. So f8ck off if you don't believe me. 
+Here. Take it. You'll probably get your head 
+removed from your f8cking shoulders there 
+anyway. Up for it, jack? Prove me wrong.
+
+
+
+}
+
+code 10021
+{
+Talk is cheap. Hand it over.
+}
+
+code 10022
+{
+You might have been hotsh*t once, but now? Bah.
+}
+
+code 10030
+{
+Then take it and go find a painful death!
+}
+
+code 10040
+{
+Waste of armor, you are.
+}
+
+code 11000
+{
+Now what are you lookin' at? Do I owe you 
+money or something? Get lost. Go see Bingo if 
+you have the stones. 
+}
+
+code 12000
+{
+Did you lose my letter? What a douchebag. 
+
+<color=fdb602>[Can't continue the quest because you don't</color>
+<color=fdb602>have the item. Resign the quest and get</color>
+<color=fdb602>reassigned.]</color>
+}
+
+code 13000
+{
+Hmm? What is it? Do you need something? 
+
+<color=fdb602>[Can't continue the quest because you don't</color>
+<color=fdb602>have the item. Resign the quest and get</color>
+<color=fdb602>reassigned.]</color>
+}
+
+code 15000
+{
+Free boat fare? Let's see this letter.
+
+<color=fdb602>[If you resign the quest in the middle, you</color>
+<color=fdb602>need to return to Lucas.]</color>
+
+
+
+}
+
+code 15001
+{
+Here is the introduction letter.
+}
+
+code 15010
+{
+What the f8ck is this? Lucas? I don't know
+the asshole, but I can tell you this, cheapskate. 
+The only way to get to Avalon for free is to have 
+a letter imprinted with the seal of the Augur.  
+
+
+
+}
+
+code 15011
+{
+What in all the fifteen and a half hells?
+Motherf8cker.
+}
+
+code 16000
+{
+Beat it, tightwad. And take your worthless little
+letter.
+}
+
+code 20000
+{
+What? Are you calling me a f8ckin' liar?
+
+
+
+}
+
+code 20001
+{
+You're more f8cked alive than dead.
+}
+
+</cate>
+
+<cate> 1362
+code 11
+{
+Lucas' Demand
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Road to Avalon
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Lucas' Demand
+
+<color=c1c1ff><font=4>Details</color></font>
+Lucas claims that he knows where you can get a 
+letter to getfree passage to Avalon.
+
+Lucas demands you to hunt <color=fdb602>50 Giant Bees </color>before 
+he tells you.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've hunted <COUNT1>/50 Giant Bees.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Heaven Gold Necklace</color>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Lucas' Demand</color></font>
+
+Man, I hate bees. I mean, I hate all bees. Nasty 
+little bugs that like to sting you. But these giant 
+bastards are something else. They don't sting, 
+they skewer right through your guts and leave 
+you dying on the ground in unspeakable pain. 
+Man, I really hate bees.  
+}
+
+code 200
+{
+You've hunted <COUNT1>/50 Giant Bees.
+}
+
+code 201
+{
+[message]You've hunted all the Giant Bees.
+}
+
+code 10000
+{
+Hey, hey. Chill out, friend. I mean, we're all on 
+the same side, right? F8ck. You have quite a 
+temper, you know. 
+
+Ok, ok. I guess I might have stretched the truth 
+just a tiny bit, but I'll make it up to you if you do 
+me a small favor. I mean, I do know where you 
+can get a real letter. Worth it, I promise. 
+
+
+
+}
+
+code 10001
+{
+Just tell me where the letter is, asshole. 
+}
+
+code 10010
+{
+Asshole? You really need some manners, friend.
+I
+mean, you take everything so personally. Lucky
+for you, waiting for death makes me immune to
+your rudeness... mostly. So listen up. I'll help
+you
+out, I promise. Just, next time you ask me, try
+to
+do it so I don't forget my ennui and come out
+swinging. What about it? All I want you to do is
+kill a few Giant Bees. 50 would do. They give me
+the creeps, but I'm sure you'll just swat them
+down like butterflies, right? Do we agree?
+
+
+
+}
+
+code 10011
+{
+I ought to feed you to the bees, but all right.
+}
+
+code 10012
+{
+How about I just kick you in the nuts?
+}
+
+code 10030
+{
+That's the spirit.
+}
+
+code 10021
+{
+Well, I'd still be waiting to die and you'd get no
+letter. Pretty much nobody wins there, eh friend?
+}
+
+code 11000
+{
+I don't see enough Giant Bee carcasses yet. 
+}
+
+code 20000
+{
+Hey, nice work. Giant Bee guts all over
+everything.
+Maybe next time you can be a little less sloppy?
+
+
+
+}
+
+code 20001
+{
+The're dead. That's what counts. Neatness isn't in
+the job description. Now what about that letter?
+}
+
+</cate>
+
+<cate> 1363
+code 11
+{
+To Gregory
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Road to Avalon
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+To Gregory
+
+<color=c1c1ff><font=4>Details</color></font>
+Lucas told you to go see Gregory in northeast 
+Requies.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Gregory.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>To Gregory</color></font>
+
+This letter better not be bullsh*t, or heads are 
+gonna roll. And what's this about an Augur's seal? 
+}
+
+code 10000
+{
+Hmm. Yeah, so now you want to know about the 
+letter, right? Hey... hold on there. I told you I'd 
+tell you what I can, and here it is. There's an 
+Augur northeast of here named Gregory. I'm 
+sure he can help you out.
+
+
+
+}
+
+code 10001
+{
+I'm going to there and he'll say, "Lucas who?"
+}
+
+code 10010
+{
+No sh*t. I'm telling you, Gregory and I are good
+buddies. You tell him I said hi. He'll take care of
+you.
+}
+
+code 11000
+{
+He's in northeast Requies.
+Go on. What are you waiting for?
+}
+
+code 20000
+{
+The Augur see all. What do you seek?
+
+
+
+}
+
+code 20001
+{
+Lucas sent me.
+}
+
+</cate>
+
+<cate> 1364
+code 11
+{
+The Augur's Seal
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Road to Avalon
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+The Augur's Seal
+
+<color=c1c1ff><font=4>Details</color></font>
+Gregory can give you the letter with the seal of 
+the Augur on it that will allow you to travel to 
+Avalon for free.  
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Bingo.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Augurs Seal</color></font>
+
+Gregory was as good as his word. What do you 
+know? Lucas wasnt entirely full of sh*t after all. 
+I guess it's for the best I didn't kill him after all.
+}
+
+code 110
+{
+A full inventory will screw things up. Make some
+space.
+}
+
+code 1100
+{
+You'll need more inventory space to complete this
+quest.
+}
+
+code 10000
+{
+Lucas? Used to be a pretty decent fighter, but
+now he's depressed and bored out of his skull.
+So,
+maybe that's why he messed with you, stranger,
+but give him a break. He's become unglued and
+needs a little fun. Keeps you coming back
+because
+you're the only semi human face he's seen lately.
+I take pity on him, so I'll give you what you seek.
+The Augur see far, friend. Take this letter. My
+seal is on it. Bingo will let you pass on to the Isle.
+
+
+
+}
+
+code 10001
+{
+What do you know? He wasn't bullsh*tting.
+}
+
+code 10002
+{
+I'm a little short on trust here.
+}
+
+code 10010
+{
+No, he was as good as his word - er... better
+even.
+}
+
+code 10020
+{
+I can't help it you if you don't trust me. The 
+Augur see far. The Augur do not concern 
+ourselves with your mortal trust issues.
+}
+
+code 11000
+{
+The Isle of Avalon is like nothing you've seen, 
+wanderer. Be prepared for the worst. It is the 
+land of dead souls and nightmare creatures you 
+cannot imagine.
+}
+
+code 12000
+{
+Worthless fool! You've lost the letter.
+
+<color=fdb602>[Can't continue the quest because you don't</color>
+<color=fdb602>have the item. Resign the quest and get</color>
+<color=fdb602>reassigned.]</color>
+
+}
+
+code 13000
+{
+Hmm? What is it?
+Do you need something?
+
+<color=fdb602>[Can't continue the quest because you don't</color>
+<color=fdb602>have the item. Resign the quest and return to</color>
+<color=fdb602>Gregory to get reassigned.]</color>
+
+}
+
+code 20000
+{
+I was ready to disembowel you if you showed up 
+with another bogus piece of sh*t like before. 
+It's your lucky day... Ready to go?
+
+
+
+}
+
+code 20001
+{
+I'm here, aren't I? Let's get on with it.
+}
+
+code 20002
+{
+Bah. I think I'll come back later.
+}
+
+code 20020
+{
+My advice? Be prepared like you've never prepared
+before. Avalon is a nightmare, and you're about to
+walk into it with your eyes open.
+}
+
+</cate>
+
+<cate> 1370
+code 1
+{
+[Lv 87] Another Assignment from the White
+Blades
+}
+
+code 13
+{
+<color=c1c1ff><font=4>To Draco Desert</color></font>
+
+It's about time I get something to identify myself as one
+of the White Blades. It'll keep more than a few people
+from f8cking with me.
+
+<color=c1c1ff><font=4>Journals of Styxes</color></font>
+
+Who knew those guys kept journals?
+Tough little buggers, thats for sure. Their penmanship is
+hideous though.
+
+<color=c1c1ff><font=4>Fortress in Revenge</color></font>
+
+I did well in my service to The Saint of Blades. Baron tells
+me the legend of my prowess spreads far and wide
+throughout Haran now.
+}
+
+</cate>
+
+<cate> 1371
+code 11
+{
+To Draco Desert
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Another Assignment from the White Blades
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+To Draco Desert
+
+<color=c1c1ff><font=4>Details</color></font>
+Visit Lassaron in the Draco Desert.
+
+Visit <color=fdb602>Lassaron in the Draco Desert</color>, and get a <color=fdb602>specimen of
+dragon race</color> and <color=fdb602>information about Python Castle</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Lassaron.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=fdb602>[You will be rewarded after finishing the last quest.]</color>
+}
+
+code 13
+{
+It's about time I get something to identify myself as one
+of the White Blades. It'll keep more than a few people
+from f8cking with me.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+Unfortunately, this work is too dangerous to
+assign it to you.
+Come back when you become stronger.
+
+<color=fdb602>[Req. Level] Level 87</color>
+}
+
+code 1100
+{
+You need to take this document to be
+recognized as a member of our clan, but your
+inventory is full. Lame.
+}
+
+code 10000
+{
+Well met, brother of the blade. Baron has sent
+word that there is work for you. Um... Ok. He
+sent
+this letter, um so, you know, you can prove
+you're
+a member of the White Blades, you know,
+because,
+um, they might ask? Don't laugh at me. I'm a
+fighter, not a, um, killer...
+
+
+
+}
+
+code 10001
+{
+You said something about, um... work?
+}
+
+code 10010
+{
+Smartass. Yeah, um, you've gotta go to the
+Draco Desert, um, and get this whatchacallit... 
+specimen or something. Um, it's like something 
+from a lost race of, er... dragon descendants 
+from, um, Lassaron. Uh, those drakes did a lot 
+of, um, you know... soul snatching, I guess 
+you'd say. 
+
+Hey, I'll knock that silly grin off your face, 
+any time... 
+
+Um... well, we figure we gotta know more about 
+these, hum... enemy races, you know? 
+
+
+
+}
+
+code 10011
+{
+Oh, sorry for the, um, grins. Friends?
+}
+
+code 10100
+{
+Sure thing. No offense. But there's more to the 
+task. In the southwest of the Draco lies Python
+Castle. No White Blade living has ever entered
+it. We need you to get in and explore it. The
+Saint of Blades commands you to carry out
+these tasks. Hey, I didn't even once say, um... 
+F8ck. There I said it. 
+
+
+
+}
+
+code 10101
+{
+Hey not bad. Getting better. Ok, I'm off.
+}
+
+code 10110
+{
+Do not return to me. Take the thingy... um, the 
+specimen and the recon, um, information back to, 
+you know... Baron.
+
+Farewell, brother. Um... watch your back.
+}
+
+code 11000
+{
+Lassaron's near the oasis in the
+desert. Show him Baron's letter.
+}
+
+code 12000
+{
+What, you've lost the letter?
+
+Are you sure you're a White Blade and not a total 
+dumsh*t?
+}
+
+code 13000
+{
+Do you have something to say?
+}
+
+code 20000
+{
+I can see the imprint of The Saint on your
+letter. Hail, brother of the blade.
+
+
+
+}
+
+code 20001
+{
+Hail to you, brother.
+}
+
+</cate>
+
+<cate> 1372
+code 11
+{
+Journals of Styxes
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Another Assignment from the White Blades
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Journals of Styxes
+
+<color=c1c1ff><font=4>Details</color></font>
+Lassaron wants you to complete your recon work in
+Python Castle before he gives you the specimen and
+sends you on your way.
+
+Collect <color=fdb602>50 journals of Styxes</color> and go back to <color=fdb602>Lassaron</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/50 journals of Styxes.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=fdb602>[You will be rewarded after finishing the last quest.]</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>To Draco Desert</color></font>
+
+It's about time I get something to identify myself as one
+of the White Blades. It'll keep more than a few people
+from f8cking with me.
+
+<color=c1c1ff><font=4>Journals of Styxes</color></font>
+
+Who knew those guys kept journals?
+Tough little buggers, that's for sure. Their penmanship is
+hideous though.
+}
+
+code 200
+{
+You've collected <COUNT1>/50 journals of Styxes.
+}
+
+code 201
+{
+[message]You've collected all journals of Styxes.
+}
+
+code 10000
+{
+Hail, stranger. You look pale. Have you been
+eating
+well? You know you can get some terrible
+diseases
+from eating monster meat. And you want to
+keep
+away from the direct sun if you can. It can cause
+a manner of skin diseases. You can't be too
+careful, you know.
+
+Oh, the specimen. Certainly I have it all ready
+for
+you, but... well, I know you are also going to
+explore the Python Castle, the lair of Baphomet,
+and... well, to be honest it wasn't easy to come
+by
+this specimen, and the chances are good - I'm
+sorry to say this, but - the chances are good
+that
+you'll never come back. It's just unfortunate.
+You
+sure you haven't been eating those desert
+Tentacle creature without cooking them
+thoroughly. You'll get a terrible case of the runs.
+Oh... well then... that's all right.
+
+So, if it's all right with you, I'll hold onto the
+specimen until you've finished your work at the
+castle. All you really need to do, for now, is kill
+the Styx. Don't eat them! But gather 50 of their
+journals. We really need those journals. They
+may
+seem like mindless beasts, but they love to write
+stuff down, and we want to know what they are
+writing about. Ok? I hope you stay well.
+
+Wear some sunscreen.
+
+
+
+}
+
+code 10001
+{
+You worry a lot, don't you? Just the journals?
+}
+
+code 10010
+{
+Yes.The journals, please.
+Oh, and you don't actually have to go inside the 
+castle to find Styxes. I hope you don't mind. 
+If I were you I'd be relieved. Styx should be 
+easy to find, but then there's the other things. 
+Carbons they're called. I don't think you'll like 
+them. I hope you aren't too depleted. Your liver 
+chi might be a little weak.
+}
+
+code 11000
+{
+Hurry and get the journals. I don't know how
+long
+this specimen will last. It might spoil at any time.
+}
+
+code 12000
+{
+What?
+
+<color=fdb602>[If you have lost the quest item, you need to</color>
+<color=fdb602>resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 20000
+{
+Excellent, brother. You have done well... and 
+your color is a bit more robust. Do take care, 
+and wash your hands before you eat. Ok?
+
+
+
+}
+
+code 20001
+{
+Yeah, I'll carry some hand towels, too. 
+}
+
+</cate>
+
+<cate> 1373
+code 11
+{
+Fortress in Revenge
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Another Assignment from the White Blades
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fortress in Revenge
+
+<color=c1c1ff><font=4>Details</color></font>
+Lassaron packed the specimen and journals of 
+Styxes in a bundle. 
+I need to take this bag to Baron in Revenge.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Baron.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>To Draco Desert</color></font>
+
+It's about time I get something to identify myself as one
+of the White Blades. It'll keep more than a few people
+from f8cking with me.
+
+<color=c1c1ff><font=4>Journals of Styxes</color></font>
+
+Who knew those guys kept journals?
+Tough little buggers, thats for sure. Their penmanship is
+hideous though.
+
+<color=c1c1ff><font=4>Fortress in Revenge</color></font>
+
+I did well in my service to The Saint of Blades. Baron tells
+me the legend of my prowess spreads far and wide
+throughout Haran now.
+}
+
+code 10000
+{
+Let me pack the specimen and the journals in a
+well-padded bundle. You can't be too careful, I
+always say. Just keep them from getting bumped
+around or too hot or too cold or wet or... well,
+just watch what you do with them, ok? Take the
+bundle to the fortress in Revenge. And I think
+you
+should start doing some good stretches before
+you start killing things. You might get arthritis if
+you don't warm up some. Eh?
+
+
+
+}
+
+code 10001
+{
+I'll do the splits in the morning. On my way.
+}
+
+code 10010
+{
+Take this item to Baron in Revenge. 
+Be careful and eat right.
+}
+
+code 11000
+{
+Go to the fortress in Revenge and talk to 
+Baron.
+}
+
+code 12000
+{
+What?
+
+<color=fdb602>[If you have lost the quest item, you need to</color>
+<color=fdb602>resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 20000
+{
+Word has spread far and wide of your heroism
+and prowess in service of The Saint of Blades.
+Even we, your brothers in arms have begun to
+sing songs of the blood you spill in battle.
+Nothing
+like a stone killer... 
+
+
+
+}
+
+code 20001
+{
+Trail Gold Ring
+}
+
+code 20002
+{
+Trail Indigo Ring
+}
+
+</cate>
+
+<cate> 1380
+code 1
+{
+[Lv 85] Achercia
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Amnesiac Molokai</color></font>
+
+Sheesh, the poor bastard has no memory, no
+one to talk to, nothing to eat but fish and he's
+trapped on a cursed Island. Fair is fair, and this 
+guy's gotten the short end of it, no question 
+about it. It's enough to make you puke, how this 
+guy's been treated. It was the least I could do to 
+go talk to Gregory.
+
+<color=c1c1ff><font=4>Augur's Good Deeds</color></font>
+
+It's like pulling the teeth of a rabid argama 
+getting anything out of this guy. I hope it did 
+Molokai some good. He's like an island of a man.
+
+<color=c1c1ff><font=4>Molokai's Memories</color></font>
+
+What happened to Molokai is f8cked up as
+anything I've ever heard. Where do these 
+Augur get off wiping people's memories and 
+leaving them in such a state? Sick, arrogant 
+bastards, I say. Have no right to go around 
+wiping away people's memories.
+}
+
+</cate>
+
+<cate> 1381
+code 11
+{
+Amnesiac Molokai
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Achercia
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Amnesiac Molokai
+
+<color=c1c1ff><font=4>Details</color></font>
+Molokai has lost his memory. He seems to think 
+that The Augur may be able to help him out.  
+Go to the Augur, <color=fdb602>Gregory</color> in <color=fdb602>Requies</color> to see 
+what he knows.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Gregory.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Amnesiac Molokai</color></font>
+
+Sheesh, the poor bastard has no memory, no
+one to talk to, nothing to eat but fish and he's
+trapped on a cursed Island. Fair is fair, and this 
+guy's gotten the short end of it, no question 
+about it. It's enough to make you puke, how 
+this guy's been treated. It was the least I could 
+do to go talk to Gregory.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+C-far. C-far. I'm not crazy, but I have crazy 
+dreams. Woot. Woot. Black and blue and red? 
+What is it? I don't know, do you?
+
+
+
+}
+
+code 10001
+{
+Whoa. What the Abyss is your problem? 
+}
+
+code 10010
+{
+C-far. C-far. I have crazy dreams. Boats... 
+boats, but not with bottoms. Where am I? I see 
+people, but they aren't there. Are you there? 
+No. There is no there there. 
+
+You... are you there? Nobody will talk to me, 
+only the man in the black cloak. But he's not 
+here. He's on the boat, but the boat has no 
+bottom. And the cloak is black. And he speaks, 
+but I remember nothing. Who am I? Who are
+you? C-far? C-far.
+
+ Segnale pass, or maybe they don't. They never 
+speak. But monsters are real. The hurt. Kill... I 
+know this is the only place I can stay. But where 
+am I? Where are you? (sobs)
+
+
+
+}
+
+code 10011
+{
+Augur wear black cloaks. Au-gur. Ring a bell?
+}
+
+code 10020
+{
+Au-gur? Yes, that is it. C-far. C.far. He says I 
+C-far. Maybe he knows who, where, why.
+
+
+
+}
+
+code 10021
+{
+The Augur in Requies is Gregory. I'll ask him.
+}
+
+code 10022
+{
+You're a little far gone for me. Wacko!
+}
+
+code 10030
+{
+C-far. You... C-far. Yes?
+}
+
+code 10040
+{
+No. You are not there. I am here, not there.
+}
+
+code 11000
+{
+Northeast. C-far. I know it. What is northeast? 
+}
+
+code 15000
+{
+We are the Augur. We see far.
+What would you have of me?
+
+
+
+}
+
+code 15001
+{
+Do you know what happened to Molokai?
+}
+
+code 15010
+{
+Indeed, I do. But you cannot fathom the ways 
+of the Augur, and you do not speak the low 
+tongue. Even if I could tell you of this poor 
+wretch, there is little that you can do for him. 
+It is not your concern. 
+
+
+
+}
+
+code 15011
+{
+That's it? You're just going to leave him?
+}
+
+code 20000
+{
+You are quite determined? I would not have 
+thought to find such compassion in such a 
+violent soul as yours, but so be it. There is a 
+way, if you will undertake the Augur's journey 
+into darkness and back to light. You must prove 
+your worthiness to advance this cause of yours. 
+Will you do it?
+
+
+
+}
+
+code 20001
+{
+I doubt this journey will be its own reward.
+}
+
+code 20002
+{
+Sorry. This sounds like a fool's errand.
+}
+
+code 20010
+{
+Then your path is chosen for you.
+}
+
+</cate>
+
+<cate> 1382
+code 11
+{
+Augur's Good Deeds
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Achercia
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Augur's Good Deeds
+
+<color=c1c1ff><font=4>Details</color></font>
+Only after you have collected the blood of 50 Gielogun in
+a bottle will Gregory give you the answers you seek.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/50 blood of Gielogun.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Amnesiac Molokai</color></font>
+
+Sheesh, the poor bastard has no memory, no
+one to talk to, nothing to eat but fish and he's
+trapped on a cursed Island. Fair is fair, and this 
+guy's gotten the short end of it, no question 
+about it. It's enough to make you puke, how this 
+guy's been treated. It was the least I could do to 
+go talk to Gregory.
+
+<color=c1c1ff><font=4>Augur's Good Deeds</color></font>
+
+It's like pulling the teeth of a rabid argama getting 
+anything out of this guy. I hope it did Molokai 
+some good. He's like an island of a man.
+}
+
+code 110
+{
+Drop some stuff. Your inventory is full.
+}
+
+code 200
+{
+You've collected <COUNT1>/50 blood of Gielogun.
+}
+
+code 201
+{
+[message]You've collected all blood of Gielogun.
+}
+
+code 1100
+{
+A space in inventory is a glorious opportunity to
+collect what you need.
+}
+
+code 10000
+{
+You have accepted, and your path is chosen. I
+will
+tell you that Achercia, the Plague Ship holds the
+secret, but more than that I will not reveal now.
+Is your heart a chamber to be filled, your ears
+open to the truth you seek? You must learn the
+way of the Augur to know what you seek.
+
+
+
+}
+
+code 10001
+{
+Whatever you say. I'm all ears...er, and heart. OK?
+}
+
+code 10010
+{
+I detect a certain lack of serious intent, but your
+concern for the wretch, Molokai, betrays the
+goodness within you. I will continue to instruct
+you.
+
+Know then that the Augur hold the ways of both
+darkness and light. We see far and we hold the
+balance. But despite our sight and our power,
+we
+are not perfect, nor are we immune to flaws that
+can prove fatal to mortals. When one of our
+order
+falls out of the balance, there can be... shall I
+say, consequences that do great harm.
+
+Enough for now. Take this bottle and fill it with
+the blood of Gielogun Warriors and Gielogun
+Archers. Bring it back to me and you will hear the
+tale for which came.
+
+
+
+}
+
+code 10011
+{
+It always comes down to blood, doesn't it?
+}
+
+code 10012
+{
+I'm just not in the mood. Bottles of blood. Bah.
+}
+
+code 10020
+{
+The Augur see far. Watch yourself. The Gielogun
+are fierce.  
+}
+
+code 10030
+{
+So may it be.
+}
+
+code 11000
+{
+You have not yet filled the bottle, wanderer. 
+It must be filled.  
+}
+
+code 12000
+{
+You've lost the bottle? Sheer idiocy. 
+You can't finish the quest if you've lost it.
+
+<color=fdb602>[Resign the quest and get reassigned.]</color>
+}
+
+code 20000
+{
+The bottle is full, wanderer; your task is
+complete.
+
+
+
+}
+
+code 20001
+{
+No sh*t. I think that's why I came back.
+}
+
+</cate>
+
+<cate> 1383
+code 11
+{
+Molokai's Memories
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Achercia
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Molokai's Memories
+
+<color=c1c1ff><font=4>Details</color></font>
+After finished the <color=fdb602>journey of blood, Gregory</color> told 
+you about Archercia and Molokai. 
+Go tell Molokai what youve learned.  
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Molokai.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>EXP.</color>
+
+<color=00ff00>Azure Knight - select one of:</color>
+<color=00ff00>          Durenthal</color>
+<color=00ff00>          El Genube</color>
+<color=00ff00>          Mur Jim</color>
+<color=00ff00>          Bethelgius</color>
+<color=00ff00>          Akernal</color>
+<color=00ff00>          Harathan</color>
+<color=00ff00>          Lasaras Shield</color>
+<color=00ff00>Segita Hunter - select one of: </color>
+<color=00ff00>          Empirion</color>
+<color=00ff00>          Seratan</color>
+<color=00ff00>Incar Magician - select one of: </color>
+<color=00ff00>          Fabonis</color>
+<color=00ff00>          Carpella</color>
+<color=00ff00>Vicious Summoner - select one of: </color>
+<color=00ff00>          Josma</color>
+<color=00ff00>          Carpella</color>
+<color=00ff00>Segnale: Gorgonia</color>
+<color=00ff00>Bagi Warrior: Velociraptor</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Amnesiac Molokai</color></font>
+
+Sheesh, the poor bastard has no memory, no
+one to talk to, nothing to eat but fish and he's
+trapped on a cursed Island. Fair is fair, and this 
+guy's gotten the short end of it, no question 
+about it. It's enough to make you puke, how this 
+guy's been treated. It was the least I could do to 
+go talk to Gregory.
+
+<color=c1c1ff><font=4>Augur's Good Deeds</color></font>
+
+It's like pulling the teeth of a rabid argama 
+getting anything out of this guy. I hope it did 
+Molokai some good. He's like an island of a man.
+
+<color=c1c1ff><font=4>Molokai's Memories</color></font>
+
+What happened to Molokai is f8cked up as
+anything I've ever heard. Where do these 
+Augur get off wiping people's memories and 
+leaving them in such a state? Sick, arrogant 
+bastards, I say. have no right to go around 
+wiping away people's memories.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Make some room, for gods sake.
+}
+
+code 10000
+{
+Now you shall hear of the Augur and of the
+fate of Molokai.
+
+
+
+}
+
+code 10001
+{
+I'm waiting?
+}
+
+code 10010
+{
+The Augur see far. We hold the balance of all 
+things. There is no such thing as chaos. 
+Everything has meaning. Everything 
+functions just as it is meant to. The powers
+derived from light are in balance with the
+powers derived from darkness.
+The goal of each is to destroy the other, yet
+without the one, the other cannot exist.
+
+
+
+}
+
+code 10011
+{
+That's some deep sh*t. But what about Molokai?
+}
+
+code 10020
+{
+We use the magics of darkness when it suits the
+balance. And so do we also use the magics of
+light.
+But ever are there the few who stray. Be it to
+darkness or to light, their actions must be
+curbed, and their powers terminated.
+
+And so it was that one of our kind sought on
+Avalon to master the souls of the White Blades,
+those souls of the dead who await the
+awakening
+of their Saint of Blades. Many they are, in
+numbers, and mighty are their swords. Our e
+rrant brother sought to gather these warriors
+under his own banner, twisted, we believe, by
+an
+unfortunate presence sent by Abaddon himself.
+For the shift of balance he sought would create
+a
+rift in the order and free the hosts of the
+SoulRender.
+
+Our fallen comrade was drawn even into the
+Abyss
+itself, where he studied the black arts, in
+particular a way of building ghostly ships that
+can
+transport souls. It was on the Lake of Pain that
+he launched his creation - Achercia, the Plague
+Ship. From there, he shifted Achercia to Requies
+and set course for Avalon, the Isle of the Dead.
+
+
+
+}
+
+code 10021
+{
+Sounds like a dream cruise.
+}
+
+code 10030
+{
+Indeed, for those damned and dead, this is the
+carnival cruise they may have sought, if the 
+dead can seek anything. But it is not the way of 
+the balance. 
+
+The ship, Achercia, has no bottom and is carried 
+by the souls of the damned themselves. We 
+were almost too late, for the souls were slowly 
+gathering and in time, it would have been too 
+late. But we caught him and took those actions 
+necessary to destroy his ability ever to attempt
+such a black deed again. 
+
+Ah, but it is Molokai for whom you have 
+interceded. No, Molokai was not the Augur who 
+fell from balance. That one is no longer named, 
+but in the low tongue, which you cannot 
+comprehend. No, he took poor Molokai as a slave 
+and tapped the very essence of his life force to 
+feed the souls, that they might carry the black 
+ship.  
+
+What Molokai endured can not be described. 
+His agony was worse by far than any death of 
+which we know, and yet we could do little to help 
+him. We took the only route we knew that would 
+ease his pain; we erased the terrible memory of 
+what he had endured. 
+
+Tell him the truth, if ou wish. It is a dangerous 
+path, for him. The knowledge could drive him 
+even madder than he is, and cause him to r
+emember the pain, undoing our act of mercy. 
+Even I cannot tell you what will happen. 
+}
+
+code 10040
+{
+The poor bastard's got a right to know.
+
+
+
+}
+
+code 10041
+{
+Perhaps. 
+}
+
+code 10050
+{
+Then go to him and reveal what you have
+heard, if you are certain of your decision.  
+}
+
+code 10060
+{
+Aren't you here to help Molokai?
+}
+
+code 11000
+{
+Go to Molokai; he'll be waiting for you.
+}
+
+code 20000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? 
+Do you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+
+
+
+}
+
+code 20001
+{
+Durenthal
+}
+
+code 20002
+{
+El Genube
+}
+
+code 20003
+{
+Mur Jim
+}
+
+code 20004
+{
+Bethelgius
+}
+
+code 20005
+{
+Akernal
+}
+
+code 20006
+{
+Harathan
+}
+
+code 20007
+{
+Lasaras Shield
+}
+
+code 21000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? 
+Do you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+
+
+
+}
+
+code 21001
+{
+Empirion
+}
+
+code 21002
+{
+Seratan
+}
+
+code 22000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? 
+Do you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+
+
+
+}
+
+code 22001
+{
+Fabonis
+}
+
+code 22002
+{
+Carpella
+}
+
+code 23000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? 
+Do you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+
+
+
+}
+
+code 23001
+{
+Josma
+}
+
+code 23002
+{
+Carpella
+}
+
+code 24000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? Do 
+you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+
+
+
+}
+
+code 24001
+{
+Gorgonia
+}
+
+code 25000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? Do 
+you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I 
+tell you now. Life is but a dream. 
+
+
+
+}
+
+code 25001
+{
+Velociraptor
+}
+
+</cate>
+
+<cate> 1400
+code 1
+{
+[Lv 46] Troubles Castor Cave
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Barthol's Request</color></font>
+
+Man, I wouldn't want Barthol's job, that's for
+sure. Those Insectivores are f8cking gnarly as
+hell. And the smell? damn.
+}
+
+</cate>
+
+<cate> 1401
+code 11
+{
+Barthol's Request
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Troubles in Castor Cave
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Barthol's Request
+
+<color=c1c1ff><font=4>Details</color></font>
+Alvin, Loas Augur, has received a dispatch from Barthol in
+Castor saying he needs help immediately.
+
+Kill <color=fdb602>100</color> <color=fdb602>Insectivores in Castor Cave</color> and return to Loa
+Castle.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Insectivores.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Barthol's Request</color></font>
+
+Man, I wouldn't want Barthol's job, that's for
+sure. Those Insectivores are f8cking gnarly as
+hell. And the smell? Insectivore sh*t is rank
+but their guts are like composted snake venom
+mixed with swamp gas and diseased, pus-filled, 
+maggot-ridden argama caracasses. Nice combo... 
+Most people puke if they come within a league of 
+an Insectivore kill.
+}
+
+code 100
+{
+Better to regroup. You're too low for this task.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Insectivores.
+}
+
+code 201
+{
+[message]You've killed all the Insectivores.
+}
+
+code 1000
+{
+You have not yet the strength or the stomach
+for such an undertaking.  
+
+<color=fdb602>[Req. Level] Level 46</color>
+}
+
+code 10000
+{
+Barthol has little to no help holding his post in
+Castor. The Insectivores are breeding and
+growing more fierce by the day. It's no wonder. 
+Few people would have the stomach for his job. 
+But if Barthol dies, all Castor will be lost. 
+The situation is dire, indeed.
+Will you go to his aid?
+
+
+
+}
+
+code 10001
+{
+I'll bring my swatter.
+}
+
+code 10002
+{
+I don't like insects. Maybe I'll pass.
+}
+
+code 10010
+{
+Kill 100 Insectivores at Castor Cave and come
+back to me.
+}
+
+code 10020
+{
+Fool. Glory is not given to those who pass.
+}
+
+code 11000
+{
+Insectivores are found on the way to the 2nd
+floor of Castor Cave.
+}
+
+code 20000
+{
+Ha ha. You have done it. None of our men would 
+touch the job. You see, Barthol was born with no 
+sense of smell. You have my admiration for 
+holding in your supper.
+
+
+
+}
+
+code 20001
+{
+Who says I held it in, you crass bastard?
+}
+
+</cate>
+
+<cate> 1410
+code 1
+{
+[Lv 34] Monster Norak Believers
+}
+
+code 13
+{
+Manthalena's Request
+
+Amazing what someone will do for power. 
+F8cking disease, if you ask me, and apparently 
+damned hard to cure. I mean what idiot gets 
+turned into some gods-awful giant Pitborn 
+monstrosity just for the sake of power? 
+Sickness and delusional stupidity, if you ask me, 
+but then, I had a nice upbringing with a good 
+killing-class ethic.
+}
+
+</cate>
+
+<cate> 1411
+code 11
+{
+Manthalena's Request
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Monster Norak Believers
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Manthalena's Request
+
+<color=c1c1ff><font=4>Details</color></font>
+Makaio, Augur of Braiken, has asked you to kill 
+<color=fdb602>100 Eager Hands in The Den of Norak</color> and return 
+to Braiken.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Eager Hands.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Manthalena's Request</color></font>
+
+Amazing what someone will do for power. 
+F8cking disease, if you ask me, and apparently 
+damned hard to cure. I mean what idiot gets 
+turned into some gods-awful giant Pitborn 
+monstrosity just for the sake of power? Sickness 
+and delusional stupidity, if you ask me, but then, 
+I had a nice upbringing with a good killing-class 
+ethic.
+}
+
+code 100
+{
+Stop right there. You're level is too low.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Eager Hands.
+}
+
+code 201
+{
+[message]You've hunted all Eager Hands.
+}
+
+code 1000
+{
+Eager to die? Wait a little while longer until
+your level makes it a fair fight and a fair death.
+
+<color=fdb602>[Req. Level] Level 34</color>
+}
+
+code 10000
+{
+We see far. We keep the balance. There are
+always
+troubles in the world, but we watch, we
+observe,
+and when necessary, we cause others to act in
+our behalf. Now a problem is occuring in the
+Cave
+of Norak. The
+Boneweavers, never the most stable of
+creatures, are seeking greater power and using
+their dark magics to transform into terrible
+killers, they call Eager Hands. An ironic name, no
+doubt. This is an unhealthy trend, and we have
+determined its effect on the balance is risky. You
+must kill a good number to make a difference.
+We
+determine that 100 is the number that must die.
+
+
+
+}
+
+code 10001
+{
+I'm eager to go, heh, kill those Eager Hand freaks.
+}
+
+code 10002
+{
+Norak sounds like a dank pit. Never mind.
+}
+
+code 10010
+{
+Seek the Eager Hands in the north of The
+Den of Norak. Go kill 100 of them and come
+back to me.
+}
+
+code 10020
+{
+That is as it may be.  
+}
+
+code 11000
+{
+Have you lost your will, or your wits? 
+Back to your task, wanderer.
+}
+
+code 20000
+{
+Excellent. The Augur are pleased.
+
+
+
+}
+
+code 20001
+{
+Nothing I like better than a good day of killing.  
+}
+
+</cate>
+
+<cate> 1420
+code 1
+{
+[Lv 40] Troubles of Travelers
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Spines of Racoons</color></font>
+
+This place totally bites. F8cking maze, and 
+something jumping out at you practically every 
+step. I mean, normally I like killing nasty little 
+critters, but I'm ready for some heavy partying 
+back at the castle now. 
+}
+
+</cate>
+
+<cate> 1421
+code 11
+{
+Spines of Racoons
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Troubles of Travelers
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Spines of Racoons
+
+<color=c1c1ff><font=4>Details</color></font>
+Manthalena's business is getting hammered 
+because everyone who comes to shop gets 
+eaten by Racoons. Definitely bad for business, 
+not to mention kinda tragic for the customers.
+
+Kill<color=fdb602>100 Racoons at The Den of Norak</color> and return 
+to Manthalena.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Racoons.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Spines of Racoons</color></font>
+
+This place totally bites. F8cking maze, and 
+something jumping out at you practically every 
+step. I mean, normally I like killing nasty little 
+critters, but I'm ready for some heavy partying
+back at the castle now. 
+}
+
+code 100
+{
+Take a moment to consider. Are you really ready 
+for this?
+}
+
+code 200
+{
+You've hunted <COUNT1>/100 Racoons.
+}
+
+code 201
+{
+[message]You've elminated all the Racoons.
+}
+
+code 1000
+{
+No no no. You're not ready yet. Come back 
+another time.  
+
+<color=fdb602>[Req. Level] Level 40</color>
+}
+
+code 10000
+{
+Dearie me. Look at you, all strong and full of
+power. Why what a mighty sight you are to my
+poor tired eyes. My my my... Come closer. Yes,
+nice weapons too. You will want to do me a small
+favor, what? See... I am just a poor business-
+woman, trying to make my small profit in a place
+where, shall I say the conditions are less than
+ideal? But, dearie me, my customers truly are
+glad to see me... if they make it this far. But oh
+my, so many of them die. It's terrible - for
+business, I mean.
+
+It's those nasty Raccoons. Don't laugh, my dear
+hero. They eat my customers, and it is deeply
+disturbing. Pisses me off, don't you know. So,
+please, kill the vile creatures for me. I don't care
+what you do with them. Just eliminate them for
+me, won't you be a dear?
+
+
+}
+
+code 10001
+{
+I'm a good capitalist myself. I'm on it.
+}
+
+code 10002
+{
+You care more about profit than lives. No.
+}
+
+code 10010
+{
+You understand a poor shopkeeper's dilemma. 
+Bless you, dearie.  
+}
+
+code 10020
+{
+I'll get someone else to do it then. I hope you
+die. You're an enemy of the free market.
+}
+
+code 11000
+{
+Raccoons are overrunning the northwest corner 
+of The Den of Norak.
+}
+
+code 20000
+{
+Oh, blessings upon you, my dear. Now I can 
+finally mark up my merchandise and start the 
+profits flowing again. 
+
+Oh, do come back again some time. I might have 
+use of a strong hero again. Is that a deal,
+dearie?
+Now more travelers will visit this place. I may
+need your help later if you pass through.
+
+
+
+}
+
+code 20001
+{
+Sure. Why not? Deal.
+}
+
+</cate>
+
+<cate> 4990
+code 1
+{
+[Lv 105] Cursed Maze
+}
+
+code 11
+{
+[Lv 105] Cursed Maze
+}
+
+code 100
+{
+Cannot warp because your level is too low.
+}
+
+code 1000
+{
+(I don't think I have enough experience to
+pass through.)
+
+<color=fdb602>[Req. Level] Level 105</color>
+}
+
+code 10000
+{
+(Hmm, it looks like a barrier...
+If I were designing this place, I'd put a switch 
+somewhere so obvious that nobody would ever 
+think to look there - like maybe on that statue. 
+
+Ah, what do you know... a switch... 
+
+...on the statue.)
+
+
+
+}
+
+code 10001
+{
+Press the switch.
+}
+
+</cate>
+
+<cate> 4991
+code 1
+{
+To Illipia's Chamber
+}
+
+code 11
+{
+To Illipia's Chamber
+}
+
+code 10000
+{
+(I guess I can turn this doorknob to go inside.)
+
+
+
+}
+
+code 10001
+{
+Turn the doorknob.
+}
+
+code 20000
+{
+(I should be able to walk out the same way as
+I walked in.)
+
+
+
+}
+
+code 20001
+{
+Turn the doorknob.
+}
+
+</cate>
+

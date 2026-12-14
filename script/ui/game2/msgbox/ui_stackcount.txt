@@ -1,0 +1,137 @@
+<window>
+	name			stackcount_msgbox
+	enable			true
+	visible			true
+	modal 			true
+	layer			110
+	rect			0  0 284 161
+	titlerect		70 0 212 36
+	alwaysontop		true
+
+	<panel>
+		id		pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 284 161
+		<image>
+				key	none
+				screen	msgbox01
+				index	1
+		</image>
+		
+		<panel>
+			id		pan_top
+			enable		true
+			visible		true
+			layer		102
+			rect		75 6 132 24
+			<image>
+					key	0
+					screen	msgbox01
+					index	120
+			</image>					
+		</panel>
+	</panel>
+
+	<panel>
+		id		pan_notifylabel
+		enable		true
+		visible		true
+		layer		50
+		rect		105 46 255 20	
+		<title>
+				color		ffffffff
+				fontIndex	7
+				position	0 0	
+				text2 		110 115
+		</title>				
+	</panel>
+
+	<panel>
+		id		pan_focuslabel
+		enable		true
+		visible		true
+		layer		50
+		rect		15 70 255 40	
+		<image>
+				key	0
+				screen	msgbox01
+				index	10
+		</image>			
+	</panel>
+
+	<edit>
+		id		edit_text
+		enable		true
+		visible		true
+		layer		100
+		rect		30 70 255 32	
+		maxlength	28
+		font_type	2
+		input_type	2
+		align		0
+		color		ff00ff00
+		multiline   	false			
+	</edit>
+
+	<panel>
+		id		pan_btn
+		enable		true
+		visible		true
+		layer		50
+		rect		41 107 211 54	
+		<image>
+				key	0
+				screen	msgbox01
+				index	20
+		</image>			
+	</panel>
+
+	<button>
+		id		btn_yes
+		enable		true
+		visible		true
+		layer		100
+		rect		48 121 94 32
+		<image>
+			key	none
+			screen	msgbox01
+			index	70
+		</image>
+		<image>
+			key	over
+			screen	msgbox01
+			index	71
+		</image>
+		<image>
+			key	down
+			screen	msgbox01
+			index	72
+		</image>
+	</button>	
+
+	<button>
+		id		btn_no
+		enable		true
+		visible		true
+		layer		100
+		rect		143 121 94 32
+		<image>
+			key		none
+			screen	msgbox01
+			index	80
+		</image>
+		<image>
+			key	over
+			screen	msgbox01
+			index	81
+		</image>
+		<image>
+			key	down
+			screen	msgbox01
+			index	82
+		</image>
+	</button>	
+	
+</window>

@@ -1,0 +1,498 @@
+<window>
+	name			quest
+	enable			true
+	visible			true
+	layer			100
+	rect			0 0 379 577
+	titlerect		0 0 363 23
+	<panel>
+		id			pan_top
+		enable		true
+		visible		true
+		layer		1
+		rect		0 0 379 512
+		<image>
+			key		none
+			screen	quest
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_bottom
+		enable		true
+		visible		true
+		layer		1
+		rect		0 512 379 65
+		<image>
+			key		none
+			screen	quest
+			index	2
+		</image>
+	</panel>
+	<label>
+		id			lbl_title
+		enable		true
+		visible		true
+		align 		center
+		layer		60
+		rect		28 2 321 14
+		<title>
+			color		ffffffff
+			fontIndex	4
+			text2 		1009 2
+		</title>
+	</label>
+	<button>
+		id			btn_exit
+		enable		true
+		visible		true
+		layer		100
+		rect		363 3 13 13
+		<image>
+			key		none
+			screen	etc_01
+			index	3
+		</image>
+		<image>
+			key		over
+			screen	etc_01
+			index	4
+		</image>
+		<image>
+			key		down
+			screen	etc_01
+			index	5
+		</image>
+	</button>
+	<panel>
+		id			pan_quest_tab
+		enable		true
+		visible		true
+		check		true
+		layer		15
+		rect		9 23 370 22
+		<button>
+			id			tab_quest_1
+			enable		true
+			visible		true
+			align 		center
+			layer		100
+			rect		0 0 120 22
+			<image>
+				key		none
+				screen	quest
+				index	8
+			</image>
+			<image>
+				key		check
+				screen	quest
+				index	7
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	2
+				position	0 6
+				text2		1009 9
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	2
+				position	0 6
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	2
+				position	0 7
+			</title>
+			<title>
+				state 		check
+				color		ffffffff
+				fontIndex	2
+				position	0 4
+			</title>
+		</button>
+		<button>
+			id			tab_quest_2
+			enable		true
+			visible		true
+			align 		center
+			layer		100
+			rect		120 0 120 22
+			<image>
+				key		none
+				screen	quest
+				index	8
+			</image>
+			<image>
+				key		check
+				screen	quest
+				index	7
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	2
+				position	0 6
+				text2		1009 10
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	2
+				position	0 6
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	2
+				position	0 7
+			</title>
+			<title>
+				state 		check
+				color		ffffffff
+				fontIndex	2
+				position	0 4
+			</title>
+		</button>
+		<button>
+			id			tab_quest_3
+			enable		true
+			visible		true
+			align		center
+			layer		100
+			rect		240 0 120 22
+			<image>
+				key		none
+				screen	quest
+				index	8
+			</image>
+			<image>
+				key		check
+				screen	quest
+				index	7
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	2
+				position	0 6
+				text2		1009 11
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	2
+				position	0 6
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	2
+				position	0 7
+			</title>
+			<title>
+				state 		check
+				color		ffffffff
+				fontIndex	2
+				position	0 4
+			</title>
+		</button>
+	</panel>
+	<panel>
+		id			pan_left_body
+		enable		true
+		visible		true
+		layer		100
+		rect		7 48 372 196
+		<treectrl>
+			id			quest_tree
+			enable		true
+			visible		true
+			layer		100
+			rect		18 0 348 196
+			nodewidth   	290
+			nodeheight	20
+			offset		18
+			btnsize		12
+			<title>
+				state		over
+				color		ffFFFFFF
+				fontIndex	4
+			</title>
+			<title>
+				state		check
+				color		ffFFFFFF
+				fontIndex	4
+			</title>
+			<title>
+				state		head
+				color		ff74AEE4
+				fontIndex	4
+			</title>
+			<title>
+				state		sub
+				color		ffFFCA40
+				fontIndex	4
+			</title>
+			<title>
+				state		finish
+				color		ffFFB900
+				fontIndex	4
+			</title>
+			<title>
+				state		unknown
+				color		ffBFBFBF
+				fontIndex	4
+			</title>
+			<title>
+				state		complete
+				color		ffEFEFEF
+				fontIndex	4
+			</title>
+			<image>
+				key	0
+				color 	00FFFFFF
+				screen	common
+				index	1
+			</image>
+			<image>
+				key		check
+				screen	questwin
+				index	91
+			</image>
+			<image>
+				key		plus
+				screen	etc_01
+				index	7
+			</image>
+			<image>
+				key		minus
+				screen	etc_01
+				index	11
+			</image>
+			<vscroll>
+				id			quest_tree_scroll
+				enable		true
+				visible		true
+				layer		1
+				rect		336 0 12 196
+				maxvalue	0
+				buttontick  1
+				<button>
+					id			quest_tree_scroll_upbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 12
+					type		1
+					<image>
+						key		0
+						screen	etc_01
+						index	19
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	20
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	21
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	18
+					</image>
+				</button>
+				<button>
+					id			quest_tree_scroll_downbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 184 12 12
+					type		1
+					<image>
+						key		0
+						screen	etc_01
+						index	15
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	16
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	17
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	14
+					</image>
+				</button>
+				<panel>
+					id			quest_tree_scroll_bar
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 19
+					moveable	true
+					noneimage 	true
+					<image>
+						key		none
+						screen	etc_01
+						index	24
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	25
+					</image>
+				</panel>
+			</vscroll>
+		</treectrl>
+	</panel>
+	<panel>
+		id			pan_right_body
+		enable		true
+		visible		true
+		layer		100
+		rect		7 256 372 274
+		<textbox>
+			id			textbox
+			enable		true
+			visible		true
+			layer		100
+			rect		0 0 372 274
+			lineheight	16
+			margin		29 19
+			fonttype	2
+			color		FFFFFFFF
+			autoline	true
+			<vscroll>
+				id			textbox_scroll
+				enable		true
+				visible		true
+				layer		1
+				rect		354 0 12 274
+				maxvalue	3
+				buttontick  1
+				<button>
+					id			textbox_scroll_upbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 12
+					type		1
+					<image>
+						key		0
+						screen	etc_01
+						index	19
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	20
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	21
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	18
+					</image>
+				</button>
+				<button>
+					id			textbox_scroll_downbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 262 12 12
+					type		1
+					<image>
+						key		0
+						screen	etc_01
+						index	15
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	16
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	17
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	14
+					</image>
+				</button>
+				<panel>
+					id			textbox_scroll_bar
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 19
+					moveable	true
+					<image>
+						key		0
+						screen	etc_01
+						index	24
+					</image>
+				</panel>
+			</vscroll>
+		</textbox>
+	</panel>
+	
+	<button>
+		id			btn_cancel
+		enable		true
+		visible		true
+		layer		100
+		rect		161 545 57 19
+		align		center
+		<image>
+			key		none
+			screen	etc_01
+			index	2
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	4
+			position	0 4
+			text2		1009 12
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	4
+			position	0 4
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	4
+			position	1 5
+		</title>
+		<title>
+			state 		check
+			color		ffffffff
+			fontIndex	4
+			position	0 4
+		</title>
+	</button>	
+</window>

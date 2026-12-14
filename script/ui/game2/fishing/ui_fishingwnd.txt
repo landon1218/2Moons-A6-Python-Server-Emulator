@@ -1,0 +1,129 @@
+<window>
+	name			Fishing
+	enable			true
+	visible			true
+	layer			100
+	rect			100 99 512 768 
+	alwaysontop		true
+	<panel>
+		id			pan_casting
+		enable		true
+		visible		false
+		layer		1
+		intersect	false
+		rect		0 0 248 44
+		<image>
+			key		0
+			screen	fishing
+			index	1
+		</image>
+		<processbar>	
+			id			pro_casting
+			enable		true
+			visible		true
+			layer		100
+			rect		33 17 10 10
+			maxsize     180	
+			<image>
+				key		0
+				screen	fishing
+				index	21
+			</image>				
+		</processbar>
+	</panel>
+	<panel>
+		id			pan_fighting
+		enable		true
+		visible		false
+		layer		100
+		intersect	false
+		rect		0 0 248 80
+		<panel>
+			id			pan_fighting_base
+			enable		true
+			visible		true
+			layer		100
+			intersect	false
+			rect		0 23 248 31
+			<image>
+				key		0
+				screen	fishing
+				index	2
+			</image>
+			<panel>
+				id			pan_fighting_eff
+				enable		true
+				visible		true
+				layer		110
+				intersect	false
+				rect		0 0 248 31
+			</panel>
+			<processbar>	
+				id			pro_line
+				enable		true
+				visible		true
+				layer		100
+				rect		23 3 2 10
+				maxsize     201	
+				<image>
+					key		0
+					screen	fishing
+					index	22
+				</image>				
+			</processbar>
+			<processbar>	
+				id			pro_fish
+				enable		true
+				visible		true
+				layer		100
+				rect		23 18 2 10
+				maxsize     201	
+				<image>
+					key		0
+					screen	fishing
+					index	22
+				</image>				
+			</processbar>
+		</panel>
+		<panel>
+			id			pan_line
+			enable		true
+			visible		true
+			layer		1
+			intersect	false
+			rect		23 0 44 23
+			<image>
+				key		0
+				screen	fishing
+				index	41
+			</image>
+		</panel>
+		<panel>
+			id			pan_fish
+			enable		true
+			visible		true
+			layer		1
+			intersect	false
+			rect		23 54 44 23
+			<image>
+				key		0
+				screen	fishing
+				index	42
+			</image>
+			<panel>
+				id			pan_fish_rank
+				enable		true
+				visible		true
+				layer		10
+				intersect	false
+				rect		33 12 7 8
+				<image>
+					key		0
+					screen	fishing_rank
+					index	1
+				</image>
+			</panel>
+		</panel>
+	</panel>
+	
+</window>

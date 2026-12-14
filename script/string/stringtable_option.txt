@@ -1,0 +1,630 @@
+<cate> 2001
+code 0
+{
+Option
+}
+
+code 1 # change 10.13 version
+{
+Graphic I
+}
+
+code 2
+{
+Game
+}
+
+code 3
+{
+Other
+}
+
+code 4
+{
+Sound
+}
+
+code 5
+{
+Appearance
+}
+
+code 6
+{
+Ok
+}
+
+code 7
+{
+Apply
+}
+
+code 8
+{
+Cancel
+}
+
+code 10
+{
+Brightness
+}
+
+code 11
+{
+Resolution
+}
+
+code 12
+{
+Window Mode
+}
+
+code 13
+{
+Effects
+}
+
+code 14
+{
+Shadow Effect
+}
+
+code 15
+{
+Bloom
+}
+
+code 16
+{
+Reflections
+}
+
+code 17
+{
+Water Effect
+}
+
+code 18
+{
+High
+}
+
+code 19
+{
+Mid
+}
+
+code 20
+{
+Low
+}
+
+code 21
+{
+Trace Effect
+}
+
+code 22
+{
+None
+}
+
+code 23
+{
+Character
+}
+
+code 24
+{
+All
+}
+
+code 25
+{
+MP3 Player
+}
+
+code 26
+{
+Adjust Volume
+}
+
+code 27
+{
+BGM
+}
+
+code 28
+{
+Mute
+}
+
+code 29
+{
+Sound FX
+}
+
+code 30
+{
+Control Type
+}
+
+code 31
+{
+Limits
+}
+
+code 32
+{
+Block Trades
+}
+
+code 33
+{
+Block Party Invitation
+}
+
+code 34
+{
+Block Guild Invitation
+}
+
+code 35
+{
+Block Friend Invitation
+}
+
+code 36
+{
+Block Duels [PvP]
+}
+
+code 37
+{
+Mini Helper
+}
+
+code 38
+{
+Server Location
+}
+
+code 39
+{
+Network Status
+}
+
+code 40
+{
+Blood & Screams
+}
+
+code 41
+{
+Auto Potion
+}
+
+code 42
+{
+Auto Apply
+}
+
+code 43
+{
+ Used automatically under [BLINK].
+}
+
+code 44
+{
+Full Screen
+}
+
+code 45
+{
+Status
+}
+
+code 46
+{
+Level
+}
+
+code 47
+{
+Quest Name
+}
+
+code 48
+{
+Place of Quest
+}
+
+code 49
+{
+<font=4><color=c1c1ff>Price</color>
+%s DIL
+<font=4><color=c1c1ff>Reward</color>
+%s
+}
+
+code 50
+{
+You cannot receive the quest because your level is too low.
+}
+
+code 51
+{
+You cannot receive the quest because of insufficient DIL.
+}
+
+code 52
+{
+Failed to receive quest!!
+}
+
+code 53
+{
+Cloud Effect
+}
+
+code 54
+{
+Stored Item
+}
+
+code 55
+{
+Withdraw
+}
+
+code 56
+{
+Deposit
+}
+
+code 57
+{
+Shop
+}
+
+code 58
+{
+Purchase Item
+}
+
+code 59
+{
+Low Quality
+}
+
+code 60
+{
+Mid Quality
+}
+
+code 61
+{
+High Quality
+}
+
+code 62
+{
+Set LOD
+}
+
+code 63
+{
+Best Quality
+}
+
+code 64
+{
+Graphic II
+}
+
+code 65
+{
+Best
+}
+
+code 66
+{
+Bump Effect
+}
+
+code 67
+{
+Sight Distance
+}
+
+code 68
+{
+Advertising
+}
+
+code 69
+{
+Additional advanced 10% Exp.
+}
+
+code 70
+{
+* Restart is required
+}
+
+code 71 #added 10.9
+{
+Contribution Shop
+}
+
+code 73 #added 10.9
+{
+Set Damage Effect Display
+}
+
+code 74 #added 10.9
+{
+See all Damage
+}
+
+code 75 #added 10.9
+{
+See my damage only
+}
+
+code 76 #added 10.9
+{
+Do not display any damage
+}
+
+</cate>
+
+<cate> 2100
+code 0
+{
+Exit
+}
+
+code 1
+{
+Enter Observer Mode
+}
+
+code 2
+{
+Move Observing Area	
+}
+
+code 3
+{
+Observer UI Option
+}
+
+code 10
+{
+By pressing confirm button, current
+Observer mode will end and you will
+exit to outside.
+
+Would you like to end observer mode?
+
+<color=ff0000>Warning: Observer item will be used</color>
+<color=ff0000>every time you enter.</color>
+}
+
+code 11
+{
+current # of observer mode users
+}
+
+code 12
+{
+current # of guild war observer mode users
+}
+
+code 13
+{
+Max # of observer mode entrance
+}
+
+code 14
+{
+Click Ok button to enter the
+observer mode.
+}
+
+code 15
+{
+
+Click confirm button to enter the
+observer mode.
+
+The observer item will be used.
+}
+
+code 16
+{
+Click on the areas below to move to
+that destination.
+
+
+}
+
+code 17
+{
+Siege Status Window
+}
+
+code 18
+{
+Chat Window
+}
+
+code 19
+{
+Observer Camera
+}
+
+</cate>
+
+<cate> 2101
+code 1
+{
+Siege Portal - Defending Side
+}
+
+code 2
+{
+Pendant of Spirit
+}
+
+code 3
+{
+Pendant of Earth
+}
+
+code 4
+{
+Pendant of Water
+}
+
+code 5
+{
+Pendant of Wind
+}
+
+code 6
+{
+Pendant of Fire
+}
+
+code 7
+{
+Juto
+}
+
+code 8
+{
+South Gate
+}
+
+code 9
+{
+West Gate
+}
+
+code 10
+{
+East Gate
+}
+
+code 11
+{
+Siege Portal - Attacking Side
+}
+
+code 12
+{
+Orderly Observing Mode
+}
+
+</cate>
+
+<cate> 2102
+code 0
+{
+Warp
+}
+
+code 1
+{
+Go together
+}
+
+code 2
+{
+UI
+}
+
+code 3
+{
+EXIT
+}
+
+code 10
+{
+You cannot move to that map while using the Animal Vehicle.
+}
+
+code 11
+{
+You cannot enter because the max number has beenreached.
+}
+
+code 12
+{
+You do not have Observer item.
+}
+
+code 13
+{
+You cannot observe.
+}
+
+code 14
+{
+Siege Battle has not started yet.
+}
+
+code 15
+{
+It is not the time to enter the observer mode.
+}
+
+code 16
+{
+Defending or attacking guild cannot observe.
+}
+
+code 17
+{
+A server error.
+}
+
+code 18
+{
+You have not requested for the observer mode.
+}
+
+code 19
+{
+It is not a normal target.
+}
+
+code 20
+{
+[message]You cannot warp when you are not on observer camera mode.
+}
+
+code 21
+{
+[message]You entered the guild war observation at %s.
+}
+
+code 22
+{
+[message]You ended the guild war observation at %s.
+}
+
+code 23
+{
+No map exists for guild war observation.
+}
+
+code 24
+{
+The guild war has not started yet.
+}
+
+</cate>
+

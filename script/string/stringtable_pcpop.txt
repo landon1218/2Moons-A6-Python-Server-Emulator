@@ -1,0 +1,48 @@
+<cate> 240
+code 1
+{
+Trade
+}
+
+code 2
+{
+Friend
+}
+
+code 3
+{
+Follow
+}
+
+code 4
+{
+Whisper
+}
+
+code 5
+{
+Party
+}
+
+code 6
+{
+PvP
+}
+
+code 7
+{
+Guild
+}
+
+code 8
+{
+Retrieve
+}
+
+code 101
+{
+Register Friend
+}
+
+</cate>
+

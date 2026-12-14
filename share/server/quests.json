@@ -1,0 +1,79 @@
+{
+  "quests": {
+    "11": {
+      "title": "Errand for Dorothy",
+      "npc": 1001,
+      "min_level": 5,
+      "objectives": [
+        {"type": "kill", "mob_idx": 101, "count": 5, "desc": "Kill 5 Spiders"}
+      ],
+      "rewards": {
+        "exp": 500,
+        "dil": 1000,
+        "dcoin": 25,
+        "items": []
+      },
+      "repeatable": false
+    },
+    "12": {
+      "title": "Braiken Holde",
+      "npc": 1002,
+      "min_level": 10,
+      "objectives": [
+        {"type": "kill", "mob_idx": 102, "count": 10, "desc": "Kill 10 Kundas"}
+      ],
+      "rewards": {
+        "exp": 1000,
+        "dil": 2000,
+        "dcoin": 25,
+        "items": []
+      },
+      "repeatable": false
+    },
+    "21": {
+      "title": "Lava Cave",
+      "npc": 1003,
+      "min_level": 15,
+      "objectives": [
+        {"type": "kill", "mob_idx": 110, "count": 8, "desc": "Kill 8 Lava Golems"}
+      ],
+      "rewards": {
+        "exp": 2000,
+        "dil": 3000,
+        "dcoin": 25,
+        "items": []
+      },
+      "repeatable": false
+    },
+    "31": {
+      "title": "Dark Zombie",
+      "npc": 1004,
+      "min_level": 20,
+      "objectives": [
+        {"type": "kill", "mob_idx": 120, "count": 10, "desc": "Kill 10 Dark Zombies"}
+      ],
+      "rewards": {
+        "exp": 3000,
+        "dil": 4000,
+        "dcoin": 25,
+        "items": []
+      },
+      "repeatable": false
+    },
+    "51": {
+      "title": "Letter to Militia",
+      "npc": 1005,
+      "min_level": 25,
+      "objectives": [
+        {"type": "kill", "mob_idx": 130, "count": 15, "desc": "Kill 15 Bandits"}
+      ],
+      "rewards": {
+        "exp": 5000,
+        "dil": 5000,
+        "dcoin": 25,
+        "items": []
+      },
+      "repeatable": false
+    }
+  }
+}

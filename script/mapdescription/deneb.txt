@@ -1,0 +1,4 @@
+load_map		deneb.map
+load_object		deneb.mol
+load_effect		deneb.mel
+load_attribute		deneb.mal

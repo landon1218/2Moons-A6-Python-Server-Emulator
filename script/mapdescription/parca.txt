@@ -1,0 +1,4 @@
+load_map		parca.map
+load_object		parca.mol
+load_effect		parca.mel
+load_attribute		parca.mal

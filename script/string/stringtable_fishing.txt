@@ -1,0 +1,126 @@
+<cate> 130
+code 0
+{
+[message]The fishing line snapped and the fish got away.
+}
+
+code 1
+{
+[message]The fish was too strong and got away.
+}
+
+code 2
+{
+[message]Your inventory is full.
+}
+
+code 3
+{
+[message]You can't catch fish with your fingers. Get a fishing rod.
+}
+
+code 4
+{
+[message]You can't fish in this area.
+}
+
+code 5
+{
+[message]You are too far away from the fishing spot.
+}
+
+code 6
+{
+[message]You can't fish here because your skill is too low.
+}
+
+code 7
+{
+[message]Nothing is biting. Try again.
+}
+
+code 8
+{
+[message]You need to learn Fishing Skills in order to fish.
+}
+
+code 9
+{
+[message]You can't fish while doing other activities. 
+}
+
+code 10
+{
+[message]You are fishing right now.
+}
+
+code 11
+{
+[message]You have caught %s.
+}
+
+code 12
+{
+[message]There is no fishing spot there.
+}
+
+code 13
+{
+[message]The fish got away and took the bait with it.
+}
+
+code 14
+{
+You missed the fish.
+}
+
+code 15
+{
+You've acquired [SLANG].
+}
+
+code 16
+{
+[message]You cannot fish while mounted.
+}
+
+</cate>
+
+<cate> 140
+code 1
+{
+Safety function for the equipment has been applied.
+}
+
+code 2
+{
+Safety function for the equipment has been removed.
+}
+
+code 3
+{
+You cannot trade equipment items in locked mode.
+}
+
+code 4
+{
+Please use it after removing the safety function.
+}
+
+code 5
+{
+You cannot go into locked mode when trading the equipment item.
+}
+
+code 6
+{
+Locking error
+}
+
+code 7
+{
+You cannot apply or remove safety function while holding an item.
+}
+
+</cate>
+

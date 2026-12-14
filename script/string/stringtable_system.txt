@@ -1,0 +1,762 @@
+<cate> 101 # Item-related Messages
+code 1 # Weapon Switch Error
+{
+You cannot switch weapons unless you are standing or moving.
+}
+
+code 2 # Deka Item
+{
+Deka Items can't be registered.
+}
+
+code 3 # Deka Item
+{
+Not enough Dekas.
+}
+
+code 4 # Deka Item
+{
+The item you wish to purchase does not exist.
+}
+
+code 5 # Deka Item
+{
+Not enough space in the inventory.
+}
+
+code 6 # Deka Item
+{
+You are not in a state to purchase Deka Items.
+}
+
+code 7 # Deka Item
+{
+The item you wish to destroy is not a Deka Item.
+}
+
+code 8 # Deka Item
+{
+Deka Item does not exist in the cursor.
+}
+
+code 9 # Deka Item
+{
+Deka Items cannot be placed in the trade window.
+}
+
+code 10 # Deka Item
+{
+Deka Items cannot be stored in the stash.
+}
+
+code 11 # Deka Item
+{
+Deka Items cannot be sold at the shop.
+}
+
+code 12 # Deka Item
+{
+Please close all other windows (shop, repair, etc.).
+}
+
+code 13 # Deka Item
+{
+[Item Shop] 
+}
+
+code 14 # Deka Item
+{
+'s gift.
+}
+
+code 15 # Deka Item
+{
+ has given you a Deka Item as a gift.
+}
+
+code 16 # Deka Item
+{
+Remaining time:
+}
+
+code 17 # Deka Item
+{
+Day(s)
+}
+
+code 18 # Deka Item
+{
+Hour(s)
+}
+
+code 19 # Deka Item
+{
+Minute(s)
+}
+
+code 20 # Deka Item
+{
+Second(s)
+}
+
+code 21 # Deka Item
+{
+Selected item does not exist.
+}
+
+code 22 # Deka Item
+{
+Please unequip all equipments and use re-growth items.
+}
+
+code 23 # Deka Item
+{
+There aren't any items to divide.
+}
+
+code 24 # Deka Item
+{
+Socket stone does not exist.
+}
+
+code 25 # Deka Item
+{
+The recipient user does not exist.
+}
+
+code 26 # Deka Item
+{
+Deka Item present server error - code : 
+}
+
+code 27 # Deka Item
+{
+Deka Item purchase server error - code : 
+}
+
+code 28 # Deka Item
+{
+Deka Item use time ended : [ 
+}
+
+code 29 # Deka Item
+{
+Deka Item destroy : [ 
+}
+
+code 30 # Deka Item
+{
+The skill you wish to reset and Deka Item being used don't match.
+}
+
+code 31 # Deka Item
+{
+Selected skill has already been reset.
+}
+
+code 32 #Mail
+{
+Sender : 
+}
+
+code 33 #Mail
+{
+Title : 
+}
+
+code 34 # Deka Item
+{
+You cannot use the cash shop on this server.
+}
+
+code 35 # Deka Item
+{
+Password has not been entered.
+}
+
+code 36 # Deka Item
+{
+Incorrect password.
+}
+
+code 37 # Deka Item
+{
+You cannot purchase selected item because it does not exist.
+}
+
+code 38 # Deka Item
+{
+You cannot purchase selected item because of data error.
+}
+
+code 39 # Deka Item
+{
+Cannot find a user to apply selected item.
+}
+
+code 40 # Deka Item
+{
+You cannot use the selected item onto yourself.
+}
+
+code 41 # Deka Item
+{
+has used
+}
+
+code 42 # Deka Item
+{
+ to
+}
+
+code 43 # Deka Item
+{
+
+}
+
+code 44 # Deka Item
+{
+Select a user to use the item first.
+}
+
+code 45 # Deka Item
+{
+You've reached maximum number of backpacks.
+}
+
+code 46 # Deka Item
+{
+You cannot reduce the number of backpacks below the minimum.
+}
+
+code 47 # Deka Item
+{
+ 's Portal
+}
+
+code 48 # Deka Item
+{
+ Malicious users cannot use the portal spell book.
+}
+
+code 49 # Deka Item
+{
+The guild does not exist. 
+}
+
+code 50 # Deka Item
+{
+You are not a member of the guild.
+}
+
+code 51 # Deka Item
+{
+You don't have the privilege to use the selected item.
+}
+
+code 52 # Deka Item
+{
+The selected item does not exist.
+}
+
+code 53 # Deka Item
+{
+The selected item is not a Deka item.
+}
+
+code 54 # Deka Item
+{
+The selected item is not Glorious Guild.
+}
+
+code 55 # Deka Item
+{
+The portal disappeared because the time limit expired.
+}
+
+code 56 # Deka Item
+{
+The portal disappeared.
+}
+
+code 57 # Deka Item
+{
+The portal that you wish to use does not exist.
+}
+
+code 58 # Deka Item
+{
+You cannot use this portal.
+}
+
+code 59 # Deka Item
+{
+ 
+}
+
+code 60 # Deka Item
+{
+Return portals can only be used by a user that passed through the portal by using the portal spell book.
+}
+
+code 61 # Deka Item
+{
+This portal cannot be used again.
+}
+
+code 62 # Deka Item
+{
+You cannot use it while you are in PvP mode.
+}
+
+code 63 # Deka Item
+{
+The guild emblem does not exist.
+}
+
+code 64 # Deka Item
+{
+Enter the recipient user's ID
+}
+
+code 65 #Thematic Item
+{
+'s 
+}
+
+code 66 #Thematic Item
+{
+Cannot use the portal scroll inside Deadfront.
+}
+
+code 67 #Deka Item
+{
+You cannot purchase items when you are dead.
+}
+
+code 68 #Deka Item
+{
+You cannot give items when you are dead.
+}
+
+code 69 #message for using StorageDeka item
+{
+Storage has been added.
+}
+
+code 70 #message when using StorageDeka fails
+{
+The attempt to use this item failed.
+}
+
+code 71 #If certain is not a Deka item or if it does not exist.
+{
+This item is either not a Deka item or it doesn't exist.
+}
+
+code 72 #If an item exists in the pet inventory
+{
+An item exists in the pet inventory.
+}
+
+code 73 #If user tried to move a hatching pet item into storage
+{
+You cannot store an egg that is hatching.
+}
+
+</cate>
+
+<cate> 100 # Messages during Log-in Process
+code 1 # Checkouting
+{
+Select Character....
+}
+
+code 2 # Connecting
+{
+Connecting to the server.
+}
+
+code 3 # Logging in
+{
+Logging into the server.
+}
+
+code 4 # Login successful
+{
+You have logged into the server.
+}
+
+code 5 # Saving character info
+{
+Saving character information.
+}
+
+code 6 # Exiting program
+{
+Exiting program.
+}
+
+code 7 # 18 and over
+{
+This game is for 17 years and older. Minors cannot play this game.
+}
+
+</cate>
+
+<cate> 200 # Client errors
+code 1 # Abnormal Status
+{
+You are in abnormal status. Please restart the game.
+}
+
+code 2 # Connect Fail
+{
+Cannot connect to the server.
+}
+
+code 3 # Cannot start the Lock.
+{
+Abnormal status.
+}
+
+code 4 # PC Creature Build Fail -> Error while connecting to game server
+{
+Incorrect character info.
+}
+
+code 5 # PC Suit Build Fail -> Error while bringing equipments to game server
+{
+Incorrect equipment info.
+}
+
+code 6 # PC Bag Build Fail -> Error while bringing inventory to game server
+{
+Incorrect item info.
+}
+
+code 7 # PC Storage Build Fail -> Error while bringing stash to game server
+{
+Incorrect stash info.
+}
+
+code 8 # PC Skill Build Fail -> Error while bringing skill to game server
+{
+Incorrect skill info.
+}
+
+code 9 # PC SkillSlot Build Fail -> Error while bringing SkillSlot to game server
+{
+Incorrect skillslot info.
+}
+
+code 10 # PC QuestDoing Build Fail -> Error while bring quest to game server
+{
+Incorrect quest info.
+}
+
+code 11 # LockEnd failed
+{
+Cannot read character info.
+}
+
+code 12 # Logout failed
+{
+Log out failed.
+}
+
+code 13 # PC Storage Build Fail -> Error while bringing stash to game server
+{
+Incorrect shop info.
+}
+
+code 100 # Lock failed, returning to character selection.
+{
+Returning to character selection because you were unable to connect to the game.
+}
+
+code 101 # Usable login does not exist.
+{
+Login does not exist.
+}
+
+code 200 # Disconnected from server.
+{
+Disconnected from the server.
+}
+
+</cate>
+
+<cate> 300 # Timeout
+code 1 # Checkin Timeout
+{
+Response time exceeded.
+}
+
+</cate>
+
+<cate> 600 # Login
+code 1 # No user info
+{
+Incorrect ID.
+}
+
+code 2 # Password error
+{
+Password does not match.
+}
+
+code 3 # Personal info not changed in website
+{
+Personal info needs to be changed. Please visit the website and change your personal info.
+}
+
+code 4 # Already logged in
+{
+This ID is already connected. If the game was ended abnormally, please reconnect after 1 minute.
+}
+
+code 5 # Login status change failed
+{
+An error occurred.
+}
+
+code 6 # Not in servicing period
+{
+Not in servicing period
+}
+
+code 7 # Game penalize data send error
+{
+You are penalized from playing the game.
+}
+
+code 8 # Blocked user
+{
+You are penalized from playing the game.
+}
+
+code 9 # Basic message
+{
+?2007 - Acclaim Inc.  ALL RIGHTS RESERVED
+}
+
+code 10 # DBerror
+{
+There is an error in the server. Please reconnect later.
+}
+
+code 11 #blocked IP
+{
+This IP has been blocked.
+}
+
+code 12 #password missed for 5 times
+{
+You have entered an incorrect password 5 times within the last hour. For security reasons, your account is restricted. Try again later.
+}
+
+code 13 #same IP connection restriction
+{
+When multiple accounts are logged in from the same internet IP, 2Moons limits the number.
+}
+
+code 20 #DB Error
+{
+There has been an error in the database. Please reconnect later.
+}
+
+code 21 #logging into other server
+{
+You are logging into other server. Please reconnect later.
+}
+
+code 22 #Guide to changing password
+{
+Hello.
+This is 2Moons. 
+
+We are working for you to create a healthy and secure game environment. 
+
+In order to protect your account securely,
+we are asking that you change your password.
+
+<color=f4be3d><font=5>How to change password</font></color>
+<color=f4be3d>1. Exit 2Moons</color>
+<color=f4be3d>2. Connect to the 2Moons Homepage (Log-in)</color>
+<color=f4be3d>3. Edit Personal Info -> Change Password</color>
+
+We apologize for any inconvenience. Thank you.  
+}
+
+code 100 # not permitted ID
+{
+You cannot use this ID.
+}
+
+code 500 # logging in acount
+{
+This account is already connected. Please reconnect in 1 minute.
+}
+
+code 600
+{
+Extensive server waitlist
+}
+
+code 700
+{
+Extensive server waitlist (Log-in failed)
+}
+
+</cate>
+
+<cate> 500 # LockStart
+code 200 # USERNO error
+{
+User info error.
+}
+
+code 300 # VERSION error
+{
+The client version does not match.
+}
+
+code 310 # Invalid Client
+{
+Invalid Client. Please reinstall.
+}
+
+</cate>
+
+<cate> 400 # Checkout
+code 1 # CharacterLogin info inquiry failed
+{
+Character login info inquiry failed
+}
+
+code 2 # already logged in
+{
+Already logged in.
+}
+
+code 3 # bag info inquiry failed
+{
+Character Infoinquiry failed
+}
+
+code 4 # storage info inquiry failed
+{
+Character Infoinquiry failed
+}
+
+code 5 # insufficient play time
+{
+Not enough play time.
+}
+
+code 6 # Billing failed
+{
+Character authorization failed. 
+}
+
+</cate>
+
+<cate> 401 # Checkin
+code 1 # Character Login info inquiry error
+{
+Character Login info inquiry error
+}
+
+code 2 # logged out status
+{
+You are logged out
+}
+
+code 3 # user_character.character_info update error
+{
+user_character.character_info update error
+}
+
+code 4 # user_inventory update error
+{
+user_inventory update error
+}
+
+code 7 # Login info save error
+{
+Login info save error
+}
+
+code 10 # login_flag does not match
+{
+login_flag does not match
+}
+
+code 51 # user_bag update error
+{
+user_bag update error
+}
+
+code 52 # user_bag update error
+{
+user_bag update error
+}
+
+code 53 # user_bag update error
+{
+user_bag update error
+}
+
+code 61 # user_storage update error
+{
+user_storage update error
+}
+
+code 62 # user_storage update error
+{
+user_storage update error
+}
+
+code 63 # user_storage update error
+{
+user_storage update error
+}
+
+code 64 # user_storage update error
+{
+user_storage update error
+}
+
+code 65 # user_storage update error
+{
+user_storage update error
+}
+
+code 66 # user_storage update error
+{
+user_storage update error
+}
+
+code 91 # user_suit data delete error
+{
+user_suit data delete error
+}
+
+code 92 # user_bag data delete error
+{
+user_bag data delete error
+}
+
+code 93 # user_storage data delete error
+{
+user_storage data delete error
+}
+
+code 200 # USERNO error
+{
+USERNO error
+}
+
+</cate>
+

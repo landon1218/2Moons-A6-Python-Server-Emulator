@@ -1,0 +1,144 @@
+<cate> 46 #Acquirai Ruins
+code 300
+{
+[message]How dare you little humans to wake me from my sleep.
+}
+
+code 310
+{
+[message]How foolish of you to make me angry...
+}
+
+code 320
+{
+[message]Since you want it so bad, I will kill you.
+}
+
+code 500
+{
+[message] King of Spirits Tyrant Rudney has been summoned.
+}
+
+code 600
+{
+[message]Defiled King of Spirits Tyrant Rudney has been killed.
+}
+
+code 700
+{
+[message]Defiled King of Spirits Emperor Baz has been killed.
+}
+
+code 800
+{
+[message] King of Spirits Emperor Baz has been summoned.
+}
+
+code 10000
+{
+<Sealed Chains>
+}
+
+code 10001
+{
+Read what is written on the chains.
+}
+
+
+code 11000
+{
+The Sealed Chains bind Tyrant Rudney, King of Spirits of Fire and Wind. 
+If the seals are broken, Tyrant Rudney will be summoned. However, only 
+verified warriors may remove the seal of Tyrant Rudney.
+
+
+}
+
+code 11001
+{
+Pull the Sealed Chains to remove the seal.
+}
+
+code 11002
+{
+Do not pull the chains.
+}
+
+code 12000
+{
+<color=fdb602><Once you accept the Great Magician Mystra's quest to remove the seal, </color>
+<color=fdb602> you can remove the seal and </color>
+<color=fdb602> summon Tyrant Rudney.></color>
+}
+
+code 13000
+{
+<color=fdb602><Tyrant Rudney has already been summoned.</color>
+<color=fdb602> The seal cannot be removed. The Tyrant</color>
+<color=fdb602> must be killed before he can be summoned again.></color>
+}
+
+code 14000
+{
+<color=fdb602><Once you accept the Great Magician Mystra's quest to remove the seal, </color>
+<color=fdb602> you can remove the seal and </color>
+<color=fdb602> summon Tyrant Rudney.></color>
+}
+
+code 15000
+{
+<color=fdb602>< You have already killed Tyrant Rudney.</color>
+<color=fdb602>  Once you deliver the Dark Stone to Great</color>
+<color=fdb602>  Magician Mystra, you will be given a reward.</color>
+<color=fdb602>  You may only summon Tyrant Rudney </color>
+<color=fdb602>  after completing the quest.></color>
+}
+
+code 20000
+{
+<Operate Status of Seal> 
+}
+
+code 20001
+{
+Insert Baz's Sealing Stone to the statue.
+}
+
+code 20002
+{
+Where can I find the Sealing Stone?
+}
+
+code 21000
+{
+Inserting Baz's Sealing Stone will summon Emperor Baz.
+It is not recommended that you summon the Emperor without
+many friends to help you. Are you prepared?
+Do you really wish to summon him?
+
+
+
+}
+
+code 21001
+{
+Yes, I will summon him.
+}
+
+code 23000
+{
+<color=fdb602>< Emperor Baz, King of Spirits, has already been summoned.</color>
+<color=fdb602> You need to kill Emperor Baz before he </color>
+<color=fdb602> may be summoned again.</color>
+}
+
+code 24000
+{
+<color=fdb602><You need Baz's Sealing Stone to summon </color>
+<color=fdb602> Emperor Baz. Baz's Sealing Stone </color>
+<color=fdb602> may be obtained from monsters at  </color>
+<color=fdb602> Acquirai Ruins.></color>
+}
+
+</cate>
+

@@ -1,0 +1,120 @@
+<window>
+	name			alreadyhatching_msgbox
+	enable			true
+	visible			true
+	modal 			true
+	layer			110
+	rect			0 0 232 157
+	titlerect		0 0 211 24
+	alwaysontop		true
+
+	<panel>
+		id			pan_bg
+		enable		false
+		visible		true
+		layer		10
+		rect		0  0 232 157
+		<image>
+				key	none
+				screen	etc_01
+				index	1
+		</image>
+		
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		60
+			rect		28 2 174 14
+			align 		center
+			<title>
+				color		ffF4BE3D
+				fontIndex	2
+				text2 		330 37
+			</title>
+		</label>
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		211 3 13 13
+			<image>
+				key		none
+				screen	etc_01
+				index	3
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	4
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	5
+			</image>
+		</button>
+	</panel>
+	
+	<label>
+		id			lbl_tagtitle
+		enable		true
+		visible		true
+		layer		60
+		rect		5 40 220 14
+		align 		center
+		<title>
+			color		ffffffff
+			fontIndex	2
+			text2 		330 3
+		</title>
+	</label>
+	<label>
+		id			lbl_tagcontent
+		enable		true
+		visible		true
+		layer		101
+		align		center
+		multiline	true
+		lineheight 	20
+		rect		5 60 220 50
+		<title>
+			color		ffff0000
+			fontIndex	3
+			text2		330 4
+		</title>
+	</label>
+	<button>
+		id		btn_yes
+		enable		true
+		visible		true
+		layer		101
+		align		center
+		rect		87 132 57 19
+		<image>
+			key		none
+			screen	etc_01
+			index	2
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	4
+			position	0 3
+			text2 		70 33
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	4
+			position	0 3
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	4
+			position	2 4
+		</title>
+	</button>	
+</window>

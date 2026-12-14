@@ -1,0 +1,4 @@
+load_map		braiken.map
+load_object		braiken.mol
+load_effect		braiken.mel
+load_attribute		braiken.mal

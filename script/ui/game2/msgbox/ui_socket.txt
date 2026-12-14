@@ -1,0 +1,110 @@
+<window>
+	name			partyinvitation_msgbox
+	enable			true
+	visible			true
+	modal 			true
+	layer			110
+	rect			0  0 284 115
+	titlerect		70 0 212 36
+	alwaysontop		true
+
+	<panel>
+		id		pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 284 115
+		<image>
+				key	none
+				screen	msgbox01
+				index	2
+		</image>
+		
+		<panel>
+			id		pan_top
+			enable		true
+			visible		true
+			layer		102
+			rect		75 6 132 24
+			<image>
+					key	0
+					screen	death
+					index	40
+			</image>					
+		</panel>
+	</panel>
+
+	<panel>
+		id		pan_notifylabel
+		enable		true
+		visible		true
+		layer		50
+		rect		65 41 255 20	
+		<title>
+				color		ffffffff
+				fontIndex	3
+				position	0 0	
+				text2 		110 116
+		</title>				
+	</panel>
+
+	<panel>
+		id		pan_btn
+		enable		true
+		visible		true
+		layer		50
+		rect		41 62 211 54	
+		<image>
+				key	0
+				screen	msgbox01
+				index	20
+		</image>			
+	</panel>
+
+	<button>
+		id		btn_yes
+		enable		true
+		visible		true
+		layer		100
+		rect		48 76 94 32
+		<image>
+			key	none
+			screen	msgbox01
+			index	30
+		</image>
+		<image>
+			key	over
+			screen	msgbox01
+			index	31
+		</image>
+		<image>
+			key	down
+			screen	msgbox01
+			index	32
+		</image>
+	</button>	
+
+	<button>
+		id		btn_no
+		enable		true
+		visible		true
+		layer		100
+		rect		143 76 94 32
+		<image>
+			key		none
+			screen	msgbox01
+			index	40
+		</image>
+		<image>
+			key	over
+			screen	msgbox01
+			index	41
+		</image>
+		<image>
+			key	down
+			screen	msgbox01
+			index	42
+		</image>
+	</button>	
+	
+</window>

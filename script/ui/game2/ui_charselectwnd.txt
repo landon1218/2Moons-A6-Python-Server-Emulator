@@ -1,0 +1,660 @@
+<window>
+	name			char_select_win
+	enable			true
+	visible			true
+	layer			100
+	position		inverse inverse
+	rect			0 0 0 0
+	titlerect		0 0 0 0
+	<panel>
+		id		pan_widebackup
+		enable		true
+		visible		true
+		intersect	false
+		layer		99
+		position	inverse top
+		rect		0 0 0 48
+		<image>
+			key	0
+			color	ff010101
+			screen	common
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id		pan_widebackup_1
+		enable		true
+		visible		true
+		intersect	false
+		layer		99
+		position	inverse top
+		rect		0 48 0 32
+		<image>
+			key	0
+			color	ff010101
+			screen	login_wide
+			index	2
+		</image>
+	</panel>
+	<panel>
+		id			pan_widebackdown
+		enable		true
+		visible		true
+		intersect	false
+		layer		99
+		position	inverse bottom
+		rect		0 -48 0 48
+		<image>
+			key	0
+			color	ff010101
+			screen	common
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_widebackdown_1
+		enable		true
+		visible		true
+		intersect	false
+		layer		99
+		position	inverse bottom
+		rect		0 -80 0 32
+		<image>
+			key	0
+			color	ff010101
+			screen	login_wide
+			index	1
+		</image>
+	</panel>
+	<label>
+		id		lbl_server_title
+		enable		true
+		visible		true
+		layer		120
+		position	right top
+		align       center
+		rect		-362 32 119 17
+		<title>
+			color		ffffffff
+			fontIndex	8
+			text2		1007 20
+		</title>
+	</label>
+	<label>
+		id			lbl_char_title
+		enable		true
+		visible		true
+		layer		120
+		position	right top
+		align       center
+		rect		-232 32 191 17
+		<title>
+			color		ffffffff
+			fontIndex	8
+			text2		1007 21
+		</title>
+	</label>
+	<panel>
+		id		pan_class_arrow1
+		enable		true
+		visible		true
+		intersect 	false
+		layer		111
+		position	right top
+		rect		-449 0 449 106
+		<image>   
+			key		0
+			screen	Character_new
+			index	121
+		</image>
+	</panel>
+
+	<panel>
+		id			pan_class_select1
+		enable		true
+		visible		true
+		layer		102
+		position	right top
+		rect		-232 60 191 29
+		<image>   
+			key		0
+			screen	Character_new
+			index	125
+		</image>
+	</panel>
+	<panel>
+		id			pan_class_select2
+		enable		true
+		visible		true
+		layer		102
+		position	right top
+		rect		-232 89 191 15
+		<image>   
+			key		0
+			screen	Character_new
+			index	126
+		</image>
+	</panel>
+	<panel>
+		id			pan_class_select3
+		enable		true
+		visible		true
+		layer		102
+		position	right top
+		rect		-232 104 191 27
+		<image>
+			key		0
+			screen	Character_new
+			index	127
+		</image>
+	</panel>
+	<panel>
+		id			pan_bg
+		enable		true
+		visible		true
+		layer		150
+		position	right top
+		rect		-227 60 180 380
+		<button>
+			id			character_list_btn_0
+			enable		true
+			visible		false
+			layer		200
+			type		0
+			multiline	true
+			lineheight	15
+			rect		0 21 180 48
+			<image>
+				key		none
+				color   0x00FFFFFF
+				index	0
+			</image>
+			<image>
+				key		over
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		down
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		check
+				screen	Character_new
+				index	11
+			</image>
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	2
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	2
+			</title>
+		</button>
+		<button>
+			id			character_list_btn_1
+			enable		true
+			visible		false
+			layer		200
+			type		0
+			multiline	true
+			lineheight	15
+			rect		0 69 180 48
+			<image>
+				key		none
+				color   0x00FFFFFF
+				index	0
+			</image>
+			<image>
+				key		over
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		down
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		check
+				screen	Character_new
+				index	11
+			</image>
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	2
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	2
+			</title>
+		</button>
+		<button>
+			id			character_list_btn_2
+			enable		true
+			visible		false
+			layer		200
+			type		0
+			multiline	true
+			lineheight	15
+			rect		0 117 180 48
+			<image>
+				key		none
+				color   0x00FFFFFF
+				index	0
+			</image>
+			<image>
+				key		over
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		down
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		check
+				screen	Character_new
+				index	11
+			</image>
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	2
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	2
+			</title>
+		</button>
+		<button>
+			id			character_list_btn_3
+			enable		true
+			visible		false
+			layer		200
+			type		0
+			multiline	true
+			lineheight	15
+			rect		0 165 180 48
+			<image>
+				key		none
+				color   0x00FFFFFF
+				index	0
+			</image>
+			<image>
+				key		over
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		down
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		check
+				screen	Character_new
+				index	11
+			</image>
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	2
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	2
+			</title>
+		</button>
+		<button>
+			id			character_list_btn_4
+			enable		true
+			visible		false
+			layer		200
+			type		0
+			multiline	true
+			lineheight	15
+			rect		0 213 180 48
+			<image>
+				key		none
+				color   0x00FFFFFF
+				index	0
+			</image>
+			<image>
+				key		over
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		down
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		check
+				screen	Character_new
+				index	11
+			</image>
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	2
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	2
+			</title>
+		</button>
+		<button>
+			id			character_list_btn_5
+			enable		true
+			visible		false
+			layer		200
+			type		0
+			multiline	true
+			lineheight	15
+			rect		0 261 180 48
+			<image>
+				key		none
+				color   0x00FFFFFF
+				index	0
+			</image>
+			<image>
+				key		over
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		down
+				screen	Character_new
+				index	11
+			</image>
+			<image>
+				key		check
+				screen	Character_new
+				index	11
+			</image>
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	2
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	2
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	2
+			</title>
+		</button>
+	</panel>
+	<button>
+		id			btn_servertransfer
+		enable		false
+		visible		true
+		layer		200
+		type		0
+		position	right bottom
+		rect		-290 -42 90 16
+		<title>
+			state		none
+			color		ffffffff
+			fontIndex	8
+			text2		275 5
+                        effect          1001 1 3000 0
+		</title>
+		<title>
+			state		over
+			color		ffc0e7ff
+			fontIndex	8
+			effect          1001 2 500 1
+		</title>
+		<title>
+			state		down
+			color		ffc0e7ff
+			fontIndex	8
+			position	2 2
+                       		 effect          1000 3 500 1
+		</title>
+	</button>
+	<button>
+		id			btn_create_char
+		enable		false
+		visible		true
+		layer		200
+		type		0
+		position	right bottom
+		rect		-190 -42 90 16
+		<title>
+			state		none
+			color		ffffffff
+			fontIndex	8
+			text2		1007 22
+                        effect          1001 1 3000 0
+		</title>
+		<title>
+			state		over
+			color		ffc0e7ff
+			fontIndex	8
+			effect          1001 2 500 1
+		</title>
+		<title>
+			state		down
+			color		ffc0e7ff
+			fontIndex	8
+			position	2 2
+                        effect          1000 3 500 1
+		</title>
+		<title>
+			state		disable
+			color		ffffffff
+			fontIndex	8
+		</title>
+	</button>
+	<button>
+		id			btn_delete_char
+		enable		true
+		visible		true
+		layer		200
+		type		0
+		position	right bottom
+		rect		-90 -42 90 16
+		<title>
+			state		none
+			color		ffffffff
+			fontIndex	8
+			text2		1007 23
+                        effect          1001 1 3000 0
+		</title>
+		<title>
+			state		over
+			color		ffc0e7ff
+			fontIndex	8
+                        effect          1001 2 500 1
+		</title>
+		<title>
+			state		down
+			color		ffc0e7ff
+			fontIndex	8
+			position	2 2
+                        effect          1000 3 500 1
+		</title>
+		<title>
+			state		disable
+			color		ffffffff
+			fontIndex	8
+		</title>
+	</button>
+	<panel>
+		id			pan_select_char
+		enable		true
+		visible		false
+		layer		120
+		position	center top
+		rect		-74 105 157 45
+		<image>
+				key		0
+				screen	Character_new
+				index	12
+		</image>
+		<label>
+			id			lbl_select_msg
+			enable		true
+			visible		true
+			layer		121
+			rect		26 6 142 44
+			multiline 	true
+			<title>
+				color		ffffffff
+				fontIndex	5
+				position	1 1
+			</title>
+		</label>
+	</panel>
+	<panel>
+		id			pan_connect
+		enable		true
+		visible		true
+		layer		109
+		position	center bottom
+		rect		-78 -139 158 44
+		<image>
+				key		0
+				screen	Character_new
+				index	13
+		</image>
+		<button>
+			id			btn_connect
+			enable		false
+			visible		true
+			layer		110
+			type		0
+			align		center
+			rect		0 12 157 43
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	8
+				text2		1007 24
+			</title>
+			<title>
+				state		over
+				color		ffc0e7ff
+				fontIndex	8
+			</title>
+			<title>
+				state		down
+				color		ffc0e7ff
+				fontIndex	8
+				position	2 2
+			</title>
+			<title>
+				state		disable
+				color		ffffffff
+				fontIndex	8
+			</title>
+		</button>
+	</panel>
+	<button>
+		id			btn_logout
+		enable		true
+		visible		true
+		layer		200
+		type		0
+		position	left bottom
+		rect		25 -42 90 17
+		<title>
+			state		none
+			color		ffffffff
+			fontIndex	8
+			text2		1007 25
+                        effect          1000 1 3000 0
+		</title>
+		<title>
+			state		over
+			color		ffc0e7ff
+			fontIndex	8
+                        effect          1000 2 500 1
+		</title>
+		<title>
+			state		down
+			color		ffc0e7ff
+			fontIndex	8
+			position	2 2
+                        effect          1000 3 500 1
+		</title>
+		<title>
+			state		disable
+			color		ffffffff
+			fontIndex	8
+		</title>
+	</button>
+</window>

@@ -1,0 +1,141 @@
+<window>
+	name			hpwnd
+	enable			true
+	visible			true
+	layer			100
+	position 		left bottom
+	rect			435 -79 722 -9 
+	titlerect		278 20 287 70
+	alwaysontop		true
+	<panel>
+		id			pan_bg
+		enable		true
+		visible		true
+		layer		1
+		rect		0 0 287 70
+		<image>
+			key		none
+			screen	newMainbar
+			index	3
+		</image>
+		<processbar>
+			id			shield
+			enable		true
+			visible		true
+			layer		101
+			rect		5 7 269 5
+			maxsize     269
+			<image>
+				key		0
+				screen	newMainbar
+				index	11				
+			</image>				
+		</processbar>
+		<processbar>	
+			id			hp
+			enable		true
+			visible		true
+			layer		100
+			rect		41 17 233 10
+			maxsize     233	
+			<image>
+				key		0
+				screen	newMainbar
+				index	12
+			</image>				
+		</processbar>	
+		<processbar>	
+			id			mp
+			enable		true
+			visible		true
+			layer		100
+			rect		41 32 233 10
+			maxsize     233
+			<image>
+				key		0
+				screen	newMainbar
+				index	13
+			</image>				
+		</processbar>
+		<label>
+			id			lbl_hp
+			enable		true
+			visible		true
+			layer		110
+			align		center
+			intersect 	false
+			rect		41 16 233 12
+			<title>
+				color		ffffffff
+				fontIndex	4
+			</title>
+		</label>
+		<label>
+			id			lbl_mp
+			enable		true
+			visible		true
+			layer		110
+			align		center
+			intersect 	false
+			rect		41 31 233 12
+			<title>
+				color		ffffffff
+				fontIndex	4
+			</title>
+		</label>
+		<panel>
+			id			pan_class
+			enable		true
+			visible		true
+			layer		101
+			rect		9 17 27 25
+			<image>
+				key			0
+				screen		etc_01
+				index		34
+			</image>
+		</panel>
+		<label>
+			id			lbl_pclevel
+			enbale		true
+			visible		true
+			rect		3 50 42 13
+			layer		101
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_pcname
+			enable		true
+			visible		true
+			layer		101
+			rect		58 50 131 13
+			<title>
+				color		ffffffff
+				fontIndex	2
+				text 		가나다라
+			</title>
+		</label>
+		<label>
+			id			lbl_exp
+			enable		true
+			visible		true
+			layer		101
+			rect		202 50 73 13 
+			<title>
+				color		ffffffff
+				fontIndex	4
+				position	1 1
+			</title>
+		</label>
+		<panel>
+			id		pan_alpha
+			enable		true
+			visible		true
+			layer		102
+			rect		0 3 275 68
+		</panel>
+	</panel>
+</window>

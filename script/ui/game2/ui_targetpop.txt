@@ -1,0 +1,294 @@
+<window>
+	name			target_pop
+	enable			true
+	visible			true
+	layer			100
+	position		center top
+	rect			-98 0 220 96
+	<panel>
+		id			pan_back
+		enable		true
+		visible		true
+		layer		100
+		rect		0 0 164 33
+		<image>
+			key	none
+			screen	pcpop
+			index	1
+		</image>
+		<label>
+			id		lbl_name
+			enable		true
+			visible		true
+			layer		102
+			align		center
+			rect		20 4 127 12
+			<title>
+				color		ffffffff
+				fontIndex	3
+			</title>
+		</label>
+	</panel>
+	<panel>
+		id		pan_ownerBg
+		enable		true
+		visible		false
+		layer		110
+		rect		4 4 15 15
+		<image>
+			key		none
+			screen	pcpop
+			index	8
+		</image>
+	</panel>
+	<panel>
+		id		pan_owner1
+		enable		true
+		visible		false
+		layer		115
+		rect		5 5 13 13
+		<image>
+			key		none
+			screen	pcpop
+			index	9
+		</image>
+	</panel>
+	<panel>
+		id		pan_owner2
+		enable		true
+		visible		false
+		layer		115
+		rect		5 5 13 13
+		<image>
+			key		none
+			screen	pcpop
+			index	10
+		</image>
+	</panel>
+		<panel>
+		id		pan_owner3
+		enable		true
+		visible		false
+		layer		115
+		rect		5 5 13 13
+		<image>
+			key		none
+			screen	pcpop
+			index	11
+		</image>
+	</panel>
+	<panel>
+		id		pan_owner4
+		enable		true
+		visible		false
+		layer		115
+		rect		5 5 13 13
+		<image>
+			key		none
+			screen	pcpop
+			index	12
+		</image>
+	</panel>
+	<panel>
+		id		pan_owner5
+		enable		true
+		visible		false
+		layer		115
+		rect		5 5 13 13
+		<image>
+			key		none
+			screen	pcpop
+			index	27
+		</image>
+	</panel>
+	
+	<processbar>
+		id		processbar_hp
+		enable		true
+		visible		false
+		layer		102
+		rect		4 22 155 8	
+		maxsize		155
+		<image>
+			key		0
+			screen	etc_01
+			index	32
+		</image>
+	</processbar>
+	
+	<panel>
+		id		pan_showpcpop
+		enable		true
+		visible		false
+		layer		102
+		rect		147 5 12 12	
+		<button>
+			id	btn_showpcpop
+			enable	true
+			visible	false
+			layer	103
+			type	0
+			rect	0 0 12 12
+			<image>
+				key		none
+				screen	etc_01
+				index	51
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	52
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	53
+			</image>
+		</button>
+	
+		<button>
+			id	btn_closepcpop
+			enable	true
+			visible	false
+			layer	103
+			type	0
+			rect	0 0 12 12
+			<image>
+				key		none
+				screen	etc_01
+				index	47
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	48
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	49
+			</image>
+		</button>
+	</panel>
+	<panel>
+		id			pan_tp_status_0
+		enable		true
+		visible		false
+		layer		100
+		rect		12 35 22 22
+		<image>
+			key		none
+			screen	buffer
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_tp_status_1
+		enable		true
+		visible		false
+		layer		100
+		rect		33 35 22 22
+		<image>
+			key		none
+			screen	buffer
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_tp_status_2
+		enable		true
+		visible		false
+		layer		100
+		rect		54 35 22 22
+		<image>
+			key		none
+			screen	buffer
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_tp_status_3
+		enable		true
+		visible		false
+		layer		100
+		rect		75 35 22 22
+		<image>
+			key		none
+			screen	buffer
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_tp_status_4
+		enable		true
+		visible		false
+		layer		100
+		rect		96 35 22 22
+		<image>
+			key		none
+			screen	buffer
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_tp_status_5
+		enable		true
+		visible		false
+		layer		100
+		rect		117 35 22 22
+		<image>
+			key		none
+			screen	buffer
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_tp_status_6
+		enable		true
+		visible		false
+		layer		100
+		rect		138 35 22 22
+		<image>
+			key		none
+			screen	buffer
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_tp_status_7
+		enable		true
+		visible		false
+		layer		100
+		rect		159 35 22 22
+		<image>
+			key		none
+			screen	buffer
+			index	1
+		</image>
+	</panel>
+	<textbox>
+		id		textbox
+		enable		true
+		visible		true
+		layer		100
+		rect		15 63 178 16
+		lineheight	16
+		margin		0 0
+		intersect	false
+		fonttype	2
+		color		FFFFFFFF
+	</textbox>	
+	<panel>
+		id		pan_middle
+		enable		true
+		visible		false
+		layer		1
+		intersect	false
+		rect		14 62 14 14
+		<image>
+			key	none
+			screen	pcpop
+			index	100
+		</image>
+	</panel>
+</window>

@@ -1,0 +1,50 @@
+stand						0	2.7
+stand_special				0	6.7
+scale						0	1
+position					0	59.29 113.5
+mapindex					0	100
+cameratarget				0	61.76	0	107.9
+direction					0	156.42
+
+stand						1	2
+stand_special				1	2.2
+scale						1	0.9
+position					1	142.1 18.83
+mapindex					1	101
+cameratarget				1	134.25	6.8	39.08
+direction					1	338.62
+
+stand						2	2.7
+stand_special				2	6.0
+scale						2	1.3
+position					2	110.46 74.09
+mapindex					2	102
+cameratarget				2	97.33	0	66.8
+direction					2	-118.78
+
+
+stand						3	2.7
+stand_special				3	3
+scale						3	0.9
+position					3	56.58 25.12
+mapindex					3	103
+cameratarget				3	56.58	0	19.9
+direction					3	0.57
+
+
+stand						4	3
+stand_special				4	5
+scale						4	1
+position					4	87.39 115.25
+mapindex					4	104
+cameratarget				4	87.75	0	118.69
+direction					4	-173.77
+
+
+stand						5	3
+stand_special				5	5
+scale						5	0.7
+position					5	97.25 64.06
+mapindex					5	106
+cameratarget				5	86.80	0	63.86
+direction					5	-100.77

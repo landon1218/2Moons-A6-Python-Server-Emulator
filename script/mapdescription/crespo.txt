@@ -1,0 +1,4 @@
+load_map		                crespo.map
+load_object		crespo.mol
+load_effect		crespo.mel
+load_attribute		crespo.mal

@@ -1,0 +1,4 @@
+load_map		castor.map
+load_object		castor.mol
+load_effect		castor.mel
+load_attribute		castor.mal

@@ -1,0 +1,99 @@
+<cate> 2007
+
+code 6097
+{
+It is a blade of a broken sword. It seems very old since the color is faded.
+
+<color=F000FF>Quest Item </color>
+
+<color=FDB602>Personal Item </color>
+}
+
+code 56501
+{
+This is a pet Argama, recently getting popular to some maniacs.
+
+<color=F000FF>Accessories </color>
+
+<color=FDB602>Personal Item </color>
+}
+
+code 56502
+{
+A souvenir created by a blacksmith in remembrance of meeting Tuban, the ancient dragon.
+
+<color=F000FF>Accessories </color>
+
+<color=FDB602>Personal Item </color>
+}
+
+code 56531
+{
+A steak that cooked Laker sirloin to perfection
+
+<color=F000FF>When used, physical attack power will increase by 5% for 5 minutes. </color>
+}
+
+code 56532
+{
+A special stew that cooked mullet with various sorts of vegetable
+
+<color=F000FF>When used, magiical attack power will increase by 5% for 5 minutes. </color>
+}
+
+code 56533
+{
+A rich cuisine that cooked Carmin's meat with oak tree charcoal.
+
+<color=F000FF>When used, physical defenser will increase by 5% for 5 minutes. </color>
+}
+
+code 56534
+{
+A clear water that only springs in between volcanic rocks of Avalon Island
+
+<color=F000FF>When used, all resitances will increase by 5% for 5 minutes. </color>
+}
+
+code 56535
+{
+It refines existing Dark Eye to make it even stronger. (Dark Eye required)
+
+<color=F000FF>All elemental resistance increased by 17% </color>
+
+<color=FDB602>Personal Item </color>
+}
+
+code 56536
+{
+A ring made out of metal named Zavach that is only found in the Foreign Realm
+
+<color=F000FF>Critical rate raised by 3%</color>
+<color=F000FF>Critical attack power raised by 10%</color>
+<color=F000FF>Blocking rate increased by 5%</color>
+
+<color=FDB602>Personal Item </color>
+}
+
+code 56537
+{
+A fishing rod in shape of an eagle that has been given special attributes by some magician
+
+<color=F000FF>Casting success rate increased by 40%</color>
+
+<color=FDB602>Personal Item </color>
+}
+
+code 56538
+{
+A relic from the ancient age that is believed to store demon's power
+
+<color=F000FF>Physical resistance increased by 5%</color>
+<color=F000FF>Max shield value increased by 8%</color>
+<color=F000FF>Guard rate increased by 3%</color>
+
+<color=FDB602>Personal Item </color>
+}
+
+</cate>
+

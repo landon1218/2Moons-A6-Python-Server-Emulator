@@ -1,0 +1,132 @@
+<cate> 230
+
+code 1
+{
+Normal
+}
+
+code 2
+{
+;Party
+}
+
+code 3
+{
+#Guild
+}
+
+code 4
+{
+Membrs
+}
+
+code 5
+{
+Shop
+}
+
+code 6
+{
+Action
+}
+
+code 7
+{
+Setting
+}
+
+code 8
+{
+Save
+}
+
+code 9
+{
+Set Chat Window
+}
+
+code 10
+{
+Opacity
+}
+
+code 11
+{
+OK
+}
+
+code 12
+{
+Cancel
+}
+
+</cate>
+
+<cate> 50
+
+code 1
+{
+Casual Greetings
+}
+
+code 2
+{
+Formal Greetings
+}
+
+code 3 #sit down
+{
+
+}
+
+code 4 #stand up
+{
+
+}
+
+code 5 #kneel down
+{
+
+}
+
+code 6
+{
+Ready for Battle
+}
+
+code 7
+{
+Cheer
+}
+
+code 8
+{
+Clap Hands
+}
+
+code 9
+{
+Cry
+}
+
+code 10
+{
+Dance
+}
+
+code 11
+{
+Laugh
+}
+
+code 12
+{
+Stretching
+}
+
+code 13
+{
+World Cup Dance
+}
+
+</cate>

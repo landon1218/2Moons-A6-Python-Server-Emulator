@@ -1,0 +1,3929 @@
+<cate> 39
+code 1 #Map Title
+{
+Dead Front [Rabble]
+}
+
+code 101 #Start Timer (Postpone)
+{
+Waiting to Start : 	
+}
+
+code 102 #Progress on Fortress (Postpone)
+{
+Progress on Fortress : 
+}
+
+code 103 #PvP Wait (Postpone)
+{
+Waiting for PvP : 
+}
+
+code 104 #PvP in Progress (Postpone)
+{
+Battle Time : 
+}
+
+code 105 #Wait for Extra Time (Postpone)
+{
+Waiting for Extra Time : 
+}
+
+code 106 #Progress on Extra Time (Postpone)
+{
+Extra Time : 
+}
+
+code 107 #Finishing (Postpone)
+{
+Waiting to Close : 
+}
+
+code 1001 #Field Waiting to Start
+{
+[message]Dead Front will begin in a moment.
+}
+
+code 1002 #Field / PvP / Extra Time Start Countdown Effect
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003 #Field Start (Effect) @<effectui>2034,1,5000,1
+{
+@<sound>0,3001
+}
+
+code 1101 #1st Valley Broken Through
+{
+[message]Enemy's first barrier has been broken through.
+}
+
+code 1102 #2nd Valley Broken Through
+{
+[message]Enemy's second barrier has been broken through.
+}
+
+code 1103 #3rd Valley Broken Through
+{
+[message]Enemy's third barrier has been broken through.
+}
+
+code 1104 #Occupying the Checkpoint (Postpone)
+{
+[message]Taking over enemy's Supply Depot.	
+}
+
+code 1105 #1st Checkpoint Occupied Successful (Postpone)
+{
+[message]1st Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1106 #2nd Checkpoint Occupied Successful (Postpone)
+{
+[message]2nd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1107 #3rd Checkpoint Occupied Successful (Postpone)
+{
+[message]3rd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1108 #Checkpoint Occupation Failure (Postpone)
+{
+[message]Failed to take over the Supply Depot.
+}
+
+code 1201 #Joint Location Arrangement
+{
+[message]A barrier that blocked the entrance from bridge has collapsed.@<sound>1,3001
+}
+
+code 1202 #Bridge Break Through
+{
+[message]The barrier located on the way to the fortress has collapsed.
+}
+
+code 1203 #Semi Boss Killed
+{
+[message]Las Alhage died, and the magical barrier blocking entrance to the fortress has been removed.@<sound>0,3002
+}
+
+code 1204 #Inner Castle Entrance
+{
+[message]The gate that leads to the inner castle has been opened.
+}
+
+code 1205 #Slate Deciphering
+{
+[message]Deciphering what's written on the slate.
+}
+
+code 1206 #Northeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207 #Northwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208 #Southeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209 #Southwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210 #Boss's Room Entrance Successful
+{
+[message]When the ancient language was changed, a hidden path has been revealed.
+}
+
+code 1211 #Boss's Room Entrance Failure
+{
+You've tried to read the alphabet that
+were glowing, but nothing happened.
+
+To find out about exact arrangement
+and pronunciation of the alphabet,
+you must find out the secrets about
+the ancient alphabet.
+}
+
+code 1212 #Boss's Room Secret Wall Operation
+{
+[message]The huge wall before you is collapsing as you have pushed in an awkward part of the wall.@<sound>1,3002
+}
+
+code 1301 #Final Boss Entrance Line 1
+{
+A "game" is established only when two parties of equal conditions meet.@<effectui>2047,1,5000,1
+}
+
+code 1302 #Final Boss Entrance Line 2
+{
+It is a foolish mistake to go against a being that is almost immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303 #Final Boss Entrance Line 3
+{
+Are you ready to pay the price for that stupid mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304 #Final Boss Transformation Line 1
+{
+Even you worthless beings can be bothersome when you gather together.@<effectui>2050,1,5000,1
+}
+
+code 1305 #Final Boss Transformation Line 2
+{
+You savage lives slaved by the yolk of the time,@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306 #Final Boss Transformation Line 3
+{
+I will take your worthless lives as you have wished!@<effectui>2052,1,5000,1
+}
+
+code 1307 #Final Boss Death Line 1
+{
+Oh the green flame that burns with in me. That strength, that anger, that passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308 #Final Boss Death Line 2
+{
+Wait. Only the strong ones can get what they wish.@<effectui>2054,1,5000,1
+}
+
+code 1309 #Final Boss Death Line 3
+{
+Haha. You humans. You are bound to be blinded by your greed and kill yourselves.@<effectui>2055,1,5000,1
+}
+
+code 1401 #PvP Wait
+{
+[message]The final battle will begin in a moment.
+}
+
+code 1402 #PvP / Extra Time Start Effect
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403 #PvP / Extra Time Victory Effect
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404 #PvP / Extra Time Defeat Effect
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405 #PvP Draw Effect (Postpone)
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406 #Waiting for Extra Time
+{
+[message]The extra time will begin in a moment.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501 #Field End Effect
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502 #Field Finishing
+{
+[message]The Dead Front will end in a moment.
+}
+
+code 1503 #Field End Countdown Effect
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504 #Field End Failure Effect
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505 #Armory 1 Opened
+{
+[message]Secured the entrance way to west armory..@<effectsound>22,1001,25,2
+}
+
+code 1506 #Armory 2 Opened
+{
+[message]Secured the entrance way to east armory..@<effectsound>22,1001,25,2
+}
+
+code 1601 #Sound effect for opening blocked door (Postpone)
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602 #Sound effect for closing blocked door (Postpone)
+{
+@<effectsound>22,1031,25,33
+}
+
+code 2400 #Level 25 Knight dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.25 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 25</color>. You can learn the 
+new skill, <color=8080ff>Health Strengthen</color>, from Braiken's Skill Master<color=ffff00> Duncan </color>
+and Loa's Skill Master <color=ffff00>Judene</color>.
+}
+
+code 2401 #Level 25 Bagi Warrior dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.25 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 25</color>. You can learn the 
+new skill, <color=8080ff>Spirit Mastery</color>, from Braiken's Skill Master <color=ffff00>Virakocha</color> 
+and Loa's Skill Master <color=ffff00>Natos</color>.
+}
+
+code 2500 #Level 26 Hunter dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.26 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 26</color>. You can learn the 
+new skill, <color=8080ff>Ice Arrow</color>, from Braiken's skill master <color=ffff00>Tanesia</color> and 
+Loa's Skill Master <color=ffff00>Bruna</color>.
+}
+
+code 2501 #Level 26 Bagi Warrior dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.26 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 26</color>. You can learn the 
+new skill, <color=8080ff>Chain Burst</color>, from Braiken's Skill Master <color=ffff00>Virakocha</color> and 
+Loa's Skill Master <color=ffff00>Natos</color>.
+}
+
+code 2600 #Level 27 Knight dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.27 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 27</color>. You can learn 
+the new skills, <color=8080ff>Sword Defense</color>, <color=8080ff>Armor Breaker</color>, <color=8080ff>Achilles' Tendon</color>, 
+and <color=8080ff>Cyclone Slash</color>, from Braiken's Skill Master <color=ffff00>Duncan</color> and Loa's 
+Skill Master <color=ffff00>Judene</color>.
+}
+
+code 2601 #Level 27 Hunter dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.27 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 27</color>. You can learn the 
+new skill, <color=8080ff>Multiple Shot</color>, from Braiken's skill master <color=ffff00>Tanesia</color> and 
+Loa's Skill Master<color=ffff00> Bruna</color>.
+}
+
+code 2602 #Level 27 Magician dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.27 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 27</color>. You can learn the 
+new skills, <color=8080ff>Fire Blaze</color>, <color=8080ff>Ice Spike</color>, and <color=8080ff>Lightning Chase</color>, from 
+Braiken's Skill Master <color=ffff00>Yauze</color> and Loa's Skill Master <color=ffff00>Eloi</color>.
+}
+
+code 2603 #Level 27 Segnale dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.27 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 27</color>. You can learn the 
+new skill, <color=8080ff>Magic Shield</color>, from Braiken's Skill Master <color=ffff00>Amie</color> and Loa's 
+Skill Master <color=ffff00>Valerie</color>.
+}
+
+code 2700 #Level 28 Hunter dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.28 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 28</color>. You can learn the 
+new skill,<color=8080ff> Speed</color>, from Braiken's skill master <color=ffff00>Tanesia</color> and Loa's 
+Skill Master<color=ffff00> Bruna</color>. 
+}
+
+code 2701 #Level 28 Segnale dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.28 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 28</color>. You can learn the 
+new skill, <color=8080ff>Diminish</color>, from Braiken's Skill Master <color=ffff00>Amie</color> and Loa's Skill 
+Master <color=ffff00>Valerie</color>. 
+}
+
+code 2800 #Level 29 Knight dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.29 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 29</color>. You can learn the 
+new skills, <color=8080ff>Shield Shove</color>, <color=8080ff>Triple Attack</color>, and<color=8080ff> Fatal Bash</color>, from 
+Braiken's Skill Master <color=ffff00>Duncan </color>and Loa's Skill Master<color=ffff00> Judene</color>.
+}
+
+code 2801 #Level 29 Segnale dialogue
+{
+<color=0080ff><font=4>TIP! <Lv.29 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 29</color>. You can learn the 
+new skill, <color=8080ff>Hyper Heal</color>, from Braiken's Skill Master <color=ffff00>Amie </color>and Loa's 
+Skill Master <color=ffff00>Valerie</color>.
+}
+
+code 2900 #Level 30 Knight dialogue
+{
+<color=0080ff><font=4>TIP 1. <Lv.30 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 30</color>. You can learn the 
+new skill, <color=8080ff>Attack Acceleration</color>, from Braiken's Skill Master <color=ffff00>Duncan </color>
+and Loa's Skill Master <color=ffff00>Judene</color>.
+
+<color=0080ff><font=4>TIP 2. <Reward for reaching Lv. 30></color></font>
+
+<color=fdb602>Fortress Map [Rabble] ( 3 pieces )</color>
+<color=fdb602>Cyan Candy ( Increased Defense +15  / 20 pieces )</color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded</color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 2901 #Level 30 Magician dialogue
+{
+<color=0080ff><font=4>TIP 1. <Lv.30 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 30</color>. You can learn the 
+new skill, <color=8080ff>Magic Power</color>, from Braiken's Skill Master <color=ffff00>Yauze</color> and 
+Loa's Skill Master <color=ffff00>Eloi</color>.
+
+<color=0080ff><font=4>TIP 2. <Reward for reaching Lv. 30></color></font>
+
+<color=fdb602>Fortress Map [Rabble] ( 3 pieces )</color>
+<color=fdb602>Cyan Candy ( Increased Defense +15  / 20 pieces )</color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded </color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 2902 #Level 30 Summoner dialogue
+{
+<color=0080ff><font=4>TIP 1. <Lv.30 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 30</color>. You can learn the 
+new skill, <color=8080ff>Skin of Foreign Realm</color>, from Braiken's Skill Master 
+<color=ffff00>Ingrim</color> and Loa's Skill Master <color=ffff00>Giovanni</color>.
+
+<color=0080ff><font=4>TIP 2. <Reward for reaching Lv. 30></color></font>
+
+<color=fdb602>Fortress Map [Rabble] ( 3 pieces )</color>
+<color=fdb602>Cyan Candy ( Increased Defense +15  / 20 pieces )</color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded </color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 2903 #Level 30 Segnale dialogue
+{
+<color=0080ff><font=4>TIP 1. <Lv.30 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 30</color>. You can learn the 
+new skill, <color=8080ff>Vampire</color>, from Braiken's Skill Master <color=ffff00>Amie </color>and Loa's Skill 
+Master <color=ffff00>Valerie</color>.
+
+<color=0080ff><font=4>TIP 2. <Reward for reaching Lv. 30></color></font>
+
+<color=fdb602>Fortress Map [Rabble] ( 3 pieces )</color>
+<color=fdb602>Cyan Candy ( Increased Defense +15  / 20 pieces )</color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded </color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 2904 #Level 30 Bagi Warrior dialogue
+{
+<color=0080ff><font=4>TIP 1. <Lv.30 Learning a new skill></color></font>
+
+Congratulations. You have reached <color=ff8080>Level 30</color>. You can learn the 
+new skill, <color=8080ff>Instinct Power</color>, from Braiken's Skill Master <color=ffff00>Virakocha</color> 
+and Loa's Skill Master <color=ffff00>Natos</color>.
+
+<color=0080ff><font=4>TIP 2. <Reward for reaching Lv. 30></color></font>
+
+<color=fdb602>Fortress Map [Rabble] ( 3 pieces )</color>
+<color=fdb602>Cyan Candy ( Increased Defense +15  / 20 pieces )</color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded </color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 2950 #reward for reaching level 30 dialogue
+{
+<color=0080ff><font=4>TIP! <Reward for reaching Lv. 30></color></font>
+
+<color=fdb602>Fortress Map [Rabble] ( 3 pieces )</color>
+<color=fdb602>Cyan Candy ( Increased Defense +15  / 20 pieces )</color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded </color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 2960 #Level 34 Nunvice Shrine alert window
+{
+<color=0080ff><font=4>TIP! <Lv.34 Nunvice Shrine ></color></font>
+
+The <color=80ff00>Instance Dungeon "Nunvice Shrine"</color> exists in the central part 
+of southern Requies region.
+Only the players of <color=ffff00>level 34</color> or higher may enter the <color=80ff00>Nunvice </color>
+<color=80ff00>Shrine </color>through the InDun Gate.
+<color=ff8040>(Nunvice Shrine Gate's coordinates: 315, 360)</color>
+
+<color=ff0080>[You may access Requies beach through the road from North of </color>
+<color=ff0080>Denebe.]</color>
+}
+
+code 3000 #reward for reaching Level 40 dialogue
+{
+<color=0080ff><font=4>TIP! <Reward for reaching Lv. 40></color></font>
+
+<color=fdb602>Super Noble Health Potion (820 HP / 100 pieces)</color>
+<color=fdb602>Blue Lollipop (Increased Defense +25  / 20 pieces)</color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded </color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 3100 #Reward for reaching Level 50 dialogue
+{
+<color=0080ff><font=4>TIP! <Reward for reaching Lv. 50></color></font>
+
+<color=fdb602>Fortress Map [Fear] ( 3 pieces )</color>
+<color=fdb602>Portal Scroll ( 10 pieces ) </color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded </color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 3200 #Reward for reaching Level 60 message
+{
+<color=0080ff><font=4>TIP! <Reward for reaching Lv. 60></color></font>
+
+<color=fdb602>Super Divine Health Potion ( 1600 HP / 100 pieces )</color>
+<color=fdb602>Red Heart ( Raised Attack Power +50 / 20 pieces )</color>
+<color=fdb602>Blue Heart ( Increased Defense  +35 / 20 pieces ) </color>
+<color=fdb602>Exchange Ticket ( Experienced Battle Exchange Ticket )</color>
+
+<color=ff0000>[You may exchange the ticket with "Experienced Battle (3 days)" </color>
+<color=ff0000>from Braiken's Berks or Loa's Delkador.]</color>
+
+<color=ff0000>[When there is not enough space in the inventory, the awarded </color>
+<color=ff0000>item may be dropped on the ground.]</color>
+}
+
+code 10001 #Northeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10002 #Northeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10003 #Northeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10004 #Northeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10005 #NortheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10006 #Northwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10007 #Northwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10008 #Northwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10009 #Northwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10010 #NorthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10011 #Southeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10012 #Southeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10013 #Southeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10014 #Southeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10015 #SoutheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10016 #Southwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10017 #Southwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10018 #Southwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10019 #Southwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10020 #SouthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10021 #Northeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10022 #Northeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10023 #Northeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10024 #Northeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10025 #Northeast slate Exception
+{
+This slate is made out of rare material.
+}
+
+code 10026 #Northwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10027 #Northwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10028 #Northwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10029 #Northwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10030 #Northwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10031 #Southeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10032 #Southeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10033 #Southeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10034 #Southeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10035 #Southeast slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10036 #Southwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10037 #Southwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10038 #Southwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10039 #Southwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10040 #Southwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10041 #Ancient Spellbook inspection
+{
+I'll carefully flip the pages.
+}
+
+code 10042 #Ancient Spellbook info
+{
+As I flip the pages, I see many 
+characters written on both sides of the
+page.
+They are written in an indistinguishable
+pattern, so I cannot decipher any
+meaning.
+Some characters are illuminating,
+however. 
+
+
+
+}
+
+code 10043 #Ancient Spellbook operation
+{
+I'll read the illuminating characters.
+}
+
+code 10044 #Ancient Spellbook operation cancelled
+{
+I'm actually not interested in books.
+}
+
+code 10045 #Ancient Spellbook Exception
+{
+The pages are damaged and I can't
+see what's written.
+}
+
+code 10046 #Boss's Room secret wall inspection
+{
+I'll take a close look at the wall.
+}
+
+code 10047 #Boss's Room secret wall info
+{
+I see that one part of the wall is
+awkwardly put together. May be
+if I push that in hard enough,
+it will go in.
+
+
+
+}
+
+code 10048 #Boss's Room Secret Wall Operation
+{
+I'll push the awkward part.
+}
+
+code 10049 #Boss's Room secret wall operation cancelled
+{
+May be it's a trap. I'll stop.
+}
+
+code 10050 #Boss's Room secret wall Exception
+{
+I didn't find anything special.
+}
+
+code 10051 #1st Checkpoint Occupied (Postpone)
+{
+1st Supply Depot Occupied
+}
+
+code 10052 #2nd Checkpoint Occupied (Postpone)
+{
+2nd Supply Depot Occupied
+}
+
+code 10053 #3rd Checkpoint Occupied (Postpone)
+{
+3rd Supply Depot Occupied
+}
+
+</cate>
+
+<cate> 40 #Dead Front for Level 46~70
+code 1 #Map Title
+{
+Dead Front [Fear]
+}
+
+code 101 #Start Timer (Postpone)
+{
+Waiting to Start : 
+}
+
+code 102 #Progress on Fortress (Postpone)
+{
+Progress on Fortress : 
+}
+
+code 103 #PvP Wait (Postpone)
+{
+Waiting for PvP : 
+}
+
+code 104 #PvP in Progress (Postpone)
+{
+Battle Time : 
+}
+
+code 105 #Wait for Extra Time (Postpone)
+{
+Waiting for Extra Time : 
+}
+
+code 106 #Progress on Extra Time (Postpone)
+{
+Extra Time : 
+}
+
+code 107 #Finishing (Postpone)
+{
+Waiting to Close : 
+}
+
+code 1001 #Field Waiting to Start
+{
+[message]Dead Front will begin in a moment.
+}
+
+code 1002 #Field / PvP / Extra Time Start Countdown Effect
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003 #Field Start (Effect) @<effectui>2034,1,5000,1
+{
+@<sound>0,3001
+}
+
+code 1101 #1st Valley Broken Through
+{
+[message]Enemy's first barrier has been broken through.
+}
+
+code 1102 #2nd Valley Broken Through
+{
+[message]Enemy's second barrier has been broken through.
+}
+
+code 1103 #3rd Valley Broken Through
+{
+[message]Enemy's third barrier has been broken through.
+}
+
+code 1104 #Occupying the Checkpoint (Postpone)
+{
+[message]Taking over enemy's Supply Depot.	
+}
+
+code 1105 #1st Checkpoint Occupied Successful (Postpone)
+{
+[message]1st Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1106 #2nd Checkpoint Occupied Successful (Postpone)
+{
+[message]2nd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1107 #3rd Checkpoint Occupied Successful (Postpone)
+{
+[message]3rd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1108 #Checkpoint Occupation Failure (Postpone)
+{
+[message]Failed to take over the Supply Depot.
+}
+
+code 1201 #Joint Location Arrangement
+{
+[message]A barrier that blocked the entrance from bridge has collapsed.@<sound>1,3001
+}
+
+code 1202 #Bridge Break Through
+{
+[message]The barrier located on the way to the fortress has collapsed.
+}
+
+code 1203 #Semi Boss Killed
+{
+[message]Las Alhage died, and the magical barrier blocking entrance to the fortress has been removed.@<sound>0,3002
+}
+
+code 1204 #Inner Castle Entrance
+{
+[message]The gate that leads to the inner castle has been opened.
+}
+
+code 1205 #Slate Deciphering
+{
+[message]Deciphering what's written on the slate.
+}
+
+code 1206 #Northeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207 #Northwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208 #Southeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209 #Southwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210 #Boss's Room Entrance Successful
+{
+[message]When the ancient language was changed, a hidden path has been revealed.
+}
+
+code 1211 #Boss's Room Entrance Failure
+{
+You've tried to read the alphabet that
+were glowing, but nothing happened.
+
+To find out about exact arrangement
+and pronunciation of the alphabet,
+you must find out the secrets about
+the ancient alphabet.
+}
+
+code 1212 #Boss's Room Secret Wall Operation
+{
+[message]The huge wall before you is collapsing as you have pushed in an awkward part of the wall.@<sound>1,3002
+}
+
+code 1301 #Final Boss Entrance Line 1
+{
+A "game" is established only when two parties of equal conditions meet.@<effectui>2047,1,5000,1
+}
+
+code 1302 #Final Boss Entrance Line 2
+{
+It is a foolish mistake to go against a being that is almost immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303 #Final Boss Entrance Line 3
+{
+Are you ready to pay the price for that stupid mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304 #Final Boss Transformation Line 1
+{
+Even you worthless beings can be bothersome when you gather together.@<effectui>2050,1,5000,1
+}
+
+code 1305 #Final Boss Transformation Line 2
+{
+You savage lives slaved by the yolk of the time,@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306 #Final Boss Transformation Line 3
+{
+I will take your worthless lives as you have wished!@<effectui>2052,1,5000,1
+}
+
+code 1307 #Final Boss Death Line 1
+{
+Oh the green flame that burns with in me. That strength, that anger, that passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308 #Final Boss Death Line 2
+{
+Wait. Only the strong ones can get what they wish.@<effectui>2054,1,5000,1
+}
+
+code 1309 #Final Boss Death Line 3
+{
+Haha. You humans. You are bound to be blinded by your greed and kill yourselves.@<effectui>2055,1,5000,1
+}
+
+code 1401 #PvP Wait
+{
+[message]The final battle will begin in a moment.
+}
+
+code 1402 #PvP / Extra Time Start Effect
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403 #PvP / Extra Time Victory Effect
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404 #PvP / Extra Time Defeat Effect
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405 #PvP Draw Effect (Postpone)
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406 #Waiting for Extra Time
+{
+[message]The extra time will begin in a moment.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501 #Field End Effect
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502 #Field Finishing
+{
+[message]The Dead Front will end in a moment.
+}
+
+code 1503 #Field End Countdown Effect
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504 #Field End Failure Effect
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505 #Armory 1 Opened
+{
+[message]Secured the entrance way to west armory..@<effectsound>22,1001,25,2
+}
+
+code 1506 #Armory 2 Opened
+{
+[message]Secured the entrance way to east armory..@<effectsound>22,1001,25,2
+}
+
+code 1601 #Sound effect for opening blocked door (Postpone)
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602 #Sound effect for closing blocked door (Postpone)
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001 #Northeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10002
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10003 #Northeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10004 #Northeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10005 #NortheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10006 #Northwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10007
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10008 #Northwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10009 #Northwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10010 #NorthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10011 #Southeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10012 #Southeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10013 #Southeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10014 #Southeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10015 #SoutheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10016 #Southwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10017 #Southwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10018 #Southwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10019 #Southwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10020 #SouthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10021 #Northeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10022 #Northeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10023 #Northeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10024 #Northeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10025 #Northeast slate Exception
+{
+This slate is made out of rare material.
+}
+
+code 10026 #Northwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10027 #Northwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10028 #Northwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10029 #Northwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10030 #Northwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10031 #Southeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10032 #Southeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10033 #Southeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10034 #Southeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10035 #Southeast slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10036 #Southwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10037 #Southwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10038 #Southwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10039 #Southwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10040 #Southwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10041 #Ancient Spellbook inspection
+{
+I'll carefully flip the pages.
+}
+
+code 10042 #Ancient Spellbook info
+{
+As I flip the pages, I see many 
+characters written on both sides of the
+page.
+They are written in an indistinguishable
+pattern, so I cannot decipher any
+meaning.
+Some characters are illuminating,
+however. 
+
+
+
+}
+
+code 10043 #Ancient Spellbook operation
+{
+I'll read the illuminating characters.
+}
+
+code 10044 #Ancient Spellbook operation cancelled
+{
+I'm actually not interested in books.
+}
+
+code 10045 #Ancient Spellbook Exception
+{
+The pages are damaged and I can't
+see what's written.
+}
+
+code 10046 #Boss's Room secret wall inspection
+{
+I'll take a close look at the wall.
+}
+
+code 10047
+{
+I see that one part of the wall is
+awkwardly put together. May be
+if I push that in hard enough,
+it will go in.
+
+
+
+}
+
+code 10048 #Boss's Room Secret Wall Operation
+{
+I'll push the awkward part.
+}
+
+code 10049 #Boss's Room secret wall operation cancelled
+{
+May be it's a trap. I'll stop.
+}
+
+code 10050 #Boss's Room secret wall Exception
+{
+I didn't find anything special.
+}
+
+code 10051 #1st Checkpoint Occupied (Postpone)
+{
+1st Supply Depot Occupied
+}
+
+code 10052 #2nd Checkpoint Occupied (Postpone)
+{
+2nd Supply Depot Occupied
+}
+
+code 10053 #3rd Checkpoint Occupied (Postpone)
+{
+3rd Supply Depot Occupied
+}
+
+</cate>
+
+<cate> 41 #Dead Front for Level 71~90
+code 1 #Map Title
+{
+Dead Front [Baron]
+}
+
+code 101 #Start Timer (Postpone)
+{
+Waiting to Start : 
+}
+
+code 102 #Progress on Fortress (Postpone)
+{
+Progress on Fortress : 
+}
+
+code 103 #PvP Wait (Postpone)
+{
+Waiting for PvP : 
+}
+
+code 104 #PvP in Progress (Postpone)
+{
+Battle Time : 
+}
+
+code 105 #Wait for Extra Time (Postpone)
+{
+Waiting for Extra Time : 
+}
+
+code 106 #Progress on Extra Time (Postpone)
+{
+Extra Time : 
+}
+
+code 107 #Finishing (Postpone)
+{
+Waiting to Close : 
+}
+
+code 1001 #Field Waiting to Start
+{
+[message]Dead Front will begin in a moment.
+}
+
+code 1002 #Field / PvP / Extra Time Start Countdown Effect
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003 #Field Start (Effect) @<effectui>2034,1,5000,1
+{
+@<sound>0,3001
+}
+
+code 1101 #1st Valley Broken Through
+{
+[message]Enemy's first barrier has been broken through.
+}
+
+code 1102 #2nd Valley Broken Through
+{
+[message]Enemy's second barrier has been broken through.
+}
+
+code 1103 #3rd Valley Broken Through
+{
+[message]Enemy's third barrier has been broken through.
+}
+
+code 1104 #Occupying the Checkpoint (Postpone)
+{
+[message]Taking over enemy's Supply Depot.	
+}
+
+code 1105 #1st Checkpoint Occupied Successful (Postpone)
+{
+[message]1st Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1106 #2nd Checkpoint Occupied Successful (Postpone)
+{
+[message]2nd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1107 #3rd Checkpoint Occupied Successful (Postpone)
+{
+[message]3rd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1108 #Checkpoint Occupation Failure (Postpone)
+{
+[message]Failed to take over the Supply Depot.
+}
+
+code 1201 #Joint Location Arrangement
+{
+[message]A barrier that blocked the entrance from bridge has collapsed.@<sound>1,3001
+}
+
+code 1202 #Bridge Break Through
+{
+[message]The barrier located on the way to the fortress has collapsed.
+}
+
+code 1203 #Semi Boss Killed
+{
+[message]Las Alhage died, and the magical barrier blocking entrance to the fortress has been removed.@<sound>0,3002
+}
+
+code 1204 #Inner Castle Entrance
+{
+[message]The gate that leads to the inner castle has been opened.
+}
+
+code 1205 #Slate Deciphering
+{
+[message]Deciphering what's written on the slate.
+}
+
+code 1206 #Northeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207 #Northwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208 #Southeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209 #Southwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210 #Boss's Room Entrance Successful
+{
+[message]When the ancient language was changed, a hidden path has been revealed.
+}
+
+code 1211 #Boss's Room Entrance Failure
+{
+You've tried to read the alphabet that
+were glowing, but nothing happened.
+
+To find out about exact arrangement
+and pronunciation of the alphabet,
+you must find out the secrets about
+the ancient alphabet.
+}
+
+code 1212 #Boss's Room Secret Wall Operation
+{
+[message]The huge wall before you is collapsing as you have pushed in an awkward part of the wall.@<sound>1,3002
+}
+
+code 1301 #Final Boss Entrance Line 1
+{
+A "game" is established only when two parties of equal conditions meet.@<effectui>2047,1,5000,1
+}
+
+code 1302 #Final Boss Entrance Line 2
+{
+It is a foolish mistake to go against a being that is almost immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303 #Final Boss Entrance Line 3
+{
+Are you ready to pay the price for that stupid mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304 #Final Boss Transformation Line 1
+{
+Even you worthless beings can be bothersome when you gather together.@<effectui>2050,1,5000,1
+}
+
+code 1305 #Final Boss Transformation Line 2
+{
+You savage lives slaved by the yolk of the time,@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306 #Final Boss Transformation Line 3
+{
+I will take your worthless lives as you have wished!@<effectui>2052,1,5000,1
+}
+
+code 1307 #Final Boss Death Line 1
+{
+Oh the green flame that burns with in me. That strength, that anger, that passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308 #Final Boss Death Line 2
+{
+Wait. Only the strong ones can get what they wish.@<effectui>2054,1,5000,1
+}
+
+code 1309 #Final Boss Death Line 3
+{
+Haha. You humans. You are bound to be blinded by your greed and kill yourselves.@<effectui>2055,1,5000,1
+}
+
+code 1401 #PvP Wait
+{
+[message]The final battle will begin in a moment.
+}
+
+code 1402 #PvP / Extra Time Start Effect
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403 #PvP / Extra Time Victory Effect
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404 #PvP / Extra Time Defeat Effect
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405 #PvP Draw Effect (Postpone)
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406 #Waiting for Extra Time
+{
+[message]The extra time will begin in a moment.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501 #Field End Effect
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502 #Field Finishing
+{
+[message]The Dead Front will end in a moment.
+}
+
+code 1503 #Field End Countdown Effect
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504 #Field End Failure Effect
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505 #Armory 1 Opened
+{
+[message]Secured the entrance way to west armory..@<effectsound>22,1001,25,2
+}
+
+code 1506 #Armory 2 Opened
+{
+[message]Secured the entrance way to east armory..@<effectsound>22,1001,25,2
+}
+
+code 1601 #Sound effect for opening blocked door (Postpone)
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602 #Sound effect for closing blocked door (Postpone)
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001 #Northeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10002 #Northeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10003 #Northeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10004 #Northeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10005 #NortheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10006 #Northwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10007 #Northwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10008 #Northwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10009 #Northwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10010 #NorthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10011 #Southeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10012 #Southeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10013 #Southeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10014 #Southeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10015 #SoutheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10016 #Southwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10017 #Southwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10018 #Southwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10019 #Southwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10020 #SouthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10021 #Northeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10022 #Northeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10023 #Northeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10024 #Northeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10025 #Northeast slate Exception
+{
+This slate is made out of rare material.
+}
+
+code 10026 #Northwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10027 #Northwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10028 #Northwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10029 #Northwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10030 #Northwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10031 #Southeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10032 #Southeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10033 #Southeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10034 #Southeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10035 #Southeast slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10036 #Southwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10037 #Southwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10038 #Southwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10039 #Southwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10040 #Southwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10041 #Ancient Spellbook inspection
+{
+I'll carefully flip the pages.
+}
+
+code 10042 #Ancient Spellbook info
+{
+As I flip the pages, I see many 
+characters written on both sides of the
+page.
+They are written in an indistinguishable
+pattern, so I cannot decipher any
+meaning.
+Some characters are illuminating,
+however. 
+
+
+
+}
+
+code 10043 #Ancient Spellbook operation
+{
+I'll read the illuminating characters.
+}
+
+code 10044 #Ancient Spellbook operation cancelled
+{
+I'm actually not interested in books.
+}
+
+code 10045 #Ancient Spellbook Exception
+{
+The pages are damaged and I can't
+see what's written.
+}
+
+code 10046 #Boss's Room secret wall inspection
+{
+I'll take a close look at the wall.
+}
+
+code 10047 #Boss's Room secret wall info
+{
+I see that one part of the wall is
+awkwardly put together. May be
+if I push that in hard enough,
+it will go in.
+
+
+
+}
+
+code 10048 #Boss's Room Secret Wall Operation
+{
+I'll push the awkward part.
+}
+
+code 10049 #Boss's Room secret wall operation cancelled
+{
+May be it's a trap. I'll stop.
+}
+
+code 10050 #Boss's Room secret wall Exception
+{
+I didn't find anything special.
+}
+
+code 10051 #1st Checkpoint Occupied (Postpone)
+{
+1st Supply Depot Occupied
+}
+
+code 10052 #2nd Checkpoint Occupied (Postpone)
+{
+2nd Supply Depot Occupied
+}
+
+code 10053 #3rd Checkpoint Occupied (Postpone)
+{
+3rd Supply Depot Occupied
+}
+
+</cate>
+
+<cate> 42 #Dead Front for Level 91~110
+code 1 #Map Title
+{
+Dead Front [Earl]
+}
+
+code 101 #Start Timer (Postpone)
+{
+Waiting to Start : 
+}
+
+code 102 #Progress on Fortress (Postpone)
+{
+Progress on Fortress : 
+}
+
+code 103 #PvP Wait (Postpone)
+{
+Waiting for PvP : 
+}
+
+code 104 #PvP in Progress (Postpone)
+{
+Battle Time : 
+}
+
+code 105 #Wait for Extra Time (Postpone)
+{
+Waiting for Extra Time : 
+}
+
+code 106 #Progress on Extra Time (Postpone)
+{
+Extra Time : 
+}
+
+code 107 #Finishing (Postpone)
+{
+Waiting to Close : 
+}
+
+code 1001 #Field Waiting to Start
+{
+[message]Dead Front will begin in a moment.
+}
+
+code 1002 #Field / PvP / Extra Time Start Countdown Effect
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003 #Field Start (Effect) @<effectui>2034,1,5000,1
+{
+@<sound>0,3001
+}
+
+code 1101 #1st Valley Broken Through
+{
+[message]Enemy's first barrier has been broken through.
+}
+
+code 1102 #2nd Valley Broken Through
+{
+[message]Enemy's second barrier has been broken through.
+}
+
+code 1103 #3rd Valley Broken Through
+{
+[message]Enemy's third barrier has been broken through.
+}
+
+code 1104 #Occupying the Checkpoint (Postpone)
+{
+[message]Taking over enemy's Supply Depot.	
+}
+
+code 1105 #1st Checkpoint Occupied Successful (Postpone)
+{
+[message]1st Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1106 #2nd Checkpoint Occupied Successful (Postpone)
+{
+[message]2nd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1107 #3rd Checkpoint Occupied Successful (Postpone)
+{
+[message]3rd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1108 #Checkpoint Occupation Failure (Postpone)
+{
+[message]Failed to take over the Supply Depot.
+}
+
+code 1201 #Joint Location Arrangement
+{
+[message]A barrier that blocked the entrance from bridge has collapsed.@<sound>1,3001
+}
+
+code 1202 #Bridge Break Through
+{
+[message]The barrier located on the way to the fortress has collapsed.
+}
+
+code 1203 #3Semi Boss Killed
+{
+[message]Las Alhage died, and the magical barrier blocking entrance to the fortress has been removed.@<sound>0,3002
+}
+
+code 1204 #Inner Castle Entrance
+{
+[message]The gate that leads to the inner castle has been opened.
+}
+
+code 1205 #Slate Deciphering
+{
+[message]Deciphering what's written on the slate.
+}
+
+code 1206 #Northeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207 #Northwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208 #Southeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209 #Southwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210 #Boss's Room Entrance Successful
+{
+[message]When the ancient language was changed, a hidden path has been revealed.
+}
+
+code 1211 #Boss's Room Entrance Failure
+{
+You've tried to read the alphabet that
+were glowing, but nothing happened.
+
+To find out about exact arrangement
+and pronunciation of the alphabet,
+you must find out the secrets about
+the ancient alphabet.
+}
+
+code 1212 #Boss's Room Secret Wall Operation
+{
+[message]The huge wall before you is collapsing as you have pushed in an awkward part of the wall.@<sound>1,3002
+}
+
+code 1301 #Final Boss Entrance Line 1
+{
+A "game" is established only when two parties of equal conditions meet.@<effectui>2047,1,5000,1
+}
+
+code 1302 #Final Boss Entrance Line 2
+{
+It is a foolish mistake to go against a being that is almost immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303 #Final Boss Entrance Line 3
+{
+Are you ready to pay the price for that stupid mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304 #Final Boss Transformation Line 1
+{
+Even you worthless beings can be bothersome when you gather together.@<effectui>2050,1,5000,1
+}
+
+code 1305 #Final Boss Transformation Line 2
+{
+You savage lives slaved by the yolk of the time,@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306 #Final Boss Transformation Line 3
+{
+I will take your worthless lives as you have wished!@<effectui>2052,1,5000,1
+}
+
+code 1307 #Final Boss Death Line 1
+{
+Oh the green flame that burns with in me. That strength, that anger, that passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308 #Final Boss Death Line 2
+{
+Wait. Only the strong ones can get what they wish.@<effectui>2054,1,5000,1
+}
+
+code 1309 #Final Boss Death Line 3
+{
+Haha. You humans. You are bound to be blinded by your greed and kill yourselves.@<effectui>2055,1,5000,1
+}
+
+code 1401 #PvP Wait
+{
+[message]The final battle will begin in a moment.
+}
+
+code 1402 #PvP / Extra Time Start Effect
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403 #PvP / Extra Time Victory Effect
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404 #PvP / Extra Time Defeat Effect
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405 #PvP Draw Effect (Postpone)
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406 #Waiting for Extra Time
+{
+[message]The extra time will begin in a moment.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501 #Field End Effect
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502 #Field Finishing
+{
+[message]The Dead Front will end in a moment.
+}
+
+code 1503 #Field End Countdown Effect
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504 #Field End Failure Effect
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505 #Armory 1 Opened
+{
+[message]Secured the entrance way to west armory..@<effectsound>22,1001,25,2
+}
+
+code 1506 #Armory 2 Opened
+{
+[message]Secured the entrance way to east armory..@<effectsound>22,1001,25,2
+}
+
+code 1601 #Sound effect for opening blocked door (Postpone)
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602 #Sound effect for closing blocked door (Postpone)
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001 #Northeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10002 #Northeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10003 #Northeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10004 #Northeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10005 #NortheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10006 #Northwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10007 #Northwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10008 #Northwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10009 #Northwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10010 #NorthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10011 #Southeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10012 #Southeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10013 #Southeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10014 #Southeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10015 #SoutheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10016 #Southwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10017 #Southwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10018 #Southwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10019 #Southwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10020 #SouthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10021 #Northeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10022 #Northeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10023 #Northeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10024 #Northeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10025 #Northeast slate Exception
+{
+This slate is made out of rare material.
+}
+
+code 10026 #Northwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10027 #Northwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10028 #Northwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10029 #Northwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10030 #Northwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10031 #Southeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10032 #Southeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10033 #Southeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10034 #Southeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10035 #Southeast slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10036 #Southwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10037 #Southwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10038 #Southwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10039 #Southwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10040 #Southwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10041 #Ancient Spellbook inspection
+{
+I'll carefully flip the pages.
+}
+
+code 10042 #Ancient Spellbook info
+{
+As I flip the pages, I see many 
+characters written on both sides of the
+page.
+They are written in an indistinguishable
+pattern, so I cannot decipher any
+meaning.
+Some characters are illuminating,
+however. 
+
+
+
+}
+
+code 10043 #Ancient Spellbook operation
+{
+I'll read the illuminating characters.
+}
+
+code 10044 #Ancient Spellbook operation cancelled
+{
+I'm actually not interested in books.
+}
+
+code 10045 #Ancient Spellbook Exception
+{
+The pages are damaged and I can't
+see what's written.
+}
+
+code 10046 #Boss's Room secret wall inspection
+{
+I'll take a close look at the wall.
+}
+
+code 10047 #Boss's Room secret wall info
+{
+I see that one part of the wall is
+awkwardly put together. May be
+if I push that in hard enough,
+it will go in.
+
+
+
+}
+
+code 10048 #Boss's Room Secret Wall Operation
+{
+I'll push the awkward part.
+}
+
+code 10049 #Boss's Room secret wall operation cancelled
+{
+May be it's a trap. I'll stop.
+}
+
+code 10050 #Boss's Room secret wall Exception
+{
+I didn't find anything special.
+}
+
+code 10051 #1st Checkpoint Occupied (Postpone)
+{
+1st Supply Depot Occupied
+}
+
+code 10052 #2nd Checkpoint Occupied (Postpone)
+{
+2nd Supply Depot Occupied
+}
+
+code 10053 #3rd Checkpoint Occupied (Postpone)
+{
+3rd Supply Depot Occupied
+}
+
+</cate>
+
+<cate> 43 #Dead Front for Level 110~
+code 1 #Map Title
+{
+Dead Front [Duke]
+}
+
+code 101 #Start Timer (Postpone)
+{
+Waiting to Start : 
+}
+
+code 102 #Progress on Fortress (Postpone)
+{
+Progress on Fortress : 
+}
+
+code 103 #PvP Wait (Postpone)
+{
+Waiting for PvP : 
+}
+
+code 104 #PvP in Progress (Postpone)
+{
+Battle Time : 
+}
+
+code 105 #Wait for Extra Time (Postpone)
+{
+Waiting for Extra Time : 
+}
+
+code 106 #Progress on Extra Time (Postpone)
+{
+Extra Time : 
+}
+
+code 107 #Finishing (Postpone)
+{
+Waiting to Close 		: 
+}
+
+code 1001 #Field Waiting to Start
+{
+[message]Dead Front will begin in a moment.
+}
+
+code 1002 #Field / PvP / Extra Time Start Countdown Effect
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003 #Field Start (Effect) @<effectui>2034,1,5000,1
+{
+@<sound>0,3001
+}
+
+code 1101 #1st Valley Broken Through
+{
+[message]Enemy's first barrier has been broken through.
+}
+
+code 1102 #2nd Valley Broken Through
+{
+[message]Enemy's second barrier has been broken through.
+}
+
+code 1103 #3rd Valley Broken Through
+{
+[message]Enemy's third barrier has been broken through.
+}
+
+code 1104 #Occupying the Checkpoint (Postpone)
+{
+[message]Taking over enemy's Supply Depot.	
+}
+
+code 1105 #1st Checkpoint Occupied Successful (Postpone)
+{
+[message]1st Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1106 #2nd Checkpoint Occupied Successful (Postpone)
+{
+[message]2nd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1107 #3rd Checkpoint Occupied Successful (Postpone)
+{
+[message]3rd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1108 #Checkpoint Occupation Failure (Postpone)
+{
+[message]Failed to take over the Supply Depot.
+}
+
+code 1201 #Joint Location Arrangement
+{
+[message]A barrier that blocked the entrance from bridge has collapsed.@<sound>1,3001
+}
+
+code 1202 #Bridge Break Through
+{
+[message]The barrier located on the way to the fortress has collapsed.
+}
+
+code 1203 #Semi Boss Killed
+{
+[message]Las Alhage died, and the magical barrier blocking entrance to the fortress has been removed.@<sound>0,3002
+}
+
+code 1204 #Inner Castle Entrance
+{
+[message]The gate that leads to the inner castle has been opened.
+}
+
+code 1205 #Slate Deciphering
+{
+[message]Deciphering what's written on the slate.
+}
+
+code 1206 #Northeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207 #Northwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208 #Southeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209 #Southwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210 #Boss's Room Entrance Successful
+{
+[message]When the ancient language was changed, a hidden path has been revealed.
+}
+
+code 1211 #Boss's Room Entrance Failure
+{
+You've tried to read the alphabet that
+were glowing, but nothing happened.
+
+To find out about exact arrangement
+and pronunciation of the alphabet,
+you must find out the secrets about
+the ancient alphabet.
+}
+
+code 1212 #Boss's Room Secret Wall Operation
+{
+[message]The huge wall before you is collapsing as you have pushed in an awkward part of the wall.@<sound>1,3002
+}
+
+code 1301 #Final Boss Entrance Line 1
+{
+A "game" is established only when two parties of equal conditions meet.@<effectui>2047,1,5000,1
+}
+
+code 1302 #Final Boss Entrance Line 2
+{
+It is a foolish mistake to go against a being that is almost immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303 #Final Boss Entrance Line 3
+{
+Are you ready to pay the price for that stupid mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304 #Final Boss Transformation Line 1
+{
+Even you worthless beings can be bothersome when you gather together.@<effectui>2050,1,5000,1
+}
+
+code 1305 #Final Boss Transformation Line 2
+{
+You savage lives slaved by the yolk of the time,@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306 #Final Boss Transformation Line 3
+{
+I will take your worthless lives as you have wished!@<effectui>2052,1,5000,1
+}
+
+code 1307 #Final Boss Death Line 1
+{
+Oh the green flame that burns with in me. That strength, that anger, that passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308 #Final Boss Death Line 2
+{
+Wait. Only the strong ones can get what they wish.@<effectui>2054,1,5000,1
+}
+
+code 1309 #Final Boss Death Line 3
+{
+Haha. You humans. You are bound to be blinded by your greed and kill yourselves.@<effectui>2055,1,5000,1
+}
+
+code 1401 #PvP Wait
+{
+[message]The final battle will begin in a moment.
+}
+
+code 1402 #PvP / Extra Time Start Effect
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403 #PvP / Extra Time Victory Effect
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404 #PvP / Extra Time Defeat Effect
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405 #PvP Draw Effect (Postpone)
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406 #Waiting for Extra Time
+{
+[message]The extra time will begin in a moment.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501 #Field End Effect
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502 #Field Finishing
+{
+[message]The Dead Front will end in a moment.
+}
+
+code 1503 #Field End Countdown Effect
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504 #Field End Failure Effect
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505 #Armory 1 Opened
+{
+[message]Secured the entrance way to west armory..@<effectsound>22,1001,25,2
+}
+
+code 1506 #Armory 2 Opened
+{
+[message]Secured the entrance way to east armory..@<effectsound>22,1001,25,2
+}
+
+code 1601 #Sound effect for opening blocked door (Postpone)
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602 #Sound effect for closing blocked door (Postpone)
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001 #Northeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10002 #Northeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10003 #Northeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10004 #Northeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10005 #NortheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10006 #Northwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10007 #Northwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10008 #Northwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10009 #Northwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10010 #NorthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10011 #Southeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10012 #Southeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10013 #Southeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10014 #Southeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10015 #SoutheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10016 #Southwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10017 #Southwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10018 #Southwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10019 #Southwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10020 #SouthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10021 #Northeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10022 #Northeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10023 #Northeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10024 #Northeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10025 #Northeast slate Exception
+{
+This slate is made out of rare material.
+}
+
+code 10026 #Northwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10027 #Northwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10028 #Northwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10029 #Northwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10030 #Northwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10031 #Southeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10032 #Southeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10033 #Southeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10034 #Southeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10035 #Southeast slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10036 #Southwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10037 #Southwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10038 #Southwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10039 #Southwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10040 #Southwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10041 #Ancient Spellbook inspection
+{
+I'll carefully flip the pages.
+}
+
+code 10042 #Ancient Spellbook info
+{
+As I flip the pages, I see many 
+characters written on both sides of the
+page.
+They are written in an indistinguishable
+pattern, so I cannot decipher any
+meaning.
+Some characters are illuminating,
+however. 
+
+
+
+}
+
+code 10043 #Ancient Spellbook operation
+{
+I'll read the illuminating characters.
+}
+
+code 10044 #Ancient Spellbook operation cancelled
+{
+I'm actually not interested in books.
+}
+
+code 10045 #Ancient Spellbook Exception
+{
+The pages are damaged and I can't
+see what's written.
+}
+
+code 10046 #Boss's Room secret wall inspection
+{
+I'll take a close look at the wall.
+}
+
+code 10047 #Boss's Room secret wall info
+{
+I see that one part of the wall is
+awkwardly put together. May be
+if I push that in hard enough,
+it will go in.
+
+
+
+}
+
+code 10048 #Boss's Room Secret Wall Operation
+{
+I'll push the awkward part.
+}
+
+code 10049 #Boss's Room secret wall operation cancelled
+{
+May be it's a trap. I'll stop.
+}
+
+code 10050 #Boss's Room secret wall Exception
+{
+I didn't find anything special.
+}
+
+code 10051 #1st Checkpoint Occupied (Postpone)
+{
+1st Supply Depot Occupied
+}
+
+code 10052 #2nd Checkpoint Occupied (Postpone)
+{
+2nd Supply Depot Occupied
+}
+
+code 10053 #3rd Checkpoint Occupied (Postpone)
+{
+3rd Supply Depot Occupied
+}
+
+</cate>
+
+<cate> 44 #Dead Front for Level 131~
+code 1 #Map Title
+{
+Dead Front [Arc]
+}
+
+code 101 #Start Timer (Postpone)
+{
+Waiting to Start : 
+}
+
+code 102 #Progress on Fortress (Postpone)
+{
+Progress on Fortress : 
+}
+
+code 103 #PvP Wait (Postpone)
+{
+Waiting for PvP : 
+}
+
+code 104 #PvP in Progress (Postpone)
+{
+Battle Time : 
+}
+
+code 105 #Wait for Extra Time (Postpone)
+{
+Waiting for Extra Time : 
+}
+
+code 106 #Progress on Extra Time (Postpone)
+{
+Extra Time : 
+}
+
+code 107 #Finishing (Postpone)
+{
+Waiting to Close 		: 
+}
+
+code 1001 #Field Waiting to Start
+{
+[message]Dead Front will begin in a moment.
+}
+
+code 1002 #Field / PvP / Extra Time Start Countdown Effect
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003 #Field Start (Effect) @<effectui>2034,1,5000,1
+{
+@<sound>0,3001
+}
+
+code 1101 #1st Valley Broken Through
+{
+[message]Enemy's first barrier has been broken through.
+}
+
+code 1102 #2nd Valley Broken Through
+{
+[message]Enemy's second barrier has been broken through.
+}
+
+code 1103 #3rd Valley Broken Through
+{
+[message]Enemy's third barrier has been broken through.
+}
+
+code 1104 #Occupying the Checkpoint (Postpone)
+{
+[message]Taking over enemy's Supply Depot.	
+}
+
+code 1105 #1st Checkpoint Occupied Successful (Postpone)
+{
+[message]1st Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1106 #2nd Checkpoint Occupied Successful (Postpone)
+{
+[message]2nd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1107 #3rd Checkpoint Occupied Successful (Postpone)
+{
+[message]3rd Supply Depot has been taken over by (name of occupied team). 
+}
+
+code 1108 #Checkpoint Occupation Failure (Postpone)
+{
+[message]Failed to take over the Supply Depot.
+}
+
+code 1201 #Joint Location Arrangement
+{
+[message]A barrier that blocked the entrance from bridge has collapsed.@<sound>1,3001
+}
+
+code 1202 #Bridge Break Through
+{
+[message]The barrier located on the way to the fortress has collapsed.
+}
+
+code 1203 #Semi Boss Killed
+{
+[message]Las Alhage died, and the magical barrier blocking entrance to the fortress has been removed.@<sound>0,3002
+}
+
+code 1204 #Inner Castle Entrance
+{
+[message]The gate that leads to the inner castle has been opened.
+}
+
+code 1205 #Slate Deciphering
+{
+[message]Deciphering what's written on the slate.
+}
+
+code 1206 #Northeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207 #Northwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208 #Southeast Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209 #Southwest Slate Deciphering Successful
+{
+[message]You've succeeded deciphering the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210 #Boss's Room Entrance Successful
+{
+[message]When the ancient language was changed, a hidden path has been revealed.
+}
+
+code 1211 #Boss's Room Entrance Failure
+{
+You've tried to read the alphabet that
+were glowing, but nothing happened.
+
+To find out about exact arrangement
+and pronunciation of the alphabet,
+you must find out the secrets about
+the ancient alphabet.
+}
+
+code 1212 #Boss's Room Secret Wall Operation
+{
+[message]The huge wall before you is collapsing as you have pushed in an awkward part of the wall.@<sound>1,3002
+}
+
+code 1301 #Final Boss Entrance Line 1
+{
+A "game" is established only when two parties of equal conditions meet.@<effectui>2047,1,5000,1
+}
+
+code 1302 #Final Boss Entrance Line 2
+{
+It is a foolish mistake to go against a being that is almost immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303 #Final Boss Entrance Line 3
+{
+Are you ready to pay the price for that stupid mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304 #Final Boss Transformation Line 1
+{
+Even you worthless beings can be bothersome when you gather together.@<effectui>2050,1,5000,1
+}
+
+code 1305 #Final Boss Transformation Line 2
+{
+You savage lives slaved by the yolk of the time,@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306 #Final Boss Transformation Line 3
+{
+I will take your worthless lives as you have wished!@<effectui>2052,1,5000,1
+}
+
+code 1307 #Final Boss Death Line 1
+{
+Oh the green flame that burns with in me. That strength, that anger, that passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308 #Final Boss Death Line 2
+{
+Wait. Only the strong ones can get what they wish.@<effectui>2054,1,5000,1
+}
+
+code 1309 #Final Boss Death Line 3
+{
+Haha. You humans. You are bound to be blinded by your greed and kill yourselves.@<effectui>2055,1,5000,1
+}
+
+code 1401 #PvP Wait
+{
+[message]The final battle will begin in a moment.
+}
+
+code 1402 #PvP / Extra Time Start Effect
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403 #PvP / Extra Time Victory Effect
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404 #PvP / Extra Time Defeat Effect
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405 #PvP Draw Effect (Postpone)
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406 #Waiting for Extra Time
+{
+[message]The extra time will begin in a moment.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501 #Field End Effect
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502 #Field Finishing
+{
+[message]The Dead Front will end in a moment.
+}
+
+code 1503 #Field End Countdown Effect
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504 #Field End Failure Effect
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505 #Armory 1 Opened
+{
+[message]Secured the entrance way to west armory..@<effectsound>22,1001,25,2
+}
+
+code 1506 #Armory 2 Opened
+{
+[message]Secured the entrance way to east armory..@<effectsound>22,1001,25,2
+}
+
+code 1601 #Sound effect for opening blocked door (Postpone)
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602 #Sound effect for closing blocked door (Postpone)
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001 #Northeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10002 #Northeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10003 #Northeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10004 #Northeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10005 #NortheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10006 #Northwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10007 #Northwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10008 #Northwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10009 #Northwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10010 #NorthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10011 #Southeast Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10012 #Southeast Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10013 #Southeast Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10014 #Southeast Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10015 #SoutheastSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10016 #Southwest Slate room's lever inspection
+{
+I'll take a look at the lever.
+}
+
+code 10017 #Southwest Slate room's lever info
+{
+If I put a little more strength, may be
+I could make this lever work.
+
+
+
+}
+
+code 10018 #Southwest Slate room's lever operation
+{
+I'll use the lever.
+}
+
+code 10019 #Southwest Slate room's lever operation cancelled
+{
+I won't mess with it.
+}
+
+code 10020 #SouthwestSlate room's lever Exception
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10021 #Northeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10022 #Northeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10023 #Northeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10024 #Northeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10025 #Northeast slate Exception
+{
+This slate is made out of rare material.
+}
+
+code 10026 #Northwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10027 #Northwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10028 #Northwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10029 #Northwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10030 #Northwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10031 #Southeast Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10032 #Southeast Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10033 #Southeast Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10034 #Southeast Slate operation cancelled
+{
+I don't want to deal with such bothersome work. 
+}
+
+code 10035 #Southeast slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10036 #Southwest Slate inspection
+{
+I'll take a look at the slate.
+}
+
+code 10037 #Southwest Slate info
+{
+There are many elegant characters 
+written on the slate.
+It seems like there is a pattern with 
+what's written here.
+These characters are worth
+deciphering.
+
+
+
+}
+
+code 10038 #Southwest Slate operation
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10039 #Southwest Slate operation cancelled
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10040 #Southwest slate Exception
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10041 #Ancient Spellbook inspection
+{
+I'll carefully flip the pages.
+}
+
+code 10042 #Ancient Spellbook info
+{
+As I flip the pages, I see many 
+characters written on both sides of the
+page.
+They are written in an indistinguishable
+pattern, so I cannot decipher any
+meaning.
+Some characters are illuminating,
+however. 
+
+
+
+}
+
+code 10043 #Ancient Spellbook operation
+{
+I'll read the illuminating characters.
+}
+
+code 10044 #Ancient Spellbook operation cancelled
+{
+I'm actually not interested in books.
+}
+
+code 10045 #Ancient Spellbook Exception
+{
+The pages are damaged and I can't
+see what's written.
+}
+
+code 10046 #Boss's Room secret wall inspection
+{
+I'll take a close look at the wall.
+}
+
+code 10047 #Boss's Room secret wall info
+{
+I see that one part of the wall is
+awkwardly put together. May be
+if I push that in hard enough,
+it will go in.
+
+
+
+}
+
+code 10048 #Boss's Room Secret Wall Operation
+{
+I'll push the awkward part.
+}
+
+code 10049 #Boss's Room secret wall operation cancelled
+{
+May be it's a trap. I'll stop.
+}
+
+code 10050 #Boss's Room secret wall Exception
+{
+I didn't find anything special.
+}
+
+code 10051 #1st Checkpoint Occupied (Postpone)
+{
+1st Supply Depot Occupied
+}
+
+code 10052 #2nd Checkpoint Occupied (Postpone)
+{
+2nd Supply Depot Occupied
+}
+
+code 10053 #3rd Checkpoint Occupied (Postpone)
+{
+3rd Supply Depot Occupied
+}
+
+</cate>
+

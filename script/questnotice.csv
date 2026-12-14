@@ -1,0 +1,86 @@
+LV,Subject,NPC,Location,Qindex
+1,Beginning of the War,Robert Waldo,Braiken Castle,1800 1805 1810 1815 1820 1825 1830
+1,Beginning of the War,Valencia Pluto Simba,Loa Castle,1900 1905 1910 1915 1920 1925 1930
+1,Defending Ares,Skill Master,Braiken Castle,1840 1845 1850 1855 1860 1865
+1,Defending Morte,Skill Master,Loa Castle,1870 1875 1880 1885 1890 1895
+5,Lost Stash Key,Skill Master,Braiken Castle,1940 1945 1950 1955 1960 1965
+5,Broken Sword,Skill Master,Loa Castle,1970 1975 1980 1985 1990 1995
+5,Merchants of Braiken,Holde,Braiken Castle,2120 2125 2130 2135 2140 2145
+5,Merchants of Loa,Pablos,Loa Castle,2150 2155 2160 2165 2170 2175
+5,Efforts for Abundant Land,Carmen,Braiken Castle,2090
+5,For a Reliable Storage,Gerrard,Loa Castle,2095
+6,Bebero's Favor,Bebero,Braiken Castle,2050
+6,Pablos' Favor,Pablos,Loa Castle,2060
+7,Way to Become a Fisher,Rodbal Birado,Braiken Castle,2180
+7,Master of Fishing,Rodbal Birado,Braiken Castle,2185
+7,Zombie from Ares,Adrian,North Ares,2000
+7,Cerberus from Morte,Julian,North Morte,2010
+12 20,Maze of Newbies,Adrian Julian,North Ares,2190 2195
+15,A Bet with Jericho,Jericho,Deneve,525
+15,Road to Deneve (B),Holde,Braiken Castle,2020
+15,Road to Deneve (L),Gerrard,Loa Castle,2030
+17,Hunters' Preparation for a Festival,Noire,Deneve,205
+20,Nightmare,Orpheus,Braiken Castle,1035
+20,A Secret Letter to the Militia,Delkador,Loa Castle,2070
+20,Blood from the Foreign Realm,Aaron,Norak Cave,120
+25,Manthalena's Will,Manthalena,Norak Cave,485
+25,Hero of All Eras,Barthol,Castor Cave,495
+27,Agatha's Letter,Agatha,Deneve,2040
+28,Jerico's Bluff,Jericho,Deneve,1200
+28 45,Faith's Favor,Jericho,Deneve,2080
+30,The Road to Asceticism,Geofferey,Deneve,470
+35,Love Story of Karl and El,Noire,Deneve,110
+35,A Witness,Assam,Parca Temple,500
+53,Tormented,Barthol,Castor Cave,510
+45,Ominous Rumor,Katar,Parca Temple,530
+50,Innocent Virgins,Delkador,Loa Castle,540
+55,Pain of the Malady,Aaron,Norak Cave,550
+55,Obstacle for,Aaron,Norak Cave,560
+60,Sylvester's Truth,Sylvester,Castor Cave,570
+60,Secret Letter from Zodiac,Delkador,Loa Castle,580 1510
+60,Secret Letter from Zodiac,Berks,Braiken Castle,590 1500
+42,Merchant of the Froven Valley,Oscar,Frozen Valley of Vengeance,680
+42,The Insider,Andrew,Frozen Valley of Vengeance,690
+42,The Outsider,Jackson,Frozen Valley of Vengeance,700
+40,Auditory Hallucination,Buravo Lander,Frozen Valley of Vengeance,710
+50,Chamber of Goddess: 4~6,Katar,Parca Temple,740
+38 47,Chamber of Goddess: 1~3,Katar,Parca Temple,780
+70,Meaning of Golden Sand,Guilla,Draco Desert,800
+69,Village Chief Hamon's Wishes,Hamon,Draco Desert,810
+67,Merchant of the Desert,Smaraim,Draco Desert,820
+40,Intruder of the Shrine,Ralph,Heiharp,830
+41,A Bet with a Hunter,Burbachi,Heiharp,840
+54,Revelation from Goddess,Maurice,Parca Temple,870
+55,Ricardo's Commission,Ricardo,Parca Temple,880
+74,To Desert,Hamon,Draco Desert,860
+35,Order from Zodiac,Zarzamus,Braiken Castle,210
+40,Legend of Wandering,Maurice,Parca Temple,900
+73,Crespo's Circumstances,Gorraine,Crespo,910
+55,A Volunteer that Sacrificed Her Youth,Guinness,Crespo,920
+65,Forces of Anti-Incar,Cooper,Crespo,930
+78,Forces of Anti-Incar 2,Cooper,Crespo,960
+63,A Separated Family,Tinto,Parca Temple,970
+75,Gengrea's Revenge,Gengrea,Draco Desert,980
+76,Expansion of Business,Britten,Braiken Castle,990
+80,Testing of Technology,Hamon,Draco Desert,1000
+78,Expansion of Business 2,Boses,Draco Desert,1010
+32,Assassination,Valerie,Loa Castle,1020
+85,Requiem of Requies,Hamon,Draco Desert,1060
+85,Python's Tragedy,Hamon,Draco Desert,1150
+30,A Wine Made from Blood,Agatha,Deneve,1210
+32,Fear-struck Lucas,Lucas,Requies Coast,1220
+36,Bingo's Troubles,Bingo,Requies Coast,1230
+100,Master of Avalon,Molokai,Avalon Island,1240
+85,Movement of the White Knight Clan,Baron,Frozen Valley of Vengeance,1300
+30,Conrad in Trouble,Conrad,Parca Temple,1310
+55,Gorraine and Leopold's Alliance,Leopold,Crespo,1320
+57,Gorraine and Leopold's Alliance 2,Gorraine,Crespo,1330
+102,God's Object,Hosea,Parca Temple,1340
+97,Karon's Contract,Ithis,Tomb of Black Dragon,1350
+85,Way to Avalon,Lucas,Requies Coast,1360
+87,Another Mission from White Knight Clan,Bingo,Requies Coast,1370
+46,Castor Dungeon in Danger,Alvin,Loa Castle,1400
+34,A Norak Believer that Turned into a Monster,Makaio,Braiken Castle,1410
+40,Travelers' Troubles,Manthalena,Norak Cave,1420
+85,Achercia,Molokai,Avalon Island,1380
+131,Whereabouts of Acquirai Investigator,Coerth,North Morte,2200

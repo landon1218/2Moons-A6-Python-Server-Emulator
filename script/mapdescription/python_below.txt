@@ -1,0 +1,4 @@
+load_map		python_below.map
+load_object		python_below.mol
+load_effect		python_below.mel
+load_attribute		python_below.mal

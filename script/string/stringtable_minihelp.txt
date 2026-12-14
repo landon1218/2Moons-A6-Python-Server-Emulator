@@ -1,0 +1,826 @@
+<cate> 0
+code 0
+{
+Your character can begin in either Braiken Castle or Loa Castle.
+}
+
+code 1
+{
+You can use your character on any server in the server group.
+}
+
+</cate>
+
+<cate> 1
+code 0
+{
+Press "<color=FCFC00>R</color>" to toggle between running and walking.
+}
+
+code 1
+{
+Drag skills from the Skills Window (<color=FCFC00>K</color>) to one of the slots (<color=FCFC00>1-9</color>); press
+the number keys to use skills.
+}
+
+code 2
+{
+The <color=FCFC00>Alt key</color> reveals items on the ground.
+}
+
+code 3
+{
+Use the <color=FCFC00>Space Bar</color> to pick up nearby items automatically.
+}
+
+code 4
+{
+Place potions in the special slots (<color=FCFC00>F1-F3</color>) and use them by pressing
+those keys.
+}
+
+code 5
+{
+Press "<color=FCFC00>C</color>" to check your character's status and statistics.
+}
+
+code 6
+{
+Press "<color=FCFC00>I</color>" to manage our inventory and equipped items.
+}
+
+code 7
+{
+Press "<color=FCFC00>P</color>" to view information about your current party.
+}
+
+code 8
+{
+Press "<color=FCFC00>Q</color>" to view quest information, including the status of current
+quests.
+}
+
+code 9
+{
+Press "<color=FCFC00>V</color>" to reveal all names of characters and monsters.  Press again
+to hide names.
+}
+
+code 10
+{
+Press "<color=FCFC00>M</color>" to see the full map of the current area.
+}
+
+code 12
+{
+Press the "<color=FCFC00>Tab</color>" key to switch between weapon sets I and II (if you
+have equipped weapons in each).
+}
+
+code 13
+{
+You can move your character by pressing the "<color=FCFC00>W, A, S, D</color>" keys, or by
+clicking the mouse.
+}
+
+code 14
+{
+You can quickly purchase an item from the vendors by right-clicking on
+it.
+}
+
+code 15
+{
+Press the "<color=FCFC00>~</color>" key to initiate an auto-attack on a targeted monster
+when using Attack Mode B.
+}
+
+</cate>
+
+<cate> 2
+code 0
+{
+There are two attack modes: <color=FCFC00>Mode A</color> and <color=FCFC00>Mode B</color>.  Choose the one
+that best fits your style.
+}
+
+code 1
+{
+Attack <color=FCFC00>Mode A</color> will begin attacking as soon as you <color=FCFC00>left-click</color> on a
+monster.
+}
+
+code 2
+{
+Using Attack <color=FCFC00>Mode A</color>, launch a skill attack by selecting the monster
+with the <color=FCFC00>right button</color> and then pressing a <color=FCFC00>number key</color>.
+}
+
+code 3
+{
+Using Attack <color=FCFC00>Mode B</color>, <color=FCFC00>double-click the target with the left button</color> to
+begin attacking.
+}
+
+code 4
+{
+Using Attack <color=FCFC00>Mode B</color>, launch skill attacks by selecting the target with
+the <color=FCFC00>left button</color> and pressing a <color=FCFC00>number key</color>.
+}
+
+</cate>
+
+<cate> 3
+code 0
+{
+If an item shows over a red background, you do not meet the
+conditions for using it.
+}
+
+</cate>
+
+<cate> 4
+code 0
+{
+When your HP reaches 0, your character dies.  When the "respawn
+window" appears, click the "Move to designated area" button to
+respawn at your saved location.
+}
+
+</cate>
+
+<cate> 5
+code 0
+{
+Hold down the right mouse button and drag to change the camera
+view.  Rotate the mouse wheel to zoom in and out.
+}
+
+</cate>
+
+<cate> 6
+code 0
+{
+Press "<color=FCFC00>Enter</color>" to activate the chat line, then type your message.
+}
+
+code 1
+{
+To whisper, press Enter and then <color=FCFC00>"<username> [your message]</color>. 
+Press Enter again to send.
+}
+
+code 2
+{
+To chat with party members, press Enter, then <color=FCFC00>(; [your message]</color>.
+Press Enter again to send.
+}
+
+code 3
+{
+To broadcast a message to anyone on the current map, press Enter,
+then <color=FCFC00>! [your message]</color>.  Press Enter again to send.
+}
+
+</cate>
+
+<cate> 7
+code 0
+{
+To purchase items quickly from a vendor, simply right-click on it.
+}
+
+code 1
+{
+To sell items to a vendor, drag the item over their inventory and then
+click to accept the sale.
+}
+
+</cate>
+
+<cate> 8
+code 0
+{
+"<color=FCFC00>Return Scrolls</color>" can teleport you quickly back to town.  Monsters may
+drop them, or you can purchase them from vendors.
+}
+
+</cate>
+
+<cate> 9
+code 0
+{
+You can find special portals in towns.  Pay the NPC to travel to
+different destinations, but only if you meet the level requirements.
+}
+
+</cate>
+
+<cate> 10
+code 0
+{
+Press "<color=FCFC00>H</color>" or press the Help button to access the in-game help system.
+}
+
+</cate>
+
+<cate> 11
+code 0
+{
+To learn a skill, you must purchase it from a Skill Master.  Some skills
+may be obtained from quests or other ways.  Explore to find more
+skills.
+}
+
+code 1
+{
+As your level increases, you will be able to learn new skills.  Check
+with your <color=FCFC00>Skill Master<color=FCFC00> after you level up.
+}
+
+code 2
+{
+Once you have purchased a skill, right-click on it to learn it.  You must
+have at least one skill point available to learn a new skill.
+}
+
+code 3
+{
+Don't forget to equip your skills by dragging them into the numbered
+slots at the bottom of your screen.
+}
+
+code 4
+{
+You gain one skill point each time you reach a new level.
+}
+
+code 5
+{
+Using Attack Mode A, you can trigger a range attack by clicking on the
+target or on the ground.
+}
+
+code 6
+{
+Some skills, such as Mastery skills, cannot be placed in skill slots.
+These skills affect your character automatically.
+}
+
+code 7
+{
+Mastery skills are the base skills for a class of abilities that your
+character's class can learn.  They are not used directly, but they
+affect other skills.
+}
+
+code 8
+{
+You must have at least one skill point to learn a new skill.
+}
+
+</cate>
+
+<cate> 12
+code 0
+{
+Playing in a party lets you fight stronger monsters and gain Exp faster.
+}
+
+code 1
+{
+The leader of a party can assign someone else to the leadership
+position.  If the current leader leaves the party for any reason and
+hasn't assigned a new leader, one will automatically be created.
+}
+
+code 2
+{
+A party leader can expel party members by clicking the "<color=FCFC00>X</color>" button
+beside their name in the Party window.
+}
+
+code 3
+{
+To quit a party, simply click on the "<color=FCFC00>Quit Party</color>" button.
+}
+
+code 4
+{
+To name a party, enter the "<color=FCFC00>party motto</color>" and click "<color=FCFC00>Confirm</color>".
+}
+
+code 5
+{
+Press "<color=FCFC00>P</color>" to form a  new party.  Enter a party name and then invite
+other players to join you.
+}
+
+code 6
+{
+The party leader chooses the way loot is distributed.  The distribution
+method can be changed at any time.
+}
+
+code 7
+{
+There are four distribution methods: Basic, Sequential, Free and
+Random.
+}
+
+</cate>
+
+<cate> 13
+code 0
+{
+To find quests, look for NPCs with a scroll or other effect over their
+heads.
+}
+
+code 1
+{
+To obtain a quest from an NPC, click on the NPC and then click on the
+quest description.  If you match the required level, the NPC will tell
+you the details of the quest. You can then accept the quest or not.
+}
+
+code 2
+{
+Check the details and current status of your quests by pressing "<color=FCFC00>Q</color>" to
+open the quest window.  Note that higher-level quests will offer
+higher rewards.
+}
+
+code 3
+{
+To see information about quests you have completed, click on the
+"<color=FCFC00>quest journal</color>" at the bottom of the quest window.
+}
+
+</cate>
+
+<cate> 14
+code 0
+{
+Press <color=FCFC00>ESC</color> to access game options, or click the system button at the
+bottom of the screen.
+}
+
+code 1
+{
+Press <color=FCFC00>ESC</color> to set game options such as sound, brightness,
+graphic effects, special character effects and attack modes.
+}
+
+code 2
+{
+Use the game options window (<color=FCFC00>ESC</color>) to access the attack mode
+options.
+}
+
+code 3
+{
+There are two attack modes: Mode A and Mode B.  Choose the one
+that best fits your style.
+}
+
+</cate>
+
+<cate> 15
+code 0
+{
+To trade with a character, left click on them, open the Interactions
+Menu and select Trade.
+}
+
+code 1
+{
+When trading with other players, be sure to check the statistics on
+items you are trading to be sure you can use it and that it is what you
+want.
+}
+
+</cate>
+
+<cate> 16
+code 0
+{
+Have too much stuff?  Go to a Storage merchant and use the stash.
+}
+
+</cate>
+
+<cate> 17
+code 0
+{
+Increase the power of your items by using the "<color=FCFC00>fortification</color>" system of
+socket items and fortifying stones.
+}
+
+code 1
+{
+Using the "<color=FCFC00>fortification</color>" system, you can improve the qualities of your
+armor and weapons.
+}
+
+code 2
+{
+Once you have set an item into a socket, it cannot be removed.
+}
+
+code 3
+{
+To add an item to a socket, both the item and the fortifying stone
+must be in inventory.
+}
+
+code 4
+{
+If you fill a all the sockets in a socketed item, it will begin to glow.  The
+color will depend on the items used in the sockets.
+}
+
+</cate>
+
+<cate> 18
+code 0
+{
+When you get successive hits on an enemy, your combo grows and
+the power of your hits increases.
+}
+
+code 1
+{
+When an opponent successfully blocks an attack, your combo will end
+and you will momentarily stop attacking.
+}
+
+code 2
+{
+If your opponent guards an attack, your attack still does some
+damage, but your combo will reset.
+}
+
+code 3
+{
+If your opponent successfully hits you, your combo will reset.
+}
+
+</cate>
+
+<cate> 19
+code 0
+{
+Each successful full hit against an enemy pushes them back and
+momentarily stops their attack.
+}
+
+</cate>
+
+<cate> 20
+code 0
+{
+Both Dexterity and certain items can affect your rate of blocking and
+guarding attacks.
+}
+
+code 1
+{
+When you block an enemy, they become momentarily stunned.  Use
+the opportunity to press the attack or to run.
+}
+
+code 2
+{
+You receive no damage if you block an attack.  Likewise, if your
+opponent blocks, they receive no damage, either.
+}
+
+</cate>
+
+<cate> 21
+code 0
+{
+When you or your opponent guards an attack, some damage occurs,
+but it is less than a full attack.
+}
+
+</cate>
+
+<cate> 22
+code 0
+{
+Critical hits cause much more damage.
+}
+
+code 1
+{
+The rate of critical hits is based on Strength and items you may have
+used.
+}
+
+</cate>
+
+<cate> 23
+code 0
+{
+You can see the location of NPCs on the mini-map or on the full
+map (<color=FCFC00>M</color>).
+}
+
+code 1
+{
+NPCs are shown on the map by color: <color=FCFC00>orange (stash keeper)</color>,
+<color=FCFC00>red (merchant)</color>, <color=FCFC00>pink (teleporter)</color>, <color=FCFC00>light blue (skill master)</color>,
+<color=FCFC00>dark blue (guild master)</color>, <color=FCFC00>yellow (return master)</color> and <color=FCFC00>white (other NPC)</color>.
+}
+
+</cate>
+
+<cate> 24
+code 0
+{
+There are items off different qualities: normal, expansion and
+legendary.
+
+}
+
+code 1
+{
+Normal and expander items may have special attributes, making them
+"<color=FCFC00>magic</color>," "<color=FCFC00>noble</color>" or "<color=FCFC00>divine</color>", depending on the attributes.
+}
+
+code 2
+{
+Legendary items are parts of special item sets.
+}
+
+code 3
+{
+When an item drops from a defeated monster, its attributes are
+determined at that time.
+}
+
+code 4
+{
+Diffferent types of items use different colors, making them easy to
+identify.
+}
+
+code 5
+{
+Normal items are displayed using white text.
+}
+
+code 6
+{
+Expansion items are displayed using white text.
+
+}
+
+code 7
+{
+Legendary items are displayed using green text.
+}
+
+code 8
+{
+Divine items are displayed using yellow text.
+}
+
+code 9
+{
+Noble items are displayed using violet text.
+}
+
+code 10
+{
+Magic items are displayed using  blue text.
+}
+
+</cate>
+
+<cate> 25
+code 0
+{
+Each time you achieve a new level, you receive 5 stat points and 1 skill
+point.
+}
+
+</cate>
+
+<cate> 26
+code 0
+{
+Press "<color=FCFC00>F12</color>" to grab a screenshot of your game.  It will be saved as a
+JPG file in the "Screenshots" folder inside your 2Moons folder.
+}
+
+</cate>
+
+<cate> 27
+code 0
+{
+Summoner's twin sword will have the effect of dual sword but only by
+equipping one sword.
+}
+
+</cate>
+
+<cate> 28
+code 0
+{
+The monster color system depends on your level: <color=FCFC00>red=dangerous</color>,
+<color=FCFC00>white=neutral</color>, <color=FCFC00>green=low level</color>.
+}
+
+code 1
+{
+A monster who shows up as green is below your level.
+}
+
+code 2
+{
+A monster that shows up as white is even level with your character.
+}
+
+code 3
+{
+A monster that shows up as red is higher than your level.
+}
+
+</cate>
+
+<cate> 29
+code 0
+{
+Your character can perform several action animations for different
+situations.  Choose from the actions list (Action button) or type
+shortcuts in the chat line.
+}
+
+code 1
+{
+Open the character status window and click on the motion tap on the
+top menu to select various motion icons that you can use in many
+situations.
+}
+
+code 2
+{
+Action Shortcut 1: Press Enter, then /hi, /greet, /hello - greeting
+motion
+}
+
+code 3
+{
+Action Shortcut 2: Press Enter, then /yahoo or /yes - cheering motion
+}
+
+code 4
+{
+Action Shortcut 3: Press Enter, then /clap - clapping motion
+}
+
+code 5
+{
+Action Shortcut 4: Press Enter, then /cry, /sob - crying motion
+}
+
+code 6
+{
+Action Shortcut 5: Press Enter, then /dance - dancing
+}
+
+code 7
+{
+Action Shortcut 6: Press Enter, then /haha, /lol - laughing motion
+}
+
+</cate>
+
+<cate> 30
+code 0
+{
+You can reset all your skills, but only once per character.
+}
+
+code 1
+{
+Your Skill Master can reset your skills, for a price. But be careful.  You
+can only do it once!
+}
+
+code 3
+{
+You can only reset your skills once per character.
+}
+
+</cate>
+
+<cate> 31
+code 0
+{
+Any character can open an individual shop inside the castle.  Use your
+shop to sell items to other players.
+}
+
+code 1
+{
+To open an <color=FCFC00>individual shop</color>, click on the stack of coins icon in the lower
+right menu, or press "<color=FCFC00>/</color>".
+}
+
+code 2
+{
+While you are opening and running an individual shop, your character
+cannot move.
+}
+
+code 3
+{
+Your individual shop can hold no more than 10 items at a time.
+}
+
+</cate>
+
+<cate> 32
+code 0
+{
+You can create player guilds. Recruit new members, use private guild
+chat channels, compete with other guilds and participate in siege
+battles.
+}
+
+code 1
+{
+To create a guild, you must be at least <color=FCFC00>level 50</color>.  It costs <color=FCFC00>1,000,000</color>
+<color=FCFC00>DIL</color> to create a guild.
+}
+
+code 2
+{
+You can create or change your guild emblem with the Guild Master for
+<color=FCFC00>100,000 DIL</color>.
+}
+
+code 3
+{
+Press "<color=FCFC00>G</color>" to open the guild window, or open the party window (<color=FCFC00>P</color>) and
+click on the guild tab.
+}
+
+code 4
+{
+You can only disband a guild when there are no more members (other
+than the leader).
+}
+
+code 5
+{
+After disbanding a guild, you cannot create a new guild with the same
+name for 7 days.
+}
+
+</cate>
+
+<cate> 33
+code 0
+{
+The Argate system allows you to make your weapons and armor much
+more powerful.
+}
+
+code 1
+{
+To use the Argate system to fortify your equipment, you will need the
+item to fortify plus an Argate and some DIL¡¦ at  minumum.
+}
+
+code 2
+{
+When you are using the Argate system to fortify items, the cost in DIL
+goes up with higher level items.
+}
+
+code 3
+{
+With higher level items, Argate fortification becomes not only more
+expensive, but more risky.  Your chance of failure increases.
+}
+
+code 4
+{
+You can use Argates to upgrade your equipment to level 9.  For higher
+levels, you will need to use different Argates.
+}
+
+code 5
+{
+There are three types of Argates: <color=FCFC00>Copper, Silver an Gold</color>.  Silver and
+Gold Argates are used for higher level items.
+}
+
+</cate>
+

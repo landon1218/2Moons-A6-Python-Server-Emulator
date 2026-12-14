@@ -1,0 +1,412 @@
+<window>
+	name			ServerTransferWnd
+	enable			true
+	visible			true
+	layer			100
+	position			center top
+	rect			-188 100 379 636
+	titlerect			0 0 379 24
+	alwaysontop		true
+	<panel>
+		id			pan_main
+		enable		true
+		visible		true
+		layer		1
+		rect		0 0 379 536
+		<image>
+			key		none
+			screen	Integrate
+			index	1
+		</image>
+		<button>
+			id			btn_exit
+			enable		true	
+			visible		true
+			layer		100
+			rect		363 3 13 13
+			sound  0
+			<image>
+				key			0
+				screen		etc_01
+				index		3
+			</image>
+			<image>
+				key			over
+				screen		etc_01
+				index		4
+			</image>
+			<image>
+				key			down
+				screen		etc_01
+				index		5
+			</image>
+		</button>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		28 2 321 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2		275 110
+				align		center
+			</title>
+		</label>
+		<textbox>
+				id			textbox_notice
+				enable		true
+				visible		true
+				layer		100
+				rect		17 35 330 140
+				lineheight	10
+				margin		13 8
+				fonttype	2
+				color		FFFFFFFF
+			<vscroll>
+				id			textbox_notice_scroll
+				enable		true
+				visible		true
+				layer		1
+				rect		361 25 12 186
+				maxvalue	0
+				buttontick  1
+				<button>
+					id			textbox_notice_scroll_upbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 12
+					<image>
+						key		0
+						screen	etc_01
+						index	19
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	20
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	21
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	18
+					</image>
+				</button>
+				<button>
+					id			textbox_notice_scroll_downbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 174 12 12
+					<image>
+						key		0
+						screen	etc_01
+						index	15
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	16
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	17
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	14
+					</image>
+				</button>
+				<panel>
+					id			textbox_notice_scroll_bar
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 19
+					moveable	true
+					<image>
+						key		0
+						screen	etc_01
+						index	24
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	25
+					</image>
+				</panel>
+			</vscroll>
+		</textbox>
+		<panel>
+			id			pan_agree
+			enable		true
+			visible		true
+			layer		110
+			rect		151 194 15 15
+			<image>
+				key		0
+				screen	etc_01
+				index	59
+			</image>
+		</panel>
+		<panel>
+			id			pan_agree_check
+			enable		true
+			visible		ture
+			layer		120
+			rect		153 189 18 18
+			intersect	false
+			<image>
+				key		0
+				screen	etc_01
+				index	26
+			</image>
+		</panel>		
+		<label>
+			id			lbl_tagagree
+			enable		true
+			visible		true
+			layer		10
+			rect		171 194 96 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+				text2		275 120
+				align		center
+			</title>
+		</label>
+		<label>
+			id			lbl_char_name
+			enable		true
+			visible		true
+			layer		100
+			rect		74 233 230 14
+			align 		center
+			multiline   		true
+			<title>
+				color		fffffc00
+				fontIndex	4
+			</title>
+		</label>
+		<label>
+			id			lbl_char_desc
+			enable		true
+			visible		true
+			layer		100
+			rect		74 253 230 14
+			align 		center
+			multiline   		true
+			<title>
+				color		ffffb400
+				fontIndex	4
+			</title>
+		</label>
+		<label>
+			id			lbl_char_map
+			enable		true
+			visible		true
+			layer		100
+			rect		74 273 230 14
+			align 		center
+			multiline   		true
+			<title>
+				color		ffffb400
+				fontIndex	4
+			</title>
+		</label>
+		<label>
+			id			lbl_tagserverselect
+			enable		true
+			visible		true
+			layer		100
+			rect		22 310 124 14
+			align 		left
+			<title>
+				color		ffc0ff00
+				fontIndex	4
+				text2		275 200
+			</title>
+		</label>
+		<label>
+			id			lbl_tagserverselect_desc
+			enable		true
+			visible		true
+			layer		100
+			rect		149 310 207 14 
+			align 		left
+			<title>
+				color		ffffffff
+				fontIndex	2
+				text2		275 210
+				
+			</title>
+		</label>
+		<combobox>
+			id			com_server
+			enable		true
+			visible		true
+			border 		false
+			layer		110
+			rect		26 344 194 14
+			
+			<iteminfo>		
+				rect 	0 0 194 14
+			</iteminfo>
+
+			<nodeinfo>
+				selrect		0 0 182 14 
+				btnrect		182 2 12 12
+				
+				<image>
+					key		board_body
+					screen	party
+					index	4
+				</image>
+				<image>
+					key		btn_none
+					screen	etc_01
+					index	15
+				</image>
+				<image>
+					key		btn_over
+					screen	etc_01
+					index	16
+				</image>
+				<image>
+					key		btn_down
+					screen	etc_01
+					index	17
+				</image>
+			</nodeinfo>		
+		</combobox>	
+		<panel>
+			id					pan_serverconfirm
+			enable				true
+			visible				false
+			layer				1
+			rect				264 340 68 24
+			<image>
+				key		none
+				screen	Integrate
+			</image>
+		</panel>
+		<label>
+			id			lbl_serverselect_fail
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		65 375 248 14 
+			<title>
+				color		ffff3c00
+				fontIndex		2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagcharselect
+			enable		true
+			visible		true
+			layer		100
+			rect		22 424 124 14
+			align 		left
+			<title>
+				color		ffc0ff00
+				fontIndex	4
+				text2		275 300
+			</title>
+		</label>
+		<label>
+			id			lbl_tagcharselect_desc
+			enable		true
+			visible		true
+			layer		100
+			rect		149 424 207 14 
+			align		left
+			<title>
+				color		ffffffff
+				fontIndex		2
+				text2		275 310
+			</title>
+		</label>
+		<edit>
+			id			edt_charname
+			enable		true
+			visible		true
+			layer		110
+			rect		26 447 196 14
+			maxlength	20
+			font_type	4
+			input_type	0
+			align		1
+			color		ffffffff
+			multiline   	false
+		</edit>
+		<panel>
+			id					pan_charconfirm
+			enable				true
+			visible				false
+			layer				1
+			rect				264 444 68 24
+			<image>
+				key		none
+				screen	Integrate
+			</image>
+		</panel>
+		<label>
+			id			lbl_charname_error
+			enable		true
+			visible		true
+			layer		100
+			align		center
+			rect		65 478 248 14 
+			align		center
+			<title>
+				color		ffff3c00
+				fontIndex	2
+			</title>
+		</label>
+		<button>
+			id			btn_apply
+			enable		true
+			visible		true
+			align		center
+			layer		100
+			rect		146 511 89 18
+			<title>
+				state		none
+				color		ffb7b7b7
+				fontIndex	2
+				text2		275 400
+				position	0 3
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	2
+				position	0 3
+			</title>
+			<title>
+				state		down
+				color		ffb7b7b7
+				fontIndex	2
+				position	2 4
+			</title>
+			<title>
+				state		disable
+				color		ff828282
+				fontIndex	2
+				position	0 3
+			</title>
+		</button>
+	</panel>
+</window>

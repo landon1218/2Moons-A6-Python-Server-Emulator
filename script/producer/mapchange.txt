@@ -1,0 +1,2 @@
+volume			out
+bgm			stop_all 0 0

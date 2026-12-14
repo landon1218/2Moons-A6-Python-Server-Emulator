@@ -1,0 +1,4 @@
+load_map		512.map
+load_object		512.mol
+load_effect		512.mel
+load_attribute		512.mal

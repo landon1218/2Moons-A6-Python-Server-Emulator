@@ -1,0 +1,4 @@
+load_map		draco.map
+load_object		draco.mol
+load_effect		draco.mel
+load_attribute		draco.mal

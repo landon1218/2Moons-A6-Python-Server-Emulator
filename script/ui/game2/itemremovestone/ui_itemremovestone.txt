@@ -1,0 +1,1166 @@
+<window>
+	name			itemremovestonewnd
+	enable			true
+	visible			true
+	layer			100
+	rect			0 0 789 524
+	titlerect		0 0 776 29
+	<panel>
+		id			pan_upgrade
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 456 293
+		<image>
+			key		none
+			screen	socket_remove
+			index	1
+		</image>
+		<label>
+			id		    lbl_title
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		28 2 398 14
+			<title>
+				state 		title
+				color		FFFFFFFF
+				fontIndex	4
+				text2		310 21
+			</title>
+		</label>		
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		440 3 13 13
+			sound 		0
+			<image>
+   				key		0
+    				screen		etc_01
+    				index		3
+	    		</image>
+    			<image>
+    				key			over
+    				screen		etc_01
+    				index		4
+		    	</image>
+    			<image>
+   	 			key			down
+    				screen		etc_01
+    				index		5
+	 	   	</image>
+		</button>
+		<label>
+		 	id				lbl_tagPercent
+			enable			true
+			visible			true
+			layer			100
+		 	align           center
+			rect			245 55 62 15
+			<title>
+	    			color			ffffffff
+    				fontIndex		4
+    				text2 			310 2
+  	  		</title>
+    		</label>
+		<label>
+			id			lbl_percent
+			enable		true
+			visible		true
+			layer		100
+			align		right
+			rect		245 83 62 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<item>
+			id			upgrade_item
+			enable		true
+			visible		true
+			layer		10
+			rect		25 97 63 127	
+			cellsize 	32 32
+			moveable	true
+			type		suit
+		</item>	
+		<panel>
+			id		pan_effect_socket
+			enable		true
+			visible		true
+			layer		60
+			rect		25 97 63 127	
+		</panel>	
+		<panel>
+			id			pan_upgradeItem_bg
+			enable		true
+			visible		false
+			layer		1
+			rect		22 96 273 128
+			<image>
+				key		0
+				screen	socket_remove
+				index	2
+			</image>
+		</panel>
+		<panel>
+			id			pan_stone_0
+			enable		true
+			visible		true
+			layer		100
+			rect		93 107 15 15
+			<image>
+				key		0
+				screen	etc_01
+				index	59
+			</image>
+		</panel>
+		<panel>
+			id			pan_stone_0_check
+			enable		true
+			visible		false
+			layer		110
+			rect		95 102 18 18
+			intersect	false
+			<image>
+				key		0
+				screen	etc_01
+				index	26
+			</image>
+		</panel>
+		<label>
+			id			lbl_stone_0
+			enable		true
+			visible		true
+			layer		100
+			rect		113 107 127 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<panel>
+			id			pan_stone_1
+			enable		true
+			visible		true
+			layer		100
+			rect		93 127 15 15
+			<image>
+				key		0
+				screen	etc_01
+				index	59
+			</image>
+		</panel>
+		<panel>
+			id			pan_stone_1_check
+			enable		true
+			visible		false
+			layer		110
+			rect		95 122 18 18
+			intersect	false
+			<image>
+				key		0
+				screen	etc_01
+				index	26
+			</image>
+		</panel>
+		<label>
+			id			lbl_stone_1
+			enable		true
+			visible		true
+			layer		100
+			rect		113 127 127 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<panel>
+			id			pan_stone_2
+			enable		true
+			visible		true
+			layer		100
+			rect		93 169 15 15
+			<image>
+				key		0
+				screen	etc_01
+				index	59
+			</image>
+		</panel>
+		<panel>
+			id			pan_stone_2_check
+			enable		true
+			visible		false
+			layer		110
+			rect		95 164 18 18
+			intersect	false
+			<image>
+				key		0
+				screen	etc_01
+				index	26
+			</image>
+		</panel>
+		<label>
+			id			lbl_stone_2
+			enable		true
+			visible		true
+			layer		100
+			rect		113 169 127 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<panel>
+			id			pan_stone_3
+			enable		true
+			visible		true
+			layer		100
+			rect		93 190 15 15
+			<image>
+				key		0
+				screen	etc_01
+				index	59
+			</image>
+		</panel>
+		<panel>
+			id			pan_stone_3_check
+			enable		true
+			visible		false
+			layer		110
+			rect		95 185 18 18
+			intersect	false
+			<image>
+				key		0
+				screen	etc_01
+				index	26
+			</image>
+		</panel>
+		<label>
+			id			lbl_stone_3
+			enable		true
+			visible		true
+			layer		100
+			rect		113 190 127 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>		
+		<item>
+			id			stone_socket_0
+			enable		true
+			visible		true
+			layer		10
+			rect		379 55 32 32	
+			cellsize 	32 32
+			moveable	true
+		</item>
+		<panel>
+			id			pan_socket_0_bg
+			enable		true
+			visible		false
+			layer		1
+			rect		326 46 90 126
+			<image>
+				key		0
+				screen	itemStrengthsocket
+				index	11
+			</image>
+		</panel>
+		<item>
+			id			stone_socket_1
+			enable		true
+			visible		true
+			layer		10
+			rect		397 97 32 32	
+			cellsize 	32 32
+			moveable	true
+		</item>
+		<panel>
+			id			pan_socket_1_bg
+			enable		true
+			visible		false
+			layer		1
+			rect		326 84 119 86
+			<image>
+				key		0
+				screen	itemStrengthsocket
+				index	12
+			</image>
+		</panel>
+		<item>
+			id			stone_socket_2
+			enable		true
+			visible		true
+			layer		10
+			rect		411 136 32 32	
+			cellsize 	32 32
+			moveable	true
+		</item>
+		<panel>
+			id			pan_socket_2_bg
+			enable		true
+			visible		false
+			layer		1
+			rect		326 132 119 48
+			<image>
+				key		0
+				screen	itemStrengthsocket
+				index	13
+			</image>
+		</panel>
+		<item>
+			id			stone_socket_3
+			enable		true
+			visible		true
+			layer		10
+			rect		395 180 32 32	
+			cellsize 	32 32
+			moveable	true
+		</item>
+		<panel>
+			id			pan_socket_3_bg
+			enable		true
+			visible		false
+			layer		1
+			rect		326 136 119 86
+			<image>
+				key		0
+				screen	itemStrengthsocket
+				index	14
+			</image>
+		</panel>
+		<item>
+			id			stone_socket_4
+			enable		true
+			visible		true
+			layer		10
+			rect		374 222 32 32	
+			cellsize 	32 32
+			moveable	true
+		</item>
+		<panel>
+			id			pan_socket_4_bg
+			enable		true
+			visible		false
+			layer		1
+			rect		326 136 90 126
+			<image>
+				key		0
+				screen	itemStrengthsocket
+				index	15
+			</image>
+		</panel>
+		<item>
+			id			stone_cash_socket
+			enable		true
+			visible		true
+			layer		10
+			rect		333 136 32 32	
+			cellsize 	32 32
+			moveable	true
+		</item>
+		<panel>
+			id			pan_cash_bg
+			enable		true
+			visible		false
+			layer		1
+			rect		326 136 46 38
+			<image>
+				key		0
+				screen	itemStrengthsocket
+				index	17
+			</image>
+		</panel>
+		<panel>
+			id		pan_effect
+			enable		true
+			visible		true
+			layer		60
+			rect		253 60 48 72	
+		</panel>		
+		<button>
+			id			btn_strength
+			enable		false
+			visible		true
+			align       center
+			layer		100
+			rect		251 121 48 72
+			sound  0
+			<image>
+				key		none
+				color   0x00000000
+			</image>
+			<image>
+				key		over
+				screen	itemStrength
+				index	2
+			</image>
+			<image>
+				key		disable
+				screen	itemStrength
+				index	3
+			</image>
+			<title>
+    			state 		none
+    			color		ff929292
+    			fontIndex	2
+    			position	0 28
+    			text2		310 22
+    		</title>
+    		<title>
+    			state 		over
+    			color		ffffffff
+    			fontIndex	2
+    			position	0 28
+    		</title>
+    		<title>
+    			state 		down
+    			color		ff929292
+    			fontIndex	2
+    			position	0 30
+    		</title>
+		</button>
+		<label>
+    		id					lbl_tagCost
+    		enable				true
+    		visible				true
+    		layer				100
+    		align               center
+    		rect				245 239 58 14
+    		<title>
+    			color			ffffffff
+    			fontIndex		4
+    			text2 			310 23
+    		</title>
+    	</label>
+		<label>
+			id			lbl_cost
+			enable		true
+			visible		true
+			layer		100
+			align		right
+			rect		207 269 143 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+	</panel>
+	
+	
+	<panel>
+		id			pan_inven
+		enable		true
+		visible		true
+		layer		1
+		rect		456 0 333 524
+		<label>
+    		id					lbl_title
+    		enable				true
+    		visible				true
+    		layer				108
+    		rect				147 2 36 14
+    		<title>
+    			color			ffffffff
+    			fontIndex		4
+    			text2 			260 1
+    		</title>
+    	</label>
+    	<button>
+    		id					btn_exit
+    		enable				true
+    		visible				true
+    		layer				108
+    		rect				317 3 13 13
+    		sound				0
+    		<image>
+    			key				0
+    			screen			etc_01
+    			index			3
+    		</image>
+    		<image>
+    			key				over
+    			screen			etc_01
+    			index			4
+    		</image>
+    		<image>
+    			key				down
+    			screen			etc_01
+    			index			5
+    		</image>
+    	</button>
+    	
+    	<label>
+    		id					lbl_tagSuit
+    		enable				true
+    		visible				true
+    		layer				108
+    		rect				16 25 62 14
+    		<title>
+    			color			ffffffff
+    			fontIndex		4
+    			text2 			260 2
+    		</title>
+    	</label>
+    	<button>
+    		id					btn_equip_item
+    		enable				true
+    		visible				true
+    		check               true
+    		align 				center
+    		layer				108
+    		rect				198 23 70 22
+    		<image>
+    			key				none
+    			screen			etc_01
+    			index			55
+    		</image>
+    		<image>
+    			key				check
+    			screen			etc_01
+    			index			54
+    		</image>
+    		<title>
+    			state 			none
+    			color			ff929292
+    			fontIndex		2
+    			position		0 6
+    			text2 			260 4
+    		</title>
+    		<title>
+    			state 			over
+    			color			ffffffff
+    			fontIndex		2
+    			position		0 6
+    		</title>
+    		<title>
+    			state 			down
+    			color			ff929292
+    			fontIndex		2
+    			position		2 7
+    		</title>
+    		<title>
+    			state 			check
+    			color			ffffffff
+    			fontIndex		2
+    			position		0 4
+    		</title>
+    	</button>
+    	<button>
+    		id					btn_cos_item
+    		enable				false
+    		visible				true
+    		align 				center
+    		layer				110
+    		rect				262 23 70 22
+    		<image>
+    			key				none
+    			screen			etc_01
+    			index			55
+    		</image>
+    		<image>
+    			key				check
+    			screen			etc_01
+    			index			54
+    		</image>
+    		<title>
+    			state 			none
+    			color			ff929292
+    			fontIndex		2
+    			position		0 6
+    			text2 			260 5
+    		</title>
+    		<title>
+    			state 			over
+    			color			ffffffff
+    			fontIndex		2
+    			position		0 6
+    		</title>
+    		<title>
+    			state 			down
+    			color			ff929292
+    			fontIndex		2
+    			position		2 7
+    		</title>
+    		<title>
+    			state 			check
+    			color			ffffffff
+    			fontIndex		2
+    			position		0 4
+    		</title>
+    	</button>
+    	<button>
+			id					btn_equip_unlock
+			enable				true
+			visible				false
+			layer				108
+			rect				88 23 23 23
+			<image>
+				key				none
+				screen			Inven_03
+				index			16
+			</image>
+			<image>
+				key				over
+				screen			Inven_03
+				index			17
+			</image>
+			<image>
+				key				click
+				screen			Inven_03
+				index			18
+			</image>
+		</button>
+    	<button>
+			id					btn_equip_lock
+			enable				true
+			visible				true
+			layer				108
+			rect				88 23 23 23
+			<image>
+				key				none
+				screen			Inven_03
+				index			13
+			</image>
+			<image>
+				key				over
+				screen			Inven_03
+				index			14
+			</image>
+			<image>
+				key				click
+				screen			Inven_03
+				index			15
+			</image>
+		</button>
+		<panel>
+			id					pan_bg_cos_lock
+			enable				true
+			visible				false
+			layer				140
+			rect				113 60 94 127
+			<image>
+				key				0
+				screen			Inven_03
+				index			2
+			</image>
+		</panel>
+		<panel>
+			id					pan_equip_lock
+			enable				true
+			visible				false
+			layer				140
+			rect				6 48 321 248
+			<image>
+				key				0
+				screen			Inven_03
+				index			1
+			</image>
+		</panel>
+    	<panel>
+    		id					pan_bg_equip
+    		enable				true
+    		visible				true
+    		layer				1
+    		rect				0 0 333 302
+    		<image>
+    			key				0
+    			screen			inventory
+    			index			1
+    		</image>
+    	</panel>
+    	<panel>
+    		id					pan_bg_inven
+    		enable				true
+    		visible				true
+    		layer				100
+    		rect				0 302 333 222
+    		<image>
+    			key				0
+    			screen			inventory
+    			index			2
+    		</image>
+    	</panel>
+    	<panel>
+    		id					pan_bg_cos
+    		enable				true
+    		visible				false
+    		layer				120
+    		rect				6 48 321 248
+    		<image>
+    			key				0
+    			screen			inventory
+    			index			3
+    		</image>
+    		<item>
+    			id				suititem_18
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			119 68 94 127
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    	</panel>
+    	<panel>
+    		id					pan_equip
+    		enable				true
+    		visible				true
+    		layer				100
+    		rect				0 0 333 524
+    		<item>
+    			id				suititem_0
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			96 155 31 31
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_1
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			206 155 31 31
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_2
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			96 237 31 31
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_3
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			206 237 31 31
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_4
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			25 89 63 127
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_5
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			245 89 63 127
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_6
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			28 54 30 30
+			cellsize		30 30
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_7
+				enable			true
+				visible			true
+				layer			100
+				rect			82 54 30 30
+				cellsize		30 30
+				type			suit
+    		</item>
+    		<item>
+    			id				suititem_8
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			135 56 63 63
+    			cellsize		31 31
+    			type			suit
+    		</item>		
+    		<item>
+    			id				suititem_9
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			135 123 63 95
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_10
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			135 222 63 63
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_11
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			25 221 63 72
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+    			id				suititem_12
+    			enable			true
+    			visible			true
+    			layer			100
+    			rect			245 221 63 72
+    			cellsize		31 31
+    			type			suit
+    		</item>
+    		<item>
+				id				suititem_19
+				enable			true
+				visible			true
+				layer			100
+				rect			217 54 30 30
+				cellsize		30 30
+				type			suit
+			</item>
+			<item>
+				id				suititem_20
+				enable			true
+				visible			true
+				layer			100
+				rect			271 54 30 30
+				cellsize		30 30
+				type			suit
+			</item>		
+    		<tab>
+    			id				tab_chang_weapon
+    			enable			true
+    			visible			true
+    			layer			100
+    			type			false
+    			rect			85 93 16 45
+    			<image>
+    				key			tab1
+    				screen		inventory
+    				index		4
+    			</image>
+    			<image>
+    				key			tab2
+    				screen		inventory
+    				index		8
+    			</image>
+    			<button>
+    				id			tab_chang_weapon_tab1
+    				enable		true
+    				visible		true
+    				layer		100
+    				rect		0 1 13 20
+    			</button>
+    			<button>
+    				id			tab_chang_weapon_tab2
+    				enable		true
+    				visible		true
+    				layer		100
+    				rect		0 22 16 20
+    			</button>
+    		</tab>
+    		<tab>
+    			id				tab_chang_shield
+    			enable			true
+    			visible			true
+    			layer			100
+    			type			false
+    			rect			231 93 16 45
+    			<image>
+    				key			tab1
+    				screen		inventory
+    				index		5
+    			</image>
+    			<image>
+    				key			tab2
+    				screen		inventory
+    				index		9
+    			</image>
+    			<button>
+    				id			tab_chang_shield_tab1
+    				enable		true
+    				visible		true
+    				layer		100
+    				rect		0 1 13 20
+    			</button>
+    			<button>
+    				id			tab_chang_shield_tab2
+    				enable		true
+    				visible		true
+    				layer		100
+    				rect		0 22 16 20
+    			</button>
+    		</tab>
+    	</panel>
+    	<label>
+        	id						lbl_tagSlot
+        	enable					true
+        	visible					true
+        	layer					10
+        	rect					16 308 62 14
+        		<title>
+        			color			ffffffff
+        			fontIndex		4
+        			text2 			260 3
+        		</title>
+    	</label>
+	<button>
+		id					btn_changebag_0
+		enable				true
+		visible				true
+		align 				center
+		layer				200
+		rect				96 306 46 22
+		<image>
+			key				none
+			screen			etc_01
+			index			76
+		</image>
+		<image>
+			key				check
+			screen			etc_01
+			index			75
+		</image>
+		<title>
+			state 			none
+			color			ff929292
+			fontIndex		4
+			position		0 6
+			text 			"I"
+		</title>
+		<title>
+			state 			over
+			color			ffffffff
+			fontIndex		4
+			position		0 6
+		</title>
+		<title>
+			state 			down
+			color			ff929292
+			fontIndex		4
+			position		2 7
+		</title>
+		<title>
+			state 			check
+			color			ffffffff
+			fontIndex		4
+			position		0 4
+		</title>
+	</button>
+	<button>
+		id					btn_changebag_1
+		enable				true
+		visible				true
+		align 				center
+		layer				200
+		rect				142 306 46 22
+		<image>
+			key				none
+			screen			etc_01
+			index			76
+		</image>
+		<image>
+			key				check
+			screen			etc_01
+			index			75
+		</image>
+		<title>
+			state 			none
+			color			ff929292
+			fontIndex		4
+			position		0 6
+			text 			"II"
+		</title>
+		<title>
+			state 			over
+			color			ffffffff
+			fontIndex		4
+			position		0 6
+		</title>
+		<title>
+			state 			down
+			color			ff929292
+			fontIndex		4
+			position		2 7
+		</title>
+		<title>
+			state 			check
+			color			ffffffff
+			fontIndex		4
+			position		0 4
+		</title>
+	</button>
+	<button>
+		id					btn_changebag_2
+		enable				true
+		visible				true
+		align 				center
+		layer				200
+		rect				188 306 46 22
+		<image>
+			key				none
+			screen			etc_01
+			index			76
+		</image>
+		<image>
+			key				check
+			screen			etc_01
+			index			75
+		</image>
+		<title>
+			state 			none
+			color			ff929292
+			fontIndex		4
+			position		0 6
+			text 			"III"
+		</title>
+		<title>
+			state 			over
+			color			ffffffff
+			fontIndex		4
+			position		0 6
+		</title>
+		<title>
+			state 			down
+			color			ff929292
+			fontIndex		4
+			position		2 7
+		</title>
+		<title>
+			state 			check
+			color			ffffffff
+			fontIndex		4
+			position		0 4
+		</title>
+	</button>
+	<button>
+		id					btn_changebag_3
+		enable				true
+		visible				true
+		align 				center
+		layer				200
+		rect				234 306 46 22
+		<image>
+			key				none
+			screen			etc_01
+			index			76
+		</image>
+		<image>
+			key				check
+			screen			etc_01
+			index			75
+		</image>
+		<title>
+			state 			none
+			color			ff929292
+			fontIndex		4
+			position		0 6
+			text 			"IV"
+		</title>
+		<title>
+			state 			over
+			color			ffffffff
+			fontIndex		4
+			position		0 6
+		</title>
+		<title>
+			state 			down
+			color			ff929292
+			fontIndex		4
+			position		2 7
+		</title>
+		<title>
+			state 			check
+			color			ffffffff
+			fontIndex		4
+			position		0 4
+		</title>
+	</button>
+	<button>
+		id					btn_changebag_4
+		enable				true
+		visible				true
+		align 				center
+		layer				200
+		rect				280 306 46 22
+		<image>
+			key				none
+			screen			etc_01
+			index			76
+		</image>
+		<image>
+			key				check
+			screen			etc_01
+			index			75
+		</image>
+		<title>
+			state 			none
+			color			ff929292
+			fontIndex		4
+			position		0 6
+			text 			"V"
+		</title>
+		<title>
+			state 			over
+			color			ffffffff
+			fontIndex		4
+			position		0 6
+		</title>
+		<title>
+			state 			down
+			color			ff929292
+			fontIndex		4
+			position		2 7
+		</title>
+		<title>
+			state 			check
+			color			ffffffff
+			fontIndex		4
+			position		0 4
+		</title>
+	</button>
+    	<itemslot>
+    		id					slotbag
+    		enable				true
+    		visible				true
+    		layer				200
+    		rect				7 332 319 160
+    		cellsize			32 32
+    	</itemslot>
+    	<label>
+    		id					lbl_money
+    		enable				true
+    		visible				true
+    		layer				101
+    		align				right
+    		rect				77 500 143 14
+    		<title>
+    			color			ffffffff
+    			fontIndex		2
+    		</title>
+    	</label>
+	</panel>	
+</window>

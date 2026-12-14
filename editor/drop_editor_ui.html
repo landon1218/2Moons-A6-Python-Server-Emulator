@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2Moons 3D Mob Drop, Itemset & Stat Editor</title>
+<style>
+  :root { --bg:#0d1016; --panel:#161b26; --card:#1d2433; --border:#2b354a; --accent:#e8b349; --accent2:#56a8ff; --text:#e6edf7; --muted:#8c99b0; --danger:#e05656; --ok:#4cc77d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--text); height:100vh; display:flex; flex-direction:column; overflow:hidden; }
+  header { display:flex; align-items:center; gap:16px; padding:10px 18px; background:var(--panel); border-bottom:1px solid var(--border); }
+  header h1 { margin:0; font-size:16px; color:var(--accent); letter-spacing:.4px; }
+  .tabs { display:flex; gap:6px; margin-left:16px; }
+  .tab { padding:7px 14px; border-radius:6px; background:transparent; border:1px solid var(--border); color:var(--muted); cursor:pointer; font-weight:600; font-size:13px; }
+  .tab.active { background:var(--accent); color:#111; border-color:var(--accent); }
+  .counts { margin-left:auto; font-size:12px; color:var(--muted); }
+  main { flex:1; display:flex; min-height:0; }
+  .pane { display:none; flex:1; min-height:0; }
+  .pane.active { display:flex; }
+  .sidebar { width:310px; border-right:1px solid var(--border); background:var(--panel); display:flex; flex-direction:column; }
+  .search-bar { padding:10px; border-bottom:1px solid var(--border); display:flex; gap:6px; }
+  input, select { background:#0f141e; color:var(--text); border:1px solid var(--border); border-radius:5px; padding:6px 8px; font-size:13px; }
+  input:focus, select:focus { outline:none; border-color:var(--accent2); }
+  .list { flex:1; overflow-y:auto; }
+  .row-item { padding:8px 12px; border-bottom:1px solid #1f2636; cursor:pointer; display:flex; justify-content:space-between; align-items:center; font-size:13px; }
+  .row-item:hover { background:#20283a; }
+  .row-item.sel { background:#28344d; border-left:3px solid var(--accent); }
+  .badge { font-size:11px; padding:2px 6px; border-radius:4px; background:#242d40; color:var(--muted); }
+  .workspace { flex:1; display:grid; grid-template-columns:1.15fr 1fr; gap:14px; padding:14px; overflow-y:auto; min-height:0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:10px; }
+  .card h2 { margin:0; font-size:14px; color:var(--accent); display:flex; align-items:center; justify-content:space-between; }
+  .viewport-wrap { position:relative; width:100%; height:340px; background:radial-gradient(circle at 50% 45%, #232c40 0%, #0d111a 100%); border:1px solid var(--border); border-radius:6px; overflow:hidden; }
+  .viewport-wrap.small { height:240px; }
+  canvas.gl { width:100%; height:100%; display:block; cursor:grab; }
+  canvas.gl:active { cursor:grabbing; }
+  .vp-hud { position:absolute; left:8px; top:8px; font-size:11px; background:rgba(10,13,20,.72); padding:4px 8px; border-radius:4px; color:#cbd5e1; pointer-events:none; }
+  .vp-ctrl { position:absolute; right:8px; top:8px; display:flex; gap:4px; }
+  .btn { padding:6px 12px; border-radius:5px; border:1px solid var(--border); background:#253047; color:var(--text); cursor:pointer; font-size:12px; font-weight:600; }
+  .btn:hover { background:#31405e; }
+  .btn.primary { background:var(--accent); color:#111; border-color:var(--accent); }
+  .btn.primary:hover { filter:brightness(1.08); }
+  .btn.danger { background:#592229; border-color:#8a303a; color:#ffd6d6; }
+  .btn.sm { padding:3px 8px; font-size:11px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .grid3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; }
+  label.fld { display:flex; flex-direction:column; gap:3px; font-size:11px; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  th, td { text-align:left; padding:6px 6px; border-bottom:1px solid #263044; }
+  th { color:var(--muted); font-weight:600; font-size:11px; }
+  .drop-chip { display:inline-block; background:#141a26; border:1px solid #2d3850; border-radius:4px; padding:2px 6px; margin:2px; font-size:11px; cursor:pointer; }
+  .drop-chip:hover { border-color:var(--accent); color:var(--accent); }
+  #toast { position:fixed; bottom:18px; right:18px; background:var(--ok); color:#0b1c12; padding:9px 16px; border-radius:6px; font-weight:700; font-size:13px; display:none; box-shadow:0 6px 20px rgba(0,0,0,.5); }
+</style>
+</head>
+<body>
+<header>
+  <h1>2Moons 3D Drop, Itemset & Stat Editor</h1>
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('monsters',this)">Monsters & Drops</button>
+    <button class="tab" onclick="showTab('itemsets',this)">Itemsets</button>
+    <button class="tab" onclick="showTab('items',this)">Items / Weapons / Armor</button>
+  </div>
+  <div class="counts" id="counts">Loading...</div>
+</header>
+
+<main>
+  <!-- TAB 1: MONSTERS & DROPS -->
+  <section id="tab-monsters" class="pane active">
+    <div class="sidebar">
+      <div class="search-bar"><input id="q-mon" style="flex:1" placeholder="Search monster name or ID..." oninput="loadMonsters()"></div>
+      <div class="list" id="list-mon"></div>
+    </div>
+    <div class="workspace">
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div class="card">
+          <h2><span id="mon-title">Select a Monster</span><button class="btn primary" onclick="saveMonster()">Save Monster</button></h2>
+          <div class="viewport-wrap">
+            <canvas id="gl-mon" class="gl"></canvas>
+            <div class="vp-hud" id="hud-mon">Drag to orbit • Scroll to zoom • Auto-scaled to box</div>
+            <div class="vp-ctrl">
+              <button class="btn sm" onclick="viewers.mon.toggleAnim()">Play/Pause Idle</button>
+              <button class="btn sm" onclick="viewers.mon.toggleSpin()">Spin</button>
+              <button class="btn sm" onclick="viewers.mon.resetCam()">Reset</button>
+            </div>
+          </div>
+          <div class="grid3">
+            <label class="fld">Name<input id="m-name"></label>
+            <label class="fld">Level<input id="m-level" type="number"></label>
+            <label class="fld">Max HP<input id="m-hp" type="number"></label>
+            <label class="fld">EXP<input id="m-exp" type="number"></label>
+            <label class="fld">Defence Min<input id="m-defmin" type="number"></label>
+            <label class="fld">Defence Max<input id="m-defmax" type="number"></label>
+            <label class="fld">Walk Speed<input id="m-walk" type="number" step="0.1"></label>
+            <label class="fld">Run Speed<input id="m-run" type="number" step="0.1"></label>
+            <label class="fld">Max Drop Sets<input id="m-maxsets" type="number"></label>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div class="card">
+          <h2><span>3D Drop Item Preview</span><span id="mon-item-lbl" class="badge">Click any drop item</span></h2>
+          <div class="viewport-wrap small">
+            <canvas id="gl-mon-item" class="gl"></canvas>
+            <div class="vp-hud" id="hud-mon-item">Auto-scaled item preview</div>
+          </div>
+        </div>
+        <div class="card" style="flex:1">
+          <h2><span>Monster Drop Sets (ItemSetIndex 1..15)</span><button class="btn sm" onclick="addMonDropRow()">+ Add Set</button></h2>
+          <table>
+            <thead><tr><th>Set ID</th><th>Rate (/100000)</th><th>%</th><th>Items in Set (click to preview 3D)</th><th></th></tr></thead>
+            <tbody id="mon-drops"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: ITEMSETS -->
+  <section id="tab-itemsets" class="pane">
+    <div class="sidebar">
+      <div class="search-bar">
+        <input id="q-set" style="flex:1" placeholder="Search itemset..." oninput="loadItemsets()">
+        <button class="btn sm primary" onclick="newItemset()">+ New</button>
+      </div>
+      <div class="list" id="list-set"></div>
+    </div>
+    <div class="workspace">
+      <div class="card">
+        <h2><span id="set-title">Select an Itemset</span><button class="btn primary" onclick="saveItemset()">Save Itemset</button></h2>
+        <div class="grid2">
+          <label class="fld">Set Index<input id="s-id" type="number"></label>
+          <label class="fld">Set Name<input id="s-name"></label>
+          <label class="fld">Nothing drops (weight)<input id="s-empty" type="number" min="0" value="0" onchange="curSet.empty=Math.max(0,+this.value||0); renderSetItems()"></label>
+        </div>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <input id="s-add-id" type="number" placeholder="Item ID to add..." style="width:150px">
+          <input id="s-add-ratio" type="number" value="1000" placeholder="Weight" style="width:90px">
+          <button class="btn sm" onclick="addSetItem()">+ Add Item</button>
+        </div>
+        <div style="overflow-y:auto;max-height:460px;">
+          <table>
+            <thead><tr><th>Item ID</th><th>Name (click for 3D)</th><th>Weight</th><th>%</th><th>Magic</th><th>Noble</th><th>Divine</th><th></th></tr></thead>
+            <tbody id="set-items"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h2><span>3D Item Preview</span><span id="set-item-lbl" class="badge">Click any item row</span></h2>
+        <div class="viewport-wrap">
+          <canvas id="gl-set-item" class="gl"></canvas>
+          <div class="vp-hud" id="hud-set-item">Drag to orbit • Auto-scaled</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: ITEMS / WEAPONS / ARMOR -->
+  <section id="tab-items" class="pane">
+    <div class="sidebar">
+      <div class="search-bar">
+        <input id="q-item" style="flex:1" placeholder="Search item..." oninput="loadItems()">
+        <select id="k-item" onchange="loadItems()">
+          <option value="">All</option><option value="weapon">Weapons</option><option value="armor">Armor</option><option value="etc">Etc/Wings</option><option value="cash">Cash (D-shop)</option>
+        </select>
+      </div>
+      <div class="list" id="list-item"></div>
+    </div>
+    <div class="workspace">
+      <div class="card">
+        <h2><span id="it-title">Select an Item</span><button class="btn primary" onclick="saveItem()">Save Item</button></h2>
+        <div class="viewport-wrap">
+          <canvas id="gl-item" class="gl"></canvas>
+          <div class="vp-hud" id="hud-item">Drag to orbit • Scroll to zoom • Auto-scaled</div>
+          <div class="vp-ctrl">
+            <button class="btn sm" onclick="viewers.item.toggleSpin()">Spin</button>
+            <button class="btn sm" onclick="viewers.item.resetCam()">Reset</button>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="overflow-y:auto;">
+        <h2><span>Item Properties & Stats</span><span id="it-kind" class="badge"></span></h2>
+        <label class="fld">Item Name<input id="it-name"></label>
+        <div class="grid2" id="it-fields"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="toast">Saved!</div>
+
+<script>
+// ================= OFFLINE PURE-WEBGL 3D VIEWER WITH AUTO-FIT & SKINNED IDLE ANIMATION =================
+class DekaronViewer {
+  constructor(canvasId, hudId, autoSpin=false) {
+    this.canvas = document.getElementById(canvasId);
+    this.hud = document.getElementById(hudId);
+    this.gl = this.canvas.getContext("webgl", {antialias:true, alpha:true});
+    this.yaw = 0.55; this.pitch = 0.25; this.dist = 2.6;
+    this.autoSpin = autoSpin; this.playAnim = true;
+    this.model = null; this.texs = []; this.loadSeq = 0;
+    this.tAnim = 0; this.lastTs = performance.now();
+    this._initGL(); this._bindInput(); this._loop();
+  }
+  _initGL() {
+    const gl = this.gl; if (!gl) return;
+    const vs = `
+      attribute vec3 aPos; attribute vec3 aNrm; attribute vec2 aUv;
+      uniform mat4 uMVP; uniform mat4 uModel;
+      varying vec3 vNrm; varying vec2 vUv;
+      void main() {
+        gl_Position = uMVP * vec4(aPos, 1.0);
+        vNrm = normalize(mat3(uModel) * aNrm);
+        vUv = aUv;
+      }`;
+    const fs = `
+      precision mediump float;
+      varying vec3 vNrm; varying vec2 vUv;
+      uniform sampler2D uTex; uniform float uHasTex;
+      void main() {
+        vec3 n = normalize(vNrm);
+        vec3 l1 = normalize(vec3(0.5, 0.9, 0.7));
+        vec3 l2 = normalize(vec3(-0.6, 0.3, -0.5));
+        float diff = max(dot(n, l1), 0.0) * 0.78 + max(dot(n, l2), 0.0) * 0.28 + 0.32;
+        vec4 base = uHasTex > 0.5 ? texture2D(uTex, vUv) : vec4(0.76, 0.80, 0.88, 1.0);
+        if (base.a < 0.15) discard;
+        gl_FragColor = vec4(base.rgb * diff, 1.0);
+      }`;
+    const comp = (t, s) => { const sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh); return sh; };
+    this.prog = gl.createProgram();
+    gl.attachShader(this.prog, comp(gl.VERTEX_SHADER, vs));
+    gl.attachShader(this.prog, comp(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(this.prog);
+    this.loc = {
+      aPos: gl.getAttribLocation(this.prog, "aPos"),
+      aNrm: gl.getAttribLocation(this.prog, "aNrm"),
+      aUv:  gl.getAttribLocation(this.prog, "aUv"),
+      uMVP: gl.getUniformLocation(this.prog, "uMVP"),
+      uModel: gl.getUniformLocation(this.prog, "uModel"),
+      uTex: gl.getUniformLocation(this.prog, "uTex"),
+      uHasTex: gl.getUniformLocation(this.prog, "uHasTex"),
+    };
+    this.bPos = gl.createBuffer(); this.bNrm = gl.createBuffer();
+    this.bUv  = gl.createBuffer(); this.bIdx = gl.createBuffer();
+    this.extU32 = gl.getExtension("OES_element_index_uint");      // meshes over 65535 vertices
+    gl.enable(gl.DEPTH_TEST);
+  }
+  _bindInput() {
+    let drag = false, lx = 0, ly = 0;
+    this.canvas.addEventListener("mousedown", e => { drag = true; lx = e.clientX; ly = e.clientY; });
+    window.addEventListener("mouseup", () => drag = false);
+    window.addEventListener("mousemove", e => {
+      if (!drag) return;
+      this.yaw += (e.clientX - lx) * 0.01;
+      this.pitch = Math.max(-1.3, Math.min(1.3, this.pitch + (e.clientY - ly) * 0.01));
+      lx = e.clientX; ly = e.clientY;
+    });
+    this.canvas.addEventListener("wheel", e => {
+      e.preventDefault();
+      this.dist = Math.max(1.1, Math.min(8.0, this.dist * (e.deltaY > 0 ? 1.1 : 0.9)));
+    }, {passive:false});
+  }
+  toggleAnim() { this.playAnim = !this.playAnim; }
+  toggleSpin() { this.autoSpin = !this.autoSpin; }
+  resetCam() { this.yaw = 0.55; this.pitch = 0.22; this.dist = 2.55; }
+  load(data) {
+    const gl = this.gl; if (!gl) return;
+    if (!data || data.error || !data.positions || !data.indices.length) {
+      this.model = null;
+      this.hud.textContent = (data && data.error) ? data.error : "No 3D mesh available";
+      return;
+    }
+    // Auto-scale & center model cleanly into a normalized [-0.85, +0.85] box
+    const mn = data.aabb.min, mx = data.aabb.max;
+    const cx = (mn[0]+mx[0])/2, cy = (mn[1]+mx[1])/2, cz = (mn[2]+mx[2])/2;
+    const span = Math.max(mx[0]-mn[0], mx[1]-mn[1], mx[2]-mn[2], 0.001);
+    const s = 1.65 / span;
+    const normArr = arr => {
+      const out = new Float32Array(arr.length);
+      for (let i = 0; i < arr.length; i += 3) {
+        out[i]   = (arr[i]   - cx) * s;
+        out[i+1] = (arr[i+1] - cy) * s;
+        out[i+2] = (arr[i+2] - cz) * s;
+      }
+      return out;
+    };
+    const restPos = normArr(data.positions);
+    const frames = (data.frames || []).map(normArr);
+    const curPos = new Float32Array(restPos.length);
+    curPos.set(restPos);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.bPos);
+    gl.bufferData(gl.ARRAY_BUFFER, restPos, gl.DYNAMIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.bNrm);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(data.normals), gl.STATIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.bUv);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(data.uvs), gl.STATIC_DRAW);
+    const big = data.verts > 65535 && this.extU32;
+    const idxArr = big ? new Uint32Array(data.indices) : new Uint16Array(data.indices);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.bIdx);
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, idxArr, gl.STATIC_DRAW);
+
+    // one GL texture per material texture; a group draws its index range with its own texture
+    for (const t of this.texs) if (t.tex) gl.deleteTexture(t.tex);
+    const seq = ++this.loadSeq;
+    const urls = data.textures && data.textures.length ? data.textures : (data.texture ? [data.texture] : []);
+    this.texs = urls.map(() => ({tex: null}));
+    urls.forEach((url, k) => {
+      if (!url) return;
+      const img = new Image();
+      img.onload = () => {
+        if (seq !== this.loadSeq) return;            // a newer model replaced this one meanwhile
+        const tex = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
+        this.texs[k].tex = tex;
+      };
+      img.src = url;
+    });
+    const groups = data.groups && data.groups.length ? data.groups
+                 : [{start: 0, count: idxArr.length, tex: urls.length ? 0 : -1}];
+    this.model = { count: idxArr.length, restPos, curPos, frames, fps: data.fps || 12, groups,
+                   idxType: big ? gl.UNSIGNED_INT : gl.UNSIGNED_SHORT, idxSize: big ? 4 : 2 };
+    this.tAnim = 0;
+    this.hud.textContent = `${data.mesh} • ${data.verts} verts • ${data.tris} tris` + (data.anim ? ` • Idle: ${data.anim}` : " • Static");
+  }
+  _matMul(a, b) {
+    const o = new Float32Array(16);
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++)
+      o[c*4+r] = a[0*4+r]*b[c*4+0] + a[1*4+r]*b[c*4+1] + a[2*4+r]*b[c*4+2] + a[3*4+r]*b[c*4+3];
+    return o;
+  }
+  _persp(fov, aspect, n, f) {
+    const t = 1 / Math.tan(fov/2), nf = 1 / (n - f);
+    return new Float32Array([t/aspect,0,0,0, 0,t,0,0, 0,0,(f+n)*nf,-1, 0,0,2*f*n*nf,0]);
+  }
+  _rotY(a) { const c=Math.cos(a), s=Math.sin(a); return new Float32Array([c,0,-s,0, 0,1,0,0, s,0,c,0, 0,0,0,1]); }
+  _rotX(a) { const c=Math.cos(a), s=Math.sin(a); return new Float32Array([1,0,0,0, 0,c,s,0, 0,-s,c,0, 0,0,0,1]); }
+  _trans(x,y,z) { return new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, x,y,z,1]); }
+  _loop() {
+    requestAnimationFrame(() => this._loop());
+    const gl = this.gl; if (!gl) return;
+    const now = performance.now(), dt = Math.min(0.1, (now - this.lastTs) / 1000);
+    this.lastTs = now;
+    const w = this.canvas.clientWidth | 0, h = this.canvas.clientHeight | 0;
+    if (w > 0 && h > 0 && (this.canvas.width !== w || this.canvas.height !== h)) {
+      this.canvas.width = w; this.canvas.height = h;
+    }
+    gl.viewport(0, 0, this.canvas.width, this.canvas.height);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    if (!this.model) return;
+
+    if (this.autoSpin) this.yaw += dt * 0.7;
+    if (this.playAnim && this.model.frames.length >= 2) {
+      this.tAnim += dt * this.model.fps;
+      const nf = this.model.frames.length;
+      const f0 = Math.floor(this.tAnim) % nf;
+      const f1 = (f0 + 1) % nf;
+      const u = this.tAnim - Math.floor(this.tAnim);
+      const a = this.model.frames[f0], b = this.model.frames[f1], dst = this.model.curPos;
+      for (let i = 0; i < dst.length; i++) dst[i] = a[i] + (b[i] - a[i]) * u;
+      gl.bindBuffer(gl.ARRAY_BUFFER, this.bPos);
+      gl.bufferSubData(gl.ARRAY_BUFFER, 0, dst);
+    }
+
+    gl.useProgram(this.prog);
+    const aspect = this.canvas.width / Math.max(1, this.canvas.height);
+    const proj = this._persp(0.75, aspect, 0.1, 50.0);
+    const model = this._matMul(this._rotX(this.pitch), this._rotY(this.yaw));
+    const view = this._trans(0, 0, -this.dist);
+    const mvp = this._matMul(proj, this._matMul(view, model));
+    gl.uniformMatrix4fv(this.loc.uMVP, false, mvp);
+    gl.uniformMatrix4fv(this.loc.uModel, false, model);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.uniform1i(this.loc.uTex, 0);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.bPos);
+    gl.enableVertexAttribArray(this.loc.aPos);
+    gl.vertexAttribPointer(this.loc.aPos, 3, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.bNrm);
+    gl.enableVertexAttribArray(this.loc.aNrm);
+    gl.vertexAttribPointer(this.loc.aNrm, 3, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.bUv);
+    gl.enableVertexAttribArray(this.loc.aUv);
+    gl.vertexAttribPointer(this.loc.aUv, 2, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.bIdx);
+    for (const g of this.model.groups) {
+      const t = g.tex >= 0 ? this.texs[g.tex] : null;
+      gl.uniform1f(this.loc.uHasTex, t && t.tex ? 1.0 : 0.0);
+      gl.bindTexture(gl.TEXTURE_2D, t && t.tex ? t.tex : null);
+      gl.drawElements(gl.TRIANGLES, g.count, this.model.idxType, g.start * this.model.idxSize);
+    }
+  }
+}
+
+const viewers = {
+  mon: new DekaronViewer("gl-mon", "hud-mon", false),
+  monItem: new DekaronViewer("gl-mon-item", "hud-mon-item", true),
+  setItem: new DekaronViewer("gl-set-item", "hud-set-item", true),
+  item: new DekaronViewer("gl-item", "hud-item", true),
+};
+
+let curMon = null, curSet = null, curItem = null;
+
+function toast(msg, err=false) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.style.background = err ? "#e05656" : "#4cc77d"; t.style.display = "block";
+  clearTimeout(t._tm); t._tm = setTimeout(() => t.style.display = "none", 2200);
+}
+
+function showTab(name, btn) {
+  document.querySelectorAll(".pane").forEach(p => p.classList.remove("active"));
+  document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+  document.getElementById("tab-" + name).classList.add("active");
+  btn.classList.add("active");
+}
+
+async function api(url, body=null) {
+  const opt = body ? {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)} : {};
+  const r = await fetch(url, opt);
+  return await r.json();
+}
+
+// ---------- MONSTERS ----------
+async function loadMonsters() {
+  const q = encodeURIComponent(document.getElementById("q-mon").value);
+  const rows = await api("/api/monsters?q=" + q);
+  const el = document.getElementById("list-mon");
+  el.innerHTML = rows.slice(0, 300).map(m =>
+    `<div class="row-item ${curMon && curMon.id===m.id ? 'sel':''}" onclick="selectMonster(${m.id})">
+      <span><strong>#${m.id}</strong> ${m.name}</span><span class="badge">Lv.${m.level}</span>
+    </div>`
+  ).join("");
+}
+
+async function selectMonster(id) {
+  const m = await api("/api/monster/" + id);
+  curMon = m;
+  document.getElementById("mon-title").textContent = `#${m.id} ${m.name}`;
+  document.getElementById("m-name").value = m.name;
+  document.getElementById("m-level").value = m.level;
+  document.getElementById("m-hp").value = m.hp;
+  document.getElementById("m-exp").value = m.exp;
+  document.getElementById("m-defmin").value = m.def_min;
+  document.getElementById("m-defmax").value = m.def_max;
+  document.getElementById("m-walk").value = m.walk;
+  document.getElementById("m-run").value = m.run;
+  document.getElementById("m-maxsets").value = m.max_sets;
+  renderMonDrops();
+  viewers.mon.load(await api("/api/3d/monster/" + id));
+  loadMonsters();
+}
+
+function renderMonDrops() {
+  const tb = document.getElementById("mon-drops");
+  tb.innerHTML = (curMon.drops || []).map((d, i) => `
+    <tr>
+      <td><input type="number" style="width:72px" value="${d.set_id}" onchange="curMon.drops[${i}].set_id=+this.value"></td>
+      <td><input type="number" style="width:82px" value="${d.ratio}" onchange="curMon.drops[${i}].ratio=+this.value; renderMonDrops()"></td>
+      <td>${(d.ratio/1000).toFixed(2)}%</td>
+      <td>${(d.items||[]).map(it => `<span class="drop-chip" onclick="previewMonItem(${it.item_id}, '${it.name.replace(/'/g,"\\'")}')">#${it.item_id} ${it.name}</span>`).join("") || `<span class="badge">${d.set_name||""}</span>`}</td>
+      <td><button class="btn sm danger" onclick="curMon.drops.splice(${i},1); renderMonDrops()">x</button></td>
+    </tr>
+  `).join("");
+}
+function addMonDropRow() { if (!curMon) return; curMon.drops.push({set_id:4100, ratio:10000, items:[]}); renderMonDrops(); }
+async function previewMonItem(iid, nm) {
+  document.getElementById("mon-item-lbl").textContent = `#${iid} ${nm}`;
+  viewers.monItem.load(await api("/api/3d/item/" + iid));
+}
+async function saveMonster() {
+  if (!curMon) return;
+  const body = {
+    name: document.getElementById("m-name").value,
+    level: +document.getElementById("m-level").value,
+    hp: +document.getElementById("m-hp").value,
+    exp: +document.getElementById("m-exp").value,
+    def_min: +document.getElementById("m-defmin").value,
+    def_max: +document.getElementById("m-defmax").value,
+    walk: +document.getElementById("m-walk").value,
+    run: +document.getElementById("m-run").value,
+    max_sets: +document.getElementById("m-maxsets").value,
+    drops: curMon.drops,
+  };
+  const r = await api("/api/monster/" + curMon.id, body);
+  toast(r.ok ? "Saved monster.csv!" : "Save failed", !r.ok);
+  if (r.ok) selectMonster(curMon.id);
+}
+
+// ---------- ITEMSETS ----------
+async function loadItemsets() {
+  const q = encodeURIComponent(document.getElementById("q-set").value);
+  const rows = await api("/api/itemsets?q=" + q);
+  document.getElementById("list-set").innerHTML = rows.slice(0, 300).map(s =>
+    `<div class="row-item ${curSet && curSet.id===s.id ? 'sel':''}" onclick="selectItemset(${s.id})">
+      <span><strong>#${s.id}</strong> ${s.name}</span><span class="badge">${s.count} items</span>
+    </div>`
+  ).join("");
+}
+async function selectItemset(id) {
+  curSet = await api("/api/itemset/" + id);
+  document.getElementById("set-title").textContent = `Itemset #${curSet.id}`;
+  document.getElementById("s-id").value = curSet.id;
+  document.getElementById("s-name").value = curSet.name;
+  curSet.empty = Math.max(0, (curSet.total_ratio || 0) - curSet.items.reduce((a, b) => a + (+b.ratio || 0), 0));
+  document.getElementById("s-empty").value = curSet.empty;
+  renderSetItems();
+  loadItemsets();
+}
+async function newItemset() {
+  const all = await api("/api/itemsets?q=");
+  const free = all.reduce((m, s) => Math.max(m, s.id), 4109) + 1;     // never overwrite an existing set
+  curSet = {id: free, name: "New Custom Drop Set", items: [], empty: 0};
+  document.getElementById("s-empty").value = 0;
+  document.getElementById("set-title").textContent = "New Itemset";
+  document.getElementById("s-id").value = curSet.id;
+  document.getElementById("s-name").value = curSet.name;
+  renderSetItems();
+}
+function renderSetItems() {
+  const tot = Math.max(1, curSet.items.reduce((a, b) => a + (+b.ratio || 0), 0) + (+curSet.empty || 0));
+  document.getElementById("set-items").innerHTML = curSet.items.map((it, i) => `
+    <tr>
+      <td>${it.item_id}</td>
+      <td style="cursor:pointer;color:var(--accent2)" onclick="previewSetItem(${it.item_id}, '${(it.name||'').replace(/'/g,"\\'")}')">${it.name||('Item #'+it.item_id)}</td>
+      <td><input type="number" style="width:68px" value="${it.ratio}" onchange="curSet.items[${i}].ratio=+this.value; renderSetItems()"></td>
+      <td>${((+it.ratio||0)*100/tot).toFixed(1)}%</td>
+      <td><input type="number" style="width:52px" value="${it.magic||0}" onchange="curSet.items[${i}].magic=+this.value"></td>
+      <td><input type="number" style="width:52px" value="${it.noble||0}" onchange="curSet.items[${i}].noble=+this.value"></td>
+      <td><input type="number" style="width:52px" value="${it.divine||0}" onchange="curSet.items[${i}].divine=+this.value"></td>
+      <td><button class="btn sm danger" onclick="curSet.items.splice(${i},1); renderSetItems()">x</button></td>
+    </tr>
+  `).join("");
+}
+function addSetItem() {
+  if (!curSet) return;
+  const iid = +document.getElementById("s-add-id").value;
+  const rat = +document.getElementById("s-add-ratio").value || 1000;
+  if (!iid) return;
+  curSet.items.push({item_id: iid, name: "Item #" + iid, ratio: rat, magic:0, noble:0, divine:0});
+  renderSetItems();
+}
+async function previewSetItem(iid, nm) {
+  document.getElementById("set-item-lbl").textContent = `#${iid} ${nm}`;
+  viewers.setItem.load(await api("/api/3d/item/" + iid));
+}
+async function saveItemset() {
+  if (!curSet) return;
+  const sid = +document.getElementById("s-id").value;
+  const sum = curSet.items.reduce((a, b) => a + (+b.ratio || 0), 0);
+  const r = await api("/api/itemset/" + sid, {name: document.getElementById("s-name").value, items: curSet.items,
+                                               total_ratio: sum + (+curSet.empty || 0)});
+  toast(r.ok ? "Saved itemset.csv!" : "Save failed", !r.ok);
+  if (r.ok) selectItemset(sid);
+}
+
+// ---------- ITEMS ----------
+const EDITABLE_ITEM_FIELDS = [
+  "ReqLv","Price","StackNumber","MinAttack","MaxAttack","MinMagic","MaxMagic",
+  "Defence","Guard","Block","Str","Dex","Con","Spr",
+  "Option Index 1","Option Value 1","Option Index 2","Option Value 2","Option Index 3","Option Value 3"
+];
+async function loadItems() {
+  const q = encodeURIComponent(document.getElementById("q-item").value);
+  const k = encodeURIComponent(document.getElementById("k-item").value);
+  const rows = await api(`/api/items?q=${q}&kind=${k}`);
+  document.getElementById("list-item").innerHTML = rows.map(it =>
+    `<div class="row-item ${curItem && curItem.id===it.id ? 'sel':''}" onclick="selectItem(${it.id})">
+      <span><strong>#${it.id}</strong> ${it.name}</span><span class="badge">${it.kind} Lv.${it.req_lv}</span>
+    </div>`
+  ).join("");
+}
+async function selectItem(id) {
+  curItem = await api("/api/item/" + id);
+  document.getElementById("it-title").textContent = `#${curItem.id} ${curItem.name}`;
+  document.getElementById("it-kind").textContent = curItem.kind.toUpperCase();
+  document.getElementById("it-name").value = curItem.name;
+  const flds = curItem.fields || {};
+  const keys = EDITABLE_ITEM_FIELDS.filter(k => k in flds);
+  document.getElementById("it-fields").innerHTML = keys.map(k =>
+    `<label class="fld">${k}<input data-fld="${k}" value="${flds[k]}"></label>`
+  ).join("");
+  viewers.item.load(await api("/api/3d/item/" + id));
+  loadItems();
+}
+async function saveItem() {
+  if (!curItem) return;
+  const fields = {};
+  document.querySelectorAll("#it-fields input[data-fld]").forEach(inp => fields[inp.dataset.fld] = inp.value);
+  const r = await api("/api/item/" + curItem.id, {name: document.getElementById("it-name").value, fields});
+  toast(r.ok ? `Saved item ${curItem.id}!` : "Save failed", !r.ok);
+}
+
+(async function init() {
+  const s = await api("/api/summary");
+  document.getElementById("counts").textContent = `${s.monsters} Monsters • ${s.itemsets} Itemsets • ${s.items} Items`;
+  await loadMonsters(); await loadItemsets(); await loadItems();
+  selectMonster(3990); // Showcase Shadow Akris immediately!
+  selectItemset(4101);
+  selectItem(40150);
+})();
+</script>
+</body>
+</html>

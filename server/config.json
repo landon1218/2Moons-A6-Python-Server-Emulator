@@ -1,0 +1,23 @@
+{
+  "host": "127.0.0.1",
+  "public_ip": "127.0.0.1",
+  "login_port": 17880,
+  "game_port": 15005,
+  "server_name": "2Moons Local",
+  "auto_create_accounts": true,
+  "rates": {
+    "exp": 1.0,
+    "drop": 1.0,
+    "dil": 1.0
+  },
+  "start_level": 1,
+  "max_chars_per_account": 5,
+  "gm_accounts": [],
+  "auto_learn_skills": true,
+  "control_panel_host": "127.0.0.1",
+  "control_panel_port": 8080,
+  "monster_damage_rate": 1.0,
+  "deadfront_schedule_minutes": 240,
+  "staff_accounts": {},
+  "client_data_path": ""
+}

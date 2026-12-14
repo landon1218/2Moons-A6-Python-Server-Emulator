@@ -1,0 +1,734 @@
+<cate> 26 #Aquarius
+code 1000
+{
+[message] Tritone has been summoned, and Tritone's Chamber has been opened.
+}
+
+code 1100
+{
+[message] You have 20 minutes left to enter Tritone's Chamber.
+}
+
+code 1200
+{
+[message] Tritone's summoning time has expired, and it will return to the Abyss.
+}
+
+code 1300
+{
+[message] You have 10 minutes to enter Tritone's Chamber.
+}
+
+code 1400
+{
+[message] Tritone's Chamber is closed. Please try again later.
+}
+
+</cate>
+
+<cate> 45 # Chain of Fire
+code 400 #Quilue Rhianna summoning message 1
+{
+[message] The Incarnation of Helion will start collecting Dark Roshu in 10 minutes.
+}
+
+code 500 #Quilue Rhianna summoning message 2
+{
+[message] The Incarnation of Helion will start collecting Dark Roshu in 1 minute.
+}
+
+code 600 #Quilue Rhianna quest issuing message 3
+{
+[message]The Incarnation of Helion will collect Dark Roshu.
+}
+
+code 700 #Quilue Rhianna quest issue stop message 4
+{
+[message]Quilue Rhianna has been summoned in the dark space.
+}
+
+code 800 #Removal of Quilue Rhianna
+{
+[message]Quilue Rhianna has been seized by the warriors and has disappeared.
+}
+
+code 850 #Quilue Rhianna entering message
+{
+[message] Entering Quilue Rhianna's region has been completed.
+}
+
+</cate>
+
+<cate> 46 #Aquirai Ruins
+code 300
+{
+[message]Which one of you worthless humans dares to wake me from my sleep?
+}
+
+code 310
+{
+[message]O foolish human. You have awakened my wrath!
+}
+
+code 320
+{
+[message]If death is your wish, it is a wish I will grant.
+}
+
+code 500
+{
+[message] Spirit King Tyrant Rudney has been summoned.
+}
+
+code 600
+{
+[message]Spirit King Tyrant Rudney, defiled by the Abyss, has been removed.
+}
+
+code 700
+{
+[message]Spirit King Emperor Baz, defiled by the Abyss, has been removed.
+}
+
+code 800
+{
+[message] Spirit King Emperor Baz has been summoned.
+}
+
+code 910 #Summoning of Incarnation of Helion message 1
+{
+[message]The Incarnation of Helion will come upon the Space of Pilgrimage in 30 minutes.
+}
+
+code 920 #Incarnation of Helion message 2
+{
+[message]The Incarnation of Helion will come upon the Space of Pilgrimage in 20 minutes.
+}
+
+code 930 #Incarnation of Helion message 3
+{
+[message]The Incarnation of Helion will come upon the Space of Pilgrimage in 10 minutes.
+}
+
+code 940 #Incarnation of Helion message 4
+{
+[message]The Incarnation of Helion has been summoned at the Space of Pilgrimage.
+}
+
+code 945 #Incarnation of Helion message  (effect 1)
+{
+The Incarnation of Helion has been summoned at the Space of Pilgrimage.@<effectui>2059,1,8000,1@<sound>0,3004
+}
+
+code 950 #Incarnation of Helion message 5
+{
+[message]The Incarnation of Helion has summoned the monster, Core of the Sun.
+}
+
+code 960 #Incarnation of Helion message 6
+{
+[message]You have defeated the Incarnation of Helion, and thus passed Helion's test.
+}
+
+code 970 #Incarnation of Helion message (effect 2)
+{
+You have defeated the Incarnation of Helion, and thus passed Helion's test.@<effectui>2060,1,8000,1@<sound>1,3004
+}
+
+code 980 #Incarnation of Helion message 7
+{
+[message]Moments from now, the ancient treasures will appear all over the island.
+}
+
+code 990 #Incarnation of Helion message 8
+{
+[message]100 ancient treasures have appeared all over the island.
+}
+
+code 1000 #Quilue Rhianna summoning message 1
+{
+[message]The Incarnation of Helion will start collecting Dark Roshu in 10 minutes.
+}
+
+code 1100 #Quilue Rhianna summoning message 2
+{
+[message]The Incarnation of Helion will start collecting Dark Roshu in 1 minute.
+}
+
+code 1200 #Quilue Rhianna quest issuing message 3
+{
+[message]The Incarnation of Helion will collect Dark Roshu.
+}
+
+code 1300 #Quilue Rhianna quest issue stop message 4
+{
+[message]Quilue Rhianna has been summoned to the dark space.
+}
+
+code 1400 #Removal of Quilue Rhianna
+{
+[message]Quilue Rhianna has been seized by the warriors and has disappeared.
+}
+
+code 1500 #Quilue Rhianna entering message
+{
+[message] Entering Quilue Rhianna's region has been completed.
+}
+
+code 10000
+{
+[Chains of Seal]
+}
+
+code 10001
+{
+Read the words engraved on the chains.
+}
+
+code 11000
+{
+The Sealed Chains bind Tyrant Rudney, King of 
+Spirits of Fire and Wind. 
+If the seals are broken, Tyrant Rudney will be 
+summoned.
+However, only verified warriors may remove the 
+seal of Tyrant Rudney.
+
+
+}
+
+code 11001
+{
+Pull the chains to break the seal.
+}
+
+code 11002
+{
+Do not pull the chains.
+}
+
+code 12000
+{
+<color=fdb602>[Once you accept the Great Magician Mystra's </color>
+<color=fdb602>quest to remove the seal, you can remove the </color>
+<color=fdb602>seal and summon Tyrant Rudney.]</color>
+}
+
+code 13000
+{
+<color=fdb602>[Tyrant Rudney has already been summoned.</color>
+<color=fdb602> The seal cannot be removed. The Tyrant must </color>
+<color=fdb602>be killed before he can be summoned again.]</color>
+}
+
+code 14000
+{
+<color=fdb602>[Once you accept the Great Magician Mystra's </color>
+<color=fdb602>quest to remove the seal, you can remove the </color>
+<color=fdb602>seal and summon Tyrant Rudney.]</color>
+}
+
+code 15000
+{
+<color=fdb602>[You have already killed Tyrant Rudney.</color>
+<color=fdb602>Once you deliver the Dark Stone to Great </color>
+<color=fdb602>Magician Mystra, you will be given a reward.</color>
+<color=fdb602>You may only summon Tyrant Rudney after</color>
+<color=fdb602>completing the quest.]</color>
+}
+
+code 20000
+{
+[Operating the Statue of Seal]
+}
+
+code 20001
+{
+Insert Baz' sealing stone into the statue.
+}
+
+code 20002
+{
+Where could I find the sealing stone?
+}
+
+code 21000
+{
+Inserting Baz's Sealing Stone will summon 
+Emperor Baz.
+It is not recommended that you summon the 
+Emperor without many friends to help you. Are 
+you prepared?
+Do you really wish to summon him?
+
+
+
+}
+
+code 21001
+{
+Yes, I will summon him.
+}
+
+code 23000
+{
+<color=fdb602>[Emperor Baz, King of Spirits, has already been </color>
+<color=fdb602>summoned.</color>
+<color=fdb602>You need to kill Emperor Baz before he may be</color>
+<color=fdb602>summoned again.]</color>
+}
+
+code 24000
+{
+<color=fdb602>[You need Baz's Sealing Stone to summon </color>
+<color=fdb602>Emperor Baz. Baz's Sealing Stone may be </color>
+<color=fdb602>obtained from monsters at  Acquirai Ruins.]</color>
+}
+
+</cate>
+
+<cate> 47 #Space of Pilgrimage
+code 200 #Quilue's region entering message output
+{
+[message]Warrior <MAP_COUNT_13>/30 has entered in Quilue Rhianna's region.
+}
+
+code 400 #Quilue Rhianna summoning message 1
+{
+[message]The Incarnation of Helion will start collecting Dark Roshu in 10 minutes.
+}
+
+code 500 #Quilue Rhianna summoning message 2
+{
+[message]The Incarnation of Helion will start collecting Dark Roshu in 1 minute.
+}
+
+code 600 #Quilue Rhianna quest issuing message 3
+{
+[message]The Incarnation of Helion will collect Dark Roshu.
+}
+
+code 700 #Quilue Rhianna quest issue stop message 4
+{
+[message]Quilue Rhianna has been summoned in the dark space and warriors now may enter.
+}
+
+code 800 #Removal of Quilue Rhianna
+{
+[message]Quilue Rhianna has been seized by the warriors and has disappeared.
+}
+
+code 850 #Quilue Rhianna entering message
+{
+[message] Entering Quilue Rhianna's region has been completed.
+}
+
+code 910 #Summoning of Incarnation of Helion message 1
+{
+[message]The Incarnation of Helion will come upon the Space of Pilgrimage in 30 minutes.
+}
+
+code 920 #Incarnation of Helion message 2
+{
+[message]The Incarnation of Helion will come upon the Space of Pilgrimage in 20 minutes.
+}
+
+code 930 #Incarnation of Helion message 3
+{
+[message]The Incarnation of Helion will come upon the Space of Pilgrimage in 10 minutes.
+}
+
+code 940 #Incarnation of Helion message 4
+{
+[message]The Incarnation of Helion has been summoned at the Space of Pilgrimage.
+}
+
+code 945 #Incarnation of Helion message  (effect 1)
+{
+The Incarnation of Helion has been summoned at the Space of Pilgrimage.@<effectui>2059,1,8000,1@<sound>0,3004
+}
+
+code 950 #Incarnation of Helion message 5
+{
+[message]The Incarnation of Helion has summoned the monster, Core of the Sun.
+}
+
+code 960 #Incarnation of Helion message 6
+{
+[message]You have defeated the Incarnation of Helion, and thus passed Helion's test.
+}
+
+code 970 #Incarnation of Helion message (effect 2)
+{
+You have defeated the Incarnation of Helion, and thus passed Helion's test.@<effectui>2060,1,8000,1@<sound>1,3004
+}
+
+code 980 #Incarnation of Helion message 7
+{
+[message]In moments, ancient treasures will appear all across the island.
+}
+
+code 990 #Incarnation of Helion message 8
+{
+[message]100 ancient treasures have appeared all across the island.
+}
+
+code 1000 #Yosh'ma summoning message
+{
+[message]Yosh'ma Diamechi has been summoned.
+}
+
+code 1100 #Yosh'ma removal message
+{
+[message]Yosh'ma Diamechi has been killed by the warriors.
+}
+
+code 11000 #Summoning Incarnation of Helion
+{
+[Summoning Incarnation of Helion]
+}
+
+code 11001 #Summoning Incarnation of Helion
+{
+About summoning of the Incarnation of Helion
+}
+
+code 20000 #summoning dialogue
+{
+This is a mechanism that can summon the 
+Incarnation of Helion.
+
+
+
+
+}
+
+code 20001 #summoning choice
+{
+Execute the Incarnation's Helion event 
+}
+
+code 21000 #unable to summon event
+{
+The Incarnation of Helion event is unable to be 
+executed.
+Boss has already been summoned.
+
+
+
+}
+
+code 30000 #issuing dialogue
+{
+[Quilue Rhianna]
+}
+
+code 30001 #accept choice
+{
+Quilue Rhianna... who is she?
+}
+
+code 31000 #accept dialogue
+{
+Quilue Rhianna, who can freely travel through 
+the Space of Pilgrimage, is known as the Queen 
+of the Abyss. She is the beloved of Karon.
+
+Ever since she has appeared, the souls inside 
+the Space of Pilgrimage were unable to sleep in 
+peace, and they have turned violent because of 
+her evil spirit. If we allow her to remain free, the 
+souls will be unable toovercome her evil aura and 
+will disappear.
+
+}
+
+code 31001 #accept choice
+{
+Then, I should get rid of Quilue Rhianna.
+}
+
+code 32000 #accept dialogue
+{
+Yes. Only by defeating Quilue Rhianna, will we 
+put an end to the chaos in the Space of 
+Pilgrimage. However, it will be very difficult to 
+face her magic alone.
+
+She appears in a place that is protected by the 
+barriers of the Abyss. You cannot enter the 
+barrier if you do not have a <color=fdb602>Ruby Eye</color>.
+If you can collect 5 Dark Roshu, which can only 
+be found during the time Quilue Rhianna 
+appears, I will make you the Ruby Eye. You 
+should be able to obtain Dark Roshu by killing 
+the Ancient Spirits.
+
+Hurry now. Only 30 warriors, each equipped with 
+Ruby Eyes, will be able to enter the place where 
+Quilue Rhianna appears.
+
+}
+
+code 33000 #quest completed dialogue
+{
+Yo have collected the Dark Roshu.
+I am assuming that by collecting the Dark Roshu, 
+you remain determined to kill Quilue, correct?
+Then, I will make you the Ruby Eye. I am hoping 
+that you are among the 30 chosen warriors. 
+
+
+
+}
+
+code 33001 #quest choice 1
+{
+Why are only 30 people allowed to enter?
+}
+
+code 33100 #when you have Ruby Eye
+{
+I have already made you a Ruby Eye...
+How greedy of you to ask again? 
+}
+
+code 34000 #item distributing dialogue 1
+{
+The Ruby Eye, resembling and named after 
+Helion's red eyes, is actually an item that has 
+trapped dark forces from the Abyss in itself.
+
+Have you ever wondered how the barrier Quilue 
+Rhianna has created could remain standing in the 
+sacred Space of Pilgrimage? It is because the 
+barrier is absorbing the energy of spirits that are 
+defiled by her dark aura.
+That's why the warrior who possesses the dark 
+ruby is recognized as a defiled creature, and is 
+allowed to enter the barrier. Because the Ruby 
+Eyes hold great power, if 30 warriors possess 
+them, the barrier will not be able to absorb any 
+more power.
+
+Here, take the Ruby Eye, and leave quickly!
+
+}
+
+code 34001 #item distribution choice 1
+{
+Yes, thank you.
+}
+
+code 35000 #item distribution completed dialogue 1
+{
+Many warriors already left with the Ruby Eyes, 
+determined to kill Quilue Rhianna.
+I hope you are included among the 30 warriors 
+who will kill Quilue Rhianna...
+May blessings of Helion be upon you!
+
+}
+
+code 36000 #Quilue Rhianna unable to enter message
+{
+The barrier is rejecting the power of Ruby Eye.
+It has already absorbed the power from 30 Ruby 
+Eyes.
+It will not absorb any more magical power.
+}
+
+code 36500 #dialogue when quest issuing time has expired
+{
+Thirty warriors already have entered to kill Quilue 
+Rhianna. None can enter now, so I will not make 
+any more Ruby Eyes for now. If these 30 fail, 
+then will I once again delve in the dark magic and 
+create these talismans. If you had come sooner, 
+you might have been among them. For now, you 
+can only joine me and pray to Helion that these 
+30 are successful.
+}
+
+code 37000 #Quilue Rhianna entering dialogue
+{
+[A barrier that protects the area Quilue Rhianna 
+will be summoned]
+}
+
+code 37001 #entering choice
+{
+Enter through Ruby Eye
+}
+
+code 37500 #when there are not enough Dark Roshus
+{
+<color=fdb602>[You have insufficient amount of Dark Roshu. </color>
+<color=fdb602>You cannot exchange them for a Ruby Eye.]</color>
+}
+
+code 37600 #insufficient inventory
+{
+<color=fdb602>[You do not have enough room in your inventory </color>
+<color=fdb602>to exchange the Dark Roshu.]</color>
+}
+
+code 38000 #entering Quilue Rhianna's area
+{
+She is of surpassing beauty, the beauty of the 
+Abyss itself, is Quilue Rhianna, and we must 
+protect our Queen. She is like the dark rose of 
+our darkest visions. 
+
+This is the area of our Queen of Abyss, Quilue 
+Rhianna.
+
+Oh creatures of Abyss, offer your magical power 
+to me, so that her beauty will last forever.
+
+<color=fdb602>[You may enter by taking the Ruby Eye to the </color>
+<color=fdb602>barrier where it's power will be absorbed.]</color>
+
+
+}
+
+code 38001 #enter Quilue Rhianna's area
+{
+Take the Ruby Eye to the barrier.
+}
+
+code 38400 #when it is not time to enter
+{
+Quilue Rhianna has not been summoned, 
+therefore you cannot enter.
+
+<color=fdb602>[Only the first 30 warriors with Ruby Eyes may </color>
+<color=fdb602>enter Quilue Rhianna's region.]</color>
+}
+
+code 38500 #when character does not have a Ruby Eye
+{
+How dare you, a living creature, presume to see 
+Quilue Rhianna! Get Back! 
+
+<color=fdb602>[If you do not have a Ruby Eye, you will not be </color>
+<color=fdb602>recognized as a creature from the Abyss. Thus, </color>
+<color=fdb602>you may not enter. Obtain Dark Roshu from the </color>
+<color=fdb602>ancient spirits and take them to the Incarnation </color>
+<color=fdb602>of Helion to obtain the Ruby Eye.]</color>
+}
+
+code 39000 #dialogue when moving into Space of Pilgrimage before killing the boss
+{
+[A barrier that protects the area Quilue Rhianna 
+will be summoned]
+}
+
+code 39001 #moving to Space of Pilgrimage before killing the boss
+{
+Move to the Space of Pilgrimage
+}
+
+code 40000 #dialogue when exiting when the boss has not been killed
+{
+Quilue Rhianna has not been defeated yet.
+Do you really want to leave?
+
+<color=fdb602>[You may enter this place again if you have a </color>
+<color=fdb602>Ruby Eye.]</color>
+
+
+}
+
+code 40001 #moving when boss has not been killed
+{
+You betcha. I'm headed out.
+}
+
+code 41000 #moving after killing the boss
+{
+The barrier was destroyed after Quilue Rhianna 
+disappeared.
+You cannot enter again until she reappears.
+Do you still wish to exit?
+
+<color=fdb602>[Once you exit, the Ruby Eye will be converted </color>
+<color=fdb602>into Quilue's Treasure.]</color>
+
+
+}
+
+code 41001 #leaving the Space of Pilgrimage after killing the boss.
+{
+I'm outta here. Okay?
+}
+
+code 42000 #summoning Yosh'ma Diamechi
+{
+[story engraved on the Sealing Stone of Hades]
+}
+
+code 42001 #Yosh'ma choice 1
+{
+Read the lines engraved on the Sealing Stone.
+}
+
+code 43000 #Story about Yosh'ma
+{
+Yosh'ma Diamechi was the most wicked summoner
+of his time, and it is rumored, and widely believed
+that he was studying a dark magic that would
+split the body and the soul in order to create an 
+immortal body, but apparently he died from a 
+magical backfire. However, his death was not 
+what it seemed to be.
+
+Yosh'ma Diamechi had conceived a plan to obtain
+immortality, to be sure, but it did not involve 
+dying in any form. However, by realistically
+faking his death, he was able to to invade the 
+Space of Pilgrimage, where he hoped to obtain 
+the eternal energy of that place by siphoning
+the energy of the souls there. 
+
+His plan was discovered by Helion, who punished
+Yosh'ma Diamechi by sealing him up for 
+eternity.
+
+Yosh'ma Diamechi is clever and relentless, 
+however, and has found a way to build a force
+of wrath in the Space of Pilgrimage, and to use
+that wrath to weaken the seals the bind him.
+
+He has become very powerful over time, and 
+his escape would prove disastrous to our world.
+We believe he is close to breaking the seal, and
+so we must act quickly. 
+
+O warrior of Haran, summon Yosh'ma Diamechi 
+with your Soul Bead. Then kill him.
+
+
+}
+
+code 43001 #Yosh'ma summoning choice
+{
+Insert the Soul Bead.
+}
+
+code 44000 #failed to summon Yosh'ma
+{
+In order to force-summon Yosh'ma Diamech, you 
+need a Soul Bead. You can obtain Soul Beads 
+from the ancient spirits of summoners.
+}
+
+code 44500 #If Yosh'ma is already summoned
+{
+<color=fcb602>[Yosh'ma Diamechi has already been summoned.</color>
+<color=fcb602>Yosh'ma Diamechi must be defeated in order to </color>
+<color=fcb602>summon him again.]</color>
+}
+
+</cate>
+

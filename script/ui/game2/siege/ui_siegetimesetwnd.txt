@@ -1,0 +1,178 @@
+<window>
+	name			siegetimesetwnd
+	enable			true
+	visible			true
+	layer			100
+	position		center center
+	rect			-116 -78 116 79
+	titlerect		0 0 211 24
+	alwaysontop		true
+
+	<panel>
+		id			pan_base
+		enable		true
+		visible		true
+		layer		10
+		rect		0 0 232 157
+		<image>
+			key		0
+			screen	siege
+			index	3
+		</image>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		28 3 174 14
+			<title>
+				state 		title
+				color		FFFFFFFF
+				fontIndex	4
+				text2		290 6
+			</title>
+		</label>
+		
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		211 3 13 13
+			<image>
+				key		none
+				screen	etc_01
+				index	3
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	4
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	5
+			</image>
+		</button>
+	</panel>
+	<label>
+		id			lbl_siegeDate
+		enable		true
+		visible		true
+		layer		50	
+		rect		38 41 120 14
+		<title>
+			position	0 0
+			color		FFFFFFFF
+			fontIndex	2
+		</title>
+	</label>
+	<edit>
+		id			edit_time
+		enable		true
+		visible		true
+		layer		100
+		rect		158 41 21 14
+		maxlength	2
+		font_type	2
+		input_type	2
+		align 		right
+		color		FFF9B600
+		multiline   false
+	</edit>	
+	<label>
+		id			lbl_tagTime
+		enable		true
+		visible		true
+		layer		50	
+		intersect	false	
+		rect		184 41 30 14
+		<title>
+			color		FFFFFFFF
+			fontIndex	2
+			text2		290 9
+		</title>
+	</label>
+	
+	<label>
+		id			lbl_msg
+		enable		true
+		visible		true
+		layer		101
+		multiline	true
+		align 		center
+		lineheight  20		
+		rect		0 71 232 34
+		<title>
+			color		ffffffff
+			fontIndex	2
+			text2		290 10
+		</title>
+	</label>
+	
+	<button>
+		id			btn_yes
+		enable		true
+		visible		true
+		layer		100
+		rect		37 132 57 19
+		<image>
+				key		none
+				screen	etc_01
+				index	2
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	4
+			position	16 3
+			text2		290 4
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	4
+			position	16 3
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	4
+			position	17 4
+		</title>
+	</button>	
+
+	<button>
+		id			btn_no
+		enable		true
+		visible		true
+		layer		100
+		rect		138 132 57 19
+		<image>
+				key		none
+				screen	etc_01
+				index	2
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	4
+			position	16 3
+			text2		290 5
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	4
+			position	16 3
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	4
+			position	17 4
+		</title>
+	</button>
+</window>

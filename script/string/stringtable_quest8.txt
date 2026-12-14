@@ -1,0 +1,1057 @@
+<cate> 1250
+code 1
+{
+[Lv 7] Becoming a Fisherman
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Exam Questions</color></font>
+
+The questions were all bullsh*t, but I got a free
+fishing rod, so who gives a f8ck?
+}
+
+</cate>
+
+<cate> 1251
+code 11
+{
+Exam Questions
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Becoming a Fisherman
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Exam Questions
+
+<color=c1c1ff><font=4>Details</color></font>
+You need to answer <color=fdb602>questions</color> to start fishing.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c2ff><font=4>Rewards</color></font>
+<color=00ff00>Nibbler Fishing Rod</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Exam Questions</color></font>
+
+The questions were all bullsh*t, but I got a free
+fishing rod, so who gives a f8ck?
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+Hey, fishing's not child's play. Come back 
+later, when you can hook a line.
+
+[Req. Level] <color=fdb602>Level 7</color>
+}
+
+code 1100
+{
+Your inventory's full. Drop some sh*t and come
+back.  
+}
+
+code 10000
+{
+Fishing's about patience, not your usual
+weapon slinging and spell casting. It's you
+against the f8ckin' fish. Takes time, finesse...
+probably not your strong suit, eh? Well,
+I'll teach you if you want. What about it?
+
+
+
+}
+
+code 10001
+{
+Of course.
+}
+
+code 10002
+{
+Hell no.
+}
+
+code 10010
+{
+Im gonna ask you three questions about
+fishing. If you get em right, I'll start you off
+fishing straight away.
+}
+
+code 10020
+{
+Goddamn kids nowadays. No f8cking patience
+anymore.
+}
+
+code 11000
+{
+Im gonna ask you three questions about 
+fishing. If you get em right, I'll start you off
+fishing straight away.
+
+
+
+}
+
+code 10011
+{
+I don't have all day gramps.
+}
+
+code 15000
+{
+What is casting?
+
+
+
+}
+
+code 15001
+{
+1. Waiting to catch the fish.
+}
+
+code 15002
+{
+2. Buying the fishing rod at the shop.
+}
+
+code 15003
+{
+3. Fighting with the fish.
+}
+
+code 15010
+{
+What don't you need while fishing?
+
+
+
+}
+
+code 15011
+{
+1. Bait
+}
+
+code 15012
+{
+2. Fishing Mastery
+}
+
+code 15013
+{
+3. Return Scroll
+}
+
+code 15020
+{
+What is the correct way to control the fish
+while fighting?
+
+
+
+}
+
+code 15021
+{
+1. Throw the mouse.
+}
+
+code 15022
+{
+2. Press the Space Bar or Left Click.
+}
+
+code 15023
+{
+3. Pull the mouse backward.
+}
+
+code 15100
+{
+What happens when you use bait?
+
+
+
+}
+
+code 15101
+{
+1. I level up.
+}
+
+code 15102
+{
+2. I increase my chances of catching a fish.
+}
+
+code 15103
+{
+3. I get poisoned.
+}
+
+code 15110
+{
+What should you do when the fish resists?
+
+
+
+}
+
+code 15111
+{
+1. Stop pulling the fishing rod.
+}
+
+code 15112
+{
+2. Apologize to the fish.
+}
+
+code 15113
+{
+3. Press Esc to cancel the fishing.
+}
+
+code 15120
+{
+What should you do if you want to cancel while
+fishing?
+
+
+
+}
+
+code 15121
+{
+1. Left click on the ground.
+}
+
+code 15122
+{
+2. Press the directional key on the keyboard.
+}
+
+code 15123
+{
+3. Press Esc key on the keyboard.
+}
+
+code 15200
+{
+What don't you need while fishing?
+
+
+
+}
+
+code 15201
+{
+1. Bait
+}
+
+code 15202
+{
+2. Fishing mastery
+}
+
+code 15203
+{
+3. Return scroll
+}
+
+code 15210
+{
+What can't fish do?
+
+
+
+}
+
+code 15211
+{
+1.Recover HP.
+}
+
+code 15212
+{
+2. Recover MP.
+}
+
+code 15213
+{
+3. Fortify items.
+}
+
+code 15220
+{
+What happens if a fish is hooked while casting?
+
+
+
+}
+
+code 15221
+{
+1. I'll fight the fish when the window pops up.
+}
+
+code 15222
+{
+2. The fish will go into the inventory right away.
+}
+
+code 15223
+{
+3. Nothing will happen.
+}
+
+code 15300
+{
+What is casting?
+
+
+
+}
+
+code 15301
+{
+1. Waiting to catch the fish.
+}
+
+code 15302
+{
+2. Buying the fishing rod at the shop.
+}
+
+code 15303
+{
+3. Fighting with the fish.
+}
+
+code 15310
+{
+What happens when you use bait?
+
+
+
+}
+
+code 15311
+{
+1. I level up.
+}
+
+code 15312
+{
+2. I increase my chances of catching a fish.
+}
+
+code 15313
+{
+3. I get poisoned.
+}
+
+code 15320
+{
+What should you do if you want to cancel while
+fishing?
+
+
+
+}
+
+code 15321
+{
+1. Left click on the ground.
+}
+
+code 15322
+{
+2. Call a guard.
+}
+
+code 15323
+{
+3. Press Esc key on the keyboard.
+}
+
+code 15400
+{
+What happens when you use bait?
+
+
+
+}
+
+code 15401
+{
+1. I level up.
+}
+
+code 15402
+{
+2. I increase my chances of catching a fish.
+}
+
+code 15403
+{
+3. Get poisoned.
+}
+
+code 15410
+{
+What can't fish do?
+
+
+
+}
+
+code 15411
+{
+1.Recover HP.
+}
+
+code 15412
+{
+2. Recover MP.
+}
+
+code 15413
+{
+3. Fortify items.
+}
+
+code 15420
+{
+What is the correct way to control while
+fighting a fish?
+
+
+
+}
+
+code 15421
+{
+1. Throw the mouse.
+}
+
+code 15422
+{
+2. Press the Space Bar or Left Click.
+}
+
+code 15423
+{
+3. Pull the mouse.
+}
+
+code 15500
+{
+What don't you need while fishing?
+
+
+
+}
+
+code 15501
+{
+1. Bait
+}
+
+code 15502
+{
+2. Fishing Mastery
+}
+
+code 15503
+{
+3. Return Scroll
+}
+
+code 15510
+{
+What can't fish do?
+
+
+
+}
+
+code 15511
+{
+1. Recover HP.
+}
+
+code 15512
+{
+2. Recover MP.
+}
+
+code 15513
+{
+3. Fortify items.
+}
+
+code 15520
+{
+What is the correct way to control while 
+fighting a fish?
+
+
+
+}
+
+code 15521
+{
+1. Throw the mouse.
+}
+
+code 15522
+{
+2. Press the Space Bar or Left Click.
+}
+
+code 15523
+{
+3. Pull the mouse.
+}
+
+code 15600
+{
+What happens if a fish is caught while casting?
+
+
+
+}
+
+code 15601
+{
+1. I'll fight the fish when the window pops up.
+}
+
+code 15602
+{
+2. The fish will go into the inventory right away.
+}
+
+code 15603
+{
+3. Nothing will happen.
+}
+
+code 15610
+{
+What is the correct way to control while
+fighting a fish?
+
+
+
+}
+
+code 15611
+{
+1. Throw the mouse.
+}
+
+code 15612
+{
+2. Press the Space Bar or Left Click.
+}
+
+code 15613
+{
+3. Pull the mouse.
+}
+
+code 15620
+{
+What should you do when the fish resists?
+
+
+
+}
+
+code 15621
+{
+1. Stop pulling the fishing rod.
+}
+
+code 15622
+{
+2. Use the potion.
+}
+
+code 15623
+{
+3. Press Esc to cancel the fishing.
+}
+
+code 15700
+{
+What is the correct way to control while 
+fighting a fish?
+
+
+
+}
+
+code 15701
+{
+1. Throw the mouse.
+}
+
+code 15702
+{
+2. Press the Space Bar or Left Click.
+}
+
+code 15703
+{
+3. Pull the mouse.
+}
+
+code 15710
+{
+What should you do when the fish resists?
+
+
+
+}
+
+code 15711
+{
+1. Stop pulling the fishing rod.
+}
+
+code 15712
+{
+2. Use the potion.
+}
+
+code 15713
+{
+3. Press Esc to cancel the fishing.
+}
+
+code 15720
+{
+What can't fish do?
+
+
+
+}
+
+code 15721
+{
+1. Recover HP.
+}
+
+code 15722
+{
+2. Recover MP.
+}
+
+code 15723
+{
+3. Fortify items.
+}
+
+code 15800
+{
+What can't fish do?
+
+
+
+}
+
+code 15801
+{
+1. Recover HP.
+}
+
+code 15802
+{
+2. Recover MP.
+}
+
+code 15803
+{
+3. Fortify items.
+}
+
+code 15810
+{
+What should you do if you want to cancel
+while fishing?
+
+
+
+}
+
+code 15811
+{
+1. Left click on the ground.
+}
+
+code 15812
+{
+2. Press the directional key on the keyboard.
+}
+
+code 15813
+{
+3. Press Esc key on the keyboard.
+}
+
+code 15820
+{
+What is casting?
+
+
+
+}
+
+code 15821
+{
+1. Waiting to catch the fish.
+}
+
+code 15822
+{
+2. Buying the fishing rod at the shop.
+}
+
+code 15823
+{
+3. Fighting with the fish..
+}
+
+code 15900
+{
+What should you do if you want to cancel
+while fishing?
+
+
+
+}
+
+code 15901
+{
+1. Left click on the ground.
+}
+
+code 15902
+{
+2. Press the directional key on the keyboard.
+}
+
+code 15903
+{
+3. Press Esc key on the keyboard.
+}
+
+code 15910
+{
+What don't you need while fishing?
+
+
+
+}
+
+code 15911
+{
+1. Bait
+}
+
+code 15912
+{
+2. Fishing Mastery
+}
+
+code 15913
+{
+3. Return Scroll
+}
+
+code 15920
+{
+What should you do when the fish resists?
+
+
+
+}
+
+code 15921
+{
+1. Stop pulling the fishing rod.
+}
+
+code 15922
+{
+2. Use the potion.
+}
+
+code 15923
+{
+3. Press Esc to cancel the fishing.
+}
+
+code 20000
+{
+Well, you definitely know the basics. I'll give
+you a fishing rod. Remember: patience.  
+Always patience.  
+
+And it doesn't hurt to bring some booze 
+along either!
+}
+
+code 20010
+{
+You don't even know the basics, you idiot.
+
+
+
+}
+
+code 20001
+{
+Thank you.
+}
+
+</cate>
+
+<cate> 1270
+code 1
+{
+About Fishing
+}
+
+</cate>
+
+<cate> 1271
+code 11
+{
+About Fishing
+}
+
+code 10000
+{
+Is this your first time fishing? Then, I'll teach
+you how to fish. If you have good
+technique you should be able to catch some
+pretty hefty f8ckers.
+
+What do you want to know about fishing?
+
+
+
+}
+
+code 10001
+{
+Buying fishing equipment
+}
+
+code 10002
+{
+Preparation for fishing
+}
+
+code 10003
+{
+Starting fishing
+}
+
+code 10004
+{
+About casting
+}
+
+code 10005
+{
+About fighting
+}
+
+code 10006
+{
+About the fish you catch
+}
+
+code 10010
+{
+For <color=fdb602>fishing equipment</color>, there is <color=fdb602>fishing mastery</color>,
+<color=fdb602>fishing rods</color>, and <color=fdb602>bait</color>.
+
+It's easier to catch fish if you have bait. I'll
+be happy to sell you some. It smells like
+rotten lizardman feces, but does the job. 
+Fish must have the world's worst sense
+of smell. I tell you...
+
+
+
+}
+
+code 10020
+{
+Before you start fishing, you need to learn
+<color=fdb602>fishing skills</color> and equip the <color=fdb602>fishing rod</color>.
+
+Like other skills, you can <color=fdb602>right click on the skill</color>
+<color=fdb602>book</color> in the inventory window to learn fishing
+mastery. And you can <color=fdb602>equip the fishing rod like</color>
+<color=fdb602>you equip other weapons</color>.
+
+To use the <color=fdb602>bait</color>, you need to <color=fdb602>right click on the</color>
+<color=fdb602>bait in the inventory window</color>. For
+convenience, place the bait in a
+<color=fdb602>Quickslot</color>.
+}
+
+code 10030
+{
+Since you're all ready to start fishing... not here,
+moron! You have to find a suitable location <color=fdb602>where
+you can fish</color>. Um... look for fish. Like in water,
+you know? That would be a good start.
+
+Once you arrive at a fishing spot, click on the
+<color=fdb602>fishing icon</color> on the <color=fdb602>lower right corner of the
+screen</color>. Or press (L). The cursor will turn into a
+<color=fdb602>fishhook</color>. Then, <color=fdb602>click</color> <color=fdb602>the cursor over the water</color>.
+If that doesn't work, try equipping the fishing
+rod. I have to tell you everything, don't I?
+
+You can't cast from too far away, so be <color=fdb602>as close
+as possible to the water</color> when you click.
+}
+
+code 10040
+{
+When you cast, the <color=fdb602>casting window</color> will appear
+on the screen.  <color=fdb602>Casting</color> means <color=fdb602>working the rod</color>
+<color=fdb602>and waiting until the fish takes a bite</color>.
+As I told you before, using the bait will increase
+your chances. On this screen, you will see a
+<color=fdb602>green bar </color>increasing. When this bar nears
+the end and the screen switches to the <color=fdb602>fighting</color>
+<color=fdb602>window</color>, then the casting was successful.
+}
+
+code 10050
+{
+After a successful casting, the <color=fdb602>fighting window</color>
+will appear. You will see 2 bars.
+<color=fdb602>The top bar refers to the durability of the</color> <color=fdb602>fishing
+line</color>. <color=fdb602>The one below refers to the HP of</color> <color=fdb602>the fish</color>.
+
+If the <color=fdb602>line holds</color> until the <color=fdb602>fish's HP is drained</color> <color=fdb602>all
+the way</color>, youll catch it. In order to do that, you
+need to pull or release the <color=fdb602>tension</color> appropriately.
+
+To pull on the rod, <color=fdb602>press and hold the left</color> <color=fdb602>mouse
+button or the Space Bar</color>. To release tension,
+release the key. If you keep on pulling on the rod,
+the fish will <color=fdb602>resist</color>. The HP bar changes to red
+when the fish resists, but just before it changes
+color, the fish will begin to shake a little. That's a
+good time to release tension on the rod. If your
+fishing line is strong enough, of course, you don't
+have to let go.
+}
+
+code 10060
+{
+When you catch the fish, it'll show up in your
+inventory. 
+You can <color=fdb602>sell the fish to the shop</color>, or <color=fdb602>use it as a</color>
+<color=fdb602>potion</color>. Since it is used like a potion, you can
+place it on the <color=fdb602>Quickslot</color> and <color=fdb602>use it with the</color>
+<color=fdb602>shortcut keys</color>.
+}
+
+code 10011
+{
+To previous screen
+}
+
+</cate>
+
+<cate> 15000
+code 11
+{
+Road to the Tomb of the Black Dragon
+}
+
+code 100
+{
+You don't really think you're ready for this, do
+you?
+}
+
+code 1000
+{
+Lameass losers should go home now. 
+
+[Req. Level] <color=fdb602>Level 95</color>
+}
+
+code 10000
+{
+Those who wish to enter, call the name of the
+one who sealed me. Come'on bitch. Give
+it up!
+
+
+
+}
+
+code 10001
+{
+Baphomet!
+}
+
+code 10002
+{
+Don't shout.
+}
+
+code 10020
+{
+..
+
+(Nothing happened)
+}
+
+</cate>

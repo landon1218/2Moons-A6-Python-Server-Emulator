@@ -1,0 +1,672 @@
+<cate> 0
+code 100 # Class
+{
+Class 
+}
+
+code 101 # Defense
+{
+Defense  :  <MAX>
+}
+
+code 102 # Attack
+{
+Physical Damage  :  <MIN> ~ <MAX>
+}
+
+code 103
+{
+Magic Damage  :  <MIN> ~ <MAX>
+}
+
+code 104
+{
+Attack Speed  :  <VALUE>
+}
+
+code 105
+{
+Block Rate  :  <VALUE>%
+}
+
+code 106
+{
+Req. Str  :  <VALUE>
+}
+
+code 107
+{
+Req. Dex.  :  <VALUE>
+}
+
+code 108
+{
+Req. Spr.  :  <VALUE>
+}
+
+code 109
+{
+Req. Level  :  <VALUE>
+}
+
+code 110
+{
+Selling Price  :  <VALUE> DIL
+}
+
+code 111
+{
+Purchasing Price  :  <VALUE> DIL
+}
+
+code 112
+{
+HP Usage  :  <VALUE>
+}
+
+code 113
+{
+MP Usage  :  <VALUE>
+}
+
+code 114
+{
+Cool Time  :  <VALUE>
+}
+
+code 115
+{
+Skill Description  :  <VALUE>
+}
+
+code 116
+{
+Next Req. Skill  :  
+}
+
+code 117
+{
+Next Skill Level  :  <VALUE>
+}
+
+code 118
+{
+Next PC Req. Level  :  <VALUE>
+}
+
+code 119
+{
+Recovery Rate  :  <VALUE>
+}
+
+code 120
+{
+Weapon Type  :  One-handed
+}
+
+code 121
+{
+Weapon Type  :  Two-handed
+}
+
+code 122
+{
+Durability  :  <MIN>/<MAX>
+}
+
+code 123
+{
+<color=bebbff><Dual Weapon Additional Effect></color>
+<color=bebbff>Sword + Sword</color>
+}
+
+code 124
+{
+<color=bebbff><Dual Weapon Additional Effect></color> 
+<color=bebbff>Mace + Mace</color>
+}
+
+code 125
+{
+<color=bebbff><Dual Weapon Additional Effect></color> 
+<color=bebbff>Axe + Axe</color> 
+}
+
+</cate>
+
+<cate> 100
+code 0
+{
+Connecting
+}
+
+code 1
+{
+Disconnecting
+}
+
+code 10
+{
+Checkout
+}
+
+code 20
+{
+Lock
+}
+
+</cate>
+
+<cate> 200
+code 0 # STAT_NONE
+{
+STAT_NONE <VALUE>
+}
+
+code 1 # STAT_STR_ADD
+{
++ <VALUE> Str
+}
+
+code 2 # STAT_DEX_ADD
+{
++ <VALUE> Dex
+}
+
+code 3 # STAT_CON_ADD
+{
++ <VALUE> Con
+}
+
+code 4 # STAT_SPR_ADD
+{
++ <VALUE> Spr
+}
+
+code 5 # STAT_RESERVED_5
+{
+STAT_RESERVED_5 <VALUE>
+}
+
+code 6 # STAT_RESERVED_6
+{
+STAT_RESERVED_6 <VALUE>
+}
+
+code 7 # STAT_RESERVED_7
+{
+STAT_RESERVED_7 <VALUE>
+}
+
+code 8 # HP_MAX_ADD
+{
++ <VALUE> Max HP
+}
+
+code 9 # HP_MAX_MUL
+{
++ <VALUE>% Max HP
+}
+
+code 10 # HP_RECOVERY_ADD
+{
++ <VALUE> HP Recovery
+}
+
+code 11 # HP_RECOVERYRATE_MUL
+{
++ <VALUE>% HP Recovery Rate
+}
+
+code 12 # HP_DECREASE_ADD
+{
+HP_DECREASE_ADD <VALUE>
+}
+
+code 13 # HP_DECREASERATE_MUL
+{
+HP_DECREASERATE_MUL <VALUE>
+}
+
+code 14 # HP_RESERVED_6
+{
+HP_RESERVED_6 <VALUE>
+}
+
+code 15 # HP_RESERVED_7
+{
+HP_RESERVED_7 <VALUE>
+}
+
+code 16 # MP_MAX_ADD
+{
++ <VALUE> Max MP
+}
+
+code 17 # MP_MAX_MUL
+{
++ <VALUE>% Max MP
+}
+
+code 18 # MP_RECOVERY_ADD
+{
++ <VALUE> MP Recovery
+}
+
+code 19 # MP_RECOVERYRATE_MUL
+{
+MP_RECOVERYRATE_MUL <VALUE>
+}
+
+code 20 # MP_DECREASE_ADD
+{
+MP_DECREASE_ADD <VALUE>
+}
+
+code 21 # MP_DECREASERATE_MUL
+{
+MP_DECREASERATE_MUL <VALUE>
+}
+
+code 22 # MP_RESERVED_6
+{
+MP_RESERVED_6 <VALUE>
+}
+
+code 23 # MP_RESERVED_7
+{
+MP_RESERVED_7 <VALUE>
+}
+
+code 24 # RESIST_FIRE_ADD
+{
++ <VALUE>% Fire Resistance
+}
+
+code 25 # RESIST_ICE_ADD
+{
++ <VALUE>% Ice Resistance
+}
+
+code 26 # RESIST_LIGHTNING_ADD
+{
++ <VALUE>% Lightning Resistance
+}
+
+code 27 # RESIST_POISON_ADD
+{
++ <VALUE>% Poison Resistance
+}
+
+code 28 # RESIST_CURSE_ADD
+{
++ <VALUE>% Curse Resistance
+}
+
+code 29 # RESIST_RESERVED_5
+{
++ <VALUE>% Physical Resistance
+}
+
+code 30 # RESIST_RESERVED_6
+{
+RESIST_RESERVED_6 <VALUE>
+}
+
+code 31 # RESIST_RESERVED_7
+{
++ <VALUE>% All Magic Resistance
+}
+
+code 32 # DAMAGE_MINPHYSICAL_ADD
+{
++ <VALUE> Increased Damage
+}
+
+code 33 # DAMAGE_MAXPHYSICAL_ADD
+{
++ <VALUE> Max Physical Damage
+}
+
+code 34 # DAMAGE_PHYSICAL_MUL
+{
++ <VALUE>% Damage
+}
+
+code 35 # DAMAGE_MINMAGICAL_ADD
+{
++ <VALUE> Increased Magic Damage
+}
+
+code 36 # DAMAGE_MAXMAGICAL_ADD
+{
++ <VALUE> Max Magic Damage
+}
+
+code 37 # DAMAGE_MAGICAL_MUL
+{
++ <VALUE>% Magic Damage
+}
+
+code 38 # DAMAGE_RESERVED_6
+{
+DAMAGE_RESERVED_6 <VALUE>
+}
+
+code 39 # DAMAGE_RESERVED_7
+{
+DAMAGE_RESERVED_7 <VALUE>
+}
+
+code 40 # SPEED_ATTACK_MUL
+{
++ <VALUE>% Attack Speed
+}
+
+code 41 # SPEED_CASTING_MUL
+{
+- <VALUE>% Casting Speed
+}
+
+code 42 # SPEED_COOLTIME_MUL
+{
+SPEED_COOLTIME_MUL <VALUE>
+}
+
+code 43 # SPEED_MOVE_MUL
+{
++ <VALUE>% Movement Speed
+}
+
+code 44 # SPEED_RESERVED_4
+{
+SPEED_RESERVED_4 <VALUE>
+}
+
+code 45 # SPEED_RESERVED_5
+{
+SPEED_RESERVED_5 <VALUE>
+}
+
+code 46 # SPEED_RESERVED_6
+{
+SPEED_RESERVED_6 <VALUE>
+}
+
+code 47 # SPEED_RESERVED_7
+{
+SPEED_RESERVED_7 <VALUE>
+}
+
+code 48 # RATING_ATTACK_ADD
+{
+RATING_ATTACK_ADD <VALUE>
+}
+
+code 49 # RATING_CRITICAL_ADD
+{
++ <VALUE>% Critical Rate
+}
+
+code 50 # RATING_BLOCKING_ADD
+{
++ <VALUE>% Block Rate
+}
+
+code 51 # RATING_GUARD_ADD
+{
++ <VALUE>% Guard Rate
+}
+
+code 52 # RATING_RESERVED_4
+{
++ <VALUE>% Fishing Casting Success Rate
+}
+
+code 53 # RATING_RESERVED_5
+{
++ <VALUE>% Abnormality Resistance Rate
+}
+
+code 54 # RATING_RESERVED_6
+{
+RATING_RESERVED_6 <VALUE>
+}
+
+code 55 # RATING_RESERVED_7
+{
+RATING_RESERVED_7 <VALUE>
+}
+
+code 56 # DAMAGERATE_FIRE_ADD
+{
++ <VALUE>% Fire Damage
+}
+
+code 57 # DAMAGERATE_ICE_ADD
+{
++ <VALUE>% Ice Damage
+}
+
+code 58 # DAMAGERATE_LIGHTNING_ADD
+{
++ <VALUE>% Lightning Damage
+}
+
+code 59 # DAMAGERATE_POISON_ADD
+{
++ <VALUE>% Poison Damage
+}
+
+code 60 # DAMAGERATE_CURSE_ADD
+{
++ <VALUE>% Curse Damage
+}
+
+code 61 # DAMAGERATE_CRITICAL_ADD
+{
++ <VALUE>% Critical Damage
+}
+
+code 62 # DAMAGERATE_RESERVED_6
+{
+DAMAGERATE_RESERVED_6 <VALUE>
+}
+
+code 63 # RESIST_ALL_ADD
+{
++ <VALUE>% All Magic Resistance
+}
+
+code 64 # SIZEDAMAGERATE_SMALL_ADD
+{
++ <VALUE> Damage Against Small Monsters
+}
+
+code 65 # SIZEDAMAGERATE_NORMAL_ADD
+{
++ <VALUE> Damage Against Medium Monsters
+}
+
+code 66 # SIZEDAMAGERATE_LARGE_ADD
+{
++ <VALUE> Damage Against Large Monsters
+}
+
+code 67 # SIZEDAMAGERATE_BOSS_ADD
+{
++ <VALUE> Damage Against Boss Monsters
+}
+
+code 68 # SIZEDAMAGERATE_UNDEAD_ADD
+{
++ <VALUE> Damage Against Undead Monsters
+}
+
+code 69 # SIZEDAMAGERATE_RESERVED_5
+{
+SIZEDAMAGERATE_RESERVED_5 <VALUE>
+}
+
+code 70 # SIZEDAMAGERATE_RESERVED_6
+{
+SIZEDAMAGERATE_RESERVED_6 <VALUE>
+}
+
+code 71 # SIZEDAMAGERATE_RESERVED_7
+{
+SIZEDAMAGERATE_RESERVED_7 <VALUE>
+}
+
+code 72 # DEFENSE_MIN_ADD
+{
++ <VALUE> Increase in Defense
+}
+
+code 73 # DEFENSE_MAX_ADD
+{
++ <VALUE> Max Defense
+}
+
+code 74 # DEFENSE_MUL
+{
++ <VALUE>% Defense
+}
+
+code 75 # DEFENSE_RESERVED_3
+{
++ <VALUE>% Range of Flinch When Attacked
+}
+
+code 76 # DEFENSE_RESERVED_4
+{
+DEFENSE_RESERVED_4 <VALUE>
+}
+
+code 77 # DEFENSE_RESERVED_5
+{
+DEFENSE_RESERVED_5 <VALUE>
+}
+
+code 78 # DEFENSE_RESERVED_6
+{
+DEFENSE_RESERVED_6 <VALUE>
+}
+
+code 79 # DEFENSE_RESERVED_7
+{
+DEFENSE_RESERVED_7 <VALUE>
+}
+
+code 80 # REFLECT_DAMAGEHP_MUL
+{
++ <VALUE>% HP Reflection Damage
+}
+
+code 81 # REFLECT_DAMAGEHP_ADD
+{
++ <VALUE> HP Reflection Damage
+}
+
+code 82 # REFLECT_DAMAGEMP_MUL
+{
++ <VALUE>% MP Reflection Damage
+}
+
+code 83 # REFLECT_DAMAGEMP_ADD
+{
++ <VALUE> MP Reflection Damage
+}
+
+code 84 # SPECIAL_REQUIREMENTRATE_ADD
+{
+SPECIAL_REQUIREMENTRATE_ADD <VALUE>
+}
+
+code 85 # SPECIAL_RESERVED_5
+{
+SPECIAL_RESERVED_5 <VALUE>
+}
+
+code 86 # SPECIAL_RESERVED_6
+{
+SPECIAL_RESERVED_6 <VALUE>
+}
+
+code 87 # SPECIAL_RESERVED_7
+{
+SPECIAL_RESERVED_7 <VALUE>
+}
+
+code 88 # DAMAGEADD_FIRE_ADD
+{
++ <VALUE> Fire Damage
+}
+
+code 89 # DAMAGEADD_ICE_ADD
+{
++ <VALUE> Ice Damage
+}
+
+code 90 # DAMAGEADD_LIGHTNING_ADD
+{
++ <VALUE> Lightning Damage
+}
+
+code 91 # DAMAGEADD_POISON_ADD
+{
++ <VALUE> Poison Damage
+}
+
+code 92 # DAMAGEADD_CURSE_ADD
+{
++ <VALUE> Curse Damage
+}
+
+code 96 # SHIELD_MAX_ADD
+{
++ <VALUE> Max Shield
+}
+
+code 97 # SHIELD_MAX_MUL
+{
++ <VALUE>% Max Shield
+}
+
+code 98 # SHIELD_RECOVERY_ADD
+{
++ <VALUE> Shield Recovery Rate
+}
+
+code 99 # SHIELD_RECOVERYRATE_MUL
+{
++ <VALUE>% Shield Recovery Rate
+}
+
+code 100 # SHIELD_DECREASE_ADD
+{
+<VALUE> Decrease in Shield per Second
+}
+
+code 101 # SHIELD_DECREASERATE_MUL
+{
+<VALUE>% Decrease in Shield per Second
+}
+
+code 127 # BEAST_RESIST_MAGIC_ADD
+{
++ <VALUE>% Increase in All Resist of Summoned Beasts
+}
+
+code 151 # LIBIDO_RESIST_MAGIC_ADD
+{
++ <VALUE>% Increase in All Resist of Summoned Libidos
+}
+
+code 169 # KNIGHT_SPECIAL_PC_TOLERANCE
+{
++ <VALUE>% PK/PVP Damage Resistance
+}
+
+</cate>
+

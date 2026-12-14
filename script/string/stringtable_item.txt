@@ -1,0 +1,4135 @@
+<cate> 20
+code 0
+{
+<NAME>
+}
+
+code 1
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+HP <VALUE>
+<CASHDESCRIPTION>
+}
+
+code 2
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+MP <VALUE>
+<CASHDESCRIPTION>
+}
+
+code 3
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+}
+
+code 4
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>A required item 
+<center>to run the quest. 
+<center>You need to deliver 
+<center>this to someone, 
+<center>or collect until 
+<center>the goal amount. 
+}
+
+code 5
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>A required item 
+<center>to run the quest. 
+<center>You need to deliver 
+<center>this to someone, 
+<center>or collect until 
+<center>the goal amount. 
+}
+
+code 6
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 7
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 8
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 9
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 10
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 11
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 12
+{
+<NAME>
+<BUYVALUE><SELLVALUE>
+<REQLV>
+<STATUSDESC>
+}
+
+code 13
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 14
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 15
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 16
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 17
+{
+<NAME>
+
+<BUYVALUE>
+HP <VALUE>
+<CASHDESCRIPTION>
+}
+
+code 18
+{
+<NAME>
+
+<BUYVALUE>
+MP <VALUE>
+<CASHDESCRIPTION>
+}
+
+code 19
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>A certificate that can be</color> 
+<center><color=bebbff>obtained from completing the</color> 
+<center><color=bebbff>Treasure of Crespo Instance Dungeon</color>
+}
+
+code 20
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>A certificate that can be</color> 
+<center><color=bebbff>obtained from completing the</color> 
+<center><color=bebbff>Magic Field of Crevice Instance Dungeon</color>
+}
+
+code 21
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<center><color=bebbff>An observer item needed</color> 
+<center><color=bebbff>for observing the Siege Battle</color> 
+}
+
+code 22
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=bebbff>Increases casting success rate to 15%</color> 
+}
+
+code 23
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<center><color=bebbff>An observer item needed</color> 
+<center><color=bebbff>for observing the Siege Battle</color>
+}
+
+code 24
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>21~45 level Dead Front entrance ticket "Fortress Map [Rabble]"</color> 
+}
+
+code 25
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>46~70 level Dead Front entrance ticket "Fortress Map [Fear]"</color>  
+}
+
+code 26
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>71~90 level Dead Front entrance ticket "Fortress Map [Baron]"</color>  
+}
+
+code 27
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>91~110 level Dead Front entrance ticket "Fortress Map [Earl]"</color>  
+}
+
+code 28
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>110~ level Dead Front entrance ticket "Fortress Map [Duke]"</color> }
+}
+
+code 29
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>131~ level Dead Front entrance ticket "Fortress Map [Arc]"</color> 
+}
+
+code 30
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>21~45 Level Dead Front Entrance Ticket</color>
+
+}
+
+code 31
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>46~70 Level Dead Front Entrance Ticket</color>
+
+}
+
+code 32
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>71~90 Level Dead Front Entrance Ticket</color>
+
+}
+
+code 33
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>91~110 Level Dead Front Entrance Ticket</color>
+
+}
+
+code 34
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>111~ Level Dead Front Entrance Ticket</color>
+
+}
+
+code 35
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>131~ Level Dead Front Entrance Ticket</color>
+
+}
+
+code 36 #Aquira Feather
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>This is a feather of the ancient species, Aquira
+<center>It's also an offering to sun god, Helion
+<center><color=bebbff>(Exchange item for mount "Aquira")</color>
+}
+
+code 37 #Emperor Baz summoning item
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>You may take this 
+<center>to the Statue of Seal
+<center>at the Aquirai Ruins
+<center>and summon Emperor Baz
+}
+
+code 38 #Upgrade exchange item
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>This item lets you upgrade
+<center>Equus, Sylphid, and Ventooth Special
+<center>that you have purchased from the Cash shop
+<center>into Divine Equus, Divine Sylphid, and
+<center>Divine Ventooth
+}
+
+code 40
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+
+<center><color=bebbff>Will be automatically deleted on December 27.</color>
+
+}
+
+code 41
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<center>A holiday ornament. Right-click to place
+<center>Santa Girl beside you for 15 seconds.
+
+<center><color=bebbff>Will be automatically deleted on December 27.</color>
+}
+
+code 42
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>An item that is required to play the quest. 
+<center>You must deliver it to someone or collect the specified number.
+
+<center><color=bebbff>This will expire after certain period of time.</color>
+}
+
+code 43
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>An item that lets you move to 
+<center>where Quilue Rhianna has appeared.
+
+<center><color=bebbff>This will expire after certain period of time.</color>
+}
+
+code 44
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>You can take this to  
+<center>the Seal Stone of Hades
+<center>at Space of Pilgrimage
+<center>and summon Yosh'ma Diamechi.
+}
+
+code 45
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>An item required to play the commission quests. 
+}
+
+code 53 #Pet item
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<color=f000ff><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 54 #Exchange Ticket
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>A ticket that you can exchange
+<center>for the "Experienced Battle" item
+<center>from Braiken's Berks
+<center>or Loa's Delkador.
+}
+
+code 256
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<SOCKETDESC>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 257
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<color=bebbff><OPTION></color>
+<center>Ingredient used
+<center>to fortify item.
+
+<CASHDESCRIPTION>
+}
+
+code 258
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 259
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 260
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 261
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 262
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 263
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 512
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 513
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 514
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 515
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 516
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 517
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 518
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+<color=F000FF><TIMELIMIT></color>
+
+<CASHDESCRIPTION>
+}
+
+code 519
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+<color=F000FF><TIMELIMIT></color>
+
+<CASHDESCRIPTION>
+}
+
+code 520
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 521
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+<CASHDESCRIPTION>
+<color=bebbff>Unable to equip</color>
+}
+
+code 601
+{
+<NAME>
+
+<BUYVALUE>
+<PCCLASS><REQLV>
+
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 768
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<CASHDESCRIPTION>
+}
+
+code 769
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<CASHDESCRIPTION>
+}
+
+code 770
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<CASHDESCRIPTION>
+}
+
+code 771
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<CASHDESCRIPTION>
+}
+
+code 772
+{
+<NAME>
+<BUYVALUE><SELLVALUE>
+<CASHDESCRIPTION>
+}
+
+code 1024
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1025
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1026
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1027
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1028
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1029
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1030
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1031
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1032
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1033
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1034
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1035
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1036
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1037
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1038
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1039
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1040
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1041
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1042
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1043
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=bebbff><OPTION></color>
+
+}
+
+code 1044
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1280
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1281
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1282
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1283
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1284
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1285
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1286
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1287
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1288
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1289
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1290
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 1536
+{
+<NAME>
+
+<BUYVALUE>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 1537
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+}
+
+code 1538
+{
+<NAME>
+
+<BUYVALUE>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 1539
+{
+<NAME>
+
+<BUYVALUE>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 1540
+{
+<NAME>
+
+<BUYVALUE>
+<REQLV><color=F000FF><TIMELIMIT></color>
+<NORMALLIMITDESC>
+}
+
+code 1541
+{
+<NAME>
+<BUYVALUE>
+<REQLV><color=f000ff><TIMELIMIT></color>
+This Token will get you where you're going <color=ffff00>32%</color> faster.
+
+<color=f000ff>Usage Time : 1 day</color>
+
+<color=ff0000>* This item cannot be gifted or traded</color>
+}
+
+code 1792
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+
+<CASHDESCRIPTION>
+}
+
+code 2064
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<CASHDESCRIPTION>
+}
+
+code 2200
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<color=FFF568>Teleport scroll</color>: right-click to travel
+to your return point (the town you saved at).
+Consumed on use.
+}
+
+code 2201
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<color=FFF568>Teleport scroll</color>: right-click to travel
+to Loa Castle.
+Consumed on use.
+}
+
+code 2202
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<color=FFF568>Teleport scroll</color>: right-click to travel
+to your return point (the town you saved at).
+Consumed on use.
+}
+
+code 2203
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<color=FFF568>Teleport scroll</color>: right-click to travel
+to your return point (the town you saved at).
+Consumed on use.
+}
+
+code 2204
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<color=FFF568>Teleport scroll</color>: right-click to travel
+to your return point (the town you saved at).
+Consumed on use.
+}
+
+code 2205
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Sword Mastery</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2206
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Sharpen Blade</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2207
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Sword Defense</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2208
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Mace Mastery</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2209
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Armor Breaker</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2210
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Mace Bash</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2211
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Axe Mastery</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2212
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Bleed Slash</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2213
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Achilles' Tendon</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2214
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Dual Mastery</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 16 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2215
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Cross Piercing</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 18 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2216
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Strength</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 10 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2217
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Strengthen Health</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 25 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2218
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Jumping Crash</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 15 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2219
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Whirlwind</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 36 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2220
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Agility</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 10 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2221
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Wind Rush</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 20 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2222
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Attack Acceleration</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 30 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2223
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Cyclone Slash</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2224
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Faedon Launch</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2225
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Heavy Blow</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2226
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Wrist Chop</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2227
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Energetic Blade</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2228
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Shield Mastery</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 16 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2229
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Shield Shove</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 29 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2230
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Two-Hand Mastery</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 18 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2231
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Triple Attack</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 29 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2232
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Insensibility</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 45 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2233
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Berserk</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2234
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Blind Jab</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2235
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Air Smashing</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 80 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2236
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Solar Evil</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 80 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2237
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Sonic Massacre</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 80 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2238
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Igen Dash</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 80 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2239
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fishing Mastery</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2240
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Power Strike</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 1.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2241
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Soul Knight</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 64 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2242
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Dual Advance</color>.
+Passive skill for the Azure Knight, learned at level 1.
+Requires character level 20 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2243
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Spout Anger</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 91 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2244
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Genocide</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 91 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2245
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fatal Hash</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 29 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2246
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Brandish</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2247
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Bounce Defender</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 91 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2248
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Divide Spear</color>.
+Skill for the Azure Knight, learned at level 1.
+Requires character level 97 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2249
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Bow Mastery</color>.
+Passive skill for the Segita Hunter, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2250
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Crossbow Mastery</color>.
+Passive skill for the Segita Hunter, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2251
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Strike Shot</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 16 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2252
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Multiple Shot</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2253
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Skull Shot</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2254
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Triangle Shot</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 36 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2255
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Piercing Shot</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 16 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2256
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Guide Shot</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 36 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2257
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fire Arrow</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 19 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2258
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Ice Arrow</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 26 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2259
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Poison Arrow</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 33 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2260
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Explosion Arrow</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 40 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2261
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Wind Moving</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 20 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2262
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Cure Wounds</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 35 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2263
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Violent Step</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2264
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Combat Mastery</color>.
+Passive skill for the Segita Hunter, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2265
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Speed</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 28 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2266
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Vulnerable Point</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 55 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2267
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Slow Arrow</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 54 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2268
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Rolling Attack</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 15 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2269
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Wonder Firing</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 74 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2270
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Critical Fire</color>.
+Passive skill for the Segita Hunter, learned at level 1.
+Requires character level 14 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2271
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Crow Wings</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 82 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2272
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fishing Mastery</color>.
+Passive skill for the Segita Hunter, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2273
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Wind Shaft</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 1.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2274
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fiore Novas</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 90 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2275
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Demolition Bomb</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 90 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2276
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Silent Killer</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 32 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2277
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Dead Spin</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 48 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2278
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Terrace Magic</color>.
+Skill for the Segita Hunter, learned at level 1.
+Requires character level 56 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2279
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Energy Mastery</color>.
+Passive skill for the Incar Magician, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2280
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Energy Jab</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 1.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2281
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Mana Force</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 10 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2282
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Magic Power</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 30 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2283
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fire Mastery</color>.
+Passive skill for the Incar Magician, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2284
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fire Bolt</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2285
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fire Ball</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 16 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2286
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fire Fury</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 36 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2287
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fire Blaze</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2288
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Ice Mastery</color>.
+Passive skill for the Incar Magician, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2289
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Ice Bolt</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2290
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Ice Wave</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 16 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2291
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Ice Spike</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2292
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Ice Storm</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 36 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2293
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Lightning Mastery</color>.
+Passive skill for the Incar Magician, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2294
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Lightning Bolt</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2295
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Chain Lightning</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 16 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2296
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Lightning Circle</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 36 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2297
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Lightning Chase</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2298
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Seize Nimbus</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 14 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2299
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Flame Burning</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2300
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Ice Blanket</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2301
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Cruelty Lightning</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 51 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2302
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Energy Hammer</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 64.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2303
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Blast Phoenix</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 81 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2304
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Freezing Spirit</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 81 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2305
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Thunder Spear</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 81 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2306
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fishing Mastery</color>.
+Passive skill for the Incar Magician, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2307
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Energy Bolt</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 4.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2308
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Infernal Pillar</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 92 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2309
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Gracious Eddy</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 92 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2310
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Imitid Flash</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 92 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2311
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Spoiled Divinity</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 58.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2312
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Urzer Gain</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 72.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2313
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Aqua Circle</color>.
+Skill for the Incar Magician, learned at level 1.
+Requires character level 98.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2314
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Beast Mastery</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 15 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2315
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Regulus</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 36 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2316
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Grewpain</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 15 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2317
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Electrocuted Status</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 83 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2318
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Frozen Status</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 108 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2319
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Twin Mastery</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2320
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Evolt Shot</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2321
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Spirit Dagger</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 21 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2322
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Skin of Foreign Realm</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 30 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2323
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Decalm Position</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 20 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2324
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Blood Bats</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 41 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2325
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Libido Mastery</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 15 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2326
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Tarantula</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 15 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2327
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Devil Swing</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 32 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2328
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Blade Spin</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2329
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Vicious Mastery</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2330
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Aldebaran</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 36 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2331
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Vicious Thorn</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 12 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2332
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Selaime</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 58 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2333
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Tentator</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 58 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2334
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Blade Dance</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 52 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2335
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Summon Ghost</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 52 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2336
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Servant Defend</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 74 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2337
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Poison Sword</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 74 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2338
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Infected Earth</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 74 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2339
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Bregon</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 83 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2340
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Anathema</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 83 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2341
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fishing Mastery</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2342
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Vicious Mirror</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 87 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2343
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Venom Light</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 34 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2344
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Hellbust</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 87 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2345
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Cross Hack</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 1.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2346
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Palpus</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 97 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2347
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Dark Avatar</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 97.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2348
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Agares</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 108 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2349
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Musfel</color>.
+Skill for the Vicious Summoner, learned at level 1.
+Requires character level 108 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2350
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Boomerang</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 83 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2351
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Meteo</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 108 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2352
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Sword Vigor</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 83 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2353
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Force Wave</color>.
+Passive skill for the Vicious Summoner, learned at level 1.
+Requires character level 108 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2354
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Healing Mastery</color>.
+Passive skill for the Segnale, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2355
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Wound Healing</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 6 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2356
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fast Healing</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 45 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2357
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Hyper Heel</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 29 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2358
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Recover</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 42 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2359
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Rising Guard</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 15 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2360
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Magic Shield</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 27 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2361
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Increase Attack</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 39 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2362
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Dark Circle</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 55 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2363
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Curse Mastery</color>.
+Passive skill for the Segnale, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2364
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Backdraft</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 14 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2365
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Vampire</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 30 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2366
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Paralyze</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 54 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2367
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Anti Magic</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 40 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2368
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Decrease Attack</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2369
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Diminish</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 28 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2370
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Self Healing</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2371
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Blood Mastery</color>.
+Passive skill for the Segnale, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2372
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Death Scythe</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 8 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2373
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Evil Spear</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 47 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2374
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Curse Field</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 59 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2375
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Blood Hit</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 20 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2376
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fishing Mastery</color>.
+Passive skill for the Segnale, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2377
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Ruins Skull</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 1.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2378
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Curse Cry</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 77 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2379
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Dispel</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 69 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2380
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Dread Nail</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 35 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2381
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Evil Crow</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 66 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2382
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Great Guard</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 42 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2383
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Divine Shield</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 54 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2384
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Amazing Attack</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 60 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2385
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Rise Fierce</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 77 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2386
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Wild Bash</color>.
+Skill for the Segnale, learned at level 1.
+Requires character level 92 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2387
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Wild Bash</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 1.
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2388
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Martial Arts Mastery</color>.
+Passive skill for the Bagi Warrior, learned at level 1.
+Requires character level 5 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2389
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Double Smash</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2390
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Hard Blow</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 15 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2391
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Shock Wave</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 37 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2392
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Triple Ravage</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 50 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2393
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Mad Blood</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 67 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2394
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Spirit Shout</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 82 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2395
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Instinct Speed</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 10 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2396
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Instinct Power</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 30 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2397
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Bull's Cry</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 60 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2398
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Spirit Mastery</color>.
+Passive skill for the Bagi Warrior, learned at level 1.
+Requires character level 25 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2399
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Chain Burst</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 26 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2400
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Earthquake</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 56 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2401
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Violent Gale</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 74 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2402
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Outrage</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 82 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2403
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Defensive</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 45 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2404
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Magical Resist</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 70 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2405
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Physical Resist</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 85 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2406
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Resistance</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 90 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2407
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Burn Knuckle</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 55 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2408
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Freezing Knuckle</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 55 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2409
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Lightning Knuckle</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 55 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2410
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Fishing Mastery</color>.
+Passive skill for the Bagi Warrior, learned at level 1.
+Requires character level 7 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2411
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Carnage</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 92 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2412
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Tornado</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 63 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2413
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=FFF568>Skill Book</color>: right-click to learn <color=827bf8>Dead Spark</color>.
+Skill for the Bagi Warrior, learned at level 1.
+Requires character level 96 and 1 skill point(s).
+
+<color=bebbff>Also taught by the class skill masters.</color>
+}
+
+code 2414
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<color=ff8040>This item has no use yet.</color>
+}
+
+</cate>
+

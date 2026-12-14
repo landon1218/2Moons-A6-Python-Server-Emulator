@@ -1,0 +1,4 @@
+Index,name,mesh,tpack,effect,Lod
+60090,pet01,Monster\pet01.mesh,Monster\pet01.tpack,2,FALSE
+60093,pet02,Monster\Pet02.mesh,Monster\Pet02.tpack,3,FALSE
+60096,pet03,Monster\Pet03.mesh,Monster\Pet03.tpack,4,FALSE

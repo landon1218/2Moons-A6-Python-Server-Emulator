@@ -1,0 +1,307 @@
+<cate> 9500
+
+code 1
+{
+[Lv. 130] Wings of Legend
+}
+
+code 2
+{
+Prove your mastery over Python Castle's dread lords.
+Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
+then return to the Rebirth Master to claim your
+class-specific Lv. 130 Ascendant Wings.
+}
+
+code 13
+{
+Prove your mastery over Python Castle's dread lords.
+Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
+then return to the Rebirth Master to claim your
+class-specific Lv. 130 Ascendant Wings.
+}
+</cate>
+
+<cate> 9501
+
+code 1
+{
+[Lv. 130] Wings of Legend
+}
+
+code 2
+{
+Prove your mastery over Python Castle's dread lords.
+Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
+then return to the Rebirth Master to claim your
+class-specific Lv. 130 Ascendant Wings.
+}
+
+code 5
+{
+You have already completed this quest.
+}
+
+code 11
+{
+Trial of the Ascendant Wings
+}
+
+code 12
+{
+Quest Details
+Prove your mastery over Python Castle's dread lords.
+Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
+then return to the Rebirth Master to claim your
+class-specific Lv. 130 Ascendant Wings.
+
+Progress
+<COUNT1>/1 Baphomet
+<COUNT2>/1 Favnil
+
+Rewards
+Class-specific reward + EXP & DIL
+}
+
+code 13
+{
+Prove your mastery over Python Castle's dread lords.
+Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
+then return to the Rebirth Master to claim your
+class-specific Lv. 130 Ascendant Wings.
+}
+
+code 99
+{
+You have too many active quests.
+Please finish or abandon one first.
+}
+
+code 100
+{
+[Required Level] Level 130
+}
+
+code 110
+{
+Your inventory is full.
+Make space before claiming your reward.
+}
+
+code 200
+{
+<COUNT1>/1 Baphomet
+}
+
+code 201
+{
+[Complete] Baphomet objective finished!
+}
+
+code 202
+{
+<COUNT2>/1 Favnil
+}
+
+code 203
+{
+[Complete] Favnil objective finished!
+}
+
+code 1000
+{
+Defeat Baphomet and Favnil, then return to me.
+}
+
+code 10000
+{
+You seek wings worthy of a true champion?
+Slay both Baphomet and Favnil and return to me.
+I shall forge Ascendant Wings for your class!
+}
+
+code 10001
+{
+Accept the quest.
+}
+
+code 10002
+{
+Maybe later.
+}
+
+code 10010
+{
+Good luck, adventurer!
+Return to me once you are finished.
+}
+
+code 10020
+{
+Come back whenever you are ready.
+}
+
+code 11000
+{
+Defeat Baphomet and Favnil, then return to me.
+}
+
+code 20000
+{
+Magnificent! Both dread lords fell.
+Claim your Lv. 130 Ascendant Wings!
+}
+
+code 20001
+{
+Claim reward.
+}
+
+code 21000
+{
+Wear your Ascendant Wings with pride, warrior!
+}
+
+</cate>
+
+<cate> 9502
+
+code 1
+{
+[Lv. 200] Wings of Legend
+}
+
+code 2
+{
+The ultimate trial for Trieste's strongest heroes.
+Hunt down <COUNT1>/1 Shadow Akris and defeat
+<COUNT2>/1 Tyrant Rudene, then return to the
+Rebirth Master for your Lv. 200 Celestial Wings.
+}
+
+code 5
+{
+You have already completed this quest.
+}
+
+code 11
+{
+Wings of Transcendence
+}
+
+code 12
+{
+Quest Details
+The ultimate trial for Trieste's strongest heroes.
+Hunt down <COUNT1>/1 Shadow Akris and defeat
+<COUNT2>/1 Tyrant Rudene, then return to the
+Rebirth Master for your Lv. 200 Celestial Wings.
+
+Progress
+<COUNT1>/1 Shadow Akris
+<COUNT2>/1 Tyrant Rudene
+
+Rewards
+Class-specific reward + EXP & DIL
+}
+
+code 13
+{
+The ultimate trial for Trieste's strongest heroes.
+Hunt down <COUNT1>/1 Shadow Akris and defeat
+<COUNT2>/1 Tyrant Rudene, then return to the
+Rebirth Master for your Lv. 200 Celestial Wings.
+}
+
+code 99
+{
+You have too many active quests.
+Please finish or abandon one first.
+}
+
+code 100
+{
+[Required Level] Level 200
+}
+
+code 110
+{
+Your inventory is full.
+Make space before claiming your reward.
+}
+
+code 200
+{
+<COUNT1>/1 Shadow Akris
+}
+
+code 201
+{
+[Complete] Shadow Akris objective finished!
+}
+
+code 202
+{
+<COUNT2>/1 Tyrant Rudene
+}
+
+code 203
+{
+[Complete] Tyrant Rudene objective finished!
+}
+
+code 1000
+{
+Slay both a Shadow Akris and Tyrant Rudene.
+}
+
+code 10000
+{
+Only a legend can bear Celestial Wings.
+Vanquish a Shadow Akris and Tyrant Rudene,
+and I will bestow the supreme wings upon you.
+}
+
+code 10001
+{
+Accept the quest.
+}
+
+code 10002
+{
+Maybe later.
+}
+
+code 10010
+{
+Good luck, adventurer!
+Return to me once you are finished.
+}
+
+code 10020
+{
+Come back whenever you are ready.
+}
+
+code 11000
+{
+Slay both a Shadow Akris and Tyrant Rudene.
+}
+
+code 20000
+{
+Unbelievable! Even the Shadow Akris fell to you.
+Accept your Lv. 200 Celestial Wings!
+}
+
+code 20001
+{
+Claim reward.
+}
+
+code 21000
+{
+You now soar above all mortals in Trieste!
+}
+
+</cate>

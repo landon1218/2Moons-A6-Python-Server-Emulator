@@ -1,0 +1,157 @@
+<window>
+	name			dialog
+	enable			true
+	visible			true
+	layer			100
+	rect			0 0 283 300
+	titlerect		0 0 267 24
+	<panel>
+		id			pan
+		enable		true
+		visible		true
+		layer		1
+		rect		0 0 283 300
+		<image>
+			key	none
+			screen	talk
+			index	1
+		</image>
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		267 3 13 13
+			<image>
+				key		0
+				screen	etc_01
+				index	3
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	4
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	5
+			</image>
+		</button>
+		<label>
+			id			title_label
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		28 3 225 14
+			<title>
+				state 		title
+				color		FFFFFFFF
+				fontIndex	4
+				text2		80 4
+			</title>
+		</label>
+		<textbox>
+			id			textbox
+			enable		true
+			visible		true
+			layer		100
+			rect		2 25 275 269
+			lineheight	16
+			margin		21 18
+			fonttype	2
+			color		FFFFFFFF
+			buttonwidth	250
+			<title>
+				state		over
+				color		ffFFFFFF
+				fontIndex	2
+			</title>
+			<title>
+				state		down
+				color		ffFFFFFF
+				fontIndex	2
+			</title>
+			<title>
+				state		0
+				color		ff00FF00
+				fontIndex	2
+			</title>
+			<vscroll>
+				id		textbox_scroll
+				enable		true
+				visible		true
+				layer		1
+				rect		263 0 12 269
+				maxvalue	0
+				buttontick  1
+				<button>
+					id		textbox_scroll_upbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 12
+					type		1
+					<image>
+						key		0
+						screen	etc_01
+						index	19
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	20
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	21
+					</image>
+				</button>
+				<button>
+					id			textbox_scroll_downbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 257 12 12
+					type		1
+					<image>
+						key		0
+						screen	etc_01
+						index	15
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	16
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	17
+					</image>
+				</button>
+				<panel>
+					id			textbox_scroll_bar
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 19
+					moveable	true
+					noneimage 	true
+					<image>
+						key		none
+						screen	etc_01
+						index	24
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	25
+					</image>
+				</panel>
+			</vscroll>
+		</textbox>
+	</panel>			
+</window>

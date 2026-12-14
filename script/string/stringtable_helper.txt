@@ -1,0 +1,2019 @@
+# TalkBox 0.9 - 2006.5.8  10:16:59
+
+
+<cate> 1101
+
+code 1
+{
+<color=6DCFF6>Toggle Run/Walk</color>
+<set=15>Press the <color=FFF568>R</color> key to toggle between running and walking.
+
+<set=15><img screen=Helper index=53 width=85 height=124><set=120><img screen=Helper index=52 width=85 height=124> 
+
+
+
+
+
+
+
+
+<color=6DCFF6>Basic Movement</color>
+<set=15>Left-click on the ground or use the <color=FFF568>"W,A,S, and D"</color> keys to move your character.
+
+
+<color=6DCFF6>Movement Speed</color>
+<set=15>You may be able to increase movement speed by using special items.
+}
+
+</cate>
+
+
+<cate> 1102
+
+code 1
+{
+<color=6DCFF6>> Normal Battle Mode</color>
+ - There are two Battle Modes : <color=A49FD3>"Mode A"</color> and <color=A49FD3>"Mode B"</color>.
+ 
+<img screen=Helper index=111 width=225 height=270>
+<set=235><color=F572F2>* Using Mode A</color>
+
+<set=245>Single click the left mouse button to begin 
+<set=245>auto attack.
+
+ 
+
+
+
+<set=235><color=F572F2>* Using Mode B</color>
+
+<set=245>Double click the left mouse button to
+<set=245>begin auto attack.
+
+
+
+
+- To change Battle Mode press <color=FFF568>ESC</color> and choose Options.
+
+}
+
+code 2
+{
+<color=6DCFF6>> Skill Attack Modes</color>
+  - There are two skill Attack Modes : <color=A49FD3>"Mode A"</color> and <color=A49FD3>"Mode B"</color>.
+
+<img screen=Helper index=112 width=225 height=120>
+<set=240><color=F572F2>* Using Mode A For skill Attacks :</color> 
+
+<set=250>1. Press a key <color=FFF568>"1~9"</color> to select skill
+<set=250>2. Right click on the target to attack
+
+
+<img screen=Helper index=113 width=225 height=120> 
+<set=240><color=F572F2>* Using Mode B Skill Attacks</color>
+
+<set=250>1. Click once on target
+<set=250>2. Initiate skill by pressing a key <color=FFF568>(1~9)</color>
+
+
+
+- To change Battle Mode press <color=FFF568>ESC</color> and choose Options.
+}
+
+</cate>
+
+
+<cate> 1103
+
+code 1
+{
+
+
+<img screen=Helper index=51 width=172 height=254>
+
+<set=200>Every time you kill a monster, the yellow Exp bar on
+<set=200>the bottom of the screen increases.
+
+<set=200>When the Exp bar is full (100%), your character will
+<set=200>achieve a new level. Each time you level up, you 
+<set=200>receive <color=A49FD3>5 stat points</color> and <color=A49FD3>one Skill Point</color>.
+
+<set=200><color=F572F2>Status Points</color> : Use to increase Strength, Dexterity,
+<set=273>Health and Spirit
+<set=200><color=F572F2>Skill points</color> : Skill Points to learn new skills or increase
+<set=260>exiting ones.
+}
+
+</cate>
+
+
+<cate> 1104
+
+code 1
+{
+<center>- Attribute Effects - 
+
+<color=6DCFF6>> Strength</color>
+  - <color=B6F2B1>Physical Melee Attack</color> : Increases melee attack power.
+
+<color=6DCFF6>> Dexterity</color>
+  - <color=B6F2B1>Physical Range Attack</color> : Increases the power of physical range attacks
+  - <color=B6F2B1>Attack rate</color> : Affectss the rate of successful attacks
+  - <color=B6F2B1>Block rate</color> : Affects the rate of successfully blocking an attack
+<set=70>(Blocks all damage; attacker momentarily stops attacking)
+  - <color=B6F2B1>Guard rate</color> : Affects the rate of successfully guarding against an attack.
+<set=74>(Blocks partial damage; attacker keeps attacking)
+
+<color=6DCFF6>> Health</color>
+  - <color=B6F2B1>Physical defense</color> : Reduces physical damage.
+  - <color=B6F2B1>HP</color> : Affects maximum HP
+
+<color=6DCFF6>> Spirit</color>
+  - <color=B6F2B1>Magic attack</color> : Affects power of magical attacks.
+  - <color=B6F2B1>MP</color> : Affects maximum MP
+}
+
+</cate>
+
+
+<cate> 1105
+
+code 1
+{
+
+
+
+<img screen=Helper index=83 width=185 height=191>
+<set=200>Press <color=FFF568>Alt</color> to view items on the ground.
+<set=200>Pick up items by left-clicking.
+
+
+<set=200><color=A49FD3>To Drop Items :</color>
+<set=200>Open Inventory (<color=FFF568>I</color>), left-click and drag the item out of
+<set=200>inventory.
+<set=200>Release the mouse button to drop.
+}
+
+</cate>
+
+
+<cate> 1106
+
+code 1
+{
+<img screen=Helper index=60 width=172 height=309>
+<set=190>To equip an item, left-click and drag it to the 
+<set=190>appropriate slot above the inventory.
+
+<set=190><color=ED5157>Note</color> : If you do not meet the requirements of the item,
+<set=190>it will show against a red background in your inventory.
+<set=190><color=A49FD3>"Red"</color> items cannot be equipped.
+}
+
+</cate>
+
+
+<cate> 1107
+
+code 1
+{
+<color=6DCFF6>> What Happens When You Die?</color>
+
+<set=10>A character dies when they have no more health (0 HP). The <color=A49FD3>"Respawn window"</color> will appear.
+<set=10>Clicks to respawn at the designated location. There is currently no penalty for dying.
+
+<set=25><img screen=Helper index=70 width=269 height=180><set=315><img screen=Helper index=72 width=122 height=180>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<set=20><color=ED5157>Note</color> : You can change the respawn location by speaking to certain NPCs in the game.
+}
+
+</cate>
+
+
+<cate> 1201
+
+code 1
+{
+
+<color=A49FD3>Using Potion Quickslots</color><set=310><img screen=Helper index=15 width=155 height=313>
+From the inventory (<color=FFF568>I</color>), click and drag a potion to one of the
+three Potion slots. Access them using <color=FFF568>F1</color>, <color=FFF568>F2</color> and <color=FFF568>F3</color> or click 
+on them directly
+
+<color=A49FD3>Setting Skill Slots</color>
+Open the Skills Window (<color=FFF568>K</color>), select and drag a skill to the
+desired slot. Note that some skills are passive and cannot
+be placed in Quickslots. Activate skills by pressing the
+<color=FFF568>1-9 keys</color> or by clicking on the corresponding Quickslot.
+
+
+<img screen=Helper index=76 width=180 height=43>
+
+<img screen=Helper index=77 width=180 height=43>
+}
+
+</cate>
+
+
+<cate> 1202
+
+code 1
+{
+<img screen=Helper index=13 width=127 height=144>
+<set=140><color=A49FD3>Use the Mouse Wheel to scroll in or not</color>
+
+<set=140>To move your view right, left, up or down, hold down the Mouse
+<set=140>Wheel or the right button and move the mouse
+
+
+
+
+
+<img screen=Helper index=10 width=375 height=170>
+}
+
+</cate>
+
+
+<cate> 1203
+
+code 1
+{
+<color=6DCFF6>> Using the Chat Inteface</color>
+
+<set=75><img screen=Helper index=34 width=313 height=160>
+
+
+
+
+
+
+
+
+
+
+<set=20><color=A49FD3>Chat Help</color>
+<set=20>Press the <color=FFF568>?</color> Icon to display Chat help in the chat window.
+
+<set=20><color=A49FD3>Minimize the Chat Interface</color>
+<set=20>Press the minus (<color=FFF568>-</color>) icon to make tha Chat Inteface diappear. Press the plus (<color=FFF568>+</color>) icon to
+<set=20>display the Chat Interface again. Note that the chat dialog does not disappear, only the
+<set=20>interface options.
+}
+
+code 2
+{
+<color=6DCFF6>> Chat Interface Options</color>
+
+<set=15>Buttons
+
+<set=15><color=A49FD3>Normal</color> : Displays contents of all chats.
+<set=15><color=A49FD3>Party</color> : Displays chat messages with the party members.
+<set=15><color=A49FD3>Guild</color> : Displays chat messages with the guild members.
+<set=15><color=A49FD3>Staff</color> : Only guild members with staff ranking can use this function. 
+<set=50>Chat for staff members only.
+<set=15><color=A49FD3>Shop</color> : Displays shop-related messages. 
+<set=50>(e.g. messages when selling items or when items are sold.)
+<set=15><color=A49FD3>Action</color> : Click to open a pop-up list of actions. Choose an action for your character to perform.
+<set=55>(light greeting, formal greeting, sit, stand up, kneel down, cheer, clap, cry, dance,
+<set=55>stretch, etc.) and the character will pose the same action.
+<set=15><color=A49FD3>Setting</color> : You can set the opacity of chat window.
+<set=15><color=A49FD3>Save</color> : Save the current chat log.
+<set=50>(Chat log will be saved in .txt format in the 2Moons folder.)
+}
+
+code 3
+{
+<color=6DCFF6>> Chat Syntax</color>
+
+<set=10>- <color=A49FD3>Normal</color> : You can chat with users in the current area.
+<set=30><color=F572F2>Syntax</color> : Press the <color=FFF568>Enter</color> to initiate Normal chat.
+<set=74>Type message and press <color=FFF568>Enter</color> again.
+              
+<set=10>- <color=A49FD3>Whisper</color> : press <color=FFF568>"</color> to initiate a private message to a player.
+<set=30><color=F572F2>Syntax</color> : Press <color=FFF568>Enter</color>, then <color=FFF568>"[user's name] message text</color>
+               
+<set=10>- <color=A49FD3>Party Chat</color> : Press <color=FFF568>;</color> to chat with members of your party.
+<set=30><color=F572F2>Syntax</color> : Press <color=FFF568>Enter</color>, then <color=FFF568>;[player's name] message text</color>
+             
+<set=10>- <color=A49FD3>Broadcast</color> : Press <color=FFF568>!</color> to send message to anyone on the current map.
+<set=30><color=F572F2>Syntax</color> : Press <color=FFF568>Enter</color>, then <color=FFF568>!message text</color>
+           
+<set=10>- <color=A49FD3>Guild</color> : Press <color=FFF568>#</color> to chat with guild members only.
+<set=30><color=F572F2>Syntax</color> : Press <color=FFF568>Enter</color>, then <color=FFF568>#message text</color>
+
+<set=10>- <color=A49FD3>Guild Whisper</color> :Press <color=FFF568>'</color> to whisper to a guild member.
+<set=30><color=F572F2>Syntax</color> : Press <color=FFF568>Enter</color>, then <color=FFF568>'[player's name]text message</color>
+}
+
+</cate>
+
+
+<cate> 1204
+
+code 1
+{
+<color=6DCFF6>> Mouse (A Type)</color>
+
+<set=15><color=F572F2>* Left Button</color><set=250><color=F572F2>* Right Button</color>
+<set=25>- Click Button to :<set=260>- Click Button to : 
+<set=35>: Move to the target<set=270>: Auto purchase items in the shop
+<set=35>: Auto-attack monsters<set=270>: Use disposable items
+<set=35>: Select items abd skills<set=260>- Click on a Skill to
+<set=35>: Activate interface controls<set=270>: Use the skill         
+<set=25>- Click and hold on ground :<set=260>- Hold and drag mouse to                           
+<set=35>: Auto Movement<set=270>: Change camera view
+<set=25>- Click on a Character to :
+<set=35>: Activate character interactive window
+<set=40>(trade, party, etc.)
+<set=25>- Click and drag to :
+<set=35>: Equip skills, potions and items
+<set=35>: Put items in slots
+<set=35>: Drop items
+<set=35>: trade items
+<set=35>: Move windows
+
+<set=15><color=F572F2>* Wheel Button</color>
+<set=25>- Turning the wheel : Camera zoom in/out
+<set=25>- Click to reset view : looking North and zoomed out
+}
+
+code 2
+{
+<color=6DCFF6>> Mouse (B Type)</color>
+
+<set=15><color=F572F2>* Left Button</color><set=250><color=F572F2>* Right Button</color>
+<set=25>- Click Button to<set=260>- Click Buttons to 
+<set=35>: Move to the target<set=270>: Auto purchase items in the shop
+<set=35>: Select a target<set=270>: Use disposable items
+<set=35>: Select items and skills<set=260>- Hold and drag mouse to
+<set=35>: Activate interface controls<set=270>: Change camera view
+<set=25>- Double Click                                   
+<set=35>: Auto-attack monsters
+<set=25>- Click and hold on ground
+<set=35>: Auto Movement
+<set=25>- Click on a Character to
+<set=35>: Activate character interactive window (trade, party, etc.)
+<set=25>- Click and drag to 
+<set=35>: Equip skills, potions and items
+<set=35>: Put items in slots
+<set=35>: Drop items
+<set=35>: Trade items
+<set=35>: Move windows
+   
+<set=15><color=F572F2>* Wheel Button</color>
+<set=25>- Turning the wheel : Camera zoom in/out
+<set=25>- Click to reset view : looking North and zoomed out
+}
+
+code 3
+{
+<color=6DCFF6>> Keyboard Shortcuts</color>
+
+<set=15>* Character Status Window - [<color=FFF568>C</color>]<set=280>* Character Movement - [<color=FFF568>W,A,S,D</color>] 
+<set=15>* Inventory Window - [<color=FFF568>I</color>]<set=280>* Skill Info Window - [<color=FFF568>K</color>] 
+<set=15>* Auto-Attack (after setting target) - [<color=FFF568>~</color>]<set=280>* Quest Info Window - [<color=FFF568>Q</color>] 
+<set=15>* Party Info Window - [<color=FFF568>P</color>]<set=280>* Run/Walk toggle - [<color=FFF568>R</color>] 
+<set=15>* See All Character Names - [<color=FFF568>V</color>]<set=280>* Full Map - [<color=FFF568>M</color>]
+<set=15>* Option Window/Close Menus/Cancel - [<color=FFF568>ESC</color>]<set=280>* Use Potions in the Slot - [<color=FFF568>F1 ~ F3</color>] 
+<set=15>* Force Attack (During PK) - [<color=FFF568>Ctrl + Attack Key</color>]<set=280>* Use Skills - [<color=FFF568>1 ~ 9</color>]
+<set=15>* Shoot Arrow/Bolt for Hunter (A Type) - [<color=FFF568>Shift</color>]<set=280>* Screen Shot - [<color=FFF568>F12</color>]
+<set=15>* Activate Chat - [<color=FFF568>Enter</color>]<set=280>* See items on ground - [<color=FFF568>Alt</color>] 
+<set=15>* Swap Weapon - [<color=FFF568>Tab</color>]<set=280>* Messenger Window - [<color=FFF568>F</color>] 
+<set=15>* Guild Window - [<color=FFF568>G</color>]<set=280>* Fishing - [<color=FFF568>L</color>] 
+<set=15>* Camera down - [<color=FFF568>dn arrow</color>]<set=280>* Camera left - [<color=FFF568>lft arrow</color>]
+<set=15>* Camera right - [<color=FFF568>rt arrow</color>]<set=280>* Camera up - [<color=FFF568>up arrow</color>]
+<set=15>* Change Skill Slots - [<color=FFF568>Z, X</color>]
+<set=15>* Auto pick up items - [<color=FFF568>spacebar</color>]
+}
+
+</cate>
+
+
+<cate> 2101
+
+code 1
+{
+<color=6DCFF6>> The Mini Map</color>
+<set=15>You can see your location on the Mini Map, as well as the names of other places, NPCs and
+<set=15>other players, and coordinates.
+
+<set=20><img screen=Helper index=82 width=212 height=204>
+<set=250><color=6DCFF6>> Warp Zones</color>
+<set=260>- Warp Zones are also displayed on the Mini
+<set=267>Map.
+<set=260>- Enter a Warp Zone to move to a new area.
+
+<set=250><color=6DCFF6>> Zomming the Map</color>
+<set=260>- Click on the <color=FFF568>+</color> on the Mini Map to open the
+<set=267>Full Map.
+<set=260>- Click on the <color=FFF568>X</color> to close the Full Map.
+}
+
+code 2
+{
+<color=6DCFF6>> Return Scrolls</color>
+<set=5>- Use Return Scrolls to return instantly to town.
+<set=5>- Purchase Return Scrolls from merchants or defeated monsters.
+
+<set=90><img screen=Helper index=102 width=277 height=174>
+}
+
+code 3
+{
+<color=6DCFF6>> Teleport</color>
+<set=5>- Portals are available in towns and other locations.
+<set=5>- Portals allow you to travel quickly from one place to another.
+<set=5>- Travelling by Portal costs a small amount of money.
+<set=5>- Some destinations have a level requirement.
+
+<set=70><img screen=Helper index=80 width=320 height=239>
+}
+
+</cate>
+
+
+<cate> 2102
+
+code 1
+{
+<img screen=Helper index=21 width=294 height=229><set=305>(1) <color=A49FD3>Day/Night Indicator</color>
+<set=323>Shows day/night in the game.
+
+<set=305>(2) <color=A49FD3>Map Display Information</color>
+<set=323>Displays current location and
+<set=323>coordinates.
+<set=323>Click the <color=FFF568>+</color> to open or close the
+<set=323>Full Map.
+
+<set=305>(3) <color=A49FD3>Chat Window</color>
+<set=323>Use Various buttons to change
+<set=323>modes (normal, party, guild, etc)
+
+<set=305>(4) <color=A49FD3>Potion Quickslot</color>
+<set=323>Special slots for health and mana
+(5) <color=A49FD3>Display Current Exp</color><set=323>potions. Indicates at a glance
+<set=18>Displays Current experience totals<set=323>how many of each you have.
+
+(6) <color=A49FD3>Gauages for Character Status</color>, <color=A49FD3>HP/MP</color> and <color=A49FD3>Shiled</color> values. Also <color=A49FD3>Character Name</color>, <color=A49FD3>Level</color> and
+<set=18>percentage of <color=A49FD3>EXP</color> toward next level          
+    
+(7) <color=A49FD3>Window Handle</color><set=200>(8) <color=A49FD3>Messenger, Fishing, Party, Guild Buttons</color>
+<set=18>Use the Window handle to<set=217>Opens appropriate windows for Messenger, Party
+<set=18>and rearrange your screen<set=217>Guild. Toggles Fishing on or off.
+}
+
+code 2
+{
+<img screen=Helper index=21 width=294 height=229><set=305>(9) <color=A49FD3>Menu Icons</color>
+<set=322>Open menus by clicking the
+<set=322>appripriate icon.
+
+<set=315>- <color=B6F2B1>Inventory Window</color>
+<set=322>View the character's items and 
+<set=322>equipment
+<set=315>- <color=B6F2B1>Character Status Window</color>
+<set=322>View/change charcter statistics
+<set=322>character
+<set=315>- <color=B6F2B1>Skills Window</color>
+<set=322>View, select and alter skills
+<set=315>- <color=B6F2B1>Quest Window</color>
+<set=322>View current and past quest
+<set=315>- <color=B6F2B1>Help </color>
+<set=322>View this help system
+<set=315>- <color=B6F2B1>Personal Shop</color>
+<set=322>Open your won shop!
+<set=315>- <color=B6F2B1>Options and Settings</color>
+<set=322>Change game and system
+<set=322>settings
+(10) <color=A49FD3>Server Location, Network Status</color>
+<set=22>Display current server location and network status.
+}
+
+</cate>
+
+
+<cate> 2103
+
+code 1
+{
+<img screen=Helper index=61 width=300 height=200>
+<set=310>(1) <color=A49FD3>Character name, level guild,</color>
+<set=327><color=A49FD3>guild rank and emblem</color>.
+
+<set=310>(2) <color=A49FD3>Current Str, Dex, Heal and</color>
+<set=327><color=A49FD3>Spirit level, and available Stat</color>
+<set=327><color=A49FD3>Points</color>.
+<set=320>- Click <color=FFF568>"Stats"</color> button if more
+<set=328>than 0 to increase stats.
+
+
+
+
+(3) <color=A49FD3>Character Status Levels</color>
+<set=10>- Attack, Defense, Magic Attack, Attack Rating, Adventure Points, Total Experience, HP/MP and
+<set=18>Resistances.
+<set=10>- PK Status and PVP Score
+<set=10>- Display current/Max HP and MP
+<set=10>- Display Resistances Resistance against fire, lightning, ice, curse, poison, and physical resistance
+}
+
+code 2
+{
+<center>- Increasing Attributes through Stat Points - 
+
+- <color=A49FD3>Strength</color>
+<set=20><color=B6F2B1>Physical Melee Attack</color> : Increases melee attack power
+     
+- <color=A49FD3>Dexterity</color>
+<set=20><color=B6F2B1>Physical Range Attack</color> : Increases the power of physical range attacks
+<set=20><color=B6F2B1>Attack rate</color> : Affects the rate of successful attacks
+<set=20><color=B6F2B1>Block rate</color> : Affects the rate of successfully blocking an attack
+<set=77>(Blocks all damage; attacker momentarily stops attacking)
+<set=20><color=B6F2B1>Guard rate</color> : Affects the rate of successfully guarding against an attack
+<set=82>(Blocks partial damage; attacker keeps attacking)
+
+- <color=A49FD3>Health</color>
+<set=20><color=B6F2B1>Physical defense</color> : Reduces physical damage.
+<set=20><color=B6F2B1>HP</color> : Affects maximum HP
+
+- <color=A49FD3>Spirit</color>
+<set=20><color=B6F2B1>Magic attack</color> : Affects power of magical attacks
+<set=20><color=B6F2B1>MP</color> : Affects maximum MP
+}
+
+code 3
+{
+<color=6DCFF6>> Raising Stat Points</color>
+
+<set=20><img screen=Helper index=212 width=140 height=280>
+<set=170>- You will gain <color=A49FD3>5 Stat points</color> each time your character levels.
+<set=178>Open the Character Informartion window (<color=FFF568>C</color>) and click on the
+<set=178><color=FFF568>"Stats"</color> buttons to open the assignment screen.
+
+
+<set=178>On the assignment screen, click on the <color=FFF568>+</color> or <color=FFF568>-</color> buttons to
+<set=178>raise or lower a desired stat. You will see a preview of
+<set=178>effects below.
+
+<set=178>Click on the <color=FFF568>"Apply"</color> button accept changes. Once you have
+<set=178>confirmed your changes, you cannot change them back!
+}
+
+</cate>
+
+
+<cate> 2104
+
+code 1
+{
+<img screen=Helper index=60 width=172 height=309>
+<set=190><color=A49FD3>- Weapon Swap Button (TAB)</color>
+<set=190>   : Each character can equip 2 sets of weapon and shield
+<set=190>     and swap the settings.
+
+<set=190><color=A49FD3>- Inventory 1 and 2</color>
+<set=190>   : Place items are stored
+
+<set=190><color=A49FD3>- Inventory (Storing items)</color>
+<set=190>   : Place where items are stored
+<set=190>   : The space that can store items are differed by
+<set=190>     size of the item.
+
+<set=190><color=A49FD3>- Dekaron Money</color> : unit DIL
+
+<set=190><color=A49FD3>- Throw out button</color> : throw DIL out on the ground.
+}
+
+</cate>
+
+
+<cate> 2105
+
+code 1
+{
+<img screen=Helper index=20 width=218 height=295>
+<set=230><color=A49FD3>- Skill Icon</color>
+<set=230>   : Move the mouse over to display the skill info.
+
+<set=230><color=A49FD3>- Skill Level</color>
+<set=230>   : It will be displayed the upper corner of each skill, 
+<set=230>     displaying the current skill level. If you click
+<set=230>     the "<color=FFF568>+</color>" button with the mouse, each click will
+<set=230>     raise 1 level.
+
+<set=230><color=A49FD3>- Skill Tree</color>
+<set=230>    : Skill icons are arranged in shape of a tree, 
+<set=230>      so that you can preview which skill can be 
+<set=230>      learned next. 
+
+<set=230><color=A49FD3>- Skill Points</color>
+<set=230>   : Every time a character raises 1 level, it
+<set=230>     receives 1 skill point. You can check how many
+<set=230>     skill points you have by the skill points 
+<set=230>     displayed at the bottom of skill window.
+
+<color=ED5157>* You cannot learn a skill if there aren't any skill points left.</color>
+}
+
+code 2
+{
+<color=6DCFF6>> Learning a Skill</color>
+
+<img screen=Helper index=120 width=320 height=297>
+<set=260>(1) Go to the skill master of your class,
+<set=260>     see if you meet the required level of the 
+<set=260>     skill book, and purchase it.
+
+
+
+<set=260>(2) Move the mouse over the skill you want
+<set=260>     to learn in the inventory window (<color=FFF568>I</color>) and  
+<set=260>     right click on it.
+
+
+
+<set=260>(3) Once you have learned it, a message will
+<set=260>     pop up and will pop up and you will see
+<set=260>     that the skill has been activated in the 
+<set=260>     skill window (<color=FFF568>K</color>).
+}
+
+code 3
+{
+<color=6DCFF6>> Skill Level Up</color>
+
+   <img screen=Helper index=213 width=125 height=295>
+
+<set=180>- Open the skill window and click on button of the skill
+<set=180>  you wish to raise.
+
+<set=180>- Once you click on "<color=FFF568>+</color>" button, a window will pop up,
+<set=180>  and click "<color=FFF568>confirm</color>" to level up that skill.
+
+<set=180>- You can confirm the leveled up skill by moving the
+<set=180>  curse over to that skill.
+}
+
+code 4
+{
+<color=6DCFF6>> Setting the Skill Slot</color>
+
+<img screen=Helper index=121 width=171 height=290>
+<set=210>    (1) Left click on the skill icon
+
+
+
+
+
+
+<set=210>    (2) Move the skill icon to the skill slot and
+<set=210>          insert it
+
+
+
+
+
+<set=210>    (3) Press the shortcut key to use the skill
+}
+
+code 5
+{
+<color=6DCFF6>> Deleting Skill Slot Icons</color>
+
+     - While having the cursor over the skill icon in the skill slot, right click on it to delete
+        from the skill slot window.
+
+<img screen=Helper index=122 width=498 height=80>
+}
+
+code 6
+{
+<color=6DCFF6>> Status on Selected Skill</color>
+
+<img screen=Helper index=130 width=215 height=301><set=225>   - If there is an effect around a skill icon in the slot,
+<set=225>      that skill has been selected and that skill can be
+<set=225>      used.
+
+<set=225>   - When there is no effect, that means the  
+<set=225>      requirements have not met. (Ex.: If you have
+<set=225>      learned a sword skill of Azure Knight and
+<set=225>      equipped it on the slot, but if you haven't
+<set=225>      equipped a sword, you can't use that skill.)
+
+
+
+<set=225>   (1) Equipped dual swords (Effect on Dual Sword
+<set=225>         Skills)
+<set=225>   (2) Equipped a sword (Effect on Sword Skills)
+ 
+}
+
+code 7
+{
+<color=6DCFF6>> Skill Masters</color>
+     - Each class has its own skill master, and the character can purchase skill books from the
+       skill master to learn skills.
+<color=6DCFF6>> Names and Locations of Skill Masters</color>
+
+       <img screen=Helper index=131 width=155 height=275><set=235>       <color=A49FD3>- Braiken Castle -</color>
+<set=240>Class | Name of Skill Master
+<set=220>(1) Azure Knight<set=330>: <color=FFF568>Duncan</color>
+<set=220>(2) Segita Hunter<set=330>: <color=FFF568>Tanesia</color>
+<set=220>(3) Incar Magician<set=330>: <color=FFF568>Yauze</color>
+<set=220>(4) Vicious Summoner<set=330>: <color=FFF568>Ingrid</color>
+<set=220>(5) Segnale<set=330>: <color=FFF568>Amie</color>
+
+
+<set=235>       <color=A49FD3>- Loa Castle -</color>
+<set=240>Class | Name of Skill Master
+<set=220>(1) Azure Knight<set=330>: <color=FFF568>Judiana</color>
+<set=220>(2) Segita Hunter<set=330>: <color=FFF568>Bruna</color>
+<set=220>(3) Incar Magician<set=330>: <color=FFF568>Eloi</color>
+<set=220>(4) Vicious Summoner<set=330>: <color=FFF568>Giovanni</color>
+<set=220>(5) Segnale<set=330>: <color=FFF568>Valerie</color>
+}
+
+</cate>
+
+
+<cate> 2106
+
+code 1
+{
+<center><color=A49FD3>- You can play cooperatively with other users by playing in a party. - </color>
+
+<color=6DCFF6>> Forming a Party</color>
+
+<img screen=Helper index=160 width=188 height=279><set=220>(1) Press <color=FFF568>P</color> key or click on the party icon to pop up
+<set=220>      the party window.
+                 
+<set=220>(2) Click on "<color=FFF568>Create Party</color>" button, and you can 
+<set=220>      enter the party's name on the window that pops
+<set=220>      up.
+
+<set=220>(3) At this time, you can set the item distribution
+<set=220>      method, which are "<color=FFF568>normal, sequential, free,</color>
+<set=220>      <color=FFF568>and random</color>".
+
+<set=220>(4) After you have created a party, left click on the 
+<set=220>      character you wish to invite. Then, press "<color=FFF568>></color>"
+<set=220>      button to openthe interactive menu, and click on
+<set=220>      the party button to send invitation to the user.
+}
+
+code 2
+{
+<center><color=A49FD3>- You can play cooperatively with other users by playing in a party. - </color>
+
+<color=6DCFF6>> Forming a Party</color>
+
+<img screen=Helper index=161 width=180 height=278><set=210>(5) Once the user accepts the party invitation,
+<set=210>      information such as the character's name will be
+<set=210>      displayed in party window. 
+<set=210>      Character name, class, level, current location, and
+<set=210>      current HP will be displayed.
+<set=210>      Also, the party leader's name will be displayed in
+<set=210>      yellow, indicated as the leader.
+
+<set=210>(6) The leader can appoint the next leader.
+<set=210>      if the leader has quit the game without appointing, 
+<set=210>      next leader will be selected automatically.
+
+<set=210>(7) Party leader can expel members by clicking the "<color=FFF568>X</color>" 
+<set=210>      button on the right side of member's name, and
+<set=210>      members can quit the party by "<color=FFF568>Quit Party</color>" button.
+ 
+<set=210>(8) After creating the party, you can press the party  
+<set=210>      tab on the chat window to chat among the
+<set=210>      members.
+}
+
+code 3
+{
+<center><color=A49FD3>- You can play cooperatively with other users by playing in a party. -</color>
+
+<color=6DCFF6>> Item Distribution among Party</color>
+     : After creating the party, the leader can se the method for item distribution.
+ 
+       - Normal : A member that has dealt most damage to the monster will be assigned to the item.
+       - Sequential : When a member picks up an item, the item will be distributed in order of the
+<set=90>members in the party window.
+       - Free : When a member picks up an item, the item will be distributed to that user.
+       - Random : When a member picks up an item, the item will be distributed randomly to the
+<set=80>members.
+
+
+<center><color=ED5157>* Item distribution method can be changed by the leader anytime.</color>
+}
+
+</cate>
+
+
+<cate> 2107
+
+code 1
+{
+<color=6DCFF6>> Receiving the quest</color>
+   : You need to go to NPC's that have "<color=FFF568>scroll</color>" effects on their heads.
+
+<img screen=Helper index=75 width=156 height=183>
+
+
+<set=180>   <color=6DCFF6>> Accepting Quest</color>
+<set=180>      : Once you click on a NPC with quests, list of available
+<set=180>        quests will show up on the bottom of conversation
+<set=180>        window, and you can accept the quest to receive it.
+}
+
+code 2
+{
+<color=6DCFF6>> Confirming Quest</color>
+   : Once you accept the quest, the objective and rewards of the quest will be displayed in the
+     quest window.
+
+
+                <img screen=Helper index=62 width=313 height=183>
+}
+
+code 3
+{
+<color=6DCFF6>> Quest Journal</color>
+   : Once you complete a quest, you can click on the quest journal tab on the bottom of quest
+     window to check on it.
+
+         <img screen=Helper index=162 width=368 height=214>
+}
+
+</cate>
+
+
+<cate> 2108
+
+code 1
+{
+
+<img screen=Helper index=74 width=161 height=216><set= 180>- <color=A49FD3>Options</color>
+<set= 190>: Settings for graphics, sound and attack modes
+
+<set= 180>- <color=A49FD3>Back to Character Selection</color>
+<set= 190>: Return to Character Selection Screen
+
+<set= 180>- <color=A49FD3>Back to login</color>
+<set= 190>: Return to the log-in screen
+
+<set= 180>- <color=A49FD3>Exit to Desktop</color>
+<set= 190>: Quit the game and return to Windows
+
+<set= 180>- <color=A49FD3>Cancel (ESC)</color>
+<set= 190>: Return to Game 
+}
+
+code 2
+{
+
+<img screen=Helper index=100 width=186 height=274><set=200><color=6DCFF6>> Graphics Settings</color>
+	
+<set=210>- <color=A49FD3>Brightness slider</color>
+<set=210>- <color=A49FD3>Set Resolution</color>
+<set=210>- <color=A49FD3>Window Mode Checkbox<color>
+<set=220>: Switch windowed or full screen
+<set=210>- <color=A49FD3>Effects Checkboxes</color>
+<set=220>: Cloud Effect
+<set=220>: Blood
+<set=220>: Reflection
+<set=220>: Censor blood and screams
+<set=210>- <color=A49FD3>Shadow Effect</color> (L/M/H)
+<set=210>- <color=A49FD3>Water Effect</color> (L/M/H)
+<set=210>- <color=A49FD3>Tracer Effect</color>
+<set=220>: [None/Character/All]
+
+}
+
+code 3
+{
+
+<img screen=Helper index=101 width=186 height=274><set=200><color=6DCFF6>> Sound</color>
+	
+<set=210>- <color=A49FD3>MP3 Player (checkbox)</color>
+<set=220>: Adjust Volume
+<set=210>- <color=A49FD3>Background Sound Slider</color>
+<set=220>: Mute
+<set=210>- <color=A49FD3>Sound FX Slider</color>
+<set=220>: Mute
+
+}
+
+code 4
+{
+<img screen=Helper index=110 width=186 height=274><set=200><color=6DCFF6>> Game</color>
+	
+<set=210>- <color=A49FD3>Control Type Checkboxes</color>
+<set=220>: Set control Type A or Type B
+
+
+<set=210>- <color=A49FD3>Social Setting Checkboxes</color>
+<set=220>: Block Trade
+<set=220>: Block Party Invitation
+<set=220>: Block Guild Invitation
+<set=220>: Block Friend Invitation
+<set=220>: Block Duels [PvP]
+
+
+
+<img screen=Helper index=181 width=116 height=48>
+}
+
+</cate>
+
+
+<cate> 2109
+
+code 1
+{
+<color=6DCFF6>> Purchasing Items</color>
+     - Normal : Click on the item to purchase, enter quantity, and press "<color=FFF568>Yes</color>" button to put in
+                      the inventory.
+     - Auto Purchase : Right-click on the item to automatically store in the inventory.
+
+<img screen=Helper index=175 width=440 height=194>
+
+
+
+
+
+
+
+
+
+
+
+
+<color=6DCFF6>> Selling Items</color>
+     - Click and drop items in the inventory to sell them.
+}
+
+</cate>
+
+
+<cate> 2110
+
+code 1
+{
+<color=6DCFF6>> Requesting 1:1 Trades</color>
+     - Left-click on the user you wish to trade with and press the icon that pops up next to the
+       character name. Then, press "<color=FFF568>Trade</color>" to send trade request.
+
+<color=6DCFF6>> Trade Request Message</color>
+     - The user has to approve the request to start the 1:1 trade.
+
+     - Once the user approves request, insert the item you wish to trade on the trade window.
+
+     - Trade Item : Click the item to trade and move it to trade window.
+     
+     - Trade DIL  : Click "<color=FFF568>Send</color>" button to enter the amount to send,
+                           and press "<color=FFF568>Confirm</color>" button.
+
+     - Check the item on the trade window, and if it is the correct item, press the "<color=FFF568>Confirm</color>"
+        button. The trade will be successful when both party presses "<color=FFF568>Confirm</color>" button.
+       
+     - To cancel the trade, press "<color=FFF568>Cancel</color>" button.
+
+     - A message will pop up notifying that the trade was successful.
+
+     - Please make it a habit to check on the items before you press "<color=FFF568>Confirm</color>".
+}
+
+</cate>
+
+
+<cate> 2111
+
+code 1
+{
+<color=6DCFF6>> Stash</color>
+     - You can store items or DIL in the stash.
+
+
+                           <img screen=Helper index=33 width=246 height=140>
+
+
+
+
+
+
+
+
+
+
+<color=6DCFF6>> Setting Password for Stash</color>
+     - Click on the key-shaped button and enter the password to safely store items.
+}
+
+</cate>
+
+
+<cate> 2113
+
+code 1
+{
+<color=6DCFF6>> Reinforcing Items</color>
+
+<img screen=Helper index=140 width=142 height=300><set=170><color=A49FD3>* [Socket Mixture]fortification</color>
+
+<set=180>1. You need a socket item and item to insert the socket 
+<set=180>     in the inventory.
+
+<set=180>2. Click on the socket item, and drop it on the item with
+<set=180>     sockets. "<color=FFF568>Do you wish to fortify the item?</color>" message
+<set=180>     will pop up.
+
+<set=180>3. Press ¡°<color=FFF568>Accept</color>¡± button to see the fortified item.
+
+
+
+<set=150><color=ED5157>* Warning</color> : You may fortify the item as many times as number of
+<set=210>sockets, but you cannot take the socket item out once
+<set=210>inserted.
+<set=210>Also, you cannot fortify items with items like accessories
+<set=210>besides the socket item.
+}
+
+code 2
+{
+<color=6DCFF6>> Effects from item Fortification</color>
+
+  <color=A49FD3>* Effects from [Socket Mixture]Fortification</color>
+
+<img screen=Helper index=141 width=240 height=246><set= 254>- When you insert socket items on
+<set= 254>   weapons(including shields), various effects
+<set= 254>   the item.
+
+<set= 254>- If you insert socket items that have attributes
+<set= 254>   of ice, fire, lightning, curse, and poison on
+<set= 254>   the weapon, colored effects in response to
+<set= 254>   each attribute will occur.  
+
+<set= 254>- However, you need to insert the maximum
+<set= 254>  number of sockets to see the effect. 
+}
+
+</cate>
+
+
+<cate> 3101
+
+code 1
+{
+<color=6DCFF6>> Combo System</color>
+     - There will be 2 ~ 5 hit combos for weapon types, and each hit will have increased damage.
+
+<color=6DCFF6>> Factors that Interrupt the Combo</color>
+     - Damage : If the opponents attacks and you get damaged, the combo will be interrupted.
+     - Block : If the opponent blocks your attack, and if you block opponent's attack, the combo will
+<set=55>be interrupted.
+     - Guard : If you guard the opponent's attack, the combo will be interrupted.
+                   (Not when the opponent guards your attack)
+}
+
+</cate>
+
+
+<cate> 3102
+
+code 1
+{
+<color=6DCFF6>> Defeat</color>
+     - Effect : The opponent will be pushed back and will not be able to attack for a moment.
+     - Frequency of Occurrence : The opponent will be pushed back farther if the damage is
+<set=155>greater. The maximum distance to be pushed back differs from
+<set=155>monsters.
+
+
+<img screen=Helper index=42 width=211 height=201>   <img screen=Helper index=43 width=211 height=201>
+}
+
+</cate>
+
+
+<cate> 3103
+
+code 1
+{
+<color=6DCFF6>> Blocking</color>
+    - Defender : When you are attacked, blocking will happen in certain rate, and it will 
+<set=75>completely  cancel all damage and make time to attack or flee.
+    - Attacker : When the opponent blocks your attack, your attack will be interrupted, and
+<set=70>you will have higher chance to be attacked.
+    - Frequency of Occurrence : This is affected by dexterity and item options.
+
+                          <img screen=Helper index=31 width=243 height=208>
+}
+
+</cate>
+
+
+<cate> 3104
+
+code 1
+{
+
+<img screen=Helper index=50 width=200 height=253><set=220><color=6DCFF6>> Guard</color>
+<set=230>- Defender : When you are attacked, guarding will
+<set=295>happen in certain rate, and it will cancel
+<set=295>out some damage.
+<set=230>- Attacker : Attacker's combo will continue, but it
+<set=290>will inflict lower damage.
+<set=230>- Frequency of Occurrence : This is affected by
+<set=370>dexterity and item
+<set=370>options.
+}
+
+</cate>
+
+
+<cate> 3105
+
+code 1
+{
+<color=6DCFF6>> Shield</color>
+     - Even though a character may have a shield, it does not always affect the defense.
+    
+     - You can receive the shield's effects depending on the frequency of occurrence.
+    
+     - Effect : All of the shield's ability will be effective.
+}
+
+</cate>
+
+
+<cate> 3106
+
+code 1
+{
+<color=6DCFF6>> Critical</color>
+     - Effect : It happens in certain rate, and the attacker's damage will increase for instantly.
+     
+     - Frequency of Occurrence : This is affected by item options.
+}
+
+</cate>
+
+
+<cate> 3107
+
+code 1
+{
+<color=6DCFF6>> What is an Individual Shop?</color>
+      It is a system that sells items a user possesses that are sellable at user's desired price.
+
+<color=6DCFF6>> Using the Individual Shop</color>
+
+<img screen=Helper index=22 width=235 height=163><set=235>        (1) First, press the individual shop icon on the
+<set=235>              bottom of the screen, and the shop and
+<set=235>              inventory window will be opened.
+<set=235>              At this time, the individual shop is getting
+<set=235>              ready, and "<color=FFF568>Preparing the shop</color>" message
+<set=235>              will show on top.
+
+
+<set=235>        (2) Insert the sellable item from the inventory
+<set=235>              window to shop window.
+}
+
+code 2
+{
+<color=6DCFF6>> Using the Individual Shop</color>
+<img screen=Helper index=150 width=210 height=300>
+<set=220>  (3) Once price window opens, enter the amount you
+<set=220>        wish to sell for, and press confirm. The item
+<set=220>        should move to the individual shop window.
+<set=220>        Move the cursor over to the item you are selling,
+<set=220>        and it should show up exactly as the item on
+<set=220>        the regular shop.  
+
+
+
+<set=220>  (4) Enter the shop name, and open the shop.
+<set=220>        "<color=FFF568>Now selling</color>" message will pop up on top.
+<set=220>        If you have not entered the shop name and 
+<set=220>        opened it, it will show up as
+<set=220>        "<color=FFF568>[character name]'s shop</color>".
+}
+
+code 3
+{
+<color=6DCFF6>> Using the Individual Shop</color>
+<img screen=Helper index=151 width=188 height=260>
+<set=200>(5) When you press "<color=FFF568>open shop</color>" button, the
+<set=200>      character will sit down and the shop will open.
+
+<set=200>(6) Once the item is sold, the DIL you received will
+<set=200>      be displayed on the profit window. 
+<set=200>      When you close the shop and press "<color=FFF568>retrieve</color>",
+<set=200>      The DIL will enter the inventory.
+
+<set=200>(7) After selling items, pressing "<color=FFF568>Close Shop</color>" button
+<set=200>      will return the shop window to preparing status.
+<set=200>      You can then get ready to open the shop again.
+
+<set=200>(8) The maximum number of items you could sell is <color=FFF568>10</color>. 
+
+
+
+
+<color=ED5157>* You cannot move while having the shop opened or buying at the shop.</color>
+<color=ED5157>* You can only open the individual shops in the castle.</color>
+}
+
+</cate>
+
+
+<cate> 3108
+
+code 1
+{
+<color=6DCFF6>> Resetting the Skills</color>
+
+<img screen=Helper index=170 width=213 height=282><set=220>  (1) Visit each skill master, and select the skill reset
+<set=220>       menu in the conversation window.
+
+<set=220>  (2) Once you select the skill reset menu, a window
+<set=220>       will pop up. On the skill reset window, there will
+<set=220>       be skill points to be reset, remaining times and
+<set=220>       the cost reset. Selecting "<color=FFF568>Yes</color>" will reset the
+<set=220>       skills.
+
+<set=220>  (3) Once the reset is successful, 
+<set=220>       "<color=FFF568>Skills have been reset</color>" message will pop up.
+
+
+
+<set=220>  <color=ED5157>* Warning : You are limited to reset skills only once.</color>
+}
+
+</cate>
+
+
+<cate> 3109
+
+code 1
+{
+<color=6DCFF6>> Guild System</color>
+     - With this system, the master can recruit members and communicate with members.
+       Also, through the siege battles, guilds can occupy castles and there will be competitions
+       between guilds.
+
+<color=6DCFF6>> Creating a Guild</color>
+    - To create a guild, you need to be level 50 or higher, and spend 1,000,000 DIL.
+
+<img screen=Helper index=142 width=188 height=177>(1) Visit the NPC guild master in each castle, and select
+<set=210>"<color=FFF568>create guild</color>".
+
+<set=190>(2) The guild name window will pop up.
+<set=210>Enter the desired name, and press confirm to
+<set=210>create the guild.
+
+<set=190>(3) At this time, up to 20 letters are permitted, and
+<set=210>you will be successful as long as the name has not
+<set=210>be taken already.
+}
+
+code 2
+{
+<color=6DCFF6>> Creating Guild Emblem</color>
+    - To create or modify the guild emblem, you need 100,000 DIL.
+
+<img screen=Helper index=143 width=219 height=28>(1) Click on the NPC guild master, and select
+<set=240>guild emblem menu.
+<img screen=Helper index=144 width=188 height=120>
+
+     
+<set=220>(2) After the window pops up, select the background
+<set=240>and figure and press "<color=FFF568>register</color>".
+
+
+            <img screen=Helper index=104 width=102 height=144>
+<set=220>(3) After creating the guild emblem, you should see
+<set=240>the selected emblem and guild name applied on
+<set=240>top of the character name.
+}
+
+code 3
+{
+<color=6DCFF6>> Inviting Guild Members</color>
+
+
+<img screen=Helper index=132 width=203 height=28><set=220>(1) Select the user you wish to invite, and click on
+<set=240>guild invitation menu on the top menu.
+  
+
+<img screen=Helper index=133 width=162 height=95><set=220>(2) If the selected user is not any guild, the
+<set=240>invitation window will pop up on the
+<set=240>user's screen.
+
+
+
+
+<img screen=Helper index=134 width=203 height=48><set=220>(3) Once the user accepts the invitation, the user
+<set=240>will be a member. 
+}
+
+code 4
+{
+<color=6DCFF6>> Basic Function of Guild</color>
+     - The shortcut key for guild is "<color=FFF568>G</color>", and you can press the party button on the bottom of
+        the screen and select guild tab also.
+     - The menu is divided as manage/function/user.
+     - Current position/donate adventure pts/battle status/view info will be configured later.
+
+<color=6DCFF6>> Setting Guild Authorities</color>
+     - You can edit names of ranks and set their authorities.
+
+
+<img screen=Helper index=103 width=174 height=158>
+
+
+                                                            (1) Select rank to edit
+
+                                                            (2) Set names and authorities
+}
+
+code 5
+{
+<color=6DCFF6>> Guild Announcement Function</color>
+     - This function lets you register and edit announcements.
+
+<img screen=Helper index=135 width=168 height=109>
+<set=180>- Delete : Delete current announcement.
+<set=180>- Register : Register new announcement.
+
+
+
+
+<color=6DCFF6>> Rank Function
+
+<img screen=Helper index=136 width=104 height=130>
+<set=40>- This function gives ranks to guild members.
+<set=40>  You can give ranks to members or appoint the guild master.
+}
+
+code 6
+{
+<color=6DCFF6>> Member Expel Function</color>
+
+     - Expel selected user from the guild.
+
+
+<color=6DCFF6>> Guild Chat Function</color>
+
+    - Dekaron supports guild-only chat window and whisper for communication purposes.
+       Guild chat and whisper will be sent as long as members are connected regardless of server
+       location.
+
+    - Chat Method
+         * Guild Chat : <color=FFF568>#(Things to say)</color>
+         * Guild Whisper : <color=FFF568>'(Member name)(Things to say)</color>
+
+}
+
+code 7
+{
+<color=6DCFF6>> Disbanding a Guild</color>
+     - Disbandment is only possible when number of member besides the master is 0.
+     - You cannot create a guild with same name until 7 days after disbandment.
+ 
+
+<img screen=Helper index=152 width=184 height=170>
+<set=40>(1) Click on NPC guild master.
+
+<set=40>(2) Click "<color=FFF568>guild disbandment</color>".
+
+<set=40>(3) Click "<color=FFF568>Accept</color>" button.
+
+<set=40>(4) A message will be displayed.
+}
+
+</cate>
+
+
+<cate> 3110
+
+code 1
+{
+<color=6DCFF6>> Argate System</color>
+     - This system uses Argate stones, treasure of the Alokenese, to fortify one's armors or
+       weapons.
+
+<color=6DCFF6>> Fortifying Equipments through Argate System</color>
+
+<img screen=Helper index=171 width=173 height=230><set=180>(1) Go to the blacksmith in the castle and selecct 
+<set=200>"<color=FFF568>[Fortify] I'd like to fortify items.</color>" menu
+                                                                     
+                       
+<set=180>(2) After selecting the menu, insert the item you wish to
+<set=200>fortify in the item section, and insert an Argate item
+<set=200>in the ingredient section.
+<set=200>Then, press "<color=FFF568>Fortify</color>" button.
+
+
+<set=180>(3) In the ingredient section, you can additionally insert
+<set=200>other items that increase the chance of success
+<set=200>besides the Copper Argate.
+}
+
+code 2
+{
+
+
+
+<img screen=Helper index=172 width=201 height=47>    (3) Once you press "<color=FFF568>Fortify</color>" button, the gauge window
+<set=230>will be displayed, and the fortification will start.
+                                                            
+                                                                                                                              
+<img screen=Helper index=173 width=198 height=72>     (4) If it was successful, with "<color=FFF568>Upgrade Success!!</color>"
+<set=230>message, another message will be displayed in the 
+<set=230>chat window.
+
+
+<img screen=Helper index=174 width=198 height=73>     (5) If the fortification failed, "<color=FFF568>Upgrade Fail</color>" message
+<set=230>will be displayed along with another message
+<set=230>in the chat window. All items used for fortification
+<set=230>will be destroyed.
+
+
+}
+
+code 3
+{
+<color=6DCFF6>> Regarding the Argate System</color>
+
+
+     - In order to fortify items with the Argate System, you need the item to fortify
+       (armors, weapons), the ingredient (Argate), and DIL.
+
+     - As item's level become higher, the required DIL and chance to fail also increase.
+
+     - Items can be upgraded to <color=FFF568>+9</color>. However, different Argates are needed as the level goes up.
+
+    - When the fortification fails, there are different penalties given to different item level.
+        <color=ED5157>(From level 1~6, the item will return to level 0 when it fails. However, the socket stones and</color>
+         <color=ED5157>their options are not removed.</color>
+         <color=ED5157>From level 7~9, item will be destroyed when it's failed.)</color>    
+      
+     - Argate needed to raise items to level <color=FFF568>+1 ~ +3</color> : <color=A49FD3>Copper Argate</color>
+        Argate needed to raise items to level <color=FFF568>+4 ~ +6</color> : <color=A49FD3>Silver Argate</color> 
+        Argate needed to raise items to level <color=FFF568>+7 ~ +9</color> : <color=A49FD3>Gold Argate</color> 
+}
+
+</cate>
+
+
+<cate> 3111
+
+code 1
+{
+<color=6DCFF6>> What is PK(Player Killing)?</color>
+
+     - This refers to battle between users that happen in the field.
+
+
+<color=6DCFF6>> About PK System</color>
+
+     - <color=FFF568>Helion (Good)</color> : This refers to the users with 0 inclination.
+<set=95>The character name will be displayed in "white."
+
+     - <color=FFF568>Niete (Evil)</color> : This refers to the users with 1 or more inclination points.
+<set=85>The character name will be displayed in red.
+
+     - Battle Status : When attacking Helion user or user in battle status, this status will be
+<set=95>displayed for 30 seconds. The inclination will not go up when you kill users
+<set=95>in this status.
+}
+
+code 2
+{
+<color=6DCFF6>> PK System Status Window (Shortcut : C)</color>
+
+  - To check on PK status, press "<color=FFF568>C</color>" key on keyboard and open Character Status Window.
+
+
+<set=220>(1) Shield : Decided by character's defense, level,
+<set=275>and health
+
+<img screen=Helper index=182 width=210 height=62><set=220>(2) Inclination : A unit that determines Helion and
+<set=295>Niete users, this increases when you
+<set=295>kill Helion users.
+
+<set=220>(3) P   K : Number of times you killed Helion users.
+
+<set=220>(4) P v P : Number of times you killed users in PvP.
+<set=270>(Under construction)
+}
+
+code 3
+{
+<color=6DCFF6>> Regarding the PK System</color>
+
+    (1) How to PK
+         - To attack a Helion (Good) user, use the skill or attack while holding the "<color=FFF568>Ctrl</color>" key.
+         - To attack a  Niete (Evil) user or a user in battle status, it's the same as attacking monsters. 	However, when attacking Niete (Evil) users or users in battle status with range attacks,
+            you need to hold the "<color=FFF568>Ctrl</color>" key if the target is the field.
+            
+    (2) Increase in Inclination
+         - Killing users in battle status and Niete (Evil)users will not increase your inclination.
+         - Killing Helion (Good) users will increase your inclination.
+         - You become a Niete (Evil) user if your inclination is 1 or greater.
+         
+    (3) Decrease in Inclination
+         - Your inclination will decrease in the field as time goes by.
+         - Killing monsters appropriate of your level will decrease your inclination.
+         
+    (4) Battle Status
+         - When you attack a Helion (Good) user, you will be in battle status for 30 seconds.
+         - A user in battle status may be attacked from other users without using the "<color=FFF568>Ctrl</color>" key.
+         - Your inclination will not go up even if you kill a user in battle status.
+}
+
+code 4
+{
+<color=6DCFF6>> Regarding the PK System</color>
+
+    (5) Party
+         - PK among party members is impossible. That means, a party member cannot attack
+            another user who is a Niete (Evil) user or in battle status.
+         - If you use buff skills or healing skills to a party member who is a Niete (Evil) user or in
+            battle stauts, you also become in battle status.
+         - You cannot use buff skills or healing skills to a Niete (Evil) user if you are not in the same
+            party.
+           
+    (6) Niete (Evil) Penalty
+         - You cannot use the teleport through NPC or items.
+         - You cannot use the shop.
+         - You can be attacked like the monsters by Helion users and users in battle status
+         - When respawned in designated place, you are respawned at the area designated for
+            Niete users, instead of the town.
+         - You will be attacked by the guards if you are in their sight.
+         
+    (7) Safety Zone
+         - You cannot PK in the safety zones.
+         - They are Braiken Castle, Loa Castle, Ares area, Morte area, Parka Shrine, and Denebe.
+            (Temporarily)
+}
+
+code 5
+{
+<color=6DCFF6>> Regarding the PK system</color>
+
+    (8) Prison
+         - When a user with certain inclination points dies and respawns at designated place,
+            he/she will be respawned at the prison.
+         - You need to be below certain inclination points to get out of the prison through the NPC.
+         - Normal users can also enter the prison, but they are separated from the zone for
+            Niete(Evil) users.
+
+    (9) Controlling Summoned Creatures
+         - During the PK, the shortcut keys for summoned creatures are changed to
+            "<color=FFF568>Shift + shortcut key</color>".
+         - In order to attack a Helion user with the attack command "<color=FFF568>Shift + Q</color>" you need to hold
+            the Ctrl key and click on the target.
+         - In order to attack a Niete user or user in battle status, press "<color=FFF568>Shift + Q</color>" and click on
+            the target.
+         - When the summoner or summoned creature is attacked by another user, the summoned
+            will not attack automatically. (It will fight back in case of monsters.)
+}
+
+code 6
+{
+<color=6DCFF6>> PK Bail System</color>
+
+    (1) What is the bail system?
+         - It is a method to lower the inclination points. You pay certain DIL to the NPC in the jail
+            and lower the inclination.
+        
+    (2) Using the Bail 
+         - You can lower your inclination by paying DIL to prison guards Bailey and Klaus.
+         - Clicking that NPC will pop up "<color=FFF568>Pay Bail</color>" menu. Click on the menu to pay the bail and your
+            inclination will be lowered by the amount you pay.
+         - If you pay higher price than your current inclination's worth. it will not go down below 0.
+           (The inclination "<color=FFF568>0</color>" refers to the minimum inclination required to get out of the prison.)
+}
+
+</cate>
+
+
+<cate> 3112
+
+code 1
+{
+<color=6DCFF6>> What is the Messenger System?</color>
+
+     - This system was created for more smooth communication between many users that met
+       in the game. You can send messages to users added as friends, or send messages to
+       friends in the same server group. 
+
+<color=6DCFF6>> Using the Messenger System (Shortcut : F)</color>
+
+
+<img screen=Helper index=183 width=210 height=148><set=230>(1) Register Friends
+
+<set=240>- Select and click the character to add, then
+<set=240>  click on the icon that shows next to the
+<set=240>  character name.
+<set=240>  Press "<color=FFF568>Friend</color>" button.
+
+<set=240>- Friend request window pop up in the
+<set=240>  user's screen, and you will be added as friend
+<set=240>  if the user accepts the request.
+}
+
+code 2
+{
+<color=6DCFF6>> Using the Messenger System (Shortcut : F)</color>
+
+
+<img screen=Helper index=184 width=200 height=259><set=210>(2) Friend Status
+
+<set=220>- You can check the status of your registered friend 
+<set=220>  in the friend tab of the messenger window.
+
+<set=220>- Class/character/level/connected channel will be
+<set=220>  displayed.
+<set=220>  ("<color=FFF568>Note</color>" tab and the inbox is under construction.)
+
+<set=220>- If the friend is online, the character name will be
+<set=220>  displayed in white.
+<set=220>  (It will change to yellow if you move the curse over.)
+
+<set=220>- If the friend is offline, the character name will be
+<set=220>  displayed in grey.
+}
+
+code 3
+{
+<color=6DCFF6>> Using the Messenger System (Shortcut : F)</color>
+
+
+<img screen=Helper index=185 width=201 height=260><set=210>(3) Sending Messages
+
+<set=220>- You can send messages only when the friend is
+<set=220>  online.
+<set=220>- Select the friend to send the message and 
+<set=220>  click "<color=FFF568>chat</color>".
+<set=220>- Enter the message on the popped-up chat window.
+
+<set=210>(4) Receiving Messages
+
+<set=220>- Once a message is arrived from a friend, with
+<set=220>  "<color=FFF568>ding-dong</color>" sound effect, the message inbox on
+<set=220>  upper left corner of screen will display the
+<set=220>  number of messages received.
+<set=220>- You can check the message by clicking on it.
+}
+
+</cate>
+
+
+<cate> 3113
+
+code 1
+{
+<color=6DCFF6>> What is a Socket Refining System?</color>
+
+     - It is a system that creates sockets on your items (armors/weapons) to create stronger
+       equipments.
+
+<color=6DCFF6>> Creating Sockets on Equipments</color>
+
+<img screen=Helper index=191 width=214 height=28><set=240>(1) Visit the alchemist in each castle, and select
+<set=260>"<color=FFF568>[Socket Refining] I want to refine sockets</color>".
+
+<img screen=Helper index=192 width=219 height=180>
+
+<set=240>(2) When the socket refining window pops up, 
+<set=260>insert the item you wish to create sockets in
+<set=260>item section, and insert an attribute stone in
+<set=260>the ingredient section. 
+}
+
+code 2
+{
+
+<set=210>(3) Once you press the fortify button, progress gauge
+<img screen=Helper index=193 width=185 height=42><set=230>wwill pop up, and the refining will start.
+<set=230>To increase the chance of success for refining,
+<set=230>you need to enter the stone before you press
+<set=230>"<color=FFF568>Fortify</color>" button.
+
+
+<img screen=Helper index=194 width=185 height=46><set=220><set=210>(4) When you are successful, "<color=FFF568>Upgrade Success!!</color>"
+<set=230>message will pop up, and
+<set=230>"<color=FFF568>You have successfully refined socket</color>".
+<set=230>message will be displayed in chat window.
+                    
+<set=230>If you have failed refining, "<color=FFF568>Upgrade Fail</color>" message
+<set=230>will pop up and the same message will be displayed
+<img screen=Helper index=195 width=185 height=42><set=230>in the chat window. The refining will be finished. 
+<set=230>At this time, you will lost one of the sockets that
+<set=230>was previously there. 
+<set=230>(No changes are made if the item did not have
+<set=230>any sockets.) 
+}
+
+code 3
+{
+<color=6DCFF6>> Regarding the Socket Refining</color>
+
+     - The cost to refine will differ from the item's level or kind.
+     
+     - There are equipments that cannot be refined. (Ex: equipments besides weapons or armors)
+    
+     - Those that cannot be refined will be displayed in red in the Inventory Window.
+
+     - Basic requirements for refining are items to insert socket and the refining cost.
+
+     - If you have not chosen the ingredient, the chance of success will be 20%.
+       (When refining, the refining cost will always be needed.)
+      
+     - If you fail socket refining, items without sockets will stay the same, but items with  
+       sockets will lose the socket that's on top.
+       (If that socket has item already inserted, that item will be lost also.)
+}
+
+code 4
+{
+<color=6DCFF6>> Regarding the Socket Refining</color>
+
+     - You can use normal socket items (attribute stones) for the ingredient. 
+       (Items used as the ingredient will only increase the chance by 3% no matter what their
+       attributes might be.)
+       
+     - You can insert up to 5 socket items in the ingredient section.
+     
+     - You cannot refine an item that has maximum number of sockets.
+     
+     - You cannot insert slot item (rings/necklaces) in the ingredient section.
+}
+
+</cate>
+
+
+<cate> 3114
+
+code 1
+{
+<color=6DCFF6>> What is an Item Shop?</color>
+
+     - This is a system where users can purchase game money "<color=FFF568>Deka</color>" from the Dekaron
+        and use it in the game by purchasing Deka items.
+
+<color=6DCFF6>> About Item Shop UI</color>
+
+<img screen=Helper index=186 width=205 height=200><set=220>(1) Item Shop Divider Tab
+<set=240>- Items are divided by their kinds.
+<set=240>  disposable and functional accessories.
+
+<set=220>(2) Item List
+<set=240>- This shows you the items under the
+<set=240>  selected tab. It displays the item kind and 
+<set=240>  its price in Deka.
+
+<set=220>(3) List Page 
+<set=240>- Use the arrow of list page to see the next
+<set=240>  item list.
+}
+
+code 2
+{
+<color=6DCFF6>> About Item Shop UI</color>
+
+
+<img screen=Helper index=196 width=202 height=248><set=220>(4) Detailed Item Info
+<set=240>- It displays the appearance, name, and
+<set=240>  Deka price of the selected item.
+
+<set=220>(5) Purchase Button
+<set=240>- After selecting desired item, using this
+<set=240>  button will purchase the item into your
+<set=240>  character.
+
+<set=220>(6) Gift Button 
+<set=240>- Using this button will give the item as gift
+<set=240>  to another user's inbox.
+
+<set=220>(7) Item Description Button
+<set=240>- A detailed description about the selected
+<set=240>  item will show up.
+
+<set=220>(8) Current Deka (Game Money)
+}
+
+code 3
+{
+<color=6DCFF6>> Using the Item Shop</color>
+
+
+<img screen=Helper index=197 width=170 height=248>
+<set=40>- On the bottom of menu UI on right side, click on "<color=FFF568>D</color>" icon to pop up the
+<set=40>  item shop window.
+
+
+<set=40>- After selecting a desired item, press the purchase button. 
+<set=40>  When the purchase window pops up, check that it is the correct item.
+
+
+<set=40>- After confirming the item, press the purchase button. Another window will pop up,
+<set=40>  and you can check total charged amount and the balance.
+}
+
+code 4
+{
+<color=6DCFF6>> Using the Item Shop</color>
+
+<set=210>- After pressing purchase, a window asking for 
+<img screen=Helper index=201 width=182 height=249><set=210>  your password will pop up for security purposes.
+
+<set=210>- Entering the password and pressing confirm will
+<set=210>  end all the process for purchasing, and you
+<set=210>  can check about your purchase again with the
+<set=210>  purchase confirmation window that will pop up.
+
+<set=210>- After all process has ended, the Deka item will be
+<set=210>  shown in your inventory window, ready to use.
+
+<set=210>- Sending as gifts will have same process as 
+<set=210>  purchasing, and the item will be sent to the
+<set=210>  user's inbox once all process has been finished.
+}
+
+code 5
+{
+<color=6DCFF6>> Regarding the Item Shop</color>
+
+     - Item shop can be opened anywhere regardless of where the character is.
+        However, please be careful for the character can be attacked or die while the item shop is
+        open.
+     
+     - The item purchased in item shop will belong to that character and cannot be given to others.
+
+     - Items are divided into disposable items and periodic items.
+
+       1) Disposable items : Items that are available for once only. The effect will be shown right
+                                         when you use it, and the item will be gone after usage.
+       2) Periodic Items : There are time limits, and the time limit will be in effect the moment of
+                                     purchase. The item will be disappeared once it reaches the time limit.
+    
+     - For equipment items, the time limit will be in effect even when they are not equipped.
+
+     - The gift is sent to the user right after you press the confirm button, so check the
+        character name before you press it. 
+}
+
+</cate>
+
+
+<cate> 3115
+
+code 1
+{
+<color=6DCFF6>> What is Fishing System?</color>
+
+     - This system lets users use the fishing ability on fishing ground to obtain items (fish, items).        
+       The shortcut key is "<color=FFF568>L</color>".
+
+<color=6DCFF6>> Fishing Terms</color>
+
+<img screen=Helper index=202 width=199 height=190><set=220>(1) Casting
+<set=230>- Refers to the action of fishing.
+
+<set=220>(2) Fighting
+<set=230>- Refers to the process until you catch the fish
+<set=230>  during casting.
+
+<set=220>(3) Baits
+<set=230>- Items that increase the success rate of catching
+<set=230>  during casting.
+}
+
+code 2
+{
+<color=6DCFF6>> How to Fish</color>
+
+<set=180>(1) Receive fishing mastery from NPC fisher, learn it,
+<img screen=Helper index=211 width=148 height=239><set=200>and purchase a fishing rod and equip it.
+<set=200>You can also purchase the baits at this time.
+<set=200>You can right click on them to use right away, or
+<set=200>equip them on the quickslot like potions to use them.
+
+<set=180>(2) The bait increases the chance of catching the fish
+<set=200>while casting, and you need to use it before fishing
+<set=200>to apply the effect
+<set=200>(You can purchase fishing mastery, fishing rod, and 
+<set=200>the bait from the NPC fisher.)
+
+<set=180>(3) On areas where fishing is available, clicking on the
+<set=200>fishing icon will change the mouse pointer in shape of
+<set=200>fishing hook.
+<set=200>Clicking on the fishing ground will begin the fishing.
+}
+
+code 3
+{
+<color=6DCFF6>> How to Fish</color>
+
+
+
+<img screen=Helper index=202 width=199 height=190><set=220>(4) Casting window tells if the fish has or has not
+<set=240>been caught.
+<set=240>When the green bar of casting window reaches
+<set=240>zero, the fishing will be failed. 
+
+
+
+<set=220>(5) If you catch a fish while casting, the casting
+<set=240>window will chance to the fighting window, and
+<set=240>the actual battle will begin.
+}
+
+code 4
+{
+<color=6DCFF6>> How to Fish</color>
+
+<set=220>(6) When the fish has been caught, left-clicking or
+<set=240>holding the space bar will decrease the HP
+<img screen=Helper index=204 width=203 height=204><set=240>of the fish, and letting go of left mouse or
+<set=240>space bar will increase HP of the fish.
+
+
+<set=220>(7) The durability of fishing rod does not decrease   
+<set=240>in normal mode, but when the fish is in repulsive   
+<set=240>mode, the durability as well as fish's HP will
+<set=240>decrease.
+
+
+<set=220>(8) If you manage to pull and let go of the fishing rod 
+<set=240>to make the HP 0, "<color=FFF568>Success</color>" message will be
+<set=240>displayed and the fishing will be successful.
+}
+
+code 5
+{
+<color=6DCFF6>> How to Fish</color>
+
+<img screen=Helper index=205 width=202 height=254><set=220>(9) During fishing, if the durability of fishing rod
+<set=240>becomes 0, the fish moves to farthest right, or
+<set=240>when fishing time becomes 0, "<color=FFF568>Fail</color>" message will
+<set=240>be shown and the fishing will not be successful.
+
+<set=220>(10) Status of the fish is divided into blue and red.
+
+<set=240>- Blue Status : Normal status of the fish,
+<set=240>                       normal attacks will come in.
+
+<set=240>- Red Status : A special attack status due to
+<set=240>                       repulsion of the fish.
+<set=240>                       If you pull on the rod while the 
+<set=240>                       fish is in repulsion, the durability
+<set=240>                       of the fishing rod will decrease 
+<set=240>                       extremely.
+}
+
+code 6
+{
+<color=6DCFF6>> Regarding Fishing</color>
+
+  (1) Fishing can only be used after learning fishing skill.
+        There are total of 4 steps of fishing skills, and the area to fish will become larger as the
+        level goes up.
+ 
+  (2) You can only fish on areas marked as fishing grounds on the map.
+
+  (3) You cannot move while fishing, and you can cancel fishing with <color=FFF568>Esc</color> key.
+
+  (4) To use the bait correctly, you need to use it before the fishing starts to have the effect.
+      (The bait will be in effect for 5 minutes.)
+
+  (5) Fish caught from fishing can be used in substitute for potions.
+
+  (6) Level of the Fish
+        Fish are divided into 5 levels, and you can check the level while fighting by the level
+        indicated next to fish icon. However, there are differences in fish from different fishing
+        ground even though the fish are in same level. 
+
+  (7) Before the fish becomes repulsive, the fish icon in the fighting window will start to shake;
+        users can tell beforehand.
+}
+
+</cate>
+

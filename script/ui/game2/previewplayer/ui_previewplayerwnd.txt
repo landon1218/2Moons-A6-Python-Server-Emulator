@@ -1,0 +1,241 @@
+<window>
+	name			preview
+	enable			true
+	visible			true
+	layer			100
+	rect			-170 -200 171 219
+	titlerect		0 0 341 20
+	alwaysontop		true
+	position		center center
+	<panel>
+		id		pan_bg
+		enable		true
+		visible		true
+		layer		100
+		rect		0 0 341 419		
+		<image>
+			key	none
+			screen	new_itemshop
+			index	6
+		</image>		
+		<label>
+			id		lbl_title
+			enable		true
+			visible		true
+			layer		100
+			rect		28 2 283 14
+			align		center
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		2000 16
+			</title>
+		</label>		
+		<button>
+			id		btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		325 3 13 13
+			sound  0
+			<image>
+				key		none
+				screen		etc_01
+				index		3
+			</image>
+			<image>
+				key		over
+				screen		etc_01
+				index		4
+			</image>
+			<image>
+				key		down
+				screen		etc_01
+				index		5
+			</image>
+		</button>
+		<button>
+			id		btn_ok
+			enable		true
+			visible		true
+			layer		100
+			rect		142 394 56 18
+			sound  		0
+			<image>
+				key 	none
+				screen 	etc_01
+				index 	2
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	16 3
+				text2 		2000 15
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	16 3
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	17 4
+			</title>
+		</button>
+		<button>
+			id		btn_left
+			enable		true
+			visible		true
+			layer		100
+			rect		77 359 24 24
+			sound  0
+			<image>
+				key		none
+				screen		new_itemshop
+				index		8
+			</image>
+			<image>
+				key		over
+				screen		new_itemshop
+				index		9
+			</image>
+			<image>
+				key		down
+				screen		new_itemshop
+				index		10
+			</image>
+		</button>
+		<button>
+			id		btn_right
+			enable		true
+			visible		true
+			layer		100
+			rect		239 359 24 24
+			sound  0
+			<image>
+				key		none
+				screen		new_itemshop
+				index		11
+			</image>
+			<image>
+				key		over
+				screen		new_itemshop
+				index		12
+			</image>
+			<image>
+				key		down
+				screen		new_itemshop
+				index		13
+			</image>
+		</button>
+		<panel>
+			id		pan_zoom
+			enable		true
+			visible		true
+			layer		100
+			rect		100 300 130 90
+			<button>
+				id		btn_zoom_out
+				enable		true
+				visible		true
+				layer		100
+				rect		16 64 17 18
+				sound  0
+				<image>
+					key		none
+					screen		new_itemshop
+					index		20
+				</image>
+				<image>
+					key		over
+					screen		new_itemshop
+					index		21
+				</image>
+				<image>
+					key		down
+					screen		new_itemshop
+					index		22
+				</image>
+				<image>
+					key		disable
+					screen		new_itemshop
+					index		23
+				</image>
+			</button>
+			<button>
+				id		btn_zoom_in
+				enable		true
+				visible		true
+				layer		100
+				rect		109 64 17 18
+				sound  0
+			<image>
+				key		none
+				screen		new_itemshop
+				index		25
+			</image>
+			<image>
+				key		over
+				screen		new_itemshop
+				index		26
+			</image>
+			<image>
+				key		down
+				screen		new_itemshop
+				index		27
+			</image>
+			<image>
+				key		disable
+				screen		new_itemshop
+				index		28
+			</image>
+			</button>
+			<slidebar>
+				id			sld_zoom
+				enable		true
+				visible		true
+				layer		110
+				rect		33 62 76 21
+				min			1
+				max			76
+				minmaxpos	1 	76
+				<panel>
+					id			sld_zoom_bar
+					enable		true
+					visible		true
+					layer		10
+					rect		0 0 22 22
+					moveable	true
+					noneimage	true
+					<image>
+						key		none	
+						screen		new_itemshop
+						index		30
+					</image>
+					<image>
+						key		over
+						screen		new_itemshop
+						index		31
+					</image>
+				</panel>
+			</slidebar>
+		</panel>
+		<panel>
+			id		pan_screen
+			enable		true
+			visible		true
+			layer		100
+			rect		6 25 328 328
+			<image>
+				key		0
+				screen		common
+				color		ffffffff
+				index		65500
+			</image>
+		</panel>
+	</panel>
+</window>

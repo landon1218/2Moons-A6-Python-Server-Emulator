@@ -1,0 +1,8 @@
+,Time,Value,Time,Value,Time,Value,Time,Value,Time,Value
+Alpha,0,0,100,1,200,1,300,1,999,0
+Scale,0,3,100,3,200,3,300,3,999,3
+Ypos,0,0,100,0,200,0,300,0,999,0.5
+Zpos,0,-6,100,-3,200,-2,300,0,999,3
+Time,800,,,,,,,,,
+Criticaltime,1000,,,,,,,,,
+CriticalScale,1.5,,,,,,,,,

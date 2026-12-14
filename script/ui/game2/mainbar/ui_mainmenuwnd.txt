@@ -1,0 +1,471 @@
+<window>
+	name			mainMenuwnd
+	enable			true
+	visible			true
+	layer			100
+	position		inverse inverse
+	rect			0 0 0 0 
+	alwaysontop		true
+	<panel>
+		id			pan_exp
+		enable		true
+		visible		true
+		layer		1
+		intersect	false
+		position 	left bottom
+		rect 		0 -12 956 12 
+		<panel>
+			id			pan_leftbg
+			enable		true
+			visible		true
+			layer		1
+			intersect	false
+			rect		0 0 512 12
+			<image>
+				key		none
+				screen	newMainbar
+				index	81
+			</image>
+			<panel>
+				id			pan_leftgrid
+				enable		true
+				visible		true
+				layer		100
+				intersect	false
+				rect		0 0 512 12
+				<image>
+					key		none
+					screen	newMainbar
+					index	71
+				</image>
+			</panel>
+		</panel>
+		<panel>
+			id			pan_rightbg
+			enable		true
+			visible		true
+			layer		1
+			intersect	false
+			rect		512 0 454 12
+			<image>
+				key		none
+				screen	newMainbar
+				index	82
+			</image>
+			<panel>
+				id			pan_rightgrid
+				enable		true
+				visible		true
+				layer		100
+				intersect	false
+				rect		0 0 454 12
+				<image>
+					key		none
+					screen	newMainbar
+					index	72
+				</image>
+			</panel>
+		</panel>
+		<processbar>	
+			id			exp
+			enable		true
+			visible		true
+			layer		100
+			rect		0 5 956 5	
+			maxsize     956	
+			<image>
+				key		0
+				screen	newMainbar
+				index	61
+			</image>				
+		</processbar>
+	</panel>
+	<panel>
+		id			pan_quickMenu
+		enable		true
+		visible		true
+		layer		1
+		position 	right bottom
+		rect		-174 -63 104 52
+		<button>
+			id			btn_memo
+			enable		true
+			visible		true
+			layer		100
+			rect		0 26 26 26
+			<image>
+				key		none
+				screen	newMainbar
+				index	21
+			</image>
+			<image>
+				key		over
+				screen	newMainbar
+				index	22
+			</image>
+			<image>
+				key		down
+				screen	newMainbar
+				index	23
+			</image>
+		</button>	
+		<button>
+			id			btn_fish
+			enable		true
+			visible		true
+			layer		100
+			rect		26 26 26 26
+			<image>
+				key		none
+				screen	newMainbar
+				index	31
+			</image>
+			<image>
+				key		over
+				screen	newMainbar
+				index	32
+			</image>
+			<image>
+				key		down
+				screen	newMainbar
+				index	33
+			</image>
+		</button>
+		<button>
+			id			btn_party
+			enable		true
+			visible		true
+			layer		100
+			rect		52 26 26 26
+			<image>
+				key		none
+				screen	newMainbar
+				index	41
+			</image>
+			<image>
+				key		over
+				screen	newMainbar
+				index	42
+			</image>
+			<image>
+				key		down
+				screen	newMainbar
+				index	43
+			</image>
+		</button>	
+		<button>
+			id			btn_guild
+			enable		true
+			visible		true
+			layer		100
+			rect		78 26 26 26
+			<image>
+				key		none
+				screen	newMainbar
+				index	51
+			</image>
+			<image>
+				key		over
+				screen	newMainbar
+				index	52
+			</image>
+			<image>
+				key		down
+				screen	newMainbar
+				index	53
+			</image>
+		</button>
+		<button>
+			id			btn_vehicle
+			enable		false
+			visible		true
+			layer		100
+			rect		0 0 26 26
+			<image>
+				key		none
+				screen	newMainbar
+				index	56
+			</image>
+			<image>
+				key		over
+				screen	newMainbar
+				index	57
+			</image>
+			<image>
+				key		down
+				screen	newMainbar
+				index	58
+			</image>
+			<image>
+				key		disable
+				screen	newMainbar
+				index	59
+			</image>
+		</button>
+		<button>
+			id			btn_callpet
+			enable		true
+			visible		true
+			layer		100
+			rect		26 0 26 26
+			<image>
+				key		none
+				screen	newMainbar
+				index	141
+			</image>
+			<image>
+				key		over
+				screen	newMainbar
+				index	142
+			</image>
+			<image>
+				key		down
+				screen	newMainbar
+				index	143
+			</image>
+			<image>
+				key		disable
+				screen	newMainbar
+				index	144
+			</image>
+
+		</button>
+		<button>
+			id			btn_petmenu
+			enable		true
+			visible		true
+			layer		100
+			rect		52 0 26 26
+			<image>
+				key		none
+				screen	newMainbar
+				index	145
+			</image>
+			<image>
+				key		over
+				screen	newMainbar
+				index	146
+			</image>
+			<image>
+				key		down
+				screen	newMainbar
+				index	147
+			</image>
+			<image>
+				key		disable
+				screen	newMainbar
+				index	148
+			</image>
+
+		</button>
+	</panel>
+	<panel>
+		id			pan_menu
+		enable		true
+		visible		true
+		layer		1
+		intersect 	false
+		position 	right bottom
+		rect		-67 -281 67 281
+		<button>
+			id			btn_menu
+			enable		true
+			visible		true
+			layer		100
+			rect		0 248 70 33
+			<image>
+				key		none
+				screen	newMainbar02
+				index	31
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	32
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	33
+			</image>
+		</button>
+		
+		<button>
+			id			btn_inven
+			enable		true
+			visible		true
+			layer		100
+			rect		39 0 52 31
+			<image>
+				key		none
+				screen	newMainbar02
+				index	11
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	11
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	21
+			</image>
+		</button>	
+		<button>
+			id			btn_character
+			enable		true
+			visible		true
+			layer		100
+			rect		39 31 52 31
+			<image>
+				key		none
+				screen	newMainbar02
+				index	12
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	12
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	22
+			</image>
+
+		</button>
+		<button>
+			id			btn_skill
+			enable		true
+			visible		true
+			layer		100
+			rect		39 62 52 31
+			<image>
+				key		none
+				screen	newMainbar02
+				index	13
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	13
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	23
+			</image>
+		</button>	
+		<button>
+			id			btn_quest
+			enable		true
+			visible		true
+			layer		100
+			rect		39 93 52 31
+			<image>
+				key		none
+				screen	newMainbar02
+				index	14
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	14
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	24
+			</image>
+		</button>
+		<button>
+			id			btn_help
+			enable		true
+			visible		true
+			layer		100
+			rect		39 124 52 31
+			<image>
+				key		none
+				screen	newMainbar02
+				index	15
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	15
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	25
+			</image>
+		</button>
+		<button>
+			id			btn_store
+			enable		true
+			visible		true
+			layer		100
+			rect		39 155 52 31
+			<image>
+				key		none
+				screen	newMainbar02
+				index	16
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	16
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	26
+			</image>
+		</button>
+		<button>
+			id			btn_option
+			enable		true
+			visible		true
+			layer		100
+			rect		39 186 67 31
+			<image>
+				key		none
+				screen	newMainbar02
+				index	17
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	17
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	27
+			</image>
+		</button>
+		<button>
+			id			btn_cash
+			enable		true
+			visible		true
+			layer		100
+			rect		0 217 67 31
+			<image>
+				key		none
+				screen	newMainbar02
+				index	18
+			</image>
+			<image>
+				key		over
+				screen	newMainbar02
+				index	18
+			</image>
+			<image>
+				key		down
+				screen	newMainbar02
+				index	28
+			</image>
+		</button>
+	</panel>
+</window>

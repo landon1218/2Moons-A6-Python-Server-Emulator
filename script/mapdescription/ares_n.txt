@@ -1,0 +1,4 @@
+load_map		ares_n.map
+load_object		ares_n.mol
+load_effect		ares_n.mel
+load_attribute		ares_n.mal

@@ -1,0 +1,918 @@
+<window>
+	name			chat
+	enable			true
+	visible			true
+	layer			100
+	position		inverse inverse
+	alwaysontop		true
+	<panel>
+		id			pan_effect
+		enable		true
+		visible		true
+		layer		120
+		intersect 	false
+		position	center top
+		rect		-180 80 350 50
+	</panel>
+	<panel>
+			id			pan_chatwindow
+			enable		true
+			visible		true
+			layer		120
+			intersect 	false
+			position	left bottom
+			rect		0 -350 362 290
+		<panel>
+			id			pan_alpha
+			enable		true
+			visible		false
+			layer		110
+			rect		70 0 164 108
+			<image>
+				key		none
+				screen	chatset
+				index	1
+			</image>
+			<label>
+				id			lbl_titleAlpha
+				enable		true
+				visible		true
+				layer		10
+				align		center
+				rect		28 2 106 14
+				<title>
+					color		ffffffff
+					fontIndex	4
+					text2 		230 9
+				</title>
+			</label>
+			<label>
+				id			lbl_msgAlpha
+				enable		true
+				visible		true
+				layer		10
+				align		center
+				rect		42 29 80 14
+				<title>
+					color		ffffffff
+					fontIndex	2
+					text2 		230 10
+				</title>
+			</label>
+			<slidebar>
+				id			sld_alpha
+				enable		true
+				visible		true
+				layer		10
+				rect		13 53 138 12
+				min			0
+				max			255
+				minmaxpos	12 	126
+				<panel>
+					id			sld_alpha_bar
+					enable		true
+					visible		true
+					layer		10
+					rect		12 0 9 12
+					moveable	true
+					noneimage	true
+					<image>
+						key			none
+						screen		etc_01
+						index		22
+					</image>
+					<image>
+						key			over
+						screen		etc_01
+						index		23
+					</image>
+				</panel>
+				<button>
+					id			sld_alpha_minus
+					enable		true
+					visible		true
+					layer		100
+					type		0
+					rect		0 0 12 12
+					<image>
+						key		0
+						screen	etc_01
+						index	11
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	12
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	13
+					</image>
+				</button>
+				<button>
+					id			sld_alpha_plus
+					enable		true
+					visible		true
+					layer		100
+					type		0
+					rect		126 0 12 12
+					<image>
+						key		0
+						screen	etc_01
+						index	7
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	8
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	9
+					</image>
+				</button>	
+			</slidebar>
+			<button>
+				id			btn_alpha_ok
+				enable		true
+				visible		true
+				layer		100
+				rect		13 83 57 19 
+				align		center
+				<image>
+					key		none
+					screen	etc_01
+					index	2
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	2
+					position	0 3
+					text2		230 11
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	2
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	2
+					position	1 4
+				</title>
+			</button>
+			<button>
+				id			btn_alpha_cancel
+				enable		true
+				visible		true
+				layer		100
+				rect		94 83 57 19 
+				align		center
+				<image>
+					key		none
+					screen	etc_01
+					index	2
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	2
+					position	0 3
+					text2		230 12
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	2
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	2
+					position	1 4
+				</title>
+			</button>
+		</panel>
+		<panel>
+			id		pan_color
+			enable		true
+			visible		true
+			intersect 	false
+			layer		60
+			rect		0 120 344 144
+			<image>
+				key	0
+				screen	common
+				index	1
+				color	80010101
+			</image>
+		</panel>
+		
+		<button>
+			id			btn_mail
+			enable		true
+			visible		false
+			layer		100
+			blink 		true
+			blinktime	500
+			rect		0 94 26 26 
+			
+			<image>
+				key		0
+				screen	chat
+				index	5
+			</image>
+			<image>
+				key		over
+				screen	chat
+				index	6
+			</image>
+			<image>
+				key		down
+				screen	chat
+				index	7
+			</image>			
+			<image>
+				key		blink
+				screen	chat
+				index	6
+			</image>
+		</button>
+		<button>
+			id			btn_messenger
+			enable		true
+			visible		false
+			layer		100
+			blink 		true
+			blinktime	500
+			rect		26 94 26 26 
+			
+			<image>
+				key		0
+				screen	chat
+				index	8
+			</image>
+			<image>
+				key		over
+				screen	chat
+				index	9
+			</image>	
+			<image>
+				key		down
+				screen	chat
+				index	10
+			</image>		
+			<image>
+				key		blink
+				screen	chat
+				index	9
+			</image>
+		</button>
+		<panel>
+			id			pan_back
+			enable		true
+			visible		true
+			intersect 	false
+			layer		90
+			rect		0 120 344 144
+			<button>
+				id			btn_normal
+				enable		true
+				visible		true
+				layer		100
+				align       center
+				rect		0 125 43 19
+				<image>
+					key		none
+					screen	chat
+					index	3
+				</image>
+				<image>
+					key		check
+					screen	chat
+					index	4
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	1
+					position	0 3
+					text2		230 1
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	1
+					position	2 4
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+			</button>
+			<button>
+				id			btn_party
+				enable		true
+				visible		true
+				layer		100
+				align       center
+				rect		43 125 43 19
+				<image>
+					key		none
+					screen	chat
+					index	3
+				</image>
+				<image>
+					key		check
+					screen	chat
+					index	4
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	1
+					position	0 3
+					text2		230 2
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	1
+					position	2 4
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+			</button>
+			<button>
+				id			btn_guild
+				enable		true
+				visible		true
+				layer		100
+				align       center
+				rect		86 125 43 19
+				<image>
+					key		none
+					screen	chat
+					index	3
+				</image>
+				<image>
+					key		check
+					screen	chat
+					index	4
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	1
+					position	0 3
+					text2		230 3
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	1
+					position	2 4
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+			</button>
+			<button>
+				id			btn_guildmember
+				enable		true
+				visible		true
+				layer		100
+				align       center
+				rect		129 125 43 19
+				<image>
+					key		none
+					screen	chat
+					index	3
+				</image>
+				<image>
+					key		check
+					screen	chat
+					index	4
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	1
+					position	0 3
+					text2		230 4
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	1
+					position	2 4
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+			</button>
+			<button>
+				id			btn_pcstore
+				enable		false
+				visible		true
+				layer		100
+				align       center
+				rect		172 125 43 19
+				<image>
+					key		none
+					screen	chat
+					index	3
+				</image>
+				<image>
+					key		check
+					screen	chat
+					index	4
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	1
+					position	0 3
+					text2		230 5
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	1
+					position	2 4
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+			</button>
+			<button>
+				id			btn_alpha
+				enable		true
+				visible		true
+				layer		100
+				align       center
+				rect		215 125 43 19
+				<image>
+					key		none
+					screen	chat
+					index	3
+				</image>
+				<image>
+					key		check
+					screen	chat
+					index	4
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	1
+					position	0 3
+					text2		230 7
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	1
+					position	2 4
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+			</button>		
+			<button>
+				id			btn_logsave
+				enable		true
+				visible		true
+				layer		100
+				align       center
+				rect		258 125 43 19
+				<image>
+					key		none
+					screen	chat
+					index	3
+				</image>
+				<image>
+					key		check
+					screen	chat
+					index	4
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	1
+					position	0 3
+					text2		230 8
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	1
+					position	2 4
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+			</button>
+			<button>
+				id			btn_action
+				enable		true
+				visible		true
+				layer		100
+				align       center
+				rect		301 125 43 19
+				<image>
+					key		none
+					screen	chat
+					index	3
+				</image>
+				<image>
+					key		check
+					screen	chat
+					index	4
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+					fontIndex	1
+					position	0 3
+					text2		230 6
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+					fontIndex	1
+					position	2 4
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+					fontIndex	1
+					position	0 3
+				</title>
+			</button>		
+		</panel>
+		<combobox>
+			id		com_action
+			enable		true
+			visible		true
+			border 		false
+			intersect 	false
+			layer		198
+			rect		246 87 96 19 
+			
+			<iteminfo>		
+				rect 	0 5 96 15
+					
+				<item>
+					index   0
+					data	10
+					string 	50 1
+				</item>
+				<item>
+					index   1
+					data	11
+					string 	50 2
+				</item>
+				<item>
+					index   2
+					data	15
+					string 	50 6
+				</item>
+				<item>
+					index   3
+					data	16
+					string 	50 7
+				</item>
+				<item>
+					index   4
+					data	17
+					string 	50 8
+				</item>
+				<item>
+					index   5
+					data	18
+					string 	50 9
+				</item>
+				<item>
+					index   6
+					data	19
+					string 	50 10
+				</item>
+				<item>
+					index   7
+					data	20
+					string 	50 11
+				</item>
+				<item>
+					index   8
+					data	21
+					string 	50 12
+				</item>
+			</iteminfo>
+			<nodeinfo>
+				selrect		0 0 96 0
+				btnrect		0 0 0 0 				
+				<image>
+					key		board_body
+					screen	chat
+					index	1
+					color	90010101
+				</image>
+			</nodeinfo>		
+		</combobox>	
+		<textbox>
+			id			textview
+			enable		true
+			visible		true
+			layer		100
+			rect		0 120 344 125
+			lineheight	12
+			margin		18 5
+			fonttype	2
+			chattype	1
+			color		FFEDFC00
+			<image>
+				key		0
+				screen	common
+				index	1
+				color	00010101
+			</image>
+			<vscroll>
+				id			textview_scroll
+				enable		true
+				visible		true
+				layer		100
+				rect		0 0 12 101
+				maxvalue	0
+				buttontick  1
+				<panel>
+					id			pan_scrollLine
+					enable		true
+					visible		true
+					intersect 	false
+					layer		20
+					rect		5 0 2 101
+					<image>
+						key 	none
+						screen 	chat
+						index	2
+					</image>
+				</panel>
+				<button>
+					id		textview_scroll_upbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 12
+					type		1
+					<image>
+						key	0
+						screen	etc_01
+						index	19
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	20
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	21
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	18
+					</image>
+				</button>
+				<button>
+					id			textview_scroll_downbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 89 12 12
+					type		1
+					<image>
+						key		0
+						screen	etc_01
+						index	15
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	16
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	17
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	14
+					</image>
+				</button>
+				<panel>
+					id			textview_scroll_bar
+					enable		true
+					visible		true
+					layer		100
+					rect		0 12 12 19 
+					moveable	true
+					noneimage 	true
+					<image>
+						key		none
+						screen	etc_01
+						index	24
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	25
+					</image>
+				</panel>
+			</vscroll>
+		</textbox>	
+		<button>
+			id			btn_help
+			enable		true
+			visible		true
+			layer		101
+			rect		0 221 12 12
+			<image>
+				key		none
+				screen	etc_01
+				index	63
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	64
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	65
+			</image>
+		</button>
+		<button>
+			id			btn_plus
+			enable		true
+			visible		false
+			layer		101
+			rect		0 233 12 12
+			<image>
+				key		none
+				screen	etc_01
+				index	7
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	8
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	9
+			</image>
+		</button>
+		<button>
+			id			btn_minus
+			enable		true
+			visible		true
+			layer		101
+			rect		0 233 12 12 
+			
+			<image>
+				key		none
+				screen	etc_01
+				index	11
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	12
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	13
+			</image>
+		</button>
+		<panel>
+			id		pan_text
+			enable		true
+			visible		false
+			layer		90
+			rect		0 265 344 18
+			<image>
+				key		0
+				screen	etc_01
+				index	78
+			</image>
+			<edit>
+				id			edit_text
+				enable		true
+				visible		true
+				layer		100
+				rect		24 3 320 12
+				maxlength	80
+				font_type	2
+				input_type	0
+				align		over
+				color		ffffffff
+				multiline   	false
+			</edit>	
+			<label>
+				id		lbl_type
+				enable		true
+				visible		true
+				layer		102
+				align		center
+				rect		3 2 14 12
+				<title>
+					color		ffffffff
+					fontIndex	3
+				</title>
+			</label>		
+		</panel>
+	</panel>
+</window>

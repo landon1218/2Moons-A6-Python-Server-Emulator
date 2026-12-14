@@ -1,0 +1,154 @@
+<window>
+	name			buylimititem_msgbox
+	enable			true
+	visible			true
+	modal 			true
+	layer			100
+	rect			0  0 232 157
+	titlerect		0 0 211 26
+	alwaysontop		true
+
+	<panel>
+		id			pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 232 157
+		<image>
+			key	none
+			screen	etc_01
+			index	1
+		</image>
+		
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		50
+			align		center
+			rect		20 2 202 16
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		2001 58
+			</title>
+		</label>
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		211 3 13 13
+			sound  0
+			<image>
+				key			0
+				screen		etc_01
+				index		3
+			</image>
+			<image>
+				key			over
+				screen		etc_01
+				index		4
+			</image>
+			<image>
+				key			down
+				screen		etc_01
+				index		5
+			</image>
+		</button>
+	</panel>
+
+	<label>
+		id			lbl_text
+		enable		true
+		visible		true
+		layer		100
+		align		center
+		input_type	2
+		multiline 	true
+		rect		57 33 110 16
+		<title>
+			color		ffffffff
+			fontIndex	3
+		</title>
+	</label>
+	
+	<label>
+		id			lbl_alert
+		enable		true
+		visible		true
+		layer		100
+		align		center
+		input_type	2
+		multiline 	true
+		rect		19 59 194 30
+		<title>
+			color		ff00ff00
+			fontIndex	3
+			position	0 0
+			text2 		110 270
+		</title>
+	</label>
+
+	<button>
+		id			btn_yes
+		enable		true
+		visible		true
+		layer		100
+		rect		37 132 57 19
+		<image>
+			key			0
+			screen		etc_01
+			index		2
+		</image>
+		<title>
+			state		none
+			color		ff929292
+			fontIndex	4
+			text2		2001 6
+			position	17 3
+		</title>
+		<title>
+			state		over
+			color		ffffffff
+			fontIndex	4
+		</title>
+		<title>
+			state		down
+			color		ff929292
+			fontIndex	4
+		</title>
+	</button>	
+
+	<button>
+		id			btn_no
+		enable		true
+		visible		true
+		layer		100
+		align		center
+		rect		138 132 57 19
+		<image>
+			key			0
+			screen		etc_01
+			index		2
+		</image>
+		<title>
+			state		none
+			color		ff929292
+			fontIndex	4
+			text2		2001 8
+		</title>
+		<title>
+			state		over
+			color		ffffffff
+			fontIndex	4
+		</title>
+		<title>
+			state		down
+			color		ff929292
+			fontIndex	4
+			position	2 2
+		</title>
+	</button>	
+	
+</window>

@@ -1,0 +1,157 @@
+<window>
+	name			system
+	enable			true
+	visible			true
+	layer			100
+	position		center top
+	rect			-82 292 82	503
+	alwaysontop		true
+	
+	<panel>
+		id			pan_system
+		enable		true
+		visible		true
+		layer		99
+		rect		0 0 164	211
+		<image>
+			key		0
+			screen	system
+			index	1
+		</image>
+		<button>
+			id			btn_option
+			enable		true
+			visible		true
+			layer		100
+			align       center
+			rect		33 31 97 16
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 2
+				text2 		2000 10
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 2
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	2 3
+			</title>
+		</button>
+		<button>
+			id			btn_charselect
+			enable		true
+			visible		true
+			layer		100
+			align       center
+			rect		27 64 110 16
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 2
+				text2 		2000 11
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 2
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	2 3
+			</title>
+		</button>
+		<button>
+			id			btn_logout
+			enable		true
+			visible		true
+			layer		100
+			align       center
+			rect		33 97 97 16
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 2
+				text2 		2000 12
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 2
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	2 3
+			</title>
+		</button>
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			align       center
+			rect		33 130 97 16
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 2
+				text2 		2000 13
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 2
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	2 3
+			</title>
+		</button>
+		<button>
+			id			btn_cancel
+			enable		true
+			visible		true
+			layer		100
+			align       center
+			rect		33 163 97 16
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 2
+				text2 		2000 14
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 2
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	2 3
+			</title>
+		</button>
+	</panel>
+</window>

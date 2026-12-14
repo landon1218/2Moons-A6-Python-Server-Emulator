@@ -1,0 +1,4 @@
+load_map		                crevasse.map
+load_object		crevasse.mol
+load_effect		crevasse.mel
+load_attribute		crevasse.mal

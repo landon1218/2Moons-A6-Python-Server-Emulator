@@ -1,0 +1,4 @@
+load_map		haihaff.map
+load_object		haihaff.mol
+load_effect		haihaff.mel
+load_attribute		haihaff.mal

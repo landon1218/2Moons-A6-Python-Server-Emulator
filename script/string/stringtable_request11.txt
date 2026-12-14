@@ -1,0 +1,1160 @@
+<cate> 1450
+code 1
+{
+[Lv 65] The Riot
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Rebellion of Prisoners</color></font>
+
+I don't know why I made it my problem in 
+the first place, but I wasted half my day 
+going to tell Adelio about the prison 
+uprising.
+
+<color=c1c1ff><font=4>Suppressing Prisoner Clay</color></font>
+
+Those things are pretty damn tough, but 
+still, they're no match for yours truly. I 
+kicked ass and took names.  
+
+<color=c1c1ff><font=4>Suppressing the Riot</color></font>
+
+Well, that's that. Another quest 
+completed. Another notch on the old belt.  
+}
+
+</cate>
+
+<cate> 1451
+code 11
+{
+Rebellion of Prisoners
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Riot
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Rebellion of Prisoners
+
+<color=c1c1ff><font=4>Details</color></font>
+The prisoners have rebelled. In order to suppress the prisoners,
+<color=fdb602>Ricardo</color> asked you to go to get help from <color=fdb602>Adelio</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Rebellion of Prisoners</color></font>
+
+I don't know why I made it my problem in the
+first place, but I wasted half my day going to
+tell Adelio about the prison uprising.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+Ah, what should I do?
+Is there anyone that can help me?
+
+
+
+}
+
+code 10001
+{
+Something wrong?
+}
+
+code 10010
+{
+I left my post for a couple drinks with the boys
+and when I came back, there was a full-blown
+riot going down.  If my boss finds out, I'm
+f8cked.  Can you do me a solid?
+
+
+
+}
+
+code 10011
+{
+Sure.
+}
+
+code 10020
+{
+Oh thank you so much.
+Go tell Adelio in the southeast of the prison
+what happened. 
+
+
+
+}
+
+code 10021
+{
+Okay.
+}
+
+code 10022
+{
+No, I won't do it.
+}
+
+code 10030
+{
+Thanks, you're a lifesaver.
+}
+
+code 10040
+{
+I'm so screwed.
+}
+
+code 11000
+{
+We don't much time. Hurry, go to Adelio.
+}
+
+code 20000
+{
+Oh, man.
+There are just too many rebels.
+I can't do this by myself.
+
+
+
+}
+
+code 20001
+{
+I'm here to help.
+}
+
+</cate>
+
+<cate> 1452
+code 11
+{
+Suppressing Prisoner Clay
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Riot
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Suppressing Prisoner Clay
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Adelio</color> has requested you kill 100 Clays in the northeast area
+where the riot is.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Clays.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Rebellion of Prisoners</color></font>
+
+I don't know why I made it my problem in the
+first place, but I wasted half my day going to
+tell Adelio about the prison uprising.
+
+<color=c1c1ff><font=4>Suppressing Prisoner Clay</color></font>
+
+Those things are pretty damn tough, but still,
+they're no match for yours truly.  I kicked ass
+and took names.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Clays.
+}
+
+code 201
+{
+[message]You've killed all Clays.
+}
+
+code 10000
+{
+That lazy son of a bitch Ricardo is always
+pulling sh*t like this.  If we want to quell this
+thing, I'm gonna need you to kill 100 Clays.
+
+
+
+}
+
+code 10001
+{
+Okay.
+}
+
+code 10002
+{
+No.
+}
+
+code 10010
+{
+You'll find them in the northeast of the prison.
+Kill those bastards before it gets out or I'll lose
+my job too!
+}
+
+code 10020
+{
+Then I'm f8cked.
+}
+
+code 11000
+{
+Hurry, for f8ck sake!
+}
+
+code 20000
+{
+You're the best.  Thank you so much.
+
+
+
+}
+
+code 20001
+{
+No problem.
+}
+
+</cate>
+
+<cate> 1453
+code 11
+{
+Suppressing the Riot
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Riot
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Suppressing the Riot
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Adelio</color> told you that <color=fdb602>Ricardo</color> was looking for you.  Adelio wants
+you to go to him.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Rebellion of Prisoners</color></font>
+
+I don't know why I made it my problem in the
+first place, but I wasted half my day going to
+tell Adelio about the prison uprising.
+
+<color=c1c1ff><font=4>Suppressing Prisoner Clay</color></font>
+
+Those things are pretty damn tough, but still,
+they're no match for yours truly.  I kicked ass
+and took names.  
+
+<color=c1c1ff><font=4>Suppressing the Riot</color></font>
+
+Well, that's that. Another quest completed.
+Another notch on the old belt. 
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+Ricardo's been looking for you.  I think he's got
+a little something for you saving his ass.
+
+
+
+}
+
+code 10001
+{
+Okay.
+}
+
+code 10010
+{
+Go talk to him as soon as you can.  
+}
+
+code 11000
+{
+Ricardo has been looking for you.
+Go to him.
+}
+
+code 20000
+{
+Thanks a million.  Take this, it's the least I can
+do.  
+
+
+
+}
+
+code 20001
+{
+No sweat, chief.  
+}
+
+</cate>
+
+<cate> 1460
+code 1
+{
+[Lv 75] Ralph's Request
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+Seems Ralph needs a little cheering up.
+I'll do what I can, but he's kind of a sourpuss.  
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+It was a pretty easy thing to do, just go and
+get the guy a meal and bring it back.
+Can't do any harm and no skin off my back, I
+guess.  
+
+<color=c1c1ff><font=4>Ingredients for the Meal</color></font>
+
+Well, this has certainly turned into a real pain in
+the ass.  I take a gig just running to get a guy
+some food and the next thing you know, I'm
+cutting out livers all f8cking day.  
+
+<color=c1c1ff><font=4>Delivery</color></font>
+
+I'm glad I'm done with this bullsh*t job.  
+}
+
+</cate>
+
+<cate> 1461
+code 11
+{
+A Worn Out Guard
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ralph's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delicious Meal
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Ricardo</color> said that <color=fdb602>Ralph</color> looks worn out as f8ck these days.  He
+asked if youd go see if theres anything you can do for him.  
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+Seems Ralph needs a little cheering up. 
+I'll do what I can, but he's kind of a sourpuss.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+Hmm, one of the guards named Ralph looks
+really tired these days.
+
+
+
+}
+
+code 10001
+{
+Anything I can do for you?
+}
+
+code 10010
+{
+You could go and see if there's anything you
+can do for Ralph.  He's been really down lately.
+
+
+
+}
+
+code 10011
+{
+Okay.
+}
+
+code 10012
+{
+I'm not doing all that great either.
+}
+
+code 10020
+{
+Thanks.  He should be in the south of the
+prison.
+}
+
+code 10030
+{
+I should make some time and visit him myself.
+}
+
+code 11000
+{
+You're still here?
+}
+
+code 20000
+{
+Ricardo sent you?
+
+
+
+}
+
+code 20001
+{
+Yeah, what can I do for ya?
+}
+
+</cate>
+
+<cate> 1462
+code 11
+{
+Delicious Meal
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ralph's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delicious Meal
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Ralph</color> hasn't been able to take a day off for months.
+He wants to eat <color=fdb602>liver stew</color>, and he asked you to go to <color=fdb602>Assam</color> at
+Parca Temple and get it for him.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+Seems Ralph needs a little cheering up.
+I'll do what I can, but he's kind of a sourpuss.  
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+It was a pretty easy thing to do, just go and
+get the guy a meal and bring it back.
+Can't do any harm and no skin off my back, I
+guess.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+I haven't had a day off for f8cking months and
+I've been packing the same lunch the entire
+time.  I'd sell my left nut for some liver stew.
+Assam at Parca Temple makes the best in all
+Haran.  Go get some for me would you?
+
+
+
+}
+
+code 10001
+{
+Sounds easy enough.  
+}
+
+code 10002
+{
+I'm sorry, something just came up.
+}
+
+code 10010
+{
+f8ck, that's great. I can hardly wait.  
+}
+
+code 10020
+{
+Then why the hell did you ask if you could get
+me anything?
+}
+
+code 11000
+{
+Assam is at Parca Temple.
+}
+
+code 20000
+{
+Ralph used to dine with me often before he got
+his job as a prison guard.  I guess he's putting
+in some long damn hours.
+
+
+
+}
+
+code 20001
+{
+Could you make some stew?
+}
+
+</cate>
+
+<cate> 1463
+code 11
+{
+Ingredients for the Meal
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ralph's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Ingredients for the Meal
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Assam</color> at Parca Temple wants you to get him the ingredients for
+the stew.
+He says that the food needs <color=fdb602>50 Laker livers</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/50 livers of Lakers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+Seems Ralph needs a little cheering up.
+I'll do what I can, but he's kind of a sourpuss.  
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+<color=fdb602>Ralph</color> who is working at the prison asked me a
+special favor.  He wanted to eat <color=fdb602>something</color>
+<color=fdb602>delicious</color>, so he asked me to deliver that to him.
+It was a simple task, so I decided to do it.
+
+<color=c1c1ff><font=4>Ingredients for the Meal</color></font>
+
+Well, this has certainly turned into a real  pain
+in the ass.  I take a gig just running to get a
+guy some food and the next thing you know,
+I'm cutting out livers all f8cking day.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 200
+{
+You've collected <COUNT1>/50 livers of Lakers.
+}
+
+code 201
+{
+[message]You've collected all the livers.
+}
+
+code 10000
+{
+I'd love to make it for you, but I'm all out of
+liver.
+
+
+
+}
+
+code 10001
+{
+f8ck, I knew it.  Wheres the liver?
+}
+
+code 10010
+{
+I use Laker livers.  They're known for their
+fragrance and taste.  You can find them in the
+underground prison of the temple.  I make it in
+big batches.  50 Livers ought to do it.
+
+
+
+}
+
+code 10011
+{
+Sigh okay.
+}
+
+code 10012
+{
+50?  f8ck no
+}
+
+code 10020
+{
+Excellent, I'll start getting the other ingredients
+ready.  
+}
+
+code 10030
+{
+Well, then I guess I won't make it.
+}
+
+code 11000
+{
+Doesn't look like you've got the liver I need.
+You'll find Lakers in the underground prison of
+the temple.  
+}
+
+code 20000
+{
+Damn, that was fast.  Just let this simmer for
+awhile and you'll be good to go.
+
+
+
+}
+
+code 20001
+{
+Here are the livers.
+}
+
+code 20010
+{
+Okay. I just have to put these in.
+Hold on.
+..................
+..................
+..................
+
+
+
+}
+
+code 20011
+{
+Thanks.
+}
+
+</cate>
+
+<cate> 1464
+code 11
+{
+Delivery
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Ralph's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delivery
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Assam</color> at Parca Temple has made food for <color=fdb602>Ralph</color>, and he wants
+you to deliver it before it spoils.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>A Worn Out Guard</color></font>
+
+Seems Ralph needs a little cheering up.
+I'll do what I can, but he's kind of a sourpuss.  
+
+<color=c1c1ff><font=4>Delicious Meal</color></font>
+
+It was a pretty easy thing to do, just go and
+get the guy a meal and bring it back.
+Can't do any harm and no skin off my back, I
+guess.  
+
+<color=c1c1ff><font=4>Ingredients for the Meal</color></font>
+
+Well, this has certainly turned into a real pain in
+the ass.  I take a gig just running to get a guy
+some food and the next thing you know, I'm
+cutting out livers all f8cking day.  
+
+<color=c1c1ff><font=4>Delivery</color></font>
+
+I'm glad I'm done with this bullsh*t job.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+I can't give you this because your inventory is
+full.
+}
+
+code 10000
+{
+This might be the best batch I've ever made.
+Get it to Ralph before it goes bad.  
+
+
+
+}
+
+code 10001
+{
+Thank you.
+}
+
+code 11000
+{
+The food is getting cold.  It won't be as good if
+it gets cold.  Get going!
+}
+
+code 12000
+{
+You lost it?  Oh, come on.  Here, this is the last
+of it.
+}
+
+code 13000
+{
+I'm starving!
+}
+
+code 20000
+{
+Wow, this is the best f8cking stew I've ever
+had in my life.
+Thank you.
+Oh... this is...
+
+
+
+}
+
+code 20001
+{
+Here it is. Have a good one.
+}
+
+</cate>
+
+<cate> 1470
+code 1
+{
+[Lv 85] A Guard that Writes Novels
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Guard in Trouble</color></font>
+
+Hollis writes stories in his spare time, but he
+hasn't written anything new for some time, it
+seems.  I wonder what his problem is.
+
+<color=c1c1ff><font=4>Out of Paper</color></font>
+
+Of course the guy only writes on paper made
+from the skin of some gnarly-ass monster.  God
+I hate skinning.  
+
+<color=c1c1ff><font=4>Thanks from Ricardo</color></font>
+
+That bastard better write a story about me
+after all the work I've done for him.  
+}
+
+</cate>
+
+<cate> 1471
+code 11
+{
+Guard in Trouble
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Guard that Writes Novels
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Guard in Trouble
+
+<color=c1c1ff><font=4>Details</color></font>
+Ricardo wants you to go to Hollis and see why he hasnt been
+writing anything new.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Guard in Trouble</color></font>
+
+Hollis writes stories in his spare time, but he
+hasn't written anything new for some time, it
+seems.  I wonder what his problem is.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+One of the guards here is a novelist. 
+Hollis has been writing all kinds of sh*t since he
+got off the bottle.  But I haven't seen anything
+new from him in some time.
+Mind checking in on him to see what's going on?
+
+
+
+}
+
+code 10001
+{
+I guess I have nothing better to do.
+}
+
+code 10002
+{
+Do it yourself.
+}
+
+code 10010
+{
+He works in the west side of the prison.  
+}
+
+code 10020
+{
+But I have to find out what happens next in his
+novel!
+}
+
+code 11000
+{
+Go to Hollis. He's in the west of the prison.
+}
+
+code 20000
+{
+Man, I love to write.  I do, however, have a bit
+of a problem.
+
+
+
+}
+
+code 20001
+{
+Anything I can do?
+}
+
+</cate>
+
+<cate> 1472
+code 11
+{
+Out of Paper
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Guard that Writes Novels
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Out of Paper
+
+<color=c1c1ff><font=4>Details</color></font>
+Hollis needs you to get him 50 sheets of Treguard skin so he can
+use it to write on.  
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/50 sheets of Treguard's skin.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Guard in Trouble</color></font>
+
+Hollis writes stories in his spare time, but he
+hasn't written anything new for some time, it
+seems.  I wonder what his problem is.
+
+<color=c1c1ff><font=4>Out of Paper</color></font>
+
+Of course the guy only writes on paper made
+from the skin of some gnarly-ass monster.  God
+I hate skinning.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 200
+{
+You've collected <COUNT1>/50 sheets of Treguard's skin.
+}
+
+code 201
+{
+[message]You've collected all Treguard's skin.
+}
+
+code 10000
+{
+I'm halfway through my novel and I ran out of
+paper.  Well, not really paper, but Treguard
+skin.  It lasts virtually forever and ink doesn't
+smear on it.  Think you could get me 50 sheets
+of Treguard skin?
+
+
+
+}
+
+code 10001
+{
+Okay.
+}
+
+code 10002
+{
+Nope.
+}
+
+code 10010
+{
+Awesome.  You'll find them in the northeast of
+the prison.  
+}
+
+code 10020
+{
+Then I guess I'll never know how it ends.  
+}
+
+code 11000
+{
+You still haven't gotten them all.
+}
+
+code 20000
+{
+Thank you, thank you.
+Now I can finish my masterpiece!
+
+
+
+}
+
+code 20001
+{
+Here you go.
+}
+
+</cate>
+
+<cate> 1473
+code 11
+{
+Thanks from Ricardo
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Guard that Writes Novels
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Thanks from Ricardo
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Hollis</color> told you to go to <color=fdb602>Ricardo</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Guard in Trouble</color></font>
+
+Hollis writes stories in his spare time, but he
+hasn't written anything new for some time, it
+seems.  I wonder what his problem is.
+
+<color=c1c1ff><font=4>Out of Paper</color></font>
+
+Of course the guy only writes on paper made
+from the skin of some gnarly-ass monster.  God
+I hate skinning.  
+
+<color=c1c1ff><font=4>Thanks from Ricardo</color></font>
+
+That bastard better write a story about me
+after all the work I've done for him.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+Thanks for the help. I really appreciate it.
+Tell Ricardo I'm doing fine and I'm not back on
+the sauce.
+
+
+
+}
+
+code 10001
+{
+Okay.
+}
+
+code 10010
+{
+................(Writing)
+}
+
+code 11000
+{
+Go to Ricardo. 
+}
+
+code 20000
+{
+Glad to hear he's sticking to the path. 
+Here's something for helping me out.
+
+
+
+}
+
+code 20001
+{
+Thank you.
+}
+
+</cate>

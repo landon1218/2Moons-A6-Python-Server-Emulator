@@ -1,0 +1,7019 @@
+# TalkBox 0.9 - 2005.5.25  11:6:18
+
+
+
+
+
+<cate> 0
+
+
+
+code 0
+
+{
+
+What do you want?
+
+
+
+
+
+
+
+}
+
+
+
+code 10
+
+{
+
+You may not equip this skill to the slot.
+
+}
+
+
+
+code 20
+
+{
+
+You cannot relearn a skill that is already learned.
+
+}
+
+
+
+code 100
+
+{
+
+I bid you welcome. My name is Berks,
+captain of this fortress. I am expecting
+much of you.
+
+
+
+
+
+
+
+}
+
+
+
+code 200
+
+{
+
+Nice to meet you. I am Easton, a guard of
+this place.
+
+
+
+
+
+
+
+}
+
+
+
+code 300
+
+{
+
+Nice to meet you. My name is Zarzamus,
+a guard. I want to become like Captain
+Berks.
+
+
+
+}
+
+
+
+code 400
+
+{
+
+Oh! Greetings! You look like a drinker!
+How 'bout drinking with Embarco and I
+'til we knock out?
+
+
+
+
+
+
+
+}
+
+
+
+code 500
+
+{
+
+Welcome to Braiken Castle.
+
+
+
+
+
+
+
+}
+
+
+
+code 600
+
+{
+
+This is the eastern gate of Braiken. You
+will meet forest Ares ahead.
+
+
+
+
+
+
+
+}
+
+
+
+code 700
+
+{
+
+Loa Castle is right on this trail, but you
+have to take a detour to forest Ares
+because of the monsters.
+
+
+
+
+
+
+
+}
+
+
+
+code 800
+
+{
+
+Please be careful of the monsters the
+minute you step out of the outer castle.
+
+
+
+
+
+
+
+}
+
+
+
+code 900
+
+{
+
+Hello, my name is Bilt. I am quite old for
+this kind of job, but I am at my best. It's
+worth it!
+
+
+
+
+
+
+
+}
+
+
+
+code 1000
+
+{
+This is the southern gate of Braiken. It
+leads to Drako Desert.
+
+
+
+
+
+
+
+
+
+}
+
+
+
+code 1100
+
+{
+
+Greetings. My name is Dean.
+Hope we meet again soon.
+
+
+
+
+
+
+
+
+
+}
+
+
+
+code 1200
+
+{
+
+I'm Stephan, guard of northern gate. If
+you are looking for Luxy's shop, it's right
+ahead.
+
+
+
+
+
+
+
+}
+
+
+
+code 1300
+
+{
+
+I am axion, blacksmith of Braiken. What
+do you need?
+
+
+
+
+
+
+
+}
+
+
+
+code 1400
+
+{
+
+I've been selling goods for last 10 years.
+My name is Luxy. Nice to meet you.
+
+
+
+
+
+
+
+}
+
+
+
+code 1500
+
+{
+
+Need to use stash? I'm Holde.
+Just ask me! Visit again soon.
+
+
+
+
+
+
+
+}
+
+
+
+code 1600
+
+{
+
+Hello there!
+My name is Yauz, and I deliver holy
+strength of Elimental.
+Blessings to all brothers and sisters of
+Incar!
+
+
+
+
+
+
+
+}
+
+
+
+code 1700
+
+{
+
+Any donations gladly accepted to this
+poor bum. May twelve gods bless you.
+
+
+
+
+
+
+
+}
+
+
+
+code 1800
+
+{
+
+Welcome, I am the most famous hunter in
+Braiken, Juschni.
+
+
+
+
+
+
+
+}
+
+
+
+code 1900
+
+{
+
+My name is Britten. If you are in need of
+mercenaries, come to me. I'll give you a
+deal.
+
+
+
+
+
+
+
+}
+
+
+
+code 2000
+
+{
+
+Greetings. I am Bebero, a farmer. Pardon
+me, but please do not step on the field.
+
+
+
+
+
+
+
+}
+
+
+
+code 2100
+
+{
+
+Hey, items from Allen are flawless. Wanna
+take a look?
+
+
+
+
+
+
+
+}
+
+
+
+code 2200
+
+{
+
+I'm Nicole. I am not very fond of trading,
+but if you want, I can show you my
+collections.
+
+
+
+
+
+}
+
+
+
+code 2300
+
+{
+
+Hello! I'm Dorothy. You may look around,
+but No IOU's.
+
+
+
+
+
+
+
+}
+
+
+
+code 2400
+
+{
+
+Do you want to learn about sword
+fighting? Then you came to the right
+one! I am Duncan.
+I teach sword at Braiken.
+Sword makes you stronger.
+
+
+
+
+
+
+
+}
+
+
+
+code 2500
+
+{
+
+I'm Tanesia, nice to meet you.
+But do you have the basics as a hunter?
+
+
+
+
+
+
+
+}
+
+
+
+code 2600
+
+{
+
+Greetings, I'm Ingrid. Black Art is not
+easy. Be prepared for some hard training.
+
+
+
+
+
+
+
+}
+
+
+
+code 2700
+
+{
+
+Welcome to this dark place.
+You probably would need my help at the
+Norak cave.
+
+
+
+
+
+
+
+}
+
+
+
+code 2800
+
+{
+
+Who are you? Don't bother me.
+
+
+
+<center>Lasciates ogen speranza,</center>
+
+<center>voi ch'intrate.</center>
+
+
+
+Hahahaha!
+
+
+
+
+
+
+
+}
+
+
+
+code 2900
+
+{
+
+Greetings. Welcome to Denebe.
+
+
+
+
+
+
+
+
+}
+
+
+
+code 3000
+
+{
+
+Hey, greetings. I'm Asray, selling various
+stuff here.
+
+
+
+
+
+}
+
+
+
+code 3100
+
+{
+
+Are you looking for anything?
+You look pretty cold... are you well
+equipped?
+
+
+
+
+
+
+
+}
+
+
+
+code 3200
+
+{
+
+Hey, my name's Rauf. You're amazing...
+walking around in this cold weather.
+
+
+
+
+
+
+
+}
+
+
+
+code 3300
+
+{
+
+Grace of Incar and mercy of Binaelle
+Faray to thee.
+
+
+
+
+
+
+
+}
+
+
+
+code 3400
+
+{
+
+I am guard of Parka Shrine, Maurice. I
+welcome you to Parka Shrine.
+
+
+
+
+
+
+
+}
+
+
+
+code 3500
+
+{
+I am Ricardo. You should not travel
+outside if you care about your life.
+
+
+
+
+
+
+
+}
+
+
+
+code 3600
+
+{
+
+Do you know me? What do you want?
+Don't bother me, Assam, for little things.
+
+
+
+
+
+
+
+}
+
+
+
+code 3700
+
+{
+
+Greetings, my name is Tinto.
+If you need a good stash, then you came
+to the right place.
+
+
+
+
+
+}
+
+
+
+code 3800
+
+{
+
+I truly welcome you to Parka Shrine. This
+shrine is divine especially to magicians.
+Hope you get much out of this place.
+
+
+
+
+
+
+
+}
+
+
+
+code 3900
+
+{
+
+<center>Traveler,</center>
+
+<center>Welcome to my house.</center>
+<center>Many bloody paths may</center>
+<center>lie ahead of you.</center>
+
+<center>But never give up.</center>
+
+<center>For Incar,</center>
+
+<center>for Trieste,</center>
+
+
+
+<center>and for me.</center>
+
+
+
+
+
+
+
+}
+
+
+
+code 4000
+
+{
+
+For Incar!!... you wish. Why do you want
+to become a knight? It's not an easy path.
+But if you are a prepared one, I could
+help you a little.
+My name is Wallace.
+
+
+
+
+
+
+
+}
+
+
+
+code 4100
+
+{
+
+Wind-piercing arrows are beautiful. The
+image of a shooter is also beautiful.
+Isn't archery the most beautiful art?
+
+
+
+
+
+
+
+}
+
+
+
+code 4200
+
+{
+
+Summoner! I know it wasn't easy for you
+to come here...
+but it will get more harder.
+You seem like you can endure it, good
+luck.
+
+
+
+
+
+}
+
+
+
+code 4300
+
+{
+
+Welcome to Loa Castle. I am consul
+Delkador. Do not hesitate to come to me
+if have any trouble.
+
+
+
+
+
+
+
+}
+
+
+
+code 4400
+
+{
+
+It's a beautiful day. Do you see the slums
+ahead? Don't go there. Who knows what
+kind of disease is going on there?
+
+
+
+
+
+
+
+}
+
+
+
+code 4500
+
+{
+
+Hi. I'm not as young as I am! I a lady who
+came here to find true love.
+
+
+
+
+
+
+
+}
+
+
+
+code 4600
+
+{
+
+Hey, Im Loa's best looking man, Yachi.
+Have you seen a pretty thing like me?
+Well, nice to see ya!
+
+
+
+
+
+
+
+}
+
+
+
+code 4700
+
+{
+
+Hello there. Boy, you sure look great. I
+am Dustin, guard of eastern gate of Loa.
+
+
+
+
+
+
+
+}
+
+
+
+code 4800
+
+{
+
+Hello, my name is Fidelio, guarding the
+eastern gate with my mate, Dustin. Look
+forward to seeing you often.
+
+
+
+
+
+
+
+}
+
+
+
+code 4900
+
+{
+
+Greetings, my name is Gino, guard of the
+western gate of Loa. If you are looking for
+Kenneth, you should be able to find him
+over there, on the right direction.
+
+
+
+
+
+
+
+}
+
+
+
+code 5000
+
+{
+
+Hi, I am Sanson. I am a guard for the
+western gate like Gino here. I was born
+and raised at Loa, so I basically know
+everyone here. If you see Fidelio on the
+eastern gate, say hello for me.
+
+
+
+
+
+
+
+}
+
+
+
+code 5100
+
+{
+
+Hello, my name is Gilbert.
+I am guarding the southern gate with my
+friend Mighty.
+Mighty stutters a lot, but he is a good
+friend of mine.
+
+
+
+
+
+}
+
+
+
+code 5200
+
+{
+
+G...Gracing o...of... In..car.
+My n...n..name is M..M..Mi...
+Mighty. N...n...n..i..ce to
+mee....t y....y...y... Nice to
+meet y..you.
+
+
+
+
+
+
+
+}
+
+
+
+code 5300
+
+{
+
+Greetings, I am Hurichel. If you wish to
+go to Morte plain, exit through the
+northern gate.
+
+
+
+
+
+
+
+}
+
+
+
+code 5400
+
+{
+
+I am a guard of northern gate, Rica. Let's
+fight together for the immortal land, Trieste.
+
+
+
+
+
+
+
+}
+
+
+
+code 5500
+
+{
+
+What brings you to this marketplace? Are
+you looking for a blacksmith? This is he,
+my name is Pablos.
+
+
+
+
+
+
+
+}
+
+
+
+code 5600
+
+{
+
+Thanks for visiting Sonia's shop. I won't
+pressure you to buy things; look around!
+
+
+
+
+
+
+
+}
+
+
+
+code 5700
+
+{
+
+Good job for visiting a corner place like
+this...
+My name is Gerrard. If you need to store
+anything, let me know!
+
+
+
+
+
+
+
+}
+
+
+
+code 5800
+
+{
+
+Greetings. If you are a magician, then you
+came to the right place. If you wish to
+become a noble magician, it requires
+mastered skills and strong mentality. I will
+help you.
+
+
+
+
+
+
+
+}
+
+
+
+code 5900
+
+{
+
+Have some money? Let me borrow some.
+If people like you won't help me, then
+who would?
+
+
+
+
+
+
+
+}
+
+
+
+code 6000
+
+{
+
+I am Lobo, a hunter. It's a good day for
+hunting. I should go out to Morte
+grassland to hunt some animals.
+
+
+
+
+
+}
+
+
+
+code 6100
+
+{
+
+Loa castle is so mysterious that it is
+lovely. Almost as much lovely as I,
+Ophelia.
+
+
+
+
+
+
+
+
+}
+
+
+
+code 6200
+
+{
+
+Have a great day! Come to me if you
+needs goods! I am always waiting for
+you. Haha!
+
+
+
+
+
+
+
+}
+
+
+
+code 6300
+
+{
+
+Like myself, there are many merchants
+with shops. Well, whichever you go is
+your choice.
+Have a nice day.
+
+
+
+
+
+
+
+}
+
+
+
+code 6400
+
+{
+
+Hello, my name is Isabel. I sell many
+things. I'm nervous of your presence!
+You seem like a great person.
+
+
+
+
+
+
+
+}
+
+
+
+code 6500
+
+{
+
+I may look weak outside, but I am the
+strongest in Loa.
+Hello, I am Judiana.
+
+
+
+
+
+
+
+}
+
+
+
+code 6600
+
+{
+
+Greetings. My name is Bruna.
+I am teaching archery. Train hard since
+it's very dangerous outside of castle.
+
+
+
+
+
+}
+
+
+
+code 6700
+
+{
+
+Hi, my name is Giovanni. If you wish to
+learn summoning, you have to put up with
+side effects that show up on your body.
+Careful!
+
+
+
+
+
+
+
+}
+
+
+
+code 6800
+
+{
+
+You need to prepare yourself ahead for
+difficult places. I have some items useful
+for you. Take a look.
+
+
+
+
+
+
+
+}
+
+
+
+code 6900
+
+{
+
+......
+
+
+
+
+
+
+
+}
+
+
+
+code 7000
+
+{
+
+Are you here to die? Go back.
+I cannot accept a novice like you to this
+dangerous place.
+
+
+
+
+
+
+
+}
+
+
+
+code 7100
+
+{
+
+You look normal. Why are you here? If you
+are here for the mine like I am, it is too
+late. This is now a dead land.
+
+
+
+
+
+
+
+}
+
+
+
+code 7200
+
+{
+
+This place is not for you to come yet. I
+can see it. I am a fortune teller, Baruna.
+
+
+
+
+
+
+
+}
+
+
+
+code 7300
+
+{
+
+Are you aware that Crespo is a
+dangerous place? Forget not to be
+careful always.
+
+
+
+
+
+
+
+}
+
+
+
+code 7400
+
+{
+
+I am worried of your safety, but customers
+are always welcomed. Would you like to
+take a look?
+
+
+
+
+
+
+
+}
+
+
+
+code 7500
+
+{
+
+Welcome to the world of Dekaron. I am
+here to help those who are new to the
+game to be adapted more easily.
+
+
+
+
+
+}
+
+
+
+code 7600
+
+{
+
+Come here, come! Look at products that
+Alice has prepared. You will like it.
+
+
+
+
+
+
+
+}
+
+
+
+code 7700
+
+{
+
+I am Bella. Would you like to buy from me?
+I am taking dance and voice lessons, and
+I need your help to pay the tuition.
+
+
+
+
+
+
+
+}
+
+
+
+code 7800
+
+{
+
+The potions that I am selling are
+exceptionally good items.
+They make your skin clear and hair
+healthy like mine.
+Trust me!
+
+
+
+
+
+
+
+}
+
+
+
+code 7900
+
+{
+
+My items are collections that I have
+collected traveling to various places in
+Trieste.
+Wanna take a look?
+
+
+
+
+
+
+
+}
+
+
+
+code 8000
+
+{
+
+What's up? What do you want to buy?
+Anything happening with Morte
+grassland?
+Do you know how tomorrow's weather
+will be? Oh, you're here to buy items,
+right? I'm Emily.
+
+
+
+
+
+
+
+}
+
+
+
+code 8100
+
+{
+
+Hey, nice to meet you. My name is
+Florence. Hey... do I know you from
+somewhere? You seem awfully familiar...
+
+
+
+
+
+
+
+}
+
+
+
+code 8200
+
+{
+
+Are you protected by Incar?
+Do you know that Zodiac and twelve
+guardian gods are protecting us? Keep
+in mind that they are our only source of
+trust.
+
+
+
+
+
+
+
+}
+
+
+
+code 8300
+
+{
+
+I'm Hestia. The business isn't going
+strong thesedays. There are just too
+many merchants.
+I wish the Consul would take control...
+but he is just not a businessman.
+
+
+
+
+
+
+
+}
+
+
+
+code 8400
+
+{
+
+I am Jericho, a farmer.
+A farmer cherishes all things of life.
+I find many things plowing the soil,
+especially in Denebe. May be because
+it's Ardeco's land, but it's fun to see
+many things turning up.
+
+
+
+
+
+
+
+
+}
+
+
+
+code 8500
+
+{
+
+I am Agatha, wife of Jericho.
+It is a difficult job to be out on the field all
+day under the sun, but it makes me feel
+accomplished when we see the golden
+field. It is a gift from the soil.
+
+
+
+
+
+
+
+}
+
+
+
+code 8600
+
+{
+
+I am Baron from the White Knight Clan.
+You seem like an adventurer. Are you
+our enemy?
+Or are you an ally?
+
+
+
+
+
+
+
+}
+
+
+
+code 8700
+
+{
+
+I am Oscar, a guard. Do not go near
+Buravo Lander. He is now asleep, but
+will be awaken when the seal of Caron is
+broken.
+
+
+
+
+
+
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 10
+
+
+
+code 100
+
+{
+
+Berks (Fortress Captain, Return Master)
+}
+
+
+
+code 200
+
+{
+
+Easton (Guard)
+
+}
+
+
+
+code 300
+
+{
+
+Zarzamus (Guard)
+
+}
+
+
+
+code 400
+
+{
+
+Embarco
+
+}
+
+
+
+code 500
+
+{
+
+Germo (Eastern Guard)
+
+}
+
+
+
+code 600
+
+{
+
+Luker (Eastern Guard)
+
+}
+
+
+
+code 700
+
+{
+
+Tanzawa (Western Guard)
+
+}
+
+
+
+code 800
+
+{
+
+Cleo (Western Guard)
+
+}
+
+
+
+code 900
+
+{
+
+Bilt (Southern Guard)
+
+}
+
+
+
+code 1000
+
+{
+
+Andras (Southern Guard)
+
+}
+
+
+
+code 1100
+
+{
+
+Dean (Northern Guard)
+
+}
+
+
+
+code 1200
+
+{
+
+Stephan (Northern Guard)
+
+}
+
+
+
+code 1300
+
+{
+
+Axion (Blacksmith, Expansion of Defensive Equipment)
+
+}
+
+
+
+code 1400
+
+{
+
+Luxy (Merchant of Defensive
+Equipment for Knights)
+
+}
+
+
+
+code 1500
+
+{
+
+Holde (Stash Keeper)
+
+}
+
+
+
+code 1600
+
+{
+
+Yauze (Magician Skill Master)
+
+}
+
+
+
+code 1700
+
+{
+
+Morte (Beggar)
+
+}
+
+
+
+code 1800
+
+{
+
+Juschni (Hunter)
+
+}
+
+
+
+code 1900
+
+{
+
+Britten (Hunter)
+
+}
+
+
+
+code 2000
+
+{
+
+Bebero (Farmer)
+
+}
+
+
+
+code 2100
+
+{
+
+Jerome (Teleporter)
+
+}
+
+
+
+code 2200
+
+{
+Alley (Merchant of Defensive
+Equipment for Hunters)
+
+}
+
+
+
+code 2300
+
+{
+
+Nicole (Merchant of Defensive
+Equipment for Summoners)
+
+}
+
+
+
+code 2400
+
+{
+
+Dorothy (Merchant of Defensive
+Equipment for Magicians)
+
+}
+
+
+
+code 2500
+
+{
+
+Duncan (Knight Skill Master)
+
+}
+
+
+
+code 2600
+
+{
+
+Tanesia (Hunter Skill Master)
+
+}
+
+
+
+code 2700
+
+{
+
+Ingrid (Summoner Skill Master)
+
+}
+
+
+
+code 2800
+
+{
+
+Alice (Merchant of Weapon
+for Knights)
+
+}
+
+
+
+code 2900
+
+{
+
+Bella (Merchant of Hunters'
+Weapons)
+
+}
+
+
+
+code 3000
+
+{
+
+Celestene (Merchant of
+Magicians' Weapons)
+
+}
+
+
+
+code 3100
+
+{
+
+Daisy (Merchant for Summoners'
+Weapons)
+
+}
+
+
+
+code 3200
+
+{
+
+Robert (Guard)
+
+}
+
+
+
+code 3300
+
+{
+
+Waldo (Guard)
+
+}
+
+
+
+code 3400
+
+{
+
+Monette (Guard)
+
+}
+
+
+
+code 3500
+
+{
+
+Manthalena (Grocer)
+
+}
+
+
+
+code 3600
+
+{
+
+Aaron (Norak believer)
+
+}
+
+
+
+code 3700
+
+{
+
+Noire (Denebe Village Chief, Return
+Master)
+
+}
+
+
+
+code 3800
+
+{
+
+Asray (Grocer)
+
+}
+
+
+
+code 3900
+
+{
+
+Geoffrey (Teleporter)
+
+}
+
+
+
+code 4000
+
+{
+
+Jericho (Farmer)
+
+}
+
+
+
+code 4100
+
+{
+
+Agatha (Farmer's Wife)
+
+}
+
+
+
+code 4200
+
+{
+
+Burbachi (Hunter)
+
+}
+
+
+
+code 4300
+
+{
+
+Rauf (Hunter)
+
+}
+
+
+
+code 4400
+
+{
+
+Kata (Female Priest, Return Master)
+
+}
+
+
+
+code 4500
+
+{
+
+Maurice (Hunter)
+
+}
+
+
+
+code 4600
+
+{
+
+Ricardo (Hunter)
+
+}
+
+
+
+code 4700
+
+{
+
+Assam (Grocer)
+
+}
+
+
+
+code 4800
+
+{
+Tinto (Hunter)
+
+}
+
+
+
+code 4900
+
+{
+
+Conrad (Teleporter)
+
+}
+
+
+
+code 5000
+
+{
+
+Delkador (Consul, Return Master)
+
+}
+
+
+
+code 5100
+
+{
+
+Marielle (Noblewoman)
+
+}
+
+
+
+code 5200
+
+{
+
+Yuki (Girl)
+
+}
+
+
+
+code 5300
+
+{
+
+Yachi (Drunkard)
+
+}
+
+
+
+code 5400
+
+{
+
+Dustin (Eastern Guard)
+
+}
+
+
+
+code 5500
+
+{
+
+Fidelio (Eastern Guard)
+
+}
+
+
+
+code 5600
+
+{
+
+Gino (Western Guard)
+
+}
+
+
+
+code 5700
+
+{
+
+Sanson (Western Guard)
+
+}
+
+
+
+code 5800
+
+{
+
+Gilbert (Southern Guard)
+
+}
+
+
+
+code 5900
+
+{
+
+Mighty (Southern Guard)
+
+}
+
+
+
+code 6000
+
+{
+
+Hurichel (Northern Guard)
+
+}
+
+
+
+code 6100
+
+{
+
+Rica (Northern Guard)
+
+}
+
+
+
+code 6200
+
+{
+
+Pablos (Blacksmith, Merchant for Def.
+Equip. Expansion)
+
+}
+
+
+
+code 6300
+
+{
+
+Sonia (Merchant for Knights'
+Weapons)
+
+}
+
+
+
+code 6400
+
+{
+
+Gerrard (Stash Keeper)
+
+}
+
+
+
+code 6500
+
+{
+
+Eloi (Magician Skill Master)
+
+}
+
+
+
+code 6600
+
+{
+
+Goofy (Beggar)
+
+}
+
+
+
+code 6700
+
+{
+
+Lobo (Hunter)
+
+}
+
+
+
+code 6800
+
+{
+
+Othelia (Gypsy)
+
+}
+
+
+
+code 6900
+
+{
+
+Kenneth (Teleporter)
+
+}
+
+
+
+code 7000
+
+{
+
+Audrey (Merchant for Hunters' Weapons)
+
+}
+
+
+
+code 7100
+
+{
+
+Katy (Merchant for Magicians'
+Weapons)
+
+}
+
+
+
+code 7200
+
+{
+
+Isabel (Merchant for
+Summoners' Weapons)
+
+}
+
+
+
+code 7300
+
+{
+
+Judiana (Knight Skill Master)
+
+}
+
+
+
+code 7400
+
+{
+
+Bruna (Hunter Skill Master)
+
+}
+
+
+
+code 7500
+
+{
+
+Giovanni (Summoner Skill Master)
+
+}
+
+
+
+code 7600
+
+{
+
+Emily (Merchant of Hunters' Defensive
+Equipments)
+
+}
+
+
+
+code 7700
+
+{
+
+Florence (Merchant of Magicians'
+Defensive Equipments)
+
+}
+
+
+
+code 7800
+
+{
+
+Gemma (Merchant of Summoners'
+Defensive Equipments)
+
+}
+
+
+
+code 7900
+
+{
+
+Hestia (Merchant of Knights'
+Defensive Equipments)
+
+}
+
+
+
+code 8000
+
+{
+
+Valencia (Guard)
+
+}
+
+
+
+code 8100
+
+{
+
+Pluto (Guard)
+
+}
+
+
+
+code 8200
+
+{
+
+Simba (Guard)
+
+}
+
+
+
+code 8300
+
+{
+
+Batol (Grocer)
+
+}
+
+
+
+code 8400
+
+{
+
+Buravo Lander (Warrior)
+
+}
+
+
+
+code 8500
+
+{
+
+Baron (Guard)
+
+}
+
+
+
+code 8600
+
+{
+
+Oscar (Adjutant, Grocer)
+
+}
+
+
+
+code 8700
+
+{
+
+Jackson (Outer Guard)
+
+}
+
+
+
+code 8800
+
+{
+
+Andrew (Inner Guard)
+
+}
+
+
+
+code 8900
+
+{
+
+Amos (Checkpoint)
+
+}
+
+
+
+code 9000
+
+{
+
+Lowell (Checkpoint)
+
+}
+
+
+
+code 9100
+
+{
+
+Gorraine (Mayor)
+
+}
+
+
+
+code 9200
+
+{
+
+Helmut (Miner)
+
+}
+
+
+
+code 9300
+
+{
+
+Baruna (Fortuneteller)
+
+}
+
+
+
+code 9400
+
+{
+
+Guinness (Clergy)
+
+}
+
+
+
+code 9500
+
+{
+
+Matthew (Teleporter)
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 20
+
+
+
+code 0
+
+{
+
+<NAME>
+
+}
+
+
+
+code 1
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS>
+
+HP <VALUE>
+
+}
+
+
+
+code 2
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS>
+
+MP <VALUE>
+
+}
+
+
+
+code 3
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS>
+
+}
+
+
+
+code 4
+
+{
+
+<NAME>
+
+
+
+<center>An Essential Item</center>
+
+<center>For completing</center>
+
+<center>quest.</center>
+
+<center>This needs to be</center>
+
+<center>delivered to someone</center>
+
+<center>or collected until</center>
+
+<center>the objective is met.</center>
+
+}
+
+
+
+code 256
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+<SOCKETDESC>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 257
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 258
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 259
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 260
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 261
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 262
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 512
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 513
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 514
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 515
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 516
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 768
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+}
+
+
+
+code 769
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+}
+
+
+
+code 770
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+}
+
+
+
+code 771
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<PCCLASS><REQLV>
+
+}
+
+
+
+code 1024
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1025
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1026
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1027
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1028
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1029
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1030
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1031
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1032
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1033
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1034
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1035
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1036
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1037
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1038
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1039
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1040
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1041
+
+{
+
+<NAME>
+
+
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1280
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1281
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1282
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1283
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+code 1284
+
+{
+
+<NAME>
+
+
+
+<BUYVALUE><SELLVALUE>
+
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+
+<color=bebbff><OPTION></color>
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 30
+
+
+
+code 1
+
+{
+
+Please enter the character's name.
+
+}
+
+
+
+code 2
+
+{
+
+%s is not a permitted word.
+
+}
+
+
+
+code 3
+
+{
+
+The character name need to be longer than 4 characters.
+
+}
+
+
+
+code 4
+
+{
+
+Only letters and numbers are
+allowed.
+
+}
+
+
+
+code 5
+
+{
+
+Blanks are not permitted.
+
+}
+
+
+
+code 6
+
+{
+
+Character number failed!
+
+}
+
+
+
+code 7
+
+{
+
+Character registration failed!
+
+}
+
+
+
+code 8
+
+{
+
+Character suit info registration failed!
+
+}
+
+
+
+code 9
+
+{
+
+This name is already in use!
+
+}
+
+
+
+code 10
+
+{
+
+Character name contains forbidden word(s).
+
+}
+
+
+
+code 11
+
+{
+
+Do you really want to delete?
+
+}
+
+
+
+code 12
+
+{
+
+Knight
+
+}
+
+
+
+code 13
+
+{
+
+Archer
+
+}
+
+
+
+code 14
+
+{
+
+Magician
+
+}
+
+
+
+code 15
+
+{
+
+Summoner
+
+}
+
+
+
+code 16
+
+{
+
+Server 1
+
+}
+
+
+
+code 17
+
+{
+
+Server 2
+
+}
+
+
+
+code 18
+
+{
+
+Server 3
+
+}
+
+
+
+code 19
+
+{
+
+Server 4
+
+}
+
+
+
+code 20
+
+{
+
+Server 5
+
+}
+
+
+
+code 21
+
+{
+
+Server 6
+
+}
+
+
+
+code 22
+
+{
+
+Server 7
+
+}
+
+
+
+code 23
+
+{
+
+Server 8
+
+}
+
+
+
+code 24
+
+{
+
+Server 9
+
+}
+
+
+
+code 25
+
+{
+
+Server 10
+
+}
+
+
+
+code 26
+
+{
+
+ (Busy)
+
+}
+
+
+
+code 27
+
+{
+
+I agree
+
+}
+
+
+
+code 28
+
+{
+
+Completed
+
+}
+
+
+
+code 29
+
+{
+
+%u in line
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 40
+
+
+
+code 1
+
+{
+
+HP has been recovered.
+
+}
+
+
+
+code 2
+
+{
+
+MP has been recovered.
+
+}
+
+
+
+code 3
+
+{
+
+Exp. gained: [
+
+}
+
+
+
+code 4
+
+{
+
+Leveled up.
+
+}
+
+
+
+code 5
+
+{
+
+Cannot attack the opponent.
+
+}
+
+
+
+code 6
+
+{
+
+You may not equip items during trading.
+
+}
+
+
+
+code 7
+
+{
+
+Character Status ( C )
+
+}
+
+
+
+code 8
+
+{
+
+Quest ( Q )
+
+}
+
+
+
+code 9
+
+{
+
+Inventory ( I )
+
+}
+
+
+
+code 10
+
+{
+
+Party ( P )
+
+}
+
+
+
+code 11
+
+{
+
+Camera Angle
+
+}
+
+
+
+code 12
+
+{
+
+System Window ( ESC )
+
+}
+
+
+
+code 13
+
+{
+
+Help
+
+}
+
+
+
+code 14
+
+{
+
+Run/Walk ( R )
+
+}
+
+
+
+code 15
+
+{
+
+You may not open personal shop in this map.
+
+}
+
+
+
+code 16
+
+{
+
+Success!
+
+}
+
+
+
+code 17
+
+{
+
+Could not find selected user!
+
+}
+
+
+
+code 18
+
+{
+
+Failed!!
+
+}
+
+
+
+code 19
+
+{
+
+Currently % people
+
+}
+
+
+
+code 20
+
+{
+
+Preparing the shop.
+
+}
+
+
+
+code 21
+
+{
+
+This item is being sold now.
+
+}
+
+
+
+code 22
+
+{
+
+Cannot send whisper.
+
+}
+
+
+
+code 23
+
+{
+
+The server will be shut down after %d minutes.
+
+}
+
+
+
+code 24
+
+{
+
+Use item.
+
+}
+
+
+
+code 25
+
+{
+
+Unknown map
+
+}
+
+
+
+code 26
+
+{
+
+Unknown
+
+}
+
+
+
+code 27
+
+{
+
+Seize
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 50
+
+
+
+code 1
+
+{
+
+Greet
+
+}
+
+
+
+code 2
+
+{
+
+Formally Greet
+
+}
+
+
+
+code 3
+
+{
+
+Sit
+
+}
+
+
+
+code 4
+
+{
+
+Stand
+
+}
+
+
+
+code 5
+
+{
+
+Kneel down
+
+}
+
+
+
+code 6
+
+{
+
+Combat-ready
+
+}
+
+
+
+code 7
+
+{
+
+Cheer
+
+}
+
+
+
+code 8
+
+{
+
+Clap
+
+}
+
+
+
+code 9
+
+{
+
+Cry
+
+}
+
+
+
+code 10
+
+{
+
+Dance
+
+}
+
+
+
+code 11
+
+{
+
+Laugh
+
+}
+
+
+
+code 12
+
+{
+
+Stretch
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 60
+
+
+
+code 1
+
+{
+
+Master
+
+}
+
+
+
+code 2
+
+{
+
+Special quality
+
+}
+
+
+
+code 3
+
+{
+
+Auxiliary
+
+}
+
+
+
+code 4
+
+{
+
+Archer
+
+}
+
+
+
+code 5
+
+{
+
+Combat
+
+}
+
+
+
+code 6
+
+{
+
+Hunter
+
+}
+
+
+
+code 7
+
+{
+
+Special quality
+
+}
+
+
+
+code 8
+
+{
+
+Fire
+
+}
+
+
+
+code 9
+
+{
+
+Ice
+
+}
+
+
+
+code 10
+
+{
+Lightning
+
+}
+
+
+
+code 11
+
+{
+
+Beast
+
+}
+
+
+
+code 12
+
+{
+
+Libido
+
+}
+
+
+
+code 13
+
+{
+
+Cosmos
+
+}
+
+
+
+code 14
+
+{
+
+Combat
+
+}
+
+
+
+code 15
+
+{
+
+Not enough item to continue the skill.
+
+}
+
+
+
+code 16
+
+{
+
+Not enough MP to continue the skill.
+
+}
+
+
+
+code 17
+
+{
+
+The skill has been stopped.
+
+}
+
+
+
+code 18
+
+{
+
+The skill has been stopped due to interruption.
+
+}
+
+
+
+code 19
+
+{
+
+The skill has been stopped because you died.
+
+}
+
+
+
+code 20
+
+{
+
+Not enough MP.
+
+}
+
+
+
+code 21
+
+{
+
+Not enough HP.
+
+}
+
+
+
+code 22
+
+{
+
+Not enough item.
+
+}
+
+
+
+code 23
+
+{
+
+Not an appropriate item type.
+
+}
+
+
+
+code 24
+
+{
+
+A skill has been used.:  [
+
+}
+
+
+
+code 25
+
+{
+
+A skill has been learned.:  [
+
+}
+
+
+
+code 26
+
+{
+
+A skill level has increased.
+:  [
+
+}
+
+
+
+code 27
+
+{
+
+Registering to a slot failed due to an error!
+
+}
+
+
+
+code 28
+
+{
+
+Deleting from a slot failed due to an error.
+
+}
+
+
+
+code 29
+
+{
+
+<center><font=4><color=00ff00>Do you wish to reset the skill points?</center></font></color>
+
+<center>¡î Points to be reset : <SKILLPOINT> Points</center>
+
+<center>remaining reset count : <COUNT></center>
+
+<center>Required cost : <BUYVALUE> DIL</center>
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 70
+
+
+
+code 1
+
+{
+
+has withdrawn from party.
+
+}
+
+
+
+code 2
+
+{
+
+has been expelled from party.
+
+}
+
+
+
+code 3
+
+{
+
+has become the party leader.
+
+}
+
+
+
+code 4
+
+{
+
+Party name has been changed to %s.
+
+}
+
+
+
+code 5
+
+{
+
+[Invitation failed] could not find the user.
+
+}
+
+
+
+code 6
+
+{
+
+[Invitation failed] You are not the current leader.
+
+}
+
+
+
+code 7
+
+{
+
+[Invitation failed] User is moving to a different map.
+
+}
+
+
+
+code 8
+
+{
+
+[Invitation failed] User is already in another party.
+
+}
+
+
+
+code 9
+
+{
+
+cannot join the party.
+
+}
+
+
+
+code 10
+
+{
+
+has rejected the invitation.
+
+}
+
+
+
+code 11
+
+{
+
+has joined the party.
+
+}
+
+
+
+code 12
+
+{
+
+Invite %s to the party.
+
+}
+
+
+
+code 13
+
+{
+
+Members
+
+}
+
+
+
+code 14
+
+{
+
+has [
+
+}
+
+
+
+code 15
+
+{
+
+Item distribution has been set
+to
+
+}
+
+
+
+code 16
+
+{
+
+[Basic]
+
+}
+
+
+
+code 17
+
+{
+
+[In order]
+
+}
+
+
+
+code 18
+
+{
+
+[Free]
+
+}
+
+
+
+code 19
+
+{
+
+[Random]
+
+}
+
+
+
+code 20
+
+{
+
+.
+
+}
+
+
+
+code 21
+
+{
+
+Inventories of all members are full.
+
+}
+
+
+
+code 22
+
+{
+
+Unable to give the item to selected member.
+
+}
+
+
+
+code 23
+
+{
+
+Unable to pick up the item.
+
+}
+
+
+
+code 24
+
+{
+
+Inventories of all members are full.
+
+}
+
+
+
+code 25
+
+{
+
+Unable to pick up DIL.
+
+}
+
+
+
+code 26
+
+{
+
+Do you wish to withdraw from the party?
+
+}
+
+
+
+code 27
+
+{
+
+Party slogan
+
+}
+
+
+
+code 28
+
+{
+
+Select a member to delegate.
+
+}
+
+
+
+code 29
+
+{
+
+has invited you to a party.
+
+}
+
+
+
+code 30
+
+{
+
+Do you wish to break up the party?
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 80
+
+
+
+code 1
+
+{
+
+Quest has been cancelled.
+
+}
+
+
+
+code 2
+
+{
+
+Quest has started.
+
+}
+
+
+
+code 3
+
+{
+
+Quest has ended.
+
+}
+
+
+
+code 4
+
+{
+
+Conversation
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 90
+
+
+
+code 1
+
+{
+
+Invalid return index %u
+
+}
+
+
+
+code 2
+
+{
+
+Switch return location to [
+
+}
+
+
+
+code 3
+
+{
+
+Not enough DIL.
+
+}
+
+
+
+code 4
+
+{
+
+Not enough level.
+
+}
+
+
+
+code 5
+
+{
+
+Teleport failed
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 100
+
+
+
+code 1
+
+{
+
+/GM FINISH [Kick time] ([ending time])
+
+}
+
+
+
+code 2
+
+{
+
+/GM MAXPC [# of Max Player on field]
+
+}
+
+
+
+code 3
+
+{
+
+/GM MAXPLAYER [# of Max Player(incl. waiting)]
+
+}
+
+
+
+code 4
+
+{
+
+/GM REGEN [rate of monster regen (percentile)]
+
+}
+
+
+
+code 5
+
+{
+
+/GM NOTICE [Announcements]
+
+}
+
+
+
+code 6
+
+{
+
+/GM EXPRATIO [Ratio]
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 110
+
+
+
+code 1
+
+{
+
+Trade requesting.
+
+}
+
+
+
+code 2
+
+{
+
+Moved the item to trade window.
+
+}
+
+
+
+code 3
+
+{
+
+Failed to move the item to trade window.
+
+}
+
+
+
+code 4
+
+{
+
+Moved equipped item to trade window.
+
+}
+
+
+
+code 5
+
+{
+
+Failed to move equipped item to trade window.
+
+}
+
+
+
+code 6
+
+{
+
+has been acquired.
+
+}
+
+
+
+code 7
+
+{
+
+You cannot pick up items when you are dead.
+
+}
+
+
+
+code 8
+
+{
+
+The item does not exist.
+
+}
+
+
+
+code 9
+
+{
+
+The item has been appointed to another user.
+
+}
+
+
+
+code 10
+
+{
+
+The inventory is full.
+
+}
+
+
+
+code 11
+
+{
+
+Failed to pick up item.
+
+}
+
+
+
+code 12
+
+{
+
+Item thrown away:  [
+
+}
+
+
+
+code 13
+
+{
+
+Failed to throw away the item.
+
+}
+
+
+
+code 14
+
+{
+
+Quest items cannot be thrown out.
+
+}
+
+
+
+code 15
+
+{
+
+DIL acquired: [
+
+}
+
+
+
+code 16
+
+{
+
+You cannot pick up DIL when you are dead.
+
+}
+
+
+
+code 17
+
+{
+
+DIL does not exist.
+
+}
+
+
+
+code 18
+
+{
+
+The DIL has been appointed to another user.
+
+}
+
+
+
+code 19
+
+{
+
+Failed to pick up DIL.
+
+}
+
+
+
+code 20
+
+{
+
+Throw away DIL: [
+
+}
+
+
+
+code 21
+
+{
+
+Failed to throw away the DIL.
+
+}
+
+
+
+code 22
+
+{
+
+Received the item.
+
+}
+
+
+
+code 23
+
+{
+
+Item has been taken away.
+
+}
+
+
+
+code 24
+
+{
+
+Received DIL.
+
+}
+
+
+
+code 25
+
+{
+
+DIL has been taken away.
+
+}
+
+
+
+code 26
+
+{
+
+That item cannot be used with current abilities.
+
+}
+
+
+
+code 27
+
+{
+
+Not enough DIL.
+
+}
+
+
+
+code 28
+
+{
+
+The inventory is full.
+
+}
+
+
+
+code 29
+
+{
+
+Purchase failed
+
+}
+
+
+
+code 30
+
+{
+
+Found an item. :  [
+
+}
+
+
+
+code 31
+
+{
+
+Stored an item. :  [
+
+}
+
+
+
+code 32
+
+{
+
+You may not store item in that place.
+
+}
+
+
+
+code 33
+
+{
+
+Not enough DIL for storage.
+
+}
+
+
+
+code 34
+
+{
+
+Failed to pay the storage fee.
+
+}
+
+
+
+code 35
+
+{
+
+Failed to withdraw DIL.
+
+}
+
+
+
+code 36
+
+{
+
+Failed to deposit DIL.
+
+}
+
+
+
+code 37
+
+{
+
+You are already trading.
+
+}
+
+
+
+code 38
+
+{
+
+Already trading.
+
+}
+
+
+
+code 39
+
+{
+
+Cannot request trade to self.
+
+}
+
+
+
+code 40
+
+{
+
+Failed to request trade.
+
+}
+
+
+
+code 41
+
+{
+
+Trade has completed successfully.
+
+}
+
+
+
+code 42
+
+{
+
+Trade request has been cancelled.
+
+}
+
+
+
+code 43
+
+{
+
+Trade has been cancelled.
+
+}
+
+
+
+code 44
+
+{
+
+Unable to trade because you or the other's inventory is full.
+
+}
+
+
+
+code 45
+
+{
+
+Failed to trade.
+
+}
+
+
+
+code 46
+
+{
+
+The user does not exist.
+
+}
+
+
+
+code 47
+
+{
+
+You cannot move more DIL than what you have.
+
+}
+
+
+
+code 48
+
+{
+
+trade_ask [Username]
+
+}
+
+
+
+code 49
+
+{
+
+-Magic Item-
+
+}
+
+
+
+code 50
+
+{
+
+-Noble Item-
+
+}
+
+
+
+code 51
+
+{
+
+-Divine Noble Item-
+
+}
+
+
+
+code 52
+
+{
+
+Durability : 100/100
+
+}
+
+
+
+code 53
+
+{
+
+Increase Ability
+
+}
+
+
+
+code 54
+
+{
+
+Item exists in cursor
+
+}
+
+
+
+code 55
+
+{
+
+Not enough space in inventory.
+
+}
+
+
+
+code 56
+
+{
+
+Not enough DIL.
+
+}
+
+
+
+code 57
+
+{
+
+Failed to create
+
+}
+
+
+
+code 58
+
+{
+
+This is not on sale.
+
+}
+
+
+
+code 59
+
+{
+
+Item does not exist.
+
+}
+
+
+
+code 60
+
+{
+
+Invalid item info
+
+}
+
+
+
+code 61
+
+{
+
+Item can be only withdrawn or registered.
+
+}
+
+
+
+code 62
+
+{
+
+Failed to register the item.
+
+}
+
+
+
+code 63
+
+{
+
+Failed to remove item from the list.
+
+}
+
+
+
+code 64
+
+{
+
+Failed to establish
+
+}
+
+
+
+code 65
+
+{
+
+Already open
+
+}
+
+
+
+code 66
+
+{
+
+Failed to exit from the shop.
+
+}
+
+
+
+code 67
+
+{
+
+This item cannot be repaired.
+
+}
+
+
+
+code 68
+
+{
+
+This item doesn't need repair.
+
+}
+
+
+
+code 69
+
+{
+
+This item does not have durability.
+
+}
+
+
+
+code 70
+
+{
+
+Server error
+
+}
+
+
+
+code 71
+
+{
+
+It is empty space.
+
+}
+
+
+
+code 72
+
+{
+
+All checked items have been repaired.
+
+}
+
+
+
+code 73
+
+{
+
+This item doesn't need repair.
+
+}
+
+
+
+code 74
+
+{
+
+Unable to repair the item due to insufficient DIL.
+
+}
+
+
+
+code 75
+
+{
+
+All equipped items have been repaired.
+
+}
+
+
+
+code 76
+
+{
+
+Unable to repair the item due to insufficient DIL.
+
+}
+
+
+
+code 78
+
+{
+
+All items in inventory have been repaired.
+
+}
+
+
+
+code 79
+
+{
+
+Unable to repair the item due to insufficient DIL.
+
+}
+
+
+
+code 80
+
+{
+
+The item has already been requested for repair.
+
+}
+
+
+
+code 81
+
+{
+
+Repair space error.
+
+}
+
+
+
+code 82
+
+{
+
+Not enough repair space.
+
+}
+
+
+
+code 83
+
+{
+
+The repair request has been already cancelled for this item.
+
+}
+
+
+
+code 84
+
+{
+
+Not enough repair space.
+
+}
+
+
+
+code 85
+
+{
+
+Shop name :
+
+}
+
+
+
+code 86
+
+{
+
+That item cannot be used with current abilities.
+
+}
+
+
+
+code 87
+
+{
+
+Insufficient DIL.
+}
+
+
+
+code 88
+
+{
+
+Purchase failed.
+
+}
+
+
+
+code 89
+
+{
+
+Unknown
+
+}
+
+
+
+code 90
+
+{
+
+Insufficient DIL. Failed to retrieve.
+
+}
+
+
+
+code 91
+
+{
+
+The user does not exist.
+
+}
+
+
+
+code 92
+
+{
+
+The shop has been ended.
+
+}
+
+
+
+code 93
+
+{
+
+The shop does not exist.
+
+}
+
+
+
+code 94
+
+{
+
+Unable to open a shop.
+
+}
+
+
+
+code 95
+
+{
+
+You may not open a shop while talking to an NPC character.
+
+}
+
+
+
+code 96
+
+{
+
+Unable to open a shop.
+
+}
+
+
+
+code 97
+
+{
+
+The shop can only be opened while standing.
+
+}
+
+
+
+code 98
+
+{
+
+'s Shop
+
+}
+
+
+
+code 99
+
+{
+
+Quest items cannot be registered.
+
+}
+
+
+
+code 100
+
+{
+
+Failed to register the item.
+
+}
+
+
+
+code 101
+
+{
+
+The amount has excessed.
+
+}
+
+
+
+code 102
+
+{
+
+The price should not exceed 100,000,000 DIL.
+
+}
+
+
+
+code 103
+
+{
+
+No item has been selected.
+
+}
+
+
+
+code 104
+
+{
+
+You may not register item while selling.
+
+}
+
+
+
+code 105
+
+{
+
+The shop is not open.
+
+}
+
+
+
+code 106
+
+{
+
+%s' item(s) have been sold.
+
+}
+
+
+
+code 107
+
+{
+
+Failed to retrieve.
+
+}
+
+
+
+code 108
+
+{
+
+Shops can only be opened in Braiken or Loa castle.
+
+}
+
+
+
+code 109
+
+{
+
+Shop is being prepared.
+
+}
+
+
+
+code 110
+
+{
+
+Currently selling.
+
+}
+
+
+
+code 111
+
+{
+
+Price
+
+}
+
+
+
+code 112
+
+{
+
+Would you like to purchase?
+
+}
+
+
+
+code 113
+
+{
+
+has requested to trade.
+
+}
+
+
+
+code 114
+
+{
+
+Trade is being requested...
+
+}
+
+
+
+code 115
+
+{
+
+amount
+
+}
+
+
+
+code 116
+
+{
+
+Would you like to reinforce the item?
+
+}
+
+
+
+code 117
+
+{
+
+Price
+
+}
+
+
+
+code 118
+
+{
+
+Selling price
+
+}
+
+
+
+code 119
+
+{
+
+Would you like to sell the item?
+
+}
+
+
+
+code 120
+
+{
+
+Party name
+
+}
+
+
+
+code 121
+
+{
+
+Announcement
+
+}
+
+
+
+code 122
+
+{
+
+Send
+
+}
+
+
+
+code 123
+
+{
+
+Erase all
+
+}
+
+
+
+code 124
+
+{
+
+Exit
+
+}
+
+
+
+code 125
+
+{
+
+Move
+
+}
+
+
+
+code 126
+
+{
+
+Return
+
+}
+
+
+
+code 127
+
+{
+
+User info
+
+}
+
+
+
+code 128
+
+{
+
+Successfully created a guild.
+
+}
+
+
+
+code 129
+
+{
+
+You are already in a guild.
+
+}
+
+
+
+code 130
+
+{
+
+You are not authorized to create a guild.
+
+}
+
+
+
+code 131
+
+{
+
+Insufficient DIL to create a guild.
+
+}
+
+
+
+code 132
+
+{
+
+Insufficient Exp. to create a guild.
+
+}
+
+
+
+code 133
+
+{
+
+Insufficient level to create a guild.
+}
+
+
+
+code 134
+
+{
+
+Insufficient rank to create a guild.
+
+}
+
+
+
+code 135
+
+{
+
+The guild name is already in use.
+
+}
+
+
+
+code 136
+
+{
+
+Guild start server error.
+
+}
+
+
+
+code 137
+
+{
+
+Successfully dismantled the guild.
+
+}
+
+
+
+code 138
+
+{
+
+You are not in a guild.
+
+}
+
+
+
+code 139
+
+{
+
+You are not authorized to dismantle a guild.
+
+}
+
+
+
+code 140
+
+{
+
+Guild dismantlement server error
+
+}
+
+
+
+code 141
+
+{
+
+Successfully processed guild join request.
+
+}
+
+
+
+code 142
+
+{
+
+The user is not in a guild.
+
+}
+
+
+
+code 143
+
+{
+
+The user is unauthorized to request to join.
+
+}
+
+
+
+code 144
+
+{
+
+The selected username does not exist.
+}
+
+
+
+code 145
+
+{
+
+The selected user is already in a guild.
+
+}
+
+
+
+code 146
+
+{
+
+Successfully withdrew from the guild.
+
+}
+
+
+
+code 147
+
+{
+
+You cannot withdraw because you are not in a guild.
+
+}
+
+
+
+code 148
+
+{
+
+Guild Withdrawal Server Error
+
+}
+
+
+
+code 149
+
+{
+
+Successfully expelled selected user from the guild.
+
+}
+
+
+
+code 150
+
+{
+
+Failed to expel selected user because he/she is not in this guild.
+
+}
+
+
+
+code 151
+
+{
+
+You are not authorized to expel selected user.
+
+}
+
+
+
+code 152
+
+{
+
+Failed to expel selected user: He/she is not in this guild.
+
+}
+
+
+
+code 153
+
+{
+
+Guild Expel Server Error
+
+}
+
+
+
+code 154
+
+{
+
+has logged on.
+
+}
+
+
+
+code 155
+
+{
+
+has newly joined the guild.
+
+}
+
+
+
+code 156
+
+{
+
+has exited the game.
+
+}
+
+
+
+code 157
+
+{
+
+has been expelled out of the guild.
+
+}
+
+
+
+code 158
+
+{
+
+Guild has been dismantled.
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 120
+
+
+
+code 1
+
+{
+
+1. How to Raise a Character
+
+}
+
+
+
+code 2
+
+{
+
+How to Move
+
+}
+
+
+
+code 3
+
+{
+
+How to Fight
+
+}
+
+
+
+code 4
+
+{
+
+Level Up
+
+}
+
+
+
+code 5
+
+{
+
+Ability Descriptions
+
+}
+
+
+
+code 6
+
+{
+
+Item Pick Up/Throw Away
+
+}
+
+
+
+code 7
+
+{
+
+Equipping Items
+
+}
+
+
+
+code 8
+
+{
+
+Blackout Penalty/Revive
+
+}
+
+
+
+code 9
+
+{
+
+2. Controls and Shortcuts
+
+}
+
+
+
+code 10
+
+{
+
+Using Quickslots
+
+}
+
+
+
+code 11
+
+{
+
+Changing Angle of View
+
+}
+
+
+
+code 12
+
+{
+
+How to Chat
+
+}
+
+
+
+code 13
+
+{
+
+Kinds of Shortcuts
+
+}
+
+
+
+code 14
+
+{
+
+1. Guide
+
+}
+
+
+
+code 15
+
+{
+
+Map and Switching Maps
+
+}
+
+
+
+code 16
+
+{
+
+Main screen
+
+}
+
+
+
+code 17
+
+{
+
+Character info
+
+}
+
+
+
+code 18
+
+{
+
+Inventory
+
+}
+
+
+
+code 19
+
+{
+
+Skill
+
+}
+
+
+
+code 20
+
+{
+
+Party
+}
+
+
+
+code 21
+
+{
+
+Quest
+
+}
+
+
+
+code 22
+
+{
+
+System
+
+}
+
+
+
+code 23
+
+{
+
+Shopping at NPC Shops
+
+}
+
+
+
+code 24
+
+{
+
+1:1 Trades
+
+}
+
+
+
+code 25
+
+{
+
+Personal Shops
+
+}
+
+
+
+code 26
+
+{
+
+Using the Stash
+
+}
+
+
+
+code 27
+
+{
+
+Reinforced Items
+
+}
+
+
+
+code 28
+
+{
+
+1. Battle System
+
+}
+
+
+
+code 29
+
+{
+
+Combos
+
+}
+
+
+
+code 30
+
+{
+
+Defeat
+
+}
+
+
+
+code 31
+
+{
+
+Block
+
+}
+
+
+
+code 32
+
+{
+
+Guard
+
+}
+
+
+
+code 33
+
+{
+
+Critical
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 200
+
+
+
+code 1
+
+{
+
+[Shop] I want to shop.
+
+}
+
+
+
+code 2
+
+{
+
+[Teleport] I want to teleport.
+
+}
+
+
+
+code 3
+
+{
+
+[Stash] I want to store in the stash.
+
+}
+
+
+
+code 4
+
+{
+
+[Return] Setting return points
+
+}
+
+
+
+code 5
+
+{
+
+[Repair] I want to repair an item.
+
+}
+
+
+
+code 6
+
+{
+
+[Skill Reset] I want to reset Skill points.
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 300
+
+
+
+code 1
+
+{
+
+Requesting Trades
+
+}
+
+
+
+code 2
+
+{
+
+Party Invitations
+
+}
+
+
+
+code 3
+
+{
+
+Cancellation
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 400
+
+
+
+code 1
+
+{
+
+Attack order (Ctrl+1) Manually order the
+summoned creatures to attack
+
+}
+
+
+
+code 2
+
+{
+
+Free (Ctrl+2) Summoned creatures will
+act on their will.
+
+}
+
+
+
+code 3
+
+{
+
+Assistant (Ctrl+3) The summoned creature
+will join summoner's attack.
+
+}
+
+
+
+code 4
+
+{
+
+Call(Ctrl+3) Call distant summoned
+creatures.
+
+}
+
+
+
+code 5
+
+{
+
+Stop(Ctrl+4) The summoned creature will
+remain position until the summoner issues
+different orders.
+
+}
+
+
+
+code 6
+
+{
+
+Unsummon(Ctrl+5) Unsummon creatures
+
+}
+
+
+
+</cate>
+
+
+
+
+
+<cate> 1000
+
+
+
+code 1
+
+{
+Requesting a trade.
+
+}
+
+
+
+</cate>

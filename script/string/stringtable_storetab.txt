@@ -1,0 +1,296 @@
+<cate> 2002
+code 10
+{
+Weapons
+}
+
+code 20
+{
+Armors
+}
+
+code 30
+{
+Others
+}
+
+code 60
+{
+Master
+}
+
+code 70
+{
+Fire
+}
+
+code 80
+{
+Passive
+}
+
+code 90
+{
+Ice
+}
+
+code 100
+{
+Support
+}
+
+code 110
+{
+Lightning
+}
+
+code 120
+{
+Archer
+}
+
+code 130
+{
+Beast
+}
+
+code 140
+{
+Combat
+}
+
+code 150
+{
+Libido
+}
+
+code 160
+{
+Hunter
+}
+
+code 170
+{
+Cosmos
+}
+
+code 180
+{
+Energy
+}
+
+code 190
+{
+Potion
+}
+
+code 480
+{
+Gauntlet
+}
+
+code 490
+{
+Spirit
+}
+
+code 510
+{
+Pants
+}
+
+code 520
+{
+Boots
+}
+
+code 530
+{
+Gloves
+}
+
+code 540
+{
+Armors
+}
+
+code 550
+{
+Helmet
+}
+
+code 560
+{
+Melee
+}
+
+code 570
+{
+Long Range
+}
+
+code 580
+{
+Magic
+}
+
+code 590
+{
+Martial Arts
+}
+
+code 600
+{
+Mace
+}
+
+code 610
+{
+Sword
+}
+
+code 620
+{
+Axe
+}
+
+code 630
+{
+Bow
+}
+
+code 640
+{
+Crossbow
+}
+
+code 650
+{
+Dagger
+}
+
+code 660
+{
+Staff
+}
+
+code 670
+{
+Wand
+}
+
+code 680
+{
+Shield
+}
+
+code 690
+{
+Twin Sword
+}
+
+code 700
+{
+Blood Whip
+}
+
+code 710
+{
+Heal
+}
+
+code 720
+{
+Curse
+}
+
+code 730
+{
+Blood
+}
+
+code 800
+{
+Baits
+}
+
+code 804
+{
+Skills
+}
+
+code 808
+{
+Fishing Rod
+}
+
+code 810
+{
+Guardians
+}
+
+code 820
+{
+Mounts
+}
+
+code 900
+{
+Contribution Points (I)
+}
+
+code 910
+{
+Contribution Points (II)
+}
+
+code 920
+{
+Contribution Points (III)
+}
+
+code 930
+{
+Contribution Points (IV)
+}
+
+code 940
+{
+Contribution Points (V)
+}
+
+code 941
+{
+Purchaseable Contribution Points :
+}
+
+code 942
+{
+Contribution Points available for shopping
+}
+
+code 943
+{
+or higher
+}
+
+</cate>
+
+<cate> 2003
+code 1
+{
+Sell Item
+}
+
+code 2
+{
+Reset Skill
+}
+
+code 3
+{
+Reset Stat
+}
+
+</cate>
+

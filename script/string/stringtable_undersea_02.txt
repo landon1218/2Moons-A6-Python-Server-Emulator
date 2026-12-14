@@ -1,0 +1,28 @@
+<cate> 26 #Acquarius
+code 1000
+{
+[message] Tritone has been summoned, and Chamber of Tritone has been opened.
+}
+
+code 1100
+{
+[message] 20 Minutes remain to enter Chamber of Tritone.
+}
+
+code 1200
+{
+[message] Time has come for Tritone, and it will go back to the Abyss.
+}
+
+code 1300
+{
+[message] 10 Minutes remain to enter Chamber of Tritone.
+}
+
+code 1400
+{
+[message] Chamber of Tritone is closed. Please try another time.
+}
+
+</cate>
+

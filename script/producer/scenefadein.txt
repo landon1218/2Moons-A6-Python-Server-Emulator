@@ -1,0 +1,4 @@
+block begin
+fade_in	255 0 500 5
+mode	in
+block end

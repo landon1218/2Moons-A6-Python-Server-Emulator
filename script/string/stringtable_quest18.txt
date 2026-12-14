@@ -1,0 +1,930 @@
+<cate> 15110 #Aquirai Boss Room
+code 1 #Title
+{
+Chaotic Violencia
+}
+
+code 11 #Title
+{
+Chaotic Violencia
+}
+
+code 10000 #Issuing dialogue
+{
+We need someone who will not deny their own 
+unfair fate; someone who will cleanse this land 
+of monsters. We need someone who is the 
+second most powerful next to the Creator.
+I hope that you are the chosen one, led by your 
+fate.
+
+Are you ready to go into Violencia?
+
+
+}
+
+code 10001 #Accept dialogue
+{
+I guess I am the one who is ready.
+}
+
+</cate>
+
+<cate> 15120 #Exit Aquirai
+code 1 #Title
+{
+Chaotic Violencia
+}
+
+code 11 #Title
+{
+Chaotic Violencia
+}
+
+code 10000 #Issuing dialogue
+{
+I can see that the moon is turning even more 
+red.
+
+That would mean that the forces of the Abyss
+are becomming stronger in the land of Haran. 
+
+Do not forget the taste of chaos you had in 
+Violencia... As long as you remember that chaos, 
+you will be able to respond wisely to whatever
+comes to you in the future.
+
+May the blessings be with you...
+
+
+}
+
+code 10001 #Accept dialogue
+{
+Yeah, sure. Now let me out of here.
+}
+
+</cate>
+
+<cate> 15100
+code 1
+{
+[Lv 130] Road to Aquirai Ruins
+}
+
+code 11
+{
+[Lv 130] Road to Aquirai Ruins
+}
+
+code 100
+{
+You cannot enter because your level is too low.
+}
+
+code 300
+{
+You do not have enough DIL to enter.
+}
+
+code 1000
+{
+Hmm, unfortunately, I don't think you can enter 
+with the skills you have right now.
+The Aquirai Ruins is very dangerous. I was 
+ordered to only let those who can be responsible 
+for their own lives enter.
+
+I'm sorry. Come back when you become stronger 
+than now.
+
+<color=fdb602>[Req. Level]</color> Level 130
+}
+
+code 3000
+{
+You trying to con me or something?
+We require a donation to our charity, and by
+donation, I mean, pay up!
+No cash, no ruins. Simple really.
+
+Come back when your not so broke!
+
+<color=fdb602>[Req. DIL]</color> 100,000 DIL
+}
+
+code 10000
+{
+Have you heard about the Aquirai Ruins?
+
+If you give a small amount of monetary aid for 
+Incar's Aquirai Ruins Explorations team, we will 
+safely transport you to the entrance of the
+ruins.
+However, the monsters there are really furious. 
+Be careful.
+
+Are you all ready to go?
+
+<color=fdb602>[Req. Level]</color> Level 130
+<color=fdb602>[Req. DIL]</color> 100,000 DIL
+
+
+}
+
+code 10001
+{
+Yes, I would like to go to the Aquirai Ruins.
+}
+
+</cate>
+
+<cate> 15600 #confirm the completion of temple
+code 1 #Title (code for connection)
+{
+Confirm contribution for Braiken
+}
+
+</cate>
+
+<cate> 15601 #confirm the completion of temple
+code 11 #Title
+{
+Progress of building the Temple of Hope
+}
+
+code 10001 #NPC choice 1
+{
+Progress of building the Temple of Hope
+}
+
+code 10002 #NPC choice 1
+{
+Confirm
+}
+
+code 11000 #percentage confirmation dialogue
+{
+The temple has been completed <color=fdb602><PERCENTAGE>%</color>.
+Please continue to work so that the temple 
+can be built as soon as possible.
+
+
+}
+
+</cate>
+
+<cate> 15610 #donate for temple
+code 1 #Title (code for connection)
+{
+Donate supplies
+}
+
+</cate>
+
+<cate> 15611 #Prayer for temple building
+code 11 #Title
+{
+Donate supplies
+}
+
+code 1100 #insufficient inventory dialogue
+{
+I would like to thank you for your donation, but 
+your inventory is full.
+Could you make some room in your inventory?
+
+
+}
+
+code 10000 #NPC Basic Dialogue
+{
+Oh! Are you here to donate supplies? So which
+ones are you going to donate today?
+
+I promise you that, when the temple is
+completed,
+you will be repaid for all your efforts. I can
+assure you... No, really. You will.
+
+
+}
+
+code 10002 #NPC choice 1
+{
+Supplies [Rabble]
+}
+
+code 10003 #NPC choice 2
+{
+Supplies [Common]
+}
+
+code 10004 #NPC choice 3
+{
+Supplies [Baron]
+}
+
+code 10005 #NPC choice 4
+{
+Supplies [Earl]
+}
+
+code 10006 #NPC choice 5
+{
+Supplies [Duke]
+}
+
+code 10007 #NPC choice 6
+{
+Supplies [Arc]
+}
+
+code 10101 #Accept
+{
+Alright. I will give the donation.
+}
+
+code 10102 #Reject
+{
+I'm not really interested.
+}
+
+code 12000 #Rabble dialogue window
+{
+Would you like to donate <color=fdb602>Supplies [Rabble]</color>?
+
+Yes? Then, please tell me how much you would 
+like to give. The supplies that you will donate will 
+be a great help to open up a road to the new 
+world.
+
+Of course, please remember that your reward 
+will be different depending on the amount you 
+donate at one time.
+ 
+
+}
+
+code 12001 #[Rabble] Give 10
+{
+I will donate 10.
+}
+
+code 12002 #[Rabble] Give 50
+{
+I will donate 50.
+}
+
+code 12003 #[Rabble] Give 100
+{
+I will donate 100.
+}
+
+code 12004 # Return to main window
+{
+I will donate other supplies
+}
+
+code 12100 #[Rabble] donating 10 dialogue window
+{
+Would you really donate <color=fdb602>10 Supplies [Rabble]</color>?
+
+
+
+
+
+}
+
+code 12101 #[Rabble] 10 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 12102 #[Rabble] 10 Cancellation window
+{
+No, I changed my mind
+}
+
+code 12200 #[Rabble] donating 50 dialogue window
+{
+Would you really donate <color=fdb602>50 Supplies [Rabble]</color>?
+
+
+
+
+
+}
+
+code 12201 #[Rabble] 50 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 12202 #[Rabble] 50 Cancellation window
+{
+No, I changed my mind
+}
+
+code 12300 #[Rabble] donating 100 dialogue window
+{
+Would you really donate <color=fdb602>100 Supplies [Rabble] </color>?
+
+
+
+
+
+}
+
+code 12301 #[Rabble] 100 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 12302 #[Rabble] 100 Cancellation window
+{
+No, I changed my mind
+}
+
+code 12500 #insufficient dialogue
+{
+[message]You don't have enough Supplies [Rabble].
+}
+
+code 13000 #Common dialogue window
+{
+Would you like to donate <color=fdb602>Supplies [Common]</color>?
+
+Yes? Then, please tell me how much you would 
+like to give. The supplies that you will donate will 
+be a great help to open up a road to the new 
+world.
+
+Of course, please remember that your reward 
+will be different depending on the amount you 
+donate at one time.
+}
+
+code 13001 #[Common] Give 10
+{
+I will donate 10.
+}
+
+code 13002 #[Common] Give 50
+{
+I will donate 50.
+}
+
+code 13003 #[Common] Give 100
+{
+I will donate 100.
+}
+
+code 13004 # Return to main window
+{
+I will donate other supplies
+}
+
+code 13100 #[Common] donating 10 dialogue window
+{
+Would you really donate <color=fdb602>10 Supplies [Common]</color>?
+
+
+
+
+
+}
+
+code 13101 #[Common] 10 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 13102 #[Common] 10 Cancellation window
+{
+No, I changed my mind
+}
+
+code 13200 #[Common] donating 50 dialogue window
+{
+Would you really donate <color=fdb602>50 Supplies [Common]</color>?
+
+
+
+
+
+}
+
+code 13201 #[Common] 50 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 13202 #[Common] 50 Cancellation window
+{
+No, I changed my mind
+}
+
+code 13300 #[Common] donating 100 dialogue window
+{
+Would you really donate <color=fdb602>100 Supplies [Common]</color>
+
+
+
+
+
+}
+
+code 13301 #[Common] 100 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 13302 #[Common] 100 Cancellation window
+{
+No, I changed my mind
+}
+
+code 13500 #insufficient dialogue
+{
+[message]]You do not have enough Supplies[Common].
+}
+
+code 14000 #Baron dialogue window
+{
+Would you like to donate <color=fdb602>Supplies [Baron]</color>?
+
+Yes? Then, please tell me how much you would 
+like to give. The supplies that you will donate will 
+be a great help to open up a road to the new 
+world.
+
+Of course, please remember that your reward 
+will be different depending on the amount you 
+donate at one time.
+}
+
+code 14001 #[Baron] Give 10
+{
+I will donate 10.
+}
+
+code 14002 #[Baron] Give 50
+{
+I will donate 50.
+}
+
+code 14003 #[Baron] Give 100
+{
+I will donate 100.
+}
+
+code 14004 # Return to main window
+{
+I will donate other supplies
+}
+
+code 14100 #[Baron] donating 10 dialogue window
+{
+Would you really donate <color=fdb602>10 Supplies [Baron]</color>?
+
+
+
+
+
+}
+
+code 14101 #[Baron] 10 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 14102 #[Baron] 10 Cancellation window
+{
+No, I changed my mind
+}
+
+code 14200 #[Baron] donating 50 dialogue window
+{
+Would you really donate <color=fdb602>50 Supplies [Baron]</color>?
+
+
+
+
+
+}
+
+code 14201 #[Baron] 50 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 14202 #[Baron] 50 Cancellation window
+{
+No, I changed my mind
+}
+
+code 14300 #[Baron] donating 100 dialogue window
+{
+Would you really donate <color=fdb602>100 Supplies [Baron]</color>?
+
+
+
+
+
+}
+
+code 14301 #[Baron] 100 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 14302 #[Baron] 100 Cancellation window
+{
+No, I changed my mind
+}
+
+code 14500 #insufficient dialogue
+{
+[message]]You do not have enough Supplies[Baron].
+}
+
+code 15000 #Earl dialogue window
+{
+Would you like to donate <color=fdb602>Supplies [Earl]</color>?
+
+Yes? Then, please tell me how much you would 
+like to give. The supplies that you will donate will 
+be a great help to open up a road to the new 
+world.
+
+Of course, please remember that your reward 
+will be different depending on the amount you 
+donate at one time.
+}
+
+code 15001 #[Earl] Give 10
+{
+I will donate 10.
+}
+
+code 15002 #[Earl] Give 50
+{
+I will donate 50.
+}
+
+code 15003 #[Earl] Give 100
+{
+I will donate 100.
+}
+
+code 15004 # Return to main window
+{
+I will donate other supplies
+}
+
+code 15100 #[Earl] donating 10 dialogue window
+{
+Would you really donate <color=fdb602>10 Supplies [Earl]</color>?
+
+
+
+
+
+}
+
+code 15101 #[Earl] 10 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 15102 #[Earl] 10 Cancellation window
+{
+No, I changed my mind
+}
+
+code 15200 #[Earl] donating 50 dialogue window
+{
+Would you really donate <color=fdb602>50 Supplies [Earl]</color>?
+
+
+
+
+
+}
+
+code 15201 #[Earl] 50 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 15202 #[Earl] 50 Cancellation window
+{
+No, I changed my mind
+}
+
+code 15300 #[Earl] donating 100 dialogue window
+{
+Would you really donate <color=fdb602>100 Supplies [Earl]</color>?
+
+
+
+
+
+}
+
+code 15301 #[Earl] 100 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 15302 #[Earl] 100 Cancellation window
+{
+No, I changed my mind
+}
+
+code 15500 #insufficient dialogue
+{
+[message]]You do not have enough Supplies [Earl].
+}
+
+code 16000 #Duke dialogue window
+{
+Would you like to donate <color=fdb602>Supplies [Duke]</color>
+
+Yes? Then, please tell me how much you would 
+like to give. The supplies that you will donate will 
+be a great help to open up a road to the new 
+world.
+
+Of course, please remember that your reward 
+will be different depending on the amount you 
+donate at one time.
+}
+
+code 16001 #[Duke] Give 10
+{
+I will donate 10.
+}
+
+code 16002 #[Duke] Give 50
+{
+I will donate 50.
+}
+
+code 16003 #[Duke] Give 100
+{
+I will donate 100.
+}
+
+code 16004 # Return to main window
+{
+I will donate other supplies
+}
+
+code 16100 #[Duke] donating 10 dialogue window
+{
+Would you really donate <color=fdb602>10 Supplies [Duke]</color>?
+
+
+
+
+
+}
+
+code 16101 #[Duke] 10 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 16102 #[Duke] 10 Cancellation window
+{
+No, I changed my mind
+}
+
+code 16200 #[Duke] donating 50 dialogue window
+{
+Would you really donate <color=fdb602>50 Supplies [Duke]</color>?
+
+
+
+
+
+}
+
+code 16201 #[Duke] 50 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 16202 #[Duke] 50 Cancellation window
+{
+No, I changed my mind
+}
+
+code 16300 #[Duke] donating 100 dialogue window
+{
+Would you really donate <color=fdb602>100 Supplies [Duke]</color>?
+
+
+
+
+
+}
+
+code 16301 #[Duke] 100 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 16302 #[Duke] 100 Cancellation window
+{
+No, I changed my mind
+}
+
+code 16500 #insufficient dialogue
+{
+[message]]You do not have enough Supplies [Duke].
+}
+
+code 17000 #Arc dialogue window
+{
+Would you like to donate <color=fdb602>Supplies [Arc]</color>
+
+Yes? Then, please tell me how much you would 
+like to give. The supplies that you will donate will 
+be a great help to open up a road to the new 
+world.
+
+Of course, please remember that your reward 
+will be different depending on the amount you 
+donate at one time.
+
+ 
+}
+
+code 17001 #[Arc] Give 10
+{
+I will donate 10.
+}
+
+code 17002 #[Arc] Give 50
+{
+I will donate 50.
+}
+
+code 17003 #[Arc] Give 100
+{
+I will donate 100.
+}
+
+code 17004 # Return to main window
+{
+I will donate other supplies
+}
+
+code 17100 #[Arc] donating 10 dialogue window
+{
+Would you really donate <color=fdb602>10 Supplies [Arc]</color>?
+
+
+
+
+
+}
+
+code 17101 #[Arc] 10 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 17102 #[Arc] 10 Cancellation window
+{
+No, I changed my mind
+}
+
+code 17200 #[Arc] donating 50 dialogue window
+{
+Would you really donate <color=fdb602>50 Supplies [Arc]</color>?
+
+
+
+
+
+}
+
+code 17201 #[Arc] 50 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 17202 #[Arc] 50 Cancellation window
+{
+No, I changed my mind
+}
+
+code 17300 #[Arc] donating 100 dialogue window
+{
+Would you really donate <color=fdb602>100 Supplies [Arc]</color>?
+
+
+
+
+
+}
+
+code 17301 #[Arc] 100 Confirmation window
+{
+Yes, I will gladly give.
+}
+
+code 17302 #[Arc] 100 Cancellation window
+{
+No, I changed my mind
+}
+
+code 17500 #insufficient dialogue
+{
+[message]You do not have enough Supplies [Arc].
+}
+
+code 20000 #Supplies donating 10
+{
+[message]You've donated 10 supplies.
+}
+
+code 21000 #Supplies donating 50
+{
+[message]You've donated 50 supplies.
+}
+
+code 22000 #Supplies donating 100
+{
+[message]You've donated 100 supplies.
+}
+
+</cate>
+
+<cate> 15621 #Explanation of building the temple
+code 11 #Title
+{
+About the Temple of Hope
+}
+
+code 10000 #temple building dialogue
+{
+Have you heard about the Space of Pilgrimage, 
+created by our great god, Helion?
+
+The Order of Incar have been recently working 
+to explore parts of the land. They dug deep, 
+and then, one day, deep in the almost infinite 
+ice lands, they discovered something...
+
+...The Aquirai Ruins!
+
+And we were also able to find evidence of the 
+Space of Pilgrimage within the ruins! 
+
+Once the Temple of Hope is completed, we are 
+expecting that we may actually be able to enter 
+the Space of Pilgrimage. However, since this is 
+such a massive job that we need the help of you 
+and your people.
+
+Would you like to offer a hand?
+}
+
+</cate>
+
+<cate> 15150 #Aquarius Boss Room
+code 1 #Title
+{
+To Aquarius
+}
+
+code 11 #Title
+{
+To Aquarius
+}
+
+code 10000 #Issuing dialogue
+{
+The scenery of Aquarius, which used to be even 
+more beautiful than the beaches of Requies, is
+now corrupted and defiled by the endless
+encroachment of monsters from the Abyss. 
+
+Please do your best to clear the creatures away, 
+and make this Aquarius as beautiful as it once
+was, back before these troubled times.
+
+}
+
+code 10001 #Accept dialogue
+{
+Killing monsters is its own kind of beauty!
+}
+
+</cate>
+

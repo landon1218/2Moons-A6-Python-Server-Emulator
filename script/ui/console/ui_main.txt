@@ -1,0 +1,63 @@
+<window>
+	name			dialog
+	enable			true
+	visible			false
+	layer			100
+	position 		inverse top
+	rect			0 0 0 300
+	titlerect		0 0 0 0
+	layertype 		system
+	<panel>
+		id			pan_output
+		enable		true
+		visible		true
+		layer		10
+		position 	inverse inverse
+		rect		0 0 0 20
+		<image>
+			key	0
+			screen	console
+			index	1
+		</image>
+		<textbox>
+			id			text_out
+			enable		true
+			visible		true
+			layer		100
+			position 	inverse inverse
+			rect		0 0 0 0
+			lineheight	15
+			margin		2 2
+			fonttype	2
+			autoline 	false
+			color		FFFFFFFF
+		</textbox>
+	</panel>
+	<panel>
+		id			pan_command
+		enable		true
+		visible		true
+		layer		10
+		position 	inverse bottom
+		rect		0 -20 0 20
+		<image>
+			key		0
+			screen	console
+			index	1
+		</image>
+		<edit>
+			id			edit_command
+			enable		true
+			visible		true
+			layer		100
+			position 	inverse inverse
+			rect		0 0 0 0
+			maxlength	200
+			font_type	2
+			input_type	0
+			align		1
+			color		ffffffff
+			multiline   	false
+		</edit>	
+	</panel>
+</window>

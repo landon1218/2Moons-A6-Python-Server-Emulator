@@ -1,0 +1,470 @@
+"""In-game GM / test commands, typed in normal chat with a '.' prefix ('/' is taken by the client, '!' is shout = 0x50d0006).
+
+  .help                     list commands
+  .where                    map and position
+  .tp <map> <x> <y>         teleport              !go <place>   teleport to a location.csv name (e.g. !go loa)
+  .maps                     map ids with spawn files
+  .spawn <monster> [n]      spawn monster(s) next to you (index or part of the name)
+  .mob <name>               search monster.csv
+  .kill [range]             kill every monster within range (default 10)
+  .level <n>                set level n (up or down; reloads the character via Character Select)
+  .exp <n>                  gain EXP
+  .heal                     full HP/MP
+  .god                      toggle: monsters deal no damage
+  .rate <x>                 EXP multiplier for everyone
+  .save                     save character now
+  .dcoin [n [char|@acct]]   show / add D-shop coins (self, a character, or every character of an account)
+
+Staff administration (role needed in brackets, see dkserver/roles.py):
+  .who                      online players                                         [VGM]
+  .kick <char> [reason]     disconnect a player                                    [VGM]
+  .mute <char> [minutes]    block a player's chat and whispers (default 10 min)    [VGM]
+  .unmute <char>                                                                   [VGM]
+  .goto <char>              teleport to a player                                   [VGM]
+  .summon <char>            teleport a player to you                               [OPR]
+  .ban <char|@acct> [reason] / .unban <char|@acct>                                 [OPR]
+  .notice <text>            scrolling banner to everyone                           [OPR]
+  .role <char|@acct> <dev|gm|opr|vgm|none>   GM may hand out OPR/VGM, DEV any role [GM]
+Players without a role cannot use commands; their '.' lines are normal chat.  Calls with admin=True (tools/gm.sh,
+tools/gmto.sh, the control panel) skip the role check.
+"""
+import math, random, struct, time
+from .gamedata import data
+from . import pcdata, roles
+
+# Every command name handle() knows (role gating: roles.cmd_level).
+ALL_CMDS = {"pet", "event", "events", "df", "deadfront", "help", "where", "tp", "go", "npc", "strip", "equipall",
+            "maps", "mob", "spawn", "kill", "level", "exp", "heal", "hurt", "resync", "die", "god", "rate", "item",
+            "items", "money", "dcoin", "dcoins", "drop", "dg", "dungeon", "rebirth", "shadowakris", "variant", "save",
+            "learnall", "helpall", "who", "kick", "mute", "unmute", "goto", "summon", "ban", "unban", "notice", "role"}
+
+
+def _say(sess, text):
+    sess.sys_msg(text)
+
+
+def _find_mon(q):
+    mons = data().monsters
+    if q.isdigit():
+        return int(q) if int(q) in mons else None
+    q = q.lower()
+    exact = [i for i, m in mons.items() if m["name"].lower() == q]
+    if exact:
+        return exact[0]
+    part = [i for i, m in mons.items() if q in m["name"].lower()]
+    return part[0] if part else None
+
+
+def _dcoin(sess, a):
+    """.dcoin                     show your D-coins
+       .dcoin <n>                 add n D-coins to yourself (negative takes them away)
+       .dcoin <n> <character>     add to that character (online or offline)
+       .dcoin <n> @<account>      add to every character of that login account"""
+    w = sess.server
+    if not a:
+        return _say(sess, "D-coins: %d" % sess.ch.get("dcoin", 0))
+    n = int(a[0])
+    online = {p.ch["id"]: p for p in w.players.values() if p.ch}
+    if len(a) == 1:
+        targets = [sess.ch["id"]]
+    elif a[1].startswith("@"):
+        r = w.db.c.execute("select id from accounts where lower(name)=?", (a[1][1:].lower(),)).fetchone()
+        if not r:
+            return _say(sess, "no account %r" % a[1][1:])
+        targets = [c["id"] for c in w.db.chars(r[0])]
+    else:
+        q = pcdata.strip_tag(" ".join(a[1:])).lower()
+        r = w.db.c.execute("select id from characters where lower(name)=? and deleted=0", (q,)).fetchone()
+        if not r:
+            return _say(sess, "no character %r" % q)
+        targets = [r[0]]
+    done = []
+    for cid in targets:
+        p = online.get(cid)
+        ch = p.ch if p else w.db.char(cid)
+        ch["dcoin"] = max(0, ch.get("dcoin", 0) + n)
+        w.db.save_char(ch)
+        if p:
+            p.send_dcoin()                      # open D-shop windows refresh their balance
+        done.append("%s=%d" % (ch["name"], ch["dcoin"]))
+    _say(sess, "D-coins %+d: %s" % (n, ", ".join(done)))
+
+
+def muted_for(sess):
+    """Seconds of mute left for a session's character (0 = may talk)."""
+    ch = getattr(sess, "ch", None) or {}
+    return max(0, int(ch.get("muted_until", 0) - time.time()))
+
+
+def _online(w, q):
+    q = pcdata.strip_tag(q).lower()
+    return next((p for p in w.players.values() if p.ch and p.ch["name"].lower() == q), None)
+
+
+def _account_of(w, q):
+    """(account_id, label) for '@account' or a character name (online or offline)."""
+    if q.startswith("@"):
+        r = w.db.c.execute("select id, name from accounts where lower(name)=?", (q[1:].lower(),)).fetchone()
+        return (r[0], "@" + r[1]) if r else (None, q)
+    n = pcdata.strip_tag(q).lower()
+    r = w.db.c.execute("select account_id, name from characters where lower(name)=? and deleted=0", (n,)).fetchone()
+    return (r[0], r[1]) if r else (None, q)
+
+
+def _outranks(sess, target_role):
+    """Staff may act on players and on lower roles; DEV may act on anyone."""
+    me = roles.level(getattr(sess, "gm", ""))
+    return me >= 4 or me > roles.level(target_role)
+
+
+def _kick(p, reason):
+    try:
+        p.sys_msg(reason)
+        p.save()
+    except Exception:
+        pass
+    try:
+        p.w.close()                       # the session's on_close removes it from the world
+    except Exception:
+        pass
+
+
+def _staff(sess, cmd, a):
+    """Staff administration commands; returns False for other commands."""
+    w = sess.server
+    if cmd == "who":
+        ps = sorted((p for p in w.players.values() if p.ch), key=lambda p: p.ch["name"].lower())
+        rows = ["%s%s(L%d m%d)" % (roles.tag(getattr(p, "gm", "")), p.ch["name"], p.ch["level"], p.ch["map"]) for p in ps]
+        for i in range(0, max(1, len(rows)), 8):
+            _say(sess, ("%d online: " % len(rows) if i == 0 else "") + ", ".join(rows[i:i + 8]))
+    elif cmd in ("kick", "mute", "unmute", "goto", "summon"):
+        t = _online(w, a[0])
+        if not t:
+            _say(sess, "%s is not online" % a[0])
+            return True
+        if cmd in ("kick", "mute") and not _outranks(sess, getattr(t, "gm", "")):
+            _say(sess, "you cannot %s %s (%s)" % (cmd, t.ch["name"], roles.title(getattr(t, "gm", ""))))
+            return True
+        if cmd == "kick":
+            _kick(t, " ".join(a[1:]) or "Kicked by %s." % sess.ch["name"])
+            _say(sess, "kicked %s" % t.ch["name"])
+        elif cmd == "mute":
+            mins = max(1, int(a[1])) if len(a) > 1 else 10
+            t.ch["muted_until"] = time.time() + mins * 60
+            w.db.save_char(t.ch)
+            t.sys_msg("You have been muted for %d minutes." % mins)
+            _say(sess, "muted %s for %d min" % (t.ch["name"], mins))
+        elif cmd == "unmute":
+            t.ch.pop("muted_until", None)
+            w.db.save_char(t.ch)
+            t.sys_msg("You can chat again.")
+            _say(sess, "unmuted %s" % t.ch["name"])
+        elif cmd == "goto":
+            sess.warp(t.ch["map"], t.pos[0] + 1, t.pos[1] + 1)
+        else:
+            t.warp(sess.ch["map"], sess.pos[0] + 1, sess.pos[1] + 1)
+            t.sys_msg("You were summoned by %s." % sess.ch["name"])
+            _say(sess, "summoned %s" % t.ch["name"])
+    elif cmd in ("ban", "unban"):
+        aid, label = _account_of(w, a[0])
+        if aid is None:
+            _say(sess, "no character or account %r" % a[0])
+            return True
+        if cmd == "ban":
+            if not _outranks(sess, w.db.get_role(aid)):
+                _say(sess, "you cannot ban %s" % label)
+                return True
+            reason = " ".join(a[1:]) or "Banned by %s" % sess.ch["name"]
+            w.db.set_ban(aid, True, reason)
+            for p in list(w.players.values()):
+                if getattr(p, "account_id", None) == aid or (p.ch and p.ch.get("account_id") == aid):
+                    _kick(p, "Account banned: %s" % reason)
+            _say(sess, "banned %s (%s)" % (label, reason))
+        else:
+            w.db.set_ban(aid, False, "")
+            _say(sess, "unbanned %s" % label)
+    elif cmd == "notice":
+        w.announce_banner(" ".join(a))
+    elif cmd == "role":
+        aid, label = _account_of(w, a[0])
+        if aid is None:
+            _say(sess, "no character or account %r" % a[0])
+            return True
+        clear = a[1].lower() in ("none", "player", "-")
+        new = "" if clear else roles.norm(a[1])
+        if not clear and not new:
+            _say(sess, "roles: dev gm opr vgm none")
+            return True
+        by = getattr(sess, "gm", "")
+        if not roles.can_assign(by, new) or not _outranks(sess, w.db.get_role(aid)):
+            _say(sess, "%s cannot set that role" % roles.title(by))
+            return True
+        w.db.set_role(aid, new)
+        for p in w.players.values():
+            if getattr(p, "account_id", None) == aid or (p.ch and p.ch.get("account_id") == aid):
+                p.gm = new
+                p.sys_msg("Your role is now %s. Re-enter the world to update your name tag." % roles.title(new))
+        _say(sess, "%s -> %s" % (label, roles.title(new)))
+    else:
+        return False
+    return True
+
+
+def handle(sess, text, admin=False):
+    """Returns True if the chat line was a command.  admin=True (server tools) skips the staff role check."""
+    if not text or text[0] not in "!.":
+        return False
+    parts = text[1:].split()
+    if not parts:
+        return False
+    cmd, a = parts[0].lower(), parts[1:]
+    w, ch = sess.server, sess.ch
+    if not admin:
+        role = getattr(sess, "gm", "")
+        if not roles.level(role):
+            return False                          # players: '.'/'!' lines are ordinary chat
+        if cmd in ALL_CMDS and not roles.can(role, cmd):
+            need = {1: "vgm", 2: "opr", 3: "gm", 4: "dev"}[roles.cmd_level(cmd)]
+            _say(sess, ".%s needs %s or higher (you are %s)" % (cmd, roles.title(need), roles.title(role)))
+            return True
+    if cmd == "pet":
+        from . import pets
+        pets.command(sess, a, _say)
+        return True
+    if cmd in ("event", "events"):
+        from . import events
+        events.command(sess, a, _say)
+        return True
+    if cmd in ("df", "deadfront"):
+        from . import deadfront
+        deadfront.command(sess, a, _say)
+        return True
+    try:
+        if _staff(sess, cmd, a):
+            return True
+        if cmd == "help":
+            role = "dev" if admin else getattr(sess, "gm", "")
+            _say(sess, "%s commands: %s" % (roles.title(role), " ".join(
+                "." + c for c in sorted(ALL_CMDS) if roles.can(role, c))))
+        elif cmd == "helpall":
+            _say(sess, "!where !tp map x y !go place !maps !spawn mob [n] [still|aggro|tank], !npc name|idx, !strip, !equipall !mob name !kill [r] !level n !exp n "
+                       "!heal !hurt n !die !god !rate x !save !item name [n] !items q !money n !dcoin [n [char|@account]] !drop name !event !df")
+        elif cmd == "where":
+            _say(sess, "map %d  x %.1f  y %.1f  lvl %d  exp %d" % (ch["map"], sess.pos[0], sess.pos[1], ch["level"], ch["exp"]))
+        elif cmd == "tp":
+            mp, x, y = int(a[0]), float(a[1]), float(a[2])
+            sess.warp(mp, x, y)
+        elif cmd == "go":
+            q = " ".join(a).lower()
+            locs = pcdata.tables().locations
+            hit = [l for l in locs.values() if q in l["name"].lower()]
+            if not hit:
+                _say(sess, "no place matching %r. Places: %s" % (q, ", ".join(sorted({l["name"] for l in locs.values()}))[:400]))
+            else:
+                l = hit[0]
+                sess.warp(l["map"], l["x"], l["y"])
+        elif cmd == "npc":
+            # !npc name|idx: warp next to the first NPC that matches (any loaded map)
+            q = " ".join(a).lower()
+            from .gamedata import data as gd
+            d = gd()
+            hit = None
+            for m in sorted(d.maps):
+                for n in d.npcs(m):
+                    nm = d.npc_jobs(n["idx"])["name"].lower()
+                    if q == str(n["idx"]) or (q and q in nm):
+                        hit = (m, n, nm)
+                        break
+                if hit:
+                    break
+            if not hit:
+                _say(sess, "no npc matching %r" % q)
+            else:
+                m, n, nm = hit
+                _say(sess, "-> %s (npc %d) map %d %.0f,%.0f" % (nm, n["idx"], m, n["x"], n["y"]))
+                sess.warp(m, n["x"] + 2, n["y"] + 2)
+        elif cmd == "strip":
+            # !strip: move every equipped item into the bag (then re-send suit + bag)
+            from . import items as I
+            ch = sess.ch
+            bag = I.Bag(ch)
+            for e in list(ch.get("suit", [])):
+                if bag.add(dict(e[1])) is not None:
+                    ch["suit"].remove(e)
+            sess.resync_items()
+            sess.on_equipment_changed()
+            sess.save()
+            _say(sess, "unequipped; %d items still worn (bag full)" % len(ch["suit"]))
+        elif cmd == "equipall":
+            # !equipall: wear every bag item that fits a free equipment slot
+            from . import items as I
+            ch = sess.ch
+            bag, n = I.Bag(ch), 0
+            for e in list(bag.entries):
+                pos = sess.auto_equip_pos(e[1])
+                if pos is not None and not sess.suit_get(pos):
+                    bag.remove(e); ch["suit"].append([pos, e[1]]); n += 1
+            sess.resync_items(); sess.save()
+            _say(sess, "equipped %d items (re-login to refresh the model)" % n)
+        elif cmd == "maps":
+            _say(sess, "maps: " + " ".join(str(m) for m, v in sorted(data().maps.items()) if v["mon"]))
+        elif cmd == "mob":
+            q = " ".join(a).lower()
+            hits = [(i, m) for i, m in data().monsters.items() if q in m["name"].lower()][:12]
+            _say(sess, " | ".join("%d %s L%d" % (i, m["name"], m["level"]) for i, m in hits) or "none")
+        elif cmd == "spawn":
+            idx = _find_mon(a[0])
+            if idx is None:
+                _say(sess, "unknown monster %r" % a[0]); return True
+            n = min(int(a[1]) if len(a) > 1 else 1, 30)
+            from .world import Monster
+            mp = w.map(ch["map"])
+            for i in range(n):
+                ang = random.uniform(0, 2 * math.pi); r = random.uniform(2, 4)
+                m = Monster(w.new_oid(), idx, ch["map"], sess.pos[0] + r * math.cos(ang), sess.pos[1] + r * math.sin(ang), 30)
+                m.respawn_s = 10 ** 9          # GM spawns do not respawn
+                if "still" in a[2:]:
+                    m.next_wander = float("inf")   # test dummy: never wanders
+                if "tank" in a[2:]:
+                    m.hp = 10 ** 8                 # test dummy: practically unkillable
+                if "aggro" in a[2:]:
+                    m.target = ch["id"]            # attacks the GM right away
+                mp.monsters[m.oid] = m
+            _say(sess, "spawned %d x %s" % (n, data().monsters[idx]["name"]))
+        elif cmd == "kill":
+            r = float(a[0]) if a else 10
+            mp = w.map(ch["map"]); n = 0
+            for m in list(mp.monsters.values()):
+                if not m.dead and math.hypot(m.x - sess.pos[0], m.y - sess.pos[1]) <= r:
+                    m.hp = 1
+                    w.player_attack(sess, m.oid, force=True); n += 1
+            _say(sess, "killed %d" % n)
+        elif cmd == "level":
+            # any direction: the server sets it and the client reloads the character (re/patches/level_reload.py)
+            sess.set_level(int(a[0]))
+        elif cmd == "exp":
+            sess.gain_exp(int(a[0]))
+        elif cmd == "heal":
+            sess.dead = False
+            ch["hp"], ch["mp"] = sess.max_hp(), sess.max_mp()
+            sess.send_points()
+        elif cmd == "hurt":
+            n = int(a[0]) if a else 100
+            ch["hp"] = max(1, ch["hp"] - n); ch["mp"] = max(0, ch["mp"] - n)
+            sess.send_points()
+        elif cmd == "resync":
+            sess.resync_items()
+        elif cmd == "die":
+            ch["hp"] = 0
+            x, y = sess.pos
+            w.send_kill(ch["map"], ch["id"], ch["id"], 1, x, y)
+            sess.die()
+        elif cmd == "god":
+            sess.god = not sess.god
+            _say(sess, "god mode %s" % ("on" if sess.god else "off"))
+        elif cmd == "rate":
+            w.exp_rate = float(a[0])
+            _say(sess, "exp rate x%g" % w.exp_rate)
+        elif cmd == "item":
+            from . import items as I
+            n = int(a[-1]) if len(a) > 1 and a[-1].isdigit() else None
+            q = " ".join(a[:-1] if n is not None else a)
+            idx = I.table().find(q)
+            if idx is None:
+                _say(sess, "no item %r" % q); return True
+            ok = sess.give_item(I.new_item(idx, n))
+            _say(sess, "%s %s" % ("got" if ok else "bag full:", I.table().get(idx)["name"]))
+        elif cmd == "items":
+            from . import items as I
+            q = " ".join(a).lower()
+            hits = [(i, t) for i, t in sorted(I.table().items.items()) if q in t["name"].lower()][:10]
+            _say(sess, " | ".join("%d %s L%d" % (i, t["name"], t["reqlv"]) for i, t in hits) or "none")
+        elif cmd == "money":
+            sess.add_money(int(a[0]))
+        elif cmd in ("dcoin", "dcoins"):
+            _dcoin(sess, a)
+        elif cmd == "drop":
+            from . import items as I
+            idx = I.table().find(" ".join(a))
+            w.drop_item(ch["map"], sess.pos[0] + 1, sess.pos[1], I.new_item(idx))
+        elif cmd in ("dg", "dungeon"):
+            dg = getattr(w, "dungeons", None)
+            if not dg:
+                _say(sess, "dungeons module not loaded"); return True
+            sub = a[0].lower() if a else "status"
+            if sub == "list":
+                from .dungeons import DUNGEON_DEFS
+                parts = [f"{mid}:{c['name']}({c['rec_lv']})" for mid, c in sorted(DUNGEON_DEFS.items())]
+                for i in range(0, len(parts), 4):
+                    _say(sess, " | ".join(parts[i:i+4]))
+            elif sub == "enter" and len(a) >= 2:
+                mid = int(a[1])
+                if not dg.confirm_entry(sess, mid, force=True):
+                    _say(sess, f"unknown dungeon map {mid}")
+            elif sub == "exit":
+                if not dg.exit_dungeon(sess, "[Dungeon] Exited dungeon."):
+                    _say(sess, "not in a dungeon")
+            elif sub == "next":
+                _say(sess, dg.advance_stage(sess))
+            elif sub == "boss":
+                _say(sess, dg.summon_boss(sess))
+            elif sub == "reset" and len(a) >= 2:
+                ok = dg.reset_dungeon(int(a[1]))
+                _say(sess, "dungeon reset" if ok else "no active run on that map")
+            else:
+                st = dg.status()
+                if not st["active_runs"]:
+                    _say(sess, f"dungeons: 0 active / {st['total_dungeons']} available (clears: {st['total_clears']}). Use !dg list | enter <id> | next | boss | exit")
+                else:
+                    for r in st["active_runs"]:
+                        _say(sess, f"#{r['map_id']} {r['name']} stg={r['stage']} mobs={r['alive_wave_mobs']} obj={r['objectives_done']}/{r['objectives_total']} rem={r['remaining_s']}s")
+        elif cmd == "rebirth":
+            from . import rebirth as RB
+            if a and a[0].lower() == "force":
+                RB.perform_rebirth(sess, force=True)
+            elif a:
+                ch["rebirth"] = max(0, int(a[0]))
+                sess.reload_character(f"Rebirth rank set to {ch['rebirth']}. Select your character again.")
+            else:
+                RB.perform_rebirth(sess, force=False)
+        elif cmd == "shadowakris":
+            import time
+            here = bool(a and a[0].lower() == "here")
+            mid = ch["map"] if (here or not a) else int(a[0])
+            pos = (sess.pos[0] + 4.0, sess.pos[1] - 4.0) if here else None
+            m = w.spawn_shadow_akris(time.monotonic(), map_id=mid, pos=pos)
+            if m:
+                sess.pc_view_tick(w.map(ch["map"]))
+                _say(sess, f"Spawned Shadow Akris Lv.{m.st['level']} HP={m.hp} at ({m.x:.1f},{m.y:.1f})")
+            else:
+                _say(sess, "Could not spawn Shadow Akris")
+        elif cmd == "variant":
+            from .world import Monster, VARIANTS
+            vtype = a[0].lower() if a else "giant"
+            if vtype not in VARIANTS:
+                _say(sess, f"unknown variant '{vtype}', valid: {', '.join(VARIANTS)}")
+            else:
+                mp = w.map(ch["map"])
+                idx = int(a[1]) if len(a) >= 2 else (mp.spawn_points[0][0] if mp.spawn_points else 801)
+                m = Monster(w.new_oid(), idx, ch["map"], sess.pos[0] - 4.0, sess.pos[1] - 3.0, 60, variant=vtype)
+                mp.monsters[m.oid] = m
+                sess.pc_view_tick(mp)
+                _say(sess, f"Spawned {vtype} {m.st['name']} (scale={m.scale}x, HP={m.hp})")
+        elif cmd == "save":
+            w.db.save_char(ch); _say(sess, "saved")
+        elif cmd == "learnall":
+            # test helper: every skill of the class on the skill tree whose level-1 PC level is reached, at level 1
+            # (prerequisites ignored, no SP spent), then reload the character so the client loads the skill list
+            from .skills import skills
+            sk = skills()
+            tree = sk.tree_files()
+            known = {s[0] for s in ch.get("skills", [])}
+            new = [s.idx for s in sk.by_idx.values() if s.cls == ch["cls"] and s.file.lower() in tree
+                   and s.idx not in known and s.levels.get(1) and s.levels[1]["pclv"] <= ch["level"]]
+            ch.setdefault("skills", []).extend([i, 1] for i in new)
+            sess.reload_character("Learned %d skills. Select your character again." % len(new))
+        else:
+            return False
+    except (IndexError, ValueError):
+        _say(sess, "bad arguments, see !help")
+    return True

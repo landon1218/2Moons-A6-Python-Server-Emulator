@@ -1,0 +1,1039 @@
+<cate> 20
+code 0
+{
+<NAME>
+}
+
+code 1
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+HP <VALUE>
+<CASHDESCRIPTION>
+}
+
+code 2
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+MP <VALUE>
+<CASHDESCRIPTION>
+}
+
+code 3
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+}
+
+code 4
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>A required item 
+<center>to run the quest. 
+<center>You need to deliver 
+<center>this to someone, 
+<center>or collect until 
+<center>the goal amount. 
+}
+
+code 5
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<center>A required item 
+<center>to run the quest. 
+<center>You need to deliver 
+<center>this to someone, 
+<center>or collect until 
+<center>the goal amount. 
+}
+
+code 6
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 7
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 8
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 9
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 10
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 11
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 12
+{
+<NAME>
+<BUYVALUE><SELLVALUE>
+<REQLV>
+<STATUSDESC>
+}
+
+code 13
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 14
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 15
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 16
+{
+<NAME>
+
+<BUYVALUE>
+<CASHDESCRIPTION>
+}
+
+code 17
+{
+<NAME>
+
+<BUYVALUE>
+HP <VALUE>
+<CASHDESCRIPTION>
+}
+
+code 18
+{
+<NAME>
+
+<BUYVALUE>
+MP <VALUE>
+<CASHDESCRIPTION>
+}
+
+code 19
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>A certificate that can be</color> 
+<center><color=bebbff>obtained from completing the</color> 
+<center><color=bebbff>Treasure of Crespo Instance Dungeon</color>
+}
+
+code 20
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>A certificate that can be</color> 
+<center><color=bebbff>obtained from completing the</color> 
+<center><color=bebbff>Magic Field of Crevice Instance Dungeon</color>
+}
+
+code 21
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<center><color=bebbff>An observer item needed</color> 
+<center><color=bebbff>for observing the Siege Battle</color> 
+}
+
+code 22
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=bebbff>Increases casting success rate to 15%</color> 
+}
+
+code 23
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<center><color=bebbff>An observer item needed</color> 
+<center><color=bebbff>for observing the Siege Battle</color>
+}
+
+code 24
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>21~45 level Dead Front entrance ticket "Fortress Map [Rabble]"</color> 
+}
+
+code 25
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>46~70 level Dead Front entrance ticket "Fortress Map [Fear]"</color>  
+}
+
+code 26
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>71~90 level Dead Front entrance ticket "Fortress Map [Baron]"</color>  
+}
+
+code 27
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>91~110 level Dead Front entrance ticket "Fortress Map [Earl]"</color>  
+}
+
+code 28
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>110~ level Dead Front entrance ticket "Fortress Map [Duke]"</color> }
+}
+
+code 29
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>An item for exchanging with </color> 
+<center><color=bebbff>131~ level Dead Front entrance ticket "Fortress Map [Arc]"</color> 
+}
+
+code 30
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>21~45 Level Dead Front Entrance Ticket</color>
+
+}
+
+code 31
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>46~70 Level Dead Front Entrance Ticket</color>
+
+}
+
+code 32
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>71~90 Level Dead Front Entrance Ticket</color>
+
+}
+
+code 33
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>91~110 Level Dead Front Entrance Ticket</color>
+
+}
+
+code 34
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>111~ Level Dead Front Entrance Ticket</color>
+
+}
+
+code 35
+{
+<NAME>
+
+<SELLVALUE>
+
+<center><color=bebbff>131~ Level Dead Front Entrance Ticket</color>
+
+}
+
+code 40
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS>
+
+<center><color=bebbff>Will be automatically deleted on December 27.</color>
+
+}
+
+code 41
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE>
+
+<center><color=bebbff>Will be automatically deleted on December 27.</color>
+
+}
+
+code 42 # Events (temporary string test)
+{
+<NAME>
+<BUYVALUE><SELLVALUE>
+<REQLV>
+<STATUSDESC>
+<center><color=bebbff></color>
+<center><color=bebbff>Candy: Increase defence by 5% in 10 sec.</color> 
+<center><color=bebbff>Can be used until March 29</color> 
+}
+
+code 256
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<SOCKETDESC>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 257
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<color=bebbff><OPTION></color>
+<center>Ingredient used
+<center>to fortify item.
+
+<CASHDESCRIPTION>
+}
+
+code 258
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 259
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 260
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 261
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 262
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 263
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 512
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 513
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 514
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 515
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 516
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 517
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 518
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+<color=F000FF><TIMELIMIT></color>
+
+<CASHDESCRIPTION>
+}
+
+code 519
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+<color=bebbff><OPTION></color>
+<color=F000FF><TIMELIMIT></color>
+
+<CASHDESCRIPTION>
+}
+
+code 520
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=bebbff><OPTION></color>
+
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 601
+{
+<NAME>
+
+<BUYVALUE>
+<PCCLASS><REQLV>
+
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 768
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<CASHDESCRIPTION>
+}
+
+code 769
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<CASHDESCRIPTION>
+}
+
+code 770
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<CASHDESCRIPTION>
+}
+
+code 771
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<CASHDESCRIPTION>
+}
+
+code 772
+{
+<NAME>
+<BUYVALUE><SELLVALUE>
+<CASHDESCRIPTION>
+}
+
+code 1024
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1025
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1026
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1027
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1028
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1029
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1030
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1031
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1032
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1033
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1034
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1035
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1036
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1037
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1038
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1039
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1040
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1041
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1042
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1043
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS><REQLV>
+
+<color=bebbff><OPTION></color>
+
+}
+
+code 1044
+{
+<NAME>
+
+<DOUBLEHAND><BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1280
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1281
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1282
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1283
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1284
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1285
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1286
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1287
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1288
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1289
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+
+<CASHDESCRIPTION>
+}
+
+code 1290
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 1536
+{
+<NAME>
+
+<BUYVALUE>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 1537
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><BLOCKINGRATE>
+<color=bebbff><OPTION></color>
+}
+
+code 1538
+{
+<NAME>
+
+<BUYVALUE>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 1539
+{
+<NAME>
+
+<BUYVALUE>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+}
+
+code 1540
+{
+<NAME>
+
+<BUYVALUE>
+<REQLV><color=F000FF><TIMELIMIT></color>
+<NORMALLIMITDESC>
+}
+
+code 1792
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+<PCCLASS>
+
+<CASHDESCRIPTION>
+}
+
+code 2064
+{
+<NAME>
+
+<BUYVALUE><SELLVALUE>
+
+<CASHDESCRIPTION>
+}
+
+
+</cate>
+

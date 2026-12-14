@@ -1,0 +1,4 @@
+load_map		morte_w.map
+load_object		morte_w.mol
+load_effect		morte_w.mel
+load_attribute		morte_w.mal

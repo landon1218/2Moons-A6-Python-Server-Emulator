@@ -1,0 +1,73 @@
+<cate> 2000
+code 0
+{
+Stats
+}
+
+code 1
+{
+Equip
+}
+
+code 2
+{
+Costume
+}
+
+code 10
+{
+Option
+}
+
+code 11
+{
+Choose Character
+}
+
+code 12
+{
+Log Out
+}
+
+code 13
+{
+Exit Game
+}
+
+code 14
+{
+Cancel
+}
+
+code 15
+{
+Okay
+}
+
+code 16
+{
+Preview
+}
+
+code 20
+{
+Death
+}
+
+code 21
+{
+Move to saved location.
+}
+
+code 22
+{
+Confirm
+}
+
+code 30
+{
+Find NPC
+}
+
+</cate>
+

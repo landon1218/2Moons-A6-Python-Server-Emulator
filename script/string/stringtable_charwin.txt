@@ -1,0 +1,162 @@
+<cate> 270
+
+code 1
+{
+Stats
+}
+
+code 2
+{
+Name
+}
+
+code 3
+{
+Level
+}
+
+code 4
+{
+Rank
+}
+
+code 5
+{
+Guild
+}
+
+code 6
+{
+Guild\Emb
+}
+
+code 7
+{
+Str
+}
+
+code 8
+{
+Dex
+}
+
+code 9
+{
+Heal
+}
+
+code 10
+{
+Spr
+}
+
+code 12
+{
+Atk
+}
+
+code 13
+{
+Mag Atk
+}
+
+code 14
+{
+Def
+}
+
+code 15
+{
+AR
+}
+
+code 16
+{
+AP
+}
+
+code 17
+{
+Exp
+}
+
+code 18
+{
+HP
+}
+
+code 19
+{
+MP
+}
+
+code 20
+{
+Fire Res
+}
+
+code 21
+{
+Lightning Res
+}
+
+code 22
+{
+Ice Res
+}
+
+code 23
+{
+Curse Res
+}
+
+code 24
+{
+Poison Res
+}
+
+code 25
+{
+Physical Res
+}
+
+code 26
+{
+Shield
+}
+
+code 27
+{
+IP
+}
+
+code 28
+{
+PK
+}
+
+code 29
+{
+PvP
+}
+
+code 30
+{
+Assignment
+}
+
+code 31
+{
+Available Points
+}
+
+code 32
+{
+Skills Preview
+}
+
+code 33
+{
+Apply
+}
+</cate>

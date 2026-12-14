@@ -1,0 +1,4024 @@
+<cate> 680
+code 1
+{
+[Lv 42] Peace Offering
+}
+
+code 13
+{
+<color=c1c1ff>Middle Finger from the White Blades</color>
+
+The story of the White Blades and the Azure Order isn't a
+very happy one. They remain enemies still, even
+hundreds of years after they first split apart. Today, the
+White Blades remain, proud but dwindling in numbers, in
+their ancient fortress in the Crevasse of Revenge - named
+for their preoccupation with vengeance. Too bad they
+didn't name it the Crevasse of Reconciliation. It would be
+better if the White Blades focused all their attention on
+the creatures from the Abyss instead of maintaining an
+ancient hatred.
+}
+
+</cate>
+
+<cate> 681
+code 11
+{
+Middle Finger from the White Blades
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Peace Offering
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Middle Finger from the White Blades
+
+<color=c1c1ff><font=4>Details</color></font>
+The Azure Order is trying to make peace with the White
+Blades in The Crevasse of Revenge. They have sent some
+supplies as a peace offering.
+The White Blades want you to return to Berks with their
+answer: "Take your f8cking peace offering and stick it up
+your ass."
+
+Tell <color=fdb602>Berks</color> in <color=fdb602>Braiken castle</color> that <color=fdb602>The White Blades</color> in <color=fdb602>The</color>
+<color=fdb602>Crevasse</color> <color=fdb602>of Revenge</color>, "aren't interested in your f8cking
+charity."
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Berks.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Thunder Helmet</color>
+<color=00ff00>Segita Hunter: Tempest Helmet</color>
+<color=00ff00>Incar Magician: Minerva Helmet</color>
+<color=00ff00>Vicious Summoner: Nobleocre Helmet</color>
+<color=00ff00>Segnale: Mustang Helmet</color>
+<color=00ff00>Bagi Warrior: Oxhorn Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Middle Finger from the White Blades</color>
+
+The story of the White Blades and the Azure Order isn't a
+very happy one. They remain enemies still, even
+hundreds of years after they first split apart. Today, the
+White Blades remain, proud but dwindling in numbers, in
+their ancient fortress in the Crevasse of Revenge - named
+for their preoccupation with vengeance. Too bad they
+didn't name it the Crevasse of Reconciliation. It would be
+better if the White Blades focused all their attention on
+the creatures from the Abyss instead of maintaining an
+ancient hatred.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+You must be kidding. You wouldn't last five
+minutes on this mission. Come back later. The
+White Blades don't f8ck around.
+
+[Req. Level] <color=fdb602>Level 42</color>
+}
+
+code 1100
+{
+You're carrying too much crap, hero.
+Make some room.
+}
+
+code 10000
+{
+Ho there, wanderer! Luck has fallen square
+upon your shoulders. You have the opportunity
+to serve the White Blades... the proudest, 
+bravest and strongest ass-kicking knights in 
+all Haran!
+
+You're way out of your depth, you know, but
+you've taken a lucky turn. Do us a small favor
+and you never know.... we might even find a
+use for a pissant like you. But do what we 
+tell you before you ask for anything in return.
+
+What? Oh, it's a little thing. Just take these 
+supplies back to Braiken. Drop them in front
+of that c*ck s*cker Berks. Tell him this:
+"The White Blades don't take bribes. The White
+Blades piss on your charity. The White Blades
+say 'Take your f8cking peace offering and stick 
+them it up your ass.' "
+
+Got that? Well, then. Get going.
+
+
+
+}
+
+code 10001
+{
+Wow. I'm actually working with the White Blades.
+}
+
+code 10002
+{
+I'm no errand runner. Do your own dirty work.
+}
+
+code 10010
+{
+Those Azure Order freaks are clueless and weak.
+As if we needed anything from them...
+
+Tell Berks that revenge is sweet and his head
+will be a fine ornament above our frozen outpost
+one day.
+}
+
+code 10020
+{
+Ha ha ha. What a fool! I would slice you down
+where you stand, but it would be an insult to 
+my blade.
+
+}
+
+code 11000
+{
+The only good Azure Knight is a f8cking dead
+one. Remember that.
+}
+
+code 20000
+{
+Still bitter after all these centuries are they?
+Unbelievable. What are there, five, maybe ten
+White Blades left in all the land? Proud fools.
+When will they awaken to the land of the living
+and stop living in the land of the dead? 
+
+By Trieste, we're all walking a road of swords
+and death here, but there's more at stake 
+than idiotic pride. It's madness to ignore the real
+danger and reject friendship under the present
+circumstances. They have truly lost all contact
+with reality. It is an evil dream they inhabit. 
+
+Confidentially, one on one, none can match a
+White Blade, and they would be formidable
+allies, even as few as they are. But they are 
+clearly lost. 
+
+Oh... well thanks for bringing this sh*t back.
+We can use it even if they can't. 
+
+
+}
+
+code 20001
+{
+Not a problem. It's a lot warmer here, anyway.
+}
+
+</cate>
+
+<cate> 690
+code 1
+{
+[Lv 42] The Insider
+}
+
+code 13
+{
+<color=c1c1ff>Andrew the Guard's Request</color>
+
+I was already on the way to Braiken, so I figured what
+the hell, it's not gonna kill me to carry a letter. Now it
+turns out that it's not for Luxy and I end up running all
+over creation. Note to self: Don't go doing people favors.
+
+<color=c1c1ff>Secret Letter</color>
+
+Andrew is a spy for The Azure Order.
+That sneaky little sh*t.
+}
+
+</cate>
+
+<cate> 691
+code 11
+{
+Andrew the Guard's Request
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Insider
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Andrew the Guard's Request
+
+<color=c1c1ff><font=4>Details</color></font>
+Andrew, asked me to deliver a letter to <color=fdb602>Luxy</color> in <color=fdb602>Braiken</color>.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Luxy.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Soul Libier</color>
+<color=00ff00>Vigorous Necklet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Andrew the Guard's Request</color>
+
+I was already on the way to Braiken, so I figured what
+the hell, it's not gonna kill me to carry a letter. Now it
+turns out that it's not for Luxy and I end up running all
+over creation. Note to self: Don't go doing people favors.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1000
+{
+I'd feel better about it if you were someone I
+actually thought could make it there alive.
+
+[Req. Level] <color=fdb602>Level 42</color>
+}
+
+code 10000
+{
+Hey... You.... Psst. I couldn't help overhearing
+that you were going to do a little job for Oscar
+in Braiken. I mean.... I just happened to be
+walking by and heard you two talking. You know?
+
+Anyway, listen. You wouldn't mind taking
+this letter to Luxy over there, would you? She
+takes it out to my family, you know. I'd be
+real grateful...
+
+}
+
+code 10001
+{
+Don't see why not.
+}
+
+code 10002
+{
+I don't really trust you. Do your own errands.
+}
+
+code 10010
+{
+This is really good... I mean I sure am glad to 
+have your help. You see, I was once a guard in
+Braiken, but I kind of didn't get along with the 
+rules there. You know? I mean before long the
+Azure Order's telling me I owe the dues and I
+have to act like a knight and all. F8ck that. I just
+packed up my father's falcata and headed out
+fighting sh*t until I ended up in this frozen
+pisshole. Next think you know, I'm here with
+the White Blades.
+
+Well, it's free room and board, good hours, and
+none of that f8cked up formality hardasses
+like Berk require. Only thing is, it's out here in
+frozen f8cking nowhere, so I haven't been able
+to let my family know where I am.... But I know
+Luxy would help... My family's probably worried 
+as hell. The last three letters I sent back died 
+with their carriers. You look like you might get
+through though. Go on.... Maybe Luxy'll cook
+you one of her argama tail stews, if you're 
+lucky.
+
+}
+
+code 10020
+{
+Whatever... Fine, be a dick.
+}
+
+code 11000
+{
+Hey, I know you're doing me a favor, but do
+you think you could, like, get started?
+}
+
+code 12000
+{
+You lost it? God, what an asswipe.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 13000
+{
+What do you need?
+I'm sort of busy right now. Be on your way.
+}
+
+code 20000
+{
+A letter from Andrew, huh? He didn't happen
+to include any alimony with it did he? Of course
+not. Probably didn't tell you I was his ex. He's
+a good fighter, I'll give him that, but what a
+douchebag of a husband. I could tell you stories
+that would.... well, you're not interested, I can
+tell. 
+
+Hey, this letter isn't even for me.
+
+
+
+}
+
+code 20001
+{
+Who's it for then?
+}
+
+</cate>
+
+<cate> 692
+code 11
+{
+Secret Letter
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Insider
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Secret Letter
+
+<color=c1c1ff><font=4>Details</color></font>
+The letter wasn't for Luxy, but Yauze.
+
+Take <color=fdb602>Andrew's letter</color> to <color=fdb602>Yauze</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Yauze.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Take one of:
+<color=00ff00>Soul Libier</color>
+<color=00ff00>Vigorous Necklet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Andrew the Guard's Request</color>
+
+I was already on the way to Braiken, so I figured what
+the hell, it's not gonna kill me to carry a letter. Now it
+turns out that it's not for Luxy and I end up running all
+over creation. Note to self: Don't go doing people favors.
+
+<color=c1c1ff>Secret Letter</color>
+
+Andrew is a spy for The Azure Order.
+That sneaky little sh*t.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+I want to give something to you, but it can't fit
+in your inventory.
+
+}
+
+code 10000
+{
+It's for Yauze, the sorcerer. Don't mess with
+him. If I were you, I'd take it to him and do what
+he says. He's been known to turn people into
+monstrosities if they pissed him off.
+
+
+
+}
+
+code 10001
+{
+I guess I can't just disappear now, can I?
+}
+
+code 10002
+{
+F8ck Yauze. I'm not getting into this.
+}
+
+code 10010
+{
+Yauze's power is great and terrible. It would be
+a bad idea to dawdle. He will know.
+}
+
+code 10020
+{
+Your funeral... Your failure will come back to
+haunt you. Take my word for it.
+}
+
+code 11000
+{
+Do you still think we have something to talk
+about?
+}
+
+code 12000
+{
+You lost it? You moronic minge.
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 13000
+{
+Don't waste my time. Speak if you're going to
+speak.
+}
+
+code 20000
+{
+It is a wonder that the White Blades still manage
+to scrape out some existence in that desolate
+wasteland. Their stubborn will is an asset that
+keeps them alive against all odds, but continues
+to
+fuel their thirst for revenge, as well.
+
+My fear... nay my suspicion is that they will fall in
+league with the Master of the Abyss and be lost
+to the light, all to obtain a hollow vengeance
+over
+the Azure Order and the Incar.
+
+Speak of this to no one or you will endure the
+curses of Yauze. You would not like that. Choose
+one of these rarities as a reward for your
+service and fealty.
+
+
+
+}
+
+code 20001
+{
+Soul Libier
+}
+
+code 20002
+{
+Vigorous Necklet
+}
+
+</cate>
+
+<cate> 700
+code 1
+{
+[Lv 42] The Cold
+}
+
+code 13
+{
+<color=c1c1ff>Freezing Balls(1)</color>
+
+Jackson's freezing his balls off. Well, maybe they'd be a
+little better off if Oscar hadn't sent back the supplies
+Berks shipped out here.
+These White Blades are some proud, vengeful sons of
+bitches, that's for sure.
+
+<color=c1c1ff>Freezing Balls(2)</color>
+
+Damn, these clothes look warm as a Loa whore. And
+they're even softer. I ought to think about getting some
+for myself.
+}
+
+</cate>
+
+<cate> 701
+code 11
+{
+Freezing Balls(1)
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Cold
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Freezing Balls(1)
+
+<color=c1c1ff><font=4>Details</color></font>
+Jackson is one of the White Blades who calls The
+Crevasse of Revenge his home. He came here to kill them
+and ended up joining their order. He's cold as hell and
+needs some new clothes.
+
+Go to <color=fdb602>Asray</color> in <color=fdb602>Denebe</color>, and get Jackson's clothes.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Asray.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Titan Helmet</color>
+<color=00ff00>Segita Hunter: Silf Helmet</color>
+<color=00ff00>Incar Magician: Supia Helmet</color>
+<color=00ff00>Vicious Summoner: Bianca Helmet</color>
+<color=00ff00>Segnale: Nobles Helmet</color>
+<color=00ff00>Bagi Warrior: Lumen Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Freezing Balls(1)</color>
+
+Jackson's freezing his balls off. Well, maybe
+they'd be a little better off if Oscar hadn't sent
+back the supplies Berks shipped out here.
+These White Blades are some proud, vengeful
+sons of bitches, that's for sure.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 1000
+{
+You don't have enough experience to take this
+on, lightweight. Come back when you can
+handle yourself.
+
+[Req. Level] <color=fdb602>Level 42</color>
+}
+
+code 10000
+{
+Hey... over here! You know, you might never
+have guessed this, but standing around in the
+freezing cold all day wearing metal armor turns
+you into some kind of ice sculpture. Really... I'm
+colder than an uptown whore.... stiff in all the
+wrong places, and cold everywhere, if you 
+know what I mean. 
+
+Reason I'm telling you all this is, see... I
+ordered some clothes from Asray in Denebe.
+The warm kind. The kind that firmly wrap the
+unmentionables in a warm embrace.
+
+Son of a bitch, I'm cold. If you pick them up
+for me and bring them back, I'll give you one
+hell of a gift.
+
+
+
+}
+
+code 10001
+{
+Well ok, but it better be good.
+}
+
+code 10002
+{
+Denebe is way out of my way. Sorry.
+}
+
+code 10010
+{
+F8ck it's cold... Not like when I was back in
+Braiken. See, I was in the Azure Order, based 
+out of the castle there. They sent me here with
+a party of Segnales to assassinate the
+White Blades... you know... to murder them in
+their sleep.
+
+Ha... The Segnales were slaughtered like so 
+many bloodworms. Listen, don't ever doubt the 
+legends of the White Blades, see? They are all
+that people say... and more. 
+
+A few of us escaped, but then even my own
+squad ran off and abandoned me with a f8cking
+spear in my belly. But instead of finishing me
+off, the White Blades actually took me in, healed
+me and offered me a choice. I could go free,
+alone in the frozen waste to fight my way home,
+or I could join them and learn their ways. You
+can see what choice I made, and now their
+vow of vengeance is mine as well.
+
+Only downside is I'm freezing my goddamn
+stones off out here. If I had those new duds all
+would be right with my little world.
+
+}
+
+code 10020
+{
+I won't forget this, Azure scum.
+}
+
+code 11000
+{
+I'm not going to be able to fight with my bits
+frozen to the inside of my armor. Hurry up and
+get my clothes from Asray.
+}
+
+code 20000
+{
+What? That ass Jackson sent you? Well, sure I
+have the clothes he wanted, but I'm tempted to 
+let his balls freeze a little longer. And anyway, 
+how do I know you'll bring them to him? 
+
+What am I saying? I could care less what
+happens to Jackson... or you, for that matter.
+
+
+
+}
+
+code 20001
+{
+Jackson couldn't stop talking about how his balls.
+}
+
+</cate>
+
+<cate> 702
+code 11
+{
+Freezing Balls(2)
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Cold
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Freezing Balls(2)
+
+<color=c1c1ff><font=4>Details</color></font>
+Jackson is one of the White Blades who calls The
+Crevasse of Revenge his home. He came here to kill them
+and ended up joining their order. He's cold as hell and
+needs some new clothes.
+
+Go to <color=fdb602>Asray</color> in <color=fdb602>Denebe</color>, and get Jackson's clothes.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Jackson.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Titan Helmet</color>
+<color=00ff00>Segita Hunter: Silf Helmet</color>
+<color=00ff00>Incar Magician: Supia Helmet</color>
+<color=00ff00>Vicious Summoner: Bianca Helmet</color>
+<color=00ff00>Segnale: Nobles Helmet</color>
+<color=00ff00>Bagi Warrior: Lumen Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Freezing Balls(1)</color>
+
+Jackson's freezing his balls off. Well, maybe they'd be a
+little better off if Oscar hadn't sent back the supplies
+Berks shipped out here. These White Blades are some
+proud, vengeful sons of bitches, that's for sure.
+
+<color=c1c1ff>Freezing Balls(2)</color>
+
+Damn, these clothes look warm as a Loa whore. And
+they're even softer. I ought to think about getting some
+for myself.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Try dropping some of that crap you're dragging
+around. Dump something and come back.
+}
+
+code 10000
+{
+Yeah, that's him alright. What's with this guy, 
+anyway. It's nothing but balls, balls, balls with 
+him... and the occasional mention of the ass.  
+He must have had a hell of an upbringing. 
+
+Well, take these to him. Maybe he'll finally shut
+up about his balls. How can anyone be so
+obsessed?
+
+
+
+}
+
+code 10001
+{
+I like those... OK. I'll take them to him.
+}
+
+code 10002
+{
+I think I've had enough of the frozen wastes.
+}
+
+code 10010
+{
+I sell only the finest fabrics. These are
+guaranteed to warm Jackson's nuts or your
+money back.
+}
+
+code 10020
+{
+You came here all the way from Revenge and
+now you're too goddamn lazy to finish the
+task?
+}
+
+code 11000
+{
+Don't forget Jackson's nuts are freezing. Haha.
+Go on...
+}
+
+code 12000
+{
+How the hell did you lose them?
+I'm not going to give you any more if you can't
+manage to go from here to Revenge without
+getting your head stuck up your ass.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+
+}
+
+code 13000
+{
+Bring those clothes. Things are getting numb, if
+you know what I mean.
+}
+
+code 20000
+{
+Oh wow. Wearing these is like having a warm
+slut's hand holding you.... all day.  
+Trieste be praised.
+
+Here you go, you earned it.
+
+
+
+}
+
+code 20001
+{
+Great, thanks for the imagery.
+}
+
+</cate>
+
+<cate> 710
+code 1
+{
+[Lv 40] The Saint of Blades
+}
+
+code 13
+{
+<color=c1c1ff>Enemy of My Enemy</color>
+
+The White Blades are enemies of the Abyss and
+of the human powers that protect Haran. But
+as they say, the enemy of my enemy is my
+friend. I pray to count The White Blades among
+my allies when the end comes.
+
+<color=c1c1ff>Baron's Task</color>
+
+What do I have to do to please this jerkoff? I'd 
+behead him right now if the rest of the 
+White Blades wouldn't cut me down like a sick pig.
+
+<color=c1c1ff>Voice of The Saint</color>
+
+The voice of The Saint is like the ringing of a
+hammer on steel. It would be wise to be in his
+good graces when he awakes.
+}
+
+</cate>
+
+<cate> 711
+code 11
+{
+Voice of The Saint
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Saint of Blades
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Voice of The Saint
+
+<color=c1c1ff><font=4>Details</color></font>
+The Saint of Blades spoke to you.
+
+Go to <color=fdb602>Baron</color> and tell him.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Baron.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Might Gold Ring</color>
+<color=00ff00>Might Indigo Ring</color>
+}
+
+code 13
+{
+<color=c1c1ff>Voice of The Saint</color>
+
+The voice of The Saint is like the ringing of a
+hammer on steel. It would be wise to be in his
+good graces when he awakes.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 1000
+{
+Abaddon...
+
+[Req. Level] <color=fdb602>Level 40</color>
+}
+
+code 10000
+{
+I sleep, yet I am awake.
+I wake and yet I sleep.
+
+Each swing of every blade is mine. 
+Each drop of blood that touches sharpened
+steel,
+touches me.
+Each doomed soul freed from corporal bondage
+by edge and point must beg before me as it
+plunges into eternal darkness.
+
+Patience without end, I wait. 
+
+When Abaddon returns, my justice and my 
+revenge shall be swift.
+
+Wanderer! Do not think me mad. Do not suppose
+that I do not see you standing before me in
+your confusion. Join the White Blades,
+wanderer.
+Taste the fruit that is at once bitter and sweet. 
+Go to Baron. That is my order.
+
+
+}
+
+code 10001
+{
+I will do as you say, Saint of Blades.
+}
+
+code 10002
+{
+I think I'll pass. You're totally freaking me out.
+}
+
+code 10010
+{
+Soon, warchild. Soon.
+}
+
+code 10020
+{
+...
+}
+
+code 11000
+{
+Go to Baron...
+}
+
+code 20000
+{
+The Saint of Blades spoke to you?
+
+Curse me and the star that shone over my birth. 
+Alone among the White Blades, have I not heard
+his voice. Yet, always it is I who must initiate
+recruits like you into the sacred order.
+
+The path to you now consider is not given lightly,
+stranger. The White Blades demand the crimson
+of spilt blood upon the snow. It is the blood of
+the fallen that sustains us. Redden the snow,
+and show your loyalty and intention. 
+}
+
+code 20001
+{
+Sounds pretty much like what I always do.
+}
+
+</cate>
+
+<cate> 712
+code 11
+{
+Baron's Task
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Saint of Blades
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Baron's Task
+
+<color=c1c1ff><font=4>Details</color></font>
+To get into The White Blades, you have to pass Baron's
+test.
+
+Kill 30 <color=fdb602>Ishuma Hunters</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/30 Ishuma Hunters.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Might Gold Ring</color>
+<color=00ff00>Might Indigo Ring</color>
+}
+
+code 13
+{
+<color=c1c1ff>Baron's Task</color>
+
+What do I have to do to please this jerkoff? I'd 
+behead him right now if the rest of the 
+White Blades wouldn't cut me down like a sick pig.
+
+<color=c1c1ff>Voice of The Saint</color>
+
+The voice of The Saint is like the ringing of a
+hammer on steel. It would be wise to be in his
+good graces when he awakes.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/30 Ishuma Hunters.
+}
+
+code 201
+{
+[message]You've finished hunting Ishuma Hunters.
+}
+
+code 1100
+{
+You carry too much. Get rid of something so
+you may receive the generosities of The Saint.
+}
+
+code 10000
+{
+If you wish to hold the word of the White
+Blades on your tongue, you must prove your
+fealty. The first step is to accept the task
+without knowing its nature. If you cannot trust
+a comrade in arms, you can trust no one. Do
+you accept whatever trial I set before you?
+
+
+
+}
+
+code 10001
+{
+I've come this far.
+}
+
+code 10002
+{
+My mama didn't raise any idiots. Sorry.
+}
+
+code 10010
+{
+And so your path begins...
+Take the lives of 30 Ishuma Hunters. Turn the
+snowy wastes into frozen rivers of crimson!
+}
+
+code 10020
+{
+You will be lucky to be called nothing worse than
+an idiot... for you toy with the White Blades...
+}
+
+code 11000
+{
+The hunters of Ishuma can be found throughout
+this cold realm. Return when you have slain
+them as I commanded you.
+}
+
+code 20000
+{
+You've done as I asked, true, but still your soul
+remains uncommitted. I can smell the stink of
+a traitor on you. I will reward you this time, but
+you have not yet passed the test. Here, take
+your pick as a gesture of the good will of The 
+Saint of Blades.
+
+
+
+}
+
+code 20001
+{
+Might Gold Ring
+}
+
+code 20002
+{
+Might Indigo Ring
+}
+
+</cate>
+
+<cate> 713
+code 11
+{
+Enemy of My Enemy
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Saint of Blades
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Enemy of My Enemy
+
+<color=c1c1ff><font=4>Details</color></font>
+Baron still doesn't trust you enough.  
+He has set another task for you.
+
+Kill 30 <color=fdb602>Ishuma Lancers</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/30 Ishuma Lancers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Glory Gold Necklace</color>
+}
+
+code 13
+{
+<color=c1c1ff>Enemy of My Enemy</color>
+The White Blades are enemies of the Abyss and
+of the human powers that protect Haran. But
+as they say, they enemy of my enemy is my
+friend. I pray to count The White Blades among
+my allies when the end comes.
+
+<color=c1c1ff>Baron's Task</color>
+
+What do I have to do to please this jerkoff? I'd 
+behead him right now if the rest of the 
+White Blades wouldn't cut me down like a sick pig.
+
+<color=c1c1ff>Voice of The Saint</color>
+
+The voice of The Saint is like the ringing of a
+hammer on steel. It would be wise to be in his
+good graces when he awakes.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/30 Ishuma Lancers.
+}
+
+code 201
+{
+[message]You've finished hunting Ishuma Lancers.
+}
+
+code 1100
+{
+Like I told you before, your bag is full.
+How about using the stash?
+}
+
+code 10000
+{
+If you truly seek the blessing of the blade, you
+will accept another task.
+
+
+
+}
+
+code 10001
+{
+Sure, that last one was fun.
+}
+
+code 10002
+{
+Some people can't be pleased. F8ck it.
+}
+
+code 10010
+{
+Ishuma Lancers. 30 of them.
+Now go.
+}
+
+code 10020
+{
+How does it feel to be a failure all your short
+life?
+}
+
+code 11000
+{
+The Saint of Blades has the patience of a
+a thousand mortals, but it is not so with me. 
+Hurry and do as I have bid you.
+}
+
+code 20000
+{
+Until now, you have walked under the blessing
+of the Incar. You have supplicated yourself to
+the will of The Azure Order, whether you know
+it or not. Their stink is still upon you.
+
+All your so-called good deeds matter not to
+the White Blades, and even less do they matter
+to The Saint. We do not fight for Haran. We
+do not kill for the good of the people or the
+glory of The White Lady. Ours is the path of
+vengeance. In our darkest hour, The Incar
+and the Azure abandoned us. And we do not
+forget. The Saint of Blades stood alone against
+Abaddon and was not slain, but was cursed to 
+sleep until once again the dark lord rises.
+
+When The Saint awakens then will we have
+our vengeance. We will savage the Pitborn and
+the Unholy One, of course... But then... Our
+time at last will come to avenge and purify
+ourselves in the blood of traitors.
+
+I do not see in you the strength to hold to the
+path of the white blade. But you have passed 
+the first test.
+
+The Saint rewards service. Take this.
+
+
+
+}
+
+code 20001
+{
+I can't say it hasn't been real. See ya.
+}
+
+</cate>
+
+<cate> 720
+code 1
+{
+[Lv 50] Chamber of Goddess (4)
+}
+
+code 13
+{
+<color=c1c1ff>Fistrom</color>
+
+Fistrom was as foul and fierce as any Pitborn I've
+encountered. His flame singed me bald. Curse his thick
+hide. Oh well, I guess I can always grow back what I lost,
+and the reward wasn't too shabby... What's a little hair?
+
+}
+
+</cate>
+
+<cate> 721
+code 11
+{
+Fistrom
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Chamber of Goddess (4)
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fistrom
+
+<color=c1c1ff><font=4>Details</color></font>
+Fistrom, Demon of Fire that Trieste sealed behind The
+Gate of Flame is about to break free. You have the key to
+the chamber.
+
+Head north in the <color=fdb602> Parca Temple</color>, pass through the <color=fdb602>great</color>
+<color=fdb602>hall</color>, and go east, then north to the<color=fdb602>Chamber of Flames</color>.
+Destroy <color=fdb602>Fistrom</color>.
+Then, return to <color=fdb602>Kata</color>.
+<color=fdb602>(Fistrom is vulnerable to ice attacks.) </color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Fistrom.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Copper Agate</color>
+}
+
+code 13
+{
+<color=c1c1ff>Fistrom</color>
+
+Fistrom was as foul and fierce as any Pitborn
+I've encountered. His flame singed the me bald. 
+Curse his thick hide. Oh well, I guess I can
+always grow back back what I lost, and the 
+reward wasn't too shabby... What's a little hair?
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]Congrats. You've finished the Boss Quest.
+
+}
+
+code 1000
+{
+I like the enthusiasm, but you're just not strong
+enough to manage this quest.
+
+[Req. Level] <color=fdb602>Level 50</color>
+}
+
+code 1100
+{
+Your inventory's full. Ditch something and
+come back.
+}
+
+code 10000
+{
+Fistrom was the Demon of Fire of the Burning 
+Brood. He and his minions scorched a black
+swath
+across Haran. It was The Saint of Blades who
+came to Trieste's aid when Fistrom's Burning
+Brood attacked by the thousands.
+
+Fistrom is far too powerful for us to contain any
+longer. He's melting through the chamber that
+holds him. Take this key, go to the Gate of
+Flames and you will find him, but be careful.
+He's a Demon of Fire, aflame with the hatred of 
+a thousand years of confinement. He won't be
+in a good mood.
+
+
+
+}
+
+code 10001
+{
+I'll ice him good.
+}
+
+code 10002
+{
+Never fight a demon in a bad mood. Nope.
+}
+
+code 10010
+{
+You should know then that the sword of flame 
+Fistrom wields is an otherworldy weapon that
+can cut through most armor with a single blow.
+Curses and ice magic affect him, however, 
+if you live long enough to use such tricks.
+
+Luck to you... you'll need it.
+
+}
+
+code 10020
+{
+You would sacrifice the innocent out of sheer
+cowardice? How you have come this far is a
+mystery to me.
+}
+
+code 11000
+{
+Fistrom's flame comes from the realm where he
+was birthed. Kill him before he overcomes that
+which we've set in place to hold him.
+}
+
+code 12000
+{
+How in all the Abyss did you lose the key?
+Imbecile!
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 20000
+{
+The heat of Fistrom's flame no longer melts the
+white heart of the temple. 
+
+You have our blessings and thanks.
+
+
+
+}
+
+code 20001
+{
+It was a sheer delight.
+}
+
+</cate>
+
+<cate> 730
+code 1
+{
+[Lv 50] Chamber of Goddess (5)
+}
+
+code 13
+{
+Tider, Lord of Ice, was one badass son of a
+bitch. For sure my nipples got frostbite. They'll
+thaw, though, and it's good to weed out these
+hardcore monsters before I move to crush the
+hordes awaiting me in the temple.
+}
+
+</cate>
+
+<cate> 731
+code 11
+{
+Tider
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Chamber of Goddess (5)
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Tider
+
+<color=c1c1ff><font=4>Details</color></font>
+Tider, Lord of Ice, that Trieste sealed behind The Gate of
+Ice is about to break free. You have the key to the
+chamber.
+
+Head north in the <color=fdb602> Parca Temple</color>, pass through the <color=fdb602>great</color>
+<color=fdb602>hall </color>, and go east to the<color=fdb602>Chamber of Ice</color>.
+Destroy <color=fdb602>Tider</color>.
+Then, return to <color=fdb602>Kata</color>.
+<color=fdb602>(Tider is vulnerable to fire and curse attacks.) </color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Tider.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Silver Agate</color>
+}
+
+code 13
+{
+Tider, Lord of Ice, was one badass son of a
+bitch. For sure my nipples got frostbite. They'll
+thaw, though, and it's good to weed out these
+hardcore monsters before I move to crush the
+hordes awaiting me in the temple.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]Congrats. You've finished the Boss Quest.
+}
+
+code 1000
+{
+You're dreaming, you know. Come back when
+you're level 50.
+
+[Req. Level]<color=fdb602> Level 50</color>
+}
+
+code 1100
+{
+Inventory full. You know what that means.
+Drop something.
+}
+
+code 10000
+{
+We really need your help. It's that frozen freak 
+of nature, Tider... known as the Lord of Ice. The
+stories of him are frightening... how he once led 
+an army of frozen giants 100,000 strong. They 
+wreaked havoc everywhere... as you might 
+imagine. They devasted Heiharp, Revenge and 
+Crespo. 
+
+There is no telling what would have happened if 
+it hadn't been for the White Lady. I guess Haran
+would have been turned into an icicle or
+something. But Trieste had the strength and the
+power to stop his march. She knew her time was
+running out, though, so she didn't kill the Lord of
+Ice... only locked him up him in a prison that was 
+meant to keep him on ice - if you'll forgive my
+bit of levity in this dire moment - forever. 
+
+Ah... Like all things in this world and the next, 
+the idea of a permanent prison turned out to be 
+a bit flawed. I mean, this creature just emanates
+a cold fury, and over time the very walls of the
+temple have begun to crack from it. 
+
+Stranger, we're counting on you. Please, go 
+see what you can do to warm this vile creature's
+heart... permanently.
+
+
+
+}
+
+code 10001
+{
+I'll build a fire under him.
+}
+
+code 10002
+{
+No offense, but this is pretty cold-hearted. No.
+}
+
+code 10010
+{
+Here is the key to the Gate of Ice.
+Inside, grim Tider, Lord of Ice waits to freeze
+you solid and shatter you with his blade. At
+least he is predictable, but deadly nonetheless.
+
+Your best attacks will use fire and flame, but do 
+not expect his frozen ire to melt quickly. Be 
+careful and keep the fire in your heart ablaze.
+
+Trieste be with you.
+
+}
+
+code 10020
+{
+I'm certain your frozen heart will swell with
+frozen pride when the world is turned to ice.
+Do not expect your failure to be rewarded in
+any other way.
+
+}
+
+code 11000
+{
+I must attend to my prayers. Please. You know
+what must be done.
+}
+
+code 12000
+{
+How in all of the hells of the Abyss have you
+managed to survive this long? You can't even
+hold on to a key so important that the world's
+future may depend on it. Truly the gods are 
+arbitrary and cruel.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 20000
+{
+The Lord of Ice is no more. Bless you and keep
+you. May Trieste hold you safely in her white 
+bosom. May her face always shine upon you.
+
+
+
+}
+
+code 20001
+{
+Brrr. Sure thing. Does she have some mittens?
+}
+
+</cate>
+
+<cate> 740
+code 1
+{
+[Lv 50] Chamber of Goddess (6)
+}
+
+code 13
+{
+<color=c1c1ff>Esimed</color>
+
+Esimed, Demon of Pain...
+His visage is burned forever in the palette of my
+mind. Never have I felt such violation. Such
+evil, such... pain. By the grace of the gods and
+the strength of my conviction, I cut him down.
+When the power hidden in this temple is mine, I
+will find Esimed's soul and drown it in the lake of
+pain for all eternity.
+}
+
+</cate>
+
+<cate> 741
+code 11
+{
+Esimed
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Chamber of Goddess (6)
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Esimed
+
+<color=c1c1ff><font=4>Details</color></font>
+Esimed, Demon of Pain, that Trieste sealed behind The
+Gate of Lightning is about to break free. You have the key
+to the chamber.
+
+Head north in the <color=fdb602>Parca Temple</color>, pass through the <color=fdb602>great</color>
+<color=fdb602>hall </color>, and go east then south to the <color=fdb602>Chamber of Ice</color>.
+Destroy <color=fdb602>Esimed</color>.
+Then, return to <color=fdb602>Kata</color>.
+<color=fdb602>(Esimed is vulnerable to curse and poison attacks.) </color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Esimed.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Gold Agate</color>
+}
+
+code 13
+{
+<color=c1c1ff>Esimed</color>
+
+Esimed, Demon of Pain...
+His visage is burned forever in the palette of my
+mind. Never have I felt such violation. Such
+evil, such...pain. By the grace of the gods and
+the strength of my conviction, I cut him down.
+When the power hidden in this temple is mine, I
+will find Esimed's soul and drown it in the lake of
+pain for all eternity.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]Congrats. You've finished the Boss Quest.
+}
+
+code 1000
+{
+Nice try, slick. Come back when You've got the
+experience for a mission like this.
+
+[Req. Level] <color=fdb602>Level 50</color>
+}
+
+code 1100
+{
+Your inventory is full. Drop something.
+}
+
+code 10000
+{
+Esimed... Dark Demon of Pain. The Lord of 
+Torture... The Beast of a Thousand Screams.
+He has many names, for the pain he has inflicted
+upon the multitudes of his victims.
+
+Esimed was a high general of the Abysmal army,
+and the cruelest of Abaddon's lieutenants. He
+left behind his passing a veritable wake of 
+misery, agony and ruined flesh that spoiled the
+ground for a hundred years after his passing.
+Only the strongest of us have held our will 
+unbent against his.
+
+Ah, but we have only reached a stalemate with
+the monster. Some mystery from the White Lady 
+eludes us - a deeper meaning we fail of his
+nature that we fail to grasp. Our ignorance and
+spiritual weakness will soon be our undoing, 
+wanderer. The time for the battle of wills is
+coming to an end. It is now time for the battle
+of power. Which is your role, stranger.
+
+Will you face the horror of Esimed?
+
+
+
+}
+
+code 10001
+{
+It sounds like he needs to die.
+}
+
+code 10002
+{
+Dying's sucks, but the pain thing's a turn-off.
+}
+
+code 10010
+{
+Here is the key to the Gate of Lightning.  
+
+Esimed is more powerful than any foe you have 
+faced. Go well prepared to his domain.
+Trieste be with you.
+
+}
+
+code 10020
+{
+You fear the pain, do you? Rest assured, 
+the Demon of Pain will have find you and 
+fill you with the agony you deserve when 
+has freed himself.
+}
+
+code 11000
+{
+There is no time to waste. Go to the Gate of
+Lightning.
+}
+
+code 12000
+{
+You lost it? Aaagh! There is no pain great 
+enough for such as you!
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 20000
+{
+Your name will go down in the holy register of
+the temple. We will speak of you in the high
+places where we drift.
+
+
+
+}
+
+code 20001
+{
+Whatever.
+}
+
+</cate>
+
+<cate> 751
+code 11
+{
+Gate of Qualification
+}
+
+code 100
+{
+You do not have the Key of Flame.
+}
+
+code 200
+{
+You do not have the Key of Ice.
+}
+
+code 300
+{
+You do not have the Key of Lightning.
+}
+
+code 400
+{
+You cannot warp because your level is too low.
+}
+
+code 500
+{
+You do not have the Key of Iron.
+}
+
+code 600
+{
+You do not have the Key of Venom.
+}
+
+code 700
+{
+You do not have the Key of Dreams.
+}
+
+code 1000
+{
+You can't pass unless you have the Key of
+Flame. Bring the key!
+}
+
+code 1100
+{
+You can't pass unless you have the Key of
+Ice. Bring the key!
+}
+
+code 1200
+{
+You can't pass unless you have the Key of
+Lightning. Bring the key!
+}
+
+code 1300
+{
+You do not qualify to pass further.
+Return!
+
+[Req. Level] <color=fdb602>Level 35</color>
+}
+
+code 1400
+{
+You can't pass unless you have the Key of
+Iron. Bring the key!
+}
+
+code 1500
+{
+You can't pass unless you have the
+Key of Venom. Bring the key!
+}
+
+code 1600
+{
+You can't pass unless you have the Key of
+Dreams. Bring the key!
+}
+
+code 10000
+{
+If you wish to pass me.
+you need the Key of Flame...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+No.
+}
+
+code 11000
+{
+If you wish to pass me.
+you need the Key of Flame...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 11001
+{
+Yes.
+}
+
+code 11002
+{
+No.
+}
+
+code 20000
+{
+If you wish to pass me.
+you need the Key of Ice...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 20001
+{
+Yes.
+}
+
+code 20002
+{
+No.
+}
+
+code 21000
+{
+If you wish to pass me.
+you need the Key of Ice...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 21001
+{
+Yes.
+}
+
+code 21002
+{
+No.
+}
+
+code 30000
+{
+If you wish to pass me, you need the Key of
+Lightning...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 30001
+{
+Yes.
+}
+
+code 30002
+{
+No.
+}
+
+code 31000
+{
+If you wish to pass me, you need the Key of
+Lightning...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 31001
+{
+Yes.
+}
+
+code 31002
+{
+No.
+}
+
+code 32000
+{
+If you wish to pass me, you need the Key of
+Iron...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 32001
+{
+Yes.
+}
+
+code 32002
+{
+No.
+}
+
+code 32100
+{
+If you wish to pass me, you need the Key of
+Iron...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 32101
+{
+Yes.
+}
+
+code 32102
+{
+No.
+}
+
+code 33000
+{
+If you wish to pass me, you need the Key of
+Iron...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 33001
+{
+Yes.
+}
+
+code 33002
+{
+No.
+}
+
+code 33100
+{
+If you wish to pass me, you need the Key of
+Venom...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 33101
+{
+Yes.
+}
+
+code 33102
+{
+No.
+}
+
+code 34000
+{
+If you wish to pass me, you need the Key of
+Dreams...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 34001
+{
+Yes.
+}
+
+code 34002
+{
+No.
+}
+
+code 34100
+{
+If you wish to pass me, you need the Key of
+Dreams...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 34101
+{
+Yes.
+}
+
+code 34102
+{
+No.
+}
+
+code 40000
+{
+If you wish to pass me, I will test you to see if
+you qualify...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 40001
+{
+Yes.
+}
+
+code 40002
+{
+No.
+}
+
+code 41000
+{
+If you wish to pass me, I will test you to see if
+you qualify...
+
+Do you wish to pass me?
+
+
+
+}
+
+code 41001
+{
+Yes.
+}
+
+code 41002
+{
+No.
+}
+
+</cate>
+
+<cate> 760
+code 1
+{
+[Lv 38] Chamber of Goddess (1)
+}
+
+code 13
+{
+<color=c1c1ff>Frizkhan Lord</color>
+
+The Frizkhan Lord was one evil mother.
+I mean, really twisted.
+
+I've never encountered anything that powerful. Well,
+except for that sh*t I that got me so wasted that time in
+Braiken... but maybe I shouldn't be thinking about that
+right now.
+
+Well, I'm still walking and talking... which is actually better
+than that time in Braiken... but anyway, I guess these
+holy folks in the temple really need help, so I'm off to the
+hero's duty... and hopefully the hero's rewards.
+}
+
+</cate>
+
+<cate> 761
+code 11
+{
+Frizkhan Lord
+}
+
+code 12
+{
+<font=4><color=c1c1ff>Main Quest Title</font></color>
+Chamber of Goddess (1)
+
+<font=4><color=c1c1ff>Sub Quest Title</font></color>
+Frizkhan Lord
+
+<font=4><color=c1c1ff>Details</font></color>
+The Frizkhan Lord that Trieste sealed behind The Gate of
+Iron is about to break free. You have the key to the
+chamber.
+
+Head north in the <color=fdb602>Parca Temple</color>, pass through the <color=fdb602>great</color>
+<color=fdb602>hall </color>, and go northwest to the <color=fdb602>Chamber of Iron</color>. Destroy
+the <color=fdb602>Frizkhan Lord</color> that lies therein. Then, return to <color=fdb602>Kata</color>.
+<color=fdb602>(Frizkhan Lord is vulnerable to curses.) </color>
+
+<font=4><color=c1c1ff>Progress</font></color>
+<color=fdb602>Defeated <COUNT1>/1 Frizkhan Lord.</color>
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=00ff00>Copper Agate</color>
+}
+
+code 13
+{
+<color=c1c1ff>Frizkhan Lord</color>
+
+The Frizkhan Lord was one evil mother.
+I mean, really twisted.
+
+I've never encountered anything that powerful. Well,
+except for that sh*t I that got me so wasted that time in
+Braiken... but maybe I shouldn't be thinking about that
+right now.
+
+Well, I'm still walking and talking... which is actually better
+than that time in Braiken... but anyway, I guess these
+holy folks in the temple really need help, so I'm off to the
+hero's duty... and hopefully the hero's rewards.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]Congrats. You've finished the Boss Quest.
+}
+
+code 1000
+{
+You lack the strength to undertake such a quest.
+
+[Req. Level] <color=fdb602>Level 38</color>
+}
+
+code 1100
+{
+Your inventory is full. Discard or sell something
+and return to me.
+}
+
+code 10000
+{
+You think things are bad now? Sure, the Pitborn
+roam the land everywhere you go, but it might
+have been far worse, if not for the White Lady's
+sacrifice. Before she sealed the gate to the 
+Abyss, she was able to control the most
+powerful of Abaddon's Pitborn minions and
+seal them deep within this temple. 
+
+Each was a general in Abaddon's army, each
+the commander of an infernal legion. Among
+them, the Frizkhan Lord.
+
+All the imprisoned generals fight against the
+walls and wards that contain them, and have
+done so through the ages since the White Lady
+placed them there. None less than Fritzkhan.
+But while our strength slowly lessens, his does
+not. He will ultimately burst free and ravage
+the land again.
+
+I have here a key that will allow you to pass
+into the chamber of the Frizkhan Lord. Will you 
+take it and destroy him for the sake of
+Haran and the glory of The White Lady?
+
+
+
+}
+
+code 10001
+{
+Don't want the f8cker to escape, do we?
+}
+
+code 10002
+{
+I'm not the White Lady. No Way!
+}
+
+code 10010
+{
+Thank Trieste for your bravery, wanderer. 
+
+I warn you... the Frizkhan Lord wields an axe 
+forged by a legendary abysmal blacksmith,
+whose name has been lost. Zontobomonous, 
+or something like that. Nobody remembers.
+But it is said that his steel was imbued with 
+pain that cannot be quenched.
+
+Wait. Do not fear. I mean... we need you to be
+courageous. I just didn't want you to go in blind.
+I have great confidence in you. I believe you
+can defeat this monster.
+
+Go to the Gate of Iron deep in the temple.
+The key I have given you will allow you
+entrance. Oh... I almost forgot... The Frizkhan 
+Lord fears little, but curses... he fears them.
+
+My Trieste hold you safe.
+}
+
+code 10020
+{
+Your foolish weakness will be you undoing, 
+wanderer.
+}
+
+code 11000
+{
+The powers of the Abyss grow stronger every
+day. Only heroes with a strong destiny, as I
+hope you will turn out to be, can keep us from 
+falling into the cold hands of despair.  
+
+The Frizkhan Lord awaits, brave one. Sally
+forth.
+}
+
+code 12000
+{
+You lost it? How in Trieste's name could you
+lose the key? Dark days, dark days...
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 20000
+{
+A thousand blessings upon you! Your
+faithfulness and courage have given you the 
+power to destroy the Frizkhan Lord.  
+
+Take this with the White Lady's thanks.
+
+
+
+}
+
+code 20001
+{
+It was nothing.
+}
+
+</cate>
+
+<cate> 770
+code 1
+{
+[Lv 42] Chamber of Goddess (2)
+}
+
+code 13
+{
+<color=c1c1ff>Giant Horace</color>
+
+This temple is full of secrets. Old knowledge and 
+scary creatures. Might be better to see it all fall
+into rubble, but on the other hand, I like the 
+architecture.
+
+I suppose I should do my best to help them. It 
+would suck if the forces of the Abyss totally 
+moved in here.
+}
+
+</cate>
+
+<cate> 771
+code 11
+{
+Giant Horace
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Chamber of Goddess (2)
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Giant Horace
+
+<color=c1c1ff><font=4>Details</color></font>
+The Giant Horace that Trieste sealed behind The Gate of
+Venom is about to break free. You have the key to the
+chamber.
+
+Head north in the <color=fdb602>Parca Temple</color>, pass through the <color=fdb602>great</color>
+<color=fdb602>hall </color>, and go west to the <color=fdb602>Chamber of Venom</color>.
+Destroy the <color=fdb602>Giant Horace</color> that lies therein. Then, return
+to <color=fdb602>Kata</color>.
+<color=fdb602>(Giant Horace is vulnerable to lightning.) </color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Giant Horace.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Copper Agate</color>
+}
+
+code 13
+{
+<color=c1c1ff>Giant Horace</color>
+
+This temple is full of secrets. Old knowledge and 
+scary creatures. Might be better to see it all fall
+into rubble, but on the other hand, I like the 
+architecture.
+
+I suppose I should do my best to help them. It would 
+suck if the forces of the Abyss totally moved in here.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]Congrats. You've finished the Boss Quest.
+}
+
+code 1000
+{
+You have no hope of succeeding in this quest.
+
+[Req. Level] <color=fdb602>Level 42</color>
+}
+
+code 1100
+{
+Inventory: full. Recommendation:
+drop something so I don't have to keep
+reminding you about this.
+}
+
+code 10000
+{
+Giant Horace, general of the Poison Legion was
+tricked by Trieste and trapped behind The Gate
+of Venom.
+
+The acidity of his touch is wearing down the
+walls, corroding the binding Trieste placed upon
+that place.
+
+I have here the key that allows passage into
+that stagnant chamber.
+Accept it, and it is your duty to slay the beast
+within.
+
+
+
+}
+
+code 10001
+{
+I'll laminate the bastard to the wall.
+}
+
+code 10002
+{
+Giants = big. I'll get back to you on that.
+}
+
+code 10010
+{
+Go then to the Gate of Venom, and hurry. Go
+and
+kill that vile creature. It violates the sanctity of
+the temple. Beware, however, the poison... The
+Giant Horace and his minions have a terrible
+effect
+on human bodies, you know... but on their side,
+lightning is anathema.
+
+Trieste be with you.
+}
+
+code 10020
+{
+Coward. You disgrace the memory of the
+White Lady.
+}
+
+code 11000
+{
+I doubt the giant is going to kill itself. Hop to
+it.
+}
+
+code 12000
+{
+Question: How stupid do you have to be to lose 
+the only key to that door?
+Answer: Very. Get out of my sight, wretch.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 20000
+{
+You have done us all a great service, wanderer.
+Take this as a token of our gratitude. Trieste
+bless you.
+
+
+
+}
+
+code 20001
+{
+I kill giants before lunch. No problem.
+}
+
+</cate>
+
+<cate> 780
+code 1
+{
+[Lv 47] Chamber of Goddess (3)
+}
+
+code 13
+{
+<color=c1c1ff>Succubus Queen</color>
+
+The Succubus Queen enticed both men and women to
+pleasure themselves at her side, through her powers of
+illusion and dreams, but for their foolishness they earned
+eternal torment. Lousy deal, that's for sure, but it comes
+from jumping in without looking, I guess. I mean, anyone
+could see she was more of a nightmare than a dream and
+up to no good. Well, she's up to nothing now. I f8cked her
+the only way that counts. Dead.
+}
+
+</cate>
+
+<cate> 781
+code 11
+{
+Succubus Queen
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Chamber of Goddess (3)
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Succubus Queen
+
+<color=c1c1ff><font=4>Details</color></font>
+The Succubus Queen that Trieste sealed behind The Gate
+of Dreams is about to break free. You have the key to the
+chamber.
+
+Head north in the <color=fdb602> Parca Temple</color>, pass through the <color=fdb602>great</color>
+<color=fdb602>hall </color>, and go west and south to the <color=fdb602>Chamber of Dreams</color>.
+Destroy the <color=fdb602>Succubus Queen</color> that lies therein. Then,
+return to <color=fdb602>Kata</color>.
+<color=fdb602>(Succubus Queen is vulnerable to physical attack.) </color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Succubus Queen.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Copper Agate</color>
+}
+
+code 13
+{
+<color=c1c1ff>Succubus Queen</color>
+
+The Succubus Queen enticed both men and women to
+pleasure themselves at her side, through her powers of
+illusion and dreams, but for their foolishness they earned
+eternal torment. Lousy deal, that's for sure, but it comes
+from jumping in without looking, I guess. I mean, anyone
+could see she was more of a nightmare than a dream and
+up to no good. Well, she's up to nothing now. I f8cked her
+the only way that counts. Dead.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]Congrats. You've finished the Boss Quest.
+}
+
+code 1000
+{
+Nice try, but you're just not tough
+enough to handle something like this yet.
+
+[Req. Level] <color=fdb602>Level 47</color>
+}
+
+code 1100
+{
+Your inventory's full. Get rid of something and
+come back.
+
+}
+
+code 10000
+{
+For centuries, the Succubus Queen turned 
+sexual desire into torment. Hundreds of men
+and women were lured into her web of pain 
+and death. Even from confinement, her power of
+illusion can reach into the dreams of the unwary
+and enslave them until they are drained and
+haggard, empty shells that survive but a week, 
+no more. Death is the only pleasure she offers. 
+
+Be wary of her. She still manifests great power,
+and you will not be safe in her presence until she
+is dead. Keep your wits about you and do not be
+lulled into sleep, or she will feast upon your soul. 
+
+Will you take the key to the Gate of Dreams and
+face the foul creature?
+
+
+
+}
+
+code 10001
+{
+She's just going to die for me. Really.
+}
+
+code 10002
+{
+She does what? To who? No thanks.
+}
+
+code 10010
+{
+The Succubus Queen is powerful in magic, but
+like many magical creatures, she is poorly
+protected from physical attacks. Her flesh is
+weak to blade and shaft, so go with a sense
+of purpose and a strong weapon, stranger. Pass
+the Gate of Dreams and where she awaits.
+Fight for the glory of Trieste!
+
+}
+
+code 10020
+{
+Enter another fool, soon to die.
+}
+
+code 11000
+{
+The Succubus Queen is Abaddon's lover.
+She will stop at nothing to break free of her
+prison and go to him.
+}
+
+code 12000
+{
+Lost the key, have you? What exactly is your
+problem, fool?
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 20000
+{
+You've slain the demon whore! Many an 
+innocent will sleep safely tonight. Well done.
+
+}
+
+code 20001
+{
+Um... So will I, if I don't have nightmares.
+}
+
+</cate>
+
+<cate> 791
+code 11
+{
+Gate of Challenge
+}
+
+code 10000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+Nope.
+}
+
+code 11000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 11001
+{
+Yes.
+}
+
+code 11002
+{
+Nope.
+}
+
+code 20000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 20001
+{
+Yes.
+}
+
+code 20002
+{
+Nope.
+}
+
+code 21000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 21001
+{
+Yes.
+}
+
+code 21002
+{
+Nope.
+}
+
+code 30000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 30001
+{
+Yes.
+}
+
+code 30002
+{
+Nope.
+}
+
+code 31000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 31001
+{
+Yes.
+}
+
+code 31002
+{
+Nope.
+}
+
+code 32000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 32001
+{
+Yes.
+}
+
+code 32002
+{
+Nope.
+}
+
+code 32100
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 32101
+{
+Yes.
+}
+
+code 32102
+{
+Nope.
+}
+
+code 33000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 33001
+{
+Yes.
+}
+
+code 33002
+{
+Nope.
+}
+
+code 33100
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 33101
+{
+Yes.
+}
+
+code 33102
+{
+Nope.
+}
+
+code 34000
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 34001
+{
+Yes.
+}
+
+code 34002
+{
+Nope.
+}
+
+code 34100
+{
+Another brave fool seeking passage.
+Do you wish me to lift this seal that you may go
+through?
+
+
+
+}
+
+code 34101
+{
+Yes.
+}
+
+code 34102
+{
+Nope.
+}
+
+</cate>
+
+<cate> 800
+code 1
+{
+[Lv 70] Bug Hunt
+}
+
+code 13
+{
+<color=c1c1ff>Guila's Revenge</color>
+
+I'm glad that's finally done. I'm going to be
+cleaning sand out of my crack for a week.
+}
+
+</cate>
+
+<cate> 801
+code 11
+{
+Guila's Revenge
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Bug Hunt
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Guila's Revenge
+
+<color=c1c1ff><font=4>Details</color></font>
+Kill <color=fdb602>50 Tootsies</color>, and return to <color=fdb602>Guila</color>.
+Tootsies are near the <color=fdb602>Northern area of Draco Desert</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Tootsies.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Medial(Def +18)</color>
+<color=00ff00>Rhombus(Phy Atk +33)</color>
+<color=00ff00>Pyramid(Mag Atk +27))</color>
+}
+
+code 13
+{
+<color=c1c1ff>Guila's Revenge</color>
+
+I'm glad that's finally done. I'm going to be
+cleaning sand out of my crack for a week.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Tootsies.
+}
+
+code 201
+{
+[message]You've finished hunting Tootsies.
+}
+
+code 1000
+{
+This may not sound so bad, but it's badder than
+you right now!
+
+[Req. Level] <color=fdb602>Level 70</color>
+}
+
+code 1100
+{
+Your inventory is full right now.
+Organize your inventory and come back.
+}
+
+code 10000
+{
+The sand in this place is relentless. It will bury
+anything that stands still long enough. And
+anything else gets munched by the endless
+ravenous Pitborn beasts that have overrun 
+the desert.
+
+We are barely able to sustain this small oasis,
+which took a thousand years to nurture into
+being. We always lack for food and water...
+especially water. Those beasts make ugly eating,
+but some of them don't poison you too bad. 
+We've learned from experience. But water...
+we always need.
+
+A party of hunters went out last week and only
+one returned, dying of thirst and caked with
+blood and sand.
+
+"Tootsies," he said. They must be something
+new, and he must have been completely 
+deranged to give them such a goddamn cute 
+name, or maybe he was thinking about his 
+girlfriend somewhere. Whatever, we call them
+Tootsies now. Vicious bloodsuckers, they are.
+Please, go exact a bit of revenge. The dead 
+and dying will be grateful.
+
+
+}
+
+code 10001
+{
+If the price is right.
+}
+
+code 10002
+{
+I just came here to get a tan.
+}
+
+code 10010
+{
+Kill 50 Tootsies. You will be rewarded well.
+}
+
+code 10020
+{
+I hear the buggers out there in the desert have
+a special liking for well-tanned corpses... Of
+course, they don't have to start out as corpses.
+}
+
+code 11000
+{
+Avenge the blood of my people.
+Kill those accursed Tootsies. Sh*t. I can't even
+say that without cracking myself up....
+}
+
+code 20000
+{
+Thanks. I suppose we owe you one, stranger. 
+At least those who died have been avenged
+and those flying freaks have paid the price.
+
+Choose one,
+Choose wisely.
+
+
+
+}
+
+code 20001
+{
+Medial
+}
+
+code 20002
+{
+Rhombus
+}
+
+code 20003
+{
+Pyramid
+}
+
+</cate>
+
+<cate> 810
+code 1
+{
+[Lv 69] The Desert Gambit
+}
+
+code 13
+{
+<color=c1c1ff>Supply Lines</color>
+
+I know Hamon thinks he's going to turn this place into
+some kind of paradise, but... gimme a f8ckin' break
+already. I mean, take a look around. We're in the middle
+of a godsforsaken desert, surrounded by monsters as far
+as the luckiest bastard can walk, barely any water, and
+unsustainable trade routes.
+
+But damn if he doesn't pay well.
+
+<color=c1c1ff>Seeds of Hope</color>
+
+I really didn't want to hunt those Deadeyes, since every
+f8cking thing in the desert hangs around them. But
+Hamon's paying knights' wages for the work. Who knows?
+The crazy bastard might actually fulfill his dream out here
+some day. Oh, who am I kidding? This is a fool's errand at
+best, and a deathtrap, more than likely.
+}
+
+</cate>
+
+<cate> 811
+code 11
+{
+Supply Lines
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Desert Gambit
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Supply Lines
+
+<color=c1c1ff><font=4>Details</color></font>
+Hamon, needs you to help him open up trade routes so he
+and everyone else living in his outpost don't starve to
+death.
+
+Kill <color=fdb602>50 Atars</color> in <color=fdb602>the Northeastern area of Draco desert</color> and
+return to <color=fdb602>Hamon</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Atars.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>August Gold Necklace (Def +16)</color>
+}
+
+code 13
+{
+<color=c1c1ff>Supply Lines</color>
+
+<color=c1c1ff>Supply Lines</color>
+
+I know Hamon thinks he's going to turn this place into
+some kind of paradise, but... gimme a f8ckin' break
+already. I mean, take a look around. We're in the middle
+of a godsforsaken desert, surrounded by monsters as far
+as the luckiest bastard can walk, barely any water, and
+unsustainable trade routes.
+
+But damn if he doesn't pay well.
+<color=c1c1ff></color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Atars.
+}
+
+code 201
+{
+[message]You've finished hunting Atars.
+}
+
+code 1000
+{
+Are you f8cking insane? You'll get killed out
+there. Come back real soon, though. You hear?
+Just be ready next time!
+
+[Req. Level] <color=fdb602>Level 69</color>
+}
+
+code 1100
+{
+I can't reward you because your damn
+inventory is full.
+}
+
+code 10000
+{
+I am Hamon, chief of this village. I wrenched
+this oasis from the dry, dead clutch of the
+Draco. The desert respects fighters. It
+devours cowards, bastards, whores, thieves
+and liars.
+
+(spit)
+
+I've spent my life making this settlement and
+now I've been cut off from the rest of the
+world. There are so goddamn many Pitborn
+surrounding us I can't even get a messenger 
+through, much less supplies.
+
+If you can kill 50 Atars to open up our trade
+routes, I'll reward you with the hospitality only
+the truly desperate can offer.
+
+
+
+}
+
+code 10001
+{
+Alright, but it better be a sweet reward!
+}
+
+code 10002
+{
+Sorry. I'm just passing through. Good luck.
+}
+
+code 10010
+{
+You may buy us another year if you succeed in
+opening our trade routes. 
+}
+
+code 10020
+{
+What a scumbag. You actually refuse to help the
+only friendly people for hundreds of leagues? 
+The sand will quickly bleach your bones and the 
+world of men will forget you even sooner. 
+
+}
+
+code 11000
+{
+Make haste, you fool. We're almost out of
+supplies.
+}
+
+code 20000
+{
+I am amazed. Frankly, I had little hope that you
+would succeed, but you were the only one I
+could convince to do the job. You have given
+me hope, and I feel ashamed. 
+
+Please accept my thanks.
+
+
+
+}
+
+code 20001
+{
+Touching... I always root for the underdog.
+}
+
+</cate>
+
+<cate> 812
+code 11
+{
+Seeds of Hope
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+The Desert Gambit
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Seeds of Hope
+
+<color=c1c1ff><font=4>Details</color></font>
+Hamon's trying to farm this harsh land.
+Problem is, there's a bunch of damn beasties on the land
+he needs to use.
+
+Kill 50 <color=fdb602>Deadeyes</color> in <color=fdb602>northeastern area of Draco desert</color> and
+return to <color=fdb602>Hamon</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Deadeyes.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Mithril Gold Ring(Phy Atk +29)</color>
+<color=00ff00>Mithril Indigo Ring(Mag Atk +24)</color>
+}
+
+code 13
+{
+<color=c1c1ff>Supply Lines</color>
+
+I know Hamon thinks he's going to turn this place into
+some kind of paradise, but... gimme a f8ckin' break
+already. I mean, take a look around. We're in the middle
+of a godsforsaken desert, surrounded by monsters as far
+as the luckiest bastard can walk, barely any water, and
+unsustainable trade routes.
+
+But damn if he doesn't pay well.
+
+<color=c1c1ff>Seeds of Hope</color>
+
+I really didn't want to hunt those Deadeyes, since every
+f8cking thing in the desert hangs around them. But
+Hamon's paying knights' wages for the work. Who knows?
+The crazy bastard might actually fulfill his dream out here
+some day. Oh, who am I kidding? This is a fool's errand at
+best, and a deathtrap, more than likely.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Deadeyes.
+}
+
+code 201
+{
+[message]You've finished hunting Deadeyes.
+}
+
+code 1100
+{
+You can't take anything because you're
+carrying too much sh*t. Drop something.
+}
+
+code 10000
+{
+Well, after you opened up our routes, I got to
+thinking what a swell fighter you are and... Did
+I tell you that I'm eternally grateful? Really...
+There are few here with your skill in combat, 
+stranger.
+
+So.... Well, I was thinking, you see, what it
+might
+take to entice you to undertake another small 
+task. Oh, I'm sorry, I didn't mean "undertake,"
+but, perhaps to confer your generous talent
+for killing once again as a favor to me? I'm 
+speaking of the Deadeye - the dread Archer of
+the Abyss. 
+
+Here's the real problem, stranger. These Pitborn
+assassins prowl the desert and kill from a
+cowardly distance. Disgusting creatures... the
+top half kills and the bottom half eats. Not 
+something you ever want to see, I assure you.
+
+If you could, maybe, kill a quantity of these 
+freakish monsters to help us keep clear a small
+plot of cultivated land, we would be even more 
+grateful. You have already done so much, and 
+our gratitude is boundless, to be sure, but how
+can you refuse us now, when it means we will
+be safe from hunger for yet another season? 
+
+Just thin out a few Deadeyes, and we can take
+care of the rest. What do you say?
+
+
+
+}
+
+code 10001
+{
+Your dreadful flattery moved me...  
+}
+
+code 10002
+{
+No. You're an awful liar, you know. 
+}
+
+code 10010
+{
+Ah, but it will be a sight to bring a little moisture
+to my dried up eyes when this desert blooms
+with
+the green of life. 50 Deadeyes ought to do it.
+}
+
+code 10020
+{
+It is no small accomplishment to have hardened 
+your heart to the consistency of stone and the
+size of a grain of sand.
+
+
+}
+
+code 11000
+{
+I'll stay here for the rest of time if that's what
+it takes to turn this place into thriving 
+community.
+}
+
+code 20000
+{
+We are ever in your debt, stranger. Stop here
+if you are ever in the neighborhood... haha...
+and enjoy the pleasures of our oasis in hell.
+
+Please accept whichever you prefer....
+
+
+
+}
+
+code 20001
+{
+Mithril Gold Ring
+}
+
+code 20002
+{
+Mithril Indigo Ring
+}
+
+</cate>
+
+<cate> 820
+code 1
+{
+[Lv 67] A Merchant in the Desert
+}
+
+code 13
+{
+<color=c1c1ff>Zemaraim's Request</color>
+
+Zemaraim must be the most ballsy merchant in
+all of Haran to think he can stay in business out
+here in this hellish sandlot. Even if he does
+make you pay through the nose, his idea of a
+clientele must be pretty odd, to say the least. 
+But he does have some innovative ideas about
+supply and demand. Maybe he's a genius. Or
+maybe he's just a madman in the middle of the 
+f8cking desert.
+}
+
+</cate>
+
+<cate> 821
+code 11
+{
+Zemaraim's Request
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+A Merchant in the Desert
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Zemaraim's Request
+
+<color=c1c1ff><font=4>Details</color></font>
+Zemaraim is the only merchant in the Draco desert village.
+Tentacles are f8cking up his merchandise flow and he
+wants you to help him out.
+
+Kill <color=fdb602>50 Tentacles</color> in <color=fdb602>Northeastern area</color> <color=fdb602>of Draco desert</color> and
+return to <color=fdb602>Zemaraim</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Tentacles.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Copper Agate</color>
+}
+
+code 13
+{
+Zemaraim's Request
+
+This guy's a f8cking ripoff artist, no doubt
+about that. But copper agates ain't easy to
+come by.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Tentacles.
+}
+
+code 201
+{
+[message]You've finished hunting Tentacles.
+}
+
+code 1000
+{
+I don't waste my dil, friend, and to hire you for
+this task would be a real waste of good cash.
+Maybe when you have a chance in hell?
+
+[Req. Level] <color=fdb602>Level 67</color>
+}
+
+code 1100
+{
+Your inventory is full.
+If you don't figure it out and come back, there
+will be no reward.
+}
+
+code 10000
+{
+Hey, hey, hey, I'm Zemaraim, the only honest
+merchant in the Draco.... Well, the only 
+merchant in the Draco, but who's counting, am 
+I right? Oh yeah, you know I am.
+
+You look like an astute and clever sort, not the
+kind to be swindled or talked around in circles.
+No, not you. Matter of fact, you look just like
+the kind of person who'd understand the
+predicament I'm in.
+
+And honest businessman like myself has a hard
+enough time with everyone in the desert
+accusing him of raising prices. But how, by the 
+lily white ass of Trieste, could I not raise prices 
+when those damn Tentacles destroy half of my 
+merchandise?
+
+But listen. I have a special reward for some 
+mighty warrior who can maybe mow down a 
+few of them creepy critters. How about you go 
+do that warrior thing you do so well, and come
+back for a handsome reward from the wealthiest 
+merchant in Draco?
+
+
+
+}
+
+code 10001
+{
+Don't even think of swindling me.
+}
+
+code 10002
+{
+I don't trust you. Move aside.
+}
+
+code 10010
+{
+I knew you were smart the second I saw you. 
+Probably smell a deal I mile off, don't you?
+Aha! I knew it!
+}
+
+code 10020
+{
+Well, excuuuse me for asking.
+}
+
+code 11000
+{
+Daylight is a wasting, my friend.
+The sooner you complete this small task, the 
+sooner you get a sweet reward.
+}
+
+code 20000
+{
+Great work, my friend. Now you'll see how an
+honest businessman keeps his bargains. Umm...
+Uh... No really. I wouldn't cheat you, now would 
+I? I mean, Zemaraim values his head... 
+
+See that? Honest as pie.
+
+
+
+}
+
+code 20001
+{
+Good call...
+}
+
+</cate>
+
+<cate> 10000
+code 11
+{
+Breaking the Seal
+}
+
+code 100
+{
+You cannot teleport because your level is too low.
+}
+
+code 1000
+{
+Where do you think you're going, lightweight?
+You wouldn't last 5 minutes on the other side.
+
+[Req. Level] <color=fdb602>Level 65</color>
+}
+
+code 10000
+{
+Draco Desert is a treacherous realm of shifting
+sand and Pitborn monstrosities the likes of which
+you've never seen. Sure you ready to venture
+forth?
+
+
+
+}
+
+code 10001
+{
+Just get out of my way. Nothing scares me.
+}
+
+code 10002
+{
+... 
+
+Maybe I should write a letter to mama first.
+}
+
+code 20000
+{
+Hey, it's your call whether or not you go.
+Which also means it's your ass if it gets
+bit off. You ready?
+
+
+
+}
+
+code 20001
+{
+I'm off to see the Draco...
+}
+
+code 20002
+{
+I'm having a moment. Do you mind?
+}
+
+code 30000
+{
+Draco Desert is nothing but a pithole of evil and 
+death. Sure you want to go, o great one?
+
+
+
+}
+
+code 30001
+{
+Great one. Nice touch. Watch me!
+}
+
+code 30002
+{
+I think my pithole insurance has lapsed.
+}
+
+code 40000
+{
+I once went into the Draco Desert myself. I
+turned around seconds later when some cross 
+between a worm, a spider queen and a stillborn
+abomination sprang out of the sand. 
+Still want to go?
+
+
+
+}
+
+code 40001
+{
+You're so full of sh*t. Get a life.
+}
+
+code 40002
+{
+Maybe I'll go check out the frozen wastes.
+}
+
+</cate>
+
+<cate> 11000
+code 11
+{
+Road to Crespo
+}
+
+code 100
+{
+You cannot teleport; your level is too low.
+}
+
+code 1000
+{
+Just one abysmal minute, friend. You're headed 
+for a f8ckin' tragedy if you keep going. Get a 
+little more experience and come back then.
+
+[Req. Level] <color=fdb602>Level 55</color>
+}
+
+code 10000
+{
+Crespo is nothing but a cold, unfriendly place
+where there is neither help nor comfort
+at any corner. Go, if you like, but look not
+for safety or a friendly face. Look only for 
+death. Still want to go?
+
+}
+
+code 10001
+{
+Sounds like heaven next to where I've been.
+}
+
+code 20000
+{
+If you're certain you want to die, then go on
+through.
+
+
+
+}
+
+code 20001
+{
+Oh death. Where is thy sting?
+}
+
+</cate>
+
+

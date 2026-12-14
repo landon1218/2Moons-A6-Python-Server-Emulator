@@ -1,0 +1,109 @@
+<window>
+	name			servantskill
+	enable			true
+	visible			true
+	layer			100
+	position		right bottom
+	rect			-226 -280 -30 -87
+	titlerect		33 160 147 182	
+	<panel>
+		id			pan_servantskill
+		enable		true
+		visible		true
+		layer		10
+		rect		0 160 196 33
+		<image>
+			key		0
+			screen	pcpop
+			index	27
+		</image>
+		<panel>
+			id			pan_servantskillicon
+			enable		true
+			visible		true
+			layer		100
+			intersect 	false
+			rect		2 2 29 28
+			<image>
+				key	0
+				screen	pcpop
+				index	13
+			</image>
+		</panel>
+		<button>
+			id			pan_servantskillicontip
+			enable		false
+			visible		true
+			layer		101
+			type		0
+			rect		2 2 29 28
+			<image>
+				key		none
+				color 	0x00000000
+			</image>
+			<image>
+				key		over
+				color 	0x00000000
+			</image>
+			<image>
+				key		down
+				color 	0x00000000
+			</image>
+		</button>
+		<label>
+			id			lbl_skillname
+			enable		true
+			visible		true
+			layer		100
+			align		center
+			rect		89 4 50 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+				text2		110 89
+			</title>
+		</label>
+		<button>
+			id			pan_servantskillalarm
+			enable		true
+			visible		true
+			layer		100
+			rect		172 5 13 13
+			type		0
+			blink		false
+			blinktime	500
+			<image>
+				key		none
+				color 	0x00000000
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	29
+			</image>
+			<image>
+				key		down
+				color 	0x00000000
+			</image>
+			<image>
+				key		blink
+				screen	pcpop
+				index	29
+			</image>
+		</button>				
+		<processbar>	
+			id			bar_power
+			enable		true
+			visible		true
+			layer		100
+			rect		33 22 158 8
+			maxsize     158	
+			<image>
+				key		0
+				color	ffffffff
+				screen	pcpop
+				index	28
+			</image>				
+		</processbar>	
+	</panel>
+</window>

@@ -1,0 +1,69 @@
+<cate> 2006
+code 1
+{
+Prize List
+}
+
+code 2
+{
+Prize
+}
+
+code 3
+{
+Exchange Confirmation
+}
+
+code 4
+{
+Would you like to exchange with this prize?
+}
+
+code 9
+{
+You do not have Dark Eye.
+}
+
+code 10
+{
+Item exchange failed. 
+}
+
+code 11
+{
+You have no space in your inventory.
+}
+
+code 12
+{
+Something is missing.
+}
+
+code 13
+{
+Not enough exchange items.
+}
+
+code 15
+{
+Item Exchange Completed - <ITEMNAME>
+}
+
+code 500
+{
+[Trade Center] Treasure of Crespo
+}
+
+code 501
+{
+[Trade Center] Magic Field of Crevice
+}
+
+
+code 502
+{
+[Trade Center] Wings of Ascent (Lv. 45)
+}
+
+</cate>
+

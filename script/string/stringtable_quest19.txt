@@ -1,0 +1,4815 @@
+<cate> 2200 #Whereabouts of Aquirai Investigators
+code 1 #Title
+{
+[Lv. 131] Whereabouts of Aquirai Investigators
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Damaged Inquiry Journal</color></font>
+
+Something bad has happened. Members of the 
+Incar's expedition team have disappeared. They 
+were investigating the Aquirai Ruins area, which
+was recently discovered in North Morte.
+
+Therefore, the Order of Incar has requested 
+Loa's young regent, Coerth, to investigate the
+team's disappearance, and he has discovered 
+an inquiry journal, which could turn out to be 
+the only evidence of this incident. However,
+there is a slight problem. The journal has been 
+severely damaged and it's a major bitch to read.
+
+Coerth seems to think that Esteban, Loa's 
+musician and poet, might be able to figure out 
+what it says. I don't know why, but I get the 
+feeling that Coerth doesn't want to deal with 
+Esteban himself, so he's sending me. Oh well,
+I guess it's my problem now.
+
+
+<color=c1c1ff><font=4>Special Ingredient</color></font>
+
+According to Esteban, the only way to recover
+the damaged journal is to use something called
+Lantea's scales. Why he needs fish scales is
+beyond me, and it's a pain in the rear, to be 
+honest. I wonder if he's just sending me on a 
+personal errand and doesn't need the stinking
+scales after all. F*ck. What do I know? I've
+seen wackier things, so I guess I'll head out to
+Aquarius right now and hunt those Lanteas. The
+dude wants 100 of the smelly fish bits, so I
+guess I'd better get busy.
+
+
+<color=c1c1ff><font=4>Delivering the Recovered Inquiry Journal</color></font>
+
+Well, what do you know? Those Lantea scales
+did the trick. The poet dude actually used them
+right before my eyes, and somehow they made
+it possible to read the journal. Well, poke me in
+the eye with a fish head, but it got the job done.
+
+It's still very interesting how Coerth and Esteban
+don't get along. There's got to be a story behind
+their animosity, but that's not my job. I did what
+I was told. Still, why are they so unfriendly to
+each other. We're all on the same side, right? 
+}
+
+</cate>
+
+<cate> 2201 #Damaged Inquiry Journal
+code 11 #Title
+{
+Damaged Inquiry Journal
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Whereabouts of Aquirai Investigators
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Damaged Inquiry Journal
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+The Order of Incar has asked Coerth, the young regent,
+to investigate the disappearance of the Aquirai Ruins
+expedition team.
+
+He asked you to take the damaged inquiry journal to
+Esteban for recovery. Meet Esteban, give him the
+damaged inquiry journal and ask him to restore it.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Request that Esteban restore the damaged inquiry</color>
+<color=fdb602>journal.</color>
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Damaged Inquiry Journal</color></font>
+
+Something bad has happened. Members of the 
+Incar's expedition team have disappeared. They 
+were investigating the Aquirai Ruins area, which
+was recently discovered in North Morte.
+
+Therefore, the Order of Incar has requested 
+Loa's young regent, Coerth, to investigate the
+team's disappearance, and he has discovered 
+an inquiry journal, which could turn out to be 
+the only evidence of this incident. However,
+there is a slight problem. The journal has been 
+severely damaged and it's a major bitch to read.
+
+Coerth seems to think that Esteban, Loa's 
+musician and poet, might be able to figure out 
+what it says. I don't know why, but I get the 
+feeling that Coerth doesn't want to deal with 
+Esteban himself, so he's sending me. Oh well,
+I guess it's my problem now.
+
+<color=c1c1ff></color>
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+I am sorry. You are not ready to take my
+request, which may determine the ultimate fate
+of the expedition team. I have to be careful.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+If you want to be rewarded, please empty your
+inventory. Really, by now, do I really have to
+remind you?
+
+<color=fdb602>[You need at least 1 space empty to fit the item </color>
+<color=fdb602>in your bag.]</color>
+}
+
+code 10000 #issue dialogue
+{
+Hrrmm. Did you hear about the expedition team?
+
+Hrrmm. They seem to have disappeared. That is
+why I am here. I am the special investigator for
+the case, don't you know. Well, I have done 
+what I can. I have discovered this... hrrmm...
+inquiry journal, which I think was written by one
+of the lost members of the team. 
+
+They may still be alive, and so this journal is of
+paramount importance. Paramount... 
+
+The problem is... hrrmm... the journal has been
+damaged and is impossible to read. This is, of
+course, a severe setback to my ongoing 
+investigations, but there is some hope, still. 
+
+Do you know... hrrmm... Esteban, the poet
+singer in Loa? I think he has learned some
+arcane bit of lore in his travels that could serve
+to restore the journal. I would like to ask...
+hrrmm... if you would take this journal and 
+enlist his aid. I... I prefer not to take it myself,
+but that is not your concern. Please see what 
+you can do.
+
+Thank you... hrrmm... now get along with you.
+
+}
+
+code 10001 #answer (positive)
+{
+Sounds easy enough. I'll do it.
+}
+
+code 10002 #answer (negative))
+{
+Poets suck. Take it yourself.
+}
+
+code 10010 #dialogue after accepting
+{
+Oh, thank you. That is most excellent, I must
+say. Hrrmm... Um... Well, I would not tell
+Esteban that I sent you... uh, just better not to.
+However, I'm sure he will help you, knowing the
+importance of the journal and that the lives of
+the expedition team may be at stake. 
+
+You can find Esteban sitting in the middle of Loa
+reciting poems and singing all the time, so he's 
+easy to spot. Good luck.... and hurry. We don't
+know how much time we have. 
+}
+
+code 10020 #reject dialogue
+{
+Such a small request and you... hrrmm... have
+not even the decency to help our endangered
+team. Please reconsider. 
+Please come back after you have thought it
+over. You can be of great service.... or you can
+be... hrrmm... a total douchebag. Up to you. 
+}
+
+code 11000 #urge dialogue
+{
+Please hurry and get the journal restored. Who
+knows if the expedition team is desperately
+waiting for a help at that Aquirai Ruins?
+
+Every delay could be fatal. 
+}
+
+code 12000 #dialogue when item is lost
+{
+What brings you here?
+I don't think you have any business with me.....
+
+<color=fdb602>[If you have lost the quest item, you need to</color>
+<color=fdb602>resign the quest </color> <color=fdb602>and start over.]</color>
+}
+
+code 20000 #completed dialogue
+{
+Ah.... Music... the voice of the gods themselves
+sings through our throats and our instruments,
+don't you agree? Do re me fa so la ti. It's a 
+right wonder, it is. 
+
+Hmm? What? You didn't come to hear me sing
+and play? What effrontery. What cheek! You
+must be a heathen mongrel not to give your
+full admiration to Esteban, the singer, the poet,
+the wondrous. Relax and stop worrying about
+all the death and carnage, friend, and listen
+with an open heart, at peace with all that...
+
+What's this? A damaged book? Ah, so this is of
+some importance. But it was that fool, Coerth,
+who sent you, wasn't it? Ironic that such a
+soulless buffoon should seek my help now, after
+all the ridicule he has heaped upon my delicate
+soul. But no matter. I am above such petty 
+matters, and it appears that the lives of 
+innocents are at stake. Hand me the journal 
+and let me have a look. 
+
+Come, come. Hand it over. Now.
+}
+
+code 20001 #answer
+{
+Yeah, sure. Take it. 
+}
+
+code 21000 #dialogue after completion
+{
+Oh, my, my, my... This is very badly damaaged.
+There is nothing left that can be read. I'm sorry.
+
+But do not despair. You have come to the right
+person, for in my extensive travels as a poet 
+and musician, I have seen many things, and
+books - beloved books - are among my special
+skills. I can write, bind and illustrate. I have, in
+fact, written several books of my own, with my
+poetry and original illustrations. Would you like to
+purchase one or two? No? Well, no matter. 
+
+But this journal is sadly mangled, and only the
+most extreme of my arcane solutions will suffice.
+
+This is the only way...
+
+}
+
+code 21001 #next dialogue 1
+{
+What is the only way? Get to the point.
+}
+
+code 22000 #dialogue after completion 2
+{
+I need a very special ingredient to restore the
+journal entries. It is formulated using the scales
+of the Lantea, a creature that can only be found
+in the deep oceans of Aquarius. Acquiring such
+scales is not a task for the feeble or the
+cowardly. But if you can recover 100 scales - yes
+I think 100 will do the job - I believe your
+journal may be recovered. Yes, I am sure of it.
+
+Remember, the Lantea's scales. Only those scales
+possess the special ingredient I need.
+
+}
+
+code 22001 #next dialogue 2
+{
+Do I need anything besides Lantea's scales?
+}
+
+</cate>
+
+<cate> 2202 #Special Ingredient
+code 11 #Title
+{
+Special Ingredient
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Whereabouts of Aquirai Investigators
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Special Ingredient
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+The scales of Lanteas, which lurk in the deep ocean of
+Aquarius, are used as an ingredient for restoring
+damaged ink.
+
+Esteban has said that he will recovered the damaged
+journal once you get him Lantea's scales.
+
+Kill Lanteas in Aquarius and obtain 100 Lantea's Scales.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have collected <COUNT1>/100 Lantea's Scales.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Recovered Inquiry Journal</color>
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Damaged Inquiry Journal</color></font>
+
+Something bad has happened. Members of the 
+Incar's expedition team have disappeared. They 
+were investigating the Aquirai Ruins area, which
+was recently discovered in North Morte.
+
+Therefore, the Order of Incar has requested 
+Loa's young regent, Coerth, to investigate the
+team's disappearance, and he has discovered 
+an inquiry journal, which could turn out to be 
+the only evidence of this incident. However,
+there is a slight problem. The journal has been 
+severely damaged and it's a major bitch to read.
+
+Coerth seems to think that Esteban, Loa's 
+musician and poet, might be able to figure out 
+what it says. I don't know why, but I get the 
+feeling that Coerth doesn't want to deal with 
+Esteban himself, so he's sending me. Oh well,
+I guess it's my problem now.
+
+
+<color=c1c1ff><font=4>Special </font><font=4>Ingredient</color></font>
+
+According to Esteban, the only way to recover
+the damaged journal is to use something called
+Lantea's scales. Why he needs fish scales is
+beyond me, and it's a pain in the rear, to be 
+honest. I wonder if he's just sending me on a 
+personal errand and doesn't need the stinking
+scales after all. F*ck. What do I know? I've
+seen wackier things, so I guess I'll head out to
+Aquarius right now and hunt those Lanteas. The
+dude wants 100 of the smelly fish bits, so I
+guess I'd better get busy.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #monster hunting message
+{
+You have collected  <COUNT1>/100 Lantea's Scales.
+}
+
+code 201 #monster hunt completion message
+{
+[message] Congratulations. You have colleted all Lantea's Scales.
+}
+
+code 1000 #Insufficient level dialogue
+{
+What brings you here?
+Do you wish to see me for something? I can't
+imagine that we have anything to discuss.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+If you want to be rewarded, please empty your
+inventory.
+
+<color=fdb602>[You need at least 1 space empty to put an item </color>
+<color=fdb602>in your bag.]</color>
+}
+
+code 10000 #issue dialogue
+{
+Really, all I need are the Lantea's scales, but do
+not think that is an easy mission. The music of 
+the deep ocean of Aquarius is somber, my
+friend,
+and full of the overtones that echo death and
+danger. And the Lanteas themselves are 
+cold-blooded, vicious creatures. I must ask you,
+are you ready to face them? Will you get me the
+Lantea's scales?
+
+}
+
+code 10001 #answer (positive)
+{
+They're just fish, right? Not a problem.
+}
+
+code 10002 #answer (negative))
+{
+I think I forgot my scuba gear. Sorry.
+}
+
+code 10010 #accept dialogue
+{
+Yes, they are fish, and no more. Perhaps you 
+are correct. I am a mere poet and musical
+prodigy. I leave such derring-do to warriors such
+as you, and perhaps, if you bring me back a 
+story of your exploits, I will compose a minor 
+ode in your honor. Come back with 100 of the 
+Lantea's scales, and please don't dawdle on the
+way. Remember, lives hang in the balance. 
+}
+
+code 10020 #reject dialogue
+{
+You have the mark of fear upon your brow, but
+is it not your lot to be a warrior... a fighter and
+hero who saves others. For shame! Do I refuse
+to grace the world with my words and music? 
+Can you dare to refuse your destiny in providing
+aid to your fellows? 
+
+Well, it will be in your heart if the expedition
+team dies as a result of your cowardice, and
+the guilt will follow you. Hmm. 
+
+Perhaps I'll write a sonnet to the young warrior 
+who feared the fish. "Fear of Fish" is what I'll 
+call it. What do you think? Catchy, huh? 
+}
+
+code 11000 #urge dialogue
+{
+You haven't gotten those scales yet?
+I urge you to make haste. A rescue team must
+be sent, but where? The journal holds the key.
+Do not tarry, but make yourself an instrument
+of fate. Go!.
+}
+
+code 20000 #completed dialogue
+{
+Ah, heroic work, friend. Heroic. I am pleased. I 
+will restore that journal for you, and show that
+nasty fool Coerth what Esteban can do. 
+
+Ah, I love my work, you know. The music flows
+from my mouth and my fingers dance upon
+the harp. 
+
+Here. Give me the scales and I will restore the
+journal. Just a few moments and you will see.
+
+}
+
+code 20001 #item choice 1
+{
+They smell a bit fishy, but here you go.
+}
+
+</cate>
+
+<cate> 2203 #Delivering the Recovered Inquiry Journal
+code 11 #Title
+{
+Delivering the Recovered Inquiry Journal
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Whereabouts of Aquirai Investigators
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delivering the recovered inquiry journal
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have received the partially recovered inquiry journal
+from Esteban. Time to deliver it to Coerth, as you
+promised.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Deliver the restored Inquiry Journal to Coerth.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Damaged Inquiry Journal</color></font>
+
+Something bad has happened. Members of the 
+Incar's expedition team have disappeared. They 
+were investigating the Aquirai Ruins area, which
+was recently discovered in North Morte.
+
+Therefore, the Order of Incar has requested 
+Loa's young regent, Coerth, to investigate the
+team's disappearance, and he has discovered 
+an inquiry journal, which could turn out to be 
+the only evidence of this incident. However,
+there is a slight problem. The journal has been 
+severely damaged and it's a major bitch to read.
+
+Coerth seems to think that Esteban, Loa's 
+musician and poet, might be able to figure out 
+what it says. I don't know why, but I get the 
+feeling that Coerth doesn't want to deal with 
+Esteban himself, so he's sending me. Oh well,
+I guess it's my problem now.
+
+
+<color=c1c1ff><font=4>Special </font><font=4>Ingredient</color></font>
+
+According to Esteban, the only way to recover
+the damaged journal is to use something called
+Lantea's scales. Why he needs fish scales is
+beyond me, and it's a pain in the rear, to be 
+honest. I wonder if he's just sending me on a 
+personal errand and doesn't need the stinking
+scales after all. F*ck. What do I know? I've
+seen wackier things, so I guess I'll head out to
+Aquarius right now and hunt those Lanteas. The
+dude wants 100 of the smelly fish bits, so I
+guess I'd better get busy.
+
+
+<color=c1c1ff><font=4>Delivering the Recovered Inquiry Journal</color></font>
+
+Well, what do you know? Those Lantea scales
+did the trick. The poet dude actually used them
+right before my eyes, and somehow they made
+it possible to read the journal. Well, poke me in
+the eye with a fish head, but it got the job done.
+
+It's still very interesting how Coerth and Esteban
+don't get along. There's got to be a story behind
+their animosity, but that's not my job. I did what
+I was told. Still, why are they so unfriendly to
+each other. We're all on the same side, right? 
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are not ready to take my request.
+Please return when you are a bit stronger.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+If you want to be rewarded, please empty your
+inventory.
+
+<color=fdb602>[You need at least 1 space empty to put the item </color>
+<color=fdb602>in your bag.]</color>
+}
+
+code 2000 #dialogue when item is lost (Esteban)
+{
+What brings you here?
+I don't think you have any business with me......
+
+<color=fdb602>[If you have lost the quest item, you need to</color>
+<color=fdb602>resign the quest</color> <color=fdb602>and start over.]</color>
+}
+
+code 3000 #dialogue when item is lost Coerth
+{
+You haven't gone to Loa castle to recover the
+journal?
+Please hurry.
+Who knows if the expedition team is desperately 
+awaiting rescue in the Aquirai Ruins?
+
+<color=fdb602>[If you have lost the quest item, you need to</color>
+<color=fdb602>resign the quest </color> <color=fdb602>and start over.]</color>
+}
+
+code 10000 #issue dialogue
+{
+There you go, tra-la! As I promised, you now
+have a bright and shiny, newly restored journal.
+
+Look at those clear, crisp letters.
+It would have been impossible to restore this 
+journal without me. I hope you - and Coerth -
+both realize that. In fact, please pass this 
+message along to our friend Coerth:
+
+"My dear Coerth, poor benighted soul who
+cannot hear the music of the gods. Here you
+have a gift from me to you. I have done what
+no other might have done, and you must live
+with that knowledge. Do you still seek to 
+ridicule me? I will sing a jaunty aire on your
+behalf." 
+
+Tell him that. Remember the words, exactly. 
+
+Now go. I must relax my mind and seek the
+stillness of the harmonies of the spheres. Your
+time in my presence is now complete.
+
+}
+
+code 10001 #answer (positive)
+{
+"Benighted soul," huh? Okay. I'll tell him that.
+}
+
+code 10002 #answer (negative))
+{
+What do I look like, a stenographer? Forget it.
+}
+
+code 10010 #accept dialogue
+{
+May you one day reach your old age and 
+discover the Muses of rhythm and rhyme, the
+stars in the heavens and the earthly melodies
+that might enlighten your soul. In the meantime,
+be brave. Be stalwart. And always keep your
+weapons keen and your thoughts clean. Well...
+not too clean. Life is messy, so enjoy yourself. 
+
+Fare thee well, brave one.
+}
+
+code 10020 #reject dialogue
+{
+I ask little, and yet your petty mind cannot 
+comprehend my message? If you want the
+journal, you must do as I have asked. It is little
+enough, or are you simply too intelletually 
+impoverished to remember a simple message?
+}
+
+code 11000 #urge dialogue
+{
+What are you waiting for? Go to Coerth, tell him
+what I said and give him the journal. Quickly!
+
+}
+
+code 20000 #completed dialogue
+{
+Hahaha, Esteban is a conceited fool, and his
+so-called music is horrid. Give me a rousing march
+any time, none of this melodic claptrap. Ballads,
+bah! Sonnets, Aires, Waltzes? Hrrmm... 
+balderdash!
+
+Hrrmm, but he did the job with the journal, I'll
+give him that. Give it to me and let me me study
+what it contains. Just one moment... 
+
+}
+
+code 20001 #item choice 1
+{
+Um... Sure. Whatever you say.
+}
+
+</cate>
+
+<cate> 2210 #Prophesy of Grand Sorceress Mystra
+code 1 #Title
+{
+[Lv. 131] Prophesy of Grand Sorceress Mystra
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Encountering the Grand Sorceress Mystra</color></font>
+
+Coerth has asked to me deliver the inquiry
+journal to Mystra, the Grand Sorceress of the
+Incar, and to offer my help, as well. He has a
+tendency to ask others to do all the real work. 
+Perhaps he's just a "benighted soul" like Esteban
+says, or just scared. Who knows? I think he's
+just a user who gets everyone else to do his
+dirty work. But I don't care. Dirty work is what I
+do. 
+So step one is to deliver the journal to Mystra.
+
+
+<color=c1c1ff><font=4>Magical Stone of Soul</color></font>
+
+According to the inquiry journal, Grand Sorceress
+Mystra tells me, the Aquirai Ruins are overrun by
+terrible monsters, and they are getting stronger. 
+She said she needs to perform a forbidden magic 
+in order to discover the source of the power that
+is sustaining them before they become even
+more powerful.
+
+Mystra tells me that she needs a Magical Stone
+of Soul to perform that magic. Apparently I can
+get such a stone from the alchemist, Carmen.
+Another errand for someone too "important" do
+do it themselves.
+
+
+<color=c1c1ff><font=4>Finding the Ingredients for Magical Stone</color></font>
+
+According to Carmen, the Magical Stone of Soul
+is very rare. She will need special ingredients to
+create one for Mystra. So now I'm off in search
+of "Heart of the Soul" from Magimata and
+"Powder of Soul" from Gavian Legert and Gavian
+Fret. I have a feeling that none of these guys
+are going to just hand me what I need. 
+I think I'll polish up the weapon a bit. Yep, it's
+time to grit my teeth and think of Haran... right? 
+
+<color=c1c1ff><font=4>Delivering the Magical Stone of Soul</color></font>
+
+Well, it was truly a pain in the ass getting these
+ingredients, but at least Carmen didn't screw up
+and make a mess of it. She created the Magical
+Stone of Soul, just as promised. Maybe I give
+her a hefty tip. Nah. I think I'll just take the
+damned stone over to Grand Sorceress Mystra
+and be done with it. Of course, I have a feeling
+they're not quite done with me. Ever get the 
+feeling you're a pawn in a larger game?
+
+}
+
+</cate>
+
+<cate> 2211 #Encountering the Grand Sorceress Mystra
+code 11 #Title
+{
+Encountering the Grand Sorceress Mystra
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Prophesy of Grand Sorceress Mystra 
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Encountering the Grand Sorceress Mystra
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Deliver the inquiry journal to Mystra and offer your help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Deliver the inquiry journal to Mystra.</color>
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Encountering the Grand Sorceress Mystra</color></font>
+
+Coerth has asked to me deliver the inquiry
+journal to Mystra, the Grand Sorceress of the
+Incar, and to offer my help, as well. He has a
+tendency to ask others to do all the real work. 
+Perhaps he's just a "benighted soul" like Esteban
+says, or just scared. Who knows? I think he's
+just a user who gets everyone else to do his
+dirty work. But I don't care. Dirty work is what I
+do. 
+So step one is to deliver the journal to Mystra.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are not ready to take my request.
+Please come back when you get a clue.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+If you want to be rewarded, please empty your
+inventory.
+
+<color=fdb602>[You need at least 1 space empty to put the</color>
+<color=fdb602>item in your bag.]</color>
+}
+
+code 10000 #issue dialogue
+{
+Yes, this was indeed written by someone on the 
+expedition team. Hrrmm... but some of the 
+important passages were written in a code. 
+
+I think it is an Incar code, and I can't read it. 
+Here, take it to Grand Sorceress Mystra and ask 
+her to see what it says. She is here to help with 
+the rescue efforts, so do offer her all the 
+assistance she requires. 
+
+Hrrmm... Yes, please do so.
+
+}
+
+code 10001 #answer (positive)
+{
+Hey, I'm all over it. 
+}
+
+code 10002 #answer (negative))
+{
+WTF? I'm tired of this damned journal.
+}
+
+code 10010 #accept dialogue
+{
+Please hurry and meet the Grand Sorceress.
+}
+
+code 10020 #reject dialogue
+{
+Hrrmm... You are a great disappointment to me. 
+I had thought you had the makings of a great 
+investigator, but perhaps I was mistaken. 
+
+Well, think it over. Do not be rash or decide in 
+haste. But remember, time is of the essence. 
+
+If you change your mind later, please come
+back.
+We could really use your assistance in this dire
+matter. 
+}
+
+code 11000 #urge dialogue
+{
+We do not have much time. Please meet Mystra 
+and give her the inquiry journal.
+}
+
+code 20000 #completed dialogue
+{
+Are you the one sent by Coerth?
+Ah, I see. You have the journal with you.
+Please hand it to me.
+
+
+
+
+}
+
+code 20001 #item choice 1
+{
+Here you go, and welcome to it.
+}
+
+</cate>
+
+<cate> 2212 #Magical Stone of Soul
+code 11 #Title
+{
+Magical Stone of Soul
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Prophesy of Grand Sorceress Mystra
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+ Magical Stone of Soul
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have been asked to help out to stop the disaster that
+is about to fall upon Haran. You could help her by creating
+Magical Stone of Soul and giving it to her.
+
+You need to ask Braiken's alchemist, Carmen, to make the
+Magical Stone of Soul.
+
+Get the Magical Stone of Soul from Carmen.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Please ask Carmen to make the Magical Stone of Soul.
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Encountering the Grand Sorceress Mystra</color></font>
+
+Coerth has asked to me deliver the inquiry
+journal to Mystra, the Grand Sorceress of the
+Incar, and to offer my help, as well. He has a
+tendency to ask others to do all the real work. 
+Perhaps he's just a "benighted soul" like Esteban
+says, or just scared. Who knows? I think he's
+just a user who gets everyone else to do his
+dirty work. But I don't care. Dirty work is what I
+do. 
+So step one is to deliver the journal to Mystra.
+
+
+<color=c1c1ff><font=4>Magical Stone of Soul</color></font>
+
+According to the inquiry journal, Grand Sorceress
+Mystra tells me, the Aquirai Ruins are overrun by
+terrible monsters, and they are getting stronger.
+She said she needs to perform a forbidden magic 
+in order to discover the source of the power that
+is sustaining them before they become even
+more powerful.
+
+Mystra tells me that she needs a Magical Stone
+of Soul to perform that magic. Apparently I can
+get such a stone from the alchemist, Carmen.
+Another errand for someone too "important" do
+do it themselves.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are not ready to take my request.
+Please come back after gaining some strength.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+If you want to be rewarded, please empty your
+inventory.
+
+<color=fdb602>[You need at least 1 space empty to put the item</color>
+<color=fdb602>inside your bag.]</color>
+}
+
+code 10000 #issue dialogue1
+{
+Curse the black heart of Abaddon. This is far
+worse than I had suspected. The journal is quite
+clear. A great disaster is brewing, and the land
+is in peril. 
+
+You have done well to get this journal to me as
+quickly as you did. There may yet be time. 
+
+Oh, you are probably wondering what the 
+journal says. 
+
+
+}
+
+code 10001 #accept issue dialogue 1
+{
+Well, at the moment, I haven't a clue.
+}
+
+code 10100 #issue dialogue2
+{
+Ah.. right. It's written in a special Incar
+passcode, so you would not have been able to read
+it.
+}
+
+code 10101 #accept issue dialogue 2
+{
+So what does it say? Huh?
+}
+
+code 11000 #urge dialogue
+{
+Please get the Magical Stone of Soul.
+I have received an answer from the knight clan, 
+that they would gladly sacrifice their spirits. 
+}
+
+code 12000 #issue dialogue3
+{
+This inquiry journal contains much information.
+It includes details of the Aquirai history, and the
+story of how it fell into ruins - of the epic
+struggle between the Aquirai race and the minions
+of Abaddon. But why did they fail? That is still a
+mystery. They were once powerful - seemingly
+invincible, yet now they are no more.
+
+But the forces of evil that defeated them still
+remain, and they appear to be growing stronger
+still. I can see disaster in the making, and I know
+there is little time to respond. This is not the
+time to consider and ponder history. This is a
+time when action is required, so we must act now!
+
+
+}
+
+code 12001 #answer (positive)
+{
+You have inspired me. How can I help?
+}
+
+code 12002 #answer (negative))
+{
+I don't want to do anything with it.
+}
+
+code 12010 #accept dialogue1
+{
+I must seek the key to the monsters' increasing
+strength, and to do so, I must complete a ritual
+of magic so dark and dangerous that it is normally
+forbidden. The magic requires the mental power 
+of hundreds of people, all aligned through a
+special stone. There is great danger, and the
+people who participate may all be left mentally
+impaired afterward. But it is the only way. 
+
+I will seek strong minds from among the Azure
+Knights, for they, if anyone, can withstand the
+forces of the Soul Ritual. 
+
+But meanwhile, you must do a small part to 
+assure success. Please go to Braiken's alchemist, 
+Carmen. Ask her to create a Magical Stone of
+Soul?
+
+}
+
+code 12011 #answer 1
+{
+Sure. One magical stone, coming up.
+}
+
+code 12020 #reject dialogue
+{
+Ah... I overcame my distaste at your presence
+because Coerth seemed to have confidence in you,
+but apparently my first instinct was correct. You
+are craven and useless. Think about it. Do you
+want to amount to something, or remain a
+coward?
+
+Come back if you change your mind, but hurry. I
+won't wait forever.
+}
+
+code 12110 #dialogue after answering
+{
+Very well. Alchemist Carmen has the knowledge
+and experience to create the magical stone that 
+isrequired to perform the ancient magic. Please 
+help her. If she asks anything of you, please
+do as she requests. 
+
+I will need other items, in addition to the stone,
+but I will tell you more after you return with the
+Magical Stone of Soul.  
+
+Hurry!
+
+
+}
+
+code 20000 #completed dialogue
+{
+Oh, my!
+Grand Sorceress Mystra has asked for my help? 
+I am so honored.
+
+Of course I will help her!
+
+What was it you needed? A Magical Stone of
+Soul,
+is that what you said? 
+
+Hmm..... I am worried. That item is used in 
+forbidden magic, but the Grand Sorceress must
+know that. I an sure Mystra will not make a
+mistake, of course, but it will be a dangerous
+attempt if she tries it. You know, if the magic
+fails, her soul will be trapped inside the magic
+stone. So it's risky.
+
+Oh well. Mine is not to reason why, but only to
+do what she asks. Right? It's not my fault if this
+f*cks up a bunch of people. 
+
+Anyway, I can start on the stone now, but I 
+need to ask a favor of you.
+
+What about it? Can you do something for me? 
+}
+
+code 20001 #item choice 1
+{
+A favor? I suppose so.
+}
+
+</cate>
+
+<cate> 2213 #Finding the Ingredients for Magical Stone
+code 11 #Title
+{
+Finding the Ingredients for Magical Stone
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Prophesy of Grand Sorceress Mystra
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Finding the Ingredients for Magical Stone
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Carmen needs items that are embedded with strong
+magical power in order to make the Magical Stone of Soul.
+
+The ingredients are: "Powder of Soul" from Legert and
+Fret, the descendants of the ancient Aquirai, and "Heart
+of Soul" from the monster Magimata, which can be
+combined as a source for the ancient soul magic.
+
+You have to get "Powder of Soul" form Gabian Legert and
+Fret, and "Heart of Soul" from Magimata
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have collected <COUNT1>/1 Heart of Soul from Magimata.</color>
+<color=fdb602>You have collected <COUNT1>/1 Powder of Soul from Legert.</color> <color=fdb602>You
+have collected <COUNT1>/1 Powder of Soul from Fret.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Magical Stone of Soul</color>
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Encountering the Grand Sorceress Mystra</color></font>
+
+Coerth has asked to me deliver the inquiry
+journal to Mystra, the Grand Sorceress of the
+Incar, and to offer my help, as well. He has a
+tendency to ask others to do all the real work. 
+Perhaps he's just a "benighted soul" like Esteban
+says, or just scared. Who knows? I think he's
+just a user who gets everyone else to do his
+dirty work. But I don't care. Dirty work is what I
+do. 
+So step one is to deliver the journal to Mystra.
+
+
+<color=c1c1ff><font=4>Magical Stone of Soul</color></font>
+
+According to the inquiry journal, Grand Sorceress 
+Mystra tells me, the Aquirai Ruins are overrun by 
+terrible monsters, and they are getting stronger. 
+She said she needs to perform a forbidden magic 
+in order to discover the source of the power that 
+is sustaining them before they become even 
+more powerful.
+
+Mystra tells me that she needs a Magical Stone
+of Soul to perform that magic. Apparently I can
+get such a stone from the alchemist, Carmen.
+Another errand for someone too "important" do
+do it themselves.
+
+
+<color=c1c1ff><font=4>Finding the Ingredients for Magical Stone</color></font>
+
+According to Carmen, the Magical Stone of Soul is
+very rare. She will need special ingredients to
+create one for Mystra. So now I'm off in search
+of "Heart of the Soul" from Magimata and
+"Powder of Soul" from Gavian Legert and Gavian
+Fret. I have a feeling that none of these guys
+are going to just hand me what I need. 
+I think I'll polish up the weapon a bit. Yep, it's
+time to grit my teeth and think of Haran... right? 
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #Magimata item message
+{
+[message] You have acquired Magimata's Heart of Soul.
+}
+
+code 210 #Legert item message
+{
+[message] You have acquuired Gavian Legert's Powder of Soul.
+}
+
+code 220 #Fret item message
+{
+[message] You have acquired Gavian Fret's Powder of Soul.
+}
+
+code 230 #item completion message
+{
+[message] Congratulations. Yo have collected all the ingredients for the Magical Stone of Soul.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Hmm! You seem so weak!
+You can't help me with those skills.
+I need someone really strong.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Please clear out your inventory if you would like
+to receive the reward.
+
+<color=fdb602>[You need at least 1 space empty </color>
+<color=fdb602> to put the item in your bag.]</color>
+}
+
+code 10000 #issue dialogue
+{
+
+The Magical Stone of Soul, an item used primarily 
+as a catalyst in forbidden magic, requires a 
+tremendous amount of magical power, far more 
+than any other magical stone. That is why it 
+cannot be created using ordinary ingredients.
+There is only one way for me to make the 
+Magical Stone of Soul. You must obtain it from 
+very strong sources. 
+
+In ancient times, there were many such sources, 
+but today there are few places to obtain such 
+powerful elements. One is the monster called
+Magimata, who still remains from those times and
+from whom you can obtain the Heart of Soul. 
+
+The second source will be from the defiled 
+descendants of the original Aquarai - Gavian
+Legert and Gavian Fret. From them, you must
+obtain the Powder of Soul. 
+
+With those ingredients I can make the Magical 
+Stone of Soul. Are you fearful, or are you 
+brave? Tell me, will you do it? 
+
+}
+
+code 10001 #answer (positive)
+{
+Heart and Powder. Leave it to me.
+}
+
+code 10002 #answer (negative))
+{
+It all sounds disgusting. Leave me out.
+}
+
+code 10010 #accept dialogue1
+{
+Yes, I didn't think Mystra would send someone
+craven and weak. So I now rely on you to
+obtain these elements for me. These monsters
+inhabit places that would be deadly to such as
+me, but you can succeed. To do so, you must
+heed my advice, however. Listen...
+
+Gavian Legert and Gavian Fret are in the Aquirai 
+Ruins themselves. You should have no trouble 
+finding them. However, Magimata is another
+story altogether.
+
+Magimata lives in the Dead Front [Arc], which 
+opens only at certain times. And you need a map 
+to go in there. Please have it ready beforehand.
+
+This is your challenge. Please do not delay. And 
+may the blessings of the Incar be with you...... 
+}
+
+code 10020 #reject dialogue
+{
+What? Did you think magical stones could be
+made
+without sacrifice? I wouldn't have asked you in
+the first place if it was that easy.
+
+Come back later, when you have regained
+control
+of your sphincter, for the sake of Mystra who
+has entrusted you with this work.
+
+Good bye, coward.
+}
+
+code 11000 #urge dialogue
+{
+What are you doing here! Aren't you going to 
+get those ingredients for me?
+}
+
+code 20000 #completed dialogue
+{
+Ah... You have survived. I am impressed. I 
+expected you to meet a grisly end, and yet I
+am not disappointed.
+
+Now that you have returned with the elements
+I needed, I will get to work on the stone. 
+
+Please wait here.
+
+
+}
+
+code 20001 #item choice 1
+{
+Yes, I will be right here.
+}
+
+</cate>
+
+<cate> 2214 #Delivering the Magical Stone of Soul
+code 11 #Title
+{
+Delivering the Magical Stone of Soul
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Prophesy of Grand Sorceress Mystra
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Delivering the Magical Stone of Soul
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You must deliver the Magical Stone of Soul that Carmen
+has made to Mystra at North Morte.
+
+Deliver the Magical Stone of Soul safely and listen to
+Mystra again.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Deliver Magical Stone of Soul to Mystra.
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Encountering the Grand Sorceress Mystra</color></font>
+
+Coerth has asked to me deliver the inquiry
+journal to Mystra, the Grand Sorceress of the
+Incar, and to offer my help, as well. He has a
+tendency to ask others to do all the real work. 
+Perhaps he's just a "benighted soul" like Esteban
+says, or just scared. Who knows? I think he's
+just a user who gets everyone else to do his
+dirty work. But I don't care. Dirty work is what I
+do. 
+So step one is to deliver the journal to Mystra.
+
+
+<color=c1c1ff><font=4>Magical Stone of Soul</color></font>
+
+According to the inquiry journal, Grand Sorceress 
+Mystra tells me, the Aquirai Ruins are overrun by 
+terrible monsters, and they are getting stronger. 
+She said she needs to perform a forbidden magic 
+in order to discover the source of the power that 
+is sustaining them before they become even 
+more powerful.
+
+Mystra tells me that she needs a Magical Stone 
+of Soul to perform that magic. Apparently I can 
+get such a stone from the alchemist, Carmen. 
+Another errand for someone too "important" do 
+do it themselves.
+
+
+<color=c1c1ff><font=4>Finding the Ingredients for Magical Stone</color></font>
+
+According to Carmen, the Magical Stone of Soul is 
+very rare. She will need special ingredients to 
+create one for Mystra. So now I'm off in search 
+of "Heart of the Soul" from Magimata and 
+"Powder of Soul" from Gavian Legert and Gavian 
+Fret. I have a feeling that none of these guys 
+are going to just hand me what I need. 
+I think I'll polish up the weapon a bit. Yep, it's 
+time to grit my teeth and think of Haran... right? 
+
+<color=c1c1ff><font=4>Delivering the Magical Stone of Soul</color></font>
+
+Well, it was truly a pain in the ass getting these
+ingredients, but at least Carmen didn't screw up
+and make a mess of it. She created the Magical
+Stone of Soul, just as promised. Maybe I give
+her a hefty tip. Nah. I think I'll just take the
+damned stone over to Grand Sorceress Mystra
+and be done with it. Of course, I have a feeling
+they're not quite done with me. Ever get the 
+feeling you're a pawn in a larger game?
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+No. No. No. Come back when you are truly
+ready for this task. At present, you are
+clearly unprepared.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Please clear out your inventory if you would like 
+to receive the reward.
+
+<color=fdb602>[You need at least 1 space empty </color>
+<color=fdb602> to put the item in your bag.]</color>
+}
+
+code 2000 #dialogue if item is lost Carmen
+{
+What are you doing here! You haven't gone back to
+see Mystra?
+Please deliver the Magical Stone of Soul to
+Mystra. You haven't lost it, have you?
+
+<color=fdb602>[If you have lost the quest item, you need to</color>
+<color=fdb602>resign the quest </color> <color=fdb602>and start over.]</color>
+}
+
+code 3000 #dialogue if item is lost Mystra
+{
+Please get the Magical Stone of Soul for me.
+I have already gotten an answer from the knight 
+clan that they will gladly sacrifice their mental 
+force. 
+
+<color=fdb602>[If you have lost the quest item, you need to </color>
+<color=fdb602>resign the quest </color> <color=fdb602>and start over.]</color>
+}
+
+code 10000 #issue dialogue
+{
+Hehe, look at the translucent glow of this stone.
+The depth... as if it contained universes within it.
+
+This is it: Magical Stone of Soul. The elements
+you provided me proved true and sound, and 
+with their power, I crafted the finest stone I've
+ever made. Even I was surprised, and without
+any doubt, Mystra will be pleased. If she has
+any problems performing the soul ritual, then it
+will not be my fault. This stone is perfect. 
+
+Here, take it, but handle it gently and do not,
+under any circumstances, gaze into its depth. 
+If you do so, your soul will become trapped and
+you will be no better than a turnip for the rest of
+your days. 
+Take it to Mystra, and do not delay.
+}
+
+code 10001 #answer (positive)
+{
+It is very pretty. Um... Okay. I'll take it.
+}
+
+code 10010 #accept dialogue1
+{
+Please convey my greetings to Mystra, and
+thank
+her for giving me the opportunity to create this
+masterpiece. Wish her luck. I'd hate to see
+her become a vegetable. 
+
+Go now, with the blessings of Trieste! 
+
+And don't peek... Keep the stone wrapped up!
+}
+
+code 11000 #urge dialogue
+{
+What are you doing here! You haven't gone to 
+Mystra? This is no time to screw around. That
+stone is priceless, perilous and profane. Get on
+with it!
+}
+
+code 20000 #completed dialogue
+{
+Oh, this is amazing! By Trieste's white breasts,
+you have procured the most perfect gem I have
+ever seen. I can feel it, already pulsating with
+the power of generations. Soon, it will be replete
+with power beyond your comprehension, and the 
+ritual will be performed. 
+
+Thank you for your efforts. I must prepare.
+}
+
+code 20001 #item choice 1
+{
+Uh, sure. It was nothing. Piece of cake.
+}
+
+code 21000 #dialogue after completion 1
+{
+Oh, do not think me ungrateful. This stone is
+truly marvelous, and I know you helped Carmen
+to make it a reality. You are a hero, and to the
+hero goes the reward. Please accept this small
+token. 
+
+}
+
+code 21001 #accept
+{
+Sure... Any time. 
+}
+
+</cate>
+
+<cate> 2220 #Mystra's Request
+code 1 #Title
+{
+[Lv. 131] Mystra's Request
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Getting the Blood of Evil Dragons</color></font>
+
+When I was getting the stone for Mystra, she
+told me that she had some other requests. It's a
+good think she didn't tell me what she had in
+mind right then. I might very well have backed
+out. But now I've gone this far... But let's get
+real.
+Now she wants me to get her Dragon's blood - 
+from three dragons!
+
+I know this is to stop the disaster of Trieste, but 
+her requests seem to be getting more impossible 
+each time I speak with her. Now I have to kill 
+Favnil at Avalon Isle, Oread in his tomb, and 
+Illipia in the Cursed Maze. No sweat. Well, 
+actually, a lot of sweat...
+and blood... preferably not mine!
+}
+
+</cate>
+
+<cate> 2221 #Getting the Blood of Evil Dragons
+code 11 #Title
+{
+Getting the Blood of Evil Dragons
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Mystra's Request
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Getting the Blood of Evil Dragons
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Mystra is about to perform a forbidden magic through the
+blood of evil dragons.
+Dragon's blood have strong magical power in it, so they
+are a must when performing magic.
+
+Kill Favnil in Avalon Isle, Oread in the Tomb of Black
+Dragon, and Illipia in the Cursed Maze, and get their blood
+to Mystra.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have obtained <COUNT1>/1 Favnil's blood.</color>
+<color=fdb602>You have obtained <COUNT3>/1 Oread's blood.</color>
+<color=fdb602>You have obtained <COUNT2>/1 Illipia's blood.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Getting the Blood of Evil Dragons</color></font>
+
+When I was getting the stone for Mystra, she
+told me that she had some other requests. It's a
+good think she didn't tell me what she had in
+mind right then. I might very well have backed
+out. But now I've gone this far... But let's get
+real.
+Now she wants me to get her Dragon's blood - 
+from three dragons!
+
+I know this is to stop the disaster of Trieste, but
+her requests seem to be getting more impossible 
+each time I speak with her. Now I have to kill 
+Favnil at Avalon Isle, Oread in his tomb, and 
+Illipia in the Cursed Maze. No sweat. Well, 
+actually, a lot of sweat...
+and blood... preferably not mine!
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 200 #Pavnil's blood message
+{
+[message] Congratulations. You have acquired Favnil's blood.
+}
+
+code 201 #Illipia's blood message
+{
+[message] Congratulations. You have acquired Illipia's blood.
+}
+
+code 202 #Oread's blood message
+{
+[message] Congratulations. You have acquired Oread's blood.
+}
+
+code 210 #completed obtaining blood
+{
+[message] Congratulations. You have acquired the Evil Dragons' blood.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Ha ha ha. You must be kidding. You have no 
+chance... no chance at all. Come back when
+you can lift a dagger over your head.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+There is not enough space to put the container
+that will store the dragons' blood.
+Please make some space and come back.
+
+<color=fdb602>[You need at least 1 space empty in the</color>
+<color=fdb602>inventory in order to receive the quest.]</color>
+}
+
+code 10000 #issue dialogue1
+{
+You have served me well... so far. What I am
+about to tell you will, perhaps, make you afraid, 
+but it is time I revealed something of the threat
+we face. 
+
+As you know, the ancient Aquirai civilization was
+attacked and destroyed long ago. The forces of
+evil were aided by several spirit kings, and even
+as the Aquirai faced certain destruction, their 
+leader, Hashumarim, was able to entrap and
+seal the spirit king, Tyrant Rudene. The seals
+still hold, for now. If the seals fail, all of Haran
+will be decimated . 
+
+In the inquiry journal that you recovered, it
+describes a force within the chains that seal the
+spirit king... a force that may be weakening the
+seal. This is a serious threat to all of us, and
+that is why I must perform the forbidden magic
+ritual, in order to probe the seals and determine
+the extent of the danger. 
+
+}
+
+code 10001 #choice
+{
+I hope I don't have to be part of that ritual.
+}
+
+code 10010 #issuing dialogue 2
+{
+The ritual? No, not exactly, but your role may
+prove even more dangerous.
+
+I told you that I need something besides the
+Magical Stone of Soul. Do you remember? Now I
+will tell you what I still require. It is nothing
+trivial.
+
+I need the strength of dragons, which is the
+strongest of the ancient magics. Specifically, I
+need their blood. The blood of the dragon has
+incalculable power and energy, and can be used
+to
+perform miracles of all kinds. If the Magical
+Stone of Soul is a container to store magical
+power, then what better power for it to store
+but that of the dragons!
+
+So I now ask you to do this great work, this
+heroic task, and obtain for me the blood of the
+three dragons: Favnil, Oread, and Illipia. Will you
+do it?
+
+}
+
+code 10011 #answer 1
+{
+You don't ask much, do you. But... I'll try.
+}
+
+code 10012 #reject choice 2
+{
+You've got to be kidding. You're mad!
+}
+
+code 10030 #accept dialogue
+{
+You must do better than try. There is no try.
+There is only do. Do it and you will save the
+land. 
+
+While you get the dragons' blood, I will study all 
+I can about the Aquiri seals. 
+
+Go now, with the blessings of Trieste and of
+the Incar. 
+}
+
+code 10040 #Reject dialogue
+{
+Oh no, are you afraid of the dragons?
+I thought I had found an exceptional warrior,
+but I have found only a poser. How unfortunate.
+}
+
+code 11000 #urge dialogue
+{
+Do you have the blood for me yet?
+}
+
+code 20000 #completed dialogue
+{
+Incredible! I thought I had surely sent you on
+a suicidal mission, but here you return, with
+success where nobody might have expected it.
+
+If Haran is to survive, and to drive out the
+enemies of the Abyss, it will be due to warriors
+who show your kind of bravery and skill. 
+
+But now it is time for me to do my work, and for
+you to step aside. Do not stand close, or your
+soul may be swallowed up. This ritual is 
+forbidden for a reason. It is dangerous in the
+extreme. Stand away, and pray to your gods.
+
+
+
+}
+
+code 20001 #item choice 1
+{
+Good luck then. I have dragon guts to wash off.
+}
+
+</cate>
+
+<cate> 2230 #Disaster of This Land
+code 1 #Title
+{
+[Lv. 131] Disaster of This Land
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Killing Tyrant Rudene </color></font>
+
+Mystra's forbidden ritual revealed some distrubing
+information. It seems that the spirit king, known as Tyrant
+Rudene, has been using the defiled Aquirai themselves to
+increase his strength. If he is not stopped, he will become
+strong enough to break the seals that imprison him, and if
+he does so, all life in Haran will be endangered.
+
+Mystra has determined that there is only one way to stop
+him - a risky way that relies on me, and some friends, and
+will spell disaster if we fail. For what she proposes is to
+release the spirit king before he reaches his maximum
+strength, and kill him.
+
+I thought killing three dragons was tough, but this guy is
+bound to be a total mindf*cker. I think I'm going to need a
+lot of friends to get through this, and I wonder if I'm just
+plain crazy even to try.
+
+
+}
+
+</cate>
+
+<cate> 2231 #Killing Tyrant Rudney
+code 11 #Title
+{
+Killing Tyrant Rudene
+}
+
+code 12 #Progress Window
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv. 131] Disaster of This Land
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Killing Tyrant Rudene
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Mystra's forbidden magic revealed that the forces holding
+the seal on Tyrant Rudene were being intentionally
+weakened. The defiled ancestors of the Aquirai were
+funneling energy from the Abyss to the spirit king to help
+him escape.
+
+If Tyrant Rudene were to revive, the situation would
+easily go from bad to worse, as he would revive more of
+the spirits and threaten all life in Haran.
+
+For this reason, Mystra asked you to summon Tyrant
+Rudene who has not fully recovered his power, and kill
+him. Find the sealed magical field in the south of Aquirai
+region, release the chains of the seal with the force
+provided by Mystra, awake Tyrant Rudene who is not at
+full strength yet, and kill him with help from other warriors
+of Haran.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have acquired <COUNT1>/1 Tyrant Rudene's Dark Stone.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Necklace </color>
+}
+
+code 13 #Journal Record
+{
+<color=c1c1ff><font=4>Killing Tyrant Rudene </color></font>
+
+Mystra's forbidden ritual revealed some distrubing
+information. It seems that the spirit king, known as Tyrant
+Rudene, has been using the defiled Aquirai themselves to
+increase his strength. If he is not stopped, he will become
+strong enough to break the seals that imprison him, and if
+he does so, all life in Haran will be endangered.
+
+Mystra has determined that there is only one way to stop
+him - a risky way that relies on me, and some friends, and
+will spell disaster if we fail. For what she proposes is to
+release the spirit king before he reaches his maximum
+strength, and kill him.
+
+I thought killing three dragons was tough, but this guy is
+bound to be a total mindf*cker. I think I'm going to need a
+lot of friends to get through this, and I wonder if I'm just
+plain crazy even to try.
+
+}
+
+code 99 #Exceeding Quest Message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 130 #Insufficient Inventory Message
+{
+[message] Your inventory is full, so the Dark Stone was dropped on the ground.
+}
+
+code 200 #Dark Stone completion message
+{
+[message] Congratulations. You have acquired the Dark Stone.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are not ready to take on this quest yet. 
+Please come back when you are stronger
+and better prepared.
+
+[Req. Level] <color=fdb602>Level 131</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+You do not have enough to space to receive this 
+item.
+Please clear your inventory and come back.
+
+<color=fdb602>[You need at least 1 space empty in the </color>
+<color=fdb602>inventory in order to receive the quest reward.]</color>
+}
+
+code 10000 #issue dialogue1
+{
+It is as I feared. The problem is acute and 
+getting worse by the moment. The forces around 
+the spirit king are the very forces of the Abyss, 
+directed to his aid by other spirits and the fallen
+descendents of the Aquirai themselves. 
+
+I must ask you, once again, to come to the aid 
+of all of Haran. 
+You must summon Tyrant Rudene by force and 
+then kill him.
+He is not at his full strength yet... if we wait, he 
+will be unbeatable, but now, perhaps we can 
+prevail. It is a fool's chance, but the only chance 
+we have, and we must rely on you to succeed, 
+or face the total annihilation of our world. 
+
+You will not do this alone, but with other brave 
+and capable warriors, you may succeed. Will you 
+do this for the future of our world? 
+
+}
+
+code 10001 #Accept
+{
+You don't ask much. Okay, I'll do my best.
+}
+
+code 10002 #reject
+{
+A fool's choice, indeed. But I'm no fool.
+}
+
+code 10010 #dialogue after accepting
+{
+I knew you would do it. I am a very good judge
+of character, and I know you can do this.
+
+Here is all I can tell you: 
+
+Tyrant Rudene is asleep at the Sealed Magical 
+Field, south of the Aquirai Ruins. I will give you 
+the magical force to release the chains of seal. 
+Then it is up to you. 
+
+Please kill him. You must not fail.
+
+Oh, and if... er... when you kill the creature,
+you will obtain an item called the Dark Stone.
+It is imperative that you bring this stone to me,
+as I will use it to analyze the forces that 
+threaten us. Please do not forget. 
+}
+
+code 10020 #Reject dialogue
+{
+Are you that afraid of Tyrant Rudene?
+I thought you would be more... let us say, 
+heroic? Oh well, the world has few heroes and
+many cowards. Welcome to the majority.
+}
+
+code 11000 #urge dialogue
+{
+Have you killed Tyrant Rudene and obtained
+his Dark Stone?
+}
+
+code 20000 #completed dialogue
+{
+Once again, you have exceeded all
+expectations. I
+knew it was our only hope, but secretly I was
+making peace with my life and preparing to see
+the world come to an end. But you... it is quite
+amazing and I bow before you. You have proved
+that heroes still live in Haran, and perhaps there
+is yet hope for a victory against the forces of
+the Abyss.
+
+Please accept this reward from the Order of
+Incar for your excellent deeds. There is magic
+stored in this item, and it would be a great help
+to you.
+
+Don't forget. You are the hope of the future.
+
+
+}
+
+code 20001 #item choice 1
+{
+Damn straight. Watch my dust!
+}
+
+</cate>
+
+<cate> 2240 #Shadows of Night
+code 1 #Title
+{
+[Lv 130] Shadows of Night
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Assassin of Darkness</color>
+
+Quilue Rhianna has found a way into the Space 
+of Pilgrimage, and she is destroying it little by 
+little. 
+
+ For the sake of the resting souls, I must stop her.
+}
+
+</cate>
+
+<cate> 2241 #Assassin of Darkness
+code 11 #List
+{
+Assassin of Darkness
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 130] Shadows of Night
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Assassin of Darkness
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have heard about Quilue Rhianna from the
+Incarnation of Helion.
+You must kill her, before she completely destroys the
+Space of Pilgrimage, but first you must pass through the
+barrier she has created.
+
+In order to pass through the barrier, you must use the
+power of the Abyss itself, in the crystal you received from
+Undo Masokie.
+
+You have to kill monsters from the Space of Pilgrimage and
+the Aquirai Ruins to fill up the crystal with the power of
+the Abyss.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have filled up <COUNT1> % of the crystal.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Crystal of Evil Thoughts</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Assassin of Darkness</color>
+
+Quilue Rhianna has found a way into the Space 
+of Pilgrimage, and she is destroying it little by
+little. 
+
+ For the sake of the resting souls, I must stop her.
+}
+
+code 99 #exceeding quest message
+{
+[message]Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #insufficient inventory message
+{
+[message]You cannot receive the item because your inventory is full.
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+In order to receive the seal to pass through 
+Quilue's barrier, maybe you should make some 
+space to put that item in.
+
+Well, come back when you get rid of some of 
+that useless crap.
+Hurry. We don't have much time.
+}
+
+code 10000 #issue dialogue
+{
+You have brought the crystal to kill Quilue, right?
+
+All right. I will tell you what you must do with
+the crystal. Listen carefully.
+
+That crystal is very special, for it can store the
+energy of the Abyss that is contained in the
+monsters you fight.
+If you can gather enough energy into the crystal
+before it breaks, then bring it to me and I will
+help you stablize the magic.
+
+You must charge up the crystal with energy from
+the Abyss to take the next step.
+
+Can you do it?
+
+
+
+}
+
+code 10001 #Accept
+{
+Sure. Just tell me what to kill.
+}
+
+code 10002 #Reject
+{
+Can't you just make it for me?
+}
+
+code 10020 #reject dialogue
+{
+O foolish human!
+
+It requires effort to do anything, and you clearly
+lack the ability to exert yourself for your own 
+benefit. Those who do nothing, receive nothing,
+and what I can offer you is... nothing. 
+}
+
+code 11000 #When you possess more than 1 crystal.
+{
+O foolish human.
+How do you have so many crystals?
+Empty your greed. You cannot fill a bowl that is 
+already full. If you want something, empty 
+yourself first.
+
+Empty your heart and drop the extra crystals.
+
+The strength of a single crystal is stronger than 
+you think, but when you carry more than one,
+it cannot store the energy you need.
+}
+
+code 12000 #dialogue when item is lost
+{
+The crystal that came from the distortion of 
+spaces is like a bowl that can contain energy. 
+But you cannot contain anything if you have no 
+bowl. You will need to bring a crystal from Undo 
+Masokie. Come back when you have the crystal.
+}
+
+</cate>
+
+<cate> 2250 #Shadows of Night
+code 1 #Title
+{
+[Lv 130] Shadows of Night
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Assassin of Darkness</color>
+
+Quilue Rhianna has found a way into the Space 
+of Pilgrimage, and she is destroying it little by 
+little. 
+
+ For the sake of the resting souls, I must stop her.
+}
+
+</cate>
+
+<cate> 2251 #Assassin of Darkness
+code 11 #List
+{
+Assassin of Darkness
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 130] Shadows of Night
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Assassin of Darkness
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have heard about Quilue Rhianna from the
+Incarnation of Helion.
+You must kill her, before she completely destroys the
+Space of Pilgrimage, but first you must pass through the
+barrier she has created.
+
+In order to pass through the barrier, you must use the
+power of the Abyss itself, in the crystal you received from
+Undo Masokie.
+
+You have to kill monsters such as Aquira Khan and Spirit of
+Ancient Hunter from the Space of Pilgrimage to fill up the
+crystal and return it to the Incarnation of Helion.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have filled up <COUNT1> % of the Crystal of Pain.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Crystal of Evil Thoughts</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Assassin of Darkness</color>
+
+Quilue Rhianna has found a way into the Space 
+of Pilgrimage, and she is destroying it little by 
+little. 
+
+ For the sake of the resting souls, I must stop her.
+}
+
+code 99 #exceeding quest message
+{
+[message]Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #insufficient inventory message
+{
+[message]You cannot receive the item because your inventory is full.
+}
+
+code 200 #counter increasing message
+{
+[message]You have filled up <COUNT1> % of the Crystal of Pain.
+}
+
+code 201 #counter completed message
+{
+[message]You have filled up all the forces inside the crystal.
+}
+
+code 300 #message: unable to increase the counter
+{
+[message]You do not have the Crystal of Pain
+}
+
+code 301 #message: counter reset
+{
+[message]More than one crystal's forces have collided, and the forces restored within them will disappear.
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+In order to receive the seal to pass through 
+Quilue's barrier, you should make some space to 
+put that item in.
+
+Well, come back when you get rid of some 
+useless crap.
+Hurry. We don't have much time.
+}
+
+code 10000 #issue dialogue
+{
+Do you understand the principle of the crystal?
+I hope you do, because now you must charge
+it with the energy of the creatures of the Abyss.
+
+Of course, not every crystal is like every other,
+and so you will find that the energies you can
+store in each type of crystal will be different.
+
+The Crystal of Pain, for instance, will store the
+energies of Aquira Khan and Spirit of Ancient
+Hunters, so it is their force that you must seek.
+
+Each time you kill one of these creatures, the
+crystal will fill a little bit. So now you have your
+task ahead of you. You will find Aquira Khan and
+Spirit of Ancient Hunters in the Space of
+Pilgrimage. Go kill them. Fill the crystal. Then
+return to me. 
+
+
+
+
+}
+
+code 10001 #Accept
+{
+A crystal is a crystal is a crystal. I got it!
+}
+
+code 10002 #Reject
+{
+It all sounds like nonsense to me. Forget it!
+}
+
+code 10010 #Accept dialogue
+{
+In order to stop Quilue, you must first pass
+through her barrier. In order to pass the barrier,
+you need a counter force with a similar nature. It
+is not so complicated, but perhaps you need not
+worry about the arcane details.
+
+Just go fill up the sucker and break through that
+barrier before Quilue can get away. Remember,
+you do not have much time.
+}
+
+code 10020 #reject dialogue
+{
+O foolish human!
+Nothing comes from nothing, and only something
+will result in something. So... you are nothing.
+}
+
+code 11000 #urge dialogue
+{
+Kill Aquira Khan and Spirit of Ancient Hunter, 
+and store their force in the Crystal of Pain.
+You do not have much time. Hurry.
+}
+
+code 12000 #dialogue when item is lost
+{
+The crystal that came from the distortion of 
+spaces is like a bowl that can contain energy. 
+But you cannot contain anything if you have no 
+bowl. You will need to bring a crystal from Undo 
+Masokie. Come back when you have the crystal.
+}
+
+code 20000 #completed dialogue
+{
+Human, you have exceeded expectations. I am
+always quite amazed at how you humans can
+overachieve, surpassing your obvious limitations.
+
+Perhaps you will be able to kill Quilue Rhianna.
+We
+shall see. Meanwhile, I will store my magic int
+this crystal , however my magic and the force 
+inside cannot be completely combined. Sooner or
+later the whole crystal will break apart from the 
+internal stresses induced by these competing
+energies. Bonding forces are already weakening,
+but have no fear. You will have enough time
+to kill her. But do not delay!
+
+
+
+}
+
+code 20001 #Reward
+{
+I am ready.
+}
+
+code 21000 #final dialogue
+{
+Go and give this to Undo Masokie.
+Remember, stopping Quilue is the most 
+important thing you can do to defend the 
+Space of Pilgrimage.
+
+}
+
+</cate>
+
+<cate> 2260 #Shadows of Night
+code 1 #Title
+{
+[Lv 130] Shadows of Night
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Assassin of Darkness</color>
+
+Quilue Rhianna has found a way into the Space 
+of Pilgrimage, and she is destroying it little by 
+little. 
+
+ For the sake of the resting souls, I must stop her.
+}
+
+</cate>
+
+<cate> 2261 #Assassin of Darkness
+code 11 #List
+{
+Assassin of Darkness
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 130] Shadows of Night
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Assassin of Darkness
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have heard about Quilue Rhianna from the
+Incarnation of Helion.
+You must kill her, before she completely destroys the
+Space of Pilgrimage, but first you must pass through the
+barrier she has created.
+
+In order to pass through the barrier, you must use the
+power of the Abyss itself, in the crystal you received from
+Undo Masokie.
+
+You have to kill monsters from the Space of Pilgrimage and
+the Aquirai Ruins to fill up the crystal with the power of
+the Abyss.
+
+You have to kill monsters such as Gavian Legert and Pyron
+from the Aquirai Ruins to fill up the crystal with the power
+of the Abyss and return it to the Incarnation of Helion.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have filled up <COUNT1> % of the Crystal of Dispair.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Crystal of Evil Thoughts</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Assassin of Darkness</color>
+
+Quilue Rhianna has found a way into the Space 
+of Pilgrimage, and she is destroying it little by 
+little. 
+
+ For the sake of the resting souls, I must stop her.
+}
+
+code 99 #exceeding quest message
+{
+[message]Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #insufficient inventory message
+{
+[message]You cannot receive the item because your inventory is full.
+}
+
+code 200 #counter increasing message
+{
+[message]You have filled up <COUNT1> % of the Crystal of Dispair.
+}
+
+code 201 #counter completed message
+{
+[message]You have filled up all the forces inside the crystal.
+}
+
+code 300 #message: unable to increase the counter
+{
+[message]You do not have the Crystal of Dispair
+}
+
+code 301 #message: counter reset
+{
+[message]More than one crystal's forces have collided, and the forces restored within them will disappear.
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+In order to receive the seal to pass through 
+Quilue's barrier, you should make some space to 
+put that item in.
+
+Well, come back when you get rid of some 
+useless crap.
+Hurry. We don't have much time.
+}
+
+code 10000 #issue dialogue
+{
+Do you understand the principle of the crystal?
+I hope you do, because now you must charge
+it with the energy of the creatures of the Abyss.
+
+Of course, not every crystal is like every other,
+and so you will find that the energies you can
+store in each type of crystal will be different.
+
+The Crystal of Despair, for instance, will store 
+the energies of Gavian Legert and Pyrons, so it 
+is their force that you must seek.
+
+Each time you kill one of these creatures, the
+crystal will fill a little bit. So now you have your
+task ahead of you. You will find Gavian Legert 
+and Pyrons in the Aquirai Ruins. Go kill them. 
+Fill the crystal. Then return to me. 
+
+}
+
+code 10001 #Accept
+{
+Crystal of Despair. Sounds like fun.
+}
+
+code 10002 #Reject
+{
+I have enough despair already. Not this time.
+}
+
+code 10010 #Accept dialogue
+{
+In order to stop Quilue, you must first pass
+through her barrier. In order to pass the barrier,
+you need a counter force with a similar nature. It
+is not so complicated, but perhaps you need not
+worry about the arcane details.
+
+Just go fill up the sucker and break through that
+barrier before Quilue can get away. Remember,
+you do not have much time.
+}
+
+code 10020 #reject dialogue
+{
+O foolish human!
+You must do something - just about anything - 
+to reap the reward. Without risk, without effort,
+you can amount to nothing. Is that what you
+seek? Nothing? 
+}
+
+code 11000 #urge dialogue
+{
+Kill Gavian Legert and Pyron, and store their 
+energies in the Crystal of Despair.
+You do not have much time. Hurry.
+}
+
+code 12000 #dialogue when item is lost
+{
+The crystal that came from the distortion of 
+spaces is like a bowl that can contain energy. 
+But you cannot contain anything if you have no 
+bowl. You will need to bring a crystal from Undo 
+Masokie. Come back when you have the crystal.
+}
+
+code 20000 #completed dialogue
+{
+Human, you have exceeded expectations. I am
+always quite amazed at how you humans can
+overachieve, surpassing your obvious limitations.
+
+Perhaps you will be able to kill Quilue Rhianna.
+We
+shall see. Meanwhile, I will store my magic int
+this crystal , however my magic and the force 
+inside cannot be completely combined. Sooner or
+later the whole crystal will break apart from the 
+internal stresses induced by these competing
+energies. Bonding forces are already weakening,
+but have no fear. You will have enough time
+to kill her. But do not delay!
+
+
+
+
+}
+
+code 20001 #Reward
+{
+Sounds groovy. Go for it.
+}
+
+code 21000 #final dialogue
+{
+Go and give this to Undo Masokie.
+Remember, stopping Quilue is the most 
+important thing you can do to defend the 
+Space of Pilgrimage.
+
+}
+
+</cate>
+
+<cate> 2270 #Secret of the Darkness
+code 1 #Title
+{
+Secret of the Darkness
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Quilue's Treasure</color>
+
+The Incarnation of Helion wants to study 
+Quilue's Treasure to figure out how she is coming 
+over in a human form. In exchange, he has 
+something for me. I think it could be a good deal 
+he's offering. Worth a try. 
+}
+
+</cate>
+
+<cate> 2271 #Quilue's Treasure
+code 11 #List
+{
+Quilue's Treasure
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Secret of the Darkness
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Quilue's Treasure
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Give Quilue's Treasure to the Incarnation of Helion and
+receive the gift from Helion.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>one out of many</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Quilue's Treasure</color>
+
+The Incarnation of Helion wants to study 
+Quilue's Treasure to figure out how she is coming 
+over in a human form. In exchange, he has 
+something for me. I think it could be a good deal 
+he's offering. Worth a try. 
+}
+
+code 99 #exceeding quest message
+{
+[message]Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #insufficient inventory message
+{
+[message]You cannot receive the item because your inventory is full.
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+I guess you don't have enough room to take the 
+gift.
+If you want to receive the gift, make some room 
+first.
+
+
+}
+
+code 10000 #issue dialogue
+{
+Hmm. Don't bother me right now... Oh, it's
+you...
+Listen carefully. I am researching how Quilue 
+Rhianna has been entering our dimension in 
+human form, and I need to study Quilue's 
+Treasure. Give me Quilue's Treasure and I will 
+exchange it for Helion's gift.
+
+No, I am not sure what gift it will be, but I think
+you will be glad to have it. Helion's gifts are of
+great value. 
+
+So what do you say? Do we have a deal? 
+
+
+
+}
+
+code 10001 #Accept
+{
+Sounds like a plan.
+}
+
+code 10002 #Reject
+{
+Not so fast. I'll think it over.
+}
+
+code 10020 #reject dialogue
+{
+It's a good deal for you, but suit yourself. 
+Nobody said you have to be intelligent, even
+if your kind tend to think you know everything.
+If you change your mind, come again.
+}
+
+code 11000 #dialogue when item is not present
+{
+I guess you have no intention of handing over 
+Quilue's Treasure.
+I am not going to take it from you by force, but
+if you change your mind, the offer still stands.
+}
+
+code 12000 #reward giving dialogue
+{
+You have made a wise choice.
+Take this gift from Helion. Use it with care.
+
+}
+
+</cate>
+
+<cate> 2280 #Resurrection of Yosh'ma Diamechi
+code 1 #Title
+{
+[Lv 135] Resurrection of Yosh'ma Diamechi
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Forbidden Summoning Stone</color></font>
+
+"Yosh'ma Diamechi" was known as the wickedest
+summoner in his time. In order to gain eternal life, he
+entered the Space of Pilgrimage, but he made Helion
+angry because he only pretended to be dead. Therefore,
+he was punished. Helion sealed him up.
+
+After some time, however, the force of his dark magic has
+begun seeping out of the Sealing Stone of Hades, and it is
+driving the Space of Pilgrimage into chaos.
+
+We have a solution, we hope. We have asked a priest of
+Incar to perform a requiem for the souls troubled by
+Yosh'ma Diamechi....
+
+But we need some help from you. We need Aquira
+Archimage's soul stone in order to perform the requiem.
+The priest will give me the summoning stone to summon
+Yosh'ma Diamechi.
+}
+
+</cate>
+
+<cate> 2281 #Forbidden Summoning Stone
+code 11 #Title
+{
+Forbidden Summoning Stone
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 135] Resurrection of Yosh'ma Diamechi
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Forbidden Summoning Stone
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have heard the story about Yosh'ma Diamechi from
+an Incar priest. We need to seal him again, because he is
+planning to break the seal and take over the Space of
+Pilgrimage as well as, ultimately, all of Haran.
+
+In order to comfort the troubled souls, the priest needs to
+perform a requiem. But to perform the requiem, he needs
+Aquira Archmagi's soul stone. While he is performing the
+requiem ritual, I must summon Yosh'ma Diamechi by force,
+and seal him once and for all.
+
+[You can collect at maximum 10 soul stones. More soul
+stones will produce a summoning stone with a greater
+chance of summoning Yosh'ma Diamechi.]
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have collected <COUNT1> Aquira Archmagi's soul stone.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1 ~ 3 stones : Low Quality Summoingn Stone</color> <color=00ff00>4 ~ 6 stones
+: Medium Quality Summoning Stone</color> <color=00ff00>7 ~ 9 stones : High
+Quality Summoning Stone</color> <color=00ff00>10 stones : High Quality
+Summoning Stone</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Forbidden Summoning Stone</color></font>
+
+"Yosh'ma Diamechi" was known as the wickedest
+summoner in his time. In order to gain eternal life, he
+entered the Space of Pilgrimage, but he made Helion
+angry because he only pretended to be dead. Therefore,
+he was punished. Helion sealed him up.
+
+After some time, however, the force of his dark magic has
+begun seeping out of the Sealing Stone of Hades, and it is
+driving the Space of Pilgrimage into chaos.
+
+We have a solution, we hope. We have asked a priest of
+Incar to perform a requiem for the souls troubled by
+Yosh'ma Diamechi....
+
+But we need some help from you. We need Aquira
+Archimage's soul stone in order to perform the requiem.
+The priest will give me the summoning stone to summon
+Yosh'ma Diamechi.
+}
+
+code 99 #exceeding quest message
+{
+[message]Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #insufficient inventory message
+{
+[message]You cannot receive the item because your inventory is full.
+}
+
+code 200 #counter increasing message
+{
+[message]You have collected <COUNT1> Aquira Archmagi's soul stone.
+}
+
+code 201 #counter completed message
+{
+[message]You have collected Aquira Archmagi's soul stone.
+}
+
+code 300 #message: unable to increase the counter
+{
+[message]Bead of Soul has disappeared and you cannot obtain more soul stones.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Are you kidding? You're clearly not ready for
+this.
+
+I know these are times of urgency, but it is too
+dangerous to have ill-prepared fools blundering
+around when there's serious work to be done.
+Come back when your skills are worthy.
+
+[Req. Level] <color=fdb602>Level 135</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Please come back if you wish to receive the 
+reward.
+
+<color=fdb602>[You need at least 1 space empty in the </color>
+<color=fdb602>inventory in order to receive the reward.]</color>
+}
+
+code 1200 #request to complete the preceding quest
+{
+Hmm.. I would like to get your help, but you still
+have some work to do. You haven't killed Tyrant 
+Rudene yet, but you will have to kill him before
+this quest can commence. Do not ask me why,
+it is simply the way the forces line up. I can't
+change it, and neither can you. Kill Tyrant 
+Rudene, then return and we'll talk. Okay? 
+}
+
+code 10000 #issue dialogue1
+{
+You see, the anger of the soulds in the Space of
+Pilgrimage grows daily stronger, and it is all the
+because of Yosh'ma Diamechi, who is sealed up
+there. Can you feel the tension rising? 
+
+Yosh'ma Diamechi was the most wicked
+summoner
+of his time, and it is rumored, and widely
+believed
+that he was studying a dark magic that would
+split the body and the soul in order to create an 
+immortal body, but apparently he died from a 
+magical backfire. However, his death was not 
+what it seemed to be.
+
+Yosh'ma Diamechi had conceived a plan to obtain
+immortality, to be sure, but it did not involve 
+dying in any form. However, by realistically
+faking his death, he was able to to invade the 
+Space of Pilgrimage, where he hoped to obtain 
+the eternal energy of that place by siphoning
+the energy of the souls there. 
+
+His plan was discovered by Helion, who punished
+Yosh'ma Diamechi by sealing him up for 
+eternity.
+
+Yosh'ma Diamechi is clever and relentless, 
+however, and has found a way to build a force
+of wrath in the Space of Pilgrimage, and to use
+that wrath to weaken the seals the bind him.
+
+He has become very powerful over time, and 
+his escape would prove disastrous to our world.
+We believe he is close to breaking the seal, and
+so we must act quickly. 
+}
+
+code 10001 #accept issue dialogue 1
+{
+That sounds like trouble with a capital T?
+}
+
+code 10010 #issue dialogue2
+{
+You can help. We estimate that Yosh'ma
+Diamechi
+will break out of his seal and quickly accelerate 
+his power to cause a terrible cataclysm in the 
+Space of Pilgrimage... and that will be just the 
+beginning. 
+
+Because he is becoming what you might describe 
+as an uber summoner, he could use the souls
+of the Space of Pilgrimage to follow him and 
+devastate Haran. He has no love for those of
+us who still follow the law, and will show no
+mercy. 
+
+Already, he has turned the souls angry and
+violent, and he feeds on their energy to gain
+strength. We must calm the angry souls, and 
+the requiem ritual is our best chance to do so.
+
+In order to perform the requiem, I need a magic
+stone with clean magic embedded inside. In 
+order to create such a pristine stone, I will use 
+the power of a fallen archmage. Get me the soul
+stones of the monster, Aquira Archmage. 
+
+Can you do that?
+
+
+}
+
+code 10011 #answer 1
+{
+I'll be that archmage's arch-enemy. Haha.
+}
+
+code 10012 #reject choice 2
+{
+I never mix in religion myself.
+}
+
+code 10100 #accept dialogue
+{
+You have our thanks. I hoped you would help.
+
+Here. Take this Bead of Soul. It will help you find 
+Aquira Archmage's soul stone. Be aware, 
+however, that the Bead of Soul is very fragile. It
+will last only 1 hour in the Space of Pilgrimage. 
+After an hour, it will disappear. 
+
+If the Bead of Soul disappears, you will not be 
+able to find the Soul Stones. And to make your
+task somewhat more difficult, you must bring any
+soul stones you have obtained back to me before
+the Bead of Soul disappears, or the soul stones
+will be ruined. 
+
+One more thing - very important:
+
+Ideally, to have a 100% chance of summoning 
+Yosh'ma Diamechi, you will bring me 10 soul 
+stones. Bring fewer, and there is a chance of 
+failure. The power of the summoning stone will 
+be reduced with fewer than 10 soul stones, so 
+do your best, but remember, you must return 
+them before the Bead of Soul disappears. 
+
+}
+
+code 10200 #Reject dialogue
+{
+Fabulous. I hope you have a very good view 
+of the land as Yosh'ma Diamechi lays it to waste.
+Think about it, and ask me again if you come to a
+more heroic conclusion. 
+}
+
+code 11000 #urge dialogue
+{
+Please hurry. Collect the soul stones before the 
+Bead of Soul disappears. I cannot make a 
+magical stone with the soul stones if you bring 
+them after the Bead of Soul disappears.
+}
+
+code 12000 #dialogue when item is lost
+{
+Well... I told you that the Bead of Soul is really 
+weak... Ah, this is very disappointing... phew...
+I will give you the Bead of Soul once more. 
+Hurry, this time, and get me the soul stones of 
+Aquira Archmage.
+
+
+
+}
+
+code 12001 #retry choice
+{
+Don't this Bead of Soul come with a warranty?
+}
+
+code 12002 #give up choice
+{
+Nah. I'm too tired. You get it yourself.
+}
+
+code 12010 #retry confirmation dialogue
+{
+Thank you. Please remember that the 
+Bead of Soul will only last an hour in the Space
+of Pilgrimage. Please hurry.
+
+
+}
+
+code 12020 #reject dialogue
+{
+You're a pretty sorry excuse for a hero. Go on,
+give it up, and watch as Yosh'ma Diamechi
+reduces Haran to a slag heap. What do you care
+anyway? 
+
+Well, if you gain a conscience - or some balls -
+come back and let me know. 
+}
+
+code 20000 #completed dialogue
+{
+Very good. You brought Aquira Archmage's 
+soul stone. How many have you collected? I can
+fashion you a summoning stone that has a 
+chance of summoning Yosh'ma Diamechi, but
+that chance will depend on the number of stones
+you have brought me. Ideally, you brought 10
+stones, but if were not able to bring so many,
+we
+can make do. You will have a greater chance of
+failure with fewer stones, but at least you will
+have a chance. 
+
+It seems that you still have some time left 
+before the Bead of Stone disappears. Why not
+try to get a few more and increase your chances
+of success? would you like to hand over the soul 
+stones you brought and receive the summoning 
+stone with a lesser chance of success?
+
+
+
+}
+
+code 20001 #finish
+{
+Yes, I will hand over the soul stones.
+}
+
+code 20002 #continue
+{
+No, I will get more and come back.
+}
+
+code 20020 #contine dialogue
+{
+Alright. Since there is some time, please collect 
+Aquira Archmage's soul stones and bring them 
+back to me.
+
+Good luck.
+}
+
+code 21000 #completed dialogue (10)
+{
+This is great! You have collected 10 of Aquira 
+Archimage's soul stones. Now I can perform the 
+requiem ritual and make you the best quality 
+summoning stone, with 100% success rate in
+summoning Yosh'ma Diamechi.
+
+Take the summoning stone, and go to the Sealing 
+Stone of Hades. Summon Yosh'ma Diamechi and
+destroy his power forever, so he may remain
+sealed in Sealing Stone of Hades. 
+
+As Yosh'ma Diamechi disappears, he will leave an
+item called Hell Fragment. Do not miss that. It 
+will give a blessing to the brave warrior who has
+defeated Yosh'ma Diamechi.
+}
+
+code 21001 #To next quest
+{
+
+}
+
+code 21100 #1~3
+{
+Adequate work. You could have collected more 
+stones if you were diligent... To be honest, it is 
+a little disappointing.
+
+Ah well, the best I can do is to give you a low
+quality summoning stone that has only a 10% 
+chance of success.
+
+You can use the summoning stone at the Sealing 
+Stone of Hades. Please keep in mind that 
+Yosh'ma Diamechi may or may not be summoned 
+with this low quality summoning stone. If the 
+summoning fails, the summoning stone will be 
+broken and cannot be used again. If the
+summoning fails, you may return to me and we
+can try again.  
+
+I wish you luck.
+}
+
+code 21101
+{
+
+}
+
+code 21200 #4~6
+{
+Decent work. You could have collected more 
+stones if you were diligent... To be honest, it is 
+a little disappointing.
+
+Ah well, the best I can do is to give you a 
+medium quality summoning stone that has only a 
+30% chance of success.
+
+You can use the summoning stone at the Sealing 
+Stone of Hades. Please keep in mind that 
+Yosh'ma Diamechi may or may not be summoned 
+with this low quality summoning stone. If the 
+summoning fails, the summoning stone will be 
+broken and cannot be used again. If the
+summoning fails, you may return to me and we
+can try again.  
+
+I wish you luck.
+}
+
+code 21201
+{
+
+}
+
+code 21300 #7~9
+{
+Adequate work. You could have collected more 
+stones if you were diligent... To be honest, it is 
+a little disappointing.
+
+Ah well, the best I can do is to give you a high
+quality summoning stone that has a 70% chance 
+of success.
+
+You can use the summoning stone at the Sealing 
+Stone of Hades. Please keep in mind that 
+Yosh'ma Diamechi may or may not be summoned 
+with this low quality summoning stone. If the 
+summoning fails, the summoning stone will be 
+broken and cannot be used again. If the
+summoning fails, you may return to me and we
+can try again.  
+
+I wish you luck.
+}
+
+code 21301
+{
+
+}
+
+</cate>
+
+<cate> 2285 #Resurrection of Yosh'ma Diamechi
+code 1 #Title
+{
+[Lv 135] Resurrection of Yosh'ma Diamechi
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Forbidden Summoning Stone</color></font>
+
+"Yosh'ma Diamechi" was known as the wickedest
+summoner in his time. In order to gain eternal life, he
+entered the Space of Pilgrimage, but he made Helion
+angry because he only pretended to be dead. Therefore,
+he was punished. Helion sealed him up.
+
+After some time, however, the force of his dark magic has
+begun seeping out of the Sealing Stone of Hades, and it is
+driving the Space of Pilgrimage into chaos.
+
+We have a solution, we hope. We have asked a priest of
+Incar to perform a requiem for the souls troubled by
+Yosh'ma Diamechi....
+
+But we need some help from you. We need Aquira
+Archimage's soul stone in order to perform the requiem.
+The priest will give me the summoning stone to summon
+Yosh'ma Diamechi.
+}
+
+</cate>
+
+<cate> 2286 #Forbidden Summoning Stone
+code 11 #Title
+{
+Forbidden Summoning Stone
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 135] Resurrection of Yosh'ma Diamechi
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Forbidden Summoning Stone
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have heard the story about Yosh'ma Diamechi from
+an Incar priest. We need to seal him again, because he is
+planning to break the seal and take over the Space of
+Pilgrimage as well as, ultimately, all of Haran.
+
+In order to comfort the troubled souls, the priest needs to
+perform a requiem. But to perform the requiem, he needs
+Aquira Archmagi's soul stone. While he is performing the
+requiem ritual, I must summon Yosh'ma Diamechi by force,
+and seal him once and for all.
+
+[You can collect at maximum 10 soul stones. More soul
+stones will produce a summoning stone with a greater
+chance of summoning Yosh'ma Diamechi.]
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have collected <COUNT1> Aquira Archmagi's soul stone.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1 ~ 3 stones : Low Quality Summoingn Stone</color> <color=00ff00>4 ~ 6 stones
+: Medium Quality Summoning Stone</color> <color=00ff00>7 ~ 9 stones : High
+Quality Summoning Stone</color> <color=00ff00>10 stones : High Quality
+Summoning Stone</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Forbidden Summoning Stone</color></font>
+
+"Yosh'ma Diamechi" was known as the wickedest
+summoner in his time. In order to gain eternal life, he
+entered the Space of Pilgrimage, but he made Helion
+angry because he only pretended to be dead. Therefore,
+he was punished. Helion sealed him up.
+
+After some time, however, the force of his dark magic has
+begun seeping out of the Sealing Stone of Hades, and it is
+driving the Space of Pilgrimage into chaos.
+
+We have a solution, we hope. We have asked a priest of
+Incar to perform a requiem for the souls troubled by
+Yosh'ma Diamechi....
+
+But we need some help from you. We need Aquira
+Archimage's soul stone in order to perform the requiem.
+The priest will give me the summoning stone to summon
+Yosh'ma Diamechi.
+}
+
+code 99 #exceeding quest message
+{
+[message]Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] Cannot continue the quest because your level is too low.
+}
+
+code 110 #insufficient inventory message
+{
+[message]You cannot receive the item because your inventory is full.
+}
+
+code 200 #counter increasing message
+{
+[message]You have collected <COUNT1> Aquira Archmagi's soul stone.
+}
+
+code 201 #counter completed message
+{
+[message]You have collected Aquira Archmagi's soul stone.
+}
+
+code 300 #message: unable to increase the counter
+{
+[message]Bead of Soul has disappeared and you cannot obtain more soul stones.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Are you kidding? You're clearly not ready for
+this.
+
+I know these are times of urgency, but it is too
+dangerous to have ill-prepared fools blundering
+around when there's serious work to be done.
+Come back when your skills are worthy.
+
+[Req. Level] <color=fdb602>Level 135</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Please come back if you wish to receive the 
+reward.
+
+<color=fdb602>[You need at least 1 space empty in the </color>
+<color=fdb602>inventory in order to receive the reward.]</color>
+}
+
+code 1200 #request to complete the preceding quest
+{
+Hmm.. I would like to get your help, but you still
+have some work to do. You haven't killed Tyrant 
+Rudene yet, but you will have to kill him before
+this quest can commence. Do not ask me why,
+it is simply the way the forces line up. I can't
+change it, and neither can you. Kill Tyrant 
+Rudene, then return and we'll talk. Okay? 
+}
+
+code 10000 #issue dialogue1
+{
+You see, the anger of the soulds in the Space of
+Pilgrimage grows daily stronger, and it is all the
+because of Yosh'ma Diamechi, who is sealed up
+there. Can you feel the tension rising? 
+
+Yosh'ma Diamechi was the most wicked
+summoner
+of his time, and it is rumored, and widely
+believed
+that he was studying a dark magic that would
+ split the body and the soul in order to create an 
+immortal body, but apparently he died from a 
+magical backfire. However, his death was not 
+what it seemed to be.
+
+Yosh'ma Diamechi had conceived a plan to obtain
+immortality, to be sure, but it did not involve 
+dying in any form. However, by realistically
+faking his death, he was able to to invade the 
+Space of Pilgrimage, where he hoped to obtain 
+the eternal energy of that place by siphoning
+the energy of the souls there. 
+
+His plan was discovered by Helion, who punished
+Yosh'ma Diamechi by sealing him up for 
+eternity.
+
+Yosh'ma Diamechi is clever and relentless, 
+however, and has found a way to build a force
+of wrath in the Space of Pilgrimage, and to use
+that wrath to weaken the seals the bind him.
+
+He has become very powerful over time, and 
+his escape would prove disastrous to our world.
+We believe he is close to breaking the seal, and
+so we must act quickly. 
+}
+
+code 10001 #accept issue dialogue 1
+{
+That sounds like trouble with a capital T?
+}
+
+code 10010 #issue dialogue2
+{
+You can help. We estimate that Yosh'ma
+Diamechi
+will break out of his seal and quickly accelerate 
+his power to cause a terrible cataclysm in the 
+Space of Pilgrimage... and that will be just the 
+beginning. 
+
+Because he is becoming what you might describe 
+as an uber summoner, he could use the souls
+of the Space of Pilgrimage to follow him and 
+devastate Haran. He has no love for those of
+us who still follow the law, and will show no
+mercy. 
+
+Already, he has turned the souls angry and
+violent, and he feeds on their energy to gain
+strength. We must calm the angry souls, and 
+the requiem ritual is our best chance to do so.
+
+In order to perform the requiem, I need a magic
+stone with clean magic embedded inside. In 
+order to create such a pristine stone, I will use 
+the power of a fallen archmage. Get me the soul
+stones of the monster, Aquira Archmage. 
+
+Can you do that?
+
+
+}
+
+code 10011 #answer 1
+{
+I'll be that archmage's arch-enemy. Haha.
+}
+
+code 10012 #reject choice 2
+{
+I never mix in religion myself.
+}
+
+code 10100 #accept dialogue
+{
+You have our thanks. I hoped you would help.
+
+Here. Take this Bead of Soul. It will help you find 
+Aquira Archmage's soul stone. Be aware, 
+however, that the Bead of Soul is very fragile. It
+will last only 1 hour in the Space of Pilgrimage. 
+After an hour, it will disappear. 
+
+If the Bead of Soul disappears, you will not be 
+able to find the Soul Stones. And to make your
+task somewhat more difficult, you must bring any
+soul stones you have obtained back to me before
+the Bead of Soul disappears, or the soul stones
+will be ruined. 
+
+One more thing - very important:
+
+Ideally, to have a 100% chance of summoning 
+Yosh'ma Diamechi, you will bring me 10 soul 
+stones. Bring fewer, and there is a chance of 
+failure. The power of the summoning stone will 
+be reduced with fewer than 10 soul stones, so 
+do your best, but remember, you must return 
+them before the Bead of Soul disappears. 
+
+}
+
+code 10200 #Reject dialogue
+{
+Fabulous. I hope you have a very good view 
+of the land as Yosh'ma Diamechi lays it to waste.
+Think about it, and ask me again if you come to a
+more heroic conclusion. 
+}
+
+code 11000 #urge dialogue
+{
+Please hurry. Collect the soul stones before the 
+Bead of Soul disappears. I cannot make a 
+magical stone with the soul stones if you bring 
+them after the Bead of Soul disappears.
+}
+
+code 12000 #dialogue when item is lost
+{
+Well... I told you that the Bead of Soul is really 
+weak... Ah, this is very disappointing... phew...
+I will give you the Bead of Soul once more. 
+Hurry, this time, and get me the soul stones of 
+Aquira Archmage.
+
+
+
+}
+
+code 12001 #retry choice
+{
+Don't this Bead of Soul come with a warranty?
+}
+
+code 12002 #give up choice
+{
+Nah. I'm too tired. You get it yourself.
+}
+
+code 12010 #retry confirmation dialogue
+{
+Thank you. Please remember that the 
+Bead of Soul will only last an hour in the Space
+of Pilgrimage. Please hurry.
+
+
+}
+
+code 12020 #reject dialogue
+{
+You're a pretty sorry excuse for a hero. Go on,
+give it up, and watch as Yosh'ma Diamechi
+reduces Haran to a slag heap. What do you care
+anyway? 
+
+Well, if you gain a conscience - or some balls -
+come back and let me know. 
+}
+
+code 20000 #completed dialogue
+{
+Very good. You brought Aquira Archmage's 
+soul stone. How many have you collected? I can
+fashion you a summoning stone that has a 
+chance of summoning Yosh'ma Diamechi, but
+that chance will depend on the number of stones
+you have brought me. Ideally, you brought 10
+stones, but if were not able to bring so many,
+we
+can make do. You will have a greater chance of
+failure with fewer stones, but at least you will
+have a chance. 
+
+It seems that you still have some time left 
+before the Bead of Stone disappears. Why not
+try to get a few more and increase your chances
+of success? would you like to hand over the soul 
+stones you brought and receive the summoning 
+stone with a lesser chance of success?
+
+
+
+}
+
+code 20001 #finish
+{
+Yes, I will hand over the soul stones.
+}
+
+code 20002 #continue
+{
+No, I will get more and come back.
+}
+
+code 20020 #contine dialogue
+{
+Alright. Since there is some time, please collect 
+Aquira Archmage's soul stones and bring them 
+back to me.
+
+Good luck.
+}
+
+code 21000 #completed dialogue (10)
+{
+This is great! You have collected 10 of Aquira 
+Archimage's soul stones. Now I can perform the 
+requiem ritual and make you the best quality 
+summoning stone, with 100% success rate in
+summoning Yosh'ma Diamechi.
+
+Take the summoning stone, and go to the Sealing 
+Stone of Hades. Summon Yosh'ma Diamechi and
+destroy his power forever, so he may remain
+sealed in Sealing Stone of Hades. 
+
+As Yosh'ma Diamechi disappears, he will leave an
+item called Hell Fragment. Do not miss that. It 
+will give a blessing to the brave warrior who has
+defeated Yosh'ma Diamechi.
+}
+
+code 21001 #To next quest
+{
+
+}
+
+code 21100 #1~3
+{
+Adequate work. You could have collected more 
+stones if you were diligent... To be honest, it is 
+a little disappointing.
+
+Ah well, the best I can do is to give you a low
+quality summoning stone that has only a 10% 
+chance of success.
+
+You can use the summoning stone at the Sealing 
+Stone of Hades. Please keep in mind that 
+Yosh'ma Diamechi may or may not be summoned 
+with this low quality summoning stone. If the 
+summoning fails, the summoning stone will be 
+broken and cannot be used again. If the
+summoning fails, you may return to me and we
+can try again.  
+
+I wish you luck.
+}
+
+code 21101
+{
+
+}
+
+code 21200 #4~6
+{
+Decent work. You could have collected more 
+stones if you were diligent... To be honest, it is 
+a little disappointing.
+
+Ah well, the best I can do is to give you a 
+medium quality summoning stone that has only a 
+30% chance of success.
+
+You can use the summoning stone at the Sealing 
+Stone of Hades. Please keep in mind that 
+Yosh'ma Diamechi may or may not be summoned 
+with this low quality summoning stone. If the 
+summoning fails, the summoning stone will be 
+broken and cannot be used again. If the
+summoning fails, you may return to me and we
+can try again.  
+
+I wish you luck.
+}
+
+code 21201
+{
+
+}
+
+code 21300 #7~9
+{
+Adequate work. You could have collected more 
+stones if you were diligent... To be honest, it is 
+a little disappointing.
+
+Ah well, the best I can do is to give you a high
+quality summoning stone that has a 70% chance 
+of success.
+
+You can use the summoning stone at the Sealing 
+Stone of Hades. Please keep in mind that 
+Yosh'ma Diamechi may or may not be summoned 
+with this low quality summoning stone. If the 
+summoning fails, the summoning stone will be 
+broken and cannot be used again. If the
+summoning fails, you may return to me and we
+can try again.  
+
+I wish you luck.
+}
+
+code 21301
+{
+
+}
+
+</cate>
+
+<cate> 2290 #Sealing Yosh'ma Diamechi Again
+code 1 #Title
+{
+Hell Fragment Exchange Center
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Exchanging Hell Fragment</color>
+
+I have defeated Yosh'ma Diamechi and successfully sealed
+him again. When I defeated him, he dropped the Hell
+Fragment. This must be the one that the Incar's priest
+was talking about. Now, should I put it into the
+Summoning Stone of Hades?
+
+}
+
+</cate>
+
+<cate> 2291 #Exchanging Hell Fragment
+code 11 #List
+{
+Exchanging Hell Fragment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Sealing Yosh'ma Diamechi Again
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Exchanging Hell Fragment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+
+Yosh'ma Diamechi has been defeated and sealed again.
+The world is safer now. But what about that Hell
+Fragment? Should I insert it into Summoning Stone of
+Hades and receive a reward? I don't know what I'll get,
+but I hope it will help me in the future.
+
+<color=c1c1ff><font=4>Progress</color></font>
+
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1 out of 4 Items will be given with random chance.</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Exchanging Hell Fragment</color>
+
+I have defeated Yosh'ma Diamechi and successfully sealed
+him again. When I defeated him, he dropped the Hell
+Fragment. This must be the one that the Incar's priest
+was talking about. Now, should I put it into the
+Summoning Stone of Hades?
+}
+
+code 99 #exceeding quest message
+{
+[message]Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 110 #insufficient inventory message
+{
+[message]You cannot receive the item because your inventory is full.
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+<color=ffffff>Your inventory is full. Please make space.</color>
+
+<color=fdb602>[You need at least 1 space empty in the </color>
+<color=fdb602>inventory in order to receive the reward.]</color>
+}
+
+code 10000 #issue dialogue
+{
+It is truly remarkable what you can accomplish
+when you set you rmind on it. You were able to
+defeat Yosh'ma Diamechi, and now you deserve
+a reward. 
+
+First, you have the blessings of the Incar, but 
+you may appreciate something more tangible,
+so I offer a special reward in exchange for the
+Hell Fragment you found when you defeated
+Yosh'ma Diamechi. I promise it will be worth it.
+
+Would you like to exchange the Hell Fragment?
+
+}
+
+code 10001 #Accept
+{
+That was freakin' rough. Of course I'll take it.
+}
+
+code 10002 #Reject
+{
+I'll hold onto this Hell Fragment for now.
+}
+
+code 10020 #reject dialogue
+{
+Your loss. Come back if you get a clue.
+
+}
+
+code 11000 #dialogue when item is not present
+{
+You don't have the Hell Fragment?
+Then WTF are you doing here? 
+
+You need to bring me the Hell Fragment as a 
+sign that you have defeated Yosh'ma Diamechi. 
+Then I will give you the blessing of Incar.
+}
+
+code 12000 #reward giving dialogue
+{
+Nice job, hero. May this gift assure that you live
+long and prosper, and may you take with you
+the the blessing of Incar.
+}
+
+</cate>
+
+<cate> 2296 #Description of Incarnation of Helion
+code 11 #List
+{
+Ruler of Space of Pilgrimage
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+About the Incarnation of Helion
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Ruler of Space of Pilgrimage
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+Be warned that the Incarnation of Helion is the
+ruler of the Space of Pilgrimage, and that the 
+living are not allowed to disturb the dead.
+
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Giselle.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+
+}
+
+code 13 #Journal
+{
+<color=c1c1ff><font=4>Ruler of Space of Pilgrimage</color></font>
+
+I have been warned to be wary around the
+Incarnation of Helion. 
+}
+
+code 10000 #issue dialogue
+{
+Heroes who have entered this Space of 
+Pilgrimage, the resting place of the dead, I 
+present my respect to your bravery. 
+When the ominous moon Miseria shines red in the 
+sky, the Incarnation of Helion will awaken from 
+his long sleep. 
+
+He is the ruler of Space of Pilgrimage, who makes 
+sure the dead do not mingle with the living. 
+Death comes to those who enter the Space of 
+Pilgrimage falsely. He rests by the central
+fountain. Take care when passing by there. 
+
+}
+
+code 10001 #accept issue dialogue 1
+{
+Got it!
+}
+
+</cate>
+
+<cate> 10200 #Braiken's Full Moon Festival
+code 1 #Exchanging the Rice Cake
+{
+Exchanging the rainbow-colored rice cake
+}
+
+</cate>
+
+<cate> 10201 #Braiken's Full Moon Festival
+code 11 #Title
+{
+[Exchange] Rainbow-colored rice cake
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 500 #exchange completion message
+{
+[message]You have successfully exchanged the rainbow-colored rice cake/
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+I am envy. Your inventory is full.
+Mine's always empty, you know.
+You have to make some room in your inventory 
+
+<color=fdb602>[You need at least 1 space empty in the </color>
+<color=fdb602>inventory in order to receive the reward.]</color>
+}
+
+code 10000 #issue dialogue
+{
+It is finally the Full Moon festival! Oh, I am so 
+happy. I wish every day was a holiday like this. 
+I love the festival food, don't you? 
+
+Speaking of food, have you picked up any rice 
+cakes while hunting monsters? I actually got a 
+piece of very special rice cake today while I was 
+begging. I think this one would really be prized
+by a warrior, so I kept it to trade. 
+
+I'll make you an offer. Get me 30 sesame-filled 
+rice cakes, 30 honey-filled rice cakes, and 30 
+bean-filled rice cake for my special rice cake.... 
+
+How does that sound?
+
+}
+
+code 10001 #answer (positive)
+{
+It better be good.
+}
+
+code 10002 #answer (negative))
+{
+What? That's like 90 for one. No way. 
+}
+
+code 10010 #completed dialogue
+{
+Oh, thanks. Because of you, I don't have to go 
+begging for a while. I knew this rainbow-
+colored rice cake was something special. Haha. 
+I think I got the better of the deal, but maybe
+you can use it. You win some. You lose some. 
+That's the way it is... Hahaha.
+
+
+}
+
+code 10020 #reject dialogue
+{
+Well, too bad if you don't want it!
+You don't trust me because I'm just a beggar, 
+right? WELL FINE! Piss off!
+}
+
+code 11000 #insufficient rice cake
+{
+Well, I don't think you have enough there.
+I've been starving for days, you see?
+
+<color=ff8040>[You need 30 sesame-filled rice cakes, 30 </color>
+<color=ff8040>honey-filled rice cakes, and 30 bean-filled rice </color>
+<color=ff8040>cake to receive the reward.]</color>
+
+}
+
+</cate>
+
+<cate> 10300 #Braiken's Full Moon Festival
+code 1 #Braiken's Full Moon Festival
+{
+Exchanging the rainbow-colored rice cake
+}
+
+</cate>
+
+<cate> 10301 #Braiken's Full Moon Festival
+code 11 #Title
+{
+[Exchange] Rainbow-colored rice cake
+}
+
+code 110 #Insufficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 500 #exchange completion message
+{
+[message]You have successfully exchanged the rainbow-colored rice cake/
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+Your bag is full, so I can't give this reward to
+you. Please empty your inventory and come back.
+
+<color=fdb602>[You need at least 1 space empty in the </color> <color=fdb602>inventory
+in order to receive the reward.]</color>
+}
+
+code 10000 #issue dialogue
+{
+It is finally the Full Moon festival! Oh, I am so 
+happy. I wish every day was a holiday like this. 
+I love the festival food, don't you? 
+
+Speaking of food, have you picked up any rice 
+cakes while hunting monsters? I actually got a 
+piece of very special rice cake today while I was 
+begging. I think this one would really be prized
+by a warrior, so I kept it to trade. 
+
+I'll make you an offer. Get me 30 sesame-filled 
+rice cakes, 30 honey-filled rice cakes, and 30 
+bean-filled rice cake for my special rice cake.... 
+
+How does that sound?
+
+}
+
+code 10001 #answer (positive)
+{
+The price is steep, so I hope it's really good.
+}
+
+code 10002 #answer (negative))
+{
+You have to be kidding - 90 for one?
+}
+
+code 10010 #completed dialogue
+{
+Haha. What a deal! I'm set for weeks now and
+you get... well, the rainbow-colored rice cake
+IS kind of pretty, but I'll take my 90 to your one.
+Hahaha.
+
+Happy Full Moon! 
+}
+
+code 10020 #reject dialogue
+{
+How rude of you to turn me down like that.
+I thought the Full Moon festival was all about 
+giving and sharing..
+
+Well, too bad for you then. This rice cake is 
+really special, but I guess I'll eat it myself.
+}
+
+code 11000 #insufficient rice cake
+{
+You don't have enough rice cakes. Please get 
+some more.
+
+<color=ff8040>[You need 30 sesame-filled rice cakes, 30 </color>
+<color=ff8040>honey-filled rice cakes, and 30 bean-filled rice </color>
+<color=ff8040>cake to receive the reward.]</color>
+
+}
+
+</cate>
+
+<cate> 15630 #Changing Your Mount (Braiken)
+code 1 #Title
+{
+Upgrading Your Mount
+}
+
+</cate>
+
+<cate> 15631 #Upgrading Your Mount (Braiken)
+code 11 #Upgrading Animal Vehicle
+{
+[Exchange] Upgrade my mount.
+}
+
+code 500 #successful trade message
+{
+[message]Congratulations. You have successfully upgraded your mount.
+}
+
+code 10000 #issue dialogue
+{
+Hmm, hmm. Your mount looks very tired. I,
+Sergio, can't just ignore that. If you have the
+Seal of Growth, I will grow that animal into more
+robust and healthy one.
+
+Aren't you interested in seeing a stronger
+evolved
+form of your ride?
+
+
+}
+
+code 11001 #Grani Upgrade choice
+{
+Equus Upgrade
+}
+
+code 11100 #Grani Upgrade dialogue
+{
+Hmm, through the Seal of Growth, I can 
+upgrade Equus Special into Divine Equus 
+Special...
+
+Hmm... you must remember that the Divine 
+Equus Special upgraded through the Seal of 
+Growth cannot be restored to its original form.
+
+Then, do you wish to upgrade your mount?
+
+
+
+}
+
+code 11101 #Grani Upgrade choice
+{
+Yes, I will upgrade it.
+}
+
+code 12001 #Sylphid Upgrade choice
+{
+Sylphid Upgrade
+}
+
+code 12100 #Sylphid Upgrade dialogue
+{
+Hmm, through the Seal of Growth, I can 
+upgrade Grani Special into Divine Sylphid 
+Special...
+
+Hmm... you must remember that the Divine 
+Sylphid Special upgraded through the Seal of 
+Growth cannot be restored to its original form.
+
+Then, do you wish to upgrade your mount?
+
+
+}
+
+code 12101 #sylphid exchange choice
+{
+Yes, I will upgrade it.
+}
+
+code 13001 #Ventooth upgrade choice
+{
+Ventus upgrade
+}
+
+code 13100 #Ventooth upgrade dialogue
+{
+Hmm, through the Seal of Growth, I can 
+upgrade Ventus Special into Divine Ventus 
+Special...
+
+Hmm... you must remember that the Divine 
+Ventus Special upgraded through the Seal of 
+Growth cannot be restored to its original form.
+
+Then, do you wish to upgrade your mount?
+
+
+}
+
+code 13101 #Ventooth exchange choice
+{
+Yes, I will upgrade it.
+}
+
+code 15000 #Insufficient item for upgrade
+{
+Hmm. It seems like I can't upgrade it right now.
+You need certain preparation for upgrading your 
+mount.
+
+<color=ff8040>[In order to upgrade your mount, you must have  </color>
+<color=ff8040>an existing mount (Equus Special, Sylphid </color>
+<color=ff8040>Special, or Ventus Special) and the Seal of </color>
+<color=ff8040>Growth in your inventory.</color>
+<color=ff8040>You may purchase Seal of Growth from the NPC </color>
+<color=ff8040>Sergio or Jose.]</color>
+}
+
+code 16000 #insufficient inventory dialogue
+{
+Your inventory is full.
+You need to make some space and come back.
+
+<color=ff8040>[You need at least one space empty in your </color>
+<color=ff8040>inventory in order to upgrade.]</color>
+}
+
+</cate>
+
+<cate> 15640 #Changing Your Mount (Loa)
+code 1 #Title
+{
+Upgrading Your Mount
+}
+
+</cate>
+
+<cate> 15641 #Upgrading Your Mount (Loa)
+code 11 #Upgrading Your Mount
+{
+[Exchange] Upgrade my mount.
+}
+
+code 500 #successful trade message
+{
+[message]Congratulations. You have successfully upgraded your mount.
+}
+
+code 10000 #issue dialogue
+{
+Hmm, hmm. Your mount looks very tired. I,
+Sergio, can't just ignore that. If you have the
+Seal of Growth, I will grow that animal into more
+robust and healthy one.
+
+Aren't you interested in seeing a stronger
+evolved
+form of your ride?
+
+
+}
+
+code 11001 #Grani Upgrade choice
+{
+Equus Upgrade
+}
+
+code 11100 #Grani Upgrade dialogue
+{
+Hmm, through the Seal of Growth, I can 
+upgrade Equus Special into Divine Equus 
+Special...
+
+Hmm... you must remember that the Divine 
+Equus Special upgraded through the Seal of 
+Growth cannot be restored to its original form.
+
+Then, do you wish to upgrade your mount?
+
+
+
+
+}
+
+code 11101 #Grani Upgrade choice
+{
+Yes, I will upgrade it.
+}
+
+code 12001 #Sylphid Upgrade choice
+{
+Sylphid Upgrade
+}
+
+code 12100 #Sylphid Upgrade dialogue
+{
+Hmm, through the Seal of Growth, I can 
+upgrade Grani Special into Divine Sylphid 
+Special...
+
+Hmm... you must remember that the Divine 
+Sylphid Special upgraded through the Seal of 
+Growth cannot be restored to its original form.
+
+Then, do you wish to upgrade your mount?
+
+
+
+
+}
+
+code 12101 #sylphid exchange choice
+{
+Yes, I will upgrade it.
+}
+
+code 13001 #Ventooth upgrade choice
+{
+Ventus upgrade
+}
+
+code 13100 #Ventooth upgrade dialogue
+{
+Hmm, through the Seal of Growth, I can 
+upgrade Ventus Special into Divine Ventus 
+Special...
+
+Hmm... you must remember that the Divine 
+Ventus Special upgraded through the Seal of 
+Growth cannot be restored to its original form.
+
+Then, do you wish to upgrade your mount?
+
+
+
+}
+
+code 13101 #Ventooth exchange choice
+{
+Yes, I will upgrade it.
+}
+
+code 15000 #Insufficient item for upgrade
+{
+Hmm. It seems like I can't upgrade it right now.
+You need certain preparation for upgrading your 
+mount.
+
+<color=ff8040>[In order to upgrade your mount, you must have  </color>
+<color=ff8040>an existing mount (Equus Special, Sylphid </color>
+<color=ff8040>Special, or Ventus Special) and the Seal of </color>
+<color=ff8040>Growth in your inventory.</color>
+<color=ff8040>You may purchase Seal of Growth from the NPC </color>
+<color=ff8040>Sergio or Jose.]</color>
+}
+
+code 16000 #insufficient inventory dialogue
+{
+Your inventory is full.
+You need to make some space and come back.
+
+<color=ff8040>[You need at least one space empty in your </color>
+<color=ff8040>inventory in order to upgrade.]</color>
+}
+
+</cate>
+
+<cate> 15650 #Exchanging Fiuma Mount (Braiken)
+code 1 #Exchanging Fiuma Animal Vehicle
+{
+Exchanging Fiuma
+}
+
+</cate>
+
+<cate> 15651 #Changing Mount Fiuma (Braiken)
+code 11 #Title
+{
+[Exchange] I would like to exchange Fiuma.
+}
+
+code 100 #Insufficient level message
+{
+[message] You cannot exchange Fiuma because your level is too low.
+}
+
+code 500 #exchange completion message
+{
+[message]Congratulations. The trade was successful.
+}
+
+code 1000 #insufficient level dialogue
+{
+Hmm... I don't think you are ready to take care 
+of a mount yet. 
+Why don't you come back later?
+
+[Req. Level] <color=fdb602>Level 35</color>
+}
+
+code 10000 #issue dialogue
+{
+Do you have Fiuma's Feathers? You get them by
+working at the Shrine of Hope.
+
+If you have the features, I have something
+special for you. Here's the offer:
+
+If you give me 10 Fiuma's Feathers, I will give
+you a special mount called Aquira Latis. I
+discovered this one in the Aquirai Ruins. It's fast,
+friendly, and strong.
+You can ride it for hours and it doesn't get tired.
+
+Would you like to trade your Fiuma's Feathers
+for
+Aquira Latis?
+
+
+
+}
+
+code 11001 #Fiuma exchange window
+{
+Sure thing. 
+}
+
+code 15000 #Insufficient item dialogue
+{
+Hmm. I don't think you have enough feathers.
+Collect 10 of them please.                                
+
+<color=ff8040>[You need 10 Fiuma's Feathers in order to get </color>
+<color=ff8040>Aquira Latis.]</color>
+}
+
+code 16000 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Empty your inventory and come back.
+
+<color=ff8040>[In order to obtain Aquira Latis, you need at </color>
+<color=ff8040>least 1 space empty in the inventory.]</color>
+}
+
+</cate>
+
+<cate> 15660 #Exchanging Fiuma Mount (Loa)
+code 1 #Exchanging Fiuma Animal Ride
+{
+Exchanging Fiuma
+}
+
+</cate>
+
+<cate> 15661 #Exchanging Fiuma Mount (Loa)
+code 11 #Title
+{
+[Exchange] I would like to exchange Fiuma.
+}
+
+code 100 #Insufficient Level message
+{
+[message] You cannot exchange Fiuma because your level is too low.
+}
+
+code 500 #exchange completion message
+{
+[message]Congratulations. The trade was successful.
+}
+
+code 1000 #insufficient level dialogue
+{
+Hmm... I don't think you are ready to take care 
+of a mount yet. 
+Why don't you come back later?
+
+[Req. Level] <color=fdb602>Level 35</color>
+}
+
+code 10000 #issue dialogue
+{
+Do you have Fiuma's Feathers? You get them by
+working at the Shrine of Hope.
+
+If you have the features, I have something
+special for you. Here's the offer:
+
+If you give me 10 Fiuma's Feathers, I will give
+you a special mount called Aquira Latis. I
+discovered this one in the Aquirai Ruins. It's fast,
+friendly, and strong. You can ride it for hours
+and
+it doesn't get tired.
+
+Would you like to trade your Fiuma's Feathers
+for
+Aquira Latis?
+
+
+
+
+}
+
+code 11001 #Fiuma exchange window
+{
+Sounds like a deal. 
+}
+
+code 15000 #Insufficient item dialogue
+{
+Hmm. I don't think you have enough feathers.
+Collect 10 of them please.                                
+
+<color=ff8040>[You need 10 Fiuma's Feathers in order to get </color>
+<color=ff8040>Aquira Latis.]</color>
+}
+
+code 16000 #Insufficient inventory dialogue
+{
+Your inventory is full.
+Empty your inventory and come back.
+
+<color=ff8040>[In order to obtain Aquira Latis, you need at </color>
+<color=ff8040>least 1 space empty in the inventory.]</color>
+}
+
+</cate>
+
+<cate> 15670 #Exchange Low-level Reward: Experiened Batte (Braiken)
+code 1 #exchange reward item
+{
+Exchange ticket for reward item
+}
+
+</cate>
+
+<cate> 15671 #Exchange Low-level Reward: Experiened Batte(Braiken)
+code 11 #Title
+{
+[Exchange] Exchange the exchange ticket.
+}
+
+code 100 #Insufficient level message
+{
+[message] You cannot exchange the ticket because your level is too low.
+}
+
+code 500 #exchange completion message
+{
+[message]Congratulations. You have successfully exchanged the ticket.
+}
+
+code 10000 #issue dialogue
+{
+<color=c1c1ff><font=4><reward for exchange ticket> </color></font>
+
+A milestone reward for reaching level 60.
+
+<color=c1c1ff>Required Item:</color> Exchange Ticket (Automatically 
+                         given at Lv. 60)
+
+<color=c1c1ff>Reward Item:</color> <color=00ff00>Experiened Battle (3 Days)</color>
+
+<color=fdb602>[The Exchange Ticket will be automatically </color>
+<color=fdb602>added to the user's inventory once the character </color>
+<color=fdb602>reaches Lv. 60.]</color>
+
+}
+
+code 11001 #ticket exchanging window
+{
+Exchange the ticket
+}
+
+code 15000 #insufficient item dialogue
+{
+The exchange ticket required for the exchange 
+does not exist in the inventory.
+
+<color=fdb602>[The Exchange Ticket will be automatically given </color>
+<color=fdb602>to the user's inventory once the character </color>
+<color=fdb602>reaches Lv. 60.]</color>
+}
+
+code 16000 #insufficient inventory dialogue
+{
+You do not have enough space in the inventory 
+to receive the reward.
+Please come back once you have made some 
+space.
+
+<color=ff8000>[You need at least one empty space in the </color>
+<color=ff8000>inventory in order to receive the reward for the </color>
+<color=ff8000>exchange ticket.]</color>
+}
+
+</cate>
+
+<cate> 15680 #Exchange Low-level Reward: Experiened Batte (Loa)
+code 1 #exchange reward item
+{
+Exchange ticket for reward item
+}
+
+</cate>
+
+<cate> 15681 #Exchange Low-level Reward: Experiened Batte (Loa)
+code 11 #Title
+{
+[Exchange] Exchange the exchange ticket.
+}
+
+code 100 #Insufficient level message
+{
+[message]You cannot exchange the ticket because your level is too low.
+}
+
+code 500 #exchange completion message
+{
+[message]Congratulations. You have successfully exchanged the ticket.
+}
+
+code 10000 #issue dialogue
+{
+<color=c1c1ff><font=4><reward for exchange ticket> </color></font>
+
+A milestone reward for reaching level 60.
+
+<color=c1c1ff>Required Item:</color> Exchange Ticket (Automatically 
+                         given at Lv. 60)
+
+<color=c1c1ff>Reward Item:</color> <color=00ff00>Experiened Battle (3 Days)</color>
+
+<color=fdb602>[The Exchange Ticket will be automatically given </color>
+<color=fdb602>to the user's inventory once the character </color>
+<color=fdb602>reaches Lv. 60.]</color>
+
+}
+
+code 11001 #Exchange Ticket exchanging window
+{
+Exchange the ticket
+}
+
+code 15000 #insufficient item dialogue
+{
+The exchange ticket required for the exchange 
+does not exist in the inventory.
+
+<color=fdb602>[The Exchange Ticket will be automatically given </color>
+<color=fdb602>to the user's inventory once the character </color>
+<color=fdb602>reaches Lv. 60.]</color>
+}
+
+code 16000 #insufficient inventory dialogue
+{
+You do not have enough space in the inventory 
+to receive the reward.
+Please come back once you have made some 
+space.
+
+<color=ff8000>[You need at least one empty space in the </color>
+<color=ff8000>inventory in order to receive the reward for the </color>
+<color=ff8000>exchange ticket.]</color>
+}
+
+</cate>
+

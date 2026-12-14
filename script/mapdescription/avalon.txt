@@ -1,0 +1,42 @@
+block begin
+
+rc_envmap "water/skyCube_dri=.dds"
+
+maptexturepath		MapTile\avalon\
+load_map		avalon.map
+load_object		avalon.mol
+load_effect		avalon.mel
+load_attribute		avalon.mal
+
+3dcamerainfo_near	1	1	88
+3dcamerainfo_far	1000	1 	88
+//3dcamerainfo_far	25	40 	60
+3dcamerainfo_height 	1.3	1
+camera_horizontal	3.14
+
+mainlightpos		1 1000 1
+mainlightdistance	0
+mainlightintensity	0
+
+ambientlightcolor		.5 .5 .5
+ambientlightintensity		.7
+directionallight_intensity	1.5
+directionallight_dir		1 3 1
+directionallight_color		1 1 1
+
+dirbacklight_intensity	1.0
+dirbacklight_dir	0 -1 0
+dirbacklight_color	1 1 1
+
+shadelight_pos			0 0 0
+shadelight_distance		10000
+
+setposition_toolplayer	128 0 128
+
+//bgm			open_play "BGM\bgm_castle01.mp3" 0
+//volume			in
+
+rc_fog 0
+3dcamerafog 0 1000
+
+block end

@@ -1,0 +1,257 @@
+<window>
+	name			gateupgradewnd
+	enable			true
+	visible			true
+	layer			100
+	position		center center
+	rect			-116 -110 116 112
+	alwaysontop		true
+	titlerect		0 0 202 24
+	<panel>
+		id			pan_base
+		enable		true
+		visible		true
+		layer		10
+		rect		0 0 232 223
+		<image>
+			key		0
+			screen	siege
+			index	2
+		</image>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		50
+			align 		center
+			rect		28 2 188 16
+			<title>
+				state 		title
+				color		FFFFFFFF
+				fontIndex	4
+				text2		320 7
+			</title>
+		</label>
+		
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		216 3 13 13
+			<image>
+				key		none
+				screen	etc_01
+				index	3
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	4
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	5
+			</image>
+		</button>
+	</panel>
+	<label>
+		id			lbl_maxdef_str
+		enable		true
+		visible		true
+		layer		50	
+		rect		9 32 103 14
+		<title>			
+			color		FFF9B600
+			fontIndex	2
+			text2		320 1
+		</title>
+	</label>	
+	<label>
+		id			lbl_maxdef_value
+		enable		true
+		visible		true
+		layer		50		
+		align 		right
+		rect		113 32 105 14
+		<title>
+			color		FFFFFFFF
+			fontIndex	2			
+		</title>
+	</label>
+	
+	<label>
+		id			lbl_def_str
+		enable		true
+		visible		true
+		layer		50	
+		rect		9 55 103 14
+		<title>			
+			color		FFF9B600
+			fontIndex	2
+			text2		320 2
+		</title>
+	</label>	
+	<label>
+		id			lbl_def_value
+		enable		true
+		visible		true
+		layer		50	
+		align 		right	
+		rect		113 55 105 14
+		<title>
+			color		FFFFFFFF
+			fontIndex	2
+		</title>
+	</label>
+
+	<label>
+		id			lbl_dil_str
+		enable		true
+		visible		true
+		layer		50	
+		rect		9 78 103 14
+		<title>			
+			color		FFF9B600
+			fontIndex	2
+			text2		320 3
+		</title>
+	</label>	
+	<label>
+		id			lbl_dil_value
+		enable		true
+		visible		true
+		layer		50	
+		align 		right	
+		rect		113 78 105 14
+		<title>
+			color		FFFFFFFF
+			fontIndex	2
+		</title>
+	</label>
+
+	<label>
+		id			lbl_invdil_str
+		enable		true
+		visible		true
+		layer		50	
+		rect		11 110 74 14
+		<title>			
+			color		FFF9B600
+			fontIndex	2
+			text2		320 4
+		</title>
+	</label>	
+
+	<edit>
+		id			edit_invdil_value
+		enable		true
+		visible		true
+		layer		100
+		align     	right
+		rect		86 110 78 14
+		maxlength	10
+		font_type	2
+		input_type	2
+		color		ffffffff
+		multiline   	false
+	</edit>	
+	
+	<label>
+		id			lbl_invdil_value
+		enable		true
+		visible		true
+		layer		50		
+		rect		164 111 56 12
+		<title>
+			color		FFFFFFFF
+			fontIndex	2
+			text2		320 5
+		</title>
+	</label>
+
+	<label>
+		id			lbl_inv_info
+		enable		true
+		visible		true
+		align		center
+		layer		50		
+		rect		32 141 167 45
+		multiline 	true
+		<title>
+			color		FFFFFFFF
+			fontIndex	2
+			text2		320 6
+		</title>
+	</label>
+	
+	
+	<button>
+		id			btn_yes
+		enable		true
+		visible		true
+		layer		100
+		rect		37 198 56 18
+		<image>
+				key		none
+				screen	etc_01
+				index	2
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	3
+			position	16 3
+			text2		290 3
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	3
+			position	16 3
+			text2		290 3
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	3
+			position	17 4
+			text2		290 3
+		</title>
+	</button>	
+ 
+	<button>
+		id			btn_no
+		enable		true
+		visible		true
+		layer		100
+		rect		138 198 56 18
+		<image>
+				key		none
+				screen	etc_01
+				index	2
+		</image>
+		<title>
+			state 		none
+			color		ff929292
+			fontIndex	5
+			position	16 3
+			text2		290 5
+		</title>
+		<title>
+			state 		over
+			color		ffffffff
+			fontIndex	5
+			position	16 3
+			text2		290 5
+		</title>
+		<title>
+			state 		down
+			color		ff929292
+			fontIndex	5
+			position	17 4
+			text2		290 5
+		</title>
+	</button>
+</window>

@@ -1,0 +1,73 @@
+<cate> 260
+code 1
+{
+Inventory
+}
+
+code 2
+{
+Equipped
+}
+
+code 3
+{
+Items
+}
+
+code 4
+{
+Equip
+}
+
+code 5
+{
+Costume
+}
+
+code 7
+{
+Drop
+}
+
+code 8
+{
+Send
+}
+
+code 9
+{
+Deposit
+}
+
+code 10
+{
+Withdraw
+}
+
+code 11
+{
+Price
+}
+
+code 12
+{
+Confirm
+}
+
+code 13
+{
+Cancel
+}
+
+code 14
+{
+Quantity
+}
+
+code 15
+{
+Disassemble Item
+}
+
+</cate>
+

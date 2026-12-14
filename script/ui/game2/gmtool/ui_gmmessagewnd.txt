@@ -1,0 +1,42 @@
+<window>
+	name			gmmessage
+	enable			true
+	visible			true
+	layer			100
+	rect			120 60 470 190
+	titlerect		0 0 0 0
+	alwaysontop		true
+	intersect		false
+
+	<panel>
+		id			pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 344 132
+		intersect	false
+		<image>
+			key		none
+			screen	notice
+			index	2
+		</image>
+		<textbox>
+			id			textbox
+			enable		true
+			visible		true
+			layer		100
+			rect		0 9 344 130
+			lineheight	16
+			inputmode 	false
+			margin		11 5
+			autoline	true
+			widthcut	32
+			maxline		6
+			fonttype	2
+			input_type 	0
+			color		ffedfc00
+			intersect	false
+					
+		</textbox>		
+	</panel>	
+</window>

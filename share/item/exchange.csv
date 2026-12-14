@@ -1,0 +1,64 @@
+Index,500,501,502
+Description,Treasure of Crespo,Magic Field of Crevice,Wings of Ascent (Lv. 45)
+TotalCount,8,7,6
+PriceItemIndex,6103,6104,9901
+ItemDescription,Half-Cooked Laker Steak (15),Greasy Smoked Carmin (15),(AK) Ascent Wings of Holiness
+GiveItemIndex,56531,56533,40110
+GiveItemCount,15,15,1
+TakeItemIndex,0,0,0
+PriceCount,15,15,15
+ItemDescription,Half-Cooked Laker Steak (30),Greasy Smoked Carmin (30),(SH) Ascent Wings of Wind
+GiveItemIndex,56531,56533,40111
+GiveItemCount,30,30,1
+TakeItemIndex,0,0,0
+PriceCount,25,25,15
+ItemDescription,Clear Mullet Stew (15),Crisp and Pure Water of Avalon (15),(IM) Ascent Wings of Sun
+GiveItemIndex,56532,56534,40112
+GiveItemCount,15,15,1
+TakeItemIndex,0,0,0
+PriceCount,15,10,15
+ItemDescription,Clear Mullet Stew (30),Crisp and Pure Water of Avalon (30),(VS) Ascent Wings of Evil Spirit
+GiveItemIndex,56532,56534,40113
+GiveItemCount,30,30,1
+TakeItemIndex,0,0,0
+PriceCount,25,15,15
+ItemDescription,Argama Pet,Blade of the Ancient,(SG) Ascent Wings of Spirit
+GiveItemIndex,56501,6097,40114
+GiveItemCount,1,1,1
+TakeItemIndex,0,0,0
+PriceCount,50,35,15
+ItemDescription,Duron Fishing Rod,Tuban's Head,(BW) Ascent Wings of Beast
+GiveItemIndex,56537,56502,40115
+GiveItemCount,1,1,1
+TakeItemIndex,0,0,0
+PriceCount,120,90,15
+ItemDescription,Strengthened Dark Eye,Zevach's Ring,0
+GiveItemIndex,56535,56536,0
+GiveItemCount,1,1,0
+TakeItemIndex,64046,0,0
+PriceCount,180,300,0
+ItemDescription,Gibor's Necklace,0,0
+GiveItemIndex,56538,0,0
+GiveItemCount,1,0,0
+TakeItemIndex,0,0,0
+PriceCount,250,0,0
+ItemDescription,0,0,0
+GiveItemIndex,0,0,0
+GiveItemCount,0,0,0
+TakeItemIndex,0,0,0
+PriceCount,0,0,0
+ItemDescription,0,0,0
+GiveItemIndex,0,0,0
+GiveItemCount,0,0,0
+TakeItemIndex,0,0,0
+PriceCount,0,0,0
+ItemDescription,0,0,0
+GiveItemIndex,0,0,0
+GiveItemCount,0,0,0
+TakeItemIndex,0,0,0
+PriceCount,0,0,0
+ItemDescription,0,0,0
+GiveItemIndex,0,0,0
+GiveItemCount,0,0,0
+TakeItemIndex,0,0,0
+PriceCount,0,0,0

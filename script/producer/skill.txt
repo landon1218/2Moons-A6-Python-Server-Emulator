@@ -1,0 +1,17 @@
+contorl_size		62	62
+
+control_arrowimage	UI\Game\skill_arrow.dds	0	186	62	62
+control_arrowcheckimage	UI\Game\skill_arrow.dds	0	0	62	62
+
+skill_slotmage	UI\Game\skill_arrow.dds		320	0	40	40	
+skill_slotmage	UI\Game\skill_arrow.dds		320	40	40	40
+skill_slotmage	UI\Game\skill_arrow.dds		320	80	40	40
+skill_slotmage	UI\Game\skill_arrow.dds		320	120	40	40
+skill_slotmage	UI\Game\skill_arrow.dds		320	160	40	40
+skill_slotmage	UI\Game\skill_arrow.dds		320	200	40	40
+skill_slotmage	UI\Game\skill_arrow.dds		320	240	40	40
+skill_slotmage	UI\Game\skill_arrow.dds		320	160	40	40
+skill_slotmage	UI\Game\skill_arrow.dds		320	200	40	40
+skill_slotmage	UI\Game\skill_arrow.dds		320	240	40	40
+
+control_create

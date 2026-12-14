@@ -1,0 +1,57 @@
+<window>
+	name			channel_select_win
+	enable			true
+	visible			true
+	layer			110
+	position		inverse inverse
+	rect			0 0 0 0
+	titlerect		0 0 0 0
+	<panel>
+		id			pan_class_select1
+		enable		true
+		visible		true
+		layer		120
+		position	right top
+		rect		-362 60 119 29
+		<image>   
+			key		0
+			screen	Character_new
+			index	122
+		</image>
+	</panel>
+	<panel>
+		id			pan_class_select2
+		enable		true
+		visible		true
+		layer		120
+		position	right top
+		rect		-362 89 119 15
+		<image>   
+			key		0
+			screen	Character_new
+			index	123
+		</image>
+	</panel>
+	<panel>
+		id			pan_class_select3
+		enable		true
+		visible		true
+		layer		120
+		position	right top
+		rect		-362 104 119 27
+		<image>   
+			key		0
+			screen	Character_new
+			index	124
+		</image>
+	</panel>
+	<panel>
+		id			pan_bg
+		enable		true
+		visible		true
+		layer		110
+		position	right top
+		rect		-362 75 119 230
+		
+	</panel>
+</window>

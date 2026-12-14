@@ -1,0 +1,111 @@
+<window>
+	name			changegrade_guild
+	enable			true
+	visible			true
+	modal 			true
+	layer			100
+	rect			0  0 284 161
+	titlerect		70 0 212 36
+
+	<panel>
+		id		pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 284 161
+		<image>
+				key	none
+				screen	msgbox01
+				index	1
+		</image>
+		
+		<panel>
+			id		pan_top
+			enable		true
+			visible		true
+			layer		102
+			rect		75 6 132 24
+			<image>
+					key	0
+					screen	msgbox06
+					index	1
+			</image>					
+		</panel>
+	</panel>
+
+	<label>
+			id			lbl_disbandMsg
+			enable		true
+			visible		true
+			layer		60
+			rect		30 70 224 30
+			multiline 	true
+			align 		center
+			<title>
+				color		ffffffff
+				fontIndex	3
+				position	0 0	
+				text2 		130 146
+			</title>
+	</label>
+
+	<panel>
+		id		pan_btn
+		enable		true
+		visible		true
+		layer		50
+		rect		41 107 211 54	
+		<image>
+				key	0
+				screen	msgbox01
+				index	20
+		</image>			
+	</panel>
+
+	<button>
+		id		btn_yes
+		enable		true
+		visible		true
+		layer		100
+		rect		48 121 94 32
+		<image>
+			key	none
+			screen	msgbox01
+			index	30
+		</image>
+		<image>
+			key	over
+			screen	msgbox01
+			index	31
+		</image>
+		<image>
+			key	down
+			screen	msgbox01
+			index	32
+		</image>
+	</button>	
+
+	<button>
+		id		btn_no
+		enable		true
+		visible		true
+		layer		100
+		rect		143 121 94 32
+		<image>
+			key		none
+			screen	msgbox01
+			index	40
+		</image>
+		<image>
+			key	over
+			screen	msgbox01
+			index	41
+		</image>
+		<image>
+			key	down
+			screen	msgbox01
+			index	42
+		</image>
+	</button>	
+	
+</window>

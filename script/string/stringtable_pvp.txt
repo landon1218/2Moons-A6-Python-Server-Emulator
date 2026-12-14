@@ -1,0 +1,135 @@
+<cate> 280
+code 1
+{
+Invite to PvP
+}
+
+code 2
+{
+Waiting for opponents approval
+}
+
+code 3
+{
+PvP Respawn
+}
+
+code 4
+{
+Reincarnate
+}
+
+code 5
+{
+Waiting for opponent's approval.
+}
+
+code 6
+{
+Confirm
+}
+
+code 7
+{
+PvP has been cancelled.
+}
+
+code 8
+{
+Winner
+}
+
+code 9
+{
+Acquired points:
+}
+
+code 10
+{
+Total points:
+}
+
+code 11
+{
+Cancel
+}
+
+code 12
+{
+Accept
+}
+
+code 13
+{
+Decline
+}
+
+code 14
+{
+ has invited for PvP.
+Would you like to accept it?
+}
+
+code 15
+{
+PvP Winning Points : %d Points
+}
+
+code 16
+{
+Loser
+}
+
+code 100
+{
+Auto Confirmation
+}
+
+code 101
+{
+Auto Prevent System
+}
+
+code 102
+{
+Answer the question in %d seconds.
+}
+
+code 103
+{
+If all 3 are missed, you will be identified as macro user.
+}
+
+code 104
+{
+Enter
+}
+
+code 105
+{
+What are you, nuts? That character is
+already dead!
+}
+
+code 110
+{
+The character has been identified as macro user.
+}
+
+code 111
+{
+The character is not using macro.
+}
+
+code 112
+{
+You are identified as macro user and will be moved to return location.
+}
+
+code 113
+{
+A reward has been given because you are not using macro.
+}
+
+</cate>
+

@@ -1,0 +1,7480 @@
+<cate> 960
+code 1
+{
+[Lv 78] Bonereaver's Brew
+}
+
+code 13
+{
+<color=c1c1ff>Cooper's Call</color>
+
+It's not gonna hurt to stack the deck on both sides of the
+table.
+
+If Trieste and the forces of good prevail, I'm solid. If
+Abaddon and the forces of evil come out on top, I'm good
+there, too. So I help a couple Bonereavers now and then.
+It's business.
+
+<color=c1c1ff>Here We Go Again</color>
+
+That's how it always is with these f8cks. You do one thing
+and they want something else from you.
+
+If this douchebag didn't pay so well, I'd just kill him and
+have it over with.
+
+<color=c1c1ff>Fangs a Lot</color>
+
+I gotta carry a bunch of nasty venomous fangs back to
+Cooper. What in all the Abyss is he up to?
+
+Maybe I shouldn't get too curious.
+
+<color=c1c1ff>A Bottle Filled with Darkness</color>
+
+I have no idea what the f8ck is this guy making? It gives
+me the effin' willies thinking about it. How did I get into
+this?
+}
+
+</cate>
+
+<cate> 961
+code 11
+{
+Cooper's Call
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Bonereaver's Brew
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Cooper's Call
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected souls of <COUNT1>/50 Eliaden.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Dominance Red Ring (FIRE +46)</color>
+<color=00ff01>Dominance Blue Ring (ICE +46)</color>
+<color=00ff00>Dominance Sky Ring (LIGHTNING +46)</color>
+<color=00ff01>Dominance Green Ring (POISON +46)</color>
+<color=00ff00>Dominance Purple Ring (CURSE +46) </color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Cooper's paying you to collect the souls of 50 
+Eiladen.  
+
+Take the <color=fdb602>bottle that can contain souls</color> from 
+<color=fdb602>Cooper</color>.
+Then, go <color=fdb602>to the</color> <color=fdb602>northwest corner of Crespo </color>, kill<color=fdb602> </color>
+<color=fdb602>50 Eliaden</color>, and bring their souls back to <color=fdb602>Cooper</color>.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Cooper's Call</color>
+
+It's not gonna hurt to stack the deck on both sides of the
+table.
+
+If Trieste and the forces of good prevail, I'm solid. If
+Abaddon and the forces of evil come out on top, I'm good
+there, too. So I help a couple Bonereavers now and then.
+It's business.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've collected souls of <COUNT1>/50 Eliaden.
+}
+
+code 201
+{
+[message]You've collected souls of Eliaden.
+}
+
+code 300
+{
+You have no bottle to collect the souls.
+}
+
+code 1000
+{
+Piss off. I don't have
+time for pussies like you.
+
+[Req. Level] <color=fdb602>Level 78</color>
+}
+
+code 1100
+{
+Inventory's full, retard. Get rid of something
+to make room.  
+}
+
+code 10000
+{
+You are the one who once came to the service
+of the Bonereavers, are you not? We pay well,
+as you know. We are fair, but I'm afraid we get
+quite deadly when we do not get good service.
+
+However, you will not worry yourself over such
+details, no doubt, as our requests are quite 
+simple. Are we agreed? 
+Good, then we will engage you into our service 
+on a temporary basis. We will reward you well.
+
+For now, we ask you to gather some souls. Yes,
+you heard me correctly. We require the souls of 
+50 Eliaden. We will provide you with the vessel
+of collection. 
+
+One more minor detail. Tell anyone and 
+I'll cut your f8cking tongue out and feed it to
+my wolf pups.  
+
+
+
+}
+
+code 10001
+{
+As long as you're paying.
+}
+
+code 10002
+{
+I don't respond to threats, asshole.  
+}
+
+code 10010
+{
+Don't ask any stupid f8cking questions and you
+won't get any stupid f8cking answers. Do
+what I ask you to do and you get paid. That's 
+the deal.
+}
+
+code 10020
+{
+A pox on the cursed womb that bore you!
+Begone, fool.
+}
+
+code 11000
+{
+I'm not paying you to stand around and diddle 
+yourself, halfwit. Do the goddamn job I'm 
+paying you for or I'll personally see that your 
+soul is mixed in with our next batch of Ellipses 
+and violated as only the Ellipses can violate a 
+soul. Am I clear?
+}
+
+code 12000
+{
+Lost the bottle, you say? Do you have even
+the vaguest f8cking concept of how difficult it is
+to procure a bottle like that? Do you? I hate
+your kind. I really, really do.  
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 20000
+{
+Impressive. It is well that you have completed 
+my task without failure. You have escaped a 
+grizzly fate, indeed. But that is not to say I lack 
+gratitude. No, no. Quite the contrary. Bugger 
+and be damned those infernal children of Trieste. 
+I spit upon them. But you... come closer and I 
+will reveal some secrets worth knowing.  
+
+
+
+}
+
+code 20001
+{
+I can listen fine from here.
+}
+
+</cate>
+
+<cate> 962
+code 11
+{
+Here We Go Again
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Bonereaver's Brew
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Here We Go Again
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Alley.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Dominance Red Ring (FIRE +46)</color>
+<color=00ff01>Dominance Blue Ring (ICE +46)</color>
+<color=00ff00>Dominance Sky Ring (LIGHTNING +46)</color>
+<color=00ff01>Dominance Green Ring (POISON +46)</color>
+<color=00ff00>Dominance Purple Ring (CURSE +46) </color>
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Cooper</color> has asked you to go see <color=fdb602>Alley</color> in <color=fdb602>Braiken </color>
+and get some Spider Larvae teeth from her.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Cooper's Call</color>
+
+It's not gonna hurt to stack the deck on both sides of the
+table.
+
+If Trieste and the forces of good prevail, I'm solid. If
+Abaddon and the forces of evil come out on top, I'm good
+there, too. So I help a couple Bonereavers now and then.
+It's business.
+
+<color=c1c1ff>Here We Go Again</color>
+
+That's how it always is with these f8cks. You do one thing
+and they want something else from you.
+
+If this douchebag didn't pay so well, I'd just kill him and
+have it over with.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+Shhh. This is all hush-hush. So keep it quiet,
+or you know what will happen. Remember?
+Of course you do.
+
+You must go find the merchant named Alley.
+She is generally plying her trade in Braiken,
+so that is where you must go. 
+
+She sells the fangs of Spider Larvae.  
+She's sympathetic to the Bonereaver cause
+and to the renewed glory of Abaddon. She will
+give them to you.
+
+Return to me once you have them and don't
+stop to drink or whatever your kind does for
+amusement in the castle. You must not 
+make me wait. Understood?
+
+
+
+}
+
+code 10001
+{
+Spider fangs. Right. Got it.
+}
+
+code 10010
+{
+Moron! Did I say "spider fang"? Indeed, I did
+not.
+Spider LARVAE fangs. Please, do engage that 
+useless appendage atop your shoulders and 
+follow my instructions exactly. Now hurry before 
+you forget.   
+}
+
+code 11000
+{
+The potency of the Eliaden souls weakens with
+each passing moment. Make haste, lest the 
+curse of Norak fall upon you.  
+}
+
+code 20000
+{
+Spider Larvae fangs? For that soul stealer
+Cooper, no doubt. I'm not a supporter of The
+Incar or that c*nt Trieste, but watch your ass
+when you deal with Cooper. He's one evil
+motherf8cker.  
+
+
+
+}
+
+code 20001
+{
+Golly, what was your first clue, princess?  
+}
+
+</cate>
+
+<cate> 963
+code 11
+{
+Fangs a Lot
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Bonereaver's Brew
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fangs a Lot
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Cooper.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Dominance Red Ring (FIRE +46)</color>
+<color=00ff01>Dominance Blue Ring (ICE +46)</color>
+<color=00ff00>Dominance Sky Ring (LIGHTNING +46)</color>
+<color=00ff01>Dominance Green Ring (POISON +46)</color>
+<color=00ff00>Dominance Purple Ring (CURSE +46) </color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Take the <color=fdb602>teeth of Spider Larvae</color> from <color=fdb602>Alley</color> to 
+<color=fdb602>Cooper </color>in <color=fdb602>Crespo</color>.
+
+-<color=fdb602> You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Cooper's Call</color>
+
+It's not gonna hurt to stack the deck on both sides of the
+table.
+
+If Trieste and the forces of good prevail, I'm solid. If
+Abaddon and the forces of evil come out on top, I'm good
+there, too. So I help a couple Bonereavers now and then.
+It's business.
+
+<color=c1c1ff>Here We Go Again</color>
+
+That's how it always is with these f8cks. You do one thing
+and they want something else from you.
+
+If this douchebag didn't pay so well, I'd just kill him and
+have it over with.
+
+<color=c1c1ff>Fangs a Lot</color>
+
+I gotta carry a bunch of nasty venomous fangs back to
+Cooper. What in all the Abyss is he up to?
+
+Maybe I shouldn't get too curious.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+You have no space in your inventory.
+Please organize it and come back later.
+}
+
+code 10000
+{
+Hey, I'm busy. Take the f8cking fangs and get 
+lost.
+
+
+
+}
+
+code 10001
+{
+My pleasure, you snotty little sh*t.
+}
+
+code 10010
+{
+I don't know how well I wrapped them, it would
+be a shame if one of the fangs stabbed and
+killed you. Good luck, try not to die in a pile of
+your own sh*t.
+}
+
+code 11000
+{
+Would you please move the f8ck out of here?
+}
+
+code 12000
+{
+You can go explain to Cooper how you lost
+them. Leave my name out of it.  
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 13000
+{
+What are you still doing here?
+}
+
+code 20000
+{
+Give me the fangs, you fool. If you've come too
+late, you'll pay dearly for your failure.  
+
+
+
+}
+
+code 20001
+{
+I went as fast as I could, asshole.
+}
+
+</cate>
+
+<cate> 964
+code 11
+{
+A Bottle Filled with Darkness
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Bonereaver's Brew
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+A Bottle Filled with Darkness
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Aaron.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Dominance Red Ring (FIRE +46)</color>
+<color=00ff01>Dominance Blue Ring (ICE +46)</color>
+<color=00ff00>Dominance Sky Ring (LIGHTNING +46)</color>
+<color=00ff01>Dominance Green Ring (POISON +46)</color>
+<color=00ff00>Dominance Purple Ring (CURSE +46) </color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Take the <color=fdb602>bottle with Bonereaver's Brew</color> from 
+<color=fdb602>Cooper</color>, and give it to <color=fdb602>Aaron</color> at <color=fdb602>1st floor of The </color>
+<color=fdb602>Den Of Norak</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Cooper's Call</color>
+
+It's not gonna hurt to stack the deck on both sides of the
+table.
+
+If Trieste and the forces of good prevail, I'm solid. If
+Abaddon and the forces of evil come out on top, I'm good
+there, too. So I help a couple Bonereavers now and then.
+It's business.
+
+<color=c1c1ff>Here We Go Again</color>
+
+That's how it always is with these f8cks. You do one thing
+and they want something else from you.
+
+If this douchebag didn't pay so well, I'd just kill him and
+have it over with.
+
+<color=c1c1ff>Fangs a Lot</color>
+
+I gotta carry a bunch of nasty venomous fangs back to
+Cooper. What in all the Abyss is he up to?
+
+Maybe I shouldn't get too curious.
+
+<color=c1c1ff>A Bottle Filled with Darkness</color>
+
+I have no idea what the f8ck is in this bottle, but it gives
+me the effin' willies carrying it. How did I get into this?
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+How f8cking stupid can you be to have made it
+this far and still not know how to manage your 
+goddamn inventory?
+}
+
+code 10000
+{
+Well, as slow as you were, you were lucky. 
+The combining was successful. 
+
+Do you see the black fluid inside this
+bottle? Do not touch it, do not taste it, do not
+smell it, do not look into it at night, not even
+one such as you can prevail against such
+blessed evil.  
+
+Take the bottle to my dark brother, Aaron, the
+keeper of Norak's wisdom.  
+
+
+
+}
+
+code 10001
+{
+All the way to the Den of Norak? Aw, f8ck.
+}
+
+code 10010
+{
+If the mark of Norak was not upon you, I would
+slay you where you stand. Go, and beware the 
+power of the bottle.  
+}
+
+code 11000
+{
+Patience is a virtue, but speed is an asset.
+Hurry the f8ck up.
+Go to Aaron.
+}
+
+code 12000
+{
+Did you sell it or lose it? It matters not either
+way, the black hand of Abaddon rests upon
+you. May all your days be cursed, may your
+bones bend, your blood curdle, your flesh rot
+and your soul burn forever!
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 13000
+{
+Ahh... my body aches. It burns... 
+buuuurrrrnnnns. 
+What? Why do you come. Have you come to die 
+by my hand? For surely that is what is about to 
+happen. The pain makes me fierce and ill 
+tempered, and I was never very nice to begin 
+with... arrrggghh... Go quickly.
+
+Wait! I command you! What is in that bottle? 
+}
+
+code 20000
+{
+Give me that bottle!...
+Yes, yes, I can feel the dark power moving
+through me, purging the poison from my 
+ancient veins. Praise the dark god!  
+
+You've taken a risk coming here, wanderer.
+The whore Alley gossips endlessly with
+her suppliers. It will be known you've helped a
+Bonereaver on more than one occasion. But
+Abaddon is a generous master. Accept one of 
+these as a token.  
+
+
+
+}
+
+code 20001
+{
+Dominance Red Ring
+}
+
+code 20002
+{
+Dominance Blue Ring
+}
+
+code 20003
+{
+Dominance Sky Ring
+}
+
+code 20004
+{
+Dominance Green Ring
+}
+
+code 20005
+{
+Dominance Purple Ring
+}
+
+</cate>
+
+<cate> 970
+code 1
+{
+[Lv 63] Separated Family
+}
+
+code 13
+{
+<color=c1c1ff>Escape and Separation</color>
+
+He's paying, so I don't really mind looking for his 
+folks. At least I don't have to go kill a hundred 
+of some damn thing to help him out.  
+
+<color=c1c1ff>Dead or Alive</color>
+
+Poor f8cker's parents are dead. Oh well, sh*t
+happens. At least they found their bodies,
+even if they were a little frozen and chewed up.  
+
+<color=c1c1ff>A Proud Hero</color>
+
+I should have f8cking known it wouldn't be that
+easy. Once again, here I am killing a bunch of
+badass monsters for someone else. Crap, my
+back is killing me.  
+}
+
+</cate>
+
+<cate> 971
+code 11
+{
+Escape and Separation
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Separated Family
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Escape and Separation
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Gorraine or Cooper.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight : Select one out of:</color>
+               <color=00ff00>Colada</color>
+               <color=00ff00>Callad Volk</color>
+               <color=00ff00>Setooth</color>
+               <color=00ff00>Bash Crash</color>
+               <color=00ff00>Asterophe</color>
+               <color=00ff00>Asura Blinger</color>
+               <color=00ff00>Hell Hound Shield</color>
+
+<color=00ff00>Segita Killer : Select one out of:</color>
+               <color=00ff00>Glaciers</color>
+               <color=00ff00>Primal Fear</color>
+               <color=00ff00>Sheddar</color>
+
+<color=00ff00>Incar Magician : Select one out of:</color>
+               <color=00ff00>Sheriarch</color>
+               <color=00ff00>Sadachbia</color>
+
+<color=00ff00>Vicious Summoner : Select one out of:</color>
+               <color=00ff00>Apocripa</color>
+               <color=00ff00>Sheriarch</color>
+
+<color=00ff00>Segnale : Velorum</color>
+
+<color=00ff00>Bagi Warrior: Smilodon</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Tinto's looking for his parents.  
+
+Talk to Cooper, <color=fdb602>merchant</color> in <color=fdb602>Crespo</color>, and see if 
+he knows anything of their whereabouts.  
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Escape and Separation</color>
+
+He's paying, so I don't really mind looking for his 
+folks. At least I don't have to go kill a hundred 
+of some damn thing to help him out.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 1000
+{
+I appreciate the notion, but you're not tough
+enough to handle this yet.  
+
+[Req. Level] <color=fdb602>Level 63</color>
+}
+
+code 10000
+{
+Stranger, I have heard of you. You kill and do 
+errands for people in exchange for rewards. 
+I have a proposition for you, friend, if you will 
+but listen to my tale. 
+
+I lived, long ago, with my parents in Crespo. It 
+is a harsh and unforgiving place, but it was once 
+home to my family. I have no fond memories of 
+that frigid wasteland, accursed though it be, 
+yet it is there that my thoughts often turn. 
+
+It was 30 years ago. This much I remember. 
+Too much. It was 30 years ago when the great 
+massacre happened and all of Crespo came 
+under attack. Powerful Pitborn creatures, 
+relentless and without mercy, flooded into the 
+land... thousands of them from the very pits 
+of the Abyss. 
+
+I don't remember anything after that day, when 
+they came rending and tearing, and the 
+screams of the people... and then... nothing, 
+until I opened my eyes, and Rasoul, one of the 
+Augur stood before me. He took me in and 
+healed my worst wounds of the body, but 
+nothing could heal my soul. In time I became a 
+hunter, helping gather food for the people of 
+the temple. I know I am in a sorry state now, 
+but I have tried to do some good in the world, 
+despite my current circumstances.
+
+In the years that have passed, not a day has 
+gone by that my heart has not suddenly seized 
+up, my chest constricting and my breath painful 
+and harsh, and I have not known why. I have 
+drunk a fair share of liquor to drown the pain, 
+and it has done more harm than good. Then, 
+but a few days past, I remembered the face of 
+my mother, and of my father, as they bundled 
+me and hid me before the raging onslaught of 
+the Pitborn invasion. It is this memory that has 
+caused me to request your aid, stranger, for I 
+fear I haven't the strength, nor the craft to 
+survive in the hell that Crespo has become. 
+
+However, I have heard of a merchant named 
+Cooper, who survives in the wasteland of
+Crespo
+and who might have information about my
+family.
+I will pay as best I can if you would attempt to 
+seek information about my family from this man, 
+Cooper. Please? Do not judge me as you find me 
+now, I beg of you.
+
+
+
+}
+
+code 10001
+{
+Tortured souls... my specialty - for a price.
+}
+
+code 10002
+{
+F8ck it. You don't need 'em.  
+}
+
+code 10010
+{
+Of they're still alive, we've got a lot of
+catching up to do. Thanks, I appreciate it.  
+}
+
+code 10020
+{
+Maybe you're right. They would have come to
+find me if they gave a f8ck. And I imagine they 
+wouldn't understand my life today. But if you 
+should change your mind...
+}
+
+code 11000
+{
+I should never have waited so long to seek
+them.
+All these years of nameless pain.
+}
+
+code 12000
+{
+Do you need something more?
+}
+
+code 15100
+{
+How the f8ck would I know anything about
+some pindick's parents? And why would I give
+a f8ck in the first f8cking place, you moron? Go
+bother that slug Gorraine if you want to play 20
+questions.  
+
+
+
+}
+
+code 15101
+{
+What's eating you? What a rude sonuvabitch!
+}
+
+code 15110
+{
+You better watch your mouth, asshole.
+I'll shove a fire-bellied bowel wrencher down it
+faster than you can say dear god don't shove
+that f8cking thing down my throat.  
+}
+
+code 20000
+{
+Tinto? Tinto... I remember him. We never 
+thought he survived the invasion. Sad story, 
+that. Sorry for the way I treated you, stranger, 
+but I just found out my favorite ice sculpture 
+was toppled by those goddamed Rock Pressures. 
+You can understand. There's not much out here 
+to keep us entertained. Ice sculptures are truly 
+beautiful in the moonlight. F8cking Rock 
+Pressures. 
+
+Oh, yeah. Tinto's parents. His story is sad 
+enough, but theirs is even worse... 
+
+
+
+}
+
+code 20001
+{
+I hesitate to ask, but are they alive?
+}
+
+</cate>
+
+<cate> 972
+code 11
+{
+Dead or Alive
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Separated Family
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Dead or Alive
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Tinto.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight : Select one out of:</color>
+               <color=00ff00>Colada</color>
+               <color=00ff00>Callad Volk</color>
+               <color=00ff00>Setooth</color>
+               <color=00ff00>Bash Crash</color>
+               <color=00ff00>Asterophe</color>
+               <color=00ff00>Asura Blinger</color>
+               <color=00ff00>Hell Hound Shield</color>
+
+<color=00ff00>Segita Killer : Select one out of:</color>
+               <color=00ff00>Glaciers</color>
+               <color=00ff01>Primal Fear</color>
+               <color=00ff00>Sheddar</color>
+
+<color=00ff00>Incar Magician : Select one out of:</color>
+               <color=00ff00>Sheriarch</color>
+               <color=00ff01>Sadachbia</color>
+
+<color=00ff00>Vicious Summoner : Select one out of:</color>
+               <color=00ff00>Apocripa</color>
+               <color=00ff01>Sheriarch</color>
+
+<color=00ff00>Segnale : Velorum</color>
+
+<color=00ff00>Bagi Warrior: Smilodon</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Gorraine told you Tinto's parents are dead, 
+frozen, and half eaten.  
+
+Go tell <color=fdb602>Tinto</color> at <color=fdb602>Parca Temple</color>.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Escape and Separation</color>
+
+He's paying, so I don't really mind looking for his folks. At
+least I don't have to go kill a hundred of some damn thing
+to help him out.
+
+<color=c1c1ff>Dead or Alive</color>
+
+Poor f8cker's parents are dead. Oh well, sh*t happens. At
+least they found their bodies, even if they were a little
+frozen and chewed up.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 10000
+{
+They spent years looking for Tinto, never
+believing he was dead. I told them they were
+fools, that he was frozen under the ground
+somewhere, covered with decades of snow and 
+ice. Either that, or he was eaten alive by
+Trieste knows what. Looks like I was wrong.
+One of the White Blades found their bodies
+about two days journey from here. They ran
+out of food and froze to death. Their arms were 
+wrapped in a perpetual frozen embrace. Tragic, 
+to be sure, but to make matters worse, or at 
+least more gruesome, half their bodies were 
+devoured by the time we were able to get them 
+back here. Life's a bitch, don't you know?  
+
+
+
+}
+
+code 10001
+{
+Well, that's f8cked up. I gotta tell Tinto.
+}
+
+code 10010
+{
+Not telling him might be kinder.  
+}
+
+code 11000
+{
+Tell him if you have to. I don't quite get the
+point of turning the f8cking knife in his heart,
+though.  
+}
+
+code 20000
+{
+Dead... Dead and I never got to see them again.
+I am a sh*tty son not to have looked for them
+sooner. So many years they searched for me...
+If only I'd done something... Will you help me
+give them a proper burial?
+
+
+
+}
+
+code 20001
+{
+Hey, brace up. What more can happen to them?
+}
+
+</cate>
+
+<cate> 973
+code 11
+{
+A Proud Hero
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Separated Family
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+A Proud Hero
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected the bones of <COUNT1>/100 </color>
+<color=fdb602>Captain Catastrophes.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight : Select one out of:</color>
+                     <color=00ff01>Colada</color>
+                     <color=00ff01>Callad Volk</color>
+                     <color=00ff00>Setooth</color>
+                     <color=00ff01>Bash Crash</color>
+                     <color=00ff00>Asterophe</color>
+                     <color=00ff01>Asura Blinger</color>
+                     <color=00ff00>Hell Hound Shield</color>
+
+<color=00ff00>Segita Killer : Select one out of:</color>
+                     <color=00ff00>Glaciers</color>
+                     <color=00ff01>Primal Fear</color>
+                     <color=00ff00>Sheddar</color>
+
+<color=00ff00>Incar Magician : Select one out of:</color>
+                     <color=00ff00>Sheriarch</color>
+                     <color=00ff01>Sadachbia</color>
+
+<color=00ff00>Vicious Summoner : Select one out of:</color>
+                     <color=00ff00>Apocripa</color>
+                     <color=00ff00>Sheriarch</color>
+
+<color=00ff00>Segnale : Velorum</color>
+
+<color=00ff00>Bagi Warrior: Smilodon</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Tinto needs your help to properly bury his 
+parents.  
+
+Collect the bones of <color=fdb602>100 Captain Catastrophes</color> 
+in <color=fdb602>Crespo</color>, and return to Tinto.
+}
+
+code 13
+{
+<color=c1c1ff>Escape and Separation</color>
+
+He's paying, so I don't really mind looking for his 
+folks. At least I don't have to go kill a hundred 
+of some damn thing to help him out.  
+
+<color=c1c1ff>Dead or Alive</color>
+
+Poor f8cker's parents are dead. Oh well, sh*t
+happens. At least they found their bodies,
+even if they were a little frozen and chewed up.  
+
+<color=c1c1ff>A Proud Hero</color>
+
+I should have f8cking known it wouldn't be that
+easy. Once again, here I am killing a bunch of
+badass monsters for someone else. Agh, my
+back is killing me.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've collected the bones of <COUNT1>/100 Captain
+Catastrophes.
+}
+
+code 201
+{
+[message]You've collected all the bones of Captain Catastrophes.
+}
+
+code 1100
+{
+Inventory's full. Drop something.
+}
+
+code 10000
+{
+It is a custom of my people to be buried with the
+bones of our enemies so we will have currency to
+pay for our passage into the next world. Well,
+now
+that I've been around the world a while, I think
+it's a f8cking weird custom, but, well, I failed my
+family in life, the least I can do is be a little less
+of a sh8tty son in death. So, for my parents, I'll
+need the bones of 100 Captain Catastrophes. I'll
+be digging the graves in the meantime.
+
+Come back when You've got them all and I'll pay
+you for your help.
+
+
+
+}
+
+code 10001
+{
+Aww, sh*t. That's a lot of Catastrophes, dude.  
+}
+
+code 10010
+{
+The world is a cold place, wanderer.
+I hope my parents are happy to be released
+from it.  
+}
+
+code 11000
+{
+The longer you take, the longer the souls of my
+parents shiver in the cold realm of Crespo.
+You'll find Captain Catastrophes there.  
+}
+
+code 20000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.  
+
+
+
+}
+
+code 20001
+{
+Colada
+}
+
+code 20002
+{
+Callad Volk
+}
+
+code 20003
+{
+Setooth
+}
+
+code 20004
+{
+Bash Crash
+}
+
+code 20005
+{
+Asterophe
+}
+
+code 20006
+{
+Asura Blinger
+}
+
+code 20007
+{
+Hell Hound Shield
+}
+
+code 21000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+
+
+
+}
+
+code 21001
+{
+Glaciers
+}
+
+code 21002
+{
+Primal Fear
+}
+
+code 21003
+{
+Sheddar
+}
+
+code 22000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+
+
+
+}
+
+code 22001
+{
+Sheriarch
+}
+
+code 22002
+{
+Sadachbia
+}
+
+code 23000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+
+
+
+}
+
+code 23001
+{
+Apocripa
+}
+
+code 23002
+{
+Sheriarch
+}
+
+code 24000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+
+
+
+}
+
+code 24001
+{
+Velorum
+}
+
+code 25000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+
+
+
+}
+
+code 25001
+{
+Smilodon
+}
+
+</cate>
+
+<cate> 980
+code 1
+{
+[Lv 75] Gengrea's Revenge
+}
+
+code 13
+{
+<color=c1c1ff>Hate in the Desert</color>
+
+I think the guy was just too goddamn lazy to go
+and do the killing himself.
+Whatever... I got paid, I guess. I wonder if this
+is ever going to end.
+I wouldn't mind a little vacation.  
+}
+
+</cate>
+
+<cate> 981
+code 11
+{
+Hate in the Desert
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Gengrea's Revenge
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Hate in the Desert
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Gomeisas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Nova Gold Neck (Def. +19)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Gengrea wants to avenge to deaths of his 
+family.  
+
+He's paying you to kill <color=fdb602>100 Gomeisas</color> in <color=fdb602>Draco </color>
+<color=fdb602>Desert</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Hate in the Desert</color>
+
+I think the guy was just too goddamn lazy to go
+and do the killing himself.
+Whatever... I got paid, I guess. I wonder if this
+is ever going to end.
+I wouldn't mind a little vacation.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Gomeisas.
+}
+
+code 201
+{
+[message]You've finished killing Gomeisas.
+}
+
+code 1000
+{
+Come back when You've got more experience,
+poncho.
+
+[Req. Level] <color=fdb602>Level 75</color>
+}
+
+code 1100
+{
+Your inventory is full, no?
+Pull your head out of your ass and organize it.
+}
+
+code 10000
+{
+Oh, it's you. Good. I've been waiting for you. 
+This is straight talk. You're a killer and I need 
+some sh*t killed. Guilla told me you did some 
+killing for her and I'm willing to pay you to 
+do some killing for me. How about it?
+
+
+
+}
+
+code 10001
+{
+So far, so good. Tell me more.
+}
+
+code 10002
+{
+I've got some straight talk for you. No.
+}
+
+code 10010
+{
+I've spent my entire life in the Draco. My
+family has been here for generations. And now
+I am the last of my bloodline left.
+
+We were attacked and slaughtered by
+Gomeisas during our annual family picnic. Those
+motherf8ckers!
+
+I was the only one to survive, and I'm royally 
+pissed. Oh, I know we fought all the time, and 
+my brothers and sisters were all dickheads, but 
+there's nothing much to do in this goddam 
+desert but fight. But they were my family, and 
+I could hate them all I want, but when some 
+c*cks*cking desert freaks blindside us like that... 
+well.... I tell you, I want them dead. Now! 
+
+But I'm not sure I can handle it. See, I hurt my 
+hand when I was running away, and.... well, 
+never mind.
+
+Listen, go kill a hundred of those Gomeisa 
+motherf8ckers. Just do it. I'll pay you well. 
+}
+
+code 10020
+{
+I hope you die with an ass full of sand.
+}
+
+code 11000
+{
+I'm paying you aren't I? Well, kill those
+goddamn things!
+}
+
+code 20000
+{
+Yes! Curse and be damned to those flying
+whores! My ancestors thank you and Trieste
+blesses you. Now take your reward and f8ck
+off. I have a business to run.  
+
+
+
+}
+
+code 20001
+{
+What a pr*ck. Straight talk, my ass.
+}
+
+</cate>
+
+<cate> 990
+code 1
+{
+[Lv 76] Expansion of Business 1
+}
+
+code 13
+{
+<color=c1c1ff>Britten's Ambitions</color>
+
+I've had dealings with Britten before.
+He's got a reputation as a shifty little f8ck of a 
+weasel, but he's been straight with me, so far.  
+I couldn't care less about his business, but dil's 
+dil.  
+
+<color=c1c1ff>Hamon's Proposal</color>
+
+You couldn't pay me enough to live here. Hot
+all day, freezing at night, Pitborn all over the
+goddamn place and this sand chafes in places
+you just don't want to chafe.  
+}
+
+</cate>
+
+<cate> 991
+code 11
+{
+Britten's Ambitions
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Expansion of Business 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Britten's Ambitions
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Hamon.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Medial (Def +21)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+As <color=fdb602>Britten</color> said, go to <color=fdb602>Draco Desert</color> and talk to 
+the chief, <color=fdb602>Hamon</color>.
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Britten's Ambitions</color>
+
+I've had dealings with Britten before.
+He's got a reputation as a shifty little f8ck of a 
+weasel, but he's been straight with me, so far.  
+I couldn't care less about his business, but dil's 
+dil.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 1000
+{
+You're not cut out for the mercenary biz yet,
+kid. Grow up a little.
+
+[Req. Level] <color=fdb602>Level 76</color>
+}
+
+code 10000
+{
+I've been looking for a few killers like you.
+Mercenary is the polite term, I suppose. I'm
+running a business, kind of a job placement
+service, if you will.  
+
+A rich, tough old son of a bitch in Draco Desert
+is looking to hire people to do some killing. The
+pay's good.
+
+You in or what?  
+
+
+
+}
+
+code 10001
+{
+I'm in. Nothing like the dry desert air.
+}
+
+code 10002
+{
+I'm on vacation, man. Piss off.  
+}
+
+code 10010
+{
+Good call. If you do a good job for him, he'll
+use me exclusively from now on. Don't f8ck it
+up.  
+}
+
+code 10020
+{
+Yeah? Well, punks like you are a dil a dozen.
+Go pick some flowers and prance around or
+whatever the f8ck it is you do.  
+}
+
+code 11000
+{
+Hamon's waiting, slacker. You won't earn 
+anything standing around here.
+}
+
+code 20000
+{
+Britten referred you, did he? Well, you'd
+better be worth your sand, stranger, 'cause the 
+Draco eats panzy-asses for breakfast, lunch 
+and dinner.
+
+
+
+}
+
+code 20001
+{
+I could snap you like a twig, old fool.  
+}
+
+</cate>
+
+<cate> 992
+code 11
+{
+Hamon's Proposal
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Expansion of Business 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Hamon's Proposal
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Mintacas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Medial (Def +21)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Britten sent you to Hamon as a mercenary.
+
+<color=fdb602>Hamon</color>, wants you to kill <color=fdb602>100 Mintacas</color> in <color=fdb602>southwest Draco
+Desert</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Britten's Ambitions</color>
+
+I've had dealings with Britten before.
+He's got a reputation as a shifty little f8ck of a 
+weasel, but he's been straight with me, so far.  
+I couldn't care less about his business, but dil's 
+dil.  
+
+<color=c1c1ff>Hamon's Proposal</color>
+
+You couldn't pay me enough to live here. Hot
+all day, freezing at night, Pitborn all over the
+goddamn place and this sand chafes in places
+you just don't want to chafe.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Mintacas.
+}
+
+code 201
+{
+[message]You've finished killing Mintacas.
+}
+
+code 1100
+{
+Your inventory's full. Ditch something and
+come back so I can give you what you earned.  
+}
+
+code 10000
+{
+I'm trying to tame this Abyssmal, gods forsaken
+place. I've spent my life battling back the desert,
+but it fights back just as hard. Call me an old
+fool, but I had a vision once, and I'll be damned
+and buried beneath these sands before I'll walk
+away from what I have foreseen.
+
+But the monsters seem to be everywhere. There
+are more all the time. I need to see some real
+slaughter, so I'm hiring mercenaries to carve
+some breathing space for our little oasis.
+
+Kill 100 Mintacas. That's all I'm asking.
+
+Oh, if you die, I'm not paying
+for a funeral, because there won't be anything
+left of you to bury. So don't get foolish.
+
+
+
+}
+
+code 10001
+{
+You're a crazy old coot, but you're paying.
+}
+
+code 10010
+{
+I'm watching. Britten sent you, so you better be 
+good, or I'll terminate my contract with the 
+snake.
+}
+
+code 11000
+{
+The Draco will not tolerate fools, weakness, or
+sloth. I hired you for a job. Do it.  
+}
+
+code 20000
+{
+Well, you did what you set out to do. That is 
+admirable. Yes, always accomplish your goals, 
+or die trying, I always say. Good work. In fact, 
+I'll give you a gold star for today! Of course, 
+the commission fee goes to Britten. You 
+understand.
+
+
+
+}
+
+code 20001
+{
+That sneaky f8ck.  
+}
+
+</cate>
+
+<cate> 1000
+code 1
+{
+[Lv 80] Experiment of Skills
+}
+
+code 13
+{
+<color=c1c1ff>Hamon's Questions</color>
+
+The Incar, most likely Yauze, have offered some kind of
+assistance to Hamon. He's naturally distrustful of them
+and all the other peoples of Haran. He blames them for
+the sorry state of the Draco. Who knows? Maybe he's
+right.
+}
+
+</cate>
+
+<cate> 1001
+code 11
+{
+Hamon's Questions
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Experiment of Skills
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Hamon's Questions
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Krazes.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Defense Bead (Fire Resist +8%)</color>
+<color=00ff01>Defense Cube (Ice Resist +8%)</color>
+<color=00ff00>Defense Sphere (Lightning Resist +8%)</color>
+<color=00ff01>Defense Skull (Poison Resist +8%)</color>
+<color=00ff00>Defense Crystal (Curse Resist +8%) </color>
+
+<color=c1c1ff><font=4>Details</color></font>
+To prove that the magic and skills developed by 
+the other peoples of Haran are of use here in 
+the desert, <color=fdb602>Hamon</color>, has asked you to kill <color=fdb602>100 </color>
+<color=fdb602>Krazes</color> and return to him.  
+}
+
+code 13
+{
+<color=c1c1ff>Hamon's Questions</color>
+
+The Incar, most likely Yauze, have offered some kind of
+assistance to Hamon. He's naturally distrustful of them
+and all the other peoples of Haran. He blames them for
+the sorry state of the Draco. Who knows? Maybe he's
+right.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Krazes.
+}
+
+code 201
+{
+[message]You've finished killing Krazes.
+}
+
+code 1000
+{
+You'd be dead before you took five steps into
+the Draco. Come back when you're stronger.  
+
+[Req. Level] <color=fdb602>Level 80</color>
+}
+
+code 1100
+{
+Drop something so you have room in your
+inventory.
+}
+
+code 10000
+{
+Many have come to the Draco searching for the
+secrets of the desert. Few have found them,
+and
+of those, fewer still lived to use their knowledge.
+Only my people have survived here through the
+ages. Only those who respect the Draco even
+have
+a chance of survival.
+
+Now there are so-called heroes traipsing through
+my oasis every day. All of them using magics and
+skills foreign to the desert. My life is here and
+my heart blows with the countless grains of sand
+from one end of the desert to the other.
+
+I'll be blunt. Your foreign arts are an affront.
+Still, if they can be of use, then I will use them,
+because there are far worse affronts all over my
+lands.
+Prove to me that your skills can aid my people
+and
+you will experience the generosity for which we
+are renown.
+
+Slay 100 Krazes and prove that these foreign
+magics may serve you in the Draco.
+
+
+
+}
+
+code 10001
+{
+For whatever good it will do, sure.
+}
+
+code 10002
+{
+Gotta work on my tan. Maybe later.  
+}
+
+code 10010
+{
+It is not the Incar or the Azure that have kept a
+handhold in this burning place, but my people.
+The Summoners, Segnale, Bagi, the Segitta, all
+have brought nothing but woe. It is their kind,
+and the Incar and Azure who visited such harm
+upon this place. It was not always a desert,
+you know. Only after the great battle of the
+old time was it made so. The sorcery of the
+Abyss and of Haran did this. Now, you people
+come here again, just as we've begun to find
+ways to reclaim the desert.  
+}
+
+code 10020
+{
+It makes no difference to me.
+}
+
+code 11000
+{
+Do it. Don't do it. I couldn't care less either way.
+We've never needed anyone else before; we'll
+survive without any of you.
+}
+
+code 20000
+{
+So it's true then. These foreign powers can
+indeed overcome the creatures of the desert.
+Perhaps I'll think about the aid the Incar have
+offered. Take your reward.  
+
+
+
+}
+
+code 20001
+{
+Defense Bead
+}
+
+code 20002
+{
+Defense Cube
+}
+
+code 20003
+{
+Defense Sphere
+}
+
+code 20004
+{
+Defense Skull
+}
+
+code 20005
+{
+Defense Crystal
+}
+
+</cate>
+
+<cate> 1010
+code 1
+{
+[Lv 78] Expansion of Business 2
+}
+
+code 13
+{
+<color=c1c1ff>Boses' Opposition</color>
+
+Boses is your typical drunkard whiner.
+Bitch, bitch, bitch and he never does a damn
+thing about it. Maybe if he was sober for half
+a day, he could do something for this village he 
+pretends to care so much about.  
+
+<color=c1c1ff>Decision of the Chief</color>
+
+How the hell are they every going to build any
+kind of civilization around here? Irrigation would
+be great, sure, but for every Pitborn I kill, two
+more pop up.  
+}
+
+</cate>
+
+<cate> 1011
+code 11
+{
+Boses' Opposition
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Expansion of Business 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Boses' Opposition
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Hamon.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>August Red Necklace (Fire Resist +5%)</color>
+<color=00ff01>August Blue Necklace (Ice Resist +5%)</color>
+<color=00ff00>August Sky Necklace (Lightning Resist +5%)</color>
+<color=00ff01>August Green Necklace (Poison Resist +5%)</color>
+<color=00ff00>August Purple Necklace (Curse Resist +5%)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Boses found out that Hamon might sign a deal 
+with Britten to keep mercenaries on full time.  
+
+He wants you to tell Hamon that the people of 
+the village are fed up with his bullsh*t.  
+
+Talk to <color=fdb602>Boses</color>, and tell <color=fdb602>Hamon</color>, <color=fdb602>what he said.</color>
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Boses' Opposition</color>
+
+Boses is your typical drunkard whiner.
+Bitch, bitch, bitch and he never does a damn
+thing about it. Maybe if he was sober for half
+a day, he could do something for this village he 
+pretends to care so much about.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 1000
+{
+Thanks for the offer, but you need to level up
+a ways before you can help me.  
+
+[Req. Level] <color=fdb602>Level 78</color>
+}
+
+code 10000
+{
+That f8cking dictator Hamon is hiring
+mercenaries now, eh? Givin' out badges and all
+that crap. F8ckin' fool. Waste of money, I say. I
+mean, we need the money. Pay us what we're
+worth. What? No, I'm not drunk. Well, I drink a
+little... so what? You would drink if you had to
+live
+in this sh*thole.
+
+Hey, don' change the subjec', ok? I mean,
+people's
+got to have money, not killers. Food and stuff
+like
+that... you know. Dumbf8cks like you'll kill sh*t
+for free. I know. Think I'm too drunk to see what
+you're doin'?
+
+Listen to me, stranger. We don' need no stinkin'
+badges. Tell Hamon that the people of this
+village
+have had about enough of him and his hired
+killers.
+You got that? Go tell him.
+
+
+
+}
+
+code 10001
+{
+You're a cheery one. Sure, why not?
+}
+
+code 10002
+{
+Tell him yourself, chickensh*t.
+}
+
+code 10010
+{
+Hey, you think I'm pissed... and drunk, too... 
+but I'm not stupid. We need that money to help 
+water the crops and fortify the shelters. We're 
+probably gonna die here anyway, sooner than 
+later, but he's pissing away money on people 
+who pass through and never return.  
+}
+
+code 10020
+{
+Who's a chickensh*t? I just might.  
+}
+
+code 11000
+{
+Tell him before it's too late.
+}
+
+code 20000
+{
+Boses, eh? And did he have his wineskin in
+hand? Of course. It's always those who work
+least who judge the actions of those who labor
+most. I've allocated dil for mercenaries and
+irrigation alike.
+
+Speaking of mercenaries... Looking for work?  
+
+
+
+}
+
+code 20001
+{
+Always.
+}
+
+</cate>
+
+<cate> 1012
+code 11
+{
+Decision of the Chief
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Expansion of Business 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Decision of the Chief
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Syph.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>August Red Necklace (Fire Resist +5%)</color>
+<color=00ff01>August Blue Necklace (Ice Resist +5%)</color>
+<color=00ff00>August Sky Necklace (Lightning Resist +5%)</color>
+<color=00ff01>August Green Necklace (Poison Resist +5%)</color>
+<color=00ff00>August Purple Necklace (Curse Resist +5%)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Hamon doesn't give a f8ck what Boses thinks.  
+He's hired you to
+
+Kill <color=fdb602>100 Syph</color> in <color=fdb602>Draco Desert</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Boses' Opposition</color>
+
+Boses is your typical drunkard whiner.
+Bitch, bitch, bitch and he never does a damn
+thing about it. Maybe if he was sober for half
+a day, he could do something for this village he 
+pretends to care so much about.  
+
+<color=c1c1ff>Decision of the Chief</color>
+
+How the hell are they every going to build any
+kind of civilization around here? Irrigation would
+be great, sure, but for every Pitborn I kill, two
+more pop up.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Syph.
+}
+
+code 201
+{
+[message]You've finished killing Syph.
+}
+
+code 1100
+{
+Your inventory is full. Dump something and
+come back.  
+}
+
+code 10000
+{
+Some of the other mercenaries haven't worked
+out. The Draco has that effect on the weaker 
+subjects. Only the strong of spirit and will can 
+survive this place. You have managed pretty 
+well, so far, so I'll give you another small job.
+If you can go out and kill 100 Syph, then I can 
+concentrate on the repairs to our fortifications. 
+ 
+Kill 100 Syph and I'll reward you as always.
+
+
+
+}
+
+code 10001
+{
+You've got enough work for 10 lifetimes.
+}
+
+code 10002
+{
+F8ck it, I've had enough of this desert.  
+}
+
+code 10010
+{
+I have many responsibilities as the leader here.
+Chief among them is keeping these ungrateful
+people alive.
+}
+
+code 10020
+{
+I told you. The Draco takes no prisoners, 
+stranger. 
+}
+
+code 11000
+{
+Get moving. Time is the enemy, and waiting is 
+death. The desert does not abide sloth.  
+}
+
+code 20000
+{
+Excellent work. The people of the Draco thank
+you.  
+
+
+
+}
+
+code 20001
+{
+August Red Necklace
+}
+
+code 20002
+{
+August Blue Necklace
+}
+
+code 20003
+{
+August Sky Necklace
+}
+
+code 20004
+{
+August Green Necklace
+}
+
+code 20005
+{
+August Purple Necklace
+}
+
+</cate>
+
+<cate> 1020
+code 1
+{
+[Lv 32] Assassination
+}
+
+code 13
+{
+<color=c1c1ff>Axe to Grind</color>
+
+The Segnale are ancient blood drinkers from the 
+Abyss. Who knew? And strange? Beyond 
+strange. Creepy is more like it. But at least they 
+are fighting on the side of Haran and not on the 
+side of the Abyss. They have their rules, codes... 
+whatever. Everyone has something. As long as 
+they keep their teeth off my neck, I couldn't care 
+less. And if they pay... all the better.
+}
+
+</cate>
+
+<cate> 1021
+code 11
+{
+Axe to Grind
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Assassination
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Axe to Grind
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/30 Axe Murderers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Might Gold Ring (Phy Atk +14)</color>
+<color=00ff01>Might Indigo Ring (Mag Atk +12)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Valerie has asked you to do some killing on behalf 
+of the Segnale.  
+
+Kill <color=fdb602>30 Axe Murders</color> in the <color=fdb602>1st floor of Castor </color>
+<color=fdb602>Cave</color>, and return to <color=fdb602>Valerie</color>.
+}
+
+code 13
+{
+<color=c1c1ff>Axe to Grind</color>
+
+The Segnale are ancient blood drinkers from the 
+Abyss. Who knew? And strange? Beyond strange. 
+Creepy is more like it. But at least they are
+fighting on the side of Haran and not on the side 
+of the Abyss. They have their rules, codes... 
+whatever. Everyone has something. As long as 
+they keep their teeth off my neck, I couldn't care 
+less. And if they pay... all the better.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/30 Axe Murderers.
+}
+
+code 201
+{
+[message]You've finished killing Axe Murderers.
+}
+
+code 1000
+{
+You're a little light on experience to roll with
+this one yet. Come back when you've gotten 
+more practice.
+
+[Req. Level] <color=fdb602>Level 32</color>
+}
+
+code 1100
+{
+Too much sh*t in your bag, amigo.
+Drop something and come back.  
+}
+
+code 10000
+{
+Wait. You need have no fear of me. I am of the 
+Segnale, and we are an ancient race. Many say 
+we are evil, of the Abyss. Fools. What do they 
+know? Ancient, we are, and true to our word. 
+We kill, yes... but we also heal. None of the 
+races of Haran can bring the dead back to life... 
+yet we have that gift. 
+
+People fear us and throw calumny upon our 
+names. They say we drink blood, as if that were 
+some terrible crime. Yet, to us, they are the 
+strange ones, for we cannot imagine a race of 
+people who eat only flesh and green things from 
+the earth, when blood is so simple and 
+nourishing. But, to each his own. We do no harm 
+to the innocent, and we offer our services in 
+your cause. For when Abaddon, the great 
+deceiver, attempted to subjugate our people, 
+we joined the cause of Haran, whose blood also 
+flows within us.
+
+And now, to the reason I have told you all this. 
+We desire an emissary to do a small job for us. 
+We are busy with larger plots and events, but 
+there is a group of Segnales who have broken 
+our code - the Black Code of the Segnale. 
+Please, do us one small service and kill 30 of the 
+Axe Murderers of Castor. They have preyed 
+on the innocent and defiled their sacred vows. 
+Their treachery must be punished.
+
+Return to me when you have done the deed.
+
+
+
+}
+
+code 10001
+{
+Sounds like a plan. 30 Axe Murderers will die!
+}
+
+code 10002
+{
+I can't get behind drinking blood, or this job.  
+}
+
+code 10010
+{
+The Axe Murderers have been expanding their 
+ambitions for territory and taking the lives of
+ innocent victims. We keep a balance among the 
+Segnale, and will not tolerate small sects who 
+think to break our codes. Please do this. Kill 30 
+of the traitors. 
+}
+
+code 10020
+{
+Keep up that attitude and I might be tempted to 
+use you for a bloody snack.
+}
+
+code 11000
+{
+Even for the unholy, there is law.
+Those who break it must be punished. Make it
+so.
+}
+
+code 20000
+{
+You have done as I asked. The Axe Murderers 
+have been chastised, and in the most humiliating 
+way, by someone hired to perform the task. Had 
+we sent our own council enforcers, it would have 
+done them too much honor. By sending a 
+mercenary, we have shamed them further, and 
+they will give us no more trouble. 
+
+By the way, I notice how you continually butcher 
+our names. It is pronounced "Senialee." The "g"
+is silent. 
+
+Good bye. 
+
+
+
+
+
+
+
+
+
+
+
+}
+
+code 20001
+{
+Might Gold Ring
+}
+
+code 20002
+{
+Might Indigo Ring
+}
+
+</cate>
+
+<cate> 1030
+code 1
+{
+[Lv 16] Nightmare
+}
+
+code 13
+{
+<color=c1c1ff>Dream Weaver</color>
+
+I'm sure I killed every one of them that bit me.
+Almost positive. I mean, I'd know if I hadn't,
+right? Hell... I guess I'll find out when I try to 
+sleep tonight.  
+}
+
+</cate>
+
+<cate> 1031
+code 11
+{
+Dream Weaver
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Nightmare
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Dream Weaver
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Crude Nightmares.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Pristene Gold Ring (Phy Atk +10)</color>
+<color=00ff01>Pristene Indigo Ring (Mag Atk +8)</color>
+<color=00ff00>Full Moon Gold Necklace (Def +6)</color>
+
+<color=00ff00>Exp.</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Bilt was bitten by a Crude Nightmare while 
+working in The Den of
+Norak. It's tormenting him in his sleep.  
+
+
+<color=fdb602>Bilt</color> has asked you to kill <color=fdb602>50 Crude Nightmares</color> in 
+<color=fdb602>southeast of the 1st floor of The Den Of Norak</color>, 
+and return to him.
+
+}
+
+code 13
+{
+<color=c1c1ff>Dream Weaver</color>
+
+I'm sure I killed every one of them that bit me.
+Almost positive. I mean, I'd know if I hadn't,
+right? Hell... I guess I'll find out when I try to 
+sleep tonight.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Crude Nightmares.
+}
+
+code 201
+{
+[message]You've finished killing Crude Nightmares.
+}
+
+code 1000
+{
+The creatures in The Den Of Norak shouldn't be
+taken lightly. You're not ready to go traipsing
+around in there.  
+
+[Req. Level] <color=fdb602>Level 16</color>
+}
+
+code 1100
+{
+Your inventory's full, get rid of some sh*t and
+come back.  
+}
+
+code 10000
+{
+Gotta stay awake... gotta stay awake... gotta
+stay awake...
+
+Oh, hey. Am I awake? Good, that's good.
+I'm in Braiken, not back in The Den of Norak.
+Oh f8ck, thank Trieste!  
+
+I had to work there for awhile. Good pay they
+said. Easy hours. Liars and worthless
+c*ks*ckers, every last one of them. They
+oh-so-conveniently forgot to mention the
+Crude Nightmares. Once they've bitten you,
+they
+come to torment you in your dreams. I haven't 
+slept for weeks. Please, I'm f8cking begging 
+you to go and kill them for me.
+
+
+
+}
+
+code 10001
+{
+As long as you're paying, I'm happy to help.  
+}
+
+code 10002
+{
+What? And get bitten like you? Sorry.
+}
+
+code 10010
+{
+They came out of the dark. I didn't even see
+them and then, BAM! They were f8cking 
+everywhere! We got the hell out of there as 
+fast as we could. I didn't know it was already 
+too late. I hope to f8ck you kill the one that bit 
+me. I'm gonna f8cking die if I don't sleep soon.
+
+
+
+}
+
+code 10020
+{
+You've got a black f8ckin' heart. Sonuvabitch.
+}
+
+code 11000
+{
+Please, I have to sleep. Gods be damned, I just
+want to sleep.
+}
+
+code 20000
+{
+I felt it the second you killed that motherf8cker.
+It's gone! I'm going to sleep for a f8cking
+month! Take whichever one you want.  
+
+
+
+}
+
+code 20001
+{
+Pristine Gold Ring
+}
+
+code 20002
+{
+Pristine Indigo Ring
+}
+
+code 20003
+{
+Full Moon Gold Necklace
+}
+
+</cate>
+
+<cate> 1040
+code 1
+{
+[Lv 65] Recruitment
+}
+
+code 13
+{
+<color=c1c1ff>Abaddon's Servants</color>
+
+I see why people are scared of those damn
+things.  
+}
+
+</cate>
+
+<cate> 1041
+code 11
+{
+Abaddon's Servants
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Recruitment
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Abaddon's Servants
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Algols.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Mithril Gold Ring (Phy Atk +29)</color>
+<color=00ff01>Mithril Indigo Ring (Mag Atk +24)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Algols located in 2nd floor of Norak and Castor Cave are
+faithful servants of Abaddon.
+They've killed untold numbers of Haranians and
+recruitment numbers for the army have plummeted. Killing
+Algols will boost morale and recruitment numbers.
+
+<color=fdb603>Germo</color>, wants you to kill <color=fdb603>100 </color><color=fdb602>Algols</color> that live in <color=fdb603>2nd floor of
+The Den Of Norak </color>and <color=fdb603>Castor </color><color=fdb602>Cave</color> and return to him.
+
+}
+
+code 13
+{
+<color=c1c1ff>Abaddon's Servants</color>
+
+I see why people are scared of those damn
+things.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Algols.
+}
+
+code 201
+{
+[message]You've finished killing Algols.
+}
+
+code 1000
+{
+Sending you off to get killed isn't going to help
+the cause any, I can tell you that much.  
+
+[Req. Level] <color=fdb603>Level 65</color>
+}
+
+code 1100
+{
+Stash or drop something in your inventory so
+you can accept my gift, dumbass.  
+}
+
+code 10000
+{
+Over a hundred men have died as a result of
+Algol attacks in the last week. Our recruitment
+has dropped off to just about nil. We need to
+show the people that we can handle these
+Pitborn sons of bitches. Plus, if we don't get 
+any new recruits, I can say goodbye to my
+vacation days.  
+
+Give us a hand and we'll hook you up with
+something sweet.  
+
+
+
+}
+
+code 10001
+{
+Alright, but you better not be full of sh*t.
+}
+
+code 10002
+{
+You just reminded me. I need a vacation!
+}
+
+code 10010
+{
+Score. Now we're talking. I'd go take care of
+it myself, but, you know, guard duty and all.
+}
+
+code 10020
+{
+Man, my wife is going to kill me if I have to
+cancel another vacation. I'm not gonna get 
+any for a month.  
+}
+
+code 11000
+{
+They're not going to kill themselves, friend. 
+How about you go out and actually do 
+something? Or would that be too much for your 
+busy schedule? Tell you what... why don't you 
+just pencil us in for a week from Thursday?
+}
+
+code 20000
+{
+Once word gets around of how easy it is to kill
+those things, we'll be pulling in more new
+recruits than we can handle. Here's a little
+something from the guards of Braiken.  
+
+
+
+}
+
+code 20001
+{
+Mithril Gold Ring
+}
+
+code 20002
+{
+Mithril Indigo Ring
+}
+
+</cate>
+
+<cate> 1050
+code 1
+{
+[Lv 27] Evolution
+}
+
+code 13
+{
+<color=c1c1ff>Enemy</color>
+
+The Augur seem to know a lot more than they're letting
+on. I have a feeling they're hiding something.
+}
+
+</cate>
+
+<cate> 1051
+code 11
+{
+Enemy
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Evolution
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Enemy
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/100 Kundas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight : Thunder Armor</color>
+<color=00ff01>Segita Killer : Tempest Armor</color>
+<color=00ff00>Incar Magician : Minerva Armor</color>
+<color=00ff01>Vicious Summoner : Nobleocre Armor</color>
+<color=00ff00>Segnale : Mustang Armor</color>
+<color=00ff00>Bagi Warrior : Oxhorn Armor</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb603>Jerome</color>, an <color=fdb603>Augur</color> in <color=fdb603>Braiken </color>has asked you to 
+kill <color=fdb603>100 </color><color=fdb602>Kundas</color> in the <color=fdb603>east</color> and <color=fdb603>southwest of the </color>
+<color=fdb603>1st floor of </color><color=fdb602>The Den of Norak</color>, and return to him.
+}
+
+code 13
+{
+<color=c1c1ff>Enemy</color>
+
+The Augur seem to know a lot more than they're letting
+on. I have a feeling they're hiding something.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Kundas.
+}
+
+code 201
+{
+[message]You've finished killing the Kundas.
+}
+
+code 1000
+{
+You have not yet the skills to continue.
+
+[Req. Level] <color=fdb602>Level 27</color>
+}
+
+code 1100
+{
+You can carry no more, wanderer.
+Relieve yourself of burden and return to me.  
+}
+
+code 10000
+{
+The Augur see far, my friend. Deep in the Den
+of Norak, the Kundas are evolving into more 
+powerful creatures. Something about Lord 
+Kundas. If such things continue, the scales will
+tip and we are those who observe the balance.
+Would you kill 100 Kundas to offset their
+breeding? We cannot allow their numbers to 
+grow any further.  
+
+
+
+}
+
+code 10001
+{
+Can't let the balance get upset. Right?
+}
+
+code 10002
+{
+I'm feeling a little unbalanced myself. Later.
+}
+
+code 10010
+{
+The eyes of the Augur are upon you. Fare well.  
+}
+
+code 10020
+{
+It is no matter. All path leads to the same end.  
+}
+
+code 11000
+{
+The Augur will live past you all, but it is in your
+interest to take care of the matters I set
+before you.
+}
+
+code 20000
+{
+The Augur thank you for your service to the
+balance. Please accept this as a token of our 
+appreciation.  
+
+
+
+}
+
+code 20001
+{
+Sure. Call me next time the balance gets wonky. 
+}
+
+</cate>
+
+<cate> 1060
+code 1
+{
+[Lv 85] Requiem of Requies
+}
+
+code 13
+{
+
+}
+
+</cate>
+
+<cate> 1061
+code 11
+{
+Prelude to Chaos Act 1
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Requiem of Requies
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Prelude to Chaos Act 1
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Forgery.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Trail Gold Ring (Phy Atk +39)</color>
+<color=00ff01>Trail Indigo Ring (Mag Atk +33)</color>
+<color=00ff00>Heaven Gold Necklace (Def +22) </color>
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+- <color=fdb602>You can only get the quest reward once</color> -
+
+<color=c1c1ff><font=4>Details</color></font>
+Hamon has sent you on a mysterious mission in 
+Requies.  
+
+Kill a <color=fdb602>Forgery</color> in <color=fdb602>north Requies Beach</color>, soak 
+the <color=fdb602>Abysmal Wolf Fang (1)</color> in its blood and 
+return to <color=fdb602>Hamon</color>.
+}
+
+code 13
+{
+All will be revealed in time.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+You cannot start the quest because your level is
+too low.
+}
+
+code 110
+{
+You cannot receive the item because your
+inventory is full.
+}
+
+code 201
+{
+[message]You've finished the first boss quest.
+}
+
+code 300
+{
+You cannot continue the quest because you do not
+have the item.
+}
+
+code 1000
+{
+You've done a lot for me in the past, but you'll
+be dead for sure if I let you do this now.  
+
+[Req. Level] <color=fdb602>Level 85</color>
+}
+
+code 1100
+{
+Seriously, what is it going to take for you to
+learn to manage your inventory?
+Get rid of something and come back.
+Trieste almighty.  
+}
+
+code 1200
+{
+Without that fang, you will not be able to get
+the blood stain even if you kill the monster.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 10000
+{
+All the work you've done for me in the past has
+only been to prepare you for this. The road is
+long, the way is perilous, the price of failure is
+death and the prize for victory may never equal
+the sacrifices you make in this endeavor.  
+
+I have here half a fang from a long-extinct
+Abysmal Wolf. Take it to Requies. There, kill
+a Forgery and dip the fang in its blood. You 
+will find the Forgery in a clearing in the north
+of Requies.
+
+I cannot reveal to you the reason for this trial
+until you have completed it.  
+
+
+
+}
+
+code 10001
+{
+It sounds totally weird. But ok.   
+}
+
+code 10002
+{
+Go f8ck yourself if you don't want to tell me.
+}
+
+code 10010
+{
+Then get going. Hurry and soon you'll have 
+reason to be proud.
+}
+
+code 10020
+{
+Knowledge can be a double-edged sword, friend. 
+I have my reasons, as do you.  
+}
+
+code 11000
+{
+Why do you waste time when the fate of all
+Haran is in your hands?
+}
+
+code 20000
+{
+See how the fang holds the blood?
+It doesn't dry on its surface, it doesn't rot... I
+suppose you're wondering why.
+
+It's magic, obviously, but the purpose of this
+magic I cannot say yet. I am bound by oath.
+Your trial is not yet over. Will you continue on
+this bloody path?
+
+
+
+}
+
+code 20001
+{
+Gods, I hate all this mystery.  
+}
+
+</cate>
+
+<cate> 1062
+code 11
+{
+Prelude to Chaos Act 2
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Requiem of Requies
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Prelude to Chaos Act 2
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Demon Syph.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Trail Gold Ring (Phy Atk +39)</color>
+<color=00ff01>Trail Indigo Ring (Mag Atk +33)</color>
+<color=00ff00>Heaven Gold Necklace (Def +22)</color>
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+- <color=fdb602>You can only get the quest reward once</color> -
+
+<color=c1c1ff><font=4>Details</color></font>
+The second half of the Abysmal Wolf Fang must 
+be stained with the blood of the Demon Syph for 
+the spell to work.
+
+Kill a <color=fdb602>Demon Syph</color> in <color=fdb602>north Requies Beach</color>, 
+and bring the <color=fdb602>Abysmal Wolf Fang (2) </color>back to 
+<color=fdb602>Hamon</color>.
+}
+
+code 13
+{
+All will be revealed in time.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+You cannot receive the item because your
+inventory is full.
+}
+
+code 201
+{
+[message]You've finished the second boss quest.
+}
+
+code 300
+{
+You cannot continue the quest because you do not
+have the item.
+}
+
+code 1100
+{
+Inventory's full, moron. If you haven't
+figured it out yet... Just get rid of some sh*t 
+and come back for the other half of the fang.  
+}
+
+code 1200
+{
+Without that fang, you will not be able to get
+the blood stain even if you kill the monster.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 10000
+{
+Take this, the other half of the Abysmal Wolf
+Fang, and venture once more to dread
+Requies. Stain the tooth with the blood of a
+Demon Syph, and I swear on the sand of my
+ancestors that all I know will be revealed to
+you.
+
+
+
+}
+
+code 10001
+{
+Okay, you'd better not be jerking me around.
+}
+
+code 10002
+{
+Stuff it, Hamon. I'm tired of your damn quests.  
+}
+
+code 10010
+{
+Your trust is well placed, friend.
+As is mine. Go forth and ward well; your path is
+not yet decided.  
+}
+
+code 10020
+{
+And so it is that trust cannot be given, but
+earned. I understand your trepidation, friend,
+and urge you to reconsider.  
+}
+
+code 11000
+{
+The Death Syph is a dangerous foe. You'd do
+well to stock up on healing elixirs and potions
+before you venture forth.
+}
+
+code 20000
+{
+At last, at long last the prophecies have come
+true. You've done it!
+
+Now the fang must be bound together, the
+blood of the Forgery and the Demon Syph will
+combine with the ancient magic of the Abysmal
+Wolf fang to form a key. To what, I do not
+know. But there is one who does. You must
+travel there to find the knowledge you need to
+find the lock for the key and to know how to
+use it.  
+
+I know where you can find such knowledge.
+Will you go?  
+
+
+
+}
+
+code 20001
+{
+You've got to be kidding. Does this ever end?  
+}
+
+</cate>
+
+<cate> 1063
+code 11
+{
+Key to the Altar
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Requiem of Requies
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Key to the Altar
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Varula.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Trail Gold Ring (Phy Atk +39)</color>
+<color=00ff01>Trail Indigo Ring (Mag Atk +33)</color>
+<color=00ff00>Heaven Gold Necklace (Def +22)</color>
+
+- <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+- <color=fdb602>You can only get the quest reward once</color> -
+
+<color=c1c1ff><font=4>Details</color></font>
+Hamon has told you to bring the two halves of 
+The Abysmal Wolf Fang to Varula in Crespo.  
+
+In order to find out the <color=fdb602>secret of the fang</color>, you 
+need to meet <color=fdb602>Varula</color> in <color=fdb602>Crespo</color>.
+}
+
+code 13
+{
+All will be revealed in time.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+You cannot receive the item because your
+inventory is full.
+}
+
+code 300
+{
+You cannot continue the quest because you do not
+have the item.
+}
+
+code 1100
+{
+You carry too much. Get rid of something and
+come back.  
+}
+
+code 1200
+{
+You need to get that fang to Varula.
+Without that fang, we are all lost.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 2000
+{
+Do you have something for me?
+I know chief Hamon sent something; the spirits
+told me. You must not be the one who carries
+it.
+}
+
+code 10000
+{
+I will have to ask you to travel again, my friend,
+for the only living being who knows the secret of
+the key is Varula, a fortuneteller from Crespo.
+She it was who first gave me the fang and told
+me
+of its power. She predicted that someone would
+come with the ability to activate it. I think you
+are that someone. Please, if you wish to put the
+final piece of this puzzle into place, go to Crespo
+and seek out Varula.
+
+This is all I know.
+
+
+
+}
+
+code 10001
+{
+I guess it's off to Crespo then.  
+}
+
+code 10002
+{
+Do it yourself. I hear Crespo is cold.
+}
+
+code 10010
+{
+The fastest way to get there is to teleport. Go
+to the Augur, Barbal. He will send you through 
+The Shifting.
+}
+
+code 10020
+{
+What? You're going to quit now? Now that the
+easiest of all the tasks I have set before you is
+in play? Coward. You hold the fate of Haran in
+your hand and you're too frightened to handle
+a bit of travel and a bit of colder weather? 
+Don't be a complete moron.
+}
+
+code 11000
+{
+If you wish to travel there by foot, you must
+go through Heiharp and the Crevasse of
+Revenge. It is a long and worrisome road from
+the Draco to Crespo, friend. I advise you to
+teleport.
+}
+
+code 20000
+{
+The spirits foretold this and it has come to pass.
+How could it not? The shade of Trieste herself 
+spoke to me of it.
+I have waited here for centuries. Give to me
+the fang of the Abysmal Wolf, the two halves
+that can be made whole.  
+
+
+
+}
+
+code 20001
+{
+Here you go.  
+}
+
+</cate>
+
+<cate> 1064
+code 11
+{
+Terra's Perpetrator
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Requiem of Requies
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Terra's Perpetrator
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Agacion.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Trail Gold Ring (Phy Atk +39)</color>
+<color=00ff01>Trail Indigo Ring (Mag Atk +33)</color>
+<color=00ff00>Heaven Gold Necklace (Def +22)</color>
+
+- <color=fdb602>You can only get the quest reward once</color> -
+
+<color=c1c1ff><font=4>Details</color></font>
+According to Varula, the fang is a key to get to Agacion.
+Agacion, it turns out, is Terra's perpetrator. It's
+complicated, that's for sure. But the secret of this fang is
+that it's a key to an altar, but Varula does not know where
+the altar is. More fun.
+
+OK. So it turns out there is this mercenary who once saw
+the altar, or that's what Varula says. But she doesn't
+know where he is, either. Could this be any more of a
+f8ck-up? So now, I have to find Verdi and hope he sings a
+sweet song about the altar.
+
+Get <color=fdb602>the fang</color> from <color=fdb602>Varula</color>, and look for the mercenary
+<color=fdb602>Verdi</color> who went somewhere in the <color=fdb602>northwest of Requies
+Beach</color>.
+Confirm the <color=fdb602>location of the altar</color>, put the <color=fdb602>fang</color> into the
+altar, kill <color=fdb602>Agacion</color>, and come back to <color=fdb602>Varula</color>. No sweat.
+}
+
+code 13
+{
+All will be revealed in time.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+You cannot receive the item because your
+inventory is full.
+}
+
+code 201
+{
+[message]You've finished the last boss quest.
+}
+
+code 300
+{
+You cannot continue the quest because you do not
+have the item.
+}
+
+code 1100
+{
+The world offers much bounty, but it is greedy
+to try and keep it all.
+
+Throw something away so I may give this to
+you.  
+}
+
+code 1200
+{
+You can't go to where Agacion is if you don't
+have the fang.
+
+<color=fdb602>(In order to restart the quest, press "resign" in</color>
+<color=fdb602>the quest window, and get reassigned.)</color>
+}
+
+code 2000
+{
+.....
+}
+
+code 3000
+{
+I can't move the altar because I don't have the
+fang.
+}
+
+code 4000
+{
+Do you want to get out?
+The only way out is through me.
+
+
+
+}
+
+code 10000
+{
+That which was two is now one; the fang is
+rejoined. On Requies is an Arch General of
+Abaddon's army. He is called Agacion and his
+power
+is far greater than anything you've ever known.
+
+It was only through trickery that Trieste was
+able to lure him into a trap devised to hold even
+one as mighty as he. Hundreds of feet tall
+stands
+Agacion. One arm holds the beast of fire, the
+other holds the beast of ice.
+
+His prison is hidden on Requies and I know not
+where. But I do know that this fang is the key to
+an altar, and once inserted into the proper
+location, will open the way to Agacion's lair.
+
+I have little else to tell you, stranger. Agacion is
+the center of the mystery, yet the location of
+the altar is not known. There is little hope of
+finding the altar quickly, unless it is in finding a
+man called Verdi. This vagabond adventurer
+once
+claimed to have seen an altar that I believe to be
+the one you seek. However, he has been gone
+many
+months, and his location is not known. I have
+divined his spirit, using a small piece of his
+clothing I have retained. It points to somewhere
+in Requies, so that is where I would go, were I
+you. Also, I have communed in trance with the
+spirit of the White Lady herself, and she has
+confirmed my suspicions, saying, "The man Verdi
+knows the weakness of Agacion. He waits to
+reveal his secrets."
+
+Find Verdi, divine his secrets and cleanse Haran
+of
+Agacion's evil.
+
+
+
+}
+
+code 10001
+{
+This is looking bleak, but I'll do it.  
+}
+
+code 10002
+{
+I didn't contract to fight any 100 foot giant. No. 
+}
+
+code 10010
+{
+May the hand of the White Lady rest upon
+your shoulder.  
+}
+
+code 10020
+{
+The fate of Haran may hang in the balance. 
+Think well.  
+}
+
+code 11000
+{
+Go, I beg you. Destiny waits for no one.  
+}
+
+code 11100
+{
+Verdi was a brave man to have been so slain.
+But he gave his life so that others might carry
+on and complete what he started.
+
+Kill Agacion.  
+}
+
+code 12000
+{
+.....
+(<color=fdb602>I found a journal inside the clothes of the</color>
+<color=fdb602>corpse.</color>)
+
+
+
+}
+
+code 12001
+{
+Read the journal.
+}
+
+code 12010
+{
+X month / X day
+
+All the old tales are true. Agacion, Arch
+General of Abaddon's armies is trapped here
+on Requies. For how long, I do not know. I
+have to find a way to stop him.  
+
+X month / X Day
+
+The Abysmal Wolf Fang I baptized with the
+blood of Pitborn must serve some purpose.
+Why would Varula have given it to me
+otherwise? I've heard tell of an altar on the
+forest hill in the northwest. I will go there and
+seek a path to Agacion. This fang must be the 
+key to opening the way.  
+
+
+
+}
+
+code 12011
+{
+To next page
+}
+
+code 12020
+{
+X month / X day
+
+There is no time. The wound Agacion gave me
+does not heal, but festers and bubbles foul-
+smelling pus that grows fouler and more 
+poisonous by the day. 
+
+I am alone now. All around me have died or are 
+soon to die. We have failed to kill, or even 
+wound the great monster. Agacion still lives 
+and we have failed. I have but one remaining 
+hope - to use the poison we found in The Forest 
+of Fairies. I will die anyway, but at least I can 
+try once more, before my wound prevents me 
+from any attempt.
+
+X month / X day
+
+It works! The poison hurts the evil creature! 
+We used it all, and it did some damage. But 
+in the end, it wasn't enough. But we are 
+certain now that poison is the creature's 
+weakness. I can still hear his howls of rage 
+from here. But I have not the strength to 
+complete his destruction. I can only hope that
+some brave soul, stronger yet than I and my 
+comrades turn out to be, will take up where
+we left off and destroy the creature before it 
+is too late.
+
+
+
+}
+
+code 12021
+{
+To previous page
+}
+
+code 12022
+{
+To next page
+}
+
+code 12030
+{
+X month / X day
+
+Why did I attempt this? Was I insane? Stupid? 
+No. I was betrayed, and now I am as good as 
+dead. I have learned that we had a traitor 
+among us. We might have succeeded. We 
+might have won! Now, I will never again see 
+my beloved Katrine. To you who may read this 
+in the future, do not trust anyone. Agacion can 
+twist any but the most stalwart ally. Be warned. 
+And please complete my work....
+
+
+
+}
+
+code 12031
+{
+To previous page
+}
+
+code 13000
+{
+(According to Verdi's journal, I should place the
+fang inside the wolf's head...)
+
+
+
+}
+
+code 13001
+{
+Insert the fang.
+}
+
+code 14000
+{
+Do you want to get out?
+The only way out is through me.
+
+
+
+}
+
+code 14001
+{
+Exit altar of the wolf.
+}
+
+code 20000
+{
+It's almost beyond belief. Agacion is no more.
+The great beast is gone.
+
+All of Haran is in your debt. Your name will be
+song throughout the hallowed halls of eternity.
+There is hope for us yet.  
+
+Here, take a reward befitting of a hero.  
+
+
+
+}
+
+code 20001
+{
+Trail Gold Ring
+}
+
+code 20002
+{
+Trail Indigo Ring
+}
+
+code 20003
+{
+Heaven Gold Necklace
+}
+
+code 21000
+{
+It's almost beyond belief. Agacion is no more.
+The great beast is gone.
+All of Haran is in your debt. Your name will be
+sung throughout the hallowed halls of eternity.
+There is hope for us yet.  
+
+Here, take a reward befitting of a hero.  
+
+
+
+}
+
+code 21001
+{
+That's one less giant evil f8cker.
+}
+
+</cate>
+
+<cate> 1070
+code 1
+{
+Training 1
+}
+
+code 13
+{
+<color=c1c1ff>First Gate</color>
+
+I came to this town to learn how to kill, how to
+survive, how to make a living in this hellhole of
+a world.
+This is where the real training starts.
+
+<color=c1c1ff>Second Gate</color>
+
+I've got to turn my mind to steel and my body
+to iron if I'm going to make it through this sh*t.
+I feel like I'm going to keel over any f8cking
+minute. I'm not gonna quit, goddamn it.
+Trieste and Haran be damned, but I'm not
+going to fail.  
+
+<color=c1c1ff>To Next Stage</color>
+
+That was one big f8ck of a lizard. Not as hard
+to kill as I thought it'd be though.
+If the rest of this little maze isn't any harder
+than this, I'm free and clear.  
+}
+
+</cate>
+
+<cate> 1071
+code 11
+{
+First Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+First Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+The real battle has begun.
+In order to become a soldier in Braiken, everyone has to
+go through this training.
+
+Kill <color=fdb602>50 Argamas</color> in this training center, and return to
+<color=fdb602>Alexis</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Argamas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Rhombus (Phy Atk +5)</color>
+<color=00ff00>Pyramid (Mag Atk +4)</color>
+<color=00ff00>Merial (Def +3)</color>
+<color=00ff00>Hexagon Necklace (Phy Atk +5)</color>
+<color=00ff00>Moonlight Collier (Mag Atk +3)</color>
+<color=00ff00>Scarlet Heart (Def +4)</color>
+
+- <color=fdb602>You will be rewarded after finishing the Second Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>First Gate</color>
+
+I came to this town to learn how to kill, how to
+survive, how to make a living in this hellhole of
+a world.
+This is where the real training starts.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot start the quest because your level is too
+low.
+}
+
+code 101
+{
+You cannot enter the training center because your
+level is too high.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Argamas.
+}
+
+code 201
+{
+[message]You've finished killing Argamas.
+}
+
+code 1000
+{
+Come on, all you only need to be at Level 5 to
+come in here. You are one lazy son of a bitch.
+Do the work and come back when you're
+ready.  
+
+<color=fdb602>[Req. Level: 5~20]</color>
+}
+
+code 1001
+{
+This training center's for beginners,
+douchebag. What you want to show how bad
+you are by going in and smacking around a
+bunch of little critters? Get the f8ck out of
+here.
+
+<color=fdb602>[Req. Level: 5~20]</color>
+}
+
+code 1100
+{
+How in the holy hell did you manage to fill up
+your inventory already?  
+Get your sh*t together, organize your
+inventory, drop something, sell something,
+stash something, and come back. Retard.  
+}
+
+code 10000
+{
+Sure you're ready for hell, soldier?  
+Once you go in, there's no coming out until you
+kill the last boss. There won't be any potions
+to buy in there.
+No respite, no help, no wait out but on your
+feet or in a hundred bloody little f8cking pieces.
+You've got to kill 50 Argamas to pass the gate 
+Alexis guards.  
+
+If you think you're gonna sweet talk him, think
+again, dumbass. I'm giving you this return
+scroll in case you're a pussy and just Can't
+make it through.
+You ready, meat?  
+
+
+
+}
+
+code 10001
+{
+I was born ready.
+}
+
+code 10002
+{
+No, I suck.
+}
+
+code 10003
+{
+I'll continue the quest.
+}
+
+code 10010
+{
+Ah, before that, there's something you ought
+to know. I'm sure you know basic fighting
+methods, but do you know how to use the 
+advanced skills?  
+
+
+
+}
+
+code 10011
+{
+Yeah, I'm not stupid.  
+}
+
+code 10012
+{
+Actually, not really.
+}
+
+code 10020
+{
+You steaming sack of zombie balls. You're not
+worth the effort it would take to spit on you.
+}
+
+code 10100
+{
+All right then, in you go, f8cko.
+
+
+
+}
+
+code 10101
+{
+Thanks.  
+}
+
+code 10200
+{
+A <color=fdb602>skill</color> is sort of like a magic; each class can
+perform its own, unique skills.
+To see what kind of skills you can use, click on
+the icon in the bottom of the screen that opens
+the <color=fdb602>character status window</color>.
+When it opens, click on the <color=fdb602>skill tab</color>.
+Do you see the skills?
+
+
+
+}
+
+code 10201
+{
+Yes, I see them.
+}
+
+code 10210
+{
+The skills displayed in <color=fdb602>grey</color> represent the skills
+you have not yet learned.
+Skills can be purchased through the <color=fdb602>skill</color>
+<color=fdb602>masters</color>.
+After purchasing the skill, open the inventory
+and right click on the skill book. The skill will
+appear in color in the skill window.
+
+
+
+}
+
+code 10211
+{
+I see.
+}
+
+code 10220
+{
+Skills are <color=fdb602>structured as a tree</color>. If the previous
+skill hasn't been learned, you cannot learn the
+next skill.
+By the way, <color=fdb602>mastery skills</color> are not used directly,
+but they need to be <color=fdb602>learned in advance</color> in order
+to use related skills.
+Once You've learned skills, drag the icons of
+those skills to the slots numbered <color=fdb602>1~9 in the</color>
+<color=fdb602>bottom of the screen</color>.
+Then, you're all set to use them.
+
+
+
+}
+
+code 10221
+{
+How do I use them?
+}
+
+code 10230
+{
+Skills will be triggered after clicking on the
+monster and pressing the <color=fdb603>corresponding</color>
+<color=fdb603>number (1~9)</color> on the keyboard.
+
+Now you can go in.
+Are you ready?
+
+
+
+}
+
+code 11000
+{
+Looks like you couldn't hack it and pussyfooted
+your way out with a return scroll. I'll let you
+back in, but only because it's my job and I
+have to. If it were up to me, I'd slam this 
+lance through your f8cking head.
+Ready to rumble?
+
+}
+
+code 12000
+{
+What the hell did you do, just run away from
+the Argamas?
+Trieste almighty, no one has any balls anymore.
+Get the f8ck away from me and don't come 
+back until You've killed 50 of those dirty
+motherf8ckers.  
+}
+
+code 20000
+{
+Not bad. Not the best I've seen, but not to
+f8cking bad at that.  
+Get your ass in there and kill the Argama Boss.  
+
+
+
+}
+
+code 20001
+{
+Right on.
+}
+
+</cate>
+
+<cate> 1072
+code 11
+{
+Second Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Second Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+Kill the <color=fdb602>Argama Boss </color>in this <color=fdb602>training center</color> and 
+come back to <color=fdb602>Benjamin</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/1 Argama Boss.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Rhombus (Phy Atk +5)</color>
+<color=00ff00>Pyramid (Mag Atk +4)</color>
+<color=00ff00>Merial (Def +3)</color>
+<color=00ff00>Hexagon Necklace (Phy Atk +5)</color>
+<color=00ff00>Moonlight Collier (Mag Atk +3)</color>
+<color=00ff00>Scarlet Heart (Def +4)</color>
+}
+
+code 13
+{
+<color=c1c1ff>First Gate</color>
+
+I came to this town to learn how to kill, how to
+survive, how to make a living in this hellhole of
+a world.
+This is where the real training starts.
+
+<color=c1c1ff>Second Gate</color>
+
+I've got to turn my mind to steel and my body
+to iron if I'm going to make it through this sh*t.
+I feel like I'm going to keel over and f8cking
+minute. I'm not gonna quit, goddamn it.
+Trieste and Haran be damned, but I'm not
+going to fail.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]You've killed the Argama Boss.
+}
+
+code 1100
+{
+I Can't give you anything because your
+inventory's full. Get rid of something so I can
+give you your reward.  
+}
+
+code 10000
+{
+I'm sending you in to kill the Argama Boss. Do
+it or die. If you're not ready, prance the f8ck
+out of my face and come back when you are.  
+
+What do you say?  
+
+
+
+}
+
+code 10001
+{
+Lemme at that f8cker!
+}
+
+code 10002
+{
+No, I'm worthless.
+}
+
+code 10020
+{
+Are all the losers coming up total f8cking
+cowards like you?
+}
+
+code 11000
+{
+Looks like you couldn't hack it and pussyfooted
+your way out with a return scroll. I'll let you
+back in, but only because it's my job and I
+have to. If it were up to me, I'd slam this 
+lance through your f8cking head.
+Ready to rumble?
+}
+
+code 12000
+{
+I Can't send you through until You've killed the
+Argama Boss, tudwell. Go skin that f8cker and
+come back.  
+}
+
+code 20000
+{
+Congratulations, soldier. You're not completely
+worthless after all. Take a little something for
+your troubles.  
+
+
+
+}
+
+code 20001
+{
+Rhombus
+}
+
+code 20002
+{
+Pyramid
+}
+
+code 20003
+{
+Merial
+}
+
+code 20004
+{
+Hexagon Necklace
+}
+
+code 20005
+{
+Moonlight Collier
+}
+
+code 20006
+{
+Scarlet Heart
+}
+
+</cate>
+
+<cate> 1073
+code 11
+{
+To Next Stage
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+To Next Stage
+
+<color=c1c1ff><font=4>Details</color></font>
+You killed the Argama Boss, but that's just the 
+beginning of your trial.  
+
+Meet <color=fdb602>Bernard</color> in the next stage.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Bernard.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+
+}
+
+code 13
+{
+<color=c1c1ff>First Gate</color>
+
+I came to this town to learn how to kill, how to
+survive, how to make a living in this hellhole of
+a world.
+This is where the real training starts.
+
+<color=c1c1ff>Second Gate</color>
+
+I've got to turn my mind to steel and my body
+to iron if I'm going to make it through this sh*t.
+I feel like I'm going to keel over and f8cking
+minute. I'm not gonna quit, goddamn it.
+Trieste and Haran be damned, but I'm not
+going to fail.  
+
+<color=c1c1ff>To Next Stage</color>
+
+That was one big f8ck of a lizard. Not as hard
+to kill as I thought it'd be though.
+If the rest of this little maze isn't any harder
+than this, I'm free and clear. 
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+I Can't give you anything because your
+inventory's full. Get rid of something so I can
+give you your reward.  
+}
+
+code 10000
+{
+don't get to high on yourself, that Argama
+Boss was nothing special.
+you're about to get your ass kicked.
+Ready for the next stage?  
+
+
+
+}
+
+code 10001
+{
+You bet your ass I am.  
+}
+
+code 10002
+{
+No, I'd rather stay weak and fragile.
+}
+
+code 10020
+{
+Figures.  
+}
+
+code 11000
+{
+I thought I already sent you. How the f8ck did
+you get back here, you little sh*t?  
+
+I'll send you again.
+}
+
+code 20000
+{
+Think you're pretty badass, huh?
+Well, welcome to the sh*tstorm.
+Have fun being eaten alive by Dark Zombies.  
+
+
+
+}
+
+code 20001
+{
+I'll try, asshole.  
+}
+
+</cate>
+
+<cate> 1080
+code 1
+{
+Training 2
+}
+
+code 13
+{
+<color=c1c1ff>Third Gate</color>
+
+Those Dark Zombies weren't so tough. They sure smell like
+ass though.
+I know they're rotting corpses and all but f8ck, would just
+a little personal hygiene hurt?
+
+<color=c1c1ff>Fourth Gate</color>
+
+Holy sh*tballs did that Dark Zombie Boss reek. It was like
+someone took a dump, wrapped it in rotting meat, left it in
+the sun for a week, dipped it in sh*t, stuck a couple dead
+fish and rotten eggs in it and stuffed it up my nose.
+
+<color=c1c1ff>To Next Stage</color>
+
+Two down and I don't care how many are left to go. I'm
+invincible!
+Well, getting close anyway.
+}
+
+</cate>
+
+<cate> 1081
+code 11
+{
+Third Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Third Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+The second stage has begun.
+This time, you face Dark Zombies.
+
+Kill <color=fdb603>50 Dark Zombies </color>inside the third gate, and 
+go to <color=fdb603>Charles</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/50 Dark Zombies.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Jade Helmet</color>
+<color=00ff00>Segita Killer: Vigor Helmet</color>
+<color=00ff00>Incar Magician: Bonita Helmet</color>
+<color=00ff00>Vicious Summoner: Myst Helmet</color>
+<color=00ff00>Segnale: Lapine Helmet</color>
+<color=00ff00>Bagi Warrior: Jaguar Helmet</color>
+
+- <color=fdb602>You will be rewarded after finishing the Fourth Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Third Gate</color>
+
+Those Dark Zombies weren't so tough. They
+sure smell like ass though.
+I know they're rotting corpses and all but f8ck,
+would just a little personal hygiene hurt? 
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Dark Zombies.
+}
+
+code 201
+{
+[message]You've finished killing all Dark Zombies.
+}
+
+code 1100
+{
+I can't give you anything because your
+inventory's full. Get rid of something so I can
+give you your reward.  
+}
+
+code 10000
+{
+it's game time, gimp. Kill 50 Dark Zombies and
+report back to Charles.
+Are you prepared? You've got all your poop in
+a group?
+
+
+
+}
+
+code 10001
+{
+Hell yes, I do.
+}
+
+code 10002
+{
+No, my feces is decidedly ungrouped.  
+}
+
+code 10010
+{
+That's what I like to hear, soldier.  
+Let me ask you something. You notice anything
+weird about any of the items you picked up
+after killing something?  
+
+
+
+}
+
+code 10011
+{
+Odd?
+}
+
+code 10020
+{
+Well you better get it together, f8ckstick. The
+Pitborn will eat you alive whether you're ready
+or not.  
+}
+
+code 10100
+{
+I'm talking about the sockets on armor and
+weapons, about necklaces, rings, and gems.
+
+
+
+}
+
+code 10101
+{
+About items with sockets.
+}
+
+code 10102
+{
+About necklaces and rings
+}
+
+code 10103
+{
+About gems
+}
+
+code 10104
+{
+Okay.
+}
+
+code 10110
+{
+The holes on items are called <color=fdb603>socket holes</color>.
+<color=fdb603>Socket items</color>, which I'll explain later, can be
+inserted in weapons and armor.
+
+The number of holes on a <color=fdb603>weapon </color>is
+<color=fdb603>determined by its size</color> (the space they take up
+in the inventory), and it's the <color=fdb603>height</color> of the
+weapon that matters.
+For example, swords take up two spaces of
+width and three spaces of height. Therefore,
+the maximum number of socket holes in swords
+are 3.
+
+Not all <color=fdb603>armor</color> has socket holes. Only the <color=fdb603>helmets</color>
+and <color=fdb603>body armor</color> have sockets.
+The maximum number of socket holes on armor
+is 4.
+
+
+
+}
+
+code 10120
+{
+<color=fdb603>Necklaces</color> and <color=fdb603>rings</color> can be equipped like
+weapons and armor.
+If you open the inventory window, there are 4
+small spaces between the weapons and armor.
+You can place rings or necklaces in those
+spaces.
+The stats of rings or necklaces will be displayed
+when you place the cursor over the items.
+<color=fdb603>Necklaces</color> affect <color=fdb603>defense</color>, and <color=fdb603>rings</color> affect
+<color=fdb603>attack</color>.
+
+For example, if you equip a ring that has
+Attack+ 20, your attack capacity will increase
+by 20 points.  
+
+
+
+}
+
+code 10130
+{
+Items that look like gems are called <color=fdb603>socket</color>
+<color=fdb603>items</color>, and these items are inserted in the socket
+holes.
+If you insert a socket item in the item with
+socket holes, the attribute of that socket item
+will be applied to the <color=fdb603>weapon</color> and/or <color=fdb603>armor</color>.
+
+The socket items have various attributes of
+attack and defense. You can only insert the
+<color=fdb603>socket items </color>that increase <color=fdb603>attack</color> into <color=fdb603>weapons</color>,
+and you can only insert the <color=fdb603>socket items </color>that
+increase <color=fdb603>defense</color> into <color=fdb603>armor</color>.
+
+If you insert a socket item that has Attack + 20
+into a weapon, that weapon's attack power will
+increase by 20.
+
+Necklaces and rings can be equipped and
+unequipped whenever, but socket items cannot be
+taken out once inserted into weapons or armor.
+
+And once the socket holes of a certain item are all
+filled up with socket items, that item will begin
+to glow. Besides the increased attributes, it will
+show itself to be a mightier weapon or armor by
+appearance alone.
+
+That about covers it. You ready to go in, champ?
+
+}
+
+code 11000
+{
+Kill those zombie motherf8ckers.
+If we catch you deserting, well... let's just say
+you're not gonna walk without a limp for
+awhile.
+}
+
+code 12000
+{
+What do you mean you haven't killed all 50? If
+you haven't, then what the f8ck are you doing
+here? Go do your goddamn job and then come
+back.  
+}
+
+code 20000
+{
+I'll be damned, you actually did it.
+You're not half as big of a f8ck-up as I
+thought. Keep it up and you might just make
+something of yourself.  
+
+
+
+}
+
+code 20001
+{
+You're making me blush.  
+}
+
+</cate>
+
+<cate> 1082
+code 11
+{
+Fourth Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fourth Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+The Dark Zombie Boss awaits.
+
+Kill <color=fdb603>Dark Zombie Boss </color>inside the fourth gate, and 
+go to <color=fdb603>Daniel</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/1 Dark Zombie Boss.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Jade Helmet</color>
+<color=00ff00>Segita Killer: Vigor Helmet</color>
+<color=00ff00>Incar Magician: Bonita Helmet</color>
+<color=00ff00>Vicious Summoner: Myst Helmet</color>
+<color=00ff00>Segnale: Lapine Helmet</color>
+<color=00ff00>Bagi Warrior: Jaguar Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Third Gate</color>
+
+Those Dark Zombies weren't so tough. They sure smell like
+ass though.
+I know they're rotting corpses and all but f8ck, would just
+a little personal hygiene hurt?
+
+<color=c1c1ff>Fourth Gate</color>
+
+Holy sh*tballs did that Dark Zombie Boss reek. It was like
+someone took a dump, wrapped it in rotting meat, left it in
+the sun for a week, dipped it in sh*t, stuck a couple dead
+fish and rotten eggs in it and stuffed it up my nose.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]You've killed the Dark Zombie Boss.
+}
+
+code 1100
+{
+I can't give you anything because your
+inventory's full. Get rid of something so I can
+give you your reward.  
+}
+
+code 10000
+{
+Well, you're halfway through, sh*tstick.
+You probably thought that Argarma Boss was
+pretty tough, huh? Did you wet your little
+pants?  
+
+The Dark Zombie boss is going to make you wet
+yourself if you haven't already.
+Kill it if you can and go see Daniel.  
+
+he'll send you to the next stage with a little
+gift for your efforts, sh*tstick.  
+
+Ready?
+
+
+
+}
+
+code 10001
+{
+As I'll ever be.  
+}
+
+code 10002
+{
+Give me some more time.
+}
+
+code 10010
+{
+Watch your ass, Dark Zombie Boss will eat it
+right off. it's the most tender meat, they say.
+Not that I've tried it or anything.  
+}
+
+code 10020
+{
+What a scared little c*nt you are.
+
+}
+
+code 12000
+{
+What the hell do you want me to do for you?
+You haven't killed the Dark Zombie Boss yet.  
+}
+
+code 20000
+{
+Hell yeah. Very impressive for such a young
+soldier. I've watched that thing eat about
+twenty people just like you today. Take your
+reward.  
+
+
+
+}
+
+code 20001
+{
+Thanks.
+}
+
+</cate>
+
+<cate> 1083
+code 11
+{
+To Next Stage
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+To Next Stage
+
+<color=c1c1ff><font=4>Details</color></font>
+You've killed the Dark Zombie Boss.
+This stage is almost over.
+Dennis can send you to the next stage.
+
+Go to <color=fdb603>Dennis</color> and talk to him to go to the next 
+stage.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Dennis.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Third Gate</color>
+
+Those Dark Zombies weren't so tough. They sure smell like
+ass though.
+I know they're rotting corpses and all but f8ck, would just
+a little personal hygiene hurt?
+
+<color=c1c1ff>Fourth Gate</color>
+
+Holy sh*tballs did that Dark Zombie Boss reek. It was like
+someone took a dump, wrapped it in rotting meat, left it in
+the sun for a week, dipped it in sh*t, stuck a couple dead
+fish and rotten eggs in it and stuffed it up my nose.
+
+<color=c1c1ff>To Next Stage</color>
+
+Two down and I don't care how many are left to go. I'm
+invincible!
+Well, getting close anyway.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Your inventory's full, dipsh*t.  
+Ditch something and come back.  
+}
+
+code 10000
+{
+Are you ready to go to the next stage?
+
+
+
+}
+
+code 10001
+{
+Yes, I am.
+}
+
+code 10002
+{
+No, I'm not ready yet.
+}
+
+code 10020
+{
+Well, tell me when you are.
+}
+
+code 20000
+{
+Welcome to the last stage of the trial.
+Good luck.  
+
+
+
+}
+
+code 20001
+{
+I don't need it.  
+}
+
+</cate>
+
+<cate> 1090
+code 1
+{
+Training 3
+}
+
+code 13
+{
+<color=c1c1ff>Fifth Gate</color>
+
+Holy f8ckballs do those things ever swarm. I'm
+going to be pulling Devil Worker claws out of my
+ass for a week.  
+
+<color=c1c1ff>Sixth Gate</color>
+
+I knew I'd get through this hokey-ass trial.
+I'm the baddest motherf8cker around.  
+
+<color=c1c1ff>End of Training</color>
+
+Now it's time to go out and bring the pain. I'm
+bigger, stronger, faster, better and a bit sexier
+if I don't say so myself.  
+}
+
+</cate>
+
+<cate> 1091
+code 11
+{
+Fifth Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 3
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fifth Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+These things aren't called Devil Workers for no 
+reason. Be on your guard.  
+
+Kill <color=fdb603>50 Devil Workers </color>and go to <color=fdb603>Gabriel</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/50 Devil Workers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Full Moon Gold Necklace (Def +6)</color>
+<color=00ff01>Pristine Gold Ring (Phy Atk +10)</color>
+<color=00ff00>Pristine Indigo Ring (Mag Atk +8)</color>
+
+- <color=fdb602>You will be rewarded after finishing the Sixth Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Fifth Gate</color>
+
+Holy f8ckballs do those things ever swarm. I'm
+going to be pulling Devil Worker claws out of my
+ass for a week.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Devil Workers.
+}
+
+code 201
+{
+[message]You've finished killing Devil Workers.
+}
+
+code 1100
+{
+I Can't give you anything because your
+inventory's full. Get rid of something so I can
+give you your reward.  
+}
+
+code 10000
+{
+This is the last stage of your trial, soldier.
+These Devil Workers don't f8ck around and
+neither should you.
+If you have any comrades in arms, I
+recommend you bring 'em along.  
+
+Ready to eat some fur?
+
+
+
+}
+
+code 10001
+{
+I guess.
+}
+
+code 10002
+{
+Not quite yet.  
+}
+
+code 10010
+{
+Before you go ahead, I'll give you a brief
+explanation of the party system.
+It will be of the utmost importance as you
+travel through this treacherous world.  
+
+A Party is simply <color=fdb603> the joining of forces with</color>
+<color=fdb603>other people</color>.
+When you kill monsters in a party, all the
+members are recognized as fulfilling their duties.
+
+Let me tell you how to get a party started, no
+pun intended.
+
+
+
+}
+
+code 10011
+{
+Forming a party
+}
+
+code 10020
+{
+Well, come back when you're ready.
+}
+
+code 10100
+{
+You need to create a party in order to be in a
+party.
+it's done through the party window.
+Click on the <color=fdb603>party icon</color> on the bottom of the
+screen, or press the <color=fdb603>P key</color> to open the party
+window.
+
+Has it opened?
+
+
+
+}
+
+code 10101
+{
+Yes, it opened.
+}
+
+code 10110
+{
+When you look at the party window, there
+should be a menu that says <color=fdb603>Create Party</color>. Click
+on this button.
+
+In the <color=fdb603>pop-up window</color>, enter the <color=fdb602>party </color><color=fdb603>name</color>
+and press confirm.
+
+This is how you form a party.
+
+If you look at the bottom of the party window,
+there is an option that decides the item
+distribution method.
+<color=fdb603>Item distribution</color> is the order of acquiring items
+when the party members Kill monsters and get
+items.
+
+<color=fdb603>Basic Distribution</color>: The item will be distributed to
+the member that has inflicted most damage to
+that particular monster.
+
+<color=fdb603>Sequential Distribution</color>: The items will be
+distributed by the order in which the members
+are listed in the party window.  
+
+<color=fdb603>Free Distribution</color>: Items will be available to
+everybody in the party without priorities. First
+come, first served.
+
+<color=fdb603>Random Distribution</color>: The items will be
+distributed randomly among the party members.
+
+
+
+}
+
+code 10111
+{
+How do I invite users to be party members?
+}
+
+code 10120
+{
+Other users must be on the screen in order to
+invite them Once you click on a user, the
+<color=fdb603>interplay window</color> will pop up on the top of the
+screen.
+Clicking on the arrow on the right side of the
+window will pop up various options. Press the
+<color=fdb603>party button</color> to send the <color=fdb603>party invitation</color>
+message.
+Once that user <color=fdb603>accepts </color>the invitation, he/she
+will be <color=fdb603>registered as a member </color>in the party
+window and will be shown on the list.
+
+
+
+}
+
+code 10121
+{
+Leader appointment and quitting
+}
+
+code 10130
+{
+<color=fdb603>Leader appointment</color> can be done by clicking on
+the member you wish to appoint and clicking on
+the <color=fdb603>appoint leader button</color>.
+Then, you should see that user's name has
+turned <color=fdb603>yellow</color>.
+Once a member becomes the party leader,
+he/she can <color=fdb603>recruit</color> and <color=fdb603>expel </color>members. The
+leader can also decide on the method of item
+distribution.
+
+If you wish to expel another member, click on
+the <color=fdb603>X</color> on right side of the member in the list.
+If you wish to quit the party, click on <color=fdb603>quit party</color>
+on the bottom of the window.
+
+And that's that. Get the f8ck out of here.
+
+
+
+}
+
+code 10131
+{
+Whatever you say, pal.  
+}
+
+code 11000
+{
+you're so close, don't wimp out now, sh*tstick.
+Yeah, I heard about your nick name. It's a
+real winner.  
+}
+
+code 12000
+{
+I Can't do a goddamn thing for you if you
+haven't killed them all.
+}
+
+code 20000
+{
+I've gotta say, I'm impressed. Not much, just
+a little. But impressed nonetheless.  
+
+
+
+}
+
+code 20001
+{
+Thanks.
+}
+
+</cate>
+
+<cate> 1092
+code 11
+{
+Sixth Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 3
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Sixth Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+This is the last stage of your training here.  
+Use everything You've learned.
+
+Kill <color=fdb603>Devil Worker Boss </color> and go to <color=fdb602>Gustav</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/1 Devil Worker Boss.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Full Moon Gold Necklace (Def +6)</color>
+<color=00ff01>Pristine Gold Ring (Phy Atk +10)</color>
+<color=00ff00>Pristine Indigo Ring (Mag Atk +8)</color>
+}
+
+code 13
+{
+<color=c1c1ff>Fifth Gate</color>
+
+Holy f8ckballs do those things ever swarm. I'm
+going to be pulling Devil Worker claws out of my
+ass for a week.  
+
+<color=c1c1ff>Sixth Gate</color>
+
+I knew I'd get through this hokey-ass trial.
+I'm the baddest motherf8cker around.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]You've killed Devil Worker Boss.
+}
+
+code 1100
+{
+Come back when you have some room in your
+inventory, slick.  
+}
+
+code 10000
+{
+You've come a long way, soldier.
+don't f8ck it up now.  
+
+Ready to kill the Devil Worker Boss?
+
+
+
+}
+
+code 10001
+{
+Now or never, I guess.  
+}
+
+code 10002
+{
+Not yet.  
+}
+
+code 10010
+{
+Good luck.
+}
+
+code 10020
+{
+Do whatever it is you need to do and come
+back. If you quit now, you'll be a quitter for
+the rest of your miserable existence.  
+}
+
+code 12000
+{
+Go on, kill it!
+}
+
+code 20000
+{
+Congrats, soldier. You're one of us now. Not
+nearly as cool or proficient a killer, but one of us
+just the same.
+
+Pick a graduation present.  
+
+
+
+}
+
+code 20001
+{
+Full Moon Gold Necklace
+}
+
+code 20002
+{
+Pristine Gold Ring
+}
+
+code 20003
+{
+Pristine Indigo Ring
+}
+
+</cate>
+
+<cate> 1093
+code 11
+{
+End of Training
+}
+
+code 13
+{
+<color=c1c1ff>Fifth Gate</color>
+
+Holy f8ckballs do those things ever swarm. I'm
+going to be pulling Devil Worker claws out of my
+ass for a week.  
+
+<color=c1c1ff>Sixth Gate</color>
+
+I knew I'd get through this hokey-ass trial.
+I'm the baddest motherf8cker around.  
+
+<color=c1c1ff>End of Training</color>
+
+Now it's time to go out and bring the pain. I'm
+bigger, stronger, faster, better and a bit sexier
+if I don't say so myself.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 10000
+{
+May the light of The White Lady shine upon
+you. Let no call for aid go unanswered, let no
+scream go unheard. Will you venture out into
+the world once again?
+
+
+
+}
+
+code 10001
+{
+Yeah.
+}
+
+code 10002
+{
+I'll stay here for a while.
+}
+
+code 10020
+{
+Don't forget what You've learned here.
+}
+
+</cate>
+
+<cate> 1100
+code 1
+{
+Training 1
+}
+
+code 13
+{
+<color=c1c1ff>First Gate</color>
+
+I came to this town to learn how to kill, how to
+survive, how to make a living in this hellhole of
+a world.
+This is where the real training starts.
+
+<color=c1c1ff>Second Gate</color>
+
+I've got to turn my mind to steel and my body
+to iron if I'm going to make it through this sh*t.
+I feel like I'm going to keel over and f8cking
+minute. I'm not gonna quit, goddamn it.
+Trieste and Haran be damned, but I'm not
+going to fail.  
+
+<color=c1c1ff>To Next Stage</color> 
+
+That was one big f8ck of a lizard. Not as hard
+to kill as I thought it'd be though.
+If the rest of this little maze isn't any harder
+than this, I'm free and clear. 
+}
+
+</cate>
+
+<cate> 1101
+code 11
+{
+First Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+First Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+In order to become a soldier in Loa, everyone 
+has to go through this training.
+
+Kill <color=fdb602>50 Argamas </color>and return to <color=fdb602>Rick</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Argamas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Rhombus (Phy Atk +5)</color>
+<color=00ff00>Pyramid (Mag Atk +4)</color>
+<color=00ff00>Merial (Def +3)</color>
+<color=00ff00>Hexagon Necklace (Phy Atk +5)</color>
+<color=00ff00>Moonlight Collier (Mag Atk +3)</color>
+<color=00ff00>Scarlet Heart (Def +4)</color>
+
+- <color=fdb602>You will be rewarded after finishing the Second Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>First Gate</color>
+
+I came to this town to learn how to kill, how to
+survive, how to make a living in this hellhole of
+a world.
+This is where the real training starts.
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot start the quest because
+your level is too low.
+}
+
+code 101
+{
+You cannot enter the training center because your
+level is too high.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Argamas.
+}
+
+code 201
+{
+[message]You've finished killing Argamas.
+}
+
+code 1000
+{
+Come on, all you only need to be at Level 5 to
+come in here. You are one lazy son of a bitch.
+Do the work and come back when you're
+ready.  
+
+<color=fdb602>[Req. Level: 5-20]</color>
+}
+
+code 1001
+{
+That was one big f8ck of a lizard. Not as hard
+to kill as I thought it'd be though.
+If the rest of this little maze isn't any harder
+than this, I'm free and clear.
+
+<color=fdb602>[Req. Level: 5-20]</color>
+}
+
+code 1100
+{
+How in the holy hell did you manage to fill up
+your inventory already?  
+Get your sh*t together, organize your
+inventory, drop something, sell something,
+stash something, and come back. Retard.  
+}
+
+code 10000
+{
+Sure you're ready for hell, soldier?  
+Once you go in, there's no coming out until you
+kill the last boss. There won't be any potions
+to buy in there.
+No respite, no help, no wait out but on your
+feet or in a hundred bloody little f8cking pieces.
+You've got to kill 50 Argamas to pass the gate 
+Rick guards.  
+
+If you think you're gonna sweet talk him, think
+again, dumbass. I'm giving you this return
+scroll in case you're a pussy and just can't
+make it through.
+You ready, meat?  
+
+
+
+}
+
+code 10001
+{
+Yes, I'll go in.
+}
+
+code 10002
+{
+No, I'm not ready yet.
+}
+
+code 10003
+{
+I'll continue the quest.
+}
+
+code 10010
+{
+Ah, before that, there's something you ought
+to know. I'm sure you know basic fighting
+methods, but do you know how to use the 
+advanced skills?  
+
+
+
+}
+
+code 10011
+{
+Yeah, I'm not stupid.  
+}
+
+code 10012
+{
+Actually, not really.
+}
+
+code 10020
+{
+You steaming sack of zombie balls. You're not
+worth the effort it would take to spit on you.
+}
+
+code 10100
+{
+All right then, in you go, f8cko.
+
+
+
+}
+
+code 10101
+{
+Thanks.  
+}
+
+code 10200
+{
+A <color=fdb602>skill</color> is sort of like a magic; each class can
+perform its own, unique skills.
+To see what kind of skills you can use, click on
+the icon in the bottom of the screen that opens
+the <color=fdb602>character status window</color>.
+When it opens, click on the <color=fdb602>skill tab</color>.
+Do you see the skills?
+
+
+
+}
+
+code 10201
+{
+Yes, I see them.
+}
+
+code 10210
+{
+The skills displayed in <color=fdb602>grey</color> represent the skills
+you have not yet learned.
+Skills can be purchased through the <color=fdb602>skill</color>
+<color=fdb602>masters</color>.
+After purchasing the skill, open the inventory
+and right click on the skill book. The skill will
+appear in color in the skill window.
+
+
+
+}
+
+code 10211
+{
+I see.
+}
+
+code 10220
+{
+Skills are <color=fdb602>structured as a tree</color>. If the previous
+skill hasn't been learned, you cannot learn the
+next skill.
+By the way, <color=fdb602>mastery skills</color> are not used directly,
+but they need to be <color=fdb602>learned in advance</color> in order
+to use related skills.
+Once You've learned skills, drag the icons of
+those skills to the slots numbered <color=fdb602>1~9 in the</color>
+<color=fdb602>bottom of the screen</color>.
+Then, you're all set to use them.
+
+
+
+}
+
+code 10221
+{
+How do I use them?
+}
+
+code 10230
+{
+Skills will be triggered after clicking on the
+monster and pressing the <color=fdb603>corresponding</color>
+<color=fdb603>number (1~9)</color> on the keyboard.
+
+Now you can go in.
+Are you ready?
+
+
+
+}
+
+code 11000
+{
+Looks like you couldn't hack it and pussyfooted
+your way out with a return scroll. I'll let you
+back in, but only because it's my job and I
+have to. If it were up to me, I'd slam this 
+lance through your f8cking head.
+Ready to rumble?
+
+
+}
+
+code 12000
+{
+What the hell did you do, just run away from
+the Argamas?
+Trieste almighty, no one has any balls anymore.
+Get the f8ck away from me and don't come 
+back until you've killed 50 of those dirty
+motherf8ckers.  
+}
+
+code 20000
+{
+Not bad. Not the best I've seen, but not to
+f8cking bad at that.  
+Get your ass in there and kill the Argama Boss.  
+
+
+
+}
+
+code 20001
+{
+Right on.
+}
+
+</cate>
+
+<cate> 1102
+code 11
+{
+Second Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Second Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+Kill the <color=fdb602>Argama Boss</color> and come back to <color=fdb602>Marcel</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/1 Argama Boss.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Rhombus (Phy Atk +5)</color>
+<color=00ff00>Pyramid (Mag Atk +4)</color>
+<color=00ff00>Merial (Def +3)</color>
+<color=00ff00>Hexagon Necklace (Phy Atk +5)</color>
+<color=00ff00>Moonlight Collier (Mag Atk +3)</color>
+<color=00ff00>Scarlet Heart (Def +4)</color>
+}
+
+code 13
+{
+<color=c1c1ff>First Gate</color>
+
+I came to this town to learn how to kill, how to
+survive, how to make a living in this hellhole of
+a world.
+This is where the real training starts.
+
+<color=c1c1ff>Second Gate</color>
+
+I've got to turn my mind to steel and my body
+to iron if I'm going to make it through this sh*t.
+I feel like I'm going to keel over and f8cking
+minute. I'm not gonna quit, goddamn it.
+Trieste and Haran be damned, but I'm not
+going to fail.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]You've killed the Argama Boss.
+}
+
+code 1100
+{
+I Can't give you anything because your
+inventory's full. Get rid of something so I can
+give you your reward.  
+}
+
+code 10000
+{
+I'm sending you in to kill the Argama Boss. Do
+it or die. If you're not ready, prance the f8ck
+out of my face and come back when you are.  
+
+What do you say?  
+
+
+
+}
+
+code 10001
+{
+Lemme at that f8cker!
+}
+
+code 10002
+{
+No, I'm worthless.
+}
+
+code 10020
+{
+Are all the losers coming up total f8cking
+cowards like you?
+}
+
+code 11000
+{
+What the f8ck are you doing back out here,
+sh*tstain?
+Return scroll, I bet.  
+Well, you want to go in, right?
+}
+
+code 12000
+{
+I Can't send you through until You've killed the
+Argama Boss, tudwell. Go skin that f8cker and
+come back.  
+}
+
+code 20000
+{
+Congratulations, soldier. You're not completely
+worthless after all. Take a little something for
+your troubles.  
+
+
+
+}
+
+code 20001
+{
+Rhombus
+}
+
+code 20002
+{
+Pyramid
+}
+
+code 20003
+{
+Merial
+}
+
+code 20004
+{
+Hexagon Necklace
+}
+
+code 20005
+{
+Moonlight Collier
+}
+
+code 20006
+{
+Scarlet Heart
+}
+
+</cate>
+
+<cate> 1103
+code 11
+{
+To Next Stage
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 1
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+To Next Stage
+
+<color=c1c1ff><font=4>Details</color></font>
+You killed the Argama Boss, but it's not gonna get any
+easier, I tell you that much.
+
+Meet <color=fdb602>Paul</color> in the next stage.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Paul.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>First Gate</color>
+
+I came to this town to learn how to kill, how to
+survive, how to make a living in this hellhole of
+a world.
+This is where the real training starts.
+
+<color=c1c1ff>Second Gate</color>
+
+I've got to turn my mind to steel and my body
+to iron if I'm going to make it through this sh*t.
+I feel like I'm going to keel over and f8cking
+minute. I'm not gonna quit, goddamn it.
+Trieste and Haran be damned, but I'm not
+going to fail.  
+
+<color=c1c1ff>To Next Stage</color>
+
+That was one big f8ck of a lizard. Not as hard
+to kill as I thought it'd be though.
+If the rest of this little maze isn't any harder
+than this, I'm free and clear. 
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+I Can't give you anything because your
+inventory's full. Get rid of something so I can
+give you your reward.  
+}
+
+code 10000
+{
+don't start sucking yourself off just yet. That
+Argama Boss wasn't sh*t.
+Ready for the next stage?  
+
+
+
+}
+
+code 10001
+{
+f8ckin' A right I am.
+}
+
+code 10002
+{
+No, not yet.
+}
+
+code 10020
+{
+Come back when you grow a pair then.  
+}
+
+code 11000
+{
+You again? Did you baby out and use the
+return scroll. Fine.
+I'll send you again.  
+}
+
+code 20000
+{
+You're not so bad, soldier. That was nothing.
+Now you're going to face Mollusks. Have fun,
+meat.
+
+
+
+}
+
+code 20001
+{
+I will, dork.
+}
+
+</cate>
+
+<cate> 1110
+code 1
+{
+Training 2
+}
+
+code 13
+{
+<color=c1c1ff>Third Gate</color>
+
+Those Mollusks weren't so bad. I've had a
+harder time fighting my way out of bed.  
+
+<color=c1c1ff>Fourth Gate</color>
+
+Alright, so the Mollusk Boss was a little tougher
+than I expected.  
+I still kicked its ass.  
+
+<color=c1c1ff>To Next Stage</color>
+
+Two down and I don't care how many are left
+to go. I'm invincible!
+Well, getting close anyway.  
+}
+
+</cate>
+
+<cate> 1111
+code 11
+{
+Third Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Third Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+The Argamas were easy. Now you're going to 
+have to go at it with Mollusks. Good luck.
+
+Kill <color=fdb603>50 Mollusks </color>inside the third gate, and go to 
+<color=fdb603>Phillippe</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/50 Mollusks.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Jade Helmet</color>
+<color=00ff00>Segita Killer: Vigor Helmet</color>
+<color=00ff00>Incar Magician: Bonita Helmet</color>
+<color=00ff00>Vicious Summoner: Myst Helmet</color>
+<color=00ff00>Segnale: Lapine Helmet</color>
+<color=00ff00>Bagi Warrior: Jaguar Helmet</color>
+
+- <color=fdb602>You will be rewarded after finishing the Fourth Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Third Gate</color>
+
+Those Mollusks weren't so bad. I've had a
+harder time fighting my way out of bed.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Mollusks.
+}
+
+code 201
+{
+[message]You've finished killing all Mollusks.
+}
+
+code 1100
+{
+Your inventory's full. Get rid of something so I
+can reward you.
+}
+
+code 10000
+{
+Hey, sh*tstain. How's the soldiering business
+treating you? Liking it so far? Do you miss your
+mommy and daddy? Do you want to go home
+and cry? The next stage will test your mettle
+and we'll see what you're really made of.  
+
+You have to kill 50 Mollusks and go see Phillipe.
+Ready?
+
+
+
+}
+
+code 10001
+{
+Let's do it.
+}
+
+code 10002
+{
+Nope.
+}
+
+code 10010
+{
+That's what I like to hear, soldier.  
+Let me ask you something. You notice anything
+weird about any of the items you picked up
+after killing something?  
+
+
+
+}
+
+code 10011
+{
+Odd?
+}
+
+code 10020
+{
+It's panty-waists like you that're feeding us
+to the Pitborn.  
+}
+
+code 10100
+{
+I'm talking about the sockets on armor and
+weapons, about necklaces, rings, and gems.
+
+
+
+}
+
+code 10101
+{
+About items with sockets.
+}
+
+code 10102
+{
+About necklaces and rings
+}
+
+code 10103
+{
+About gems
+}
+
+code 10104
+{
+Okay.
+}
+
+code 10110
+{
+The holes on items are called <color=fdb603>socket holes</color>.
+<color=fdb603>Socket items</color>, which I'll explain later, can be
+inserted in weapons and armor.
+
+The number of holes on a <color=fdb603>weapon </color>is <color=fdb603>determined</color>
+<color=fdb603>by its size</color> (the space they take up in the
+inventory), and it's the <color=fdb603>height</color> of the weapon
+that matters.
+For example, swords take up two spaces of
+width and three spaces of height. Therefore,
+the maximum number of socket holes in swords
+are 3.
+
+Not all <color=fdb603>armor</color> has socket holes. Only the <color=fdb603>helmets</color>
+and <color=fdb603>body armor</color> have sockets.
+The maximum number of socket holes on armor
+is 4.
+
+
+
+}
+
+code 10120
+{
+<color=fdb603>Necklaces</color> and <color=fdb603>rings</color> can be equipped like
+weapons and armor.
+If you open the inventory window, there are 4
+small spaces between the weapons and armor.
+You can place rings or necklaces in those
+spaces.
+The stats of rings or necklaces will be displayed
+when you place the cursor over the items.
+<color=fdb603>Necklaces</color> affect <color=fdb603>defense</color>, and <color=fdb603>rings</color> affect
+<color=fdb603>attack</color>.
+
+For example, if you equip a ring that has
+Attack+ 20, your attack capacity will increase
+by 20 points.  
+
+
+
+}
+
+code 10130
+{
+Items that look like gems are called <color=fdb603>socket</color>
+<color=fdb603>items</color>, and these items are inserted in the socket
+holes.
+If you insert a socket item in the item with
+socket holes, the attribute of that socket item
+will be applied to the <color=fdb603>weapon</color> and/or <color=fdb603>armor</color>.
+
+The socket items have various attributes of
+attack and defense. You can only insert the
+<color=fdb603>socket items </color>that increase <color=fdb603>attack</color> into <color=fdb603>weapons</color>,
+and you can only insert the <color=fdb603>socket items </color>that
+increase <color=fdb603>defense</color> into <color=fdb603>armor</color>.
+
+If you insert a socket item that has Attack + 20
+into a weapon, that weapon's attack power will
+increase by 20.
+
+Necklaces and rings can be equipped and
+unequipped whenever, but socket items cannot be
+taken out once inserted into weapons or armor.
+
+And once the socket holes of a certain item are all
+filled up with socket items, that item will begin
+to glow. Besides the increased attributes, it will
+show itself to be a mightier weapon or armor by
+appearance alone.
+
+That about covers it. You ready to go in, champ?
+
+}
+
+code 11000
+{
+You've got to kill them sooner or later. You
+can't run away every time you get scared.  
+}
+
+code 12000
+{
+What the f8ck are you doing talking to me if
+you haven't killed all 50 of them? Get it done
+and come back.  
+}
+
+code 20000
+{
+You made it. Congrats.
+
+
+
+}
+
+code 20001
+{
+Thanks.
+}
+
+</cate>
+
+<cate> 1112
+code 11
+{
+Fourth Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fourth Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+Kill <color=fdb603>Mollusk Boss </color>inside the fourth gate, and go to 
+<color=fdb603>Raymond</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/1 Mollusk Boss.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Azure Knight: Jade Helmet</color>
+<color=00ff00>Segita Killer: Vigor Helmet</color>
+<color=00ff00>Incar Magician: Bonita Helmet</color>
+<color=00ff00>Vicious Summoner: Myst Helmet</color>
+<color=00ff00>Segnale: Lapine Helmet</color>
+<color=00ff00>Bagi Warrior: Jaguar Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff>Third Gate</color>
+
+Those Mollusks weren't so bad. I've had a
+harder time fighting my way out of bed.  
+
+<color=c1c1ff>Fourth Gate</color>
+
+Alright, so the Mollusk Boss was a little tougher
+than I expected.  
+I still kicked its ass.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]You've killed the Mollusk Boss.
+}
+
+code 1100
+{
+Inventory's full, jackass. Get rid of something.  
+}
+
+code 10000
+{
+You're almost halfway through your training,
+soldier. Most don't make it this far. f8ck,
+most don't make it to the damn training.  
+
+The Mollusk boss is waiting for you.
+Go on in and try not to get eaten alive. Ready?
+
+
+
+}
+
+code 10001
+{
+Ready to kick some ass!
+}
+
+code 10002
+{
+Eh, I'd rather just play video games all day.  
+}
+
+code 10010
+{
+This ain't our regular Mollusk, soldier.
+The Mollusk Boss is a bad motherf8cker. Watch
+your ass.  
+}
+
+code 10020
+{
+You snippy little c*nt. No wonder your parents
+disowned you.  
+}
+
+code 12000
+{
+What the f8ck are you doing talking to me if
+you haven't killed the Mollusk Boss yet?
+}
+
+code 20000
+{
+You killed it; big f8cking deal.
+Here's your little prize. Pfft.
+It ought to be enough just to be able to kill sh*t
+and not get in trouble for it.  
+
+
+
+}
+
+code 20001
+{
+Whatever.
+}
+
+</cate>
+
+<cate> 1113
+code 11
+{
+To Next Stage
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 2
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+To Next Stage
+
+<color=c1c1ff><font=4>Details</color></font>
+You've killed the Mollusk Boss.
+Tristan can send you to the next stage.
+
+Go to <color=fdb603>Tristan</color> and talk to him to go to the next 
+stage.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Tristan.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff>Third Gate</color>
+
+Those Mollusks weren't so bad. I've had a
+harder time fighting my way out of bed.  
+
+<color=c1c1ff>Fourth Gate</color>
+
+Alright, so the Mollusk Boss was a little tougher
+than I expected.  
+I still kicked its ass.  
+
+<color=c1c1ff>To Next Stage</color>
+
+I'm one hard-core killer, no doubt about it.
+This training isn't half as hard as I thought it'd
+be.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Your inventory is full, you imbecile.
+Make some room or I Can't give you sh*t.  
+}
+
+code 10000
+{
+Whoopdee f8cking doo, you did it.
+Want to go to the next stage or what?
+
+
+
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+No.
+}
+
+code 10020
+{
+Let me know when you are, princess.
+It's the last stage of your training.
+If you can make it through, you might just have
+a shot surviving out in the world.  
+}
+
+code 20000
+{
+Good luck. You'll need it.
+
+
+
+}
+
+code 20001
+{
+I need luck like a river needs wet.
+}
+
+</cate>
+
+<cate> 1120
+code 1
+{
+Training 3
+}
+
+code 13
+{
+<color=c1c1ff>Fifth Gate</color>
+
+Doesn't seem to matter what you do, these
+damn Cerberuses always dogpile on you. If
+I'm not careful, I'm going to end up dog food.  
+
+<color=c1c1ff>Sixth Gate</color>
+
+It wasn't so long ago that I came here. I'm
+bigger, better, stronger, faster... It was a pain
+in the ass, but it was probably worth it.  
+
+<color=c1c1ff>End of Training</color>
+
+All done. Now it's time to kick some ass, take
+some names, and get rich as hell.  
+}
+
+</cate>
+
+<cate> 1121
+code 11
+{
+Fifth Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 3
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Fifth Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+Kill <color=fdb603>50 Cerberuses</color> inside the stage, and go to 
+<color=fdb603>Benson</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/50 Cerberuses.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Full Moon Gold Necklace (Def +6)</color>
+<color=00ff01>Pristine Gold Ring (Phy Atk +10)</color>
+<color=00ff00>Pristine Indigo Ring (Mag Atk +8)</color>
+
+- <color=fdb602>You will be rewarded after finishing the Sixth Gate.</color> -
+}
+
+code 13
+{
+<color=c1c1ff>Fifth Gate</color>
+
+Doesn't seem to matter what you do, these
+damn Cerberuses always dogpile on you. If
+I'm not careful, I'm going to end up dog food.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Cerberuses.
+}
+
+code 201
+{
+[message]You've finished killing Cerberuses.
+}
+
+code 1100
+{
+I Can't give you anything because your
+inventory's full.  
+}
+
+code 10000
+{
+I recommend you get a party together before
+you go in and take on a pack of Cerberuses.
+
+Are you ready?
+
+
+
+}
+
+code 10001
+{
+Ready as I'll ever be.  
+}
+
+code 10002
+{
+Not quite yet.  
+}
+
+code 10010
+{
+Before you go ahead, I'll give you a brief
+explanation of the party system.
+It will be of the utmost importance as you travel
+through this treacherous world.  
+
+A Party is simply <color=fdb603> the joining of forces with</color>
+<color=fdb603>other people</color>.
+When you kill monsters in a party, all the
+members are recognized as fulfilling their duties.
+
+Let me tell you how to get a party started, no
+pun intended.
+
+
+
+}
+
+code 10011
+{
+Forming a party
+}
+
+code 10020
+{
+Well, come back when you're ready.
+}
+
+code 10100
+{
+You need to create a party in order to be in a
+party.
+It's done through the party window.
+Click on the <color=fdb603>party icon</color> on the bottom of the
+screen, or press the <color=fdb603>P key</color> to open the party
+window.
+
+Has it opened?
+
+
+
+}
+
+code 10101
+{
+Yes, it opened.
+}
+
+code 10110
+{
+When you look at the party window, there
+should be a menu that says <color=fdb603>Create Party</color>. Click
+on this button.
+
+In the <color=fdb603>pop-up window</color>, enter the <color=fdb602>party </color><color=fdb603>name</color>
+and press confirm.
+
+This is how you form a party.
+
+If you look at the bottom of the party window,
+there is an option that decides the item
+distribution method.
+<color=fdb603>Item distribution</color> is the order of acquiring items
+when the party members Kill monsters and get
+items.
+
+<color=fdb603>Basic Distribution</color>: The item will be distributed to
+the member that has inflicted most damage to
+that particular monster.
+
+<color=fdb603>Sequential Distribution</color>: The items will be
+distributed by the order in which the members
+are listed in the party window.  
+
+<color=fdb603>Free Distribution</color>: Items will be available to
+everybody in the party without priorities. First
+come, first served.
+
+<color=fdb603>Random Distribution</color>: The items will be
+distributed randomly among the party members.
+
+
+
+}
+
+code 10111
+{
+How do I invite users to be party members?
+}
+
+code 10120
+{
+Other users must be on the screen in order to
+invite them Once you click on a user, the
+<color=fdb603>interplay window</color> will pop up on the top of the
+screen.
+Clicking on the arrow on the right side of the
+window will pop up various options. Press the
+<color=fdb603>party button</color> to send the <color=fdb603>party invitation</color>
+message.
+Once that user <color=fdb603>accepts </color>the invitation, he/she
+will be <color=fdb603>registered as a member </color>in the party
+window and will be shown on the list.
+
+
+
+}
+
+code 10121
+{
+Leader appointment and quitting
+}
+
+code 10130
+{
+<color=fdb603>Leader appointment</color> can be done by clicking on
+the member you wish to appoint and clicking on
+the <color=fdb603>appoint leader button</color>.
+Then, you should see that user's name has
+turned <color=fdb603>yellow</color>.
+Once a member becomes the party leader,
+he/she can <color=fdb603>recruit</color> and <color=fdb603>expel </color>members. The
+leader can also decide on the method of item
+distribution.
+
+If you wish to expel another member, click on
+the <color=fdb603>X</color> on right side of the member in the list.
+If you wish to quit the party, click on <color=fdb603>quit party</color>
+on the bottom of the window.
+
+And that's that. Get the f8ck out of here.
+
+
+
+}
+
+code 10131
+{
+Whatever you say, pal.  
+}
+
+code 11000
+{
+Don't be lazy. Get back to it and use the skills
+you've learned to spray some blood on the
+shrubbery.  
+}
+
+code 12000
+{
+You haven't killed them all, what the hell do
+you expect me to do for you, chumly?
+}
+
+code 20000
+{
+You killed them. Good for you.
+
+
+
+}
+
+code 20001
+{
+Damn straight.  
+}
+
+</cate>
+
+<cate> 1122
+code 11
+{
+Sixth Gate
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Training 3
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Sixth Gate
+
+<color=c1c1ff><font=4>Details</color></font>
+This is the last stage of your training.
+
+Kill <color=fdb603>Cerberus Boss</color> inside the stage, and go to 
+<color=fdb602>Xavier</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb603>You've killed <COUNT1>/1 Cerberus Boss.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Full Moon Gold Necklace (Def +6)</color>
+<color=00ff01>Pristine Gold Ring (Phy Atk +10)</color>
+<color=00ff00>Pristine Indigo Ring (Mag Atk +8)</color>
+}
+
+code 13
+{
+<color=c1c1ff>Fifth Gate</color>
+
+Doesn't seem to matter what you do, these
+damn Cerberuses always dogpile on you. If
+I'm not careful, I'm going to end up dog food.  
+
+<color=c1c1ff>Sixth Gate</color>
+
+It wasn't so long ago that I came here. I'm
+bigger, better, stronger, faster... It was a pain
+in the ass, but it was probably worth it.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]You've killed Cerberus Boss.
+}
+
+code 1100
+{
+How are you supposed to get anything done
+carrying all that sh*t around?  
+Drop something and come back.  
+}
+
+code 10000
+{
+Ready to go in and take a shot at the Cerberus
+Boss?  
+
+
+
+}
+
+code 10001
+{
+I'll go for it.
+}
+
+code 10002
+{
+I'm not ready yet.
+}
+
+code 10010
+{
+Good luck. I promise I won't use your bones to
+make stew if you don't make it. 
+}
+
+code 10020
+{
+You're not scared are you?
+}
+
+code 12000
+{
+Kill the Cerberus Boss.  
+}
+
+code 20000
+{
+Congratulations, meat. You made it.  
+
+
+
+}
+
+code 20001
+{
+Full Moon Gold Necklace
+}
+
+code 20002
+{
+Pristine Gold Ring
+}
+
+code 20003
+{
+Pristine Indigo Ring
+}
+
+</cate>
+
+<cate> 1123
+code 11
+{
+End of Training
+}
+
+code 13
+{
+<color=c1c1ff>Fifth Gate</color>
+
+Doesn't seem to matter what you do, these
+damn Cerberuses always dogpile on you. If
+I'm not careful, I'm going to end up dog food.  
+
+<color=c1c1ff>Sixth Gate</color>
+
+It wasn't so long ago that I came here. I'm
+bigger, better, stronger, faster... It was a pain
+in the ass, but it was probably worth it.  
+
+<color=c1c1ff>End of Training</color>
+
+All done. Now it's time to kick some ass, take
+some names, and get rich as hell.  
+}
+
+code 99
+{
+[message]The maximum number of active quests given is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 10000
+{
+May the light of The White Lady shine upon
+you. Let no call for aid go unanswered, let no
+scream go unheard. Will you venture out into
+the world once again?
+
+
+
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+I'll stay here for a while.
+}
+
+code 10020
+{
+Do not forget what you have learned here.
+}
+
+</cate>
+
+<cate> 1130
+code 1
+{
+Returning
+}
+
+code 13
+{
+
+}
+
+</cate>
+
+<cate> 1131
+code 11
+{
+Continuing the Quest
+}
+
+code 13
+{
+
+}
+
+code 10000
+{
+Do you want to continue the quest?
+
+
+
+}
+
+code 10001
+{
+Yes, I'll continue.
+}
+
+</cate>
+
+<cate> 1140
+code 1
+{
+Returning
+}
+
+code 13
+{
+
+}
+
+</cate>
+
+<cate> 1141
+code 11
+{
+Continuing the Quest
+}
+
+code 13
+{
+
+}
+
+code 10000
+{
+Do you want to continue the quest?
+
+
+
+}
+
+code 10001
+{
+Yes, I'll continue.
+}
+
+</cate>
+
+<cate> 12000
+code 11
+{
+The Discharge
+}
+
+code 10000
+{
+Hope You've had enough time here to reflect
+on your actions. You paid, so I have to let you
+go. Just so you know, I don't like it one
+f8cking bit.  
+
+
+
+}
+
+code 10001
+{
+I'll bear it in mind.
+}
+
+code 20000
+{
+You've done your time. Get the hell out and
+don't let me see you back here again.  
+
+
+
+}
+
+code 20001
+{
+Chill out. I'm done with this sh*thole.
+}
+
+</cate>
+
+<cate> 13000
+code 11
+{
+Paying the Bail
+}
+
+code 100
+{
+You don't have enough dil.
+}
+
+code 200
+{
+The sentence you are trying to shorten is
+longer than the current sentence.
+}
+
+code 1000
+{
+Is this all you have?
+I can't shorten your term.
+you're just gonna have to stick it out.
+}
+
+code 2000
+{
+Just sit there quietly and reflect on your stupid
+ass self.
+}
+
+code 10000
+{
+If you do not want to wait, you can pay your
+way out. For a little dil, I can shorten your
+sentence.
+
+[<color=fdb602>The term will be decreased when </color><color=fdb601>you pay the</color>
+<color=fdb601>dil</color>.
+<color=00ff00>Warning: </color><color=fdb602>Even if the sentence you wish </color><color=fdb601>to</color>
+<color=fdb601>                shorten is longer than your current</color>
+<color=fdb602>                sentence, the dil will be paid in full</color>
+<color=fdb602>                and</color><color=fdb601> the sentence will be shortened</color>
+<color=fdb602>                accordingly.</color>)
+
+
+
+}
+
+code 10001
+{
+10 sentence pts: 10,000 DIL
+}
+
+code 10002
+{
+100 sentence pts: 100,000 DIL
+}
+
+code 10003
+{
+1000 sentence pts: 1,000,000 DIL
+}
+
+code 10004
+{
+10000 sentence pts: 10,000,000 DIL
+}
+
+code 10010
+{
+You still have <color=fdb602><CHAOTICNUM></color> sentence points
+left until you can leave this place.
+}
+
+code 20000
+{
+If you officially pay the money, I can shorten
+the term.
+If you pay the bail, I will shorten the time that
+you have to spend here.
+
+
+[<color=fdb602>The sentence will be decreased when </color><color=fdb601>you pay</color>
+<color=fdb601>the dil</color>.
+<color=00ff00>Warning: </color><color=fdb602>Even if the sentence you wish </color><color=fdb601>to</color>
+<color=fdb601>                lower is higher than your current</color>
+<color=fdb602>                sentence, the dil will be paid in full</color>
+<color=fdb601>                and the sentence will be shortened</color>
+<color=fdb602>                accordingly</color>.)
+
+
+
+}
+
+code 20001
+{
+10 sentence pts: 10,000 DIL
+}
+
+code 20002
+{
+100 sentence pts: 100,000 DIL
+}
+
+code 20003
+{
+1000 sentence pts: 1,000,000 DIL
+}
+
+code 20004
+{
+10000 sentence pts: 10,000,000 DIL
+}
+
+code 20010
+{
+You still have <color=fdb602><CHAOTICNUM></color> sentence points
+left until you can leave this place.
+}
+
+</cate>
+
+<cate> 14000
+code 11
+{
+Permission to Pass
+}
+
+code 100
+{
+You cannot pass because your level is
+too low.
+}
+
+code 1000
+{
+I can't let you pass yet because it'll be
+too much trouble for me if you die
+there.
+
+[Req. Level] <color=fdb603>Level 77</color>
+}
+
+code 10000
+{
+You're taking your life in 
+your hands if you go this 
+way, wanderer.  
+Do you still want to pass?
+
+
+
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+No.
+}
+
+</cate>
+
+

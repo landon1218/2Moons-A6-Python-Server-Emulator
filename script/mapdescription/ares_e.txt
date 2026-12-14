@@ -1,0 +1,26 @@
+block begin
+
+rc_envmap "water/skyCube=.dds"
+
+maptexturepath		MapTile\ares\
+load_map		ares_e.map
+load_object		ares_e.mol
+load_effect		ares_e.mel
+load_attribute		ares_e.mal
+
+3dcamerainfo_near	3.5	19.4 	56.7
+3dcamerainfo_far	18	20 	57.9
+3dcamerainfo_height 	1	1.5
+camera_horizontal	3.14
+ds_zfar 75
+
+ambientlightcolor		.5 .5 .5
+ambientlightintensity		.7
+directionallight_intensity	1.5
+directionallight_dir		1 3 1
+directionallight_color		1 1 1
+dirbacklight_intensity 		0
+shadelight_pos			0 0 0
+shadelight_distance		10000
+
+block end

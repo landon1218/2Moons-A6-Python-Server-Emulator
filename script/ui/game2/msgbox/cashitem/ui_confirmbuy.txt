@@ -1,0 +1,211 @@
+<window>
+	name			confirmBuy_cashItem
+	enable			true
+	visible			true
+	modal 			true
+	layer			100
+	rect			0  0 232 164
+	titlerect		0 0 216 24
+
+	<panel>
+		id		pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 232 164
+		<image>
+				key		none
+				screen	new_itemshop
+				index	15
+		</image>
+		
+		<label>
+			id			lbl_top
+			enable		true
+			visible		true
+			layer		50
+			rect		28 2 175 14
+			align		center
+			<title>
+				color		ffffffff
+				fontIndex	4
+				position	0 0	
+				text2 		900 14
+			</title>					
+		</label>
+		
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		216 3 13 13
+			sound  0
+			<image>
+				key			0
+				screen		etc_01
+				index		3
+			</image>
+			<image>
+				key			over
+				screen		etc_01
+				index		4
+			</image>
+			<image>
+				key			down
+				screen		etc_01
+				index		5
+			</image>
+		</button>
+	</panel>
+	
+	<label>
+			id			lbl_tag0
+			enable		true
+			visible		true
+			layer		60
+			rect		10 55 46 14
+			<title>
+				color		FFF4BE3D
+				fontIndex	1
+				position	0 0	
+				text2 		900 15
+			</title>
+	</label>
+	<label>
+			id			lbl_tag1
+			enable		true
+			visible		true
+			layer		60
+			rect		10 73 58 28
+			multiline		true
+			<title>
+				color		FFF4BE3D
+				fontIndex	1
+				position	0 0	
+				text2 		900 13
+			</title>
+	</label>
+	
+	<label>
+			id			multilbl_0
+			enable		true
+			visible		true
+			layer		60
+			rect		44 32 143 14
+			align 		center
+			<title>
+				color		ffffffff
+				fontIndex	3
+				position	0 0	
+			</title>
+	</label>
+
+	<label>
+			id			multilbl_1
+			enable		true
+			visible		true
+			layer		60
+			rect		71 55 143 14
+			align 		right
+			<title>
+				color		ffffffff
+				fontIndex	3
+				position	0 0	
+			</title>
+	</label>
+	<label>
+			id			multilbl_2
+			enable		true
+			visible		true
+			layer		60
+			rect		71 78 143 14
+			align 		right
+			<title>
+				color		ffffffff
+				fontIndex	3
+				position	0 0	
+			</title>
+	</label>
+	<label>
+			id			lbl_quest
+			enable		true
+			visible		true
+			layer		60
+			rect		4 110 224 14
+			align		center
+			<title>
+				color		ffffffff
+				fontIndex	0
+				position	0 0	
+				text2 		900 201
+			</title>
+	</label>
+
+	<button>
+		id		btn_yes
+		enable		true
+		visible		true
+		align 		center
+		layer		100
+		rect		37 139 57 19
+		<image>
+			key			none
+			screen		etc_01
+			index		2
+		</image>
+		<title>
+			state		none
+			color		ffb7b7b7
+			fontIndex	2
+			text2		900 101
+			position	0 3
+		</title>
+		<title>
+			state		over
+			color		ffffffff
+			fontIndex	2
+			position	0 3
+		</title>
+		<title>
+			state		down
+			color		ffb7b7b7
+			fontIndex	2
+			position	2 4
+		</title>
+	</button>	
+
+	<button>
+		id		btn_no
+		enable		true
+		visible		true
+		align 		center
+		layer		100
+		rect		138 139 57 19
+		<image>
+			key			none
+			screen		etc_01
+			index		2
+		</image>
+		<title>
+			state		none
+			color		ffb7b7b7
+			fontIndex	2
+			text2		900 102
+			position	0 3
+		</title>
+		<title>
+			state		over
+			color		ffffffff
+			fontIndex	2
+			position	0 3
+		</title>
+		<title>
+			state		down
+			color		ffb7b7b7
+			fontIndex	2
+			position	2 4
+		</title>
+	</button>	
+	
+</window>

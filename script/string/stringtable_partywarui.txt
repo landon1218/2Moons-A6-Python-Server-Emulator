@@ -1,0 +1,37 @@
+<cate> 2008 #Regarding Party War UI
+code 1
+{
+Points
+}
+
+code 2
+{
+Ranking
+}
+
+code 3
+{
+Party
+}
+
+code 4
+{
+Extra Exp.
+}
+
+code 5
+{
+Mission Result Window
+}
+
+code 6
+{
+Extra Exp. will be distributed equally to the party members.
+}
+
+code 7
+{
+Confirm
+}
+</cate>
+

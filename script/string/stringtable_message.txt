@@ -1,0 +1,3752 @@
+<cate> 30
+code 1
+{
+Please enter the character name.
+}
+
+code 2
+{
+%s cannot be used.
+}
+
+code 3
+{
+The character name has to be at least 4 characters or longer.
+}
+
+code 4
+{
+You may only use letters and numbers.
+}
+
+code 5
+{
+You cannot use blanks.
+}
+
+code 6
+{
+Character numbering failed!
+}
+
+code 7
+{
+Character registration failed!
+}
+
+code 8
+{
+Character suit info registration failed!
+}
+
+code 9
+{
+This name is already in use.
+}
+
+code 10
+{
+Banned word(s) are included in the character name.
+}
+
+code 11
+{
+Do you really wish to delete?
+}
+
+code 12
+{
+Azure Knight
+}
+
+code 13
+{
+Segita Hunter
+}
+
+code 14
+{
+Incar Magician
+}
+
+code 15
+{
+Vicious Summoner
+}
+
+code 16
+{
+1 Server
+}
+
+code 17
+{
+2 Server
+}
+
+code 18
+{
+3 Server
+}
+
+code 19
+{
+4 Server
+}
+
+code 20
+{
+5 Server
+}
+
+code 21
+{
+6 Server
+}
+
+code 22
+{
+7 Server
+}
+
+code 23
+{
+8 Server
+}
+
+code 24
+{
+9 Server
+}
+
+code 25
+{
+10 Server
+}
+
+code 26
+{
+ (Busy)
+}
+
+code 27
+{
+I agree
+}
+
+code 28
+{
+ [Complete]
+}
+
+code 29
+{
+%u in line.
+}
+
+code 30
+{
+Data error.
+}
+
+code 31
+{
+[message] Command has ben cancelled because you are too far away from the NPC.
+}
+
+code 32
+{
+Command failed.
+}
+
+code 33
+{
+[message] You cannot use it while in PVP mode.
+}
+
+code 34
+{
+Error
+}
+
+code 35 # Prohibiting channel to connect with the character of Nieta tendency
+{
+Choosing channel forbids the character with 
+Nieta tendency to approach.
+}
+
+code 50
+{
+The Exp increased by 25% from Ad-viewing
+}
+
+code 51
+{
+You cannot ust the name that you have entered.
+}
+
+code 52 #if Chinese characters or special characters were used
+{
+Chinese characters or special characters
+cannot be used.
+}
+
+</cate>
+
+<cate> 40
+code 1
+{
+HP has been recovered.
+}
+
+code 2
+{
+MP has been recovered.
+}
+
+code 3
+{
+Exp. acquired: [
+}
+
+code 4
+{
+[message] You have leveled up.
+}
+
+code 5
+{
+[message] Cannot attack the selected opponent.
+}
+
+code 6
+{
+[message] You cannot change equipments while trading.
+}
+
+code 7
+{
+Character status window ( C ) 
+}
+
+code 8
+{
+Quest ( Q ) 
+}
+
+code 9
+{
+Inventory ( I ) 
+}
+
+code 10
+{
+Party ( P ) 
+}
+
+code 11
+{
+Fishing ( L )
+}
+
+code 12
+{
+Basic system window ( ESC )
+}
+
+code 13
+{
+Help
+}
+
+code 14
+{
+Messenger ( F )
+}
+
+code 15
+{
+[message] You cannot open individual shop on this map.
+}
+
+code 16
+{
+Success!
+}
+
+code 17
+{
+Could not find selected user, failed!!!
+}
+
+code 18
+{
+Failed!!!
+}
+
+code 19
+{
+Now % people
+}
+
+code 20
+{
+Preparing the shop.
+}
+
+code 21
+{
+Now selling.
+}
+
+code 22
+{
+Cannot send the whisper.
+}
+
+code 23
+{
+The server will be ended in %d minute(s).
+}
+
+code 24
+{
+}
+
+code 25
+{
+Unknown map
+}
+
+code 26
+{
+Unknown
+}
+
+code 27
+{
+Seige
+}
+
+code 28
+{
+[message] Cannot change equipments during item reinforcement.
+}
+
+code 29
+{
+If you have changed item(s), you won't be able confirm for a moment.
+}
+
+code 30
+{
+Chat window opacity
+}
+
+code 31
+{
+Save chat history
+}
+
+code 32
+{
+Action
+}
+
+code 33
+{
+Guild ( G )
+}
+
+code 34
+{
+HP and MP have been recovered.
+}
+
+code 35
+{
+PC cafe bonus supported.
+}
+
+code 36
+{
+Skilled Battle 20%
+}
+
+code 37
+{
+[message] Cannot change equipments during socket reinforcements.
+}
+
+code 38
+{
+[message] Cannot change equipments during item repairs.
+}
+
+code 39
+{
+ You've acquired adventure points.
+}
+
+code 40
+{
+Skillful rookie warrior 25%
+}
+
+code 50 #Theme : Unusable Location
+{
+Cannot use it here.
+}
+
+code 51 #Theme : Unusable
+{
+Cannot use it now.
+}
+
+code 52 #Item : Usage
+{
+ has been used.
+}
+
+code 53 #Item : Usage
+{
+In usage
+}
+
+code 54 #Item : Usage
+{
+Dead users cannot use it.
+}
+
+code 55 #Item : Usage
+{
+Unable to use the item
+}
+
+code 56 # The item cannot be used
+{
+ You can't use this item because you are not the 
+right level.
+}
+
+code 57 # The item cannot be registered
+{
+ You can't register the item because you are not 
+the right level
+}
+
+</cate>
+
+<cate> 60
+code 15
+{
+The skill was stopped because you have insufficient item(s).
+}
+
+code 16
+{
+Skill was stopped because you have insufficient MP.
+}
+
+code 17
+{
+Skill was stopped.
+}
+
+code 18
+{
+Skill was interfered and stopped.
+}
+
+code 19
+{
+The skill was stopped because you died.
+}
+
+code 20
+{
+Insufficient MP.
+}
+
+code 21
+{
+Insufficient HP.
+}
+
+code 22
+{
+Insufficient item(s).
+}
+
+code 23
+{
+[message]Not a proper weapon type.
+}
+
+code 24
+{
+You've used the skill : [
+}
+
+code 25
+{
+You've learned the skill :  [
+}
+
+code 26
+{
+You've increased Skill level for :  [
+}
+
+code 27
+{
+An error occurred and failed registering to slot!
+}
+
+code 28
+{
+And error occurred and failed deleting from slot!
+}
+
+code 29
+{
+<center><font=4><color=00ff00>Do you wish to reset the skill points?
+<center>Skill points to be reset : <SKILLPOINT> point(s)
+<center>Remaining reset counts : <COUNT> times
+<center>Required DIL : <BUYVALUE> DIL
+}
+
+code 30
+{
+Cannot raise the level.
+}
+
+code 31
+{
+[message]Skill has been reset.
+}
+
+code 32
+{
+Cannot be reset anymore.
+}
+
+code 33
+{
+[message]There is no skill to reset.
+}
+
+code 34
+{
+[message]Cannot reset the skill.
+}
+
+code 35
+{
+<center><font=4><color=00ff00>Would you like to reset the stat points?</color></font>
+}
+
+code 36
+{
+[message]Please take off all equipments to reset.
+}
+
+code 37
+{
+[message]Stat points have been reset.
+}
+
+code 38
+{
+     You can reset stat points <color=FDB602><VALUE></color> more time(s).
+}
+
+code 39
+{
+<center>To reset stat points, it requires <DIL>DIL.
+}
+
+code 40
+{
+<center><color=FDB602>Conditoin: you need to take off all equipments.</color>
+}
+
+code 50
+{
+Skill level up
+}
+
+code 51
+{
+Do you want to spend <color=FCFC00><<SKILLPOINT>></color> skill
+points to increase the level of
+<color=FCFC00><<SKILLNAME>></color>?
+}
+
+code 52
+{
+Skill acquired.
+}
+
+code 53
+{
+Do you want to spend <color=FCFC00><<SKILLPOINT>></color> skill
+points to increase the level of
+<color=FCFC00><<SKILLNAME>></color>?
+}
+
+code 100
+{
+ Protection
+}
+
+code 101
+{
+ Destruction
+}
+
+code 102
+{
+    Dual
+}
+
+code 103
+{
+   Honor
+}
+
+code 104
+{
+   TransUp
+}
+
+code 200
+{
+    Archer
+}
+
+code 201
+{
+   Combat
+}
+
+code 202
+{
+    Support
+}
+
+code 203
+{
+  TransUp
+}
+
+code 300
+{
+   Passive
+}
+
+code 301
+{
+      Fire
+}
+
+code 302
+{
+      Ice
+}
+
+code 303
+{
+  Lightning
+}
+
+code 304
+{
+  TransUp
+}
+
+code 400
+{
+    Pets
+}
+
+code 401
+{
+  Twinblade
+}
+
+code 402
+{
+  Support
+}
+
+code 403
+{
+    Staff
+}
+
+code 404
+{
+  TransUp
+}
+
+code 500
+{
+     Heal
+}
+
+code 501
+{
+    Curse
+}
+
+code 502
+{
+    Blood
+}
+
+code 503
+{
+  TransUp
+}
+
+code 600
+{
+Martial Arts
+}
+
+code 601
+{
+   Spirit
+}
+
+code 602
+{
+   TransUp
+}
+
+</cate>
+
+<cate> 70
+code 1
+{
+ has resigned from the party.
+}
+
+code 2
+{
+ has been kicked out of the party.
+}
+
+code 3
+{
+ became the party leader.
+}
+
+code 4
+{
+Party name changed into %.
+}
+
+code 5
+{
+[Party invite failure] Cannot find the user.
+}
+
+code 6
+{
+[Party invite failure] You are not the current leader.
+}
+
+code 7
+{
+[Party invite failure] The invitee is changing the zone.
+}
+
+code 8
+{
+[Party invite failure] The invitee is already in another party.
+}
+
+code 9
+{
+ cannot accept party invitation because he/she is busy.
+}
+
+code 10
+{
+ has declined the party invitation.
+}
+
+code 11
+{
+ has joined your party.
+}
+
+code 12
+{
+Inviting %'s to the party.
+}
+
+code 13
+{
+Party member 
+}
+
+code 14
+{
+ [
+}
+
+code 15
+{
+Party item distribution method has been set to 
+}
+
+code 16
+{
+Standard
+}
+
+code 17
+{
+Sequential
+}
+
+code 18
+{
+Free
+}
+
+code 19
+{
+Random
+}
+
+code 20
+{
+
+}
+
+code 21
+{
+All of party member's inventories are full.
+}
+
+code 22
+{
+Cannot give the selected item to the party member.
+}
+
+code 23
+{
+Cannot pick up the item.
+}
+
+code 24
+{
+All of party member's inventories are full.
+}
+
+code 25
+{
+Cannot pick up the DIL.
+}
+
+code 26
+{
+Would you like the quit current party?
+}
+
+code 27
+{
+Party name
+}
+
+code 28
+{
+Select the party member to entrust the leadership.
+}
+
+code 29
+{
+ has invited you to his/her party.
+}
+
+code 30
+{
+Would you like to disband your party?
+}
+
+code 31
+{
+ is not receiving party invitations; the party invitation was cancelled.
+}
+
+code 32
+{
+Form party
+}
+
+code 33
+{
+Confirm
+}
+
+code 34
+{
+Cancel
+}
+
+code 35
+{
+Modify party name
+}
+
+code 37
+{
+Accept
+}
+
+code 38
+{
+Decline
+}
+
+code 39
+{
+Yes
+}
+
+code 40
+{
+No
+}
+
+code 41
+{
+[Party Invitation Failure] You cannot invite other guild's member in the Siege Battle map.
+}
+
+code 42
+{
+[Party Invitation Failure] You cannot invite members inside the instance dungeon.
+}
+
+code 43
+{
+[Party Invitation Failure] You cannot add members.
+}
+
+code 44
+{
+[Party Invitation Failure] The party is full.
+}
+
+code 45
+{
+[Party Invitation Failure] Party does not exist.
+}
+
+code 46
+{
+[Party Invitation Failure] The party selected for Dead Front cannot invite party members.
+}
+
+code 47
+{
+The party selected for Dead Front cannot expel party members.
+}
+
+code 48
+{
+A member of the party selected for Dead Front cannot leave the party.
+}
+
+code 49 #insufficient pet inventory message
+{
+pet's inventory is full.
+}
+
+code 50 #Message about refusing a party invitation when it belongings to a warrior army
+{
+[Fail to invite to party] You can't invite members 
+of a battle army to a party.
+}
+
+code 51 # Party invitation malfunction: Invalid region
+{
+You can't open the party in this region.
+}
+
+code 52 # Party dismissal error
+{
+You can't dismiss the party while it is in a party 
+battle.
+}
+
+code 53 # Cannot withdraw party members
+{
+You can't withdraw members of a party while the 
+party is still active.
+}
+
+code 54 # Cannot invite party members during an active party battle
+{
+You can't participate in the party during a current 
+party battle.
+}
+
+code 55 # Cannot invite party members during an active party
+{
+[Fail to invite party] You can't invite members to 
+the party during an active party battle.
+}
+
+code 56 #Cannot invite a party
+{
+[Fail to invite a party] You cannot invite the party 
+at this time.
+}
+
+code 57
+{
+The party invitation has been cancelled because 
+the other party is performing a different task.
+}
+
+code 58
+{
+Unregistered in a party/expedition.
+}
+
+</cate>
+
+<cate> 80
+code 1
+{
+[message] Quest has been cancelled.
+}
+
+code 2
+{
+[message] Quest has started.
+}
+
+code 3
+{
+[message] Quest has ended.
+}
+
+code 4
+{
+Conversation
+}
+
+</cate>
+
+<cate> 90
+code 1
+{
+Incorrect return index %u
+}
+
+code 2
+{
+Modify return location [
+}
+
+code 3
+{
+[message] Insufficient DIL.
+}
+
+code 4
+{
+[message] Insufficient level.
+}
+
+code 5
+{
+Teleport failed
+}
+
+code 6
+{
+[message] Niete users cannot use this.
+}
+
+code 7
+{
+Drop
+}
+
+code 8
+{
+Send
+}
+
+code 9
+{
+Deposit
+}
+
+code 10
+{
+Withdraw
+}
+
+</cate>
+
+<cate> 100
+code 1
+{
+FINISH [Kick time] ([Finishing time])
+}
+
+code 2
+{
+MAXPC [Number of Max Player on field]
+}
+
+code 3
+{
+MAXPLAYER [Max Player number (including waiting users)]
+}
+
+code 4
+{
+REGEN [monster regeneration speed (percentile)]
+}
+
+code 5
+{
+NOTICE \[Announcements]\
+}
+
+code 6
+{
+EXPRATIO [exp ratio]
+}
+
+</cate>
+
+<cate> 110
+code 1
+{
+Making a trade request.
+}
+
+code 2
+{
+You've moved item(s) to the trade window.
+}
+
+code 3
+{
+You've failed moving item(s) to the trade window.
+}
+
+code 4
+{
+You've moved equipped item(s) to the trade window.
+}
+
+code 5
+{
+You've failed moving equipped item(s) to the trade window.
+}
+
+code 6
+{
+ has been acquired.
+}
+
+code 7
+{
+You cannot pick up items when dead.
+}
+
+code 8
+{
+Item does not exist.
+}
+
+code 9
+{
+[message] Item has been appointed to another user.
+}
+
+code 10
+{
+Inventory is full.
+}
+
+code 11
+{
+Item pick up failed
+}
+
+code 12
+{
+Item thrown away:  [
+}
+
+code 13
+{
+You've failed throwing item(s) away.
+}
+
+code 14
+{
+[message] You cannot throw away the quest item.
+}
+
+code 15
+{
+DIL acquired: [
+}
+
+code 16
+{
+You cannot pick up DIL when dead.
+}
+
+code 17
+{
+DIL doesn't exist.
+}
+
+code 18
+{
+[message] DIL has been appointed to another user.
+}
+
+code 19
+{
+DIL pick up failed.
+
+}
+
+code 20
+{
+DIL drop: [
+}
+
+code 21
+{
+You've failed throwing DIL away.
+}
+
+code 22
+{
+You've received the item(s).
+}
+
+code 23
+{
+Item(s) has been taken away.
+}
+
+code 24
+{
+You've received the DIL.
+}
+
+code 25
+{
+DIL has been taken away.
+}
+
+code 26
+{
+You cannot use the item with current abilities.
+}
+
+code 27
+{
+[message] Not enough DIL.
+}
+
+code 28
+{
+[message] Inventory is full.
+}
+
+code 29
+{
+Purchase failed
+}
+
+code 30
+{
+Found item :  [
+}
+
+code 31
+{
+Stored item :  [
+}
+
+code 32
+{
+You cannot store it in that place.
+}
+
+code 33
+{
+Not enough storage fee.
+}
+
+code 34
+{
+Failed calculating storage fee.
+}
+
+code 35
+{
+Failed to withdraw.
+}
+
+code 36
+{
+Failed to deposit.
+}
+
+code 37
+{
+You are already trading.
+}
+
+code 38
+{
+Already trading.
+}
+
+code 39
+{
+Cannot send trade request to self.
+}
+
+code 40
+{
+Trade request failed.
+}
+
+code 41
+{
+[message] Trade has been successfully completed.
+}
+
+code 42
+{
+[message] Trade request has been declined.
+}
+
+code 43
+{
+[message] Trade has been cancelled.
+}
+
+code 44
+{
+[message] Cannot trade because you or other's inventory is full.
+}
+
+code 45
+{
+[message] Trade failed.
+}
+
+code 46
+{
+The opponent does not exist.
+}
+
+code 47
+{
+You cannot move more DIL than the DIL you actually have..
+}
+
+code 48
+{
+trade_ask [other's ID]
+}
+
+code 49
+{
+-Magic Item-
+}
+
+code 50
+{
+-Noble Item-
+}
+
+code 51
+{
+-Divine Noble Item-
+}
+
+code 52
+{
+Durability : 100/100
+}
+
+code 53
+{
+Stats increased
+}
+
+code 54
+{
+Item exist on the cursor.
+}
+
+code 55
+{
+No space on the inventory.
+}
+
+code 56
+{
+Not enough DIL.
+}
+
+code 57
+{
+Create failed
+}
+
+code 58
+{
+Not in sale.
+}
+
+code 59
+{
+Item does not exist
+}
+
+code 60
+{
+Incorrect item info
+}
+
+code 61
+{
+You can only take out or register items
+}
+
+code 62
+{
+Could not register the item
+}
+
+code 63
+{
+Could not remove the item from the list
+}
+
+code 64
+{
+Failed to open the shop
+}
+
+code 65
+{
+It is already open
+}
+
+code 66
+{
+Could not open the shop.
+}
+
+code 67
+{
+[message] This item cannot be repaired.
+}
+
+code 68
+{
+This item does not have to be repaired.
+}
+
+code 69
+{
+This item does not have the durability to be repaired.
+}
+
+code 70
+{
+Server error
+}
+
+code 71
+{
+It is an empty space.
+}
+
+code 72
+{
+Repaired all selected equipments.
+}
+
+code 73
+{
+This item does not have to be repaired.
+}
+
+code 74
+{
+[message] Cannot repair the item because of insufficient DIL.
+}
+
+code 75
+{
+[message] Repaired all equipped equipments.
+}
+
+code 76
+{
+[message] Cannot repair the item because of insufficient DIL.
+}
+
+code 78
+{
+[message] Repaired all equipments in the inventory.
+}
+
+code 79
+{
+[message] Cannot repair the item because of insufficient DIL.
+}
+
+code 80
+{
+This item has already been requested for repair.
+
+}
+
+code 81
+{
+Repair space error.
+}
+
+code 82
+{
+Not enough repair space.
+}
+
+code 83
+{
+This item has already been deselected of repair.
+}
+
+code 84
+{
+Not enough repair space.
+}
+
+code 85
+{
+Shop Name : 
+}
+
+code 86
+{
+That item cannot be used with current abilities.
+}
+
+code 87
+{
+Insufficient DIL.
+}
+
+code 88
+{
+Purchase failed
+}
+
+code 89
+{
+Unknown
+}
+
+code 90
+{
+You have insufficient DIL. Failed to retrieve
+}
+
+code 91
+{
+The user does not exist.
+}
+
+code 92
+{
+The shop has ended.
+}
+
+code 93
+{
+The shop does not exist.
+}
+
+code 94
+{
+Cannot open the shop.
+}
+
+code 95
+{
+You cannot open a shop while taking to an NPC.
+}
+
+code 96
+{
+Cannot open the shop.
+}
+
+code 97
+{
+You may open the shop only when you're standing.
+}
+
+code 98
+{
+'s Shop
+}
+
+code 99
+{
+[message] Quest item cannot be registered.
+}
+
+code 100
+{
+The item cannot be registered.
+}
+
+code 101
+{
+Quantities exceeded.
+}
+
+code 102
+{
+[message] Cannot trade more than 100,000,000 DIL.
+}
+
+code 103
+{
+The selected item does not exist.
+}
+
+code 104
+{
+[message] You cannot register item(s) while selling.
+}
+
+code 105
+{
+The shop is not open.
+}
+
+code 106
+{
+%s' item has been sold.
+}
+
+code 107
+{
+Failed to retrieve
+}
+
+code 108
+{
+[message] You can only open in Braiken or Loa.
+}
+
+code 109
+{
+Preparing the shop.
+}
+
+code 110
+{
+Selling.
+}
+
+code 111
+{
+Price
+}
+
+code 112
+{
+It is not a periodic item.
+}
+
+code 113
+{
+Usage time ended for : [<NAME>]
+}
+
+code 114
+{
+Mount can't be throwed away.
+}
+
+code 115
+{
+Quantity
+}
+
+code 116
+{
+Would you like to fortify the item?
+}
+
+code 117
+{
+Price
+}
+
+code 118
+{
+You can not take more than 1,000,000,000 DIL.
+}
+
+code 119
+{
+Periodic items cannot be sold to the shop.
+}
+
+code 120
+{
+Party name
+}
+
+code 121
+{
+Announcement
+}
+
+code 122
+{
+Send
+}
+
+code 123
+{
+Erase all
+}
+
+code 124
+{
+Exit
+}
+
+code 125
+{
+Transport
+}
+
+code 126
+{
+Return
+}
+
+code 127
+{
+User info
+}
+
+code 128
+{
+[message] Niete users cannot use this.
+}
+
+code 129
+{
+Not enough DIL to deposit.
+}
+
+code 130
+{
+Maximum amount of DIL for deposit exceeded.
+}
+
+code 131
+{
+You can purchase right away
+with right-click.
+}
+
+code 132
+{
+Trade request has been declined because the user is busy.
+}
+
+code 133
+{
+Trade request has been declined because the user is not accepting trade requests.
+}
+
+code 134
+{
+[message] Personal items cannot be thrown out.
+}
+
+code 135
+{
+[message] Quest items cannot be traded.
+}
+
+code 136
+{
+[message] Personal items cannot be traded.
+}
+
+code 137
+{
+[message] Personal items cannot be registered.
+}
+
+code 138
+{
+This item is already registered in the trading 
+window.
+}
+
+code 140
+{
+Items cannot be distributed because the inventories of all party members are full.
+}
+
+code 141
+{
+The user to receive item does not exist in the party.
+}
+
+code 142
+{
+No user to receive the item.
+}
+
+code 143
+{
+Items cannot be distributed because the inventory is full.
+}
+
+code 144
+{
+'s inventory is full and the item cannot be delivered.
+}
+
+code 145
+{
+Items cannot be distributed because you are too far from the party.
+}
+
+code 146
+{
+ is too far from the party and item cannot be distributed.
+}
+
+code 147
+{
+Item cannot be distributed because you are dead.
+}
+
+code 148
+{
+is dead and item cannot be delivered.
+}
+
+code 149
+{
+Incorrect input.
+}
+
+code 150
+{
+Failed to check the mail.
+}
+
+code 151
+{
+Mail does not exist.
+}
+
+code 152
+{
+Error when checking the mail
+}
+
+code 153
+{
+Update error
+}
+
+code 154
+{
+No mail.
+}
+
+code 155
+{
+Cannot be changed
+}
+
+code 156
+{
+No attachment.
+}
+
+code 157
+{
+Failed to create a list of deleted mails.
+}
+
+code 158
+{
+Failed to delete mails.
+}
+
+code 159
+{
+Failed to access mailbox list.
+}
+
+code 160
+{
+Cannot delete the mail because there is an attachment.
+}
+
+code 161
+{
+Cannot delete the mail because DIL is attached.
+}
+
+code 162
+{
+%d Days
+}
+
+code 163
+{
+Total mail : %d , unread mail : %d
+}
+
+code 164
+{
+%d hour %d minute
+}
+
+code 165
+{
+Unread mail %d
+You can check your mail at the mailbox.
+}
+
+code 166
+{
+has come up.
+}
+
+code 167
+{
+ has been removed.
+}
+
+code 168
+{
+ DIL became
+}
+
+code 169
+{
+ DIL.
+}
+
+code 170
+{
+You have no DIL to receive.
+}
+
+code 172
+{
+Item purchase completed
+}
+
+code 173
+{
+Insufficient Deka
+}
+
+code 175
+{
+Insufficient inventory space
+}
+
+code 180
+{
+Throw away the item
+}
+
+code 188
+{
+Master's Mistake
+}
+
+code 189
+{
+Regrowth of Strength
+}
+
+code 190
+{
+Purchase
+}
+
+code 191
+{
+Cancel
+}
+
+code 192
+{
+Confirm
+}
+
+code 193
+{
+Drop
+}
+
+code 194
+{
+<NAME>'s stats will be reset to that of level one.\\Current <NAME> stats:   <VALUE>
+}
+
+code 195
+{
+After usage <NAME> stats:    <POWER>\\Remaining stats after usage:   <VALUE>
+}
+
+code 196
+{
+Since remaining stats reset count is 0\\Master's Mistake item has no effect\\therefore cannot be used.
+}
+
+code 197
+{
+Stats reset count will be decreased as following.
+}
+
+code 198
+{
+Current remaining stats reset count: <CUR_NUM>\\Remaining stats reset count after usage: <POST_NUM>
+}
+
+code 199
+{
+The item will be automatically deleted when thrown away.\\Do you wish to throw it away?
+}
+
+code 200
+{
+There is not enough remaining Deka\\ item cannot be purchased.
+}
+
+code 205
+{
+There is not enough space in inventory\\item cannot be purchased.
+}
+
+code 209
+{
+Dividing the Forbidden
+}
+
+code 210
+{
+Socket stones will be extracted from the selected item.
+}
+
+code 211
+{
+Warning : After extraction, selected item will be destroyed and be deleted.
+}
+
+code 212
+{
+You cannot sell items because you have too much DIL.
+}
+
+code 213
+{
+Item cannot be sold.
+}
+
+code 214
+{
+Regrowth of Dexterity
+}
+
+code 215
+{
+Regrowth of Strength
+}
+
+code 216
+{
+Regrowth of Spirit
+}
+
+code 231
+{
+Unread Mail: %d
+}
+
+code 236
+{
+Do you wish to use Backpack of Adventurers?\ A 5*10 size inventory will be added when used.
+}
+
+code 237
+{
+Remaining usage: <VALUE> 
+}
+
+code 238
+{
+Backpack of Adventurers
+}
+
+code 239
+{
+Backpack of Adventurers can be used maximum twice\Since you have already used it twice\you cannot use it anymore.
+}
+
+code 250
+{
+Do you wish to use the portal scroll?
+}
+
+code 251
+{
+Do you wish to use the portal?
+}
+
+code 252
+{
+Portal Scroll
+}
+
+code 253
+{
+Portal
+}
+
+code 255
+{
+Portal Scroll remaining time : <TIME>
+}
+
+code 256
+{
+Do you wish to use the Guild of Glory?
+}
+
+code 257
+{
+Guild of Glory
+}
+
+code 259
+{
+You cannot use the Return Scroll in this map.
+}
+
+code 260
+{
+You cannot request duels in this map.
+}
+
+code 261
+{
+You cannot use the portal in this map.
+}
+
+code 262
+{
+Strength
+}
+
+code 263
+{
+Heart
+}
+
+code 264
+{
+Dexterity
+}
+
+code 265
+{
+Spirit
+}
+
+code 266
+{
+You cannot possess more than 1,000,000,000 DIL. 
+}
+
+code 267
+{
+The sum of possessed DIL and selling price on the individual shop cannot be more than 1,000,000,000 DIL.
+}
+
+code 268
+{
+The sum of possessed DIL and amount of DIL withdrawing from Stash cannot be more than 1,000,000,000 DIL.
+}
+
+code 269
+{
+1000000000
+}
+
+code 270
+{
+The selected item can only
+be purchased once.
+}
+
+code 271
+{
+[message]You cannot use a character that is in battle mode.
+}
+
+code 272
+{
+[message]A user in battle mode cannot use it.
+}
+
+code 273
+{
+Insufficient Contribution Pts
+}
+
+code 274
+{
+You cannot purchase it because of low 
+Contribution Pts.
+}
+
+code 275 #when usage has expires for Storage Holder's Dream
+{
+You could use Storage Holder's Dream at 
+maximum twice. \Since you have used it twice, 
+you may not use it again.
+}
+
+code 276 #when the user attempts to use Storage Holder's Dream
+{
+Would you like to use Storage Holder's Dream? 
+Once used, a 10*10 storage will be added.
+}
+
+code 277 #message window title
+{
+Storage Holder's Dream
+}
+
+code 278 #PET
+{
+You do not have any pets.
+}
+
+code 279 #PET
+{
+You have not summoned any pet.
+}
+
+code 280 #PET
+{
+The pet is in sleep.
+}
+
+code 281 #PET
+{
+You cannot receive the item because your pet's 
+inventory is insufficient.
+}
+
+code 282 #PET
+{
+The item cannot be delivered because the pet's 
+inventory is insufficient.
+}
+
+code 283
+{
+You cannot open an individual shop during PVP.
+}
+
+code 284
+{
+You already possess that item.
+}
+
+code 285
+{
+Control type is changed to type A.
+}
+
+code 286
+{
+Control type is changed to type B.
+
+}
+
+code 287
+{
+Current control type is type A.
+
+}
+
+code 288
+{
+Current control type is type B.
+
+}
+
+code 289
+{
+Changing character name
+}
+
+code 290
+{
+Applying for name change
+}
+
+code 291
+{
+Canceling the name change
+}
+
+code 292
+{
+<NAME>
+}
+
+code 293
+{
+Lv <VALUE> <CLASS>
+}
+
+code 294
+{
+Region of character's position
+}
+
+code 295
+{
+Input the new character name
+}
+
+code 296
+{
+Azure knight
+}
+
+code 297
+{
+Segita hunter
+}
+
+code 298
+{
+Incar magician
+}
+
+code 299
+{
+The vicious summoner
+}
+
+code 300
+{
+Segnale
+}
+
+code 301
+{
+Bagi warrior
+}
+
+code 302
+{
+Checking a character's name change
+}
+
+code 303
+{
+Will you change your character's name?
+}
+
+code 304
+{
+This can't be used while participating in a 
+party/expedition/guild.
+}
+
+code 305
+{
+This can't be used with a friend in your active 
+friends list
+}
+
+code 306
+{
+This is a different input name.
+}
+
+code 307
+{
+ID has been changed.
+}
+
+code 308
+{
+this belongs to guild, a friend, a party and an 
+expedition.
+}
+
+code 309
+{
+You have an active friend.
+}
+
+code 310
+{
+You have successfully joined the guild.
+}
+
+code 311
+{
+You have successfully joined a party.
+}
+
+code 312
+{
+You have successfully joined an expedition.
+}
+
+code 313
+{
+This private store has been opened
+}
+
+code 314
+{
+<center>Moving to character screen.
+<center>Your new name will be applied when you reconnect.
+}
+
+code 315
+{
+This is the same character with the current name.
+}
+
+code 316
+{
+Getting on the transportation devices.
+}
+
+code 317
+{
+You can't use the portal while you are doing 
+another action.
+}
+
+code 318
+{
+The item's data is incorrect.
+}
+
+code 319
+{
+You have failed to make the item.
+}
+
+code 320
+{
+This package can't be opened because you don't 
+have enough inventory space to hold it.
+}
+
+code 321
+{
+The command failed to transmit to the server.
+}
+
+code 322
+{
+You have failed to use the item.
+}
+
+</cate>
+
+<cate> 200
+code 0
+{
+[Shop] I would like to buy/sell items.
+}
+
+code 2
+{
+[Teleport] I would like to teleport.
+}
+
+code 3
+{
+[Stash] I would like to store in the Stash.
+}
+
+code 4
+{
+[Return] Set return location
+}
+
+code 6
+{
+[Repair] I would like to repair equipments.
+}
+
+code 7
+{
+[Skill Reset] I would like to reset skill points.
+}
+
+code 8
+{
+[Create Guild] I would like to create a guild.
+}
+
+code 9
+{
+[Disband Guild] Disband my guild.
+}
+
+code 10
+{
+[Guild Emblem] Create or edit the emblem.
+}
+
+code 11
+{
+[Fortify] I would like to fortify my item.
+}
+
+code 13
+{
+[Stat Reset] I would like to reset stat points.
+}
+
+code 14
+{
+[Socket Fortify] Fortify a socket.
+}
+
+code 15
+{
+[Mail] I would like to use the mailbox.
+}
+
+code 16
+{
+[Portal] Move to the selected portal.
+}
+
+code 17
+{
+[Guild] Delete the Guild of Glory emblem.
+}
+
+code 18
+{
+[Commission] Receive a quest commission.
+}
+
+code 19
+{
+[Mission] I would like to receive a mission.
+}
+
+code 20
+{
+[Guild] Raise my guild's level.
+}
+
+code 21
+{
+[Siege Tunnel] Enter the siege map.
+}
+
+code 22
+{
+[Siege Request] Request a siege battle
+}
+
+code 23
+{
+[Siege Request] Register for a Siege Battle.
+}
+
+code 24
+{
+[Siege Time] Announce the Siege Battle time.
+}
+
+code 25
+{
+[Communicate] Communicate with Juto.
+}
+
+code 26
+{
+[Siege Info] Check the siege information.
+}
+
+code 27
+{
+[Gate Fortification] Fortify East gate
+}
+
+code 28
+{
+[Gate Fortification] Fortify West gate
+}
+
+code 29
+{
+[Gate Fortification] Fortify South gate
+}
+
+code 30
+{
+[Gate Info] Check the gate information.
+}
+
+code 32
+{
+[Siege Seal] Begin the Seal Ritual
+}
+
+code 33
+{
+[Shop] Purchase guard items
+}
+
+code 36
+{
+[Observe] Using Genoa Observer Mode
+}
+
+code 37
+{
+[Request] Request for Dead Front 1st Batch
+}
+
+code 38
+{
+[Entrance] Entering Dead Front
+}
+
+code 39
+{
+Trying to occupy the Supply Depot
+}
+
+code 40
+{
+[Observer] Using Undo Observer Mode
+}
+
+code 41
+{
+[Socket Removal] Remove a socket stone.
+}
+
+code 42 #Sky Map Teleport
+{
+[Move] Teleport to Space of Pilgrimage
+}
+
+code 44 # Making options
+{
+[Making Option] I want to make an option.
+}
+
+code 45 # Rebirth
+{
+[Rebirth] Rebirth at max level.
+}
+
+code 46 # Rebirth Info
+{
+[Rebirth Info] Check rebirth status.
+}
+
+</cate>
+
+<cate> 210
+code 1
+{
+Trade
+}
+
+code 2
+{
+Trade with
+}
+
+code 3
+{
+Confirm
+}
+
+code 4
+{
+Cancel
+}
+
+code 5
+{
+Trade Request
+}
+
+code 6
+{
+Wait for trade
+}
+
+code 7
+{
+Requesting trade...
+}
+
+code 8
+{
+has requested a trade.
+}
+
+code 9
+{
+Accept
+}
+
+code 10
+{
+Decline
+}
+
+code 11
+{
+Personal Shop
+}
+
+code 12
+{
+Shop Name
+}
+
+code 13
+{
+Income
+}
+
+code 14
+{
+DIL
+}
+
+code 15
+{
+Open
+}
+
+code 16
+{
+Close
+}
+
+code 17
+{
+Retrieve
+}
+
+code 18
+{
+Selling Price
+}
+
+code 19
+{
+Selling Price
+}
+
+code 20
+{
+Confirm
+}
+
+code 21
+{
+Sell Confirmation
+}
+
+code 22
+{
+Would you like to sell it?
+}
+
+code 23
+{
+Yes
+}
+
+code 24
+{
+No
+}
+
+code 25
+{
+Confirm Purchase
+}
+
+code 26
+{
+Would you like to buy it?
+}
+
+</cate>
+
+<cate> 220
+code 1
+{
+Delete a Character
+}
+
+code 2
+{
+<center>To delete a character,
+        please enter "<color=F4BE3D>I agree</color>"
+}
+
+code 3
+{
+Ok
+}
+
+code 4
+{
+Cancel
+}
+
+</cate>
+
+<cate> 300
+code 1
+{
+Request Trade
+}
+
+code 2
+{
+Invite to Party
+}
+
+code 3
+{
+Cancel
+}
+
+code 4
+{
+Stash
+}
+
+code 5
+{
+Inventory
+}
+
+code 6
+{
+Stats
+}
+
+code 7
+{
+Party
+}
+
+code 8
+{
+Party Name
+}
+
+code 9
+{
+Edit
+}
+
+code 10
+{
+Appoint
+}
+
+code 11
+{
+Quit Party
+}
+
+code 12
+{
+Disband
+}
+
+code 13
+{
+Create
+}
+
+</cate>
+
+<cate> 400
+code 1
+{
+Order Attack(Shift+Q) Manually order the summoned creature to attack
+}
+
+code 2
+{
+Free(Shift+W) The summoned creature will act freely
+}
+
+code 3
+{
+Assistance(Shift+3) The summoned creature will attack whomever the summoner attacks
+}
+
+code 4
+{
+Call(Shift+E) Call the creature that is far away from the summoner to come near
+}
+
+code 5
+{
+Stop(Shift+R) The summoned creature will not do anything until further order
+}
+
+code 6
+{
+Unsummon(Shift+A) Cancel summoning
+}
+
+code 30
+{
+<color=bebbff>Trigger with 0 or Num 0 key when the gauge is </color>
+<color=bebbff>100%</color>
+}
+
+</cate>
+
+<cate> 800
+code 1
+{
+Purchased %d items.
+}
+
+code 2
+{
+Chat log has been saved under Data/ChatLog folder.
+}
+
+code 3
+{
+K
+}
+
+code 4
+{
+Shouting is only available once every 10 seconds.
+}
+
+code 5
+{
+Chat log has been saved under Data/Messenger_ChatLog.
+}
+
+code 6 #display message when items were purchased individually
+{
+You have purchased the item.
+}
+
+</cate>
+
+<cate> 999
+code 1
+{
+ Monster chosen.
+}
+
+code 2
+{
+ Monster assigned.
+}
+
+code 3
+{
+ This monster has already been assigned to another user
+ You cannot select it.
+}
+
+code 4
+{
+ This monster has been assigned to another user
+ You cannot gain Exp.
+}
+
+</cate>
+
+<cate> 1000
+code 1
+{
+Requesting a trade.
+}
+
+</cate>
+
+<cate> 1001
+code 1
+{
+[message] You cannot change equipments while fortifying an item.
+}
+
+code 2
+{
+[message] Equipped weapon cannot be fortified.
+}
+
+code 3
+{
+[message] Not enough DIL.
+}
+
+code 4
+{
+[message] This item cannot be fortified anymore.
+}
+
+code 5
+{
+[message] Only weapons, armors, and fortifying stones can be used.
+}
+
+code 6
+{
+[message] Item fortification was successful.
+}
+
+code 7
+{
+[message] Item fortification failed, and the item was destroyed.
+}
+
+code 8
+{
+[message] Item with fortifying stone has been destroyed.
+}
+
+code 9
+{
+[message] Fortified item has been destroyed.
+}
+
+code 10
+{
+[message] Level of the fortified item has gone down.
+}
+
+code 11
+{
+[message] Item fortification failed.
+}
+
+code 12
+{
+[message] Item fortification failed, and the level of fortified stone has gone down to 0.
+}
+
+code 20
+{
+There will be a high chance that
+the item will be destroyed when fortifying
+an item higher than fourth level.
+Do you wish to try fortifying this item? 
+}
+
+code 21
+{
+Confirm the level info of fortifying stone item.
+}
+
+code 22
+{
+You need to first choose the item you want to fortify.
+}
+
+code 30
+{
+You need to first choose the item you want to fortify with socket.
+}
+
+code 31
+{
+[message] This item cannot be used for socket fortification.
+}
+
+code 32
+{
+[message] This is not a socket stone. Only socket items can be inserted.
+}
+
+code 33
+{
+[message] Socket fortification failed.
+}
+
+code 34
+{
+<VALUE>DIL has ben used.
+}
+
+code 35
+{
+[message] Socket fortification was successful.
+}
+
+code 36 #[Refinement] if not cash item
+{
+[message] This Deka item cannot be used for Socket Refinement.
+}
+
+code 37 #[Refinement] Maxed out
+{
+[message] It cannot be refined anymore because it reached the max value..
+}
+
+code 40 #[Removal]Index of socket item has overflown
+{
+[message] A normal process cannot be made.
+}
+
+code 41 #[Removal]no item to remove
+{
+[message] Please select the item to remove the socket stone.
+}
+
+code 42 #[Removal]if not cash item
+{
+[message] This Deka item cannot be used for socket stone removal.
+}
+
+code 43 #[Removal]if not socket or argate
+{
+[message] Only socket stones and Argates can be used for socket stone removal.
+}
+
+code 44 #[Removal]not enough money
+{
+[message] You have insufficient DIL.
+}
+
+code 45 #[Removal]no socket hole
+{
+[message] This item has no socket holes to remove any socket stones.
+}
+
+code 46 #[Removal]no socket stone in the socket hole
+{
+[message] There is no socket stone inside the socket hole.
+}
+
+code 47 #[Removal]success
+{
+[message] Succeeded in removal of socket stone.
+}
+
+code 48 #[Removal]failure
+{
+[message] Failed in removal of socket stone.
+}
+
+code 49 #[Removal]choosing an equipped item
+{
+[message] You cannot remove the socket stones on the equipment you are wearing.
+}
+
+code 50 #[Removal]equipment switch
+{
+[message] You cannot switch equipments while removing socket stones..
+}
+
+code 51 #[Removal]socket stone removal of abnormal item
+{
+[message] You cannot perform the socket stone removal on that item.
+}
+
+code 52 #[Removal]item that can't have socket stone removed
+{
+[message]You cannot remove the socket stone from this item.
+}
+
+code 53 #[refine] when user attempts to refine an item that is being equipped
+{
+[message]You cannot refine items that are being equipped.
+}
+
+code 60 #[Option] Success
+{
+[message] Congratulations. You have succeeded in making an option.
+}
+
+code 61 #[Option] The item you wish to make doesn't exist
+{
+[message] You should choose a weapon or a defensive tool first.
+}
+
+code 63 #[Option] The item can't be eliminated because there are no other options
+{
+[message] This is the item that can't be eliminated because there are no other options.
+}
+
+code 64 #[Option] The item can't be eliminated because there are no other options
+{
+[message] This is the item that can't be eliminated because there are no other options.
+}
+
+code 65 #[Option] Insufficient funds
+{
+[message] Your funds (DIL) are insufficient.
+}
+
+code 66 #[Option] You used the cash item, but if it doesn't match the region you are in,
+{
+[message]then you can't use it.
+}
+
+code 67 #[Option] You used the seat item, but if it doesn't match the region you are in,
+{
+[message]then you can't use it. 
+}
+
+code 68 #[Option] The option stone doesn't match the item's level
+{
+[message] This is an option enhancing stone, but it can't be used for the this item.
+}
+
+code 69 #[Option]  Failure that PENALTY_0 is applied 	( Option -0 )
+{
+[message]Even though you failed to make an option, the grade of option doesn't decrease.
+}
+
+code 70 #[Option]  Failure that PENALTY_1 is applied 	( Option -1 )
+{
+[message]You failed to make an option, and the grade of option decreases by one step.
+}
+
+code 71 #[Option] Failure that PENALTY_2 is applied	( Option -2 )
+{
+[message] You failed to make an option, and the grade of option decrease by two steps.
+}
+
+code 72 #[Option]You can't make an option with this item
+{
+[message]You can't make an option with this item
+}
+
+code 73 #[Option] Item priority list for making options
+{
+[message]Choose a weapon and a defensive tool first.
+}
+
+code 74 #[Option] Level of option making stone doesn't fit
+{
+[message] This option enhancing stone can't be used for the corresponding item.
+}
+
+code 75 #[Option] Item priority list for option making stone
+{
+[message]You have to choose an option enhancing stone which fits the grade of the item.
+}
+
+code 76 #[Option] Equipped item option message
+{
+[message] The equipped tool can't make an option.
+}
+
+code 77 #[Option] Invalid item
+{
+[message]You can use only a weapon, a defensive tool and an option stone.
+}
+
+</cate>
+
+<cate> 1002
+code 1
+{
+Saving game info.
+    Please wait
+}
+
+code 2
+{
+Save Game Info
+}
+
+code 3
+{
+Cancel
+}
+
+</cate>
+
+<cate> 1003
+code 1
+{
+ has attacked you.
+}
+
+code 2
+{
+ has been attacked.
+}
+
+code 3
+{
+You cannot attack.
+}
+
+code 4
+{
+ has killed you.
+}
+
+code 5
+{
+ has been killed.
+}
+
+code 6
+{
+[message] Your inclination declined and you became a Helion user.
+}
+
+code 7
+{
+[message] Your inclination increased and you became a Niete user.
+}
+
+code 8
+{
+[message] You cannot attack in a safety zone.
+}
+
+code 9
+{
+[message] You cannot attack the opponent because safety time has been applied to that user.
+}
+
+code 10
+{
+[message] During 30 seconds of safety time, you cannot attack or be attacked.
+}
+
+code 11
+{
+[message] You cannot attack during the safety time.
+}
+
+code 12 #suicide message
+{
+You have committed a suicide. :*(
+}
+
+</cate>
+
+<cate> 1004
+code 1
+{
+Independence Day
+}
+
+</cate>
+
+<cate> 1005
+code 0
+{
+- Normal : You can chat with users in the screen.
+}
+
+code 1
+{
+: The chat screen will be active when you press Enter key.
+}
+
+code 2
+{
+- Whisper : You can send whisper to desired user.
+}
+
+code 3
+{
+: Method - "[ user's ID ] [ what you want to say]
+}
+
+code 4
+{
+- Party : You can chat with your party members.
+}
+
+code 5
+{
+: Method - ;[ what you want to say]
+}
+
+code 6
+{
+- Map : You can chat with all users in the map your character is in
+}
+
+code 7
+{
+: Method - ![ what you want to say]
+}
+
+code 8
+{
+- Guild : For guild chat and whispers, they can be sent to any server location 
+}
+
+code 9
+{
+	as long as members are connected.
+}
+
+code 10
+{
+: Method - guild chat : #[ what you want to say ]
+}
+
+code 11
+{
+ Guild whisper : '[name of guild member][what you want to say]
+}
+
+code 12
+{
+You are waiting for shouting You can use it after [
+}
+
+code 13
+{
+] seconds.
+}
+
+code 14
+{
+[SLANG] can't be used.
+}
+
+code 15
+{
+To prevent scrolling, map chat with repeated text will be deleted [
+}
+
+</cate>
+
+<cate> 1008
+code 1
+{
+The user is too far away.
+}
+
+code 2
+{
+The user is already in duel.
+}
+
+code 3
+{
+Waiting for user's approval.
+}
+
+code 4
+{
+Duel request has ben cancelled.
+}
+
+code 5
+{
+] has requested a PvP duel.
+}
+
+code 6
+{
+ Points
+}
+
+code 6
+{
+]'s PvP Winning Points : 
+}
+
+code 7
+{
+The user declined the request.
+}
+
+code 8
+{
+The PvP duel will begin shortly. 
+}
+
+code 9
+{
+You have exited the allowed area for duel.
+}
+
+code 10
+{
+ second(s)
+}
+
+code 11
+{
+You won the duel!
+}
+
+code 12
+{
+You lost the duel.
+}
+
+code 13
+{
+Acquired Points :
+}
+
+code 14
+{
+Lost Points :
+}
+
+code 15
+{
+Total Points :
+}
+
+code 16
+{
+Please send the request again in 30 seconds.
+}
+
+code 17
+{
+The user is not available for duel.
+}
+
+code 18
+{
+ =VS= 
+}
+
+code 20
+{
+Application for a party battle is cancelled.
+}
+
+code 21
+{
+This player doesn't belong to a party.
+}
+
+code 22
+{
+The place of the corresponding party is not in 
+range.
+}
+
+code 23
+{
+The corresponding party is preparing for the 
+party battle.
+}
+
+code 24
+{
+The corresponding party place is refusing a party 
+battle.
+}
+
+code 25
+{
+You can't apply to an ongoing battle.
+}
+
+</cate>
+
+<cate> 1009
+code 1
+{
+End
+}
+
+code 2
+{
+Quest
+}
+
+code 3
+{
+
+}
+
+code 4
+{
+[LV 
+}
+
+code 5
+{
+] 
+}
+
+code 6
+{
+Quest Notice Window
+}
+
+code 7
+{
+Open Quest Notice Window
+}
+
+code 8
+{
+There are no new quests to be given.
+}
+
+code 9
+{
+Quests in Progress
+}
+
+code 10
+{
+Commissioned Quests
+}
+
+code 11
+{
+Quest Journal
+}
+
+code 12
+{
+Resign
+}
+
+</cate>
+
+<cate> 1010
+code 1
+{
+display dialogue-related strings
+}
+
+code 2
+{
+Job index does not match. (failed as an error)
+}
+
+code 3
+{
+The Space of Pilgrimage has not been opened.
+}
+
+code 4
+{
+NPC dialogue window open failure
+}
+
+code 5
+{
+You have moved to Space of Pilgrimage.
+}
+
+code 6
+{
+Insufficient level.
+}
+
+code 7
+{
+Insufficient money
+}
+
+code 8
+{
+UNIT value error
+}
+
+code 9
+{
+FLY value error
+}
+
+code 10
+{
+You cannot use mount in this area.
+}
+
+code 11
+{
+The Space of Pilgrimage has not opened.
+}
+
+code 12
+{
+Teleport failed
+}
+
+code 100
+{
+ Indicating of experience percentage: %.2f
+}
+
+</cate>
+
+ê

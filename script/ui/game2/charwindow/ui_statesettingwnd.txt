@@ -1,0 +1,778 @@
+<window>
+	name			stateseting
+	enable			true
+	visible			true
+	layer			100
+	rect			100 100 383 407
+	titlerect		0 0 267 24
+	modal		true
+	<panel>
+		id			pan_state
+		enable		true
+		visible		true
+		layer		103
+		rect		0 0  283 307
+		<image>
+			key		0
+			screen	state
+			index	2
+		</image>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		50
+			align		center
+			rect		109 2 80 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 30
+			</title>
+		</label>
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		267 3 13 13
+			sound  0
+			<image>
+				key		0
+				screen	etc_01
+				index	3
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	4
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	5
+			</image>
+		</button>
+		
+		<label>
+			id			lbl_tagStr
+			enable		true
+			visible		true
+			layer		101
+			rect		27 32 30 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 7
+			</title>
+		</label>
+		<label>
+			id			lbl_str
+			enable		true
+			visible		true
+			layer		101
+			rect		16 49 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<button>
+			id			btn_str_up
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		63 46 12 12
+			<image>
+				key		0
+				screen	etc_01
+				index	19
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	20
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	21
+			</image>
+			<image>
+				key		disable
+				screen	etc_01
+				index	18
+			</image>
+		</button>
+		<button>
+			id			btn_str_down
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		63 57 12 12
+			<image>
+				key		0
+				screen	etc_01
+				index	15
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	16
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	17
+			</image>
+			<image>
+				key		disable
+				screen	etc_01
+				index	14
+			</image>
+		</button>
+		
+		<label>
+			id			lbl_tagDex
+			enable		true
+			visible		true
+			layer		101
+			rect		91 32 30 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 8
+			</title>
+		</label>
+		<label>
+			id			lbl_dex
+			enable		true
+			visible		true
+			layer		101
+			rect		80 49 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<button>
+			id			btn_dex_up
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		127 46 12 12
+			<image>
+				key		0
+				screen	etc_01
+				index	19
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	20
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	21
+			</image>
+			<image>
+				key		disable
+				screen	etc_01
+				index	18
+			</image>
+		</button>
+		<button>
+			id			btn_dex_down
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		127 57 12 12
+			<image>
+				key		0
+				screen	etc_01
+				index	15
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	16
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	17
+			</image>
+			<image>
+				key		disable
+				screen	etc_01
+				index	14
+			</image>
+		</button>
+		
+		<label>
+			id			lbl_tagCon
+			enable		true
+			visible		true
+			layer		101
+			rect		155 32 30 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 9
+			</title>
+		</label>
+		<label>
+			id			lbl_con
+			enable		true
+			visible		true
+			layer		101
+			rect		144 49 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<button>
+			id			btn_con_up
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		191 46 12 12
+			<image>
+				key		0
+				screen	etc_01
+				index	19
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	20
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	21
+			</image>
+			<image>
+				key		disable
+				screen	etc_01
+				index	18
+			</image>
+		</button>
+		<button>
+			id			btn_con_down
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		191 57 12 12
+			<image>
+				key		0
+				screen	etc_01
+				index	15
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	16
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	17
+			</image>
+			<image>
+				key		disable
+				screen	etc_01
+				index	14
+			</image>
+		</button>
+		
+		<label>
+			id			lbl_tagSpr
+			enable		true
+			visible		true
+			layer		101
+			rect		219 32 30 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 10
+			</title>
+		</label>
+		<label>
+			id			lbl_spr
+			enable		true
+			visible		true
+			layer		101
+			rect		208 49 45 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<button>
+			id			btn_spr_up
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		255 46 12 12
+			<image>
+				key		0
+				screen	etc_01
+				index	19
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	20
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	21
+			</image>
+			<image>
+				key		disable
+				screen	etc_01
+				index	18
+			</image>
+		</button>
+		<button>
+			id			btn_spr_down
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		255 57 12 12
+			<image>
+				key		0
+				screen	etc_01
+				index	15
+			</image>
+			<image>
+				key		over
+				screen	etc_01
+				index	16
+			</image>
+			<image>
+				key		down
+				screen	etc_01
+				index	17
+			</image>
+			<image>
+				key		disable
+				screen	etc_01
+				index	14
+			</image>
+		</button>
+		
+		<label>
+			id			lbl_tagStatPoint
+			enable		true
+			visible		true
+			layer		101
+			align		right
+			rect		14 91 120 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 31
+			</title>
+		</label>
+		<label>
+			id			lbl_statpoint
+			enable		true
+			visible		true
+			layer		101
+			rect		138 91 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagPreview
+			enable		true
+			visible		true
+			layer		101
+			rect		100 114 83 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 32
+			</title>
+		</label>
+		<label>
+			id			lbl_tagHp
+			enable		true
+			visible		true
+			layer		101
+			align		right
+			rect		5 135 75 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 18
+			</title>
+		</label>
+		<label>
+			id			lbl_hp_before
+			enable		true
+			visible		true
+			layer		101
+			rect		78 135 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_hp_after
+			enable		true
+			visible		true
+			layer		101
+			rect		171 135 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagMp
+			enable		true
+			visible		true
+			layer		101
+			align		right
+			rect		5 154 75 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 19
+			</title>
+		</label>
+		<label>
+			id			lbl_mp_before
+			enable		true
+			visible		true
+			layer		101
+			rect		78 154 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_mp_after
+			enable		true
+			visible		true
+			layer		101
+			rect		171 154 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagShield
+			enable		true
+			visible		true
+			layer		101
+			align		right
+			rect		5 173 75 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 26
+			</title>
+		</label>
+		<label>
+			id			lbl_shield_before
+			enable		true
+			visible		true
+			layer		101
+			rect		78 173 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_shield_after
+			enable		true
+			visible		true
+			layer		101
+			rect		171 173 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagDamage
+			enable		true
+			visible		true
+			layer		101
+			align		right
+			rect		5 192 75 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 12
+			</title>
+		</label>
+		<label>
+			id			lbl_damage_before
+			enable		true
+			visible		true
+			layer		101
+			rect		78 192 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_damage_after
+			enable		true
+			visible		true
+			layer		101
+			rect		171 192 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagMagicDamage
+			enable		true
+			visible		true
+			layer		101
+			align		right
+			rect		5 211 75 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 13
+			</title>
+		</label>
+		<label>
+			id			lbl_magicdamage_before
+			enable		true
+			visible		true
+			layer		101
+			rect		78 211 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_magicdamage_after
+			enable		true
+			visible		true
+			layer		101
+			rect		171 211 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagDefense
+			enable		true
+			visible		true
+			layer		101
+			align		right
+			rect		5 230 75 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 14
+			</title>
+		</label>
+		<label>
+			id			lbl_defense_before
+			enable		true
+			visible		true
+			layer		101
+			rect		78 230 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_defense_after
+			enable		true
+			visible		true
+			layer		101
+			rect		171 230 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<label>
+			id			lbl_tagDamagerate
+			enable		true
+			visible		true
+			layer		101
+			align		right
+			rect		5 249 75 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 15
+			</title>
+		</label>
+		<label>
+			id			lbl_damagerate_before
+			enable		true
+			visible		true
+			layer		101
+			rect		78 249 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_damagerate_after
+			enable		true
+			visible		true
+			layer		101
+			rect		171 249 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		
+		<button>
+			id			btn_apply
+			enable		true
+			visible		true
+			layer		100
+			align 		center
+			rect		113 282 57 19
+			<image>
+				key			none
+				screen		etc_01
+				index		2
+			</image>
+			<title>
+				state		none
+				color		ffb7b7b7
+				fontIndex	2
+				text2		270 33
+				position	0 3
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	2
+				position	0 3
+			</title>
+			<title>
+				state		down
+				color		ffb7b7b7
+				fontIndex	2
+				position	2 4
+			</title>
+		</button>
+		
+
+		<edit>
+			id			edit_str
+			enable		true
+			visible		true
+			layer		105
+			rect		16 70 46 15
+			maxlength	5
+			font_type	2
+			input_type	2
+			align		1
+			color		ffffffff
+			multiline	false
+			ime			false
+			<image>
+				key		none
+				screen	party
+				index	6
+			</image>
+		</edit>
+		<edit>
+			id			edit_dex
+			enable		true
+			visible		true
+			layer		105
+			rect		80 70 46 15
+			maxlength	5
+			font_type	2
+			input_type	2
+			align		1
+			color		ffffffff
+			multiline	false
+			ime			false
+			<image>
+				key		none
+				screen	party
+				index	6
+			</image>
+		</edit>
+		<edit>
+			id			edit_con
+			enable		true
+			visible		true
+			layer		105
+			rect		144 70 46 15
+			maxlength	5
+			font_type	2
+			input_type	2
+			align		1
+			color		ffffffff
+			multiline	false
+			ime			false
+			<image>
+				key		none
+				screen	party
+				index	6
+			</image>
+		</edit>
+		<edit>
+			id			edit_spr
+			enable		true
+			visible		true
+			layer		105
+			rect		208 70 46 15
+			maxlength	5
+			font_type	2
+			input_type	2
+			align		1
+			color		ffffffff
+			multiline	false
+			ime			false
+			<image>
+				key		none
+				screen	party
+				index	6
+			</image>
+		</edit>
+	</panel>
+</window>

@@ -1,0 +1,12 @@
+Creature,SERVANT,,,,,,,,,,,,,
+Index,4901,,,,,,,,,,,,,
+Skeleton,Monster\pet01.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,STAND,0,Monster\pet01\pet01_stand.anim,4,1,4,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\pet01\pet01_cstand.anim,4,1,1,0,0,0,0,0,0,0,0
+0,SM_STAND,0,Monster\pet01\pet01_stand.anim,4,1,4,0,0,0,0,0,0,0,0
+0,SM_STAND,1,Monster\pet01\pet01_cstand.anim,4,1,1,0,0,0,0,0,0,0,0
+0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\pet01\pet01_walk.anim,4,1,1,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\pet01\pet01_run.anim,4,1,1,0,0,0,0,0,0,0,0

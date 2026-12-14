@@ -1,0 +1,1050 @@
+<cate> 1150
+code 1
+{
+[Lv 85] Darkness at the Desert's Edge
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Across the Desert</color></font>
+
+Carlyle is the last of all those who once guarded this
+unholy place. He is cursed with the gift of long life. It is
+good to remember that all gifts are not a great benefit.
+
+<color=c1c1ff><font=4>Key to Python Castle</color></font>
+
+Holy crap! The Pitborn here are the toughest sons of
+bitches I have ever seen. It is all I can do just to stay
+alive in this godsforsaken place. If these guys are just the
+B-squad, what the f8ck is inside the castle?
+
+<color=c1c1ff><font=4>Statues of The Six</color></font>
+
+I have tested my will against stone and I have triumphed.
+Let Baphomet tremble, for I'm coming after his ass.
+
+<color=c1c1ff><font=4>Prince of Chaos</color></font>
+
+The Prince of Chaos is toast. I whipped him like a rabid
+dog. As he died, a vision came to me of a dragon which
+flew out from his eyes.
+Where does this beast dwell?
+}
+
+</cate>
+
+<cate> 1151
+code 11
+{
+Across the Desert
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Darkness at the Desert's Edge
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Across the Desert
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Hamon</color> fears <color=fdb602>Baphomet, Prince of Chaos</color> may break the
+bonds that have held him for so many centuries. He does
+not know where this most powerful of Abaddon's mages
+may be found.
+
+Meet <color=fdb602>Carlyle</color>, at Python Castle in the <color=fdb602>southwest of Draco</color>
+<color=fdb602>Desert</color>, and see what he knows.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Carlyle.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Across the Desert</color></font>
+
+Carlyle is the last of all those who once guarded this
+unholy place. He is cursed with the gift of long life. It is
+good to remember that all gifts are not a great benefit.
+}
+
+code 100
+{
+Cannot receive the quest because your level is too
+low.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 1000
+{
+Ah, my deluded child, you have not the strength
+for such a task yet.
+
+The Draco will devour you whole.  
+
+<color=fdb602>[Req. level: 85]</color>
+}
+
+code 10000
+{
+Friend, these are sad times, and this desert is
+but
+a reminder of the forces at work in the world.
+
+Evil stirs in every corner of Haran, but here more
+than other places it thrives. It was here that the
+greatest sorcerers, magicians, summoners and
+practitioners of the dark arts engaged in the
+battle that turned this place, which once
+flourished with life, into the hellacious desert it
+is today. In the oldest of stories, this place was
+the very heart of Haran.
+
+But that is the past, and I did not mean to fall
+into the trap of history or nostalgia. At present
+we face a threat that could finish what has been
+begun. The most powerful of Abaddon's black
+mages still lives, though I know not where. What
+I do know is that he stirs. Yes, friend... he is
+even
+now testing the bonds that hold him and
+discovering that they are weakening.
+
+Baphomet, Prince of Chaos, will not much longer
+remain impotent and silent in his prison.
+
+
+
+}
+
+code 10001
+{
+And this Baphomet, is he a real baddass?
+}
+
+code 10002
+{
+You and your tall tales, old man. Get a life.
+}
+
+code 10010
+{
+Badass? You have no idea, friend. Baphomet is 
+one of the badassedest of them all. If Baphomet 
+escapes his prison, he can open the Ebon Door 
+by himself.
+
+With the wave of a finger, he can unleash
+Abaddon and all the creatures of The Abyss.
+All the old magics of Haran combined were not 
+sufficient to slay this monster, and only through
+the power of The Augur was his destruction
+kept within the bounds of the Draco.  
+
+I do not know where this horror can be found,
+but I would begin my search at the gates of 
+Python Castle, far in the southwest of this 
+desert. Find Carlyle. He is the only one who may 
+have the answers we require. 
+
+Tell him I have sent you.  
+}
+
+code 10020
+{
+The clues are there for all to see, fool. You have 
+served Haran well in the past, but apparently 
+your service has come at a price... your brain
+is addled and your will is sapped dry. 
+
+Look to the sky! Do you not see the moons?  
+I have a life... as do you. But neither of us 
+will have one long if the monster escapes
+his prison. Hurry, before it's too late.
+}
+
+code 11000
+{
+Go southwest to the gates of Python Castle.
+Carlyle will be there if he still lives.  
+}
+
+code 20000
+{
+Hamon still lives, does he? Still building the oasis
+amid the chaos? A wily old goat that one... and
+stubborn as a Braiken whore.
+
+The Draco has swallowed countless souls during
+my vigil here. For millennia have I stood and kept
+my watch... the last of the Breachguard, I
+believe, though I am not entirely sure.
+
+The Breachguard? We were chosen from among
+the elite to receive the gift of eternal life. There
+were old magics then that no longer reside in the
+consciousness of men, and such was the spell
+cast
+upon me and my few comrades.
+
+Upon us this burden was laid that we might stand
+fast at the gates of damnation, always to guard
+the land and serve the people.
+
+And I, among all of us still stand as before. We
+can be killed, as you may have guessed, but
+barring
+a blade or bolt through the heart or brain, we will
+not fall simply to the tolling of Time's bell.
+
+I am quite likely the last of us. I am the
+Breachguard. And here you come to the gates of
+Python.
+
+Do you seek entrance?
+
+
+
+}
+
+code 20001
+{
+I do.
+}
+
+</cate>
+
+<cate> 1152
+code 11
+{
+Key to Python Castle
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Darkness at the Desert's Edge
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Key to Python Castle
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>You need a key to get into Python Castle</color>. It is actually a
+necklace, but you need <color=fdb602>the souls of guards that roam</color>
+<color=fdb602>around</color> <color=fdb602>outside of Python Castle</color> to give it power.
+
+Kill <color=fdb602>100 Carbons in Python</color> and return to <color=fdb602>Carlyle</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Carbons.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Across the Desert</color></font>
+
+Carlyle is the last of all those who once guarded this
+unholy place. He is cursed with the gift of long life. It is
+good to remember that all gifts are not a great benefit.
+
+<color=c1c1ff><font=4>Key to Python Castle</color></font>
+
+Holy crap! The Pitborn here are the toughest sons of
+bitches I have ever seen. It is all I can do just to stay
+alive in this godsforsaken place. If these guys are just the
+B-squad, what the f8ck is inside the castle?
+
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 200
+{
+You've hunted <COUNT1>/100 Carbons.
+}
+
+code 201
+{
+[message]You've hunted all Carbons.
+}
+
+code 10000
+{
+Then, stranger, pass through the first gate.
+I cannot grant you entry past this point until
+you serve the ancient ritual. It is a ritual I have
+required for time out of mind, and you must 
+also pass this test.
+
+To travel anywhere past the outer court and 
+into the castle proper, you must drench
+your flesh in the blood of 100 Carbons. By
+doing this and this only, will you be granted
+access to Python Castle.  
+
+
+
+}
+
+code 10001
+{
+Make my day. 
+}
+
+code 10002
+{
+Kill? No. I'm opening a tea shop in Braiken.
+}
+
+code 10010
+{
+Return to me with your body stained in Carbon
+blood and I will give you the necklace that will
+allow you passage to the forsaken halls of
+Python Castle. 
+}
+
+code 10020
+{
+I am the Breachguard. I hold vigil. No force
+but death may move me. When you and all
+your kin have come and gone, I will be here
+still. Do as you like. It's but a blink of the eye
+and of even less importance. Tea shop? 
+Fine. Bring me a nicely brewed cup, fool.
+}
+
+code 11000
+{
+Carbons are in the outer courts of Python
+Castle. Soak yourself in their blood and come
+back to me.
+}
+
+code 20000
+{
+I can smell the blood on you, and its stain will
+never fully leave you, wanderer. You have 
+received the first initiation of the Python.
+
+Now to the real purpose of your journey. 
+The fears and suspicions of our friend Hamon 
+are quite accurate. Baphomet strains to 
+break his bonds - has done so for centuries,
+and in his struggles, he has grown not weaker,
+but more powerful while the magics that bind
+him slowly lose power.
+
+The Prince of Chaos will be held but a short time
+longer. Soon he will obtain his freedom and all
+the
+forces of The Abyss will be unleashed upon 
+Haran. Should that come to pass, we will fall
+in the most grotesque and destructive way
+possible. The screams and the blood will rend
+the fabric of space and time, and Haran will
+be no more.  
+
+
+
+}
+
+code 20001
+{
+So what chance do we have?
+}
+
+</cate>
+
+<cate> 1153
+code 11
+{
+Statues of The Six
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Darkness at the Desert's Edge
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Statues of The Six
+
+<color=c1c1ff><font=4>Details</color></font>
+You have the <color=fdb602>key to Python Castle</color>.
+Enter <color=fdb602>Python Castle</color>, seek <color=fdb602>Baphomet</color>, <color=fdb602>Prince of Chaos</color>. To
+enter his chamber, you'll need to destroy the Statues of
+The Six.
+
+You <color=00ff00><font=4>MUST</color></font> destroy <color=fdb602>the Statues of The Six in order</color>. Then,
+go to the door of <color=fdb602>Baphomet's</color> chamber.
+
+Destroy the statues in this order:
+<color=00ff00><font=4>Vanzer Easter</color></font> -> <color=00ff00><font=4>Nunvice Easter</color></font> -> <color=00ff00><font=4>Parka Easter</color></font>
+->
+<color=00ff00><font=4>Terra Easter</color></font> -> <color=00ff00><font=4>Seraphi Easter</font> </color>-><font=4> <color=00ff00>Arc Easter</color></font>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Python Gate or Hell Gate.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Across the Desert</color></font>
+
+Carlyle is the last of all those who once guarded this
+unholy place. He is cursed with the gift of long life. It is
+good to remember that all gifts are not a great benefit.
+
+<color=c1c1ff><font=4>Key to Python Castle</color></font>
+
+Holy crap! The Pitborn here are the toughest sons of
+bitches I have ever seen. It is all I can do just to stay
+alive in this godsforsaken place. If these guys are just the
+B-squad, what the f8ck is inside the castle?
+
+<color=c1c1ff><font=4>Statues of The Six</color></font>
+
+I have tested my will against stone and I have triumphed.
+Let Baphomet tremble, for I'm coming after his ass.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot receive the item(s) because your inventory
+is full.
+}
+
+code 200
+{
+[message]You destroyed Nunvice Easter.
+}
+
+code 210
+{
+[message]You need to destroy Parka Easter next.
+}
+
+code 201
+{
+[message]You destroyed Vanzer Easter.
+}
+
+code 211
+{
+[message]You need to destroy Nunvice Easter next.
+}
+
+code 202
+{
+[message]You destroyed Parka Easter.
+}
+
+code 212
+{
+[message]You need to destroy Terra Easter next.
+}
+
+code 203
+{
+[message]You destroyed Terra Easter.
+}
+
+code 213
+{
+[message]You need to destroy Seraphi Easter next.
+}
+
+code 204
+{
+[message]You destroyed Arc Easter.
+}
+
+code 205
+{
+[message]You destroyed Seraphi Easter.
+}
+
+code 215
+{
+[message]You need to destroy Arc Easter next.
+}
+
+code 206
+{
+[message]You destroyed all the statues.
+}
+
+code 1100
+{
+Your inventory is full. Get rid of something and
+come back.
+}
+
+code 10000
+{
+Hope? There is little... but some... there is
+always some hope while we still draw breath, 
+friend. 
+
+I told you before that I believed myself to be the
+last of the Breachguard, but I have lately had
+reason to believe that another one of us still
+lives, somewhere in the castle. I have felt a...
+presence. 
+
+What I will ask of you now will make little sense
+to you. You have not the perspective of one
+who has lived a thousand years and more. 
+Know only that this task will test your abilities 
+as none other has, but it is necessary. 
+
+In short, I charge you to kill The Statues of the 
+Six and then, kill Baphomet himself.  
+
+Do this. If you follow my instructions perfectly,
+you may have a chance. And then... and only
+then, will we know if I am the last.  
+
+Listen carefully, hero. You <color=00ff00><font=4>MUST</color></font> destroy
+the
+statues in order or you will certainly fail.
+
+The order to destroy them in is:
+<color=00ff00><font=4>Vanzer Easter</color></font>
+<color=00ff00><font=4>Nunvice Easter</color></font>
+<color=00ff00><font=4>Parka Easter</color></font>
+<color=00ff00><font=4>Terra Easter</color></font>
+<color=00ff00><font=4>Seraphi Easter</color></font>
+<color=00ff00><font=4>Arc Easter</color></font>.
+
+
+
+}
+
+code 10001
+{
+I'll do it, but your optimism freaks me out.
+}
+
+code 10002
+{
+I think you're a thousand years senile, old man.
+}
+
+code 10010
+{
+Take this key, and let me know when you are
+ready to go in.  
+}
+
+code 10020
+{
+I do not see with blinded vision as you who are
+doomed to a set span of life do. I have 
+patience that you will never understand, and 
+knowledge that no man alive can boast. 
+Go. Prepare yourself for this, the boldest of 
+endeavors, and return to me. I am The 
+Breachguard; I hold vigil.  
+}
+
+code 11000
+{
+Are you still here? What year is it? Ah, it doesn't
+matter. Time is a river and there is no stopping
+it. My river runs through it... endless.
+
+<color=fdb602>[Click on Carlyle and choose "Enter Python</color>
+<color=fdb602>Castle."]</color><color=808000></color>
+}
+
+code 15000
+{
+Only one who wears the Necklace of Souls can
+enter the castle. 
+
+
+
+}
+
+code 15001
+{
+Put the necklace in the gate.
+}
+
+code 16000
+{
+Only one who wears the Necklace of Souls can
+enter the castle.
+}
+
+code 20000
+{
+You... destroyer of statues, wielder of magics...
+Speak the name that curdles the mother's milk, 
+the name that maims the unborn when 
+whispered to the womb, the name that no 
+power can silence. SPEAK IT!
+
+
+
+}
+
+code 20001
+{
+Crom
+}
+
+code 20002
+{
+Baphomet
+}
+
+code 20003
+{
+Trieste
+}
+
+</cate>
+
+<cate> 1154
+code 11
+{
+Prince of Chaos
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Darkness at the Desert's Edge
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Prince of Chaos
+
+<color=c1c1ff><font=4>Details</color></font>
+Kill <color=fdb602>Baphomet</color>
+And see if there is yet another Breachguard alive inside
+the castle.
+
+Kill <color=fdb602>Baphomet</color> in his chamber, and enter the next room.
+Then talk to <color=fdb602>Sumatra Choi</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Baphomet.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Dark Eye (All resistance + 15%)</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Across the Desert</color></font>
+
+Carlyle is the last of all those who once guarded this
+unholy place. He is cursed with the gift of long life. It is
+good to remember that all gifts are not a great benefit.
+
+<color=c1c1ff><font=4>Key to Python Castle</color></font>
+
+Holy crap! The Pitborn here are the toughest sons of
+bitches I have ever seen. It is all I can do just to stay
+alive in this godsforsaken place. If these guys are just the
+B-squad, what the f8ck is inside the castle?
+
+<color=c1c1ff><font=4>Statues of The Six</color></font>
+
+I have tested my will against stone and I have triumphed.
+Let Baphomet tremble, for I'm coming after his ass.
+
+<color=c1c1ff><font=4>Prince of Chaos</color></font>
+
+The Prince of Chaos is toast. I whipped him like a rabid
+dog. As he died, a vision came to me of a dragon which
+flew out from his eyes.
+Where does this beast dwell?
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot receive the item(s) because your inventory
+is full.
+}
+
+code 201
+{
+[message]You've killed Baphomet.
+}
+
+code 10000
+{
+Baphomet...
+His name be heard; his face be seen; his mighty
+hand smash flat the living world. 
+Your devotion will be rewarded.
+Go inside and worship him.
+
+
+
+}
+
+code 10001
+{
+Go into the chamber.
+}
+
+code 10002
+{
+Look inside the castle more.
+}
+
+code 11000
+{
+Those who enter once may enter evermore.
+
+
+
+}
+
+code 11001
+{
+Go inside.
+}
+
+code 11100
+{
+Those who enter once may enter evermore.
+
+
+
+}
+
+code 11101
+{
+Go inside.
+}
+
+code 12000
+{
+The will of Chaos is broken, you may exit.
+}
+
+code 13000
+{
+The will of Chaos is broken, you may exit.
+
+
+
+}
+
+code 13001
+{
+Go past the gate.
+}
+
+code 14000
+{
+You... destroyer of statues, wielder of magics...
+Speak the name that curdles the mother's milk, 
+the name that maims the unborn when 
+whispered to the womb, the name that no 
+power can silence. SPEAK IT!
+
+
+}
+
+code 14001
+{
+Crom		
+}
+
+code 14002
+{
+Baphomet
+}
+
+code 14003
+{
+Trieste
+}
+
+code 16000
+{
+Baphomet... kill him before he breaks free!
+}
+
+code 20000
+{
+This cannot be. No mere mortal could slay the
+mighty Baphomet, the Prince of Chaos. Tell me,
+have I finally given up my mind to the ravages
+of time? Have Baphomet's minions finally driven
+all sanity from me after centuries of torment? 
+
+I am the last of the Breachguard. Surely none
+other of my comrades still stand. 
+
+Carlyle? He still lives? That stubborn fool WOULD
+be still standing, and my heart is glad of it. 
+For I am dying, at last, and will not see another
+day. Still there remains to me a little power. 
+Let me use it to send you back outside that you
+may bring news of my life, and my passing, to
+my brother. Please...
+
+
+}
+
+code 20001
+{
+Who wants to live forever? Know what I mean?
+}
+
+code 30000
+{
+Only one who wears the Necklace of Souls can
+enter the castle. 
+
+
+
+}
+
+code 30001
+{
+Go inside
+}
+
+</cate>
+
+<cate> 1160
+code 1
+{
+Going outside
+}
+
+</cate>
+
+<cate> 1161
+code 11
+{
+Going outside
+}
+
+code 1000
+{
+The name that bound me is broken.
+}
+
+code 1001
+{
+Go outside.
+}
+
+code 2000
+{
+The name that bound me is broken.
+}
+
+code 2001
+{
+Go outside.
+}
+
+code 3000
+{
+The name that bound me is broken.
+}
+
+code 3001
+{
+Go outside.
+}
+
+code 4000
+{
+The name that bound me is broken.
+}
+
+code 4001
+{
+Go outside.
+}
+
+</cate>
+
+<cate> 1170
+code 1
+{
+Progress of Quests
+}
+
+</cate>
+
+<cate> 1171
+code 11
+{
+Progress of Quests
+}
+
+code 10000
+{
+You can be warped to the place where your
+last quest was completed.
+
+
+
+}
+
+code 10001
+{
+I'll go there.
+}
+
+</cate>
+
+<cate> 1180
+code 1
+{
+Enter Python Castle
+}
+
+</cate>
+
+<cate> 1181
+code 11
+{
+Enter Python Castle
+}
+
+code 110
+{
+You can't go in because you do not have the
+Necklace of Souls.
+}
+
+code 1100
+{
+Those who do not have the Necklace of Souls
+cannot go in. Bring the Necklace.
+}
+
+code 10000
+{
+Since the curse of Python Castle has been
+removed, anyone can get inside without being
+tested. However, you still need the 
+Necklace of Souls.
+
+
+
+}
+
+code 10001
+{
+Go inside the castle.
+}
+
+code 20000
+{
+Since the binding doesn't exist anymore, you
+can go in anytime.
+
+Come to me if you wish to enter.
+
+
+
+}
+
+code 20001
+{
+Go inside.
+}
+
+</cate>
+
+<cate> 1190
+code 1
+{
+Enter Python Castle
+}
+
+</cate>
+
+<cate> 1191
+code 11
+{
+Enter Python Castle
+}
+
+code 100
+{
+You cannot enter Python Castle because your 
+level is too low.
+}
+
+code 1000
+{
+I'm sorry, you are not ready to enter Python
+Castle yet. Come back when your skills have
+improved.  
+
+<color=fdb602>[Req. level LV 80]</color>
+}
+
+code 10000
+{
+The Breachguard have held vigil over this gate
+for millennia. I am the last. All my brothers
+have died, yet I remain. For all my strength,
+even I dare not enter here. 
+
+Do you wish to step into the belly of the beast?
+
+
+
+}
+
+code 10001
+{
+Bring it on!
+}
+
+code 10002
+{
+Since you put it that way...
+}
+
+code 10020
+{
+The Breachguard hold vigil. I will be waiting.
+}
+
+</cate>
+

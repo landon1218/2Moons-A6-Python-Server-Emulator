@@ -1,0 +1,2344 @@
+<cate> 5010
+code 1
+{
+[Lv.10] Creepy Langramas
+}
+
+</cate>
+
+<cate> 5011
+code 11
+{
+NPC Commissioner: Hestia
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Creepy Langramas
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Hestia
+
+<color=c1c1ff><font=4>Price</color></font>
+10,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.10] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Could you <color=fdb602>kill Langramas</color> and keep the people of the area 
+safe?
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/30 Langramas.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 12,000</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/30 Langramas.
+}
+
+code 201
+{
+[message]You've finished killing Langramas.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.10] Creepy Langramas
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Hestia
+
+<color=c1c1ff><font=4>Price</color></font>
+10,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.10] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 12,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+I was almost eaten by a Langrama when
+I was younger. They especially like to eat
+children.  
+Please kill <color=fdb602>30 Langramas</color> so other kids 
+don't have to grow up with nightmares.
+
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.10] Creepy Langramas
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 12,000</color>
+
+
+
+</color>
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5020
+code 1
+{
+[Lv.12] Stephan the Coward
+}
+
+</cate>
+
+<cate> 5021
+code 11
+{
+[Lv.12] Stephan the Coward
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Stephan the Coward
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Stephan
+
+<color=c1c1ff><font=4>Price</color></font>
+12,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.12] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Captain Berks ordered every one of his guards to kill 30 
+Devil Workers to stay in shape. Stephan's too lazy to do it 
+and he's offering to pay you to do it for him.
+Go and kill 30 Devil Workers without Berks finding out, and 
+obtain <color=fdb602>30 Devil Workers' Fingernails</color> as proof.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've obtained <COUNT1>/30 Devil Workers' Fingernails.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 14,000</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've obtained <COUNT1>/30 Devil Workers' Fingernails.
+}
+
+code 201
+{
+[message]You've finished collecting all of Devil Workers' Fingernails.
+}
+
+code 300
+{
+Not enough Devil Workers' Fingernails.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.12] Stephan the Coward
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Stephan
+
+<color=c1c1ff><font=4>Price</color></font>
+12,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.12] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 14,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Captain Berks has ordered all the guards 
+to kill Devil Workers to stay in shape and 
+bring their fingernails back as proof. I'm 
+too old for this sh*t. How about I kick you
+some cash and you do it for me?
+Just go kill<color=fdb602> Devil Workers and get 30 of </color>
+<color=fdb602>their fingernails</color>.
+
+
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.10] Stephan the Coward
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 14,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5030
+code 1
+{
+[Lv.12] Revenge of the Killer
+}
+
+</cate>
+
+<cate> 5031
+code 11
+{
+NPC Commissioner: Lobo
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Revenge of the Killer
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Lobo
+
+<color=c1c1ff><font=4>Price</color></font>
+12,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.12] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Lobo the hunter claims that Aramons are attacking in 
+groups. He was wounded by them and ran back here with 
+his tail between his legs.
+He has commissioned you to kill <color=fdb602>30 Aramons</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/30 Aramons.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 14,000</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/30 Aramons.
+}
+
+code 201
+{
+[message]You've finished killing Aramons.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.12] Revenge of the Killer
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Lobo
+
+<color=c1c1ff><font=4>Price</color></font>
+12,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.12] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 14,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+I was attacked by a group of Aramons, a 
+f8cking pack of them, I tell you! Those 
+sons of bitches came out of nowhere. If 
+not for my skill, I'd be a dead sack of 
+meat right now. Just the same it might be
+best if you went and killed them off. You 
+know, since they have my scent and all.
+If you can <color=fdb602>kill 30 Aramons</color> I think it'd be 
+safer for, um, everyone.
+
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.12] Revenge of the Killer
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 14,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5040
+code 1
+{
+[Lv.14] Invasion of Lizardmen
+}
+
+</cate>
+
+<cate> 5041
+code 11
+{
+NPC Commissioner: Noire
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Invasion of Lizardmen
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Noire
+
+<color=c1c1ff><font=4>Price</color></font>
+14,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.14] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Lizardmen are proliferating throughout North Morte, North 
+Ares and Denebe. Noire wants you to put a stop to it.  
+Kill <color=fdb602>50 Lizardmen</color> and stop their invasion.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/50 Lizardmen.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 16,000</color>
+
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Lizardmen.
+}
+
+code 201
+{
+[message]You've finished killing Lizardmen.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.14] Invasion of Lizardmen
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Noire
+
+<color=c1c1ff><font=4>Price</color></font>
+14,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.14] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 16,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+We're being surrounded by Lizardmen. 
+Soon, they will invade and kill us all.
+Could you kill <color=fdb602>50 Lizardmen</color>?
+  
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.14] Invasion of Lizardmen
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 16,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5050
+code 1
+{
+[Lv.18] Invasion of Insects 1
+}
+
+</cate>
+
+<cate> 5051
+code 11
+{
+NPC Commissioner: Jericho
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Invasion of Insects 1
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Jericho
+
+<color=c1c1ff><font=4>Price</color></font>
+18,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.18] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Mantises eat crops and people, so Jericho wants them 
+f8cking dead.
+Kill<color=fdb602> 50 Mantises</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/50 Mantises.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 20,000</color>
+
+
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Mantises.
+}
+
+code 201
+{
+[message]You've finished killing Mantises.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.18] Invasion of Insects 1
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Jericho
+
+<color=c1c1ff><font=4>Price</color></font>
+18,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.18] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 20,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Those goddamn Mantises have ruined my 
+crops and eaten half the people I sell them
+to on top of it.
+If you <color=fdb602>kill 50 Mantises</color>, they will get scared
+and won't attack my crops again.
+What do you say?
+  
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can </color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.18] Invasion of Insects 1
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 20,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5060
+code 1
+{
+[Lv.23] Invasion of Insects 2
+}
+
+</cate>
+
+<cate> 5061
+code 11
+{
+NPC Commissioner: Agatha
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Invasion of Insects 2
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Agatha
+
+<color=c1c1ff><font=4>Price</color></font>
+23,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.23] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+You killed enough Mantises to get them to piss off for a 
+while, but now Miriers are attacking the crops and poor old
+Jericho.
+Agatha, Jericho's wife, has commissioned you to <color=fdb602>kill 50</color>
+<color=fdb602>Miriers</color> to save her husband and his farm.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/50 Miriers.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 20,000</color>
+
+
+
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Miriers.
+}
+
+code 201
+{
+[message]You've finished killing Miriers.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.23] Invasion of Insects 2
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Agatha
+
+<color=c1c1ff><font=4>Price</color></font>
+23,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.23] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 25,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Just when one thing ends, another begins.
+Here I was all excited about those damn 
+Mantises not coming around anymore and
+now these f8cking Miriers are all over the 
+damn place. Please <color=fdb602>kill 50 Miriers</color> and help
+me defend my drunkard, idiot husband 
+and his farm.
+  
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at</color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.23] Invasion of Insects 2
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 25,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5070
+code 1
+{
+[Lv.28] Kunda's Blood
+}
+
+</cate>
+
+<cate> 5071
+code 11
+{
+NPC Commissioner: Manthalena
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Kunda's Blood
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Manthalena
+
+<color=c1c1ff><font=4>Price</color></font>
+28,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.28] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Kundas blood is the most valued ingredient in any potion.  
+Manthalena has asked for Kunda's blood to make 
+high-quality potions and elixirs.
+<color=fdb602>Kill Kundas in Then Den of Norak, and give 50 samples of</color>
+<color=fdb602>Kundas blood to Manthalena</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've obtained <COUNT1>/50 samples of Kundas blood.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 30,000</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've obtained <COUNT1>/50 samples of Kundas blood.
+}
+
+code 201
+{
+[message]You've obtained all samples of Kundas blood.
+}
+
+code 300
+{
+Not enough Kundas blood.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Kundas Blood
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Manthalena
+
+<color=c1c1ff><font=4>Price</color></font>
+28,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.28] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 30,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Kundas have the purest blood of all the 
+Pitborn. If I had enough of it, I could 
+make the most potent potions in Haran.
+If you <color=fdb602>get me 50 samples of Kunda's blood</color>
+so that I can make the best quality 
+potions, I'll reward you well.   
+
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+Kunda's Blood
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 30,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5080
+code 1
+{
+[Lv.29] Delkador's Request
+}
+
+</cate>
+
+<cate> 5081
+code 11
+{
+NPC Commissioner: Delkador
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Delkador's Request
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Delkador
+
+<color=c1c1ff><font=4>Price</color></font>
+29,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.29] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+A f8ck of a lot of people have been dying trying to get 
+through Castor to Draco Desert. The Skeleton Warriors are
+the largest cause of death.  
+Delkador has commissioned you to <color=fdb602>kill 50 Skeleton Warriors</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/50 Skeleton Warriors.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 31,000</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Skeleton Warriors.
+}
+
+code 201
+{
+[message]You've finished killing Skeleton Warriors.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.29] Delkador's Request
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Delkador
+
+<color=c1c1ff><font=4>Price</color></font>
+29,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.29] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 31,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Castor is an important route of commerce,
+even though it's infested with Pitborn. We
+must still pass through it if we wish to 
+trade with the rest of Haran. Skeleton 
+Warriors have been hitting trading 
+caravans left and right.  
+If you can <color=fdb602>kill 50 Skeleton Warriors</color>, I think
+it would be a great help.
+  
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>way when you purchase it, and you can </color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.29] Delkador's Request
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 31,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5090
+code 1
+{
+[Lv.33] Revenge for the Younger Days
+}
+
+</cate>
+
+<cate> 5091
+code 11
+{
+NPC Commissioner: Axion
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Revenge for the Younger Days
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Axion
+
+<color=c1c1ff><font=4>Price</color></font>
+33,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.33] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Axion, a blacksmith, used to travel to the Den of Norak to 
+find quality iron in his younger days. Many times he was 
+attacked by Blade Masters and the scars from the wounds 
+they inflicted ache every time it rains. Axion is too old to 
+get his revenge, so he'd like you to do it for him.  
+Kill <color=fdb602>50 Blade Masters in the Den of Norak</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/50 Blade Masters.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 35,000</color>
+
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Blade Masters.
+}
+
+code 201
+{
+[message]You've finished killing Blade Masters.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.33] Revenge for the Younger Days
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Axion
+
+<color=c1c1ff><font=4>Price</color></font>
+33,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.33] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 35,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+The best iron in all Haran used to be found
+in the Den of Norak. I was wounded many
+times by the Blade Masters there when I 
+was an apprentice and the wounds pain me
+still. I'd love to kill a passel of those 
+f8ckers, but I'm just too damn old.  
+Kill <color=fdb602>50 Blade Masters</color> for me and I think I'll
+feel better about it.  
+  
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.33] Revenge for the Younger Days
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 35,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5100
+code 1
+{
+[Lv.34] Grudge of the Gypsies
+}
+
+</cate>
+
+<cate> 5101
+code 11
+{
+NPC Commissioner: Othelia
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Grudge of the Gypsies
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Othelia
+
+<color=c1c1ff><font=4>Price</color></font>
+34,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.34] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Many Bonereavers used Gypsies as sacrifices to call upon 
+the dark power of Abaddon to transform them into Eager 
+Hands. Othelia wants you to kill a bunch of them to avenge
+her people.  
+Kill <color=fdb602>50 Eager Hands</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/50 Eager Hands.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 36,000</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Eager Hands.
+}
+
+code 201
+{
+[message]You've finished killing Eager Hands.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.34] Grudge of the Gypsies
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Othelia
+
+<color=c1c1ff><font=4>Price</color></font>
+34,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.34] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 36,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+We Gypsies have always been a peaceful 
+people. And it is that very fact that 
+always encourages aggressors. The 
+Bonereavers used us for human sacrifices
+to their dark god for centuries and they 
+do it still. Our blood must not go 
+unanswered.
+Kill <color=fdb602>50 Eager Hands </color>for me.
+  
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.34] Grudge of the Gypsies
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 36,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5110
+code 1
+{
+[Lv.5] Test of the Commissioner (B)
+}
+
+</cate>
+
+<cate> 5111
+code 11
+{
+NPC Commissioner: Delkador
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Test of the Commissioner (B)
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+???
+
+<color=c1c1ff><font=4>Price</color></font>
+5,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.5] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+In order to receive commissions from the commission center,
+you need to pass a test set forth by the commissioner. This
+test is given so that there won't be any incidents involving 
+unqualified people dying while on commissioned quests.
+Commissioner wants to test you by <color=fdb602>killing Spider Souls</color> that 
+live in North Ares. Would you like to apply for the test?
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/15 Spider Souls.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 8,000</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your 
+inventory is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/15 Spider Souls.
+}
+
+code 201
+{
+[message]You've finished killing Spider Souls.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.5] Test of the Commissioner (B)
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+???
+
+<color=c1c1ff><font=4>Price</color></font>
+5,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.5] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 8,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+In order to receive commissions from the
+commission center, you need to pass a 
+test set forth by the commissioner. 
+This test is given so that there won't be 
+any incidents involving unqualified people 
+dying while on commissioned quests.
+Commissioner wants to test you by <color=fdb602>killing </color>
+<color=fdb602>Spider Souls</color> that live in North Ares.
+Would you like to apply for the test?
+  
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.5] Test of the Commissioner (B)
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 8,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5120
+code 1
+{
+[Lv.5] Test of the Commissioner (L)
+}
+
+</cate>
+
+<cate> 5121
+code 11
+{
+NPC Commissioner: Delkador
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Test of the Commissioner (L)
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+???
+
+<color=c1c1ff><font=4>Price</color></font>
+5,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.5] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+In order to receive commissions from the commission 
+center, you need to pass a test set forth by the 
+commissioner. This test is given so that there won't be any 
+incidents involving unqualified people dying while on 
+commissioned quests. Commissioner wants to test you by 
+<color=fdb602>killing Mollusks</color> that live in North Morte. Would you like to 
+apply for the test?
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/15 Mollusks.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 8,000</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+}
+
+code 200
+{
+You've killed <COUNT1>/15 Mollusks.
+}
+
+code 201
+{
+[message]You've finished killing Mollusks.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.5] Test of the Commissioner (L)
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+???
+
+<color=c1c1ff><font=4>Price</color></font>
+5,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.5] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 8,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+In order to receive commissions from the
+commission center, you need to pass a 
+test set forth by the commissioner. 
+This test is given so that there won't be 
+any incidents involving unqualified people
+dying while on commissioned quests.
+Commissioner wants to test you by <color=fdb602>killing</color>
+<color=fdb602>Mollusks</color> that live in North Morte.
+Would you like to apply for the test?
+  
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at </color>
+<color=fdb602>Commission Center after you finish the </color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.5] Test of the Commissioner (L)
+
+<font=4><color=c1c1ff>Rewards</color></font>
+<color=00ff00>Adventure Pts: 8,000</color>
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+</cate>
+
+<cate> 5130
+code 1
+{
+[Lv.30] Bravery of Wolves
+}
+
+</cate>
+
+<cate> 5131
+code 11
+{
+NPC Commissioner: Rauf
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.30] Bravery of Wolves
+	
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Rauf
+	
+<color=c1c1ff><font=4>Price</color></font>
+13,000 DIL
+	
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.30] or higher
+	
+<color=c1c1ff><font=4>Details</color></font>
+Rauf, a guard at Heiharp, has requested you <color=fdb602>kill 20 Frizkhans</color> in
+Heiharp.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/20 Frizkhans.</color>
+	
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    23 Given</color>
+
+Random Rewards
+1 of following randomly given:
+<color=00ff00>    11,050 DIL</color>
+<color=00ff00>    17,940 DIL</color>
+<color=00ff00>    54,600 DIL</color>
+<color=00ff00>    187,200 DIL</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space in your inventory. Make 
+room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly 
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 200
+{
+You've killed <COUNT1>/20 Frizkhans.
+}
+
+code 201
+{
+[message]You've finished killing Frizkhans.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.30] Bravery of Wolves
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Rauf
+	
+<color=c1c1ff><font=4>Price</color></font>
+13,000 DIL
+	
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.30] or higher
+	
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    23 Given</color>
+
+Random Rewards
+1 of following randomly given:
+<color=00ff00>    11,050 DIL</color>
+<color=00ff00>    17,940 DIL</color>
+<color=00ff00>    54,600 DIL</color>
+<color=00ff00>    187,200 DIL</color>
+	
+<color=c1c1ff><font=4>Details</color></font>
+They say the Frizkhan were once white 
+wolves until Abaddon's evil corrupted and
+changed them. Whether it's true or not, I
+need you to thin them out.  
+<color=fdb602>Kill 20 Frizkhans</color> and give me a little peace
+of mind.
+
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</color></font>
+[Lv.30] Bravery of Wolves	
+
+<font=4><color=c1c1ff>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    23 Given</color>
+
+Random Rewards
+1 of following randomly given:
+<color=00ff00>    11,050 DIL</color>
+<color=00ff00>    17,940 DIL</color>
+<color=00ff00>    54,600 DIL</color>
+<color=00ff00>    187,200 DIL</color>
+
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+code 30001
+{
+Adventure Pts: 23
+DIL: 11,050 DIL
+}
+
+code 30002
+{
+Adventure Pts: 23
+DIL: 17,940 DIL
+}
+
+code 30003
+{
+Adventure Pts: 23
+DIL: 54,600 DIL
+}
+
+code 30004
+{
+Adventure Pts: 23
+DIL: 187,200 DIL
+}
+
+</cate>
+
+<cate> 5140 #Quilue Rhianna
+code 1
+{
+Quilue's Treasure
+}
+
+</cate>
+
+<cate> 5141 #Quilue Rhianna
+code 11
+{
+NPC Commissioner: Undo Mazokie
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+Quilue's Treasure
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Undo Mazokie
+
+<color=c1c1ff><font=4>Price</color></font>
+1,200,000 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=ffffff>Quilue Rhianna, known as the queen of the Abyss, has been </color>
+<color=ffffff>entering the Space of Pilgrimage and wreaking havoc there.</color>
+
+<color=ffffff>Please kill Quilue Rhianna and get</color> <color=ffb602>Quilue's Treasure.</color>
+You will have to kill her and escape the barrier to succeed.
+
+<font=4>  </font>
+Adventure Pts.
+<color=00ff00>    7,506 distributed</color>
+
+Exp Pts.
+<color=00ff00>     3,002,500 distributed</color>
+
+Random Rewards
+1 of following randomly given:
+<color=00ff00>    1,501,250 DIL</color>
+<color=00ff00>    2,402,000 DIL</color>
+<color=00ff00>    6,005,000 DIL</color>
+<color=00ff00>    Ring of Hallucination</color> (resist against PK/PVP damage +7%, 
+    all magic resistance +5%, Def +3%)
+
+
+
+}
+
+code 99
+{
+[message] The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+[message]Cannot receive the quest because of insufficient DIL.
+}
+
+code 110
+{
+[message] Cannot continue the quest because of insufficient inventory.
+}
+
+code 201
+{
+[message]Congratulation, you have obtained Quilue's Treasure.
+}
+
+code 300
+{
+[message]Quilue's Treasure is not there.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=1>Quest Title</color></font>
+<font=6>Quilue's Treasure</font>
+
+<color=c1c1ff><font=1>NPC Commissioner</color></font>
+<font=6>Undo Mazokie</font>
+
+<color=c1c1ff><font=1>Price</color></font>
+<font=6>1,200,000 DIL</font>
+
+<color=c1c1ff><font=1>Reward</color></font>
+<font=6>Adventure Pts.</font>
+<color=00ff00><font=6>    7,506 distributed</color></font>
+
+<font=6>Exp Pts.</font>
+<color=00ff00><font=6>     3,002,500 distributed</color></font>
+
+<font=6>Random Rewards</font>
+<font=6>1 of following randomly given:</font>
+<color=00ff00><font=6>    1,501,250 DIL</color></font>
+<color=00ff00><font=6>    2,402,000 DIL</color></font>
+<color=00ff00><font=6>    6,005,000 DIL</color></font>
+<color=00ff00><font=6>    Ring of Hallucination</color> (resist against PK/PVP</font>
+<font=6>    damage +7%, all magic resistance +5%, </font>
+<font=6>    Def +3%)</font>
+
+
+
+<color=c1c1ff><font=1>Details</color></font>
+<color=ffffff><font=6>Quilue Rhianna is known as the Queen of the</color></font>
+<color=ffffff><font=6>Abyss, though I don't know why. Lately, she</color></font>
+<color=ffffff><font=6>has been entering the Space of Pilgrimage</color></font>
+<color=ffffff><font=6>and doing terrible damage to that protected</color></font>
+<color=ffffff><font=6>place. She must be stopped, but we need</color></font>
+<color=ffffff><font=6>someone very strong to deal with her, </color></font>
+<color=ffffff><font=6>because this is no ordinary commission. If</color></font>
+<color=ffffff><font=6>you choose to accept this task, you must kill</color></font>
+<color=ffffff><font=6>her, obtain </color><color=ffb602>Quilue's Treasure</color>, and finally</font>
+<font=6>escape the barrier. </font>
+
+<color=ffffff><font=6>Can you do it?</color></font>
+
+<color=fdb602><font=6>[The quest will be commissioned right away</color></font>
+<color=fdb602><font=6>when you purchase it, and you can get the</color></font>
+<color=fdb602><font=6>reward later from the NPC at Commission</color></font>
+<color=fdb602><font=6>Center after you finish the quest.]</color></font>
+
+}
+
+code 10001
+{
+I will take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 20000
+{
+<color=c1c1ff><font=1>Commission Quest Title</color></font>
+<font=6>Quilue's Treasure</font>
+
+<font=6>Adventure Pts.</font>
+<color=00ff00><font=6>    7,506 distributed</color></font>
+
+<font=6>Exp Pts.</font>
+<color=00ff00><font=6>     3,002,500 distributed</color></font>
+
+<font=6>Random Rewards</font>
+<font=6>1 of following randomly given:</font>
+<color=00ff00><font=6>    1,501,250 DIL</color></font>
+<color=00ff00><font=6>    2,402,000 DIL</color></font>
+<color=00ff00><font=6>    6,005,000 DIL</color></font>
+<color=00ff00><font=6>    Ring of Hallucination</color> (resist against PK/PVP</font>
+<font=6>    damage +7%, all magic resistance +5%, </font>
+<font=6>    Def +3%)</font>
+
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+code 30001 #Reward 1
+{
+<color=00ff00>Adventure Pts.:</color> <color=fdb602>7,506</color>
+<color=00ff00>Exp Pts.:</color> <color=fdb602>3,002,500</color>
+<color=00ff00>DIL Reward:</color> <color=fdb602>1,501,250 DIL</color>
+
+}
+
+code 30002 #Reward 2
+{
+<color=00ff00>Adventure Pts.:</color> <color=fdb602>7,506</color>
+<color=00ff00>Exp Pts.:</color> <color=fdb602>3,002,500</color>
+<color=00ff00>DIL Reward:</color> <color=fdb602>2,402,000 DIL</color>
+}
+
+code 30003 #Reward 3
+{
+<color=00ff00>Adventure Pts.:</color> <color=fdb602>7,506</color>
+<color=00ff00>Exp Pts.:</color> <color=fdb602>3,002,500</color>
+<color=00ff00>DIL Reward:</color> <color=fdb602>6,005,000 DIL</color>
+}
+
+code 30004 #Reward 4
+{
+<color=00ff00>Adventure Pts.:</color> <color=fdb602>7,506</color>
+<color=00ff00>Exp Pts.:</color> <color=fdb602>3,002,500</color>
+<color=00ff40>Item: </color><color=fdb602>Ring of Hallucination</color>
+}
+
+</cate>
+
+<cate> 5150 #Yosh'ma Diamechi
+code 1
+{
+Hell Fragments
+}
+
+</cate>
+
+<cate> 5151 #Yosh'ma Diamechi
+code 11
+{
+NPC Commissioner: Undo Mazokie
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+Hell Fragments 
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Undo Mazokie
+
+<color=c1c1ff><font=4>Price</color></font>
+630,000 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+Yosh'ma Diamechi is a very powerful summoner,  who is threatening
+the sanctity of the Space of Pilgrimage. He must be stopped. 
+
+Kill Yosh'ma Diamechi and bring back the <color=ffb602>Hell Fragments</color>.
+
+
+<color=c1c1ff><font=4>Reward</color></font>
+Adventure Pts.
+<color=00ff00>    3,994 distributed</color>
+
+Exp Pts.
+<color=00ff00>     1,597,500 distributed</color>
+
+Random Rewards
+1 of following randomly given:
+<color=00ff00>    798,750 DIL</color>
+<color=00ff00>    1,278,000 DIL</color>
+<color=00ff00>    3,195,000 DIL   </color>
+<color=00ff00>    Medial </color>(Def +33)
+
+
+
+}
+
+code 99
+{
+[message] The maximum number of quests given are 20 including commissioned and normal quests.
+}
+
+code 100
+{
+[message]Cannot receive the quest because of insufficient DIL.
+}
+
+code 110
+{
+[message] Cannot continue the quest because of insufficient inventory.
+}
+
+code 201
+{
+[message]Congratulations, you have acquired Hell Fragments.
+}
+
+code 300
+{
+[message]Hell Fragments does not exist.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=1>Quest Title</color></font>
+<font=6>Hell Fragments</font>
+
+<color=c1c1ff><font=1>NPC Commissioner</color></font>
+<font=6>Undo Mazokie</font>
+
+<color=c1c1ff><font=1>Price</color></font>
+<font=6>630,000 DIL</font>
+
+<color=c1c1ff><font=1>Reward</color></font>
+<font=6>Adventure Pts.</font>
+<color=00ff00><font=6>    3,994 distributed</color></font>
+
+<font=6>Exp Pts.</font>
+<color=00ff00><font=6>     1,597,500 distributed</color></font>
+
+<font=6>Random Rewards</font>
+<font=6>1 of following randomly given:</font>
+<color=00ff00><font=6>    798,750 DIL</color></font>
+<color=00ff00><font=6>    1,278,000 DIL</color></font>
+<color=00ff00><font=6>    3,195,000 DIL   </color></font>
+<color=00ff00><font=6>    Medial </color>(Def +33)</font>
+
+
+
+<color=c1c1ff><font=1>Details</color></font>
+<font=6>Yosh'ma Diamechi is a very powerful</font>
+<font=6>summoner, but, where most</font> <font=6>summoners can</font>
+<font=6>fight against the terrible dark forces that flow </font>
+<font=6>through them when they summon, Yosh'ma</font>
+<font=6>was consumed by the evil that he sought to</font>
+<font=6>control. He became ambitious for power</font> <font=6>and</font>
+<font=6>eternal life, and so he plotted to enter the</font>
+<font=6>Space of Pilgrimage.</font>
+<font=6>He pretended to die so that he could enter</font>
+<font=6>that sacred space of souls,</font> <font=6>but he was not</font>
+<font=6>quite as clever as he had thought.</font>
+
+<font=6>Helion protects the Space of Pilgrimage and</font>
+<font=6>saw through Yosh'ma's ruse. </font>
+<font=6>He sealed him away forever. But even Helion</font>
+<font=6>could not have known what</font> <font=6>determination</font>
+<font=6>the corrupted summoner might display. </font>
+
+<font=6>Yosh'ma, though sealed, has found a way to</font>
+<font=6>corrupt the very souls protected in the Space</font>
+<font=6>of Pilgrmage and use their power to make him</font>
+<font=6>stronger. This is a dire situation that grows</font>
+<font=6>worse by the second, and</font> <font=6>someone must</font>
+<font=6>stop him... kill him, and bring back the <color=ffb602>Hell</color></font>
+<color=ffb602><font=6>Fragments</color>.</font>
+
+<color=fdb602><font=6>[The quest will be commissioned right away</color></font>
+<color=fdb602><font=6>when you purchase it, and you can get the</color></font>
+<color=fdb602><font=6>reward later from the NPC at Commission</color></font>
+<color=fdb602><font=6>Center after you finish the quest.]</color></font>
+
+
+
+}
+
+code 10001
+{
+I will take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commission Quest Title</color></font>
+Hell Fragments
+
+<color=c1c1ff><font=4>Reward</color></font>
+Adventure Pts.
+<color=00ff00>    3,994 distributed</color>
+
+Exp Pts.
+<color=00ff00>     1,597,500 distributed</color>
+
+Random Rewards
+1 of following randomly given:
+<color=00ff00>    798,750 DIL</color>
+<color=00ff00>    1,278,000 DIL</color>
+<color=00ff00>    3,195,000 DIL   </color>
+<color=00ff00>    Medial </color>(Def +33)
+
+
+
+
+}
+
+code 20001
+{
+Receive Rewards
+}
+
+code 30001 #Reward 1
+{
+<color=00ff00>Adventure Pts.:</color> <color=fdb602>3,994</color>
+<color=00ff00>Exp Pts.:</color> <color=fdb602>1,597,500</color>
+<color=00ff00>DIL Reward:</color> <color=fdb602>798,750 DIL</color>
+
+}
+
+code 30002 #Reward 2
+{
+<color=00ff00>Adventure Pts.:</color> <color=fdb602>3,994</color>
+<color=00ff00>Exp Pts.:</color> <color=fdb602>1,597,500</color>
+<color=00ff00>DIL Reward:</color> <color=fdb602>1,278,000 DIL</color>
+}
+
+code 30003 #Reward 3
+{
+<color=00ff00>Adventure Pts.:</color> <color=fdb602>3,994</color>
+<color=00ff00>Exp Pts.:</color> <color=fdb602>1,597,500</color>
+<color=00ff00>DIL Reward:</color> <color=fdb602>3,195,000 DIL</color>
+}
+
+code 30004 #Reward 4
+{
+<color=00ff00>Adventure Pts.:</color> <color=fdb602>3,994</color>
+<color=00ff00>Exp Pts.:</color> <color=fdb602>1,597,500</color>
+<color=00ff40>Item: </color><color=fdb602>Medial(Def+33) </color>
+}
+
+</cate>
+

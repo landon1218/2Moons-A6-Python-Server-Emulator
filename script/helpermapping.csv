@@ -1,0 +1,39 @@
+Basic Movement,1101,60
+Battle Modes,1102,61
+Leveling Up,1103,62
+Stat Points,1104,63
+Pick Up/Drop Items,1105,64
+Equipping Items,1106,65
+Dying and Respawning,1107,66
+Using Quickslots,1201,67
+Adjusting the View,1202,68
+Chat Interface,1203,69
+Keyboard Shortcuts,1204,70
+Using the Map,2101,71
+The Main Screen,2102,72
+Character Information,2103,73
+Inventory,2104,74
+Skills,2105,75
+Resetting skills,3108,93
+Party,2106,76
+Quest,2107,77
+System Controls,2108,78
+Shop,2109,79
+1:1 Trade,2110,80
+Individual shop,3107,82
+Using the stash,2111,81
+Reinforced item,2113,83
+Argate system,3110,94
+Guild system,3109,85
+PK system,3111,95
+Messenger system,3112,96
+Socket refining system,3113,97
+Item shop,3114,98
+Fishing system,3115,99
+
+Combo,3101,86
+Defeat,3102,87
+Block,3103,89
+Guard,3104,90
+Shield,3105,91
+Critical,3106,92

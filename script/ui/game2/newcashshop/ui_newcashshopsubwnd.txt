@@ -1,0 +1,344 @@
+<window>
+	name			newcashshopdetailinfo
+	enable			true
+	visible			true
+	layer			100
+	rect			300 120 723 546
+	titlerect		0 0 423 24
+	<panel>
+		id			pan_detailinfo
+		enable		true
+		visible		true
+		layer		1
+		rect		0 0 423 426
+		<image>
+			key		none
+			screen	itemshop_01
+			index	2
+		</image>
+		<label>
+			id			lbl_title
+			enable		true
+			visible		true
+			layer		100
+			align		center
+			rect		28 2 365 14
+			<title>
+				color		ffffffff
+				fontindex	4
+				text2		900 57
+			</title>
+		</label>
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		407 3 13 13
+			sound	0
+			<image>
+				key			0
+				screen		etc_01
+				index		3
+			</image>
+			<image>
+				key			over
+				screen		etc_01
+				index		4
+			</image>
+			<image>
+				key			down
+				screen		etc_01
+				index		5
+			</image>	
+		</button>
+		<item>
+			id			select_item
+			enable		true
+			visible		true
+			layer		1
+			rect		27 46 62 126	
+			cellsize 	32 32
+			moveable	true
+			align 		center
+		</item>	
+		<label>
+			id			lbl_tagname
+			enable		true
+			visible		true
+			layer		100
+			align		center
+			rect		152 27 64 14
+			<title>
+				color		FFF4BE3D
+				fontindex	1
+				position	0 0
+				text2		900 60
+			</title>
+		</label>
+		<label>
+			id			lbl_tagvolume
+			enable		true
+			visible		true
+			layer		100
+			align		right
+			rect		272 27 85 14
+			<title>
+				color		FFF4BE3D
+				fontindex	1
+				position	0 0
+				text2		900 106
+			</title>
+		</label>
+		<label>
+			id			lbl_tagprice
+			enable		true
+			visible		true
+			layer		100
+			align		right
+			rect		343 27 58 14
+			<title>
+				color		FFF4BE3D
+				fontindex	1
+				position	0 0
+				text2		900 55
+			</title>
+		</label>
+		<panel>
+			id			pan_itemlist
+			enable		true
+			visible		true
+			layer		100
+			rect		110 46 297 120
+		</panel>
+		<button>
+			id			btn_buy
+			enable		true
+			visible		true
+			align		center
+			layer		100
+			rect		145 173 65 18
+			<title>
+				state		none
+				color		ffb7b7b7
+				fontIndex	2
+				text2		900 101
+				position	0 3
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	2
+				position	0 3
+			</title>
+			<title>
+				state		down
+				color		ffb7b7b7
+				fontIndex	2
+				position	2 4
+			</title>
+			<title>
+				state		disable
+				color		ff828282
+				fontIndex	2
+				position	0 3
+			</title>
+		</button>
+		<button>
+			id			btn_giftItem
+			enable		true
+			visible		true
+			align		center
+			layer		100
+			rect		222 173 65 18
+			<title>
+				state		none
+				color		ffb7b7b7
+				fontIndex	2
+				text2		900 103
+				position	0 3
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	2
+				position	0 3
+			</title>
+			<title>
+				state		down
+				color		ffb7b7b7
+				fontIndex	2
+				position	2 4
+			</title>
+		</button>
+		<button>
+			id			btn_preView
+			enable		true
+			visible		true
+			align 		center
+			layer		100
+			rect		299 173 65 18
+			<title>
+				state		none
+				color		ffb7b7b7
+				fontIndex	2
+				text2		900 104
+				position	0 3
+			</title>
+			<title>
+				state		over
+				color		ffffffff
+				fontIndex	2
+				position	0 3
+			</title>
+			<title>
+				state		down
+				color		ffb7b7b7
+				fontIndex	2
+				position	2 4
+			</title>
+			<title>
+				state		disable
+				color		ff828282
+				fontIndex	2
+				position	0 3
+			</title>
+		</button>
+		<label>
+			id			lbl_tagdesc
+			enable		true
+			visible		true
+			layer		100
+			align		center
+			rect		0 223 423 14
+			<title>
+				color		FFF4BE3D
+				fontindex	4
+				position	0 0
+				text2		900 58
+			</title>
+		</label>
+		<textbox>
+			id			itemDesc
+			enable		true
+			visible		true
+			layer		100
+			rect		24 242 392 135
+			lineheight	16
+			margin		0 8
+			fonttype	2
+			color		FFFFFFFF
+			<vscroll>
+				id			itemDesc_scroll
+				enable		true
+				visible		true
+				layer		1
+				rect		381 0 12 135
+				maxvalue	0
+				buttontick  1
+				<button>
+					id			itemDesc_scroll_upbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 12
+					<image>
+						key		0
+						screen	etc_01
+						index	19
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	20
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	21
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	18
+					</image>
+				</button>
+				<button>
+					id			itemDesc_scroll_downbtn
+					enable		true
+					visible		true
+					layer		100
+					rect		0 123 12 12
+					<image>
+						key		0
+						screen	etc_01
+						index	15
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	16
+					</image>
+					<image>
+						key		down
+						screen	etc_01
+						index	17
+					</image>
+					<image>
+						key		disable
+						screen	etc_01
+						index	14
+					</image>
+				</button>
+				<panel>
+					id			itemDesc_scroll_bar
+					enable		true
+					visible		true
+					layer		100
+					rect		0 0 12 19
+					moveable	true
+					<image>
+						key		0
+						screen	etc_01
+						index	24
+					</image>
+					<image>
+						key		over
+						screen	etc_01
+						index	25
+					</image>
+				</panel>
+			</vscroll>
+		</textbox>
+		<label>
+			id			lbl_curMycash
+			enable		true
+			visible		true
+			layer		100
+			align		right
+			rect		247 391 119 14
+			<title>
+				color		FFFFFFFF
+				fontindex	2
+				position	0 0
+			</title>
+		</label>
+		<label>
+			id			lbl_tagdeca
+			enable		true
+			visible		true
+			layer		100
+			rect		370 391 30 14
+			<title>
+				color		FFFFFFFF
+				fontindex	4
+				position	0 0
+				text2		900 59
+			</title>
+		</label>
+	</panel>
+</window>
+			
+				
+			
+			

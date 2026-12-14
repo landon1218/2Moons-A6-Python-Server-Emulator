@@ -1,0 +1,78 @@
+<window>
+	name			pcroom_win
+	enable			true
+	visible			true
+	layer			100
+	rect			152 4 338 38
+	titlerect		0 0 0 0
+	layertype		normal
+	
+	<button>
+		id			btn_pcroom
+		enable		true
+		visible		false
+		layer		100
+		rect		0  0 47 38
+		tooltip 	40 35
+		<image>
+			key		none
+			screen	pcroom
+			index	1
+		</image>
+	</button>
+	<button>
+		id			btn_ppl
+		enable		true
+		visible		false
+		layer		101
+		rect		0  0 47 38
+		<image>
+			key		none
+			screen	pcroom
+			index	7
+		</image>		
+	</button>
+	<button>
+		id			btn_expRate
+		enable		true
+		visible		false
+		layer		100
+		rect		45 0 47 38
+		tooltip 	40 36
+		<image>
+			key		none
+			screen	pcroom
+			index	2
+		</image>
+	</button>
+	
+	<button>
+		id			btn_dropRate
+		enable		true
+		visible		false
+		layer		100
+		rect		92 0 47 38
+		<image>
+			key		none
+			screen	pcroom
+			index	3
+		</image>
+	</button>	
+	<button>
+		id			btn_fishing
+		enable		false
+		visible		false
+		layer		100
+		rect		139 0 47 38
+		<image>
+			key		none
+			screen	pcroom
+			index	4
+		</image>
+		<image>
+			key		disable
+			screen	pcroom
+			index	5
+		</image>
+	</button>
+</window>

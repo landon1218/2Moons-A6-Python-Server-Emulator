@@ -1,0 +1,45 @@
+Class,weaponType,비공격왼쪽,비공격오른쪽,공격왼쪽,공격오른쪽,Desc
+0,0,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+0,1024,weaponB1,weaponB1,weaponL,weaponR,SHORT_SWORD
+0,1025,weaponS1,weaponB2,weaponL,weaponR,SWORD
+0,1026,weaponB2,weaponB2,weaponL,weaponR,LONG_SWORD
+0,1027,weaponB2,weaponB2,weaponL,weaponR,GREAT_SWORD
+0,1028,weaponB2,weaponB2,weaponL,weaponR,SPEAR
+0,1029,weaponB2,weaponB2,weaponL,weaponR,POLEARM
+0,1030,weaponS1,weaponB2,weaponL,weaponR,MACE
+0,1031,weaponB2,weaponB2,weaponL,weaponR,GREAT_MACE
+0,1032,weaponS1,weaponB2,weaponL,weaponR,AX
+0,1033,weaponB2,weaponB2,weaponL,weaponR,GREAT_AX
+0,1038,weaponS2,weaponS2,weaponL,weaponR,SHIELD
+0,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+0,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+0,1043,weaponB2,weaponB2,weaponR01,weaponR,FISHING_ROD
+1,1024,weaponB1,weaponB1,weaponL,weaponR,SHORT_SWORD
+1,1034,weaponS1,weaponS1,weaponL,weaponR,BOW
+1,1035,weaponS2,weaponS2,weaponL,weaponR,CROSS_BOW
+1,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+1,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+1,1043,weaponB2,weaponB2,weaponR01,weaponR,FISHING_ROD
+2,1024,weaponB1,weaponB1,weaponL,weaponR,SHORT_SWORD
+2,1036,weaponS2,weaponS2,weaponL,weaponR,STAFF
+2,1037,weaponS2,weaponS2,weaponL,weaponR,WAND
+2,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+2,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+2,1043,weaponS2,weaponS2,weaponR01,weaponR,FISHING_ROD
+3,1024,weaponB1,weaponB1,weaponL,weaponR01,SHORT_SWORD
+3,1036,weaponS2,weaponS2,weaponL,weaponR,STAFF
+3,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+3,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+3,1041,weaponS1,weaponB2,weaponL,weaponR01,TWIN_SWORD
+3,1043,weaponB2,weaponB2,weaponR01,weaponR,FISHING_ROD
+4,1024,weaponS2,weaponS2,weaponL,weaponR01,SHORT_SWORD
+4,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+4,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+4,1042,weaponS2,weaponS2,weaponL,weaponR01,BLOODWHIP
+4,1043,weaponS2,weaponS2,weaponR01,weaponR01,FISHING_ROD
+5,1024,weaponB1,weaponB1,weaponL,weaponR,SHORT_SWORD
+5,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+5,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+5,1043,weaponS1,weaponS1,weaponR01,weaponR,FISHING_ROD
+5,1044,weaponL,weaponR,weaponL,weaponR,GAUNTLET
+5,100,weaponL01,weaponR,weaponL01,weaponR,GAUNTLET스페셜

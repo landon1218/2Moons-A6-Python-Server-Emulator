@@ -1,0 +1,7 @@
+white1,ffffff
+green1,00FF00
+yellow1,FCFC00
+purpul1,C1C1FF
+blue1,74AEE4
+red1,FF3300
+cash,FFCC00

@@ -1,0 +1,6 @@
+effectdata.01.txt,기사세그날레
+effectdata.02.txt,궁사
+effectdata.03.txt,법사소환사
+effectdata.snd.txt,사운드
+effectdata.com.txt,공통타격
+effectdata.map.txt,배경

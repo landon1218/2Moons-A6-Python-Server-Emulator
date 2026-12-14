@@ -1,0 +1,3400 @@
+<cate> 9020
+code 1
+{
+[Lv.90] Instructor of Segitas
+}
+
+</cate>
+
+<cate> 9021
+code 11
+{
+NPC Commissioner: Tanesia
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Instructor of Segitas
+	
+<color=c1c1ff><font=4>NPC Commissioner</color></font>	
+Tanesia	
+	
+<color=c1c1ff><font=4>Price</color></font>
+200,000	
+	
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.90] or higher
+	
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Segita Hunter skill master in Braiken</color>, <color=fdb602>Tanesia</color>, has lost touch
+with her friend <color=fdb602>Hera</color>. Tanesia heard that Hera died and it 
+depressed the sh*t out of her.  
+
+Then, one day, she heard from someone that Hera was 
+seen in <color=fdb602>Python Castle</color>. When Tanesia went there, Hera was
+not the person she used to know; Hera had turned into a 
+zombie. Tanesia's request is to give eternal rest to her 
+friend whose soul is no longer her own. Hera isn't alone; her
+zombie minions are killing folks left and right. This 
+commission is to Kill <color=fdb602>15 Heras</color> and come back.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/15 Heras.</color>
+	
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    335 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    170,000 DIL</color>
+<color=00ff00>    230,000 DIL</color>
+<color=00ff00>    +21 Medial</color>
+<color=00ff00>    +25 Medial</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/15 Heras.
+}
+
+code 201
+{
+[message]You've finished hunting Heras.
+}
+
+code 1100
+{
+Not enough space in inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly 
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Instructor of Segitas	
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Tanesia
+	
+<color=c1c1ff><font=4>Price</color></font>
+200,000 DIL
+	
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.90] or higher
+	
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    335 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    170,000 DIL</color>
+<color=00ff00>    230,000 DIL</color>
+<color=00ff00>    +21 Medial</color>
+<color=00ff00>    +25 Medial</color>
+
+	
+<color=c1c1ff><font=4>Details</color></font>
+Hera and I trained together; we grew up 
+together, training in the discipline of 
+Segita. I became a skill master and she an
+instructor. But one day she just 
+disappeared. I thought her dead and it 
+broke my heart. I searched for months 
+and never found a trace of her.  
+
+Not too long ago, a man came from the 
+desert and said he had seen her inside
+Python Castle. I went to see for myself
+and found that she was no longer my 
+friend Hera, but a zombie under the 
+dominion of dark magic. And all around
+were others who looked just like her. I 
+didn't have the heart to kill her myself.
+
+I came here to ask you to kill <color=fdb602>15 Heras</color>
+and send her to her eternal rest.
+	
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can </color>
+<color=fdb602>get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.90] Instructor of Segitas	
+
+<font=4><color=c1c1ff>Rewards</font></color>
+Adventure Pts
+<color=00ff00>    335 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    170,000 DIL</color>
+<color=00ff00>    230,000 DIL</color>
+<color=00ff00>    +21 Medial</color>
+<color=00ff00>    +25 Medial</color>
+
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 335
+DIL: Received 170,000 DIL.
+}
+
+code 30002
+{
+Adventure Pts: 335
+DIL: Received 230,000 DIL.
+}
+
+code 30003
+{
+Adventure Pts: 335
+Item: Received +21 Medial.
+}
+
+code 30004
+{
+Adventure Pts: 335
+Item: Received +25 Medial.
+}
+
+</cate>
+
+<cate> 9030
+code 1
+{
+[Lv.100] Summoner's Pathos
+}
+
+</cate>
+
+<cate> 9031
+code 11
+{
+NPC Commissioner: Giovanni
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Summoner's Pathos
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Giovanni
+
+<color=c1c1ff><font=4>Price</color></font>
+5,000,000
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Level 100
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Giovanni, Summoner skill master of Loa</color>, summoned and 
+Aldebaran that broke his control.  
+Now, Aldebarans have turned into <color=fdb602>Althelamins</color> and are 
+amassing their strength in the <color=fdb602>Tomb of Black Dragon</color>.
+The commission is to kill <color=fdb602>100 Althelamins</color>.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 5000</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Althelamins.
+}
+
+code 201
+{
+[message]You've finished hunting Althelamins.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Summoner's Pathos
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+???
+
+<color=c1c1ff><font=4>Price</color></font>
+5,000,000
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Level 100
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 5000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+The beast Aldebaran that myself and 
+countless other Summoners have called
+here from The Abyss has broken its bond 
+and fled to the Tomb of The Black Dragon.
+It used the power there to transform 
+itself into Althelamin. They are banding 
+together and this cannot be allowed to 
+happen. I want you to kill them.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+Summoner's Pathos
+
+(Lv 100)
+
+<color=ffff00>Adventure Pts: 5,000</color>
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9100
+code 1
+{
+[Lv.82] Pieces of Wings
+}
+
+</cate>
+
+<cate> 9101
+code 11
+{
+NPC Commissioner: Gregory
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.82]Pieces of Wings
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Gregory
+
+<color=c1c1ff><font=4>Price</color></font>
+1,200,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 82 or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Gregory wants you to kill <color=fdb602>Giant Bees</color> that live in the north of
+Requies and collect <color=fdb602>20 pieces of wings</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/20 pieces of wings of Giant Bees.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1200</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've collected <COUNT1>/20 pieces of wings of Giant
+Bees.
+}
+
+code 201
+{
+[message]You've collected all pieces of wings of Giant Bees.
+}
+
+code 300
+{
+Not enough pieces of wings.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.82] Pieces of Wings
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Gregory
+
+<color=c1c1ff><font=4>Price</color></font>
+1,200,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.82] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1200</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Gregory wants you to kill <color=fdb602>Giant Bees</color> that 
+live in the north of Requies and collect <color=fdb602>20</color>
+<color=fdb602>pieces of wings</color>.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at</color>
+<color=fdb602>Commission Center after you finish the</color>
+<color=fdb602>quest.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.82] Pieces of Wings
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=ffff00>Adventure Pts: 1200</color>
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9110
+code 1
+{
+[Lv.86] Ingredients for Cooking
+}
+
+</cate>
+
+<cate> 9111
+code 11
+{
+NPC Commissioner: Agatha
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.86] Ingredients for Cooking
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Agatha
+
+<color=c1c1ff><font=4>Price</color></font>
+1,600,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.86] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Agatha has commissioned you to get ingredients for 
+cooking. Kill the<color=fdb602> Echidna Queens</color> that live around the shore 
+of Avalon Island and get <color=fdb602> 20 of their scales</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/20 scales of Echidna Queen.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1600</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've collected <COUNT1>/20 scales of Echidna Queen.
+}
+
+code 201
+{
+[message]You've collected all scales of Echidna Queen.
+}
+
+code 300
+{
+Not enough scales.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.82] Ingredients for Cooking
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Agatha
+
+<color=c1c1ff><font=4>Price</color></font>
+1,600,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.82] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1600</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Agatha has commissioned you to get 
+ingredients for cooking. Kill the <color=fdb602> Echidna </color>
+<color=fdb602>Queens</color> that live around the shore of 
+Avalon Island and get <color=fdb602> 20 of their scales</color>.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at</color>
+<color=fdb602>Commission Center after you finish the</color>
+<color=fdb602>quest.]</color>
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.82] Ingredients for Cooking
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=ffff00>Adventure Pts: 1600</color>
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9120
+code 1
+{
+[Lv.80] Mysterious Leaves
+}
+
+</cate>
+
+<cate> 9121
+code 11
+{
+NPC Commissioner: Britten
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.80] Mysterious Leaves
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Britten
+
+<color=c1c1ff><font=4>Price</color></font>
+1,000,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 80 or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Britten has commissioned you to get <color=fdb602>50 Mysterious Leaves</color> 
+that will be used to make a medicine. The Mysterious 
+Leaves can be obtained by killing Lakers in Requies.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/50 Mysterious Leaves.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1000</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've collected <COUNT1>/50 Mysterious Leaves.
+}
+
+code 201
+{
+[message]You've collected all of Mysterious Leaves.
+}
+
+code 300
+{
+Not enough Mysterious Leaves.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.80]Mysterious Leaves
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Britten
+
+<color=c1c1ff><font=4>Price</color></font>
+1,000,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 80 or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Britten has commissioned you to get <color=fdb602>50 </color>
+<color=fdb602>Mysterious Leaves</color> that will be used to 
+make a medicine. The Mysterious Leaves 
+can be obtained by killing Lakers in 
+Requies.
+
+<color=fdb602>[The quest will be commissioned right </color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at</color>
+<color=fdb602>Commission Center after you finish the</color>
+<color=fdb602>quest.]</color>
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.80] Mysterious Leaves
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=ffff00>Adventure Pts: 1000</color>
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9130
+code 1
+{
+[Lv.94] Unsafe Nights
+}
+
+</cate>
+
+<cate> 9131
+code 11
+{
+NPC Commissioner: Dorothy
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.94] Unsafe Nights
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dorothy
+
+<color=c1c1ff><font=4>Price</color></font>
+2,400,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 94 or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Dorothy often travels to Avalon, and she's having a hell of 
+a time traveling at night because of the damn Flows. 
+Therefore, she has commissioned you to kill <color=fdb602>100 Flows </color>on 
+Avalon.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Flows.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 2400</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Flows.
+}
+
+code 201
+{
+[message]You've finished hunting the Flows.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.94]Unsafe Nights
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dorothy
+
+<color=c1c1ff><font=4>Price</color></font>
+2,400,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 94 or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 2400</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Dorothy often travels to Avalon, and 
+she's having a hell of a time traveling at 
+night because of the damn Flows. 
+Therefore, she has commissioned you to 
+kill <color=fdb602>100 Flows </color>on Avalon.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at</color>
+<color=fdb602>Commission Center after you finish the</color>
+<color=fdb602>quest.]</color>
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+You've declined the quest.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.94] Unsafe Nights
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 2400</color>
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9140
+code 1
+{
+[Lv.87] Violent Monsters
+}
+
+</cate>
+
+<cate> 9141
+code 11
+{
+NPC Commissioner: Molokai
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.87] Violent Monsters
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Molokai
+
+<color=c1c1ff><font=4>Price</color></font>
+1,700,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 88 or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Molokai has been having a f8ck of a time working because
+Devil Asrons are always trying to eat him. He has 
+commissioned you to kill <color=fdb602>100 Devil Asrons</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Devil Asrons.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1700</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Devil Asrons.
+}
+
+code 201
+{
+[message]You've finished hunting Devil Asrons.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.88]Violent Monsters
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Molokai
+
+<color=c1c1ff><font=4>Price</color></font>
+1,700,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 88 or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1700</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Molokai has been having a f8ck of a time 
+working because Devil Asrons are always 
+trying to eat him. He has commissioned 
+you to kill <color=fdb602>100 Devil Asrons</color>.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at</color>
+<color=fdb602>Commission Center after you finish the</color>
+<color=fdb602>quest.]</color>
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.87] Violent Monsters
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=ffff00>Adventure Pts: 1700</color>
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9150
+code 1
+{
+[Lv.101] Arrowheads
+}
+
+</cate>
+
+<cate> 9151
+code 11
+{
+NPC Commissioner: Kalhail
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.101] Arrowheads
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Kalhail
+
+<color=c1c1ff><font=4>Price</color></font>
+3,100,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 101 or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Kalhail has run out of arrows and has commissioned you to 
+kill <color=fdb602>Bellitas</color> in the Tomb of Black Dragon and get <color=fdb602>50 </color>
+<color=fdb602>Arrowheads</color> to make arrows.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/50 Arrowheads.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 3100</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 200
+{
+You've collected <COUNT1>/50 Arrowheads.
+}
+
+code 201
+{
+[message]You've finished collecting the Arrowheads.
+}
+
+code 300
+{
+Not enough Arrowheads.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.101]Arrowheads
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Kalhail
+
+<color=c1c1ff><font=4>Price</color></font>
+3,100,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 101 or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 3100</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Kalhail has run out of arrows and has
+commissioned you to kill <color=fdb602>Bellitas</color> in the 
+Tomb of Black Dragon and get <color=fdb602>50 </color>
+<color=fdb602>Arrowheads</color> to make arrows.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at</color>
+<color=fdb602>Commission Center after you finish the</color>
+<color=fdb602>quest.]</color>
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.101] Arrowheads
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=ffff00>Adventure Pts: 3100</color>
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9160
+code 1
+{
+[Lv.86] Commission from a Blacksmith
+}
+
+</cate>
+
+<cate> 9161
+code 11
+{
+NPC Commissioner: Axion
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.86] Commission from a Blacksmith
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Axion
+
+<color=c1c1ff><font=4>Price</color></font>
+1,600,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 86 or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Axion, the blacksmith at Braiken, is making a new weapon, 
+but he needs better steel. Pieces of Steel can be obtained 
+from Gielogun Warriors. He has commissioned you to get 
+him <color=fdb602>100 Pieces of Steel</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/100 Pieces of Steel.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1600</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 200
+{
+You've collected <COUNT1>/100 Pieces of Steel.
+}
+
+code 201
+{
+[message]You've collected all Pieces of Steel.
+}
+
+code 300
+{
+Not enough Pieces of Steel.
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.86] Pieces of Steel
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Axion
+
+<color=c1c1ff><font=4>Price</color></font>
+1,600,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Lv 86 or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1600</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Axion, the blacksmith at Braiken, is making
+a new weapon, but he needs better steel.  
+Pieces of Steel can be obtained from
+Gielogun Warriors.
+He has commissioned you to get him <color=fdb602>100 </color>
+<color=fdb602>Pieces of Steel</color>.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later from the NPC at</color>
+<color=fdb602>Commission Center after you finish the</color>
+<color=fdb602>quest.]</color>
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.86] Pieces of Steel
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=ffff00>Adventure Pts: 1600</color>
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9200
+code 1
+{
+[Lv..80] Revenge of Sailors
+}
+
+</cate>
+
+<cate> 9201
+code 11
+{
+NPC Commissioner: Bingo
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Revenge of Sailors
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Bingo
+
+<color=c1c1ff><font=4>Price</color></font>
+1,800,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.80] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Echidna Queens lure unwary souls into the jungle and 
+devour them. Bingo has commissioned you to <color=fdb602>kill 100 </color>
+<color=fdb602>Echidna Queens</color>.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've killed <COUNT1>/100 Echidna Queens.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 1,800,000</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Echidna Queens.
+}
+
+code 201
+{
+[message]You've finished hunting all Echidna Queens.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+
+[Lv.80] Revenge of Sailors
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Bingo
+<color=c1c1ff></color>
+<color=c1c1ff><font=4>Price</color></font>
+1,800,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.80] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 1,800,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Echidna Queens lure unwary souls into the
+jungle and devour them.
+
+Bingo has commissioned you to <color=fdb602>kill 100</color>
+<color=fdb602>Echidna Queens</color>.
+
+<color=fdb602>[The quest will be commissioned right away</color>
+<color=fdb602>when you purchase it, and you can get the</color>
+<color=fdb602>reward later on the message board of</color>
+<color=fdb602>commission center.]</color>
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.80] Revenge of Sailors
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=00ff00>Adventure Pts: 1,800,000 </color>
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9210
+code 1
+{
+[Lv.75] Ingredients for Potion
+}
+
+</cate>
+
+<cate> 9211
+code 11
+{
+NPC Commissioner: Smaraim
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Ingredients for Potion
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Smaraim
+
+<color=c1c1ff><font=4>Price</color></font>
+160,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.75] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+There's a sickness running rampant across the Draco. 
+Smaraim says the only way to cure it is to make a potion 
+from Syph eyes.
+Could you help Smaraim by <color=fdb602>hunting Syphs and getting 25 of</color>
+<color=fdb602>their eyes?</color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/25 eyes of Syph.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    266 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    136,000 DIL</color>
+<color=00ff00>    184,000 DIL</color>
+<color=00ff00>    +18 Medial</color>
+<color=00ff00>    Silver Argate</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've collected <COUNT1>/25 eyes of Syph.
+}
+
+code 201
+{
+[message]You've collected all of eyes of Syph.
+}
+
+code 300
+{
+Not enough eyes of Syph.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Ingredients for Potion
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Smaraim
+
+<color=c1c1ff><font=4>Price</color></font>
+160,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.75] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    266 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    136,000 DIL</color>
+<color=00ff00>    184,000 DIL</color>
+<color=00ff00>    +18 Medial</color>
+<color=00ff00>    Silver Argate</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+A disease has infected virtually everyone 
+in the Draco. It's curable, but I need Syph
+eyes to make the potion. 
+If you can <color=fdb602>hunt Syphs and get 20 of their</color>
+<color=fdb602>eyes</color>, you'll be a hero.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.75] Ingredients for Potion
+
+<font=4><color=c1c1ff>Rewards</font></color>
+Adventure Pts
+<color=00ff00>    266 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    136,000 DIL</color>
+<color=00ff00>    184,000 DIL</color>
+<color=00ff00>    +18 Medial</color>
+<color=00ff00>    Silver Argate</color>
+
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 266
+DIL: Received 136,000 DIL.
+}
+
+code 30002
+{
+Adventure Pts: 266
+DIL: Received 184,000 DIL.
+}
+
+code 30003
+{
+Adventure Pts: 266
+Item: Received +18 Medial.
+}
+
+code 30004
+{
+Adventure Pts: 266
+Item: Received Silver Argate.
+}
+
+</cate>
+
+<cate> 9220
+code 1
+{
+[Lv.85] Angelica the Traitor
+}
+
+</cate>
+
+<cate> 9221
+code 11
+{
+NPC Commissioner: Bruna
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Angelica the Traitor
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Bruna
+
+<color=c1c1ff><font=4>Price</color></font>
+480,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.85] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Bruna the Segita Hunter master has commissioned you to
+kill <color=fdb602>10 Angelicas</color>, traitors who once followed the Segita way.
+Would you like to <color=fdb602>kill the traitors</color>?
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Angelicas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    199 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    102,000 Exp.</color>
+<color=00ff00>    138,000 Exp.</color>
+<color=00ff00>    360,000 Exp.</color>
+<color=00ff00>    1,080,000 Exp.</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/10 Angelicas.
+}
+
+code 201
+{
+[message]You've killed all Angelicas.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Angelica the Traitor
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Bruna
+
+<color=c1c1ff><font=4>Price</color></font>
+480,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.85] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    199 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    102,000 Exp.</color>
+<color=00ff00>    138,000 Exp.</color>
+<color=00ff00>    360,000 Exp.</color>
+<color=00ff00>    1,080,000 Exp.</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+It's a disgrace that the Angelicas have 
+turned to the lord of The Abyss for their 
+power. They were once Segita.  
+Please go and kill <color=fdb602>10 Angelicas</color>.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you</color>
+<color=fdb602>can get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.85] Angelica the Traitor
+
+<font=4><color=c1c1ff>Rewards</font></color>
+Adventure Pts
+<color=00ff00>    199 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    102,000 Exp.</color>
+<color=00ff00>    138,000 Exp.</color>
+<color=00ff00>    360,000 Exp.</color>
+<color=00ff00>    1,080,000 Exp.</color>
+
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 199
+Exp.: 102,000.
+}
+
+code 30002
+{
+Adventure Pts: 199
+Exp.: 138,000.
+}
+
+code 30003
+{
+Adventure Pts: 199
+Exp.: 360,000.
+}
+
+code 30004
+{
+Adventure Pts: 199
+Exp.: 1,080,000.
+}
+
+</cate>
+
+<cate> 9230
+code 1
+{
+[Lv.98] Contaminated Soul
+}
+
+</cate>
+
+<cate> 9231
+code 11
+{
+NPC Commissioner: Duncan
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Contaminated Soul
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Duncan
+
+<color=c1c1ff><font=4>Price</color></font>
+2,000,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.98] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Many of the Azure Order killed themselves rather than be 
+befouled by the will of Abaddon. But dread Baphomet 
+caught their souls before they could escape to the next 
+world and turned them into Kalluses.
+
+Duncan has requested a commission to save those souls 
+that became monsters. Killing Kalluses and collecting <color=fdb602>"Souls</color>
+<color=fdb602>of Kalluses"</color> will save the souls of those knights. Would you 
+like to kill Kalluses at Python Castle to save those souls?
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+You've collected <COUNT1>/100 souls of Kalluses.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 2,000,000</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've collected <COUNT1>/100 souls of Kalluses.
+}
+
+code 201
+{
+[message]You've collected all souls of  Kalluses.
+}
+
+code 300
+{
+Not enough "Souls of Kalluses."
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Contaminated Soul
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Duncan
+
+<color=c1c1ff><font=4>Price</color></font>
+2,000,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.98] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Adventure Pts: 2,000,000</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Every year at Python Castle, we have a 
+service to honor the knights who fell upon
+their swords rather than be corrupted by 
+Abaddon's evil. But the dark magician 
+Baphomet has used the souls ofthe dead 
+knights and made them into creatures of 
+evil. According to the priest, destroying 
+the bodies they occupy will save their 
+souls.
+If you can collect <color=fdb602>'"Souls of Kalluses,"</color> all
+of our knights will thank you.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you</color>
+<color=fdb602>can get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.98] Contaminated Soul
+
+<font=4><color=c1c1ff>Rewards</font></color>
+<color=00ff00>Adventure Pts: 2,000,000 </color>
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9240
+code 1
+{
+[Lv.95] Fake Azure Knight
+}
+
+</cate>
+
+<cate> 9241
+code 11
+{
+NPC Commissioner: Judene
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.95] Fake Azure Knight
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Judene
+
+<color=c1c1ff><font=4>Price</color></font>
+600,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.95] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Survivors have escaped from the Tomb of The Black Dragon
+saying they were attacked by what appeared to be Azure 
+Knights. They wore the armor of The Azure Order and
+called themselves Loopers. 
+<color=fdb602>Kill 10 Loopers</color> and help The Azure Order clear themselves 
+of the false accusation.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Loopers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    219 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    127,500 Exp.</color>
+<color=00ff00>    172,500 Exp.</color>
+<color=00ff00>    450,000 Exp.</color>
+<color=00ff00>    1,350,000 Exp.</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/10 Loopers.
+}
+
+code 201
+{
+[message]You've finished hunting the Loopers.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given
+randomly again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.95] Fake Azure Knight
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Judene
+
+<color=c1c1ff><font=4>Price</color></font>
+600,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.95] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    219 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    127,500 Exp.</color>
+<color=00ff00>    172,500 Exp.</color>
+<color=00ff00>    450,000 Exp.</color>
+<color=00ff00>    1,350,000 Exp.</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Some son of a bitch is spreading a rumor 
+that Azure Knights are killing innocents.  
+Kill <color=fdb602>10 of those who identified themselves</color>
+<color=fdb602>as Loopers</color> and help us clear our name.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you</color>
+<color=fdb602>can get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.95] Fake Azure Knight
+
+<font=4><color=c1c1ff>Rewards</font></color>
+Adventure Pts
+<color=00ff00>    219 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    127,500 Exp.</color>
+<color=00ff00>    172,500 Exp.</color>
+<color=00ff00>    450,000 Exp.</color>
+<color=00ff00>    1,350,000 Exp.</color>
+
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 219
+Exp.: 127,500.
+}
+
+code 30002
+{
+Adventure Pts: 219
+Exp.: 172,000.
+}
+
+code 30003
+{
+Adventure Pts: 219
+Exp.: 450,000.
+}
+
+code 30004
+{
+Adventure Pts: 219
+Exp.: 1,350,000.
+}
+
+</cate>
+
+<cate> 9300
+code 1
+{
+[Lv..80] Threats from Lakers
+}
+
+</cate>
+
+<cate> 9301
+code 11
+{
+NPC Commissioner: Gregory
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Threats from Lakers
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Gregory
+
+<color=c1c1ff><font=4>Price</color></font>
+1,000,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Level 80
+
+<color=c1c1ff><font=4>Time Limit</color></font>
+None
+
+<color=c1c1ff><font=4>Details</color></font>
+"The Augur have put barriers around the teleporting areas 
+to ensure the safety of travelers. We put up a barrier in 
+<color=fdb602>Requies</color>, but <color=fdb602>Lakers</color> have broken through and have been 
+attacking the travelers. It is not the Augur way to kill the 
+creatures. Please kill the Lakers."
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Lakers.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1000</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Lakers.
+}
+
+code 201
+{
+[message]You've finished hunting the Lakers.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Threats from Lakers
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Gregory
+
+<color=c1c1ff><font=4>Price</color></font>
+1,000,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+Level 80
+
+<color=c1c1ff><font=4>Time Limit</color></font>
+None
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=ffff00>Adventure Pts: 1000 ADV</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+"The Augur have put barriers around the
+teleporting areas to ensure the safety of 
+travelers. We put up a barrier in <color=fdb602>Requies</color>,
+but <color=fdb602>Lakers</color> have broken through and have
+been attacking the travelers. It is not the
+Augur way to kill the creatures. Please kill
+the Lakers."
+
+<color=fdb602>[The quest will be commissioned</color>
+<color=fdb602>rightaway when you purchase it, and you</color>
+<color=fdb602>can get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+Threats from Lakers
+
+(Lv 80)
+
+<color=ffff00>Adventure Pts: 1,000</color>
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+</cate>
+
+<cate> 9310
+code 1
+{
+[Lv.80] Shock from the Torture
+}
+
+</cate>
+
+<cate> 9311
+code 11
+{
+NPC Commissioner: ???
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Shock from the Torture
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+???
+
+<color=c1c1ff><font=4>Price</color></font>
+400,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.80] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+The person who made this commission doesn't want to 
+reveal his name. He was captured and tortured by Stxes in 
+Python Castle and he wants revenge.
+The commission is simple: Go to Python Castle, kill <color=fdb602>10 Styxes</color>
+and come back.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/10 Styxes.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    132 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    85,000 Exp.</color>
+<color=00ff00>    115,000 Exp.</color>
+<color=00ff00>    300,000 Exp.</color>
+<color=00ff00>    900,000 Exp.</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/10 Styxes.
+}
+
+code 201
+{
+[message]You've finished hunting the Styxes.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Shock from the Torture
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+???
+
+<color=c1c1ff><font=4>Price</color></font>
+400,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.80] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    132 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    85,000 Exp.</color>
+<color=00ff00>    115,000 Exp.</color>
+<color=00ff00>    300,000 Exp.</color>
+<color=00ff00>    900,000 Exp.</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+"As you can see, my legs are broken 
+about fifty different f8cking ways. I was 
+hunting in the Draco when I was 
+ambushed by a hoard of Syph. When I 
+woke up, I was inside Python Castle 
+being tortured by Styxes. I don't know 
+how long I was there or how the hell I 
+made it back, crawling across the desert.
+Please, kill those <color=fdb602>10 Styxes</color> that tortured
+me.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you</color>
+<color=fdb602>can get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.80] Shock from the Torture
+
+<font=4><color=c1c1ff>Rewards</font></color>
+Adventure Pts
+<color=00ff00>    132 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    85,000 Exp.</color>
+<color=00ff00>    115,000 Exp.</color>
+<color=00ff00>    300,000 Exp.</color>
+<color=00ff00>    900,000 Exp.</color>
+
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 132
+Exp.: 85,000.
+}
+
+code 30002
+{
+Adventure Pts: 132
+Exp.: 115,000.
+}
+
+code 30003
+{
+Adventure Pts: 132
+Exp.: 300,000.
+}
+
+code 30004
+{
+Adventure Pts: 132
+Exp.: 900,000.
+}
+
+</cate>
+
+<cate> 9320
+code 1
+{
+[Lv.105] Hunting Seetooth Fighters
+}
+
+</cate>
+
+<cate> 9321
+code 11
+{
+NPC Commissioner: Virakocha
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Hunting Seetooth Fighters
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Virakocha
+
+<color=c1c1ff><font=4>Price</color></font>
+240,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.105] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+The Seetooth Fighters that live in The Cursed Maze were 
+once Bagi Warriors. They were changed by infernal 
+experiments and thrown into the maze. It's a disgrace to 
+our kind.
+Could you kill <color=fdb602>15 Seetooth Fighters</color>?
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/15 Seetooth Fighters.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    399 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    204,000 DIL</color>
+<color=00ff00>    276,000 DIL</color>
+<color=00ff00>    +1% All Defense (All Magic Resistance increased)</color>
+<color=00ff00>    +1% Guard Bijou (Guard Rate increased)</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/15 Seetooth Fighters.
+}
+
+code 201
+{
+[message]You've finished hunting Seetooth Fighters.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Hunting Seetooth Fighters
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Virakocha
+
+<color=c1c1ff><font=4>Price</color></font>
+240,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.105] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    399 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    204,000 DIL</color>
+<color=00ff00>    276,000 DIL</color>
+<color=00ff00>    +1% All Defense</color>
+<color=00ff00>    (All Magic Resistance increased)</color>
+<color=00ff00>    +1% Guard Bijou</color>
+<color=00ff00>    (Guard Rate increased)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+The Seetooth Fighters that live in The Cursed 
+Maze were once Bagi Warriors. They were
+changed by infernal experiments and thrown
+into the maze.  Its a disgrace to our kind.
+Could you kill <color=fdb602>15 Seetooth Fighters</color>?
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you</color>
+<color=fdb602>can get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.105] Hunting Seetooth Fighters
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    399 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    204,000 DIL</color>
+<color=00ff00>    276,000 DIL</color>
+<color=00ff00>    +1% % All Defense (All Magic Resistance</color>
+<color=00ff00>                                      increased)</color>
+<color=00ff00>    +1% Guard Bijou (Guard Rate increased)</color>
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 399
+DIL: Received 204,000 DIL
+}
+
+code 30002
+{
+Adventure Pts: 399
+DIL: Received 276,000 DIL
+}
+
+code 30003
+{
+Adventure Pts: 399
+Item: Received +1% All Defense 
+(All Magic Resistance increased)
+}
+
+code 30004
+{
+Adventure Pts: 399
+Item: Received +1% Guard Bijou 
+(Guard Rate increased)
+}
+
+</cate>
+
+<cate> 9330
+code 1
+{
+[Lv.110] Getting Rid of the Threat
+}
+
+</cate>
+
+<cate> 9331
+code 11
+{
+NPC Commissioner: Gino
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Getting Rid of the Threat
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Gino
+
+<color=c1c1ff><font=4>Price</color></font>
+270,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.110] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Gino went to see what kind of monsters were in the Cursed
+Maze. He was chased off by Seetooth hunters and now he 
+feels like a pussy.
+He's looking for some one to go and <color=fdb602>kill 15 Seetooth Hunters</color> .
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/15 Seetooth Hunters.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+    <color=00ff00>450 Distributed</color>
+
+Random Rewards
+    <color=00ff00>229,500 DIL</color>
+    <color=00fe00>310,500 DIL</color>
+    <color=00ff00>+1% Blocking Bijou (blocking chance increased)</color>
+    <color=00fe00>+1% Critical Bijou (critical rate increased)</color>
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/15 Seetooth Hunters.
+}
+
+code 201
+{
+[message]You've finished hunting Seetooth Hunters.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Getting Rid of the Threat
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Gino
+
+<color=c1c1ff><font=4>Price</color></font>
+270,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.110] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+    <color=00ff00>450 Distributed</color>
+
+Random Rewards
+    <color=00ff00>229,500 DIL</color>
+    <color=00fe00>310,500 DIL</color>
+    <color=00ff00>+1% Blocking Bijou</color>
+    <color=00ff00>(blocking chance increased)</color>
+    <color=00fe00>+1% Critical Bijou</color>
+    <color=00ff00>(critical rate increased)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+I went to The Cursed Maze to see what 
+manner of Pitborn were running around in
+there and I was chased off by Seetooth 
+Fighters. Plus, they made fun of me the 
+whole way. I feel like a total pussy and 
+there's only one way to set it right.  
+Please kill <color=fdb602>15 Seetooth Hunters</color>.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you</color>
+<color=fdb602>can get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.110] Getting Rid of the Threat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+    <color=00ff00>450 Distributed</color>
+
+Random Rewards
+    <color=00ff00>229,500 DIL</color>
+    <color=00fe00>310,500 DIL</color>
+    <color=00ff00>+1% Blocking Bijou (blocking chance</color>
+<color=00ff00>                            increased)</color>
+    <color=00fe00>+1% Critical Bijou (critical rate increased)</color>
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 450
+DIL: Received 229,500 DIL.
+}
+
+code 30002
+{
+Adventure Pts: 450
+DIL: Received 310,500 DIL.
+}
+
+code 30003
+{
+Adventure Pts: 450
+Item: Received +1% Blocking Bijou
+(blocking chance increased).
+}
+
+code 30004
+{
+Adventure Pts: 450
+Item: Received +1% Critical Bijou
+(critical rate increased).
+}
+
+</cate>
+
+<cate> 9998
+code 1
+{
+[Lv.90] Instructor of Segitas
+}
+
+</cate>
+
+<cate> 9999
+code 11
+{
+NPC Commissioner: Gino
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Getting Rid of the Threat
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Gino
+
+<color=c1c1ff><font=4>Price</color></font>
+270,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.110] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Gino went to see what kind of monsters were in the Cursed
+Maze. He was chased off by Seetooth hunters and now he 
+feels like a pussy.
+He's looking for some one to go and <color=fdb602>kill 15 Seetooth Hunters</color> .
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/15 Seetooth Hunters.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+    <color=00ff00>450 Distributed</color>
+
+Random Rewards
+    <color=00ff00>229,500 DIL</color>
+    <color=00fe00>310,500 DIL</color>
+    <color=00ff00>Max Critical (Critical Attack +5%)</color>
+    <color=00fe00>Critical Bijou (Critical Rate +1%)</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/15 Seetooth Fighters.
+}
+
+code 201
+{
+[message]You've finished hunting Heras.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+
+Please <color=fdb602>kill 15 Seetooth Hunters</color>.
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<font=4><color=c1c1ff>Commissioned Quest Title</font></color>
+[Lv.110] Getting Rid of the Threat
+
+<font=4><color=c1c1ff>Rewards</font></color>
+Adventure Pts
+    <color=00ff00>450 Distributed</color>
+
+Random Rewards
+    <color=00ff00>229,500 DIL</color>
+    <color=00fe00>310,500 DIL</color>
+    <color=00ff00>Max Critical (Critical Attack +5%)</color>
+    <color=00fe00>Critical Bijou (Critical Rate +1%)</color>
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 450
+DIL: Received 229,500 DIL.
+}
+
+code 30002
+{
+Adventure Pts: 450
+DIL: Received 310,500 DIL.
+}
+
+code 30003
+{
+Adventure Pts: 450
+Item: Received Max Critical
+(Critical Attack +5%).
+}
+
+code 30004
+{
+Adventure Pts: 450
+Item: Received Critical Bijou 
+(Critical Rate +1%).
+}
+
+</cate>
+
+<cate> 9340
+code 1
+{
+[Lv.102] Revenge at Tomb of Black 
+Dragon
+}
+
+</cate>
+
+<cate> 9341
+code 11
+{
+NPC Commissioner: Decep
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Revenge at Tomb of Black Dragon
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Decep
+
+<color=c1c1ff><font=4>Price</color></font>
+230,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.102] or higher
+
+<color=c1c1ff><font=4>Details</color></font>
+Decep was almost killed by Altheramins in The Tomb of The 
+Black Dragon. He wants revenge.
+Please kill <color=fdb602>15 Altheramins</color> give Decep his revenge.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/15 Altheramins.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    391 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    195,500 DIL</color>
+<color=00fe00>    264,500 DIL</color>
+<color=00ff00>    Nymph Gold Ring (Attack +44)</color>
+<color=00fe00>    Mystic Gold Necklace (Defense +32)</color>
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/15 Altheramins.
+}
+
+code 201
+{
+[message]You've finished hunting Altheramins.
+}
+
+code 1100
+{
+Not enough space on inventory.
+Make room and come back.
+
+Make space, and re-select "Receive
+Reward." Reward will be given randomly
+again.
+
+(i.e. the reward could be changed)
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Revenge at Tomb of Black Dragon
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Decep
+
+<color=c1c1ff><font=4>Price</color></font>
+230,000 DIL
+
+<color=c1c1ff><font=4>Requirements</color></font>
+[Lv.102] or higher
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    391 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    195,500 DIL</color>
+<color=00fe00>    264,500 DIL</color>
+<color=00ff00>    Nymph Gold Ring (Attack +44)</color>
+<color=00fe00>    Mystic Gold Necklace (Defense +32)</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+An entire party of us went to The Tomb 
+of The Black Dragon to hunt and only I 
+made it back alive. Altheramins attacked 
+us in the darkness, our blood bathed the 
+walls of that foul place.  
+Please kill <color=fdb602>15 of those Altheramins</color> and
+help me out.
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you can</color>
+<color=fdb602>get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+
+
+
+
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You've declined the quest.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Revenge at Tomb of Black 
+Dragon
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Adventure Pts
+<color=00ff00>    391 Distributed</color>
+
+Random Rewards
+1 of following randomly distributed:
+<color=00ff00>    195,500 DIL</color>
+<color=00fe00>    264,500 DIL</color>
+<color=00ff00>    Nymph Gold Ring (Attack +44)</color>
+<color=00fe00>    Mystic Gold Necklace (Defense +32)</color>
+
+
+
+}
+
+code 20001
+{
+Receive the Reward
+}
+
+code 30001
+{
+Adventure Pts: 391
+DIL: Received 195,500 DIL
+}
+
+code 30002
+{
+Adventure Pts: 391
+DIL: Received 264,500 DIL
+}
+
+code 30003
+{
+Adventure Pts: 391
+Item: Received Nymph Gold Ring 
+(Attack +44).
+}
+
+code 30004
+{
+Adventure Pts: 391
+Item: Received Mystic Gold Necklace 
+(Defense +32).
+}
+
+</cate>
+

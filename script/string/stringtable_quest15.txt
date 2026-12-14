@@ -1,0 +1,5720 @@
+<cate> 1900 #[Lv 1] Beginning of the War (Loa)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Loa)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+}
+
+</cate>
+
+<cate> 1901 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Loa)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+<color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
+
+Azure Knight : <color=fdb602>Judene</color>
+Segita Hunter : <color=fdb602>Bruna</color>
+Incar Magician : <color=fdb602>Eloi</color>
+Vicious Summoner : <color=fdb602>Giovanni</color>
+Segnale : <color=fdb602>Valerie</color>
+Bagi Warrior : <color=fdb602>Natos</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
+looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside the walls of the city, danger
+abounds, Pitborn abominations of all shapes
+and hideous sizes swarm, breed and multiply.  
+
+The Skill Masters are looking for those like you
+willing to learn the arts of battle and magic.  
+
+The monsters become so strong and so
+numerous
+that we can barely fight them off. 
+
+The Skill Masters are looking for someone just 
+like you. The master will prepare you for battle.
+
+Would you like to join our forces
+for the future of the land of Haran?
+
+}
+
+code 10001 #Accept
+{
+I'm fresh out of other job offers. Why not?
+}
+
+code 10002 #Reject
+{
+I thought I might find the local tavern and do
+some drinking.
+}
+
+code 10010 #Accept Dialogue
+{
+With any luck we'll be able to hold out until
+Trieste returns. If that is, the stories of her are
+more than legend.
+
+The Skill Masters are inside the Inner Loa Castle.
+If you have difficulty finding your Skill Master,
+you can always check the Map.
+
+Well, what are you waiting for? Get moving,
+recruit!
+
+<color=fdb602>( You may press the M key to see the whole map</color> <color=fdb602>
+of the region. )</color>
+
+}
+
+code 10020 #Reject Dialogue
+{
+To the Abyss with you then, coward. Think it
+over. Come back when you have grown a set.
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Master is in the Loa Inner Castle.
+
+
+<color=fdb602>( You may press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+<color=ffffff>A new volunteer, eh? Well, you look a bit too</color>
+<color=ffffff>skinny to me. You probably couldn't hold a sword</color>
+<color=ffffff>at arm's length for five minutes, let alone an</color>
+<color=ffffff>hour. Oh well. If you're the best we can get, </color>
+<color=ffffff>we'll just have to take it. Our order has</color>
+<color=ffffff>the highest of standards, but these are the</color>
+<color=ffffff>darkest of times. </color>
+
+<color=ffffff>I suppose I better pay you something</color>
+<color=ffffff>before you die. Here.</color>
+
+}
+
+code 20001 #Reward (Knight)
+{
+Yeah. Thanks. I think.
+}
+
+code 21000 #Complete (Hunter)
+{
+HA HA HA HA.
+
+They sent YOU here? What a sense of humor!
+What? You're serious. Uh. Well, my apologies.
+I thought you were another one of those
+phony recruits they keep sending... and you
+really convinced me. What a raw.... er... what
+I mean is... welcome. I- I-....
+
+Oh f8ck it! You want to fight? Good. Take this
+as a down payment on the rest of your life.
+
+
+}
+
+code 21001 #Reward (Hunter)
+{
+You couldn't be more sarcastic, could you?
+}
+
+code 22000 #Complete (Magician)
+{
+Are you here to volunteer for duty? Well...
+I will consider it. But before I assign you to the
+defense of Haran, I must be sure. You look...
+a little unsavory to me. But that's just me. I
+have higher standards than other masters.
+
+So, you made it here and I suppose I'll let you
+prove yourself. Here's something to get you
+started.
+
+
+}
+
+code 22001 #Reward (Magician)
+{
+I'm not... unsavory. Just unwashed... ha ha.
+}
+
+code 23000 #Complete (Summoner)
+{
+What? Oh... another recruit... I was meditating
+to align my internal forces with the dark medians
+that flow through the castle. But... this is all
+beyond you, is it not? Do you understand the
+dark medians? No? Hahaha. You will... if you live.
+
+Here. We will test you, but in the mean time, 
+take this...
+
+
+}
+
+code 23001 #Reward (Summoner)
+{
+I don't understand a thing, but thanks.
+}
+
+code 24000 #Complete (Segnale)
+{
+A new volunteer, eh? I'd be more excited to see
+you, but the last five fizzled out. What I mean
+by "fizzled out" is "dead and dismembered." We
+just couldn't whip them into shape.... um. When
+our recruits fail, they do so in bloody dramatic 
+fashion. So... Do you think you have the stones
+for it? Are you ready for this?
+
+Anyway, you found your way here. That's a 
+start. Take this. You might find it useful.
+
+
+}
+
+code 24001 #Reward (Segnale)
+{
+I'll try not to fizzle.
+}
+
+code 25000 #Complete (Warrior)
+{
+Grrrr. You have the walk of a cub, weakling. 
+Stand straight and push out your chest. That's
+better. You will need to learn to impose your
+will.... grrrr. But first you must prove you have
+any will at all....
+
+Here, take this and spend it all where it will do
+the most good. 
+
+
+
+}
+
+code 25001 #Reward (Warrior)
+{
+Let me at 'em!
+}
+
+</cate>
+
+<cate> 1905 #[Lv 1] Beginning of the War (Loa)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Loa)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+</cate>
+
+<cate> 1906 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Loa)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+<color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
+
+Azure Knight : <color=fdb602>Judene</color>
+Segita Hunter : <color=fdb602>Bruna</color>
+Incar Magician : <color=fdb602>Eloi</color>
+Vicious Summoner : <color=fdb602>Giovanni</color>
+Segnale : <color=fdb602>Valerie</color>
+Bagi Warrior : <color=fdb602>Natos</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
+looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside the walls of the city, danger
+abounds, Pitborn abominations of all shapes
+and hideous sizes swarm, breed and multiply.  
+
+The Skill Masters are looking for those like you
+willing to learn the arts of battle and magic.  
+
+The monsters become so strong and so
+numerous
+that we can barely fight them off. 
+
+The Skill Masters are looking for someone just 
+like you. The master will prepare you for battle.
+
+Would you like to join our forces
+for the future of the land of Haran?
+
+}
+
+code 10001 #Accept
+{
+I'm fresh out of other job offers. Why not?
+}
+
+code 10002 #Reject
+{
+I thought I might find the local tavern and do
+some drinking.
+}
+
+code 10010 #Accept Dialogue
+{
+With any luck we'll be able to hold out until
+Trieste returns. If that is, the stories of her are
+more than legend.
+
+The Skill Masters are inside the Inner Loa Castle.
+If you have difficulty finding your Skill Master,
+you can always check the Map.
+
+Well, what are you waiting for? Get moving,
+recruit!
+
+<color=fdb602>( You may press the M key to see the whole map</color> <color=fdb602>
+of the region. )</color>
+
+}
+
+code 10020 #Reject Dialogue
+{
+To the Abyss with you then, coward. Think it
+over. Come back when you have grown a set.
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Master is in the Loa Inner Castle.
+
+
+<color=fdb602>( You may press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+A new volunteer, eh? Well, you look a bit too
+skinny to me. You probably couldn't hold a sword
+at arm's length for five minutes, let alone an
+hour. Oh well. If you're the best we can get, 
+we'll just have to take it. Our order has
+the highest of standards, but these are the
+darkest of times.
+
+I suppose I better pay you something
+before you die. Here.
+
+}
+
+code 20001 #Reward (Knight)
+{
+Yeah. Thanks. I think.
+}
+
+code 21000 #Complete (Hunter)
+{
+HA HA HA HA.
+
+They sent YOU here? What a sense of humor!
+What? You're serious. Uh. Well, my apologies.
+I thought you were another one of those
+phony recruits they keep sending... and you
+really convinced me. What a raw.... er... what
+I mean is... welcome. I- I-....
+
+Oh f8ck it! You want to fight? Good. Take this
+as a down payment on the rest of your life.
+
+
+}
+
+code 21001 #Reward (Hunter)
+{
+You couldn't be more sarcastic, could you?
+}
+
+code 22000 #Complete (Magician)
+{
+Are you here to volunteer for duty? Well...
+I will consider it. But before I assign you to the
+defense of Haran, I must be sure. You look...
+a little unsavory to me. But that's just me. I
+have higher standards than other masters.
+
+So, you made it here and I suppose I'll let you
+prove yourself. Here's something to get you
+started.
+
+
+}
+
+code 22001 #Reward (Magician)
+{
+I'm not... unsavory. Just unwashed... ha ha.
+}
+
+code 23000 #Complete (Summoner)
+{
+What? Oh... another recruit... I was meditating
+to align my internal forces with the dark medians
+that flow through the castle. But... this is all
+beyond you, is it not? Do you understand the
+dark medians? No? Hahaha. You will... if you live.
+
+Here. We will test you, but in the mean time, 
+take this...
+
+
+}
+
+code 23001 #Reward (Summoner)
+{
+I don't understand a thing, but thanks.
+}
+
+code 24000 #Complete (Segnale)
+{
+A new volunteer, eh? I'd be more excited to see
+you, but the last five fizzled out. What I mean
+by "fizzled out" is "dead and dismembered." We
+just couldn't whip them into shape.... um. When
+our recruits fail, they do so in bloody dramatic 
+fashion. So... Do you think you have the stones
+for it? Are you ready for this?
+
+Anyway, you found your way here. That's a 
+start. Take this. You might find it useful.
+
+
+}
+
+code 24001 #Reward (Segnale)
+{
+I'll try not to fizzle.
+}
+
+code 25000 #Complete (Warrior)
+{
+Grrrr. You have the walk of a cub, weakling. 
+Stand straight and push out your chest. That's
+better. You will need to learn to impose your
+will.... grrrr. But first you must prove you have
+any will at all....
+
+Here, take this and spend it all where it will do
+the most good. 
+
+
+
+}
+
+code 25001 #Reward (Warrior)
+{
+Let me at 'em!
+}
+
+</cate>
+
+<cate> 1910 #[Lv 1] Beginning of the War (Loa)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Loa)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+</cate>
+
+<cate> 1911 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Loa)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+<color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
+
+Azure Knight : <color=fdb602>Judene</color>
+Segita Hunter : <color=fdb602>Bruna</color>
+Incar Magician : <color=fdb602>Eloi</color>
+Vicious Summoner : <color=fdb602>Giovanni</color>
+Segnale : <color=fdb602>Valerie</color>
+Bagi Warrior : <color=fdb602>Natos</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
+looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside the walls of the city, danger
+abounds, Pitborn abominations of all shapes
+and hideous sizes swarm, breed and multiply.  
+
+The Skill Masters are looking for those like you
+willing to learn the arts of battle and magic.  
+
+The monsters become so strong and so
+numerous
+that we can barely fight them off. 
+
+The Skill Masters are looking for someone just 
+like you. The master will prepare you for battle.
+
+Would you like to join our forces
+for the future of the land of Haran?
+
+}
+
+code 10001 #Accept
+{
+I'm fresh out of other job offers. Why not?
+}
+
+code 10002 #Reject
+{
+I thought I might find the local tavern and do
+some drinking.
+}
+
+code 10010 #Accept Dialogue
+{
+With any luck we'll be able to hold out until
+Trieste returns. If that is, the stories of her are
+more than legend.
+
+The Skill Masters are inside the Inner Loa Castle.
+If you have difficulty finding your Skill Master,
+you can always check the Map.
+
+Well, what are you waiting for? Get moving,
+recruit!
+
+<color=fdb602>( You may press the M key to see the whole map</color> <color=fdb602>
+of the region. )</color>
+
+}
+
+code 10020 #Reject Dialogue
+{
+To the Abyss with you then, coward. Think it
+over. Come back when you have grown a set.
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Master is in the Loa Inner Castle.
+
+
+<color=fdb602>( You may press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+<color=ffffff>A new volunteer, eh? Well, you look a bit too</color>
+<color=ffffff>skinny to me. You probably couldn't hold a sword</color>
+<color=ffffff>at arm's length for five minutes, let alone an</color>
+<color=ffffff>hour. Oh well. If you're the best we can get, </color>
+<color=ffffff>we'll just have to take it. Our order has</color>
+<color=ffffff>the highest of standards, but these are the</color>
+<color=ffffff>darkest of times. </color>
+
+<color=ffffff>I suppose I better pay you something</color>
+<color=ffffff>before you die. Here.</color>
+
+}
+
+code 20001 #Reward (Knight)
+{
+Yeah. Thanks. I think.
+}
+
+code 21000 #Complete (Hunter)
+{
+HA HA HA HA.
+
+They sent YOU here? What a sense of humor!
+What? You're serious. Uh. Well, my apologies.
+I thought you were another one of those
+phony recruits they keep sending... and you
+really convinced me. What a raw.... er... what
+I mean is... welcome. I- I-....
+
+Oh f8ck it! You want to fight? Good. Take this
+as a down payment on the rest of your life.
+
+
+}
+
+code 21001 #Reward (Hunter)
+{
+You couldn't be more sarcastic, could you?
+}
+
+code 22000 #Complete (Magician)
+{
+Are you here to volunteer for duty? Well...
+I will consider it. But before I assign you to the
+defense of Haran, I must be sure. You look...
+a little unsavory to me. But that's just me. I
+have higher standards than other masters.
+
+So, you made it here and I suppose I'll let you
+prove yourself. Here's something to get you
+started.
+
+
+}
+
+code 22001 #Reward (Magician)
+{
+I'm not... unsavory. Just unwashed... ha ha.
+}
+
+code 23000 #Complete (Summoner)
+{
+What? Oh... another recruit... I was meditating
+to align my internal forces with the dark medians
+that flow through the castle. But... this is all
+beyond you, is it not? Do you understand the
+dark medians? No? Hahaha. You will... if you live.
+
+Here. We will test you, but in the mean time, 
+take this...
+
+
+}
+
+code 23001 #Reward (Summoner)
+{
+I don't understand a thing, but thanks.
+}
+
+code 24000 #Complete (Segnale)
+{
+A new volunteer, eh? I'd be more excited to see
+you, but the last five fizzled out. What I mean
+by "fizzled out" is "dead and dismembered." We
+just couldn't whip them into shape.... um. When
+our recruits fail, they do so in bloody dramatic 
+fashion. So... Do you think you have the stones
+for it? Are you ready for this?
+
+Anyway, you found your way here. That's a 
+start. Take this. You might find it useful.
+
+
+}
+
+code 24001 #Reward (Segnale)
+{
+I'll try not to fizzle.
+}
+
+code 25000 #Complete (Warrior)
+{
+Grrrr. You have the walk of a cub, weakling. 
+Stand straight and push out your chest. That's
+better. You will need to learn to impose your
+will.... grrrr. But first you must prove you have
+any will at all....
+
+Here, take this and spend it all where it will do
+the most good. 
+
+
+
+}
+
+code 25001 #Reward (Warrior)
+{
+Let me at 'em!
+}
+
+</cate>
+
+<cate> 1915 #[Lv 1] Beginning of the War (Loa)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Loa)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+}
+
+</cate>
+
+<cate> 1916 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Loa)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+<color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
+
+Azure Knight : <color=fdb602>Judene</color>
+Segita Hunter : <color=fdb602>Bruna</color>
+Incar Magician : <color=fdb602>Eloi</color>
+Vicious Summoner : <color=fdb602>Giovanni</color>
+Segnale : <color=fdb602>Valerie</color>
+Bagi Warrior : <color=fdb602>Natos</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
+looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside the walls of the city, danger
+abounds, Pitborn abominations of all shapes
+and hideous sizes swarm, breed and multiply.  
+
+The Skill Masters are looking for those like you
+willing to learn the arts of battle and magic.  
+
+The monsters become so strong and so
+numerous
+that we can barely fight them off. 
+
+The Skill Masters are looking for someone just 
+like you. The master will prepare you for battle.
+
+Would you like to join our forces
+for the future of the land of Haran?
+
+}
+
+code 10001 #Accept
+{
+I'm fresh out of other job offers. Why not?
+}
+
+code 10002 #Reject
+{
+I thought I might find the local tavern and do
+some drinking.
+}
+
+code 10010 #Accept Dialogue
+{
+With any luck we'll be able to hold out until
+Trieste returns. If that is, the stories of her are
+more than legend.
+
+The Skill Masters are inside the Inner Loa Castle.
+If you have difficulty finding your Skill Master,
+you can always check the Map.
+
+Well, what are you waiting for? Get moving,
+recruit!
+
+<color=fdb602>( You may press the M key to see the whole map</color> <color=fdb602>
+of the region. )</color>
+
+}
+
+code 10020 #Reject Dialogue
+{
+To the Abyss with you then, coward. Think it
+over. Come back when you have grown a set.
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Master is in the Loa Inner Castle.
+
+
+<color=fdb602>( You may press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+<color=ffffff>A new volunteer, eh? Well, you look a bit too</color>
+<color=ffffff>skinny to me. You probably couldn't hold a sword</color>
+<color=ffffff>at arm's length for five minutes, let alone an</color>
+<color=ffffff>hour. Oh well. If you're the best we can get, </color>
+<color=ffffff>we'll just have to take it. Our order has</color>
+<color=ffffff>the highest of standards, but these are the</color>
+<color=ffffff>darkest of times. </color>
+
+<color=ffffff>I suppose I better pay you something</color>
+<color=ffffff>before you die. Here.</color>
+
+}
+
+code 20001 #Reward (Knight)
+{
+Yeah. Thanks. I think.
+}
+
+code 21000 #Complete (Hunter)
+{
+HA HA HA HA.
+
+They sent YOU here? What a sense of humor!
+What? You're serious. Uh. Well, my apologies.
+I thought you were another one of those
+phony recruits they keep sending... and you
+really convinced me. What a raw.... er... what
+I mean is... welcome. I- I-....
+
+Oh f8ck it! You want to fight? Good. Take this
+as a down payment on the rest of your life.
+
+
+}
+
+code 21001 #Reward (Hunter)
+{
+You couldn't be more sarcastic, could you?
+}
+
+code 22000 #Complete (Magician)
+{
+Are you here to volunteer for duty? Well...
+I will consider it. But before I assign you to the
+defense of Haran, I must be sure. You look...
+a little unsavory to me. But that's just me. I
+have higher standards than other masters.
+
+So, you made it here and I suppose I'll let you
+prove yourself. Here's something to get you
+started.
+
+
+}
+
+code 22001 #Reward (Magician)
+{
+I'm not... unsavory. Just unwashed... ha ha.
+}
+
+code 23000 #Complete (Summoner)
+{
+What? Oh... another recruit... I was meditating
+to align my internal forces with the dark medians
+that flow through the castle. But... this is all
+beyond you, is it not? Do you understand the
+dark medians? No? Hahaha. You will... if you live.
+
+Here. We will test you, but in the mean time, 
+take this...
+
+
+}
+
+code 23001 #Reward (Summoner)
+{
+I don't understand a thing, but thanks.
+}
+
+code 24000 #Complete (Segnale)
+{
+A new volunteer, eh? I'd be more excited to see
+you, but the last five fizzled out. What I mean
+by "fizzled out" is "dead and dismembered." We
+just couldn't whip them into shape.... um. When
+our recruits fail, they do so in bloody dramatic 
+fashion. So... Do you think you have the stones
+for it? Are you ready for this?
+
+Anyway, you found your way here. That's a 
+start. Take this. You might find it useful.
+
+
+}
+
+code 24001 #Reward (Segnale)
+{
+I'll try not to fizzle.
+}
+
+code 25000 #Complete (Warrior)
+{
+Grrrr. You have the walk of a cub, weakling. 
+Stand straight and push out your chest. That's
+better. You will need to learn to impose your
+will.... grrrr. But first you must prove you have
+any will at all....
+
+Here, take this and spend it all where it will do
+the most good. 
+
+
+
+}
+
+code 25001 #Reward (Warrior)
+{
+Let me at 'em!
+}
+
+</cate>
+
+<cate> 1920 #[Lv 1] Beginning of the War (Loa)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Loa)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+</cate>
+
+<cate> 1921 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Loa)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+<color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
+
+Azure Knight : <color=fdb602>Judene</color>
+Segita Hunter : <color=fdb602>Bruna</color>
+Incar Magician : <color=fdb602>Eloi</color>
+Vicious Summoner : <color=fdb602>Giovanni</color>
+Segnale : <color=fdb602>Valerie</color>
+Bagi Warrior : <color=fdb602>Natos</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
+looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside the walls of the city, danger
+abounds, Pitborn abominations of all shapes
+and hideous sizes swarm, breed and multiply.  
+
+The Skill Masters are looking for those like you
+willing to learn the arts of battle and magic.  
+
+The monsters become so strong and so
+numerous
+that we can barely fight them off. 
+
+The Skill Masters are looking for someone just 
+like you. The master will prepare you for battle.
+
+Would you like to join our forces
+for the future of the land of Haran?
+
+}
+
+code 10001 #Accept
+{
+I'm fresh out of other job offers. Why not?
+}
+
+code 10002 #Reject
+{
+I thought I might find the local tavern and do
+some drinking.
+}
+
+code 10010 #Accept Dialogue
+{
+With any luck we'll be able to hold out until
+Trieste returns. If that is, the stories of her are
+more than legend.
+
+The Skill Masters are inside the Inner Loa Castle.
+If you have difficulty finding your Skill Master,
+you can always check the Map.
+
+Well, what are you waiting for? Get moving,
+recruit!
+
+<color=fdb602>( You may press the M key to see the whole map</color> <color=fdb602>
+of the region. )</color>
+
+}
+
+code 10020 #Reject Dialogue
+{
+To the Abyss with you then, coward. Think it
+over. Come back when you have grown a set.
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Master is in the Loa Inner Castle.
+
+
+<color=fdb602>( You may press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+<color=ffffff>A new volunteer, eh? Well, you look a bit too</color>
+<color=ffffff>skinny to me. You probably couldn't hold a sword</color>
+<color=ffffff>at arm's length for five minutes, let alone an</color>
+<color=ffffff>hour. Oh well. If you're the best we can get, </color>
+<color=ffffff>we'll just have to take it. Our order has</color>
+<color=ffffff>the highest of standards, but these are the</color>
+<color=ffffff>darkest of times. </color>
+
+<color=ffffff>I suppose I better pay you something</color>
+<color=ffffff>before you die. Here.</color>
+
+}
+
+code 20001 #Reward (Knight)
+{
+Yeah. Thanks. I think.
+}
+
+code 21000 #Complete (Hunter)
+{
+HA HA HA HA.
+
+They sent YOU here? What a sense of humor!
+What? You're serious. Uh. Well, my apologies.
+I thought you were another one of those
+phony recruits they keep sending... and you
+really convinced me. What a raw.... er... what
+I mean is... welcome. I- I-....
+
+Oh f8ck it! You want to fight? Good. Take this
+as a down payment on the rest of your life.
+
+
+}
+
+code 21001 #Reward (Hunter)
+{
+You couldn't be more sarcastic, could you?
+}
+
+code 22000 #Complete (Magician)
+{
+Are you here to volunteer for duty? Well...
+I will consider it. But before I assign you to the
+defense of Haran, I must be sure. You look...
+a little unsavory to me. But that's just me. I
+have higher standards than other masters.
+
+So, you made it here and I suppose I'll let you
+prove yourself. Here's something to get you
+started.
+
+
+}
+
+code 22001 #Reward (Magician)
+{
+I'm not... unsavory. Just unwashed... ha ha.
+}
+
+code 23000 #Complete (Summoner)
+{
+What? Oh... another recruit... I was meditating
+to align my internal forces with the dark medians
+that flow through the castle. But... this is all
+beyond you, is it not? Do you understand the
+dark medians? No? Hahaha. You will... if you live.
+
+Here. We will test you, but in the mean time, 
+take this...
+
+
+}
+
+code 23001 #Reward (Summoner)
+{
+I don't understand a thing, but thanks.
+}
+
+code 24000 #Complete (Segnale)
+{
+A new volunteer, eh? I'd be more excited to see
+you, but the last five fizzled out. What I mean
+by "fizzled out" is "dead and dismembered." We
+just couldn't whip them into shape.... um. When
+our recruits fail, they do so in bloody dramatic 
+fashion. So... Do you think you have the stones
+for it? Are you ready for this?
+
+Anyway, you found your way here. That's a 
+start. Take this. You might find it useful.
+
+
+}
+
+code 24001 #Reward (Segnale)
+{
+I'll try not to fizzle.
+}
+
+code 25000 #Complete (Warrior)
+{
+Grrrr. You have the walk of a cub, weakling. 
+Stand straight and push out your chest. That's
+better. You will need to learn to impose your
+will.... grrrr. But first you must prove you have
+any will at all....
+
+Here, take this and spend it all where it will do
+the most good. 
+
+
+
+}
+
+code 25001 #Reward (Warrior)
+{
+Let me at 'em!
+}
+
+</cate>
+
+<cate> 1925 #[Lv 1] Beginning of the War (Loa)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Loa)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+</cate>
+
+<cate> 1926 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Loa)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+<color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
+
+Azure Knight : <color=fdb602>Judene</color>
+Segita Hunter : <color=fdb602>Bruna</color>
+Incar Magician : <color=fdb602>Eloi</color>
+Vicious Summoner : <color=fdb602>Giovanni</color>
+Segnale : <color=fdb602>Valerie</color>
+Bagi Warrior : <color=fdb602>Natos</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
+looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside the walls of the city, danger
+abounds, Pitborn abominations of all shapes
+and hideous sizes swarm, breed and multiply.  
+
+The Skill Masters are looking for those like you
+willing to learn the arts of battle and magic.  
+
+The monsters become so strong and so
+numerous
+that we can barely fight them off. 
+
+The Skill Masters are looking for someone just 
+like you. The master will prepare you for battle.
+
+Would you like to join our forces
+for the future of the land of Haran?
+
+}
+
+code 10001 #Accept
+{
+I'm fresh out of other job offers. Why not?
+}
+
+code 10002 #Reject
+{
+I thought I might find the local tavern and do
+some drinking.
+}
+
+code 10010 #Accept Dialogue
+{
+With any luck we'll be able to hold out until
+Trieste returns. If that is, the stories of her are
+more than legend.
+
+The Skill Masters are inside the Inner Loa Castle.
+If you have difficulty finding your Skill Master,
+you can always check the Map.
+
+Well, what are you waiting for? Get moving,
+recruit!
+
+<color=fdb602>( You may press the M key to see the whole map</color> <color=fdb602>
+of the region. )</color>
+
+}
+
+code 10020 #Reject Dialogue
+{
+To the Abyss with you then, coward. Think it
+over. Come back when you have grown a set.
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Master is in the Loa Inner Castle.
+
+
+<color=fdb602>( You may press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+<color=ffffff>A new volunteer, eh? Well, you look a bit too</color>
+<color=ffffff>skinny to me. You probably couldn't hold a sword</color>
+<color=ffffff>at arm's length for five minutes, let alone an</color>
+<color=ffffff>hour. Oh well. If you're the best we can get, </color>
+<color=ffffff>we'll just have to take it. Our order has</color>
+<color=ffffff>the highest of standards, but these are the</color>
+<color=ffffff>darkest of times. </color>
+
+<color=ffffff>I suppose I better pay you something</color>
+<color=ffffff>before you die. Here.</color>
+
+}
+
+code 20001 #Reward (Knight)
+{
+Yeah. Thanks. I think.
+}
+
+code 21000 #Complete (Hunter)
+{
+HA HA HA HA.
+
+They sent YOU here? What a sense of humor!
+What? You're serious. Uh. Well, my apologies.
+I thought you were another one of those
+phony recruits they keep sending... and you
+really convinced me. What a raw.... er... what
+I mean is... welcome. I- I-....
+
+Oh f8ck it! You want to fight? Good. Take this
+as a down payment on the rest of your life.
+
+
+}
+
+code 21001 #Reward (Hunter)
+{
+You couldn't be more sarcastic, could you?
+}
+
+code 22000 #Complete (Magician)
+{
+Are you here to volunteer for duty? Well...
+I will consider it. But before I assign you to the
+defense of Haran, I must be sure. You look...
+a little unsavory to me. But that's just me. I
+have higher standards than other masters.
+
+So, you made it here and I suppose I'll let you
+prove yourself. Here's something to get you
+started.
+
+
+}
+
+code 22001 #Reward (Magician)
+{
+I'm not... unsavory. Just unwashed... ha ha.
+}
+
+code 23000 #Complete (Summoner)
+{
+What? Oh... another recruit... I was meditating
+to align my internal forces with the dark medians
+that flow through the castle. But... this is all
+beyond you, is it not? Do you understand the
+dark medians? No? Hahaha. You will... if you live.
+
+Here. We will test you, but in the mean time, 
+take this...
+
+
+}
+
+code 23001 #Reward (Summoner)
+{
+I don't understand a thing, but thanks.
+}
+
+code 24000 #Complete (Segnale)
+{
+A new volunteer, eh? I'd be more excited to see
+you, but the last five fizzled out. What I mean
+by "fizzled out" is "dead and dismembered." We
+just couldn't whip them into shape.... um. When
+our recruits fail, they do so in bloody dramatic 
+fashion. So... Do you think you have the stones
+for it? Are you ready for this?
+
+Anyway, you found your way here. That's a 
+start. Take this. You might find it useful.
+
+
+}
+
+code 24001 #Reward (Segnale)
+{
+I'll try not to fizzle.
+}
+
+code 25000 #Complete (Warrior)
+{
+Grrrr. You have the walk of a cub, weakling. 
+Stand straight and push out your chest. That's
+better. You will need to learn to impose your
+will.... grrrr. But first you must prove you have
+any will at all....
+
+Here, take this and spend it all where it will do
+the most good. 
+
+
+
+}
+
+code 25001 #Reward (Warrior)
+{
+Let me at 'em!
+}
+
+</cate>
+
+<cate> 1930 #[Lv 1] Beginning of the War (Loa)
+code 1 #Title
+{
+[Lv 1] Beginning of the War (Loa)
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+</cate>
+
+<cate> 1931 #First Assignment
+code 11 #List
+{
+First Assignment
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 1] Beginning of the War (Loa)
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+First Assignment
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+<color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
+
+Azure Knight : <color=fdb602>Judene</color>
+Segita Hunter : <color=fdb602>Bruna</color>
+Incar Magician : <color=fdb602>Eloi</color>
+Vicious Summoner : <color=fdb602>Giovanni</color>
+Segnale : <color=fdb602>Valerie</color>
+Bagi Warrior : <color=fdb602>Natos</color>
+
+<color=c1c1ff><font=4>Details</color></font>
+Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
+looking for warriors help protect the land from the
+monsters of the Abyss, able-bodied hunters, mercenaries,
+soldiers and anyone else willing to fight for the future of
+The Immortal Land.
+
+Go speak with your skill master and find out how you can
+help.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Report to your Skill Master.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>First Assignment</color>
+
+It seems like the Loa Castle is recruiting warriors
+to fight the monsters from the Abyss.
+
+This might be a good chance to prove myself.
+
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 10000 #Quest issue dialogue
+{
+Outside the walls of the city, danger
+abounds, Pitborn abominations of all shapes
+and hideous sizes swarm, breed and multiply.  
+
+The Skill Masters are looking for those like you
+willing to learn the arts of battle and magic.  
+
+The monsters become so strong and so
+numerous
+that we can barely fight them off. 
+
+The Skill Masters are looking for someone just 
+like you. The master will prepare you for battle.
+
+Would you like to join our forces
+for the future of the land of Haran?
+
+}
+
+code 10001 #Accept
+{
+I'm fresh out of other job offers. Why not?
+}
+
+code 10002 #Reject
+{
+I thought I might find the local tavern and do
+some drinking.
+}
+
+code 10010 #Accept Dialogue
+{
+With any luck we'll be able to hold out until
+Trieste returns. If that is, the stories of her are
+more than legend.
+
+The Skill Masters are inside the Inner Loa Castle.
+If you have difficulty finding your Skill Master,
+you can always check the Map.
+
+Well, what are you waiting for? Get moving,
+recruit!
+
+<color=fdb602>( You may press the M key to see the whole map</color> <color=fdb602>
+of the region. )</color>
+
+}
+
+code 10020 #Reject Dialogue
+{
+To the Abyss with you then, coward. Think it
+over. Come back when you have grown a set.
+}
+
+code 11000 #Urge Dialogue
+{
+Please visit the Skill Master of your class.
+The Skill Master is in the Loa Inner Castle.
+
+
+<color=fdb602>( You may press the M key to see the whole map</color>
+<color=fdb602> of the region. )</color>
+}
+
+code 20000 #Complete (Knight)
+{
+<color=ffffff>A new volunteer, eh? Well, you look a bit too</color>
+<color=ffffff>skinny to me. You probably couldn't hold a sword</color>
+<color=ffffff>at arm's length for five minutes, let alone an</color>
+<color=ffffff>hour. Oh well. If you're the best we can get, </color>
+<color=ffffff>we'll just have to take it. Our order has</color>
+<color=ffffff>the highest of standards, but these are the</color>
+<color=ffffff>darkest of times. </color>
+
+<color=ffffff>I suppose I better pay you something</color>
+<color=ffffff>before you die. Here.</color>
+
+}
+
+code 20001 #Reward (Knight)
+{
+Yeah. Thanks. I think.
+}
+
+code 21000 #Complete (Hunter)
+{
+HA HA HA HA.
+
+They sent YOU here? What a sense of humor!
+What? You're serious. Uh. Well, my apologies.
+I thought you were another one of those
+phony recruits they keep sending... and you
+really convinced me. What a raw.... er... what
+I mean is... welcome. I- I-....
+
+Oh f8ck it! You want to fight? Good. Take this
+as a down payment on the rest of your life.
+
+
+}
+
+code 21001 #Reward (Hunter)
+{
+You couldn't be more sarcastic, could you?
+}
+
+code 22000 #Complete (Magician)
+{
+Are you here to volunteer for duty? Well...
+I will consider it. But before I assign you to the
+defense of Haran, I must be sure. You look...
+a little unsavory to me. But that's just me. I
+have higher standards than other masters.
+
+So, you made it here and I suppose I'll let you
+prove yourself. Here's something to get you
+started.
+
+
+}
+
+code 22001 #Reward (Magician)
+{
+I'm not... unsavory. Just unwashed... ha ha.
+}
+
+code 23000 #Complete (Summoner)
+{
+What? Oh... another recruit... I was meditating
+to align my internal forces with the dark medians
+that flow through the castle. But... this is all
+beyond you, is it not? Do you understand the
+dark medians? No? Hahaha. You will... if you live.
+
+Here. We will test you, but in the mean time, 
+take this...
+
+
+}
+
+code 23001 #Reward (Summoner)
+{
+I don't understand a thing, but thanks.
+}
+
+code 24000 #Complete (Segnale)
+{
+A new volunteer, eh? I'd be more excited to see
+you, but the last five fizzled out. What I mean
+by "fizzled out" is "dead and dismembered." We
+just couldn't whip them into shape.... um. When
+our recruits fail, they do so in bloody dramatic 
+fashion. So... Do you think you have the stones
+for it? Are you ready for this?
+
+Anyway, you found your way here. That's a 
+start. Take this. You might find it useful.
+
+
+}
+
+code 24001 #Reward (Segnale)
+{
+I'll try not to fizzle.
+}
+
+code 25000 #Complete (Warrior)
+{
+Grrrr. You have the walk of a cub, weakling. 
+Stand straight and push out your chest. That's
+better. You will need to learn to impose your
+will.... grrrr. But first you must prove you have
+any will at all....
+
+Here, take this and spend it all where it will do
+the most good. 
+
+
+
+}
+
+code 25001 #Reward (Warrior)
+{
+Let me at 'em!
+}
+
+</cate>
+
+<cate> 1940 #[Lv 5] Lost Stash Key
+code 1 #Title
+{
+[Lv 5] Lost Stash Key
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+</cate>
+
+<cate> 1941 #Holde's Keys
+code 11 #List
+{
+Holde's Keys
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Lost Stash Key
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Holde's Keys
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have been asked by the <color=fdb602>Skill Master </color> to return the
+<color=fdb602>Stash Key</color>. Take the <color=fdb602>Stash Key</color> to <color=fdb602>Holde </color>, <color=fdb602>Stash holder</color> of
+<color=fdb602>Braiken</color> <color=fdb602>Castle</color>.
+
+
+<color=fdb602>Holde</color> is at <color=fdb602>Northwest corner of Inner Castle</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Holde.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Umm. This is a sensitive issue, and not for the
+untried, untested. Come back when you have
+proved a little more capable.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Could you
+clean up your inventory and come back?
+}
+
+code 10000 #Quest issue dialogue
+{
+Listern. I Knight must do more than just fight
+and kill things. a Knight stands for something -
+honor and all that... So, you can do a good
+deed,
+and maybe learn something useful while you're
+at
+it.
+
+You see, I found a set of keys yesterday, and
+I'm
+certain that they belong to Holde, the stash
+holder. How a stash holder could lose his keys is
+quite beyond my imagination, but there you go.
+It
+is something I'm sure he would not want bandied
+about.
+
+I'm sure he's quite worried, so you can put his
+mind at rest by returning his keys to him. Can
+you
+do that?
+
+
+
+}
+
+code 10001 #Accept
+{
+Sounds like the dude needs some good news.
+}
+
+code 10002 #Reject
+{
+This sort of stupid errand is beneath me. 
+}
+
+code 10010 #Accept Dialogue
+{
+Good. Holde manages the stash near the North
+gate of the inner castle. You'll have no trouble
+finding him. Make him happy and take the keys
+to
+him.
+
+}
+
+code 10020 #Reject Dialogue
+{
+Doing a good dead is never beneath a Knight.
+It's
+how we serve. We protect, yes, but we also
+serve.
+So, get over yourself and think it over. If you
+change your mind, I'll hold this task for you - but
+only for a little while. It's gotta be torture for
+poor Holde.
+}
+
+code 11000 #Urge Dialogue
+{
+Haven't you returned Holde's keys yet? Trieste's
+tits, man, have you no pity for the poor stash
+holder?
+
+Go on. He's near the North Gate.
+}
+
+code 12000 #dialogue if item is lost (Master)
+{
+What? You lost the stash keys?
+What kind of careless foolishness is this? You are
+off to a very poor start. No Knight would be so
+derelict in his duty.
+
+There is nothing to be done about it now, so go
+about your business. But next time, do not be so
+careless with what doesn't belong to you.
+
+Go now.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Holde)
+{
+What happened?
+Are you telling me that you lost my key after
+finding it and bringing it halfway here? By
+Abaddon's fiery balls, who are you, and why are
+you pretending to be a Knight?
+
+Well, there's nothing I can do. I will have to
+change all the locks and forge new keys. The
+trouble you've caused...
+
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah, isn't that my stash key?
+I lost it couple days ago, and I have been looking 
+for it ever since. What a dope I am. 
+I'm so glad you found it!
+
+}
+
+code 15001 #dialogue ended
+{
+Yeah, pretty lame, losing your key. Here.
+}
+
+code 16000 #function description dialogue 1
+{
+I manage the stash in Braiken Castle. A lot of
+people use the stash, so I have to keep things in
+order, but I've been very busy, so I guess I just
+got absent-minded and dropped the keys. Good
+thing the Skill Master found them.
+
+Oh, I'm not the only stash keeper, but I'm the
+best. Really. Ask my customers. I have more than
+anyone, and I'll never lose my keys again. So
+please keep it quiet.
+
+Ah, by the way! Do you know <color=fdb602>how to use the
+stash</color>?
+
+
+
+}
+
+code 16001 #on going description
+{
+I have a vague idea, but tell me about it.
+}
+
+code 17000 #function description dialogue 2
+{
+Using the stash is simpler than you think. If you
+have something to store inside, just talk to me. I
+will open up the stash for you. You can put the
+items in yourself. When you need an item later,
+you can take it out the same way.
+
+Of course, you have separate space for each
+person. Your items will not be mixed with
+someone else, and nobody else can take your
+items. You can rest assured.
+
+Also, the storage in Braiken and in Loa are
+connected. You can use the same stash wherever
+you are.
+
+It's convenient, isn't it?
+
+
+}
+
+code 17001 #end of description
+{
+How much is the fee?
+}
+
+code 20000 #End dialogue
+{
+Haha! What an interesting question. If we
+charge
+for storage fee, then not everyone would be
+able
+to use the stash freely. We used to charge to
+store items, but we found that some people
+found
+it hard to pay. So now we are subsidized by the
+assembled guilds so that everyone has equal
+access to the stash. Nice, huh?
+
+I mean, if people can't pay for the storage fee
+then they have to lug everything around with
+them all the time.
+
+That's why we charge nothing for using the
+storage, so please store your important things
+here. They will be safe and nobody will tamper
+with them. It's a promise.
+
+}
+
+code 20001 #Reward 1
+{
+Sounds like a deal.
+}
+
+code 21000 #Final dialogue
+{
+Well, instead of listening to me talk about it, why
+not use the stash now. I'm sure you'll be glad you
+did, because most warriors like you end up
+carrying around a lot of junk they don't really
+need, but can't seem to part with. Ha ha. I know.
+You think, "Someday I might need this." Well,
+that's what we're here for. If someday comes,
+your crap will be where you left it.
+
+Hey. I'm glad we has this little chat. You seem
+like a decent sort, so I would like to ask for a
+favor.
+
+It seems like <color=fdb602>Alice</color>, who is at North from here, is
+a little depressed. I wonder what happened to
+her. If you have time, could you go up to her and
+ask what happened?
+
+<color=fdb602>Alice</color> is selling <color=fdb602>Knight's weapons</color> on the Northern
+area of outer castle. You'll see her soon if you go
+out from the North gate.
+
+Please check on her. Thanks.
+}
+
+</cate>
+
+<cate> 1945 #[Lv 5] Lost Stash Key
+code 1 #Title
+{
+[Lv 5] Lost Stash Key
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+</cate>
+
+<cate> 1946 #Holde's Keys
+code 11 #List
+{
+Holde's Keys
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Lost Stash Key
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Holde's Keys
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have been asked by the <color=fdb602>Skill Master </color> to return the
+<color=fdb602>Stash Key</color>. Take the <color=fdb602>Stash Key</color> to <color=fdb602>Holde </color>, <color=fdb602>Stash holder</color> of
+<color=fdb602>Braiken</color> <color=fdb602>Castle</color>.
+
+
+<color=fdb602>Holde</color> is at <color=fdb602>Northwest corner of Inner Castle</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Holde.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Umm. This is a sensitive issue, and not for the
+untried, untested. Come back when you have
+proved a little more capable.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Could you
+clean up your inventory and come back?
+}
+
+code 10000 #Quest issue dialogue
+{
+Hey, I have a job for you.
+
+Listen, I found these keys, see? I think they
+belong to that stash holder - his name is Holde,
+isn't that rich. Holde/holder.
+
+Well, anyway, I want you to take these keys
+and
+bring them back to him. I have some nice bows
+stored in his stash, and I hate to think what will
+happen if he can't find his damned keys.
+
+So why don't you fly straight as an arrow and
+give
+him back his keys, and tell him not to lose them
+again. Got that?
+
+
+}
+
+code 10001 #Accept
+{
+Sure. I like your archery metaphore. Doh!
+}
+
+code 10002 #Reject
+{
+Take them yourself. I'm not an errand girl.
+}
+
+code 10010 #Accept Dialogue
+{
+You know, that Holde is a sort of stuffy man,
+and
+he's probably all worked up about losing his keys.
+Ha ha. I find it amusing, but I want access to my
+bows, so get moving. And don't forget, nothing
+is
+beneath you, as long as I tell you to do it.
+
+}
+
+code 10020 #Reject Dialogue
+{
+You're an errand girl if I say you are. But suit
+yourself. I'll find someone else. If you change
+your mind, I might still have the keys, so think it
+over.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Hey, what's the problem? I gave you the keys,
+now get them to Holde. I'm thinking of visiting my
+bow collection later today, so just about any
+time
+would be good. Got that?
+}
+
+code 12000 #dialogue if item is lost (Master)
+{
+Oh, for gods sake. You really are a raw one, aren't
+you?
+
+Listen, I can't say I'm impressed, but I guess I'll
+have to wait a little longer before I see my
+precious bows again. Hopefully, they are safe,
+because if anything happens to them, I'm going to
+take it out of you.
+
+Now get lost.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Holde)
+{
+What happened?
+Are you telling me that you lost my key after
+finding it and bringing it halfway here? By
+Abaddon's fiery balls, who are you, and why are
+you pretending to be a Knight?
+
+Well, there's nothing I can do. I will have to
+change all the locks and forge new keys. The
+trouble you've caused...
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah, isn't that my stash key?
+I lost it couple days ago, and I have been looking 
+for it ever since. What a dope I am. 
+I'm so glad you found it!
+
+}
+
+code 15001 #dialogue ended
+{
+Yeah, pretty lame, losing your key. Here..
+}
+
+code 16000 #function description dialogue 1
+{
+I manage the stash in Braiken Castle. A lot of
+people use the stash, so I have to keep things in
+order, but I've been very busy, so I guess I just
+got absent-minded and dropped the keys. Good
+thing the Skill Master found them.
+
+Oh, I'm not the only stash keeper, but I'm the
+best. Really. Ask my customers. I have more than
+anyone, and I'll never lose my keys again. So
+please keep it quiet.
+
+Ah, by the way! Do you know <color=fdb602>how to use the
+stash</color>?
+
+
+
+}
+
+code 16001 #on going description
+{
+I have a vague idea, but tell me about it.
+}
+
+code 17000 #function description dialogue 2
+{
+Using the stash is simpler than you think. If you
+have something to store inside, just talk to me. I
+will open up the stash for you. You can put the
+items in yourself. When you need an item later,
+you can take it out the same way.
+
+Of course, you have separate space for each
+person. Your items will not be mixed with
+someone else, and nobody else can take your
+items. You can rest assured.
+
+Also, the storage in Braiken and in Loa are
+connected. You can use the same stash wherever
+you are.
+
+It's convenient, isn't it?
+
+
+}
+
+code 17001 #end of description
+{
+How much is the fee?
+}
+
+code 20000 #End dialogue
+{
+Haha! What an interesting question. If we
+charge
+for storage fee, then not everyone would be
+able
+to use the stash freely. We used to charge to
+store items, but we found that some people
+found
+it hard to pay. So now we are subsidized by the
+assembled guilds so that everyone has equal
+access to the stash. Nice, huh?
+
+I mean, if people can't pay for the storage fee
+then they have to lug everything around with
+them all the time.
+
+That's why we charge nothing for using the
+storage, so please store your important things
+here. They will be safe and nobody will tamper
+with them. It's a promise.
+
+}
+
+code 20001 #Reward 1
+{
+Sounds like a deal.
+}
+
+code 21000 #Final dialogue
+{
+Well, instead of listening to me talk about it, why
+not use the stash now. I'm sure you'll be glad you
+did, because most warriors like you end up
+carrying around a lot of junk they don't really
+need, but can't seem to part with. Ha ha. I know.
+You think, "Someday I might need this." Well,
+that's what we're here for. If someday comes,
+your crap will be where you left it.
+
+Hey. I'm glad we has this little chat. You seem
+like a decent sort, so I would like to ask for a
+favor.
+
+Ah, and I would also ask a favor. Please listen.
+
+It seems like <color=fdb602>Bella</color>, who is at East from here, is a
+little depressed. I wonder what happened to her.
+If you have time, could you go up to her and ask
+what happened?
+
+<color=fdb602>Bella</color> is selling <color=fdb602>Hunter's item</color> on the Eastern area
+of outer castle. You'll see her soon if you go out
+from the East gate.
+
+Please check on her. Thanks.
+}
+
+</cate>
+
+<cate> 1950 #[Lv 5] Lost Stash Key
+code 1 #Title
+{
+[Lv 5] Lost Stash Key
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+</cate>
+
+<cate> 1951 #Holde's Keys
+code 11 #List
+{
+Holde's Keys
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Lost Stash Key
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Holde's Keys
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have been asked by the <color=fdb602>Skill Master </color> to return the
+<color=fdb602>Stash Key</color>. Take the <color=fdb602>Stash Key</color> to <color=fdb602>Holde </color>, <color=fdb602>Stash holder</color> of
+<color=fdb602>Braiken</color> <color=fdb602>Castle</color>.
+
+
+<color=fdb602>Holde</color> is at <color=fdb602>Northwest corner of Inner Castle</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Holde.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Umm. This is a sensitive issue, and not for the
+untried, untested. Come back when you have
+proved a little more capable.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Could you
+clean up your inventory and come back?
+}
+
+code 10000 #Quest issue dialogue
+{
+Well, well, well. See these keys? I do believe
+they
+are the property of one Holde, the shash holder.
+Quite an irony, if you ask me, that a stash
+holder,
+who is given such responsibility over other
+people's material goods has managed to lose the
+most important item in his possession - his keys!
+Imagine what might happen if the wrong person
+got hold of these. Holde must be quite frantic.
+
+I suggest that you take his keys back to him. It's
+a good gesture, and the Incar do like to do our
+part for the betterment of our world. Be a good
+girl, and take Holde back his lost keys. All right?
+
+
+}
+
+code 10001 #Accept
+{
+It's so simple. I will do it.
+}
+
+code 10002 #Reject
+{
+Isn't there something I can kill?
+}
+
+code 10010 #Accept Dialogue
+{
+Oh, that is excellent. Go then, and we'll talk
+soon. TTFN...
+
+}
+
+code 10020 #Reject Dialogue
+{
+You'll get your fill of killing, I assure you. But
+just for once do something nice for another
+person. By Trieste, don't be a selfish bitch. Think
+about it and come back if you make the right
+decision. Or don't come back. It's up to you.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Poor Holde must be having conniptions. Why
+make
+him wait? If you haven't found him yet, he's over
+by the North Gate. So, go already...
+}
+
+code 12000 #dialogue if item is lost (Master)
+{
+What? You lost the stash key?
+
+Girl... this is quite unacceptable. It reflects quite
+poorly on my judgment, and I am not pleased.
+When I entrust you with a task, I expect you will
+complete it, and the last thing I would expect is
+that you would lose the cursed keys.
+
+By the great, burning balls of Abaddon, I am
+wroth.
+
+Hey, not a bad speech, eh? Sh*t happens, I
+suppose. I guess we can forget this happened, but
+please be careful not to make this kind of mistake
+ever again.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Holde)
+{
+What happened?
+Are you telling me that you lost my key after
+finding it and bringing it halfway here? By
+Abaddon's fiery balls, who are you, and why are
+you pretending to be a Knight?
+
+Well, there's nothing I can do. I will have to
+change all the locks and forge new keys. The
+trouble you've caused...
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah, isn't that my stash key?
+I lost it couple days ago, and I have been looking 
+for it ever since. What a dope I am. 
+I'm so glad you found it!
+
+}
+
+code 15001 #dialogue ended
+{
+Yeah, pretty lame, losing your key. Here.
+}
+
+code 16000 #function description dialogue 1
+{
+I manage the stash in Braiken Castle. A lot of
+people use the stash, so I have to keep things in
+order, but I've been very busy, so I guess I just
+got absent-minded and dropped the keys. Good
+thing the Skill Master found them.
+
+Oh, I'm not the only stash keeper, but I'm the
+best. Really. Ask my customers. I have more than
+anyone, and I'll never lose my keys again. So
+please keep it quiet.
+
+Ah, by the way! Do you know <color=fdb602>how to use the
+stash</color>?
+
+
+
+}
+
+code 16001 #on going description
+{
+I have a vague idea, but tell me about it.
+}
+
+code 17000 #function description dialogue 2
+{
+Using the stash is simpler than you think. If you
+have something to store inside, just talk to me. I
+will open up the stash for you. You can put the
+items in yourself. When you need an item later,
+you can take it out the same way.
+
+Of course, you have separate space for each
+person. Your items will not be mixed with
+someone else, and nobody else can take your
+items. You can rest assured.
+
+Also, the storage in Braiken and in Loa are
+connected. You can use the same stash wherever
+you are.
+
+It's convenient, isn't it?
+
+
+}
+
+code 17001 #end of description
+{
+How much is the fee?
+}
+
+code 20000 #End dialogue
+{
+Haha! What an interesting question. If we
+charge
+for storage fee, then not everyone would be
+able
+to use the stash freely. We used to charge to
+store items, but we found that some people
+found
+it hard to pay. So now we are subsidized by the
+assembled guilds so that everyone has equal
+access to the stash. Nice, huh?
+
+I mean, if people can't pay for the storage fee
+then they have to lug everything around with
+them all the time.
+
+That's why we charge nothing for using the
+storage, so please store your important things
+here. They will be safe and nobody will tamper
+with them. It's a promise.
+
+}
+
+code 20001 #Reward 1
+{
+Sounds like a deal.
+}
+
+code 21000 #Final dialogue
+{
+Well, instead of listening to me talk about it, why
+not use the stash now. I'm sure you'll be glad you
+did, because most warriors like you end up
+carrying around a lot of junk they don't really
+need, but can't seem to part with. Ha ha. I know.
+You think, "Someday I might need this." Well,
+that's what we're here for. If someday comes,
+your crap will be where you left it.
+
+Hey. I'm glad we has this little chat. You seem
+like a decent sort, so I would like to ask for a
+favor.
+
+Ah, and I would also ask a favor. Please listen.
+
+Ah, and I would also ask for your favor. It seems
+like <color=fdb602>Celestine</color>, who is at West from here, is a
+little depressed. I wonder what happened to her.
+If you have time, could you go up to her and ask
+what happened?
+
+<color=fdb602>Celestine</color> is selling <color=fdb602>Magician's weapon</color> on the
+Western area of outer castle. You'll see her soon
+if you go out from the West gate.
+
+Go check on her. Thanks.
+}
+
+</cate>
+
+<cate> 1955 #[Lv 5] Lost Stash Key
+code 1 #Title
+{
+[Lv 5] Lost Stash Key
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+</cate>
+
+<cate> 1956 #Holde's Keys
+code 11 #List
+{
+Holde's Keys
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Lost Stash Key
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Holde's Keys
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have been asked by the <color=fdb602>Skill Master </color> to return the
+<color=fdb602>Stash Key</color>. Take the <color=fdb602>Stash Key</color> to <color=fdb602>Holde </color>, <color=fdb602>Stash holder</color> of
+<color=fdb602>Braiken</color> <color=fdb602>Castle</color>.
+
+
+<color=fdb602>Holde</color> is at <color=fdb602>Northwest corner of Inner Castle</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Holde.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Umm. This is a sensitive issue, and not for the
+untried, untested. Come back when you have
+proved a little more capable.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Could you
+clean up your inventory and come back?
+}
+
+code 10000 #Quest issue dialogue
+{
+The dark arts work in mysterious ways. For
+instance, just yesterday, I was meditating on
+the
+4th ring of the 16th dimension and the cadence
+of
+101, when I chanced to notice a set of keys.
+
+"Aha," I said to myself. I knew instantly that
+they belonged to Holde, the stash holder. So I
+picked them up, but I didn't really have time to
+do
+anything with them. The 4th ring of the 16th
+dimension, you know.
+
+But I know that poor man, Holde, must be in
+quite
+a panic. Ironic, isn't it? What he doesn't know
+about the 3rd dimension keeps him quite on
+edge,
+I imagine.
+
+So, I decided to send you with the keys. What
+do
+you say? Can you take them over to Holde and
+put
+him out of his misery?
+
+
+
+
+}
+
+code 10001 #Accept
+{
+I'm still in the 1st dimension, so I'll do it.
+}
+
+code 10002 #Reject
+{
+I'd rather contemplate my navel. You do it.
+}
+
+code 10010 #Accept Dialogue
+{
+Ah, yes. Of course. That was humor, was it not?
+Well, you aren't too far off, at that. So, take the
+keys and take them to Holde. He's near the
+North
+Gate.
+
+}
+
+code 10020 #Reject Dialogue
+{
+Contemplate this. If you don't do what I require
+of you, you will never learn to dark arts of the
+Summoner. Think it over, and decide if you really
+want to learn, or just be a fool who eventually
+summons something that eats your face.
+
+Come back if you decide to be serious about this.
+
+}
+
+code 11000 #Urge Dialogue
+{
+I don't know what dimension your mind is
+currently inhabiting, but it's apparently not this
+one. You still haven't delivered the keys to
+Holde.
+Listen, I have some rare scrolls stored in his
+shash, and I would hate for something to
+happen
+to them.
+
+Would you be so kind as to spacially relocate
+yourself to a spot near the North Gate and
+deliver
+these metal implements to the man called Holde?
+Move it.
+}
+
+code 12000 #dialogue if item is lost (Master)
+{
+All right. This is truly absurd. How could you
+possibly have lost the keys? Have you learned
+nothing? Did you try to summon them? No?
+
+I give up. You're obviously less skilled than even I
+thought. No matter. Perhaps there's another
+profession awaiting you. Think about it. And if you
+ever do an errand for me again, be sure you do not
+fail. I have only so much patience, desite years of
+meditation and training.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Holde)
+{
+What happened?
+Are you telling me that you lost my key after
+finding it and bringing it halfway here? By
+Abaddon's fiery balls, who are you, and why are
+you pretending to be a Knight?
+
+Well, there's nothing I can do. I will have to
+change all the locks and forge new keys. The
+trouble you've caused...
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah, isn't that my stash key?
+I lost it couple days ago, and I have been looking 
+for it ever since. What a dope I am. 
+I'm so glad you found it!
+
+}
+
+code 15001 #dialogue ended
+{
+Yeah, pretty lame, losing your key. Here.
+}
+
+code 16000 #function description dialogue 1
+{
+I manage the stash in Braiken Castle. A lot of
+people use the stash, so I have to keep things in
+order, but I've been very busy, so I guess I just
+got absent-minded and dropped the keys. Good
+thing the Skill Master found them.
+
+Oh, I'm not the only stash keeper, but I'm the
+best. Really. Ask my customers. I have more than
+anyone, and I'll never lose my keys again. So
+please keep it quiet.
+
+Ah, by the way! Do you know <color=fdb602>how to use the
+stash</color>?
+
+
+
+}
+
+code 16001 #on going description
+{
+I have a vague idea, but tell me about it.
+}
+
+code 17000 #function description dialogue 2
+{
+Using the stash is simpler than you think. If you
+have something to store inside, just talk to me. I
+will open up the stash for you. You can put the
+items in yourself. When you need an item later,
+you can take it out the same way.
+
+Of course, you have separate space for each
+person. Your items will not be mixed with
+someone else, and nobody else can take your
+items. You can rest assured.
+
+Also, the storage in Braiken and in Loa are
+connected. You can use the same stash wherever
+you are.
+
+It's convenient, isn't it?
+
+
+}
+
+code 17001 #end of description
+{
+How much is the fee?
+}
+
+code 20000 #End dialogue
+{
+Haha! What an interesting question. If we
+charge
+for storage fee, then not everyone would be
+able
+to use the stash freely. We used to charge to
+store items, but we found that some people
+found
+it hard to pay. So now we are subsidized by the
+assembled guilds so that everyone has equal
+access to the stash. Nice, huh?
+
+I mean, if people can't pay for the storage fee
+then they have to lug everything around with
+them all the time.
+
+That's why we charge nothing for using the
+storage, so please store your important things
+here. They will be safe and nobody will tamper
+with them. It's a promise.
+
+}
+
+code 20001 #Reward 1
+{
+Sounds like a deal.
+}
+
+code 21000 #Final dialogue
+{
+Well, instead of listening to me talk about it, why
+not use the stash now. I'm sure you'll be glad you
+did, because most warriors like you end up
+carrying around a lot of junk they don't really
+need, but can't seem to part with. Ha ha. I know.
+You think, "Someday I might need this." Well,
+that's what we're here for. If someday comes,
+your crap will be where you left it.
+
+Hey. I'm glad we has this little chat. You seem
+like a decent sort, so I would like to ask for a
+favor.
+
+Ah, and I would also ask a favor. Please listen.
+
+Ah, and I would also ask for your favor. It seems
+like <color=fdb602>Daisy</color>, who is at South from here, is a little
+depressed. I wonder what happened to her. If you
+have time, could you go up to her and ask what
+happened?
+
+<color=fdb602>Daisy</color> is selling <color=fdb602>Summoner's weapon</color> on the
+Southern area of outer castle. You'll see her soon
+if you go out from the South gate.
+
+Please check on her. Thanks.
+}
+
+</cate>
+
+<cate> 1960 #[Lv 5] Lost Stash Key
+code 1 #Title
+{
+[Lv 5] Lost Stash Key
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+</cate>
+
+<cate> 1961 #Holde's Keys
+code 11 #List
+{
+Holde's Keys
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Lost Stash Key
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Holde's Keys
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have been asked by the <color=fdb602>Skill Master </color> to return the
+<color=fdb602>Stash Key</color>. Take the <color=fdb602>Stash Key</color> to <color=fdb602>Holde </color>, <color=fdb602>Stash holder</color> of
+<color=fdb602>Braiken</color> <color=fdb602>Castle</color>.
+
+
+<color=fdb602>Holde</color> is at <color=fdb602>Northwest corner of Inner Castle</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Holde.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Umm. This is a sensitive issue, and not for the
+untried, untested. Come back when you have
+proved a little more capable.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Could you
+clean up your inventory and come back?
+}
+
+code 10000 #Quest issue dialogue
+{
+Come closer, my dear. I have a small errand for
+you. Oh, nothing that will mar your perfect
+complexion.
+
+It's nothing important, really, but yesterday, as
+I was surveying the people in the castle, I almost
+tripped over a key ring, of all things. I looked at
+it more closely and realized that it was certainly
+the stash holder's key ring.
+
+Well, I can't tell you how surprised I was. A
+stash holder without his keys is like a Segnale
+without a blood whip.
+
+So I thought I'd send you over with the keys to
+stash holder. His name is Holde, and I'm sure
+he'd
+be quite appreciative of the gesture. Just tell him
+it's a favor from the Segnales of the castle.
+
+So, are you ready to take the keys, dearie?
+
+
+
+
+}
+
+code 10001 #Accept
+{
+I'll do it, but don't call me "dearie."
+}
+
+code 10002 #Reject
+{
+Surprising. You, doing a favor? But not me.
+}
+
+code 10010 #Accept Dialogue
+{
+Oh, you are so sweet and cute. Here, take the 
+keys and be off with you. But hurry back. 
+
+You can find Holde near the North Gate, in case
+you're wondering. 
+
+}
+
+code 10020 #Reject Dialogue
+{
+You have very little idea of what we Segnales
+are
+capable of, but you will learn in time. I like you, 
+so I'll be patient. But think about it. Come back
+when you have understood the value of the
+favor.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Oh my dear, you seem to be distracted. Do you
+need a hug? No? Well, then perhaps you can
+move
+your pretty little feet and deliver poor Holde's
+keys. Yes?
+}
+
+code 12000 #dialogue if item is lost (Master)
+{
+You disappoint me, my dear. You have an unfocused
+smell about you. What were you thinking? Really,
+my sweet, you must do better. I cannot have you
+running around losing other people's possessions.
+
+Well, I will forgive you. Come closer and let's
+make up. What do you say? Ha ha. It's hard to
+stay angry with you. You have the cutest frown
+on your face. Let's forget all about it, all right?
+Holde will have to manage his own affairs.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Holde)
+{
+What happened?
+Are you telling me that you lost my key after
+finding it and bringing it halfway here? By
+Abaddon's fiery balls, who are you, and why are
+you pretending to be a Knight?
+
+Well, there's nothing I can do. I will have to
+change all the locks and forge new keys. The
+trouble you've caused...
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah, isn't that my stash key?
+I lost it couple days ago, and I have been looking 
+for it ever since. What a dope I am. 
+I'm so glad you found it!
+
+}
+
+code 15001 #dialogue ended
+{
+Yeah, pretty lame, losing your key. Here.
+}
+
+code 16000 #function description dialogue 1
+{
+I manage the stash in Braiken Castle. A lot of
+people use the stash, so I have to keep things in
+order, but I've been very busy, so I guess I just
+got absent-minded and dropped the keys. Good
+thing the Skill Master found them.
+
+Oh, I'm not the only stash keeper, but I'm the
+best. Really. Ask my customers. I have more than
+anyone, and I'll never lose my keys again. So
+please keep it quiet.
+
+Ah, by the way! Do you know <color=fdb602>how to use the
+stash</color>?
+
+
+
+}
+
+code 16001 #on going description
+{
+I have a vague idea, but tell me about it.
+}
+
+code 17000 #function description dialogue 2
+{
+Using the stash is simpler than you think. If you
+have something to store inside, just talk to me. I
+will open up the stash for you. You can put the
+items in yourself. When you need an item later,
+you can take it out the same way.
+
+Of course, you have separate space for each
+person. Your items will not be mixed with
+someone else, and nobody else can take your
+items. You can rest assured.
+
+Also, the storage in Braiken and in Loa are
+connected. You can use the same stash wherever
+you are.
+
+It's convenient, isn't it?
+
+
+}
+
+code 17001 #end of description
+{
+How much is the fee?
+}
+
+code 20000 #End dialogue
+{
+Haha! What an interesting question. If we
+charge
+for storage fee, then not everyone would be
+able
+to use the stash freely. We used to charge to
+store items, but we found that some people
+found
+it hard to pay. So now we are subsidized by the
+assembled guilds so that everyone has equal
+access to the stash. Nice, huh?
+
+I mean, if people can't pay for the storage fee
+then they have to lug everything around with
+them all the time.
+
+That's why we charge nothing for using the
+storage, so please store your important things
+here. They will be safe and nobody will tamper
+with them. It's a promise.
+
+}
+
+code 20001 #Reward 1
+{
+Sounds like a deal.
+}
+
+code 21000 #Final dialogue
+{
+Well, instead of listening to me talk about it, why
+not use the stash now. I'm sure you'll be glad you
+did, because most warriors like you end up
+carrying around a lot of junk they don't really
+need, but can't seem to part with. Ha ha. I know.
+You think, "Someday I might need this." Well,
+that's what we're here for. If someday comes,
+your crap will be where you left it.
+
+Hey. I'm glad we has this little chat. You seem
+like a decent sort, so I would like to ask for a
+favor.
+
+Ah, and I would also ask a favor. Please listen.
+
+Ah, and I would also ask for your favor. It seems
+like <color=fdb602>Savinne</color>, who is at Northwest from here, is a
+little depressed. I wonder what happened to her.
+If you have time, could you go up to her and ask
+what happened?
+
+<color=fdb602>Savinne</color> is selling <color=fdb602>Segnale's weapon</color> on the
+Northwestern area of outer castle. You will see
+her near the entrance to the underground prison.
+
+Please check on her. Thanks.
+}
+
+</cate>
+
+<cate> 1965 #[Lv 5] Lost Stash Key
+code 1 #Title
+{
+[Lv 5] Lost Stash Key
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+</cate>
+
+<cate> 1966 #Holde's Keys
+code 11 #List
+{
+Holde's Keys
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Lost Stash Key
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Holde's Keys
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have been asked by the <color=fdb602>Skill Master </color> to return the
+<color=fdb602>Stash Key</color>. Take the <color=fdb602>Stash Key</color> to <color=fdb602>Holde </color>, <color=fdb602>Stash holder</color> of
+<color=fdb602>Braiken</color> <color=fdb602>Castle</color>.
+
+
+<color=fdb602>Holde</color> is at <color=fdb602>Northwest corner of Inner Castle</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Holde.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Holde's Key</color>
+
+Holde must be sh*tting bricks after losing his stash key. If
+word got around that he lost the key, his business would
+tank big time. Well, I guess I can do him a favor and bring
+him the key on the down low. Maybe he'll give me a
+discount.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+Umm. This is a sensitive issue, and not for the
+untried, untested. Come back when you have
+proved a little more capable.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Could you
+clean up your inventory and come back?
+}
+
+code 10000 #Quest issue dialogue
+{
+I found keys. Keys for stash holder named
+Holde.
+You take keys to him. He keep Bagi weapons
+safe.
+Take keys. Go now. 
+
+
+
+
+}
+
+code 10001 #Accept
+{
+I will go. 
+}
+
+code 10002 #Reject
+{
+I can't bash this Holde in the head? Then no.
+}
+
+code 10010 #Accept Dialogue
+{
+Good. You go. Find Holde near North Gate. Take
+keys to him. Good place to store extra weapons.
+
+}
+
+code 10020 #Reject Dialogue
+{
+No. No bash Holde. You must learn that the Bagi
+are not brutal to people, but only to monsters
+and those who do wrong. You will learn. It is 
+that or you die. Use your cranium sometimes,
+youngling, and you may survive. Think it over
+and come back if you like. I am here.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Where are keys? You still have them? What are
+you doing, playing with yourself? Go take keys
+to Holde near the North Gate. Go now.
+}
+
+code 12000 #dialogue if item is lost (Master)
+{
+Stupid Bagi. You lost keys? Fool. I gave you the
+keys, and now you lost them. I will beat you until
+you bleed.
+
+Oh, never mind. You are a long way from a true
+Warrior. Go think it over, and next time, do not
+dare to fail when I give you a task. Do you
+understand?
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Holde)
+{
+What happened?
+Are you telling me that you lost my key after
+finding it and bringing it halfway here? By
+Abaddon's fiery balls, who are you, and why are
+you pretending to be a Knight?
+
+Well, there's nothing I can do. I will have to
+change all the locks and forge new keys. The
+trouble you've caused...
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah, isn't that my stash key?
+I lost it couple days ago, and I have been looking 
+for it ever since. What a dope I am. 
+I'm so glad you found it!
+
+}
+
+code 15001 #dialogue ended
+{
+Yeah, pretty lame, losing your key. Here.
+}
+
+code 16000 #function description dialogue 1
+{
+I manage the stash in Braiken Castle. A lot of
+people use the stash, so I have to keep things in
+order, but I've been very busy, so I guess I just
+got absent-minded and dropped the keys. Good
+thing the Skill Master found them.
+
+Oh, I'm not the only stash keeper, but I'm the
+best. Really. Ask my customers. I have more than
+anyone, and I'll never lose my keys again. So
+please keep it quiet.
+
+Ah, by the way! Do you know <color=fdb602>how to use the
+stash</color>?
+
+
+
+}
+
+code 16001 #on going description
+{
+I have a vague idea, but tell me about it.
+}
+
+code 17000 #function description dialogue 2
+{
+Using the stash is simpler than you think. If you
+have something to store inside, just talk to me. I
+will open up the stash for you. You can put the
+items in yourself. When you need an item later,
+you can take it out the same way.
+
+Of course, you have separate space for each
+person. Your items will not be mixed with
+someone else, and nobody else can take your
+items. You can rest assured.
+
+Also, the storage in Braiken and in Loa are
+connected. You can use the same stash wherever
+you are.
+
+It's convenient, isn't it?
+
+
+}
+
+code 17001 #end of description
+{
+How much is the fee?
+}
+
+code 20000 #End dialogue
+{
+Haha! What an interesting question. If we
+charge
+for storage fee, then not everyone would be
+able
+to use the stash freely. We used to charge to
+store items, but we found that some people
+found
+it hard to pay. So now we are subsidized by the
+assembled guilds so that everyone has equal
+access to the stash. Nice, huh?
+
+I mean, if people can't pay for the storage fee
+then they have to lug everything around with
+them all the time.
+
+That's why we charge nothing for using the
+storage, so please store your important things
+here. They will be safe and nobody will tamper
+with them. It's a promise.
+
+}
+
+code 20001 #Reward 1
+{
+Sounds like a deal.
+}
+
+code 21000 #Final dialogue
+{
+Well, instead of listening to me talk about it, why
+not use the stash now. I'm sure you'll be glad you
+did, because most warriors like you end up
+carrying around a lot of junk they don't really
+need, but can't seem to part with. Ha ha. I know.
+You think, "Someday I might need this." Well,
+that's what we're here for. If someday comes,
+your crap will be where you left it.
+
+Hey. I'm glad we has this little chat. You seem
+like a decent sort, so I would like to ask for a
+favor.
+
+Ah, and I would also ask a favor. Please listen.
+
+Ah, and I would also ask for your favor. It seems
+like <color=fdb602>Tatiana</color>, who is at West from here, is a little
+depressed. I wonder what happened to her. If you
+have time, could you go to her and ask what
+happened?
+
+<color=fdb602>Tatiana</color> is selling <color=fdb602>Warrior's weapon</color> on the
+Western area of the outer castle. You will see her
+near the entrance to the underground prison.
+
+Please go check on her. Thanks.
+}
+
+</cate>
+
+<cate> 1970 #[Lv 5] Broken Sword
+code 1 #Title
+{
+[Lv 5] Broken Sword
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The Skill Master gave me a broken sword and asked me 
+to take it to the blacksmith for repairs.
+
+It seems like the master is too busy to leave his post,
+so he's sending me. I guess I can help him out.
+}
+
+</cate>
+
+<cate> 1971 #Repair Request
+code 11 #List
+{
+Repair Request
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Broken Sword
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Repair Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have received a <color=fdb602>broken sword</color> from the <color=fdb602>Skill Master</color>.
+You have been asked to take this sword to the blacksmith.
+
+Blacksmith <color=fdb602>Pablos</color> is located in the Southwest corner of
+the inner castle.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Pablos.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The Skill Master gave me a broken sword and asked me 
+to take it to the blacksmith for repairs.
+
+It seems like the master is too busy to leave his post,
+so he's sending me. I guess I can help him out.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are behind in your training. I will give you
+more tasks when you have improved. Keep
+training.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Try dropping
+some of that crap you're carrying and then come
+back.
+}
+
+code 10000 #Quest issue dialogue
+{
+Some idiot has damaged my favorite battle
+sword.
+I don't know who, but some recruit thought it
+would be fun to take it out and hack some
+monsters, but the cretin must have tried to hack
+through a stone wall, from the damage done to
+my
+sword.
+
+I thought about finding the fool and punishing
+him
+to within an inch of his worthless life - it wasn't
+you, was it? - but I decided that he's probably
+quaking in his boots already and hopefully
+learned
+his lesson without my having to lift a hand.
+
+But I'm just too busy to take the sword for
+repairs. I'm expecting a new batch of recruits
+and there's some paperwork I need to complete.
+
+This sword is a special friend, and has been with
+me for years, killing thousands of enemy
+monsters. Please take it to Pablos, the
+blacksmith, and ask him to take good care of it.
+
+Can you do that?
+}
+
+code 10001 #Accept
+{
+It wasn't me... honest. I'll take it to Pablos.
+}
+
+code 10002 #Reject
+{
+You think it was me. I'm not touching it.
+}
+
+code 10010 #Accept Dialogue
+{
+Haha! I know it wasn't you. Just take the sword
+carefully to Blacksmith Pablos. He's located in
+Southwest corner of inner castle. Just tell him it
+needs repair. Pablos will take care of everything
+else.
+
+
+}
+
+code 10020 #Reject Dialogue
+{
+Don't be paranoid. I know who it was. A Knight
+must be brave and honorable. Don't disappoint
+me.
+Think it over and come back when you are ready
+to help me out. I'm counting on you. 
+
+Remember, you will need somebody's help later 
+on your life.
+}
+
+code 11000 #Urge Dialogue
+{
+I see that you haven't taken the sword to him
+yet. I understand that you have many things to
+take care of, but please take care of this for me.
+And be careful not to lose it.
+
+As I told you before, Blacksmith Pablos is located
+in the Southwest corner of the inner castle.
+
+Now get cracking.
+}
+
+code 12000 #dialogue if item is lost
+{
+What! You've lost the sword? How could you be so
+reckless with this precious item? You amaze me.
+Is it possible that anyone is so careless?
+
+How in Trieste's name do you lose a sword? It's
+not a small trinket. That I could understand, but
+a full battle sword?
+
+You have some explaining to do. And if I ever
+entrust you with another errand, be sure not to
+fail. I would not want to be you if you did.
+
+<color=fdb602>( Press the Q key, and click on "Broken Sword"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Pablos)
+{
+What happened?
+You had something for me, but you lost it?
+
+Well, even though I am the best blacksmith in all
+the land, I can't repair something that doesn't
+exist.
+
+When you find the item, come back to me.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah! The Skill Master wants me to repair this
+sword? I can do the job. Easy. This is nothing
+compared with fortifying an item. Ah, do you know
+about fortifying weapons and armor?
+
+Once you fortify an item, you are able to
+maximize its abilities. However, fortification is a
+difficult work. One mistake can be fatal, and
+there's a significant penalty for failure, including
+much financial loss.
+
+Of course, fortifying an item is well worth the
+money, in spite of the risk factors.
+
+
+
+}
+
+code 15001 #dialogue ended
+{
+You have my attention. Tell me more.
+}
+
+code 16000 #function description dialogue 1
+{
+Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
+order to upgrade, you need an item called <color=fdb602>Argate</color>.
+Argates contain power that can make items
+stronger, both weapons and armor.
+
+There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
+Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
+is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+
+Because the strength stored on each Argate is
+different, you cannot use Silver or Gold Argates
+to upgrade an item that has never been upgraded
+before.
+
+
+}
+
+code 16001 #on going description
+{
+Is an Argate the only thing needed to upgrade?
+}
+
+code 17000 #function description dialogue 2
+{
+You definitely need an Argate to upgrade.
+However, having an Argate does not guarantee a
+successful upgrade. Argates make it possible to
+upgrade an item, but it is a superior blacksmith's
+work that actually performs the upgrade itself.
+That's why sometimes the upgrade can fail even
+with the Argate.
+
+
+}
+
+code 17001 #end of description
+{
+What happens if the upgrade attempt fails?
+}
+
+code 20000 #End dialogue
+{
+That depends on what Argate is used.
+
+If a Copper or Silver Argate has been used, the
+item will go back to the state prior to any
+upgrade. In other words, the item will be just as
+if no upgrade has been applied to it.
+
+When a Gold Argate is used, however, the item
+will
+be totally destroyed. It goes with a bigger risk
+factor. That's why you should be cautious about
+upgrading an item that already has been
+upgraded
+many times. You will have to assess the
+risk/reward of the procedure. There's a lot to
+gain - or to lose.
+
+
+}
+
+code 20001 #Reward
+{
+Hmm.... I see.
+}
+
+code 21000 #Final dialogue
+{
+If you want to know about weapons or armor,
+there is someone more suitable for that.
+
+Let's see... since you are a Knight, visit Sonia and
+talk to her. She should be very knowledgeable
+about Knight's equipment. Well, good-bye.
+
+
+}
+
+</cate>
+
+<cate> 1975 #[Lv 5] Broken Sword
+code 1 #Title
+{
+[Lv 5] Broken Sword
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The skill master gave me a broken sword and asked me to
+take it to the blacksmith for repair. It seems like the
+master is so caught up with many things, and cannot
+leave his post. It is an obvious thing for the student to
+help the master out.
+}
+
+</cate>
+
+<cate> 1976 #Repair Request
+code 11 #List
+{
+Repair Request
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Broken Sword
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Repair Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have received a <color=fdb602>broken sword</color> from the <color=fdb602>Skill Master</color>.
+You have been asked to take this sword to the blacksmith.
+
+Blacksmith <color=fdb602>Pablos</color> is located in the Southwest corner of
+the inner castle.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Pablos.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The Skill Master gave me a broken sword and asked me 
+to take it to the blacksmith for repairs.
+
+It seems like the master is too busy to leave his post,
+so he's sending me. I guess I can help him out.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are behind in your training. I will give you
+more tasks when you have improved. Keep
+training.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Try dropping
+some of that crap you're carrying and then come
+back.
+}
+
+code 10000 #Quest issue dialogue
+{
+Sh*t. F*ck. Damn Abaddon's balls. 
+
+What? Some idiot has damaged my favorite
+battle bow. I don't know which lard-assed 
+recruit thought it would be fun to go out hunting
+with my trusty bow, but it looks like they didn't
+know the difference between a bow and a club.
+
+I thought about finding the fool and punishing 
+her to within an inch of her worthless life - it 
+wasn't you, was it? - but I decided that she's 
+probably quaking in her boots already and 
+hopefully learned her lesson without my having 
+to lift a hand.
+
+Anyway, I want to get it repaired, but I'm just 
+too busy to take it over to the blacksmith. F*ck.
+I'm quite pissed about this. 
+
+Listen, do me a favor and take the bow over to
+Pablos. He's a pretty good blacksmith and can
+repair a bow as well as anyone still living. 
+
+Can you do that for me, please? 
+}
+
+code 10001 #Accept
+{
+It wasn't me... honest. I'll take it to Pablos.
+}
+
+code 10002 #Reject
+{
+You think it was me. I'm not touching it.
+}
+
+code 10010 #Accept Dialogue
+{
+Haha! I know it wasn't you. Just take the sword
+carefully to Blacksmith Pablos. He's located in
+Southwest corner of inner castle. Just tell him it
+needs repair. Pablos will take care of everything
+else.
+
+
+}
+
+code 10020 #Reject Dialogue
+{
+Don't be paranoid. I know who it was. Hunter 
+should never be such a coward. 
+
+Don't disappoint me.Think it over and come back 
+when you are ready to help me out. I'm 
+counting on you. Don't make me feel like a fool
+for doing so.
+}
+
+code 11000 #Urge Dialogue
+{
+Are you still loitering around? Did you deliver my
+bow to Pablos? Sh*t! What the f*ck's your
+problem. Just get moving.
+
+As I told you before, Blacksmith Pablos is located 
+in the Southwest corner of the inner castle.
+
+Now fire yourself over there. 
+}
+
+code 12000 #dialogue if item is lost
+{
+What! You've lost the bow? How could you be so
+reckless with this precious item? You amaze me.
+Is it possible that anyone is so careless?
+
+How in Trieste's name do you lose a battle bow?
+It's not a small trinket. That I could understand,
+but a full battle bow?
+
+You have some explaining to do. And if I ever
+entrust you with another errand, be sure not to
+fail. I would not want to be you if you did.
+
+<color=fdb602>( Press the Q key, and click on "Broken Sword"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Pablos)
+{
+What happened?
+You had something for me, but you lost it?
+
+Well, even though I am the best blacksmith in all
+the land, I can't repair something that doesn't
+exist.
+
+When you find the item, come back to me.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah! The Skill Master wants me to repair this bow?
+I can do the job. Easy. This is nothing compared
+with fortifying an item. Ah, do you know about
+fortifying weapons and armor?
+
+Once you fortify an item, you are able to
+maximize its abilities. However, fortification is a
+difficult work. One mistake can be fatal, and
+there's a significant penalty for failure, including
+much financial loss.
+
+Of course, fortifying an item is well worth the
+money, in spite of the risk factors.
+
+
+
+}
+
+code 15001 #dialogue ended
+{
+You have my attention. Tell me more.
+}
+
+code 16000 #function description dialogue 1
+{
+Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
+order to upgrade, you need an item called <color=fdb602>Argate</color>.
+Argates contain power that can make items
+stronger, both weapons and armor.
+
+There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
+Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
+is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+
+Because the strength stored on each Argate is
+different, you cannot use Silver or Gold Argates
+to upgrade an item that has never been upgraded
+before.
+
+
+}
+
+code 16001 #on going description
+{
+Is an Argate the only thing needed to upgrade?
+}
+
+code 17000 #function description dialogue 2
+{
+You definitely need an Argate to upgrade.
+However, having an Argate does not guarantee a
+successful upgrade. Argates make it possible to
+upgrade an item, but it is a superior blacksmith's
+work that actually performs the upgrade itself.
+That's why sometimes the upgrade can fail even
+with the Argate.
+
+
+}
+
+code 17001 #end of description
+{
+What happens if the upgrade attempt fails?
+}
+
+code 20000 #End dialogue
+{
+That depends on what Argate is used.
+
+If a Copper or Silver Argate has been used, the
+item will go back to the state prior to any
+upgrade. In other words, the item will be just as
+if no upgrade has been applied to it.
+
+When a Gold Argate is used, however, the item
+will
+be totally destroyed. It goes with a bigger risk
+factor. That's why you should be cautious about
+upgrading an item that already has been
+upgraded
+many times. You will have to assess the
+risk/reward of the procedure. There's a lot to
+gain - or to lose.
+
+
+}
+
+code 20001 #Reward
+{
+Hmm.... I see.
+}
+
+code 21000 #Final dialogue
+{
+If you want to know about weapons or armor,
+there is someone more suitable for that.
+
+Let's see... since you are a Hunter, visit Audrey
+and talk to her. She should be very knowledgeable
+about Hunter's equipment. Well, good-bye.
+
+
+}
+
+</cate>
+
+<cate> 1980 #[Lv 5] Broken Sword
+code 1 #Title
+{
+[Lv 5] Broken Sword
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The skill master gave me a broken sword and asked me to
+take it to the blacksmith for repair. It seems like the
+master is so caught up with many things, and cannot
+leave his post. It is an obvious thing for the student to
+help the master out.
+}
+
+</cate>
+
+<cate> 1981 #Repair Request
+code 11 #List
+{
+Repair Request
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Broken Sword
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Repair Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have received a <color=fdb602>broken sword</color> from the <color=fdb602>Skill Master</color>.
+You have been asked to take this sword to the blacksmith.
+
+Blacksmith <color=fdb602>Pablos</color> is located in the Southwest corner of
+the inner castle.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Pablos.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The Skill Master gave me a broken sword and asked me 
+to take it to the blacksmith for repairs.
+
+It seems like the master is too busy to leave his post,
+so he's sending me. I guess I can help him out.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are behind in your training. I will give you
+more tasks when you have improved. Keep
+training.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Try dropping
+some of that crap you're carrying and then come
+back.
+}
+
+code 10000 #Quest issue dialogue
+{
+Some idiot has damaged my favorite battle staff.
+I don't know who, but some recruit thought it
+would be fun to take it out and attack some
+monsters, but the cretin must have tried to hack
+through a stone wall, from the damage done to
+my
+staff. It's not a club for Trieste's sake.
+
+I thought about finding the fool and punishing
+her
+to within an inch of her worthless life - it wasn't
+you, was it? - but I decided that she's probably
+quaking in her boots already and hopefully
+learned
+her lesson without my having to lift a hand.
+
+But I'm just too busy to take the sword for
+repairs. I'm doing the final draft on a new spell,
+and it's delicate work.
+
+This staff has been to battle with me countless
+times, and I'm pretty attached to it. Please take
+it to Pablos, the blacksmith, and ask him to take
+good care of it.
+
+Can you do that?
+}
+
+code 10001 #Accept
+{
+It wasn't me... honest. I'll take it to Pablos.
+}
+
+code 10002 #Reject
+{
+You think it was me. I'm not touching it.
+}
+
+code 10010 #Accept Dialogue
+{
+Haha! I know it wasn't you. Just take the staff
+carefully to Blacksmith Pablos. He's located in
+Southwest corner of inner castle. Just tell him it
+needs repair. Pablos will take care of everything
+else.
+
+
+}
+
+code 10020 #Reject Dialogue
+{
+Don't be paranoid. I know who it was. A Magician
+must be brave and honorable. Don't disappoint
+me.
+Think it over and come back when you are ready
+to help me out. I'm counting on you. 
+
+Remember, you will need somebody's help later 
+on your life.
+}
+
+code 11000 #Urge Dialogue
+{
+I see that you haven't taken the staff to him
+yet.
+I understand that you have many things to take
+care of, but please take care of this for me. And
+be careful not to lose it.
+
+As I told you before, Blacksmith Pablos is located
+in the Southwest corner of the inner castle.
+
+Now light a fire under it.
+}
+
+code 12000 #dialogue if item is lost
+{
+What! You've lost the staff? How could you be so
+reckless with this precious item? You amaze me.
+Is it possible that anyone is so careless?
+
+How in Trieste's name do you lose a staff? It's
+not a small trinket. That I could understand, but
+a full battle staff?
+
+You have some explaining to do. And if I ever
+entrust you with another errand, be sure not to
+fail. I would not want to be you if you did.
+
+<color=fdb602>( Press the Q key, and click on "Broken Sword"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Pablos)
+{
+What happened?
+You had something for me, but you lost it?
+
+Well, even though I am the best blacksmith in all
+the land, I can't repair something that doesn't
+exist.
+
+When you find the item, come back to me.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah! The Skill Master wants me to repair this
+staff? I can do the job. Easy. This is nothing
+compared with fortifying an item. Ah, do you know
+about fortifying weapons and armor?
+
+Once you fortify an item, you are able to
+maximize its abilities. However, fortification is a
+difficult work. One mistake can be fatal, and
+there's a significant penalty for failure, including
+much financial loss.
+
+Of course, fortifying an item is well worth the
+money, in spite of the risk factors.
+
+
+
+}
+
+code 15001 #dialogue ended
+{
+You have my attention. Tell me more.
+}
+
+code 16000 #function description dialogue 1
+{
+Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
+order to upgrade, you need an item called <color=fdb602>Argate</color>.
+Argates contain power that can make items
+stronger, both weapons and armor.
+
+There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
+Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
+is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+
+Because the strength stored on each Argate is
+different, you cannot use Silver or Gold Argates
+to upgrade an item that has never been upgraded
+before.
+
+
+}
+
+code 16001 #on going description
+{
+Is an Argate the only thing needed to upgrade?
+}
+
+code 17000 #function description dialogue 2
+{
+You definitely need an Argate to upgrade.
+However, having an Argate does not guarantee a
+successful upgrade. Argates make it possible to
+upgrade an item, but it is a superior blacksmith's
+work that actually performs the upgrade itself.
+That's why sometimes the upgrade can fail even
+with the Argate.
+
+
+}
+
+code 17001 #end of description
+{
+What happens if the upgrade attempt fails?
+}
+
+code 20000 #End dialogue
+{
+That depends on what Argate is used.
+
+If a Copper or Silver Argate has been used, the
+item will go back to the state prior to any
+upgrade. In other words, the item will be just as
+if no upgrade has been applied to it.
+
+When a Gold Argate is used, however, the item
+will
+be totally destroyed. It goes with a bigger risk
+factor. That's why you should be cautious about
+upgrading an item that already has been
+upgraded
+many times. You will have to assess the
+risk/reward of the procedure. There's a lot to
+gain - or to lose.
+
+
+}
+
+code 20001 #Reward
+{
+Hmm.... I see.
+}
+
+code 21000 #Final dialogue
+{
+If you want to know about weapons or armor,
+there is someone more suitable for that.
+
+Let's see... since you are a Magician, visit Katie
+and talk to her. She should be very knowledgeable
+about Magician's equipment. Well, good-bye.
+
+
+}
+
+</cate>
+
+<cate> 1985 #[Lv 5] Broken Sword
+code 1 #Title
+{
+[Lv 5] Broken Sword
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The skill master gave me a broken sword and asked me to
+take it to the blacksmith for repair. It seems like the
+master is so caught up with many things, and cannot
+leave his post. It is an obvious thing for the student to
+help the master out.
+}
+
+</cate>
+
+<cate> 1986 #Repair Request
+code 11 #List
+{
+Repair Request
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Broken Sword
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Repair Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have received a <color=fdb602>broken sword</color> from the <color=fdb602>Skill Master</color>.
+You have been asked to take this sword to the blacksmith.
+
+Blacksmith <color=fdb602>Pablos</color> is located in the Southwest corner of
+the inner castle.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Pablos.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The Skill Master gave me a broken sword and asked me 
+to take it to the blacksmith for repairs.
+
+It seems like the master is too busy to leave his post,
+so he's sending me. I guess I can help him out.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are behind in your training. I will give you
+more tasks when you have improved. Keep
+training.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Try dropping
+some of that crap you're carrying and then come
+back.
+}
+
+code 10000 #Quest issue dialogue
+{
+Some idiot has damaged my favorite battle
+swords. I don't know who, but some recruit
+thought it would be fun to take them out and
+hack
+some monsters, but the cretin must have tried to
+hack through a stone wall, from the damage
+done
+to my sword.
+
+I thought about finding the fool and punishing
+him
+to within an inch of his worthless life - it wasn't
+you, was it? - but I decided that he's probably
+quaking in his boots already and hopefully
+learned
+his lesson without my having to lift a hand.
+
+But I'm just too busy to take the swords for
+repairs. I'm expecting a new batch of recruits
+and there's some paperwork I need to complete.
+
+These swords are lightning fast and carry special
+spells. They have hacked apart thousands of
+monsters spilling from the Abyss. Please take
+them to Pablos, the blacksmith, and ask him to
+take good care of them.
+
+Can you do that?
+}
+
+code 10001 #Accept
+{
+It wasn't me... honest. I'll take it to Pablos.
+}
+
+code 10002 #Reject
+{
+You think it was me. I'm not touching them.
+}
+
+code 10010 #Accept Dialogue
+{
+Haha! I know it wasn't you. Just take the swords
+carefully to Blacksmith Pablos. He's located in
+Southwest corner of inner castle. Just tell him it
+needs repair. Pablos will take care of everything
+else.
+
+
+}
+
+code 10020 #Reject Dialogue
+{
+Don't be paranoid. I know who it was. A
+Summoner
+must be above doubts and fears. 
+
+Don't disappoint me. Think it over and come back
+ when you are ready to help me out. 
+
+I'm counting on you. 
+
+Remember, you will need somebody's help later 
+on your life.
+}
+
+code 11000 #Urge Dialogue
+{
+I see that you haven't taken the swords to him
+yet. I understand that you have many things to
+take care of, but please take care of this for me.
+And be careful not to lose it.
+
+As I told you before, Blacksmith Pablos is located
+in the Southwest corner of the inner castle.
+
+Now get cracking.
+}
+
+code 12000 #dialogue if item is lost
+{
+What! You've lost the swords? How could you be
+so reckless with this precious item? I will kill you
+with the darkest spells in my book... Is it possible
+that anyone is so careless?
+
+How in the name of Trieste's tits do you manage
+to lose my twin swords? We're not talking about a
+not a small trinket. That I could understand, but
+a set of battle swords? You had better hope they
+turn up.
+
+It will be a cold day in the Abyss before I give you
+another such assignment, and if i do, be sure not
+to fail. I would not want to be you if you did.
+
+<color=fdb602>( Press the Q key, and click on "Broken Sword"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Pablos)
+{
+What happened?
+You had something for me, but you lost it?
+
+Well, even though I am the best blacksmith in all
+the land, I can't repair something that doesn't
+exist.
+
+When you find the item, come back to me.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah! The Skill Master wants me to repair these
+swords? I can do the job. Easy. This is nothing
+compared with fortifying an item. Ah, do you know
+about fortifying weapons and armor?
+
+Once you fortify an item, you are able to
+maximize its abilities. However, fortification is a
+difficult work. One mistake can be fatal, and
+there's a significant penalty for failure, including
+much financial loss.
+
+Of course, fortifying an item is well worth the
+money, in spite of the risk factors.
+
+
+
+}
+
+code 15001 #dialogue ended
+{
+You have my attention. Tell me more.
+}
+
+code 16000 #function description dialogue 1
+{
+Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
+order to upgrade, you need an item called <color=fdb602>Argate</color>.
+Argates contain power that can make items
+stronger, both weapons and armor.
+
+There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
+Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
+is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+
+Because the strength stored on each Argate is
+different, you cannot use Silver or Gold Argates
+to upgrade an item that has never been upgraded
+before.
+
+
+}
+
+code 16001 #on going description
+{
+Is an Argate the only thing needed to upgrade?
+}
+
+code 17000 #function description dialogue 2
+{
+You definitely need an Argate to upgrade.
+However, having an Argate does not guarantee a
+successful upgrade. Argates make it possible to
+upgrade an item, but it is a superior blacksmith's
+work that actually performs the upgrade itself.
+That's why sometimes the upgrade can fail even
+with the Argate.
+
+
+}
+
+code 17001 #end of description
+{
+What happens if the upgrade attempt fails?
+}
+
+code 20000 #End dialogue
+{
+That depends on what Argate is used.
+
+If a Copper or Silver Argate has been used, the
+item will go back to the state prior to any
+upgrade. In other words, the item will be just as
+if no upgrade has been applied to it.
+
+When a Gold Argate is used, however, the item
+will
+be totally destroyed. It goes with a bigger risk
+factor. That's why you should be cautious about
+upgrading an item that already has been
+upgraded
+many times. You will have to assess the
+risk/reward of the procedure. There's a lot to
+gain - or to lose.
+
+
+}
+
+code 20001 #Reward
+{
+Hmm.... I see.
+}
+
+code 21000 #Final dialogue
+{
+If you want to know about weapons or armor,
+there is someone more suitable for that.
+
+Let's see... since you are a Summoner, visit
+Isabelle and talk to her. She should be very
+knowledgeable about Summoner's equipment. Well,
+good-bye.
+
+
+}
+
+</cate>
+
+<cate> 1990 #[Lv 5] Broken Sword
+code 1 #Title
+{
+[Lv 5] Broken Sword
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The skill master gave me a broken sword and asked me to
+take it to the blacksmith for repair. It seems like the
+master is so caught up with many things, and cannot
+leave his post. It is an obvious thing for the student to
+help the master out.
+}
+
+</cate>
+
+<cate> 1991 #Repair Request
+code 11 #List
+{
+Repair Request
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Broken Sword
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Repair Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have received a <color=fdb602>broken sword</color> from the <color=fdb602>Skill Master</color>.
+You have been asked to take this sword to the blacksmith.
+
+Blacksmith <color=fdb602>Pablos</color> is located in the Southwest corner of
+the inner castle.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Pablos.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The Skill Master gave me a broken sword and asked me 
+to take it to the blacksmith for repairs.
+
+It seems like the master is too busy to leave his post,
+so he's sending me. I guess I can help him out.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are behind in your training. I will give you
+more tasks when you have improved. Keep
+training.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Try dropping
+some of that crap you're carrying and then come
+back.
+}
+
+code 10000 #Quest issue dialogue
+{
+Grrrr. Hissssss. Do you know what has
+happened?
+Well, do you?
+
+Some deranged fool of a Segnale has committed
+a
+terrible act of vandalism on my most precious
+battle whip. Whatever was she thinking? Take
+the
+Master's weapon out for a spin? Clearly she
+doesn't know the ass end of an argama, because
+she beat the handle all to sh*t.
+Oh, dearie, I am angry, but I must learn to
+forgive. It wasn't you, was it? No. Of course
+not.
+You are far to precious to do something so
+utterly thoughtless.
+
+Well, no matter. The one who did this knows
+what
+she has done, and will suffer the fear of being
+found out. You see, she is punished without my
+doing a thing. You learn something in all the
+years,
+my sweet. Yes, indeed, I have much to teach
+you.
+
+Come closer. I want you to take this blood whip
+to the blacksmith, Pablos. Among blacksmiths, he
+is rare in that he spent some time among the
+Segnale, and has some knowledge of our
+weapons.
+I think he wil be able to repair the damage.
+
+I'm too busy to go myself, but you can take it -
+that's a dear. You really are sweet, aren't you?
+
+}
+
+code 10001 #Accept
+{
+It wasn't me... honest. I'll take it to Pablos.
+}
+
+code 10002 #Reject
+{
+Sweet? Not a chance. Suck on this! 
+}
+
+code 10010 #Accept Dialogue
+{
+Haha! I know it wasn't you. Just take the whip
+carefully to Blacksmith Pablos. He's located in
+Southwest corner of inner castle. Just tell him it
+needs repair. Pablos will take care of everything
+else.
+
+
+}
+
+code 10020 #Reject Dialogue
+{
+You really can be quite vile, can't you? But I
+don't
+mind. In fact, it just excites me more... to....
+uh... make you a disciple. To train you, that is.
+
+Listen, a Segnale must know who is boss. You
+can
+lose an eye by being saucy toward your elders.
+It
+happens that I am fond of you, dear, but that
+doesn't mean I will tolerate all kinds of
+insubordination. Do not make a mistake.
+
+Think it over and come back when you are ready
+to
+help me out. I'm counting on you.
+
+}
+
+code 11000 #Urge Dialogue
+{
+Are you waitin for some cosmic sign that guides
+your way to the blacksmith? Let me simplify it
+for you.
+
+Blacksmith Pablos is located in the Southwest
+corner of the inner castle. Go now, and be
+careful
+with my precious blood whip.
+
+Now get cracking. Ha ha.
+}
+
+code 12000 #dialogue if item is lost
+{
+What! You've lost the whip? You try my patience
+like none before you, child. You have no idea how
+close you are to permanent disfiguring. How
+intolerable. Perfectly intolerable.
+
+Ah well. Nobody would dare steal my blood whip.
+They know what would happen if they get caught.
+It is sure to turn up, despite your utter
+carelessness.
+
+I will give you this - you have managed to lose
+something that would seem very difficult to lose.
+Were you beset upon by bandits or hypnotized and
+violated against your will? Is there any story to
+explain your idiocy.
+
+Oh... but there's no point in berating you, is there
+my dear? Come closer and let me feel your
+warmth. It will cure my wrath and sooth my soul.
+
+But listen carefully. If ever entrust you with
+another errand, be sure not to fail. I would not
+want to be you if you did.
+
+<color=fdb602>( Press the Q key, and click on "Broken Sword"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Pablos)
+{
+What happened?
+You had something for me, but you lost it?
+
+Well, even though I am the best blacksmith in all
+the land, I can't repair something that doesn't
+exist.
+
+When you find the item, come back to me.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah! The Skill Master wants me to repair this
+whip? I can do the job. Easy. This is nothing
+compared with fortifying an item. Ah, do you know
+about fortifying weapons and armor?
+
+Once you fortify an item, you are able to
+maximize its abilities. However, fortification is a
+difficult work. One mistake can be fatal, and
+there's a significant penalty for failure, including
+much financial loss.
+
+Of course, fortifying an item is well worth the
+money, in spite of the risk factors.
+
+
+
+}
+
+code 15001 #dialogue ended
+{
+You have my attention. Tell me more.
+}
+
+code 16000 #function description dialogue 1
+{
+Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
+order to upgrade, you need an item called <color=fdb602>Argate</color>.
+Argates contain power that can make items
+stronger, both weapons and armor.
+
+There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
+Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
+is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+
+Because the strength stored on each Argate is
+different, you cannot use Silver or Gold Argates
+to upgrade an item that has never been upgraded
+before.
+
+
+}
+
+code 16001 #on going description
+{
+Is an Argate the only thing needed to upgrade?
+}
+
+code 17000 #function description dialogue 2
+{
+You definitely need an Argate to upgrade.
+However, having an Argate does not guarantee a
+successful upgrade. Argates make it possible to
+upgrade an item, but it is a superior blacksmith's
+work that actually performs the upgrade itself.
+That's why sometimes the upgrade can fail even
+with the Argate.
+
+
+}
+
+code 17001 #end of description
+{
+What happens if the upgrade attempt fails?
+}
+
+code 20000 #End dialogue
+{
+That depends on what Argate is used.
+
+If a Copper or Silver Argate has been used, the
+item will go back to the state prior to any
+upgrade. In other words, the item will be just as
+if no upgrade has been applied to it.
+
+When a Gold Argate is used, however, the item
+will
+be totally destroyed. It goes with a bigger risk
+factor. That's why you should be cautious about
+upgrading an item that already has been
+upgraded
+many times. You will have to assess the
+risk/reward of the procedure. There's a lot to
+gain - or to lose.
+
+
+}
+
+code 20001 #Reward
+{
+Hmm.... I see.
+}
+
+code 21000 #Final dialogue
+{
+If you want to know about weapons or armor,
+there is someone more suitable for that.
+
+Let's see... since you are a Segnale, visit Anais and
+talk to her. She should be very knowledgeable
+about Segnale's equipment. Well, good-bye.
+
+
+}
+
+</cate>
+
+<cate> 1995 #[Lv 5] Broken Sword
+code 1 #Title
+{
+[Lv 5] Broken Sword
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The skill master gave me a broken sword and asked me to
+take it to the blacksmith for repair. It seems like the
+master is so caught up with many things, and cannot
+leave his post. It is an obvious thing for the student to
+help the master out.
+}
+
+</cate>
+
+<cate> 1996 #Repair Request
+code 11 #List
+{
+Repair Request
+}
+
+code 12 #List
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+[Lv 5] Broken Sword
+
+<color=c1c1ff><font=4>Sub Quest Title </color></font>
+Repair Request
+
+<color=c1c1ff><font=4>Quest Details</color></font>
+You have received a <color=fdb602>broken sword</color> from the <color=fdb602>Skill Master</color>.
+You have been asked to take this sword to the blacksmith.
+
+Blacksmith <color=fdb602>Pablos</color> is located in the Southwest corner of
+the inner castle.
+
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Pablos.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>Exp</color>
+}
+
+code 13 #Journal
+{
+<color=c1c1ff>Repair Request</color>
+
+The Skill Master gave me a broken sword and asked me 
+to take it to the blacksmith for repairs.
+
+It seems like the master is too busy to leave his post,
+so he's sending me. I guess I can help him out.
+}
+
+code 99 #Exceeding quest message
+{
+[message] Maximum number of quest is 20, including commissioned quest and normal quests.
+}
+
+code 100 #Insufficient Level Message
+{
+[message] You cannot execute the quest because your level is low.
+}
+
+code 110 #Inefficient Inventory Message
+{
+[message] You cannot execute the quest because your inventory is full.
+}
+
+code 1000 #Insufficient level dialogue
+{
+You are behind in your training. I will give you
+more tasks when you have improved. Keep
+training.
+
+[Req. Level] <color=fdb602>Level 5</color>
+}
+
+code 1100 #Insufficient inventory dialogue
+{
+It seems like you are carrying too many things.
+You have no more space to fit this. Try dropping
+some of that crap you're carrying and then come
+back.
+}
+
+code 10000 #Quest issue dialogue
+{
+I am angry. Some idiot has damaged my favorite
+Kochab. I don't know who, but some recruit must
+have thought it would be fun to take it out and
+bash some monsters, but the cretin must have
+tried to bash through a stone wall. Now if I had
+bashed a stone wall, it would have fallen with no
+damage to my Kochab, but this rookie knew
+nothing of technique and he has bent the spikes
+and damaged the covering.
+
+I thought about finding the fool and punishing
+him
+to within an inch of his worthless life - it wasn't
+you, was it? - but I decided that he's probably
+quaking in his boots already and hopefully
+learned
+his lesson without my having to lift a hand.
+
+But I'm just too busy to take the Kochab for
+repairs. So I am offering you the unique privilege
+of taking my favorite weapon to the blacksmith
+named Pablos. He has repaired many of knuckle
+for
+me in the past, and I believe he wiill do a
+passable
+job on my Kochab.
+
+Can you do that?
+}
+
+code 10001 #Accept
+{
+It wasn't me... honest. I'll take it to Pablos.
+}
+
+code 10002 #Reject
+{
+You think it was me. I'm not touching it.
+}
+
+code 10010 #Accept Dialogue
+{
+Haha! I know it wasn't you. Just take the Kochab
+to Blacksmith Pablos. He's located in Southwest
+corner of inner castle. Just tell him it needs
+repair. Pablos will take care of everything else.
+
+
+}
+
+code 10020 #Reject Dialogue
+{
+Don't be paranoid. I know who it was. A Warrior
+must be brave and honorable. Don't disappoint
+me.
+Think it over and come back when you are ready
+to help me out. I'm counting on you. 
+
+Remember, you will need somebody's help later 
+on your life.
+}
+
+code 11000 #Urge Dialogue
+{
+I see that you haven't taken the Kochab to him
+yet. My patience is not endless. See that you
+complete your task soon, before I decide to
+leave
+some new welts on your skin. And be careful not
+to lose it.
+
+As I told you before, Blacksmith Pablos is located
+in the Southwest corner of the inner castle.
+
+Now bang, bang... you're on your way. Right?.
+}
+
+code 12000 #dialogue if item is lost
+{
+What! You've lost my favorite Kochab? You will die
+a horrible death. No, you have gone too far, and
+there is no excuse. How could you have lost such a
+magnificent weapon. Are you brain damaged? Did
+you fight off 100 lizardmen, only to drop my
+Kochab in the fray? What possible excuse could
+you offer me?
+
+Nevermind. Everyone knows whose Kochab it is,
+and nobody will dare to steal them. I will get
+them back, despite your bumbling.
+
+You have some explaining to do. And if I ever
+entrust you with another errand, be sure not to
+fail. I would not want to be you if you did.
+
+<color=fdb602>( Press the Q key, and click on "Broken Sword"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 13000 #dialogue if item is lost (Pablos)
+{
+What happened?
+You had something for me, but you lost it?
+
+Well, even though I am the best blacksmith in all
+the land, I can't repair something that doesn't
+exist.
+
+When you find the item, come back to me.
+
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
+written in blue</color> <color=fdb602> in the list of "Quests in
+Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
+to start the quest over. )</color>
+
+}
+
+code 15000 #dialogue in the middle
+{
+Ah! The Skill Master wants me to repair this
+Kochab? I can do the job. Easy. This is nothing
+compared with fortifying an item. Ah, do you know
+about fortifying weapons and armor?
+
+Once you fortify an item, you are able to
+maximize its abilities. However, fortification is a
+difficult work. One mistake can be fatal, and
+there's a significant penalty for failure, including
+much financial loss.
+
+Of course, fortifying an item is well worth the
+money, in spite of the risk factors.
+
+
+
+}
+
+code 15001 #dialogue ended
+{
+You have my attention. Tell me more.
+}
+
+code 16000 #function description dialogue 1
+{
+Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
+order to upgrade, you need an item called <color=fdb602>Argate</color>.
+Argates contain power that can make items
+stronger, both weapons and armor.
+
+There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
+Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
+is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+
+Because the strength stored on each Argate is
+different, you cannot use Silver or Gold Argates
+to upgrade an item that has never been upgraded
+before.
+
+
+}
+
+code 16001 #on going description
+{
+Is an Argate the only thing needed to upgrade?
+}
+
+code 17000 #function description dialogue 2
+{
+You definitely need an Argate to upgrade.
+However, having an Argate does not guarantee a
+successful upgrade. Argates make it possible to
+upgrade an item, but it is a superior blacksmith's
+work that actually performs the upgrade itself.
+That's why sometimes the upgrade can fail even
+with the Argate.
+
+
+}
+
+code 17001 #end of description
+{
+What happens if the upgrade attempt fails?
+}
+
+code 20000 #End dialogue
+{
+That depends on what Argate is used.
+
+If a Copper or Silver Argate has been used, the
+item will go back to the state prior to any
+upgrade. In other words, the item will be just as
+if no upgrade has been applied to it.
+
+When a Gold Argate is used, however, the item
+will
+be totally destroyed. It goes with a bigger risk
+factor. That's why you should be cautious about
+upgrading an item that already has been
+upgraded
+many times. You will have to assess the
+risk/reward of the procedure. There's a lot to
+gain - or to lose.
+
+
+}
+
+code 20001 #Reward
+{
+Hmm.... I see.
+}
+
+code 21000 #Final dialogue
+{
+If you want to know about weapons or armor,
+there is someone more suitable for that.
+
+Let's see... since you are a Warrior, visit Kilu and
+talk to her. She should be very knowledgeable
+about Warrior's equipment. Well, good-bye.
+
+
+}
+
+</cate>
+

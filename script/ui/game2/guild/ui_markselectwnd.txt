@@ -1,0 +1,222 @@
+<window>
+	name			guildMarkwnd
+	enable			true
+	visible			true
+	modal 			true
+	layer			100
+	rect			0  0 511 321
+	titlerect		0 0 485 29
+
+	<panel>
+		id			pan_back
+		enable		true
+		visible		true
+		layer		1
+		rect		0  0 511 321
+		<image>
+			key		none
+			screen	guild_d
+			index	1
+		</image>
+		
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			rect		485 3 21 21
+			sound  0
+			<image>
+				key		none
+				screen	scroll
+				index	60
+			</image>
+			<image>
+				key		over
+				screen	scroll
+				index	61
+			</image>
+			<image>
+				key		down
+				screen	scroll
+				index	62
+			</image>
+		</button>
+	</panel>
+	
+	<panel>
+		id			pan_guildMarkBg
+		enable		true
+		visible		true
+		layer		50
+		rect		235  49 40 40
+		<image>
+			key		none
+			screen	guildbg
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_guildMark
+		enable		true
+		visible		true
+		layer		100
+		rect		235  49 40 40
+		<image>
+			key		none
+			screen	guildicon
+			index	1
+		</image>
+	</panel>
+	
+	<button>
+		id			btn_bgLeft
+		enable		true
+		visible		true
+		layer		100
+		rect		213 96 17 15
+		<image>
+			key		none
+			screen	guild_d
+			index	10
+		</image>
+		<image>
+			key		over
+			screen	guild_d
+			index	11
+		</image>
+		<image>
+			key		down
+			screen	guild_d
+			index	12
+		</image>
+	</button>
+	<button>
+		id			btn_bgRight
+		enable		true
+		visible		true
+		layer		100
+		rect		283 96 17 15
+		<image>
+			key		none
+			screen	guild_d
+			index	13
+		</image>
+		<image>
+			key		over
+			screen	guild_d
+			index	14
+		</image>
+		<image>
+			key		down
+			screen	guild_d
+			index	15
+		</image>
+	</button>
+	
+	<panel>
+		id			pan_markbg
+		enable		true
+		visible		true
+		layer		100
+		rect		16  113 480 72
+		<panel>
+			id			pan_bgCursor
+			enable		true
+			visible		true
+			layer		110
+			rect		0 0 24 24
+			<image>
+				key		none
+				screen	guild_d
+				index	2
+			</image>
+		</panel>
+	</panel>
+	<button>
+		id			btn_iconLeft
+		enable		true
+		visible		true
+		layer		100
+		rect		213 197 17 15
+		<image>
+			key		none
+			screen	guild_d
+			index	10
+		</image>
+		<image>
+			key		over
+			screen	guild_d
+			index	11
+		</image>
+		<image>
+			key		down
+			screen	guild_d
+			index	12
+		</image>
+	</button>
+	<button>
+		id			btn_iconRight
+		enable		true
+		visible		true
+		layer		100
+		rect		283 197 17 15
+		<image>
+			key		none
+			screen	guild_d
+			index	13
+		</image>
+		<image>
+			key		over
+			screen	guild_d
+			index	14
+		</image>
+		<image>
+			key		down
+			screen	guild_d
+			index	15
+		</image>
+	</button>
+	
+	<panel>
+		id			pan_mark
+		enable		true
+		visible		true
+		layer		100
+		rect		16 214 480 72
+		<panel>
+			id			pan_iconCursor
+			enable		true
+			visible		true
+			layer		110
+			rect		0 0 24 24
+			<image>
+				key		none
+				screen	guild_d
+				index	2
+			</image>
+		</panel>
+	</panel>
+	<button>
+		id			btn_regist
+		enable		true
+		visible		true
+		layer		100
+		rect		230 295 55 21
+		<image>
+			key		none
+			screen	guild_a
+			index	40
+		</image>
+		<image>
+			key		over
+			screen	guild_a
+			index	41
+		</image>
+		<image>
+			key		down
+			screen	guild_a
+			index	42
+		</image>
+	</button>
+</window>

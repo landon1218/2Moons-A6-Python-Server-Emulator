@@ -1,0 +1,4 @@
+load_map		loa.map
+load_object		loa.mol
+load_effect		loa.mel
+load_attribute		loa.mal

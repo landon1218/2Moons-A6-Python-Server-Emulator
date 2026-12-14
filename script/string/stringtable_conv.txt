@@ -1,0 +1,3931 @@
+<cate> 0
+code 0
+{
+For the right price, I can
+teleport you almost anywhere.
+
+
+
+}
+
+code 1
+{
+A fine day to sail; a fine day to fish;
+my wandering friend, it gets no better than
+this.
+
+
+
+}
+
+code 2
+{
+My friend Bingo lives in Requies, across the sea.
+He likes fishing as much as I do.  Not that he
+catches sh*t, but still...
+
+
+
+}
+
+code 10
+{
+Unable to equip this skill.		
+}
+
+code 20
+{
+You have already learned this skill.
+}
+
+code 100
+{
+If you will not die for Haran, then you live for
+nothing.
+
+
+
+}
+
+code 200
+{
+The Honor Guard will lay down their lives to
+protect Captain Berks
+
+
+
+}
+
+code 300
+{
+I've served under the Captain for ten years now.
+While he lives, the Pitborn will never take
+Braiken!
+
+
+
+}
+
+code 400
+{
+Holy sh*t, am I wasted!  I'd invite you to a
+drinking contest, but there's not enough room
+under the table for both of us... ya lightweight!
+Haha!
+
+
+
+}
+
+code 500
+{
+Braiken is the strongest city in Haran, no matter
+what they tell you in that sh*t hole, Loa.
+
+
+
+}
+
+code 600
+{
+Past the East Gate of Braiken you'll find a path
+that leads to Ares Forest.
+
+
+
+}
+
+code 700
+{
+This road leads to Loa.  If you want to survive 
+the journey, take the detour through Ares 
+Forest and learn to run fast.
+
+The Pitborn have devoured many a stronger 
+soul than you on that road.
+
+
+
+}
+
+code 800
+{
+Once you leave the castle, I can't be
+responsible for what happens to you.  
+Foul creatures roam the land. Some will 
+attack you on sight.
+
+
+
+}
+
+code 900
+{
+I've returned from a year outside these walls,
+battling Abaddon's minions, the Pitborn.
+Everyone I knew is dead.  Even in sleep I
+cannot escape their screams.
+
+
+
+}
+
+code 1000
+{
+Past this, the South Gate, lies the way to Draco
+Desert.  Many brave fools have entered 
+that wasteland full of boasts and promises, 
+but the sons of bitches never return.  Bleached
+bones, the lot of 'em.
+
+
+
+}
+
+code 1100
+{
+They've captured a horde of Pitborn and thrown
+them in the Braiken Prison. I don't know why we
+don't just kill the accursed creatures outright.
+
+
+
+}
+
+code 1200
+{
+Luxy's right around the corner, but I have to
+stay here and guard the North Gate all day. I
+think about her all day long. Have you
+seen the ass on that woman? Ah, who am I
+fooling? She probably doesn't even know 
+I exist....
+
+
+
+}
+
+code 1300
+{
+Under the heat of my flame, the material world
+transforms. Bring me the right items; for you, I
+will coax the extraordinary from the common.
+
+
+
+}
+
+code 1400
+{
+Ten years. Ten years selling to Azure Knights,
+and do I have a husband yet? Do I? Not a 
+f8cking man has asked me, other than that 
+drunkard Yachi - the creep. Braiken's balls,
+but I'm tired of this.
+
+
+
+}
+
+code 1500
+{
+I'm a third-generation warehouse man. Proud
+of it (ahem). My grandfather started the 
+business, and my father made it grow. You 
+won't find a safer place to store your worthless 
+crap, ha ha.
+
+
+
+}
+
+code 1600
+{
+Boundless is the Power of the Incar, but only
+for those with the strength to wield it, the will
+to bend it, and the wisdom to comprehend its
+secrets. Trieste will preserve those who hold 
+to the Magician's Oath.
+
+
+
+}
+
+code 1700
+{
+Coin for a blind beggar, friend?
+The gods reward the generous and punish the
+greedy... Um... well... maybe they don't, but
+they should! 
+
+
+
+}
+
+code 1800
+{
+I'm the deadliest hunter in Braiken. If I can't kill
+it, it can't be killed. Think you can escape me?
+Stiff me on my fee and I promise, you will fail!
+}
+
+code 1900
+{
+The war against Abaddon and the Pitborn gets
+worse every day. All of the young have been
+called to the battlefield, and soon, they too will
+be dead and ripped to pieces. If they're lucky.
+
+Ha ha! Too bad. They'll be begging me soon, 
+and I'll make them pay for my sword. Ah well,
+until then I'll just pass my time in the castle,
+whoring and pouring. What a life.
+
+
+
+}
+
+code 2000
+{
+When the Pitborn returned to Haran, the soil
+went sour. Be thankful you aren't a farmer. It's
+a hard lot and worse now that the Pitborn 
+scourge has pissed all over my fields. 
+
+It's a slow death; 
+there's no glory in a farmer's life.
+
+
+
+}
+
+code 2100
+{
+I hope you're a Segita, because I need to sell
+this sh*t.  This wretched, horned beast eats like
+a Pitborn dragon. You think I like living in this 
+wagon? Give me a break. Buy something.
+
+
+
+}
+
+code 2200
+{
+If you're a Summoner, you've come to the right
+place.  I've got the best deals in Braiken. 
+But don't steal from me. Your neck looks soft 
+and breakable.
+
+
+
+}
+
+code 2300
+{
+I dream of being an Incar Magician. They are 
+the noblest of the defenders of Haran. One day
+I'll be accepted, Trieste willing.
+
+
+
+}
+
+code 2400
+{
+Strength and fealty! Blood and blade! Long live
+the Azure Order!
+
+
+
+}
+
+code 2500
+{
+A true Segita never misses the mark.  May
+your steps be light, your bolts lethal, and your
+dagger swift.
+
+
+
+}
+
+code 2600
+{
+The Summoner's Way is perilous, and the Black
+Path abides no weakness. You can conjure great
+Power, but you may lose your soul. Your edge 
+must be sharp, but your wits sharper.
+
+
+
+}
+
+code 2700
+{
+Darkness reigns here, traveler.
+If you wish to survive, stock up now.
+If not, I'll just use your corpse to make more
+potions. They'll brew much stronger when
+you die screaming.
+
+
+
+}
+
+code 2800
+{
+don't touch me!
+
+<center> Lasciates ogen speranza
+<center> voi ch'intrate!
+
+Hahahaha!
+
+
+
+}
+
+code 2900
+{
+You are welcome, stranger. Humble though it be,
+I pray that our simple village can offer you
+solace and respite.
+
+
+
+}
+
+code 3000
+{
+Lovely, aren't they? These wings have gotten
+me out of some tight spots, let me tell you. 
+
+What? Not a chance! They're not for sale, 
+but I do have some items that will come in
+handy if you're fool enough to walk outside 
+these walls.
+
+
+
+}
+
+code 3100
+{
+He says it's "medicinal." My ass! Raouf is the 
+laziest sack of sh*t I've ever worked with.
+
+
+
+}
+
+code 3200
+{
+What? This? Yeah, I smoke it for medicinal
+reasons. Sorry, I'm not into sharing.
+
+
+
+}
+
+code 3300
+{
+May the mercy of The White Lady shine upon
+you. May her Blood Blessing course through 
+your veins and repel your enemies.
+
+
+
+}
+
+code 3400
+{
+Parca Temple is sacred ground, wanderer.
+Hold no malice in your heart here.
+
+
+
+}
+
+code 3500
+{
+The Power of Trieste holds many evils at bay
+within the temple. You would be foolish to 
+confront them alone. Keep your friends close,
+and your enemies dead.
+
+
+
+}
+
+code 3600
+{
+Who are you?  Another savage stranger come
+to desecrate the temple with your foolish
+pride and your disdain for the sacred?  
+Eh, what do I care?  You'll die like all the rest.
+
+
+
+}
+
+code 3700
+{
+The world is a lonely place for Tinto, the hunter.
+Tinto has no one to talk to but himself. You will
+stay here with Tinto, yes? Please?
+
+
+
+}
+
+code 3800
+{
+Welcome to the Parca Temple.
+The magic here is strong. Can you survive?
+Master yourself and you will gain much.
+Fail, and you will surely perish.
+
+
+
+}
+
+code 3900
+{
+<center>Traveler
+<center>Welcome to my house.
+<center>Though the paths ahead of you smell of blood.
+<center>Do not surrender.
+<center>For Incar.
+<center>For Trieste.
+
+<center>And for me... 
+
+
+
+}
+
+code 4000
+{
+A knight's path is hard and dangerous.
+I do not train reluctant knights,
+but I will train you if you are truly ready. 
+
+<center>Are you ready?
+
+
+
+}
+
+code 4100
+{
+<center>The arrow that flies
+<center>Straight and sharp
+<center>Slices the wind
+<center>To pierce the heart.
+<center>Archer and arrow, one and the same
+<center>Mastery of bow, the truest art.
+
+
+
+}
+
+code 4200
+{
+Summoner!
+
+I can see by your face and the scars
+on your hands that you have been through
+a difficult journey, but what lies ahead will be
+still more arduous. Yet you MAY prevail. 
+Take care and good luck.
+
+
+
+}
+
+code 4300
+{
+I am Delkador, Grand Consul of Loa - The Stone
+City.  Not even Abaddon's minions have 
+managed to assail what we have built.
+
+
+
+}
+
+code 4400
+{
+The poor? They are diseased. They wallow in 
+their own filth... like rats, like... vermin.
+If you ask me, I'm all for exterminating
+the lot of them.
+
+
+
+}
+
+code 4500
+{
+His music flows inside me like the gods' own song.
+Why does he sing only for the White Lady, then?
+Does he not see me? Does he not know my love for
+him?
+
+He must!
+
+Yet his every song worships the White Lady, a
+bitch goddess who gives with one hand and takes
+twice with the other! To the abyss with Trieste!
+I hope she never returns.
+
+
+
+}
+
+code 4600
+{
+I'm the bravest and most handsome son of a
+bitch in all of Haran.
+
+"Yachi the Bold" they call me. The more I drink,
+the stronger I get, and the stronger I get.... uh?
+Where was I? Trieste's tits... uh...
+
+More serpent's milk!
+
+
+
+}
+
+code 4700
+{
+No. I'm all right. Even if I haven't had a break
+in two years. I mean, I love guarding the East 
+Gate!
+
+No... It's not so bad, I guess.
+
+I've got a nice view of that fence over there.	
+Lots of time to count every rail. Over and over.
+
+Sh*t, who am I kidding?  My life sucks. I used 
+to have a great buttefly collection, but the 
+monsters ate it.
+
+
+
+}
+
+code 4800
+{
+Man, am I tired.  That bastard Yachi kept me
+out drinking all night.
+
+
+
+}
+
+code 4900
+{
+Why are you looking for Kenneth? I mean,
+does he owe you money, because if he does...
+well, good luck. He still owes me for that
+jade neckace of +999 damage!
+
+
+
+}
+
+code 5000
+{
+Me and my buddy Gino guard the West Gate.
+He's kind of a prick, but what ya gonna do,
+right?  At least he doesn't sleep on the job 
+like that asshole Fidelio at the East Gate.
+
+
+
+}
+
+code 5100
+{
+My brother Mighty and I stand vigil at the
+South Gate.  If you make fun of his stutter, I'll
+rip out your tongue and shove it where the sun 
+don't shine.
+
+
+
+}
+
+code 5200
+{
+Trieste b-b-b-be with you.  My Brother Gilbert
+over there is my Best f-f-f-fr-fr ?my b-best
+f-f-f ?
+
+Ah, f-f8ck it.
+
+
+
+}
+
+code 5300
+{
+Seek ye passage to the North Steppe? This be
+the way, stranger. Beware yon evils which do 
+lurk beyond, waiting to rend you limb from...
+
+Aw, screw it. Just watch out for those Pitborn
+bastards. They breed like rabbits and bite like 
+rabid cerberons.
+
+
+
+}
+
+code 5400
+{
+I'm Rika, guard of the North Gate.
+My blood, my honor and my spear all are bound 
+to Haran, the Immortal Land. 
+
+Will you stand with me?
+
+
+
+}
+
+code 5500
+{
+A blacksmith's life is not an easy one, working at
+the anvil day in and day out. Still, someone has to
+keep the armor and blades of Loa Castle sharp.
+
+So... what can I forge or fortify for you today?
+
+
+
+}
+
+code 5600
+{
+Dark times have befallen Haran, friend.
+Arm yourself well before you leave the city.
+I hope you're not one of these foolish arrogant 
+bastards who thinks nothing can hurt you, 
+because you may not be nibbled to death by 
+blaveruses, but there's things out there can 
+curdle your blood and addle your brains.
+
+
+}
+
+code 5700
+{
+My warehouse is the safest place to keep your
+valuables;  I kill thieves on sight.  And if that
+friendless f8ck Salvatore tries to steal one more
+customer I'm going to slit his throat.
+
+
+
+}
+
+code 5800
+{
+The Incar must wield great power, and only
+with strength and wisdom can they truly
+achieve mastery. Oh, and it doesn't hurt to have
+Trieste's blessing. The oath of the magician is a
+holy covenant with the White Goddess, and I
+believe in covering my ass.
+
+
+
+}
+
+code 5900
+{
+The Pitborn murdered my wife and family. 
+
+No, you don't understand. (sobs)  They were
+eaten alive! Sucked their brains out like a grizzly
+pudding. 
+
+Me? I hid like a coward and did nothing.
+Puked. Cried. Wailed like a goddam baby, 
+but I did nothing when they needed me!
+
+Now I'm cursed. I hear their screams every
+time I close my eyes.  Perhaps you can spare
+enough money for a jug of wine so I can drink 
+myself into a stupor. 
+
+Only the wine gives me peace.
+
+
+
+}
+
+code 6000
+{
+I hunt man and beast alike, but  I don't do it for
+free. See, there's good blood money in the North
+Steppe these days. 
+
+Friends call me Lobo. Enemies don't call me sh*t.
+It's hard to speak with an arrow through 
+the throat.
+
+
+
+}
+
+code 6100
+{
+Men find me beautiful, but they never see
+my true nature. Beasts... Fools... 
+
+Maybe one day I'll meet someone whose depth 
+can match my own. (sigh) 
+
+But not today...
+
+
+
+}
+
+code 6200
+{
+Since the Ebon Door opened, business has
+been great.  Sure, people are being
+slaughtered by the thousands, and civilization
+has been brought to its knees, but I'm making
+out like a bandit. I guess every silver lining
+has its cloud.... ha ha!
+
+
+
+}
+
+code 6300
+{
+I used to be a man until I lost a bet with an
+Incar Magician.  Now I'm selling wands on
+commission in a leather push-up and I have to
+sit when I piss. What a world.
+
+
+
+}
+
+code 6400
+{
+Wondrous potions, weapons and more!
+If you're buying, I'm selling!  Best prices in the
+city!
+
+
+
+}
+
+code 6500
+{
+Strength and fealty, blood and blade, long live
+the Azure Order!
+
+
+
+}
+
+code 6600
+{
+Some call the Segita cowards because we
+are lethal from a distance. We call them fools
+because they have not the skill nor the finesse
+to match our deadly arrows with their pathetic 
+blades and fists. Then we call them dead.
+
+
+
+}
+
+code 6700
+{
+Any fool can slash a blade across the face of
+an enemy, but it takes courage and strength
+to harness the black arts. The Summoner's path
+is open only to the elite among warrior mages.
+
+
+
+}
+
+code 6800
+{
+You can't always get what you want. 
+But if you pay me well, you might get
+what you need.
+
+
+
+}
+
+code 6900
+{
+......
+
+
+
+}
+
+code 7000
+{
+Yes, I'm the mayor of this forsaken, freezing
+hellhole. You want my advice? Sure, I'll give it 
+to you free: Dying is easy. Living? Well that is
+something you'll have to work at.
+
+Hey! Don't be a stranger... Well, you ARE a 
+stranger, but you know what I mean.
+
+
+
+}
+
+code 7100
+{
+Death. That is all that flourishes here in this
+frigid wasteland. Death and cold... and
+if you think about it, they are one and the same.
+
+
+
+}
+
+code 7200
+{
+I have not a care for the elements, wayfarer.
+With my magic I warm myself against the cold,
+cool myself in stifling heat and shield myself
+from rain and storm.
+
+So, stranger, what survival skills have you? You
+will find that without strong magic, life here is
+harsh. And most likely, short.
+
+
+
+}
+
+code 7300
+{
+Trieste will return. I know it. Do not lose
+hope. She will not abandon us!
+
+
+
+}
+
+code 7400
+{
+Hmmm. I'd imagine you are quite a killer to
+have made it this far.
+
+Stick around. I may have work for you.
+
+
+
+}
+
+code 7500
+{
+Welcome to Haran... Hell.... Whatever
+you want to call it, you'd best listen to me
+if you want to survive.
+
+
+
+}
+
+code 7600
+{
+A knight needs the right weapons to slay 
+monsters, and this is the place to get 'em.
+
+
+
+}
+
+code 7700
+{
+Come to Braiken with me, she said.  We'll be
+rich, she said. Stupid whore. 
+
+I should have stayed home... simple, poor, 	
+ignorant and content. Now I'm not only still
+poor, but miserable in this gods-forsaken
+castle. Do me a favor. Buy something. I'll give
+you the best price I can.
+
+
+
+}
+
+code 7800
+{
+If you leave the city without my potions, you're
+a damn sight dumber than you look. And uglier,
+too...
+
+
+
+}
+
+code 7900
+{
+Hey Soldier. I've got the real goods here.
+None of that cheap stuff you find in the villages.
+Oh, I know I'm sexy, but seriously, my... goods
+are the best... You know what I mean.
+
+
+
+}
+
+code 8000
+{
+My wares aren't cheap, bigshot.  
+If you don't want to pay for quality, go
+somewhere else.
+
+
+
+}
+
+code 8100
+{
+I've offered to give Katie some new clothes,
+but he just won't budge on that outfit.  He's
+such a bitch sometimes.  
+
+Uh... too much information? 
+
+Sorry. So what can I get for you?
+
+
+
+}
+
+code 8200
+{
+Put your faith in the gods, my friend, and a hand
+on your weapon. The gods are busy these days
+and it's best to have a backup plan.
+
+
+}
+
+code 8300
+{
+I don't know how the hell I'm supposed to make
+any money dressed like this, when all the other
+merchants dress like cheap whores. But I had
+the misfortune to marry a jealous blacksmith,
+and so here I am, rain or shine, in this dowdy,
+crappy shift. Meanwhile, the sluts are making 
+the sales. I've got everything they've got...
+and more!
+
+
+
+}
+
+code 8400
+{
+Psst. Friend... I used to have a gambling 
+problem. Lost everything. So now I farm. 
+It's easier.
+
+For fun I get my wife a little tipsy. She's a fun 
+kind of drunk, if you catch my meaning. Hehe.
+Don't miss the gambling so much, anymore.
+
+
+
+}
+
+code 8500
+{
+Did he call me a drunk?
+That rotten old man. He thinks he gets me loose
+from drink, but I'll tell you a secret. It's not the 
+drink that gets me going. Uh, let's just say he
+ knows how to work his plow. 
+
+Am I a wicked woman?
+
+
+
+}
+
+code 8600
+{
+The White Order has friends and it has enemies.
+There is no middle ground. Choose, stranger. 
+Are you with us or against us?
+
+
+
+}
+
+code 8700
+{
+The Master sleeps. He dreams. 
+
+His time will come. 
+
+When Abaddon's seal has been rent, he will 
+awaken and all of Haran will weep tears of blood. 
+
+His revenge shall tear the very fabric of the land. 
+Keep your distance, until then, if you value what 
+little remains of your life.
+
+
+
+}
+
+code 8800
+{
+Tread lightly, wanderer, in this most holy place.
+
+
+
+}
+
+code 8900
+{
+You have mastered the cold and the beasts
+of Hell. You may proceed, if your courage 
+remains and your will stands firm. It is time to
+submit to the Master of the White Order.
+
+
+
+}
+
+code 9000
+{
+None shall pass. Um... Hello? That means you, 
+dumbsh*t! Or do you prefer a blade through 
+that potato you call a skull?
+
+
+
+}
+
+code 9100
+{
+If you're not strong enough, I can't let you by.
+Honest, it's for your own good. Don't even ask.
+
+
+
+}
+
+code 9200
+{
+It's my duty to prevent weaklings from
+committing suicide in the desert. Sadly,
+I don't always succeed.
+
+So which are you? 
+
+Are you a statistic or a warrior?
+
+
+
+}
+
+code 9300
+{
+Soldier. Stand straight! No slouching on duty! 
+Be alert! You lot have no idea what horrors lurk 
+beyond this post. You'll be a ragged, bleeding 
+corpse if you aren't properly armed and trained. 
+
+Are you ready?
+
+
+
+}
+
+code 9400
+{
+You're either very brave or very stupid to even
+think about going any further. But if you have
+the experience, I won't stop you.
+
+
+
+}
+
+code 9500
+{
+Going through here is akin to committing
+suicide. Be my guest if that's what you're after.
+
+
+
+}
+
+code 9600
+{
+I'm Blake, Guildmaster and willing servant of
+Haran, the Immortal Land. Trieste be with you,
+and may the waters flow red with the blood of
+the Pitborn.
+
+<color=fdb602><font=4>[Menu]</color></font>
+Condition
+Level: 50Lv
+DIL: 1,000,000
+
+<color=fdb602><font=4>[Guild Mark Menu]</color></font>
+Condition
+DIL: 100,000
+
+<color=fdb602><font=4>[Guild dismiss]</color></font>
+Conditions
+1. Do not engage in the guild war
+2. Alliance not made
+3. Siege warfare not prearranged
+4. No guild members except oneself
+
+
+
+}
+
+code 9700
+{
+I'm Cain, Guildmaster and willing servant of
+Haran, the Immortal Land. Trieste be with you,
+and may the waters flow red with the blood of
+the Pitborn.
+
+<color=fdb602><font=4>[Menu]</color></font>
+Condition
+Level: 50Lv
+DIL: 1,000,000
+
+<color=fdb602><font=4>[Guild Mark Menu]</color></font>
+Condition
+DIL: 100,000
+
+<color=fdb602><font=4>[Guild dismiss]</color></font>
+Condition
+1. Do not engage in the guild war
+2. Alliance not made
+3. Siege warfare not prearranged
+4. No guild members except oneself
+
+
+
+}
+
+code 9800
+{
+Alas, my tongue runs dry and my joyous paeans
+are all but forgotten. Only death and blood remain 
+in Haran and Beauty is but a memory. And so I 
+play "The Lament of The White Lady". Perhaps, I 
+tell myself, Trieste will hear my plea and return
+to deliver us from the Pitborn plague.
+
+
+
+}
+
+code 9900
+{
+I play for the fallen heroes of Haran and the last
+hope of the world. My song is called "The Lament 
+of the White Lady". Trieste, hear me.
+
+Listen, friend, and be comforted.
+
+
+
+}
+
+code 10000
+{
+This miserable desert consumes everything, and
+not without great effort have I reclaimed this 
+small sanctuary from the desolation. Rest here,
+wanderer, if it pleases you. You'll find no peace 
+among the shifting sands beyond these walls.
+
+
+
+}
+
+code 10100
+{
+A merchant in the desert is as precious as
+water, don't you think? So I urge you to 
+purchase your fill before you return to the
+corruption beyond. Like as not you'll never come
+back, so I'd just as soon take your money now as
+try to wrest it from your half-eaten corpse.
+
+
+
+}
+
+code 10200
+{
+This desert has bathed in the blood of my people,
+and yet still its thirst is not satisfied. My father
+dreams of purifying this barren waste, and I... I
+will fight by his side until every abomination has
+been banished back unto its hellish realm, or I am
+consumed.
+
+
+
+}
+
+code 10300
+{
+The flames inside are borne from Hell
+Have a care, or burn as well.
+
+[Conditions to pass]
+<color=fdb602>Have the key of flames.</color>
+<color=fdb602>Have completed the Succubus Queen quest.</color>
+
+
+
+}
+
+code 10400
+{
+In the room of ice, the blood runs cold.
+Enter if you must, but be bold, friend... be bold.
+
+[Conditions to pass]
+<color=fdb602>Have the key of ice.</color>
+<color=fdb602>Have completed the Fisthrom quest.</color>
+
+
+
+}
+
+code 10500
+{
+The flash of lightning blinding bright,
+Where the Pitborn lurk just out of sight.
+
+[Conditions to pass]
+<color=fdb602>Have the key of lightning.</color>
+<color=fdb602>Have completed the Tider quest.</color>
+
+
+
+}
+
+code 10600
+{
+The door to the Dark Hall holds back another 
+world of Evil. Open it and meet your doom.
+
+[Level to pass: <color=fdb602>35</color>]
+
+
+
+}
+
+code 10700
+{
+I started up this joint after that gutless idiot
+Holde lost his keys and I couldn't get to my
+damn merchandise. If he tells you I stole those
+keys, he's full of sh*t!
+
+
+
+}
+
+code 10800
+{
+You haven't been doing business with that
+bastard Gerard, have you? First he stole my 
+keys. Then he copied my whole operation. Now
+he's stolen half my f8cking business. The clueless
+asshole needs to be taught a lesson... 
+
+Uh. So. How can I help you?
+
+
+
+}
+
+code 10900
+{
+I am Trieste's seal, placed here in the room
+of Iron to hold back the Great Evil!
+
+[Conditions to pass]
+<color=fdb602>Have the key of iron.</color>
+<color=fdb602>Have completed the quest of the room of the</color>
+<color=fdb602>goddess.</color>
+
+
+
+}
+
+code 11000
+{
+The toxins seep into the pores
+When you pass these sealing doors.
+Disease and venom infect the weak,
+To the strong will come the end they seek.
+
+[Conditions to pass]
+<color=fdb602>Have the key of poison.</color>
+<color=fdb602>Have completed the Freezekhan Lord quest.</color>
+
+
+
+}
+
+code 11100
+{
+The room of Nightmares will banish sleep.
+When Strength does fail, your Courage, keep.
+Wrest your Will back the from the night
+And return, triumphant, to the light.
+
+[Conditions to pass]
+<color=fdb602>Have the nightmare key.</color>
+<color=fdb602>Have completed the Ghorace quest.</color>
+
+
+
+}
+
+code 11200
+{
+My touch can heal, my touch can burn; 
+I pledge my life this craft to learn.  
+From blood I take, to blood I give
+And while others die Segnale live.
+
+
+
+}
+
+code 11300
+{
+The touch can heal, the touch can burn; we
+pledge our lives this craft to learn.  From blood
+we take, to blood we give; while others die
+Segnale live.
+
+
+
+}
+
+code 11400
+{
+If you're not a Segnale, you probably shouldn't
+talk to my sister over there. She's not very open-
+minded. What I am saying? She's a complete
+bitch!
+
+
+
+}
+
+code 11500
+{
+If you're not a Segnale, piss off. 
+I deal only in Segnale  goods.  
+
+Hey. Don't mess with me or I'll gut 
+you like a fish. Don't think I can? Try me!
+
+
+
+}
+
+code 11600
+{
+Damien makes me wear this outfit.
+The bitch says it brings in more traffic.
+Ugh, I'm chafing.  Can we get this over with?
+
+
+
+}
+
+code 11700
+{
+This shop is for Segnales only!
+Oh... who am I kidding? I'll sell 
+anything to anyone. 
+
+Waddaya want?
+
+
+
+}
+
+code 11800
+{
+Dust, sand and monsters. Nothing left. 
+Nothing but dust... All I have left is vengeance... 
+and the memories...
+
+My house, my wife... even my precious 
+daughter... My whole village.... swept away, 
+devoured by those ravenous beasts of hell. 
+Vengeance... is all that remains...
+(His voice trails off. He sobs.)
+
+
+
+}
+
+code 11900
+{
+Hail, friend. Have you tales of Haran? None 
+who leave here ever return. I, myself, barely 
+made it here alive, and now I fear to leave. 
+Tell me, wanderer, is all of Haran as cursed
+as this forsaken place?
+
+
+
+}
+
+code 12000
+{
+Ah, another beautiful day in the oasis.  As long
+as those f8cking monsters stay out of my face, 
+I plan on getting one helluva tan. 
+
+Care to join me?
+
+
+
+}
+
+code 12100
+{
+I owe my life to that idealistic fool, Hamon. He
+truly believes he can restore the past glory of
+this place. Has he not looked outside the walls?
+There is no peace to be found, only survival and
+the slim hope that Trieste will return. But I
+cannot leave him. Though he will fail, I will be at
+his side until the end.
+
+Stubborn fool!
+
+
+
+}
+
+code 12200
+{
+Damn this infernal heat. If it weren't for the 
+scourge of the Pitborn surrounding us, I'd head 
+out for the frozen wastes.
+
+
+
+}
+
+code 12300
+{
+Hello, Mate. Ever wonder what becomes of them
+who violates the sanctity of life and preys on the
+innocent?  Here ya go. Take a right long gander 
+and think on it. 
+
+Is this where you want to end up?
+
+
+
+}
+
+code 12400
+{
+Murderers, every last one of them.
+If it were up to me, I'd toss 'em to the
+beasts and watch 'em bleed; but then I 
+haves to clean it up... and there's too much
+blood soaking through my boots already.
+
+
+
+}
+
+code 12500
+{
+Hey, don't think you fool me any. You wouldn't be
+here if you was innocent. Guilty is what you are,
+and I would let you rot in that there cell. But it's
+not up to me. Now I'm charged to state your
+options:
+
+Here's what you can do:
+
+
+
+}
+
+code 12600
+{
+Wait just a tic! You can't leave this place just 
+because you want to. Why not relax and enjoy 
+the scenery, hahaha? If you wait like a patient
+little mouse, you will get out in time. Or...
+
+You have two options:
+
+
+
+}
+
+code 12700
+{
+......
+
+
+
+}
+
+code 12800
+{
+The altar features a wolf head.
+One fang is missing.
+
+
+
+}
+
+code 12900
+{
+The same altar you saw at the altar with the
+wolf's head.
+You can leave through this place.
+
+
+
+}
+
+code 13000
+{
+Hey! I'm starting to understand those fish.
+They like bait! You see, I bait the hook
+and toss the line in the water, and....
+Oh Great White Goddess! I caught one!
+
+
+
+}
+
+code 13100
+{
+There are powers in the gems, but you must
+seek them out. Unlock their secrets and you 
+will know the magic of light and the darkness
+of death.
+
+
+
+}
+
+code 13200
+{
+What knowledge do you seek, stranger? 
+For here, all possibilities converge. 
+
+Ask and learn.
+
+
+
+}
+
+code 13300
+{
+I am Solomon. I am wise in many 
+ways. If you seek my aid, you have 
+but to ask.
+
+
+
+}
+
+code 13400
+{
+Mailbox
+
+
+
+}
+
+code 13500
+{
+Have you been to Requies? It's turned into a
+hellhole. What happened to the golden beaches 
+of song and legend? Now only Pitborn defile 
+those sands. Alas. It was once a paradise.
+
+
+
+}
+
+code 13600
+{
+I'd congratulate you for making it here if I gave
+a sh*t whether you lived or died. Don't get me
+wrong; we need good soldiers to fight the
+Scourge. But until you prove to me that you are
+worth the effort to teach, you are only another
+likely meal for the Pitborn within.
+
+If you think to prove me wrong, I'd advise you to
+bring plenty of potions and a return scroll or two.
+
+Let me know when you are prepared.
+
+
+}
+
+code 13700
+{
+You have done well to get this far. Was 
+it difficult? Did you work up a good sweat? Ha ha.
+Relax. It will get harder. The first gate ain't 
+much, truth be told. Let's see how handle a 
+horde of Mofas. The flying bastards can take you 
+apart a tiny morsel at a time... Ha ha.
+
+
+
+}
+
+code 13800
+{
+You're f8cking with me, right? Are you really 
+saying you don't know who I am - Benjamin
+the Slayer? Benjamin the Charmer? Everybody
+knows I'm the best. You've gotta lot  to learn.
+
+
+
+}
+
+code 13900
+{
+I don't care what the bloody guards at the other
+gates say, you haven't convinced me that you're
+worth a tinker's fart. Still, you are halfway
+there, so perhaps you're worth half a fart.... Ha
+ha..
+
+
+
+}
+
+code 14000
+{
+Well, you aren't getting paid to stand and jaw 
+with me, are you? Oh. You're not getting paid? 
+Too bad. It's a real shame to die without a 
+bloody dil in your bag. Well, move along now. 
+Make me proud... 
+
+(Work for free, do they? There's surely 
+one born every minute.)
+
+
+
+}
+
+code 14100
+{
+Hey. Don't let those other pricks get to you.
+They're all just pissed they got stuck on this 
+sh*tty maze. F8ck. You've done bleedin' well so 
+far. Perhaps you'll  be a hero one day. Or 
+guarding a sodding maze like me, more like....
+
+
+
+}
+
+code 14200
+{
+People die in here every day, and you know who 
+gets stuck cleaning up the uneaten bloody bits?
+Me.  Do us both a favor and make it through
+all in one piece.
+}
+
+code 14300
+{
+By Trieste, you're starting to look like you could
+defeat a half-dead devil worker. Encouraging.
+You're at the sixth gate, now. Are you ready for
+some more death, blood and mayhem? Of course
+you are!
+
+
+
+}
+
+code 14400
+{
+The pride of Braiken now rests upon your
+shoulders.  Be worthy of it.  Remember all
+you've learned here and it will serve you well.
+
+
+
+}
+
+code 14500
+{
+Another hopeful rookie? I can't tell you how tired
+I get watching you fresh-faced rookies come
+here all full of yourselves. Watching you die, one
+after the other... it's a tired old story.
+
+So don't expect me to give a rat's ass what
+happens to you. Unless I see a lot more monster
+blood than yours, I'm just not interested.
+
+What the hell. Just in case you aren't a total
+retard, I'll give you one tip: Take along a few
+potions and a return scroll. Ok. Ready?
+
+
+
+
+
+}
+
+code 14600
+{
+It's only one gate, but at least you didn't die
+getting here. Don't get the idea that it's all
+going to be as easy as that, though. There's 
+still plenty of time to die. Yes. Plenty of time. 
+
+}
+
+code 14700
+{
+Sh*t, you kill one officer and you end up
+babysitting little trainee brats all day.  Get out
+of my face.
+
+What? You don't like my attitude? I'm so very
+sorry. I didn't know I was talkin' to royalty.
+Piss off.
+
+
+}
+
+code 14800
+{
+Some of the guards get tired of seeing you
+rookies die, but me, I don't care. I want to see 
+blood!  Yours or theirs... doesn't matter to me.
+
+
+
+}
+
+code 14900
+{
+Most of them who makes it this far has learned a
+small trick; namely that you don't want to fight
+too many of these Pitborn mothers all at once.
+It's common sense, you know, but I had one last
+week who just didn't get it. I still find little
+pieces of her, here and there.
+}
+
+code 15000
+{
+My shoulder's killing me. I have to hold this
+f8ckin' lance all day. I never get to go out and 
+swing it around. Oh, damn, would it feel good
+just to lay into those nasty critters. But that's
+your job, rookie. So get to it!
+
+
+}
+
+code 15100
+{
+Hail Rookie! You've come a long way, and though
+your toughest battles are yet to come, you've 
+begun to show  the skill we seek. Of those who 
+get this far, some actually succeed the trial, and 
+most of them with all their limbs still attached!
+}
+
+code 15200
+{
+What? Oh, you caught me napping. Don't tell 
+anyone, but this job is so f8ckin' boring, I just 
+nod off from time to time. Remarkably few of you
+recruits actually make it this far. You'd be 
+surprised. Anyway, don't tell on me, friend.
+May Trieste  be with you. (Yawn)
+}
+
+code 15300
+{
+Well now. We've completed the trial, have we?
+Now what have we learned? 
+
+Don't try to fight fifteen monsters at once. 
+Follow directions. 
+Kill, kill, kill. 
+
+Remember, these are your survival skills. Though
+the path ahead is dark, may your blade be ever
+sharp.
+}
+
+code 15400
+{
+Beyond this gate lies Python Castle.
+I am the last of those who once dwelt here, 
+but my memory is all but lost to the ravages of 
+time... and regret. 
+
+I remember only that a great evil rose from
+the pits of hell, bringing with it the stench of 
+corruption, and the death of all human flesh 
+down to the last woman and child. I escaped 
+just in time to close this gate and seal it within.
+
+
+
+}
+
+code 15500
+{
+I am chaos and destruction. I am the curse!
+Advance no further. This door has been  sealed 
+by His order!
+
+Only those whose power and mastery have been
+proven may experience His power.
+
+
+
+}
+
+code 15600
+{
+Do not attempt to pass if your strength
+surpasseth not that of the stone statue! I am
+sealed, by His order, and none may seek Him 
+who cannot pass me.
+
+
+}
+
+code 15700
+{
+...
+
+
+
+}
+
+code 15800
+{
+(There is something written on the door, but it is
+damaged beyond legibility)
+
+
+
+}
+
+code 15900
+{
+Advance at your peril, and approach not if you 
+wish to escape my curse.
+
+}
+
+code 16000
+{
+The big ones always get away. I thought it was 
+me, that I was a sh*tty fisherman, but then 
+someone told me all I needed was better 
+equipment. I'm too poor, though.  I haven't got
+enough dil to buy the good stuff. 
+What about you? 
+
+Listen, stranger. Just between you and me, 
+they are waiting... giant fish worth a small 
+fortune. Shh. Don't tell the others!
+
+
+
+}
+
+code 16100
+{
+Helluva day for  fishing.  They're biting,
+I tell ya.  'Course, without the right equipment, 
+you couldn't even catch a disease. Hahaha. I'm 
+the funny one in my family, you know. (wink)
+
+}
+
+code 16200
+{
+(Ah, this should lead to where Molokai is)
+
+
+
+}
+
+code 16300
+{
+...
+
+
+
+}
+
+code 16400
+{
+<center>OR..D
+
+(The letters are unreadable but they seem  to
+spell OREAD. Oread must be asleep in this
+room)
+
+
+
+}
+
+code 16500
+{
+<center>O.EA.
+
+(I had no trouble coming in, so there shouldn't
+be a problem going out. Right?)
+
+
+
+}
+
+code 16600
+{
+If you seek the enlightenment of Helion, the
+sun god, you have sought wisely. For I am the
+mouth through which he speaks.
+
+
+
+}
+
+code 16700
+{
+The sorceress... sorceress...
+She, with Karon, had Oread... listen to the 
+sound of incantation... from the
+black dragon's... grave gate...
+...it'll lead you... to the sorceress.
+
+
+
+}
+
+code 16800
+{
+Roon Vansh Vi Gasgia!
+Oread..!
+
+(She is incanting a mysterious spell. 
+Her face is distorted with grief)
+
+
+
+}
+
+code 16900
+{
+(This charcoal burner is different from the
+others in the room.
+Perhaps it is waiting... for something.)
+
+
+
+}
+
+code 17000
+{
+(This charcoal burner is different from the
+others in the room.
+Perhaps it is waiting... for something.)
+
+
+
+}
+
+code 17100
+{
+(This charcoal burner is different from the
+others in the room.
+Perhaps it is waiting... for something.)
+
+
+
+}
+
+code 17200
+{
+(This charcoal burner is different from the
+others in the room.
+Perhaps it is waiting... for something.)
+
+
+
+}
+
+code 17300
+{
+The return portal will teleport you to your 
+last set Return point.
+
+
+
+}
+
+code 17400
+{
+(A door seems to have existed here long
+ago... but I can't be sure... is there
+a switch to get to the other side?)
+
+
+
+}
+
+code 17500
+{
+(It looks like a room where Illipia is... but how
+do I get in if the door is locked?)
+
+
+
+}
+
+code 17600
+{
+(Getting out should be the same as getting in,
+shouldn't it?)
+
+
+
+}
+
+code 17700
+{
+Braiken Commission Center
+
+This is the Braiken Commission Center. Use this 
+message board to receive commissioned quests. 
+To receive the quest, you must pay the
+corresponding fee. Return to receive the quest
+reward when you have fulfilled its requirements.
+
+
+}
+
+code 17800
+{
+Parca Commission Center
+
+Help purify the land from the defiling touch of 
+Abbadon and extend your aid to those in need.
+Hear the pleas, pay the fee, complete the 
+requests, and return here for your just reward.
+
+May Trieste guide your hand and your heart.
+
+
+}
+
+code 17900
+{
+Draco Commission Center
+
+At the Draco Commission Center, we offer you
+the best challenges available. Pay the fee, 
+complete the tasks, return here and receive
+your award. Simple and to the point.
+
+
+}
+
+code 18000
+{
+Hello. I am a bit weird, I suppose, but Bagi 
+Warriors scare the sh*t out of me. They are too
+big and strong and... oh my. I just don't know 
+what they want? Do you?
+
+
+}
+
+code 18100
+{
+Bagi Warriors are some of biggest hard-asses
+in Haran. If you ask me, they are one step from
+being Pitborn, but of course I wouldn't want to
+say that too loudly. I hear they have bad 
+tempers. That's why I keep quiet and sell these 
+items.
+
+
+}
+
+code 18200
+{
+Some treat us like Pitborn, some spit in our
+path.  It matters not; all will die sooner or later, 
+and only the Bagi will remain. 
+
+
+
+}
+
+code 18300
+{
+The best in Bagi armor available here! You don't
+want to sell sh*t to the Bagi. Their idea of a 
+return policy is generally quite painful.
+
+
+
+}
+
+code 18400
+{
+Bagi Warriors smell like a cross between Dracan 
+Atal spit and lizard piss. Gotta love 'em. 
+That's why I sell this crap. Who else will?
+
+
+
+}
+
+code 18500
+{
+The Bagi bend their knee to no one, man or
+beast. Remember that! 
+
+In the heart of the Bagi people beats the war 
+drum. Remember that! 
+
+Your path is the Way of Battle! Your only task is 
+to prevail! Remember that!
+
+}
+
+code 18600
+{
+
+Seige Battle Tunnel 
+
+Move to the Seige Battle Map.
+
+
+
+}
+
+code 18700
+{
+Seige Return
+
+Return to Braiken Castle.
+
+
+}
+
+code 18800
+{
+Seige Battle NPC
+
+If you want to join in the seige battle, you've 
+come to the right place. Or maybe you don't
+have the guts for it... Tell me when you're 
+ready. I've got all day.
+
+}
+
+code 18900
+{
+Loa Commission Center
+
+Loa Commissions are Better! 
+A message from the Loa Castle Council (in hiding)
+
+Instructions:
+Choose a commission.
+Pay the fee.
+Return for your reward.
+
+Good luck, and don't forget, Loa loves you.
+
+
+}
+
+code 19000
+{
+Cursed Maze Commission Center
+
+Watch your back while you check this board. This
+ain't no safe haven. 
+
+Quick! Choose a commission and dole out the dil!
+Now, if you succeed and return here alive, you
+will be rewarded.
+
+}
+
+code 19100
+{
+
+Seige Battle Gate
+Under Construction
+
+
+
+}
+
+code 19200
+{
+Tomb of Black Dragon Commission Center
+
+Stranger. Do you crave adventure and danger?
+
+Choose your poison. 
+Pay your money.
+Risk your life. 
+
+If you succeed, you will be paid upon return. 
+
+If you fail, we have your money. No worries.
+
+
+}
+
+code 19300
+{
+I am Juto.
+
+
+
+}
+
+code 19400
+{
+Click on the list below to move to the desired 
+tunnel location.
+
+
+
+}
+
+code 19500
+{
+You want to be a goddamn champion, a hero,
+or just a bad-ass motherf8cker, you've come to
+the right place. Listen, soldier. If you've got the 
+balls, I'll point the way.
+
+
+
+}
+
+code 19600
+{
+<color=c1c1ff><font=4>-Instant Dungeon-</color></font>
+
+[Lv 90 and up] Magic Field of Crevice
+
+There will be so many Pitborn sons of bitches
+pouring out that you'll be choking on their foul
+breath and puking your guts out. Don't say we
+didn't warn you.
+
+But if you can kill them fast enough, you'll get a 
+treasure box.
+
+Time Limit : 45 Min
+Required DIL : 1,000,000 DIL
+
+
+
+}
+
+code 19700
+{
+<color=c1c1ff><font=4>-Instant Dungeon-</color></font>
+
+[Lv 60 or Higher] Treasure of Crespo
+
+This is the place of sacrifce, where for hundreds
+of generations the Bonereavers have practiced
+their dark arts, corrupting the face of Haran.
+Many are the treasures they have hidden, and
+many the beasts that guard them.  
+
+If you would seek such wealth, pass through the
+steel gate, and then the wooden gate in the hall.  
+
+You must prevail over the Coffin of The Dead, 
+pass the Test of The Altar and the Test
+of Death. Survive and pass the many tests
+ to reap your reward.  
+
+Time Limit : 45 Min
+Required DIL : 300,000 DIL
+
+
+
+}
+
+code 19800
+{
+(This is a secret dungeon of The Bonereavers.
+If you wish to find the treasures of these
+accursed ones, you must pass a test to prove
+your worth.)
+
+
+
+}
+
+code 19900
+{
+I found a suspicious lever. Well, to be accurate,
+it isn't the lever that's suspicious. It probably
+doesn't give a damn about anything. It is I who
+suspect the lever, because it could as well be
+an invitation to disaster as a mechanism for
+opening the door. And yet, I must pull it...
+
+
+}
+
+code 20000
+{
+That's one dead bastard.  Hmmm. It looks like
+he has something clutched in his dead fingers.
+
+
+
+}
+
+code 21000
+{
+This must be where The Bonereavers made their
+sacrifices to the dark god. There's something 
+written on the altar...
+
+
+
+}
+
+code 21400
+{
+I can't believe you made it this far.
+
+
+
+}
+
+code 21500
+{
+Pitborn are going to come streaming out of the
+Crevice, and if you expect to earn your reward
+you'll have to kill them all in the alotted time. 
+There are two ways to fail: Don't kill them fast
+enough, or die. Either way, you don't get squat.
+
+Oh, and if you die in here, you can't come 
+back in.
+
+When you are ready to exit, if you are still
+alive, talk to Gibbon.
+
+
+
+}
+
+code 21600
+{
+Welcome to Cave of The Abyss
+
+Your task:
+First, kill the Master of the Seal and his acolytes 
+behind me.
+
+Once you have completed that trivial task,
+enter The Cave of The Abyss, but beware.
+However tough you think you are, you'll need a
+hell of a lot of luck to make it through.
+
+Be observant if you intend on surviving. Notice
+that each monster has its own weakness.
+It'll be a damn sight easier to kill them if you find
+out what it is.
+
+Good luck.
+
+<color=fdb602>[Once the test is started, no one can enter or</color>
+<color=fdb602>re-enter.  For reentrance, one needs to newly</color>
+<color=fdb602>create a dungeon.]</color>
+
+
+
+}
+
+code 21700
+{
+<color=c1c1ff>Door of The Seal</color>
+
+
+
+}
+
+code 21800
+{
+<color=c1c1ff>Cave of The Abyss Gate</color>
+
+Now you must face the guardian of The
+Abyss: Phtach.
+
+
+
+}
+
+code 21900
+{
+<color=c1c1ff>Door of The Seal</color>
+
+Locked tightly.
+
+
+
+}
+
+code 22000
+{
+<color=c1c1ff>Door of Provision</color>
+
+
+
+}
+
+code 22100
+{
+<color=c1c1ff>Door of Provision</color>
+
+
+
+}
+
+code 22200
+{
+<color=c1c1ff>Lever of Tribulation</color>
+
+This lever is covered with dust.
+
+It could be that it opens the Door of Tribulation.
+
+
+
+}
+
+code 22300
+{
+<color=c1c1ff>Door of Tribulation</color>
+
+
+
+}
+
+code 22400
+{
+<color=c1c1ff>Door of Tribulation</color>
+
+
+
+}
+
+code 22500
+{
+<color=c1c1ff>Box of Tribulation</color>
+
+I can feel the aura of spirit in this old box.
+
+
+
+}
+
+code 22600
+{
+<color=c1c1ff>Box of Tribulation</color>
+
+I can feel the aura of spirit in this old box.
+
+
+
+
+}
+
+code 22700
+{
+<color=c1c1ff>Door of Abyss</color>
+
+On a rime-covered door, cold as darkness, 
+and older than Man, there is written a faint
+message:
+
+<color=fdb602>"The Lever of Spirit is the lever of revival."</color>
+
+
+
+}
+
+code 22800
+{
+<color=c1c1ff>Door of Abyss</color>
+
+
+
+}
+
+code 22900
+{
+<color=c1c1ff>Lever of Spirit</color>
+
+The  old lever has the number "30" written on the
+handle.
+
+
+
+}
+
+code 23000
+{
+<color=c1c1ff>Altar of Tribulation</color>
+
+An altar covered with dust.
+
+
+
+}
+
+code 23100
+{
+<color=c1c1ff>Phtach Gate</color>
+
+This gate teleports people to Phtach.
+
+
+
+}
+
+code 23200
+{
+<color=c1c1ff>Phtach's Chamber</color>
+
+On the door, there is something faintly written.
+
+<color=fdb602>"The one who can conquer Phtach the guardian,</color>
+<color=fdb602>and his children, also, shall  receive the Seal and </color>
+<color=fdb602>shall be called the Master of Genoa."</color>
+
+
+
+}
+
+code 23300
+{
+<color=c1c1ff>Phtach's Chamber</color>
+
+The door is tightly locked...
+
+
+
+}
+
+code 23400
+{
+<color=c1c1ff><font=4>-Instant Dungeon-</color></font>
+
+[All Level] Cave of The Abyss
+
+Completing the Seal Ritual is a requirement for 
+Seige Battle qualification.
+
+Dungeon Type : Guild Party
+Time Limit : 60 Min
+Required DIL : None
+
+<color=fdb602>#Attention</color>
+- Only the guild master can create the dungeon.
+- The party can include only members of the same
+ guild.
+- If the guild master exits from the dungeon, it
+  will disappear.
+- The dungeon  can only be created during the 
+Seal Ritual  periods.
+
+
+
+}
+
+code 23500
+{
+<color=c1c1ff>Sealed Door</color>
+
+This door is sealed and can't be opened.
+I should talk to Gibbon, the doorkeeper of 
+the Door of the Abyss.
+
+
+
+}
+
+code 23600
+{
+<color=c1c1ff><font=4>-Instant Dungeon-</color></font>
+
+[Lv 5 or higher] Rookie Maze
+
+A thousand horrors await within.  Enter if you
+wish to scar your psyche for eternity.
+
+[You cannot re-enter this place if it should
+disappear]
+
+Time Limit : 20 Min
+Required DIL : None
+
+
+
+}
+
+code 23700
+{
+I'm going to the training area for new meat.
+Let's move out.
+
+
+
+}
+
+code 23800
+{
+How's it going?  Had enough yet?
+I can let you out if you have lost the fortitude
+to continue.
+
+Do you want to leave?
+
+
+
+}
+
+code 23900
+{
+Requies Beach Commission Center
+
+The shifting sands uncover new treasures. The
+swirling winds reveal what has been buried. The
+water carries its secrets far away. But here, you
+will find opportunity, mystery and challenge.
+
+Select your commission and pay the fee. Come
+back if you should succeed. Your award will await
+you.
+
+
+}
+
+code 24000
+{
+Would you be a customer, Stranger? Please... In
+my stable you'll find  the best beasts in all of
+Haran.
+
+Who am I? I am Jundo, Master of Beasts. If you
+are planning a long journey, you'll find no better.
+
+If any other fool makes such an offer, just tell
+him, No Way. Jundo!
+
+
+}
+
+code 24100
+{
+I deal in travel expediation. The transference of 
+humanity to new locales. Acceleration of time
+and space. Metaphysical moments of bestial 
+translocation. 
+
+Climb onboard one of my creatures
+and you'll experience the magic of faster-than-
+foot travel, for a fair price. 
+}
+
+code 24200
+{
+In Magic Field of Crevice Abyss, boss monsters
+come out in <color=fdb602>5 minute intervals</color>.
+
+If you kill all monsters within <color=fdb602>55 minutes</color>, the
+mission will be completed.  If you fail to kill the 
+monsters in given time, the mission will fail.
+
+In the middle of the game, you can go <color=fdb602>out of</color>
+<color=fdb602>the dungeon</color> through the <color=fdb602>NPC</color>.
+
+
+
+}
+
+code 24300
+{
+Hey, do you know what this item is worth?  It's
+not something you'd normally find here.  It may
+turn out to be quite valuable, with some
+knowledge of it's nature.
+
+Then again, if you do not know its value, it is as
+useless as trash.
+
+Do you think you can determine my item's
+worth?
+
+
+}
+
+code 24400
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602>[Lv. 34 and up] Nunvice Shrine</color>
+
+This is the entrance of sealed Nunvice Shrine.
+
+Please save the goddess by releasing the seal
+that the fallen priests have set.  We need your
+courage to bring Nunvice Shrine once more to
+the light and favor of the goddess.
+
+<color=fdb602>Time limit : 30 Min</color>
+<color=fdb602>Required DIL : 10,000 DIL</color>
+
+}
+
+code 24500
+{
+(This is goddess Nunvice's Shrine, which has
+been sealed by fallen priests.
+Please release the seal put upon the shrine,
+and kill the fallen priests so that this shrine
+could be holy again.
+
+If you do that, you will get the goddess's "Ring
+of Soul" as the  reward.)
+
+
+
+}
+
+code 24600
+{
+Door to underground monastery
+
+
+
+
+}
+
+code 24700
+{
+Door to Training Ground of Space.
+
+
+
+
+}
+
+code 24800
+{
+Door to the Inner Shrine.
+
+
+
+
+}
+
+code 24900
+{
+Door to Chamber of Sacrifice.
+
+
+
+
+}
+
+code 25000
+{
+Exit from Chamber of Sacrifice.
+
+
+
+
+}
+
+code 25100
+{
+Door to the laboratory.
+
+
+
+
+}
+
+code 25200
+{
+Exit from the laboratory.
+
+
+
+
+}
+
+code 25300
+{
+Door to the lobby.
+
+
+
+
+}
+
+code 25400
+{
+This is a training ground in which the trainees
+get tested.  Here they come to know the faith
+they have and their loyalty to the goddess.
+
+Those who have been blessed by the goddess's
+relics can enter her shrine and become known
+to her.
+
+
+
+
+}
+
+code 25500
+{
+Door to lobby.
+
+
+
+
+}
+
+code 25600
+{
+This looks like the goddess's statue.
+Eh? The sealed statue seems to be speaking.
+Is it alive?
+
+
+
+}
+
+code 25700
+{
+Door to the lobby.
+
+
+
+
+}
+
+code 25800
+{
+Only the chosen ones will be permitted to see
+the goddess.
+
+Bow down and worship her.
+
+
+
+
+}
+
+code 25900
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602>[Lv. 77 and up] Karon's Transport Ship</color>
+
+Karon's subordinates, who were about to attack
+Achercia have appeared at Requies Beach with
+a giant transport ship.
+
+Kill the Captain Desayer and rescue the
+captives.
+
+<color=fdb602>Dungeon Type: Solo Dungeon</color>
+<color=fdb602>Time limit: 40 Min</color>
+<color=fdb602>Required DIL: 85,000 DIL</color>
+
+}
+
+code 26000
+{
+<color=c1c1ff>1st Fl. Door</color>
+
+A locked wooden door
+
+<color=fdb602>[Pass this door to start the dungeon.]</color>
+
+
+
+}
+
+code 26100
+{
+Lever of Seal
+
+
+
+}
+
+code 26200
+{
+<color=c1c1ff>Desk</color>
+
+A desk that has something on top.
+I should look closely.
+
+
+}
+
+code 26300
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I can get to 2nd floor storage room</color>.
+
+}
+
+code 26400
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I can get to 2nd floor storage room</color>.
+
+
+
+}
+
+code 26500
+{
+<color=c1c1ff>1st Fl. Door</color>
+
+
+
+}
+
+code 26600
+{
+<color=c1c1ff>1st Fl. Door</color>
+
+
+
+}
+
+code 26700
+{
+<color=c1c1ff>1st Fl. Door</color>
+
+
+
+}
+
+code 26800
+{
+<color=c1c1ff>1st Fl. Door</color>
+
+
+
+}
+
+code 26900
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I can get to 3rd Floor prison.</color>
+
+
+
+}
+
+code 27000
+{
+<color=c1c1ff>Stairs</color>
+
+May be I can get to 1st floor upperdeck.
+
+
+
+}
+
+code 27100
+{
+<color=c1c1ff>Stairs</color>
+
+May be I can get to 2nd floor storage room.
+
+
+
+}
+
+code 27200
+{
+2nd Floor storage room door
+
+
+
+}
+
+code 27300
+{
+2nd Floor storage room door
+
+
+
+}
+
+code 27400
+{
+2nd Floor storage room door
+
+
+
+}
+
+code 27500
+{
+2nd Floor storage room door
+
+
+
+}
+
+code 27600
+{
+May be I could use this to open the prison gate.
+
+
+
+}
+
+code 27700
+{
+May be I could use this to open the prison gate.
+
+
+
+}
+
+code 27800
+{
+May be I could use this to open the prison gate.
+
+
+
+}
+
+code 27900
+{
+May be I could use this to open the prison gate.
+
+
+
+}
+
+code 28000
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I could get to 2nd floor cabins.</color>
+
+
+
+}
+
+code 28100
+{
+2nd Floor cabin's door
+
+
+
+}
+
+code 28200
+{
+2nd Floor cabin's door
+
+
+
+}
+
+code 28300
+{
+2nd Floor cabin's door
+
+
+
+}
+
+code 28400
+{
+2nd Floor cabin's door
+
+
+
+}
+
+code 28500
+{
+<color=c1c1ff>Desk</color>
+
+A note is on top of it.
+
+
+
+}
+
+code 28600
+{
+<color=c1c1ff>Communication Pipe</color>
+
+A pipe made out of metal
+
+
+
+}
+
+code 28700
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I can get to 3rd Floor prison.</color>
+
+
+
+}
+
+code 28800
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I could get to 1st floor cabins.</color>
+
+
+
+}
+
+code 28900
+{
+<color=c1c1ff>Captain's Cabin Door</color>
+
+<color=ffffff>It is tightly locked.</color>
+
+
+
+}
+
+code 29000
+{
+She's a female captive that looks quite new to
+this place.
+
+
+}
+
+code 29100
+{
+He looks fairly new here.  His face looks very
+angry.
+
+
+
+
+}
+
+code 29200
+{
+A captive that looks like a knight.
+May be he's a spy who came here and got
+caught.
+
+
+
+}
+
+code 29300
+{
+<color=c1c1ff>Security Device</color>
+
+A big machine with Serial Number: S0001
+written on it.
+
+
+
+}
+
+code 29400
+{
+<color=c1c1ff>Security Device</color>
+
+A big machine with Serial Number: S0002
+written on it.
+
+
+
+}
+
+code 29500
+{
+<color=c1c1ff>Security Device</color>
+
+A big machine with Serial Number: S0003
+written on it.
+
+
+
+}
+
+code 29600
+{
+<color=ffffff>May be I could escape from the ship using this.</color>
+
+
+
+}
+
+code 29700
+{
+Shh! Be quiet.
+The <color=ff8000>Lizardmen</color> might find out about us here.
+
+First, let me explain to you about this ship.
+
+
+
+}
+
+code 29800
+{
+<color=c1c1ff>Lever of Seal</color>
+
+<color=ffffff>May be I can use this lever to open the sealed</color>
+<color=ffffff>door.</color>
+
+
+
+}
+
+code 29900
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I could get to 2nd floor cabins.</color>
+
+
+
+}
+
+code 30000
+{
+Are you looking for rare goods that are hard to
+be found in here in Haran?
+
+Yes? Then talk to me.  I'm Stacy.
+
+You won't be disappointed in my collection.
+ 
+
+
+}
+
+code 30100
+{
+<color=ffffff>Thanks for coming.</color>
+<color=ffffff>Now I can get out..</color>
+<color=ffffff>Thanks...</color>
+
+
+
+}
+
+code 30200
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I could get to 1st floor cabins.</color>
+
+
+
+}
+
+code 30300
+{
+<color=c1c1ff>Stairs</color>
+
+<color=ffffff>May be I could get to 2nd floor cabins.</color>
+
+
+
+}
+
+code 30400
+{
+<color=c1c1ff>Prison Gate</color>
+
+<color=ffffff>A hard gate made out of metal</color>
+
+
+
+}
+
+code 30499
+{
+
+}
+
+code 30500
+{
+Braiken's long prepared finances are already
+failing because of this terrible and unnecessary
+war.  I'm worried that this war will not end
+easily, and that we will be impoverished before
+it does.
+
+If you can get me <color=fdb602>20 supply goods</color>, I will give
+you the fortress map of the Serpents that we
+have completed at cost of many lives.
+
+
+
+}
+
+code 30600
+{
+This war is considered to be the worst ever
+since the Grand Fall.
+We cannot guarantee victory without help from
+you people.
+
+If you could prepare us <color=fdb602>20 Supply Goods</color>, we
+will give you the map of enemy's fortress built
+on the Chain of Fire.
+
+
+}
+
+code 30700
+{
+Ever since the crevice was first discovered in
+the North Crespo area, this war has seemed
+inevitable.
+I have said several times that we should pay
+extra attention to the situation... but the 
+Serpents have come through there.
+
+Anyways, the Braiken army has managed to
+avoid Orphina's plotting and kept her from
+controlling the parliament.
+Now, the focus of the war has changed from
+Braiken to Chain of Fire, and to Pokas Fortress,
+which is the stronghold of the Serpents.
+}
+
+code 30800
+{
+Orphina... the only reason that she rose up to
+the top ranks in Braiken was because of the
+confusion among the people of Braiken... and
+all the lies she tells.
+
+As you probably heard, Braiken is faced with
+serious financial situation.
+If you can get us Supply Goods and help a bit
+with the difficulty, Braiken will surely to reward
+you for your good work.
+
+
+}
+
+code 30900
+{
+Finally... the end of this war is coming.
+If we win the Dead Front battle, we will be able
+to drive out those nasty Serpents.
+
+Orphina has been the object of envy among
+the Braiken army... who would have thought
+she was one of the Serpents?
+
+Without Hermas, we would be all dead by now.
+
+
+
+
+}
+
+code 31000
+{
+Welcome.  My name is Dupre.  I am currently
+leading the battle at Dead Front [Rabble].
+
+[Entrance Level] <color=fdb602>21~45</color>
+[Req. Item] <color=fdb602>Fortress Map [Rabble]</color>
+
+
+
+}
+
+code 31100
+{
+Welcome.  My name is Olsen.  I am currently
+leading the battle at Dead Front [Fear].
+
+[Entrance Level] <color=fdb602>46~70</color>
+[Req. Item] <color=fdb602>Fortress Map [Fear]</color>
+
+
+
+}
+
+code 31200
+{
+Welcome.  My name is Shamino.  I am currently
+leading the battle at Dead Front [Baron].
+
+[Entrance Level] <color=fdb602>71~90</color>
+[Req. Item] <color=fdb602>Fortress Map [Baron]</color>
+
+
+
+}
+
+code 31300
+{
+Welcome.  My name is Kiva.  I am currently
+leading the battle at Dead Front [Earl].
+
+[Entrance Level] <color=fdb602>91~110</color>
+[Req. Item] <color=fdb602>Fortress Map [Earl]</color>
+
+
+
+}
+
+code 31400
+{
+Welcome.  My name is Iolo.  I am currently
+leading the battle at Dead Front [Duke].
+
+[Entrance Level] <color=fdb602>111~</color>
+[Req. Item] <color=fdb602>Fortress Map [Duke]</color>
+
+
+
+}
+
+code 31500
+{
+Welcome.  My name is Nadon.  I am currently
+leading the battle at Dead Front [Arc].
+
+[Entrance Level] <color=fdb602>131~</color>
+[Req. Item] <color=fdb602>Fortress Map [Arc]</color>
+
+
+
+}
+
+code 31599
+{
+
+}
+
+code 31600
+{
+This lever seems to be connected with some
+other device, but I have no idea if it will work or
+not.
+
+ 
+
+}
+
+code 31700
+{
+The bright light shining through the dust over
+the top reveals a surrounding cool aura.  This
+slate does not seem to be from Trieste.  It looks
+like a part of a building.
+ 
+
+
+}
+
+code 31800
+{
+It looks like a very old book from the ancients.
+It looks as if it would fall apart in any second.
+
+The thick leather cover is adorned with lavish
+patterns drawn with some unknown magic.
+
+
+
+}
+
+code 31900
+{
+This area of the wall seems to be different from
+other bricks in the room.
+
+
+
+}
+
+code 32000
+{
+This is a vital point of enemy's supply line that
+leads to the fortress.
+
+
+
+}
+
+code 32100
+{
+<color=fdb602>[This part of the sand pile seems to be more</color>
+<color=fdb602>raised than other parts]</color>
+
+
+
+}
+
+code 32200 #Naima basic dialogue
+{
+Ho, brave soldier! I am Naima, Captain of 
+Order of Incar's knight clan.
+
+Yes, I am a woman. Surprised? My father
+was of the Incar, and his father before him. 
+I have proved myself, so don't even think 
+about giving me any sh*t. It's your job to do
+as you are told, to fight for the land and to
+punish it's enemies. We all depend on you. 
+
+May Trieste guide your weapon and Helion
+give you strength.
+
+
+
+}
+
+code 32300 #Mystra basic dialogue
+{
+O, you blind ones, trapped inside the tent of
+light, heed me.
+I, Grand Sorceress Mystra, will give you
+Helion's bravery...
+
+May the blessings of the gods always be
+with you.
+
+
+
+}
+
+code 32400 #Manuel basic dialogue
+{
+I am Manuel, a proud member of the Incar
+knights.
+It is my sworn duty to fight for Haran against
+all of its enemies.
+
+Have you met Captain Naima. Don't be
+fooled because she's a woman among the
+men of the Azure Order. She has
+distinguished herself with bravery and
+cunning. She is a formiddable adversary,
+but a great leader. Talk to her. You'll see. 
+
+
+
+}
+
+code 32500 #Coerth basic dialogue
+{
+Um. Where was I? Oh. Who are you? I am
+Coerth. Busy, busy, busy. I am standing in
+for the Lord of Loa Castle. Too much to do.
+Don't ever volunteer for management duty.
+It's a bitch, I tell you. 
+
+Listen, you might be able to help. I'm stuck
+here, but the rumors have reached me of a
+renewed Pitborn menace out in the Aquirai
+Ruins. If this is true, it must be investigated
+and stopped. If we don't take these rumors
+seriously, we may one day find ourselves...
+well... dead.
+
+
+
+}
+
+code 32600 #Sky Map Teleport
+{
+Do you wish to enter the Space of Pilgrimage?
+
+If you wish to enter that holy place, you
+must free yourself of the chains of desire,
+purify your heart and strip away attachment
+to the human world. If you enter the divine
+regions without purification, you will cover
+yourself with your own blood.
+
+
+
+}
+
+code 32700 #boss room steel bars (entrance)
+{
+When the two moons of Haran become one,
+this world will end.
+
+Do you hear the screams of the land, crying
+under the red moon?
+Do you see the fate of Haran, being sucked
+into the storms of destruction?
+
+
+
+}
+
+code 32800 #boss room steel bars (exit)
+{
+From two to one, does prophesy tell.
+Then destruction rains from heaven and hell,
+And the world we know must end
+In crying, 
+              And in dying. 
+
+
+}
+
+code 32900 #lever
+{
+You have discovered a suspicious lever.
+
+
+
+
+}
+
+code 33000 #door of test (entrance)
+{
+This door gives me a weird vibe.
+It seems unlocked; I could go inside.
+
+There is a small sign. What does it say?
+
+
+
+}
+
+code 33100 #door of test (blocked)
+{
+I think this door is being held by unnatural
+forces.
+I can't open it. I think I should seek another
+way.
+
+
+
+}
+
+code 33200 #door of test (exit)
+{
+This is truly a weird place. Oh,
+there's a sign. Perhaps I should read it.
+
+
+
+}
+
+code 33300 #Giselle basic dialogue
+{
+I am Captain Giselle of the Azure Order. I am
+here to send you into battle with the
+creatures of the Abyss. I'm supposed to tell
+you that the battle is almost won, and that
+we will be victorious. In other words, I'm
+supposed to lie to you.
+
+So here's the truth. We're outnumbered,
+and under powered. 
+Our position is nominally good, if you believe
+the high command, but that's an illusion. The
+truth on the ground is dismal. In all
+likelyhood, if you go to Aquirai to fight for
+this cause, you will die, like so many before
+you. 
+
+But you will have our gratitude, and the
+gratitude of the High Command, who will
+never set foot there. 
+
+
+
+}
+
+code 33400 #locked steel bars
+{
+The steel-barred door is locked tight. 
+
+
+
+}
+
+code 33500 #chains of seal
+{
+These chains have a magic of sealing on them. 
+They are locking something inside.
+
+
+
+}
+
+code 33600 #Statue of seal
+{
+This is a status of seal. You may summon
+Emperor Baz using a sealing stone of Baz.
+
+
+
+}
+
+code 33700 #Incarnation of Helion event equipment
+{
+This equipment lets you initiate the
+Incarnation of Helion event.
+
+
+
+}
+
+code 33800 #Incarnation of Helion
+{
+I am the Incarnation of Helion.
+I will not forgive those who defile the place
+of the dead.
+
+
+
+}
+
+code 33900 #Undo Mazokie
+{
+Welcome to the land of the spirits.
+
+I urge you to bring peace to those spirits who 
+have been possessed by the forces of Abyss.
+
+
+
+}
+
+code 34000 #Sealing stone of Hades
+{
+Anyone who disturbs this sacred Space of
+Pilgrimage will be doomed to be imprisoned
+forever.
+This is where Yosh'ma Diamechi is sealed.
+Behold, those who plot against the souls in
+this place, the consequence you must face.
+
+
+
+}
+
+code 34100 #Quilue's Barrier (entrance)
+{
+This barrier is fashioned from dark forces,
+and very strong.
+It seems impossible to get through by normal
+means.
+
+
+
+}
+
+code 34200 #Quilu's Barrier (exit)
+{
+This barrier is fashioned from dark forces,
+and very strong.
+It seems impossible to get through by normal
+means.
+
+
+
+}
+
+code 34300 #Space of Pilgrimage Commission Center
+{
+Space of Pilgrimage Commission Center
+
+This message board lists tasks that need
+completion. 
+
+Use this message board to receive
+commissioned quests. 
+To receive the quest, you must pay the
+corresponding fee. Return to receive the
+quest reward when you have fulfilled its
+requirements.
+
+
+
+}
+
+code 34400
+{
+Hhhi, are you a new recruit as well?
+I am terrified but I know I must press on.
+If you are looking to gain some more strength
+then I recommend the dungeon to the west of 
+here.
+
+
+
+}
+
+
+
+code 35000
+{
+Reach maximum level to transcend your limits
+through Rebirth. You return to Lv. 1, keep
+all stats, reset your skills, earn a Rebirth
+prefix on your name, and claim rewards!
+
+}
+
+</cate>
+

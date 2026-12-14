@@ -1,0 +1,24 @@
+<cate> 107
+
+code 1
+{
+You have been connected for <VALUE>.
+}
+
+code 2
+{
+You have been constantly connected for 3 hours. Please leave the game, stretch, and rest.
+}
+
+code 3
+{
+You are now in the fatigue game time zone. You will only obtain 50% of the experience points. We recommend you to quit the game right away and take a rest for your health.
+}
+
+code 4
+{
+You are now in the "unhealthy" game time zone. Please quit the game right away for the sake of your health. If you do not disconnect, your health could be at risk, and you will gain zero Exp.
+This state will be recovered only after 5 hours of disconnection.
+}
+
+</cate>

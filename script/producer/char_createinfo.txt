@@ -1,0 +1,86 @@
+stand						0	2.7
+stand_special				0	6.7
+scale						0	1
+position					0	59.29 113.5
+mapindex					0	100
+cameratarget				0	61.76	0	107.9
+direction					0	156.42
+mesh						0 	Item\Armor\Boots\SWD_EQU_BOT_00
+mesh						0 	Item\Armor\Coat\SWD_EQU_COT_00
+mesh						0 	Item\Armor\Glove\SWD_EQU_GLV_00
+mesh						0 	Item\Armor\Glove\SWD_EQU_GLV_00
+mesh						0 	Item\Armor\Helmet\SWD_EQU_HEL_00
+mesh						0 	Item\Armor\Pants\SWD_EQU_PAT_00
+
+stand						1	2
+stand_special				1	2.2
+scale						1	0.9
+position					1	142.1 18.83
+mapindex					1	101
+cameratarget				1	134.25	6.8	39.08
+direction					1	338.62
+mesh						1 	Item\Armor\Boots\ARC_EQU_BOT_00
+mesh						1 	Item\Armor\Coat\ARC_EQU_COT_00
+mesh						1 	Item\Armor\Glove\ARC_EQU_GLV_00
+mesh						1 	Item\Armor\Glove\ARC_EQU_GLV_00
+mesh						1 	Item\Armor\Helmet\ARC_EQU_HEL_00
+mesh						1 	Item\Armor\Pants\ARC_EQU_PAT_00
+
+stand						2	2.7
+stand_special				2	6.0
+scale						2	1.3
+position					2	110.46 74.09
+mapindex					2	102
+cameratarget				2	97.33	0	66.8
+direction					2	-118.78
+mesh						2 	Item\Armor\Boots\SOR_EQU_BOT_00
+mesh						2 	Item\Armor\Coat\SOR_EQU_COT_00
+mesh						2 	Item\Armor\Glove\SOR_EQU_GLV_00
+mesh						2 	Item\Armor\Glove\SOR_EQU_GLV_00
+mesh						2 	Item\Armor\Helmet\SOR_EQU_HEL_00
+mesh						2 	Item\Armor\Pants\SOR_EQU_PAT_00
+
+
+stand						3	2.7
+stand_special				3	3
+scale						3	0.9
+position					3	56.58 25.12
+mapindex					3	103
+cameratarget				3	56.58	0	19.9
+direction					3	0.57
+mesh						3 	Item\Armor\Boots\SUM_EQU_BOT_00
+mesh						3 	Item\Armor\Coat\SUM_EQU_COT_00
+mesh						3 	Item\Armor\Glove\SUM_EQU_GLV_00
+mesh						3 	Item\Armor\Glove\SUM_EQU_GLV_00
+mesh						3 	Item\Armor\Helmet\SUM_EQU_HEL_00
+mesh						3 	Item\Armor\Pants\SUM_EQU_PAT_00
+
+
+stand						4	3
+stand_special				4	5
+scale						4	1
+position					4	87.39 115.25
+mapindex					4	104
+cameratarget				4	87.75	0	118.69
+direction					4	-173.77
+mesh						4 	Item\Armor\Boots\HIL_EQU_BOT_00
+mesh						4 	Item\Armor\Coat\HIL_EQU_COT_00
+mesh						4 	Item\Armor\Glove\HIL_EQU_GLV_00
+mesh						4 	Item\Armor\Glove\HIL_EQU_GLV_00
+mesh						4 	Item\Armor\Helmet\HIL_EQU_HEL_00
+mesh						4 	Item\Armor\Pants\HIL_EQU_PAT_00
+
+
+stand						5	3
+stand_special				5	5
+scale						5	0.7
+position					5	97.25 64.06
+mapindex					5	106
+cameratarget				5	86.80	0	63.86
+direction					5	-100.77
+mesh						5 	Item\Armor\Boots\WAR_EQU_BOT_00
+mesh						5 	Item\Armor\Coat\WAR_EQU_COT_00
+mesh						5 	Item\Armor\Glove\WAR_EQU_GLV_00
+mesh						5 	Item\Armor\Glove\WAR_EQU_GLV_00
+mesh						5 	Item\Armor\Helmet\WAR_EQU_HEL_00
+mesh						5 	Item\Armor\Pants\WAR_EQU_PAT_00

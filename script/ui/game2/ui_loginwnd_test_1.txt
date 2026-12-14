@@ -1,0 +1,445 @@
+<window>
+	name			login
+	enable			true
+	visible			true
+	layer			100
+	position		inverse inverse
+	rect			0 0 0 0
+	titlerect		0 0 0 0
+	<panel>
+		id			pan_dekaron_logo
+		enable		true
+		visible		true
+		layer		123
+		position	center top
+		rect		-136 100 512 64
+		<image>
+			key	0
+			color	ffffffff
+			screen	login_a
+			index	51
+		</image>
+	</panel>
+	<panel>
+		id			pan_widebackup
+		enable		true
+		visible		true
+		layer		113
+		position	inverse top
+		rect		0 0 0 78
+		<image>
+			key	0
+			color	ff010101
+			screen	common
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_widebackup_1
+		enable		true
+		visible		true
+		layer		113
+		position	inverse top
+		rect		0 78 0 32
+		<image>
+			key	0
+			color	ff010101
+			screen	login_wide
+			index	2
+		</image>
+	</panel>
+	<panel>
+		id			pan_widebackdown
+		enable		true
+		visible		true
+		layer		113
+		position	inverse bottom
+		rect		0 -78 0 78
+		<image>
+			key	0
+			color	ff010101
+			screen	common
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_widebackdown_1
+		enable		true
+		visible		true
+		layer		113
+		position	inverse bottom
+		rect		0 -110 0 32
+		<image>
+			key	0
+			color	ff010101
+			screen	login_wide
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_15
+		enable		true
+		visible		true
+		layer		123
+		position	right top
+		rect		-124 19 50 50
+		<image>
+			key	0
+			screen	rank
+			index	1
+		</image>
+	</panel>
+	<panel>
+		id			pan_18
+		enable		true
+		visible		true
+		layer		123
+		position	right top
+		rect		-64 19 50 50
+		<image>
+			key	0
+			screen	rank
+			index	2
+		</image>
+	</panel>
+	<panel>
+		id			pan_selectgroup
+		enable		true
+		visible		true
+		layer		200
+		position	center bottom
+		rect		-74 -179 149 132
+		<image>
+			key		0
+			screen	login_a
+			index	2
+		</image>
+		<button>
+			id			groupbtn_0
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		18 30 109 18
+			<title>
+				state 		none
+				color		0xFFFFFFFF
+				fontIndex	4
+				position	0 2
+				text		"헬리온"
+			</title>
+			<title>
+				state 		over
+				color		0xFFFFC000
+				fontIndex	4
+			</title>
+			<title>
+				state 		check
+				color		0xFFFFC000
+				fontIndex	4
+			</title>
+		</button>
+		<button>
+			id			groupbtn_1
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		18 48 109 18
+			<title>
+				state 		none
+				color		0xFFFFFFFF
+				fontIndex	4
+				position	0 2
+				text		"시즈"
+			</title>
+			<title>
+				state 		over
+				color		0xFFFFC000
+				fontIndex	4
+			</title>
+			<title>
+				state 		check
+				color		0xFFFFC000
+				fontIndex	4
+			</title>
+		</button>
+		<button>
+			id			groupbtn_2
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		18 66 109 18
+			<title>
+				state 		none
+				color		0xFFFFFFFF
+				fontIndex	4
+				position	0 2
+				text		"론도우"
+			</title>
+			<title>
+				state 		over
+				color		0xFFFFC000
+				fontIndex	4
+			</title>
+			<title>
+				state 		check
+				color		0xFFFFC000
+				fontIndex	4
+			</title>
+		</button>
+		<button>
+			id			groupbtn_3
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		18 84 109 18
+			<title>
+				state 		none
+				color		0xFFFFFFFF
+				fontIndex	4
+				position	0 2
+				text		"테스트"
+			</title>
+			<title>
+				state 		over
+				color		0xFFFFC000
+				fontIndex	4
+			</title>
+			<title>
+				state 		check
+				color		0xFFFFC000
+				fontIndex	4
+			</title>
+		</button>
+		<button>
+			id			select_ok
+			enable		true
+			visible		true
+			layer		110
+			rect		42 107 69 20
+			<image>
+				key			0
+				screen		login_a
+				index		41
+			</image>
+			<image>
+				key			over
+				screen		login_a
+				index		42
+			</image>
+			<image>
+				key			down
+				screen		login_a
+				index		43
+			</image>
+			<image>
+				key			disable
+				screen		login_a
+				index		43
+			</image>
+		</button>
+	</panel>
+	<panel>
+		id			pan_login
+		enable		true
+		visible		false
+		layer		200
+		position	center bottom
+		rect		-122 -179 245 132
+		<image>
+			key		0
+			screen	login_a
+			index	1
+		</image>
+		<label>
+			id			pan_pantheon
+			enable		true
+			visible		true
+			layer		103
+			align		center
+			rect		73 26 100 12
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text		"시즈"
+			</title>
+		</label>
+		<button>
+			id			btn_quit
+			enable		true
+			visible		true
+			layer		110
+			rect		177 106 58 20
+			<image>
+				key			0
+				screen		login_a
+				index		31
+			</image>
+			<image>
+				key		over
+				screen		login_a
+				index		32
+			</image>
+			<image>
+				key		down
+				screen		login_a
+				index		33
+			</image>
+			<image>
+				key		disable
+				screen		login_a
+				index		33
+			</image>
+		</button>
+		<button>
+			id			btn_pantheon
+			enable		true
+			visible		true
+			layer		110
+			rect		74 106 81 20
+			<image>
+				key		0
+				screen		login_a
+				index		21
+			</image>
+			<image>
+				key		over
+				screen		login_a
+				index		22
+			</image>
+			<image>
+				key		down
+				screen		login_a
+				index		23
+			</image>
+			<image>
+				key		disable
+				screen		login_a
+				index		23
+			</image>
+		</button>
+		<button>
+			id			btn_login
+			enable		true
+			visible		true
+			layer		110
+			rect		12 106 58 20
+			<image>
+				key		0
+				screen		login_a
+				index		11
+			</image>
+			<image>
+				key		over
+				screen		login_a
+				index		12
+			</image>
+			<image>
+				key		down
+				screen		login_a
+				index		13
+			</image>
+			<image>
+				key		disable
+				screen		login_a
+				index		13
+			</image>
+		</button>
+		<edit>
+			id			edt_account
+			enable		true
+			visible		true
+			layer		110
+			rect		49 55 176 12
+			maxlength	16
+			font_type	2
+			input_type	0
+			align		1
+			color		ffffffff
+			multiline   	false
+		</edit>	
+		<edit>
+			id			edt_password
+			enable		true
+			visible		true
+			layer		110
+			rect		49 80 176 12
+			maxlength	16
+			font_type	2
+			input_type	0
+			align		1
+			passwd		true
+			color		ffffffff
+			multiline   	false
+		</edit>	
+	</panel>
+
+	<label>
+		id			lbl_loginwaring
+		enable		true
+		visible		true
+		layer		123
+		align		center
+		position	inverse bottom
+		rect		0 -25 0 20
+		<title>
+			color		ffffffff
+			fontIndex	3
+			text		" "
+		</title>
+	</label>
+
+	<panel>
+		id			pan_message
+		enable		true
+		visible		false
+		layer		200
+		position	center bottom
+		rect		-170 -230 339 48
+		<image>
+			key		0
+			screen	login_a
+			index	3
+		</image>
+		<label>
+			id			lbl_message
+			enable		true
+			visible		true
+			layer		210
+			align		center
+			rect		15 15 318 27
+			<title>
+				color		ffffffff
+				fontIndex	3
+				text		" "
+			</title>
+		</label>
+	</panel>
+
+	<panel>
+		id			pan_msg_22
+		enable		true
+		visible		false
+		layer		103
+		position	center bottom
+		rect		-150 -28 300 13
+		<label>
+			id			lbl_warningMsg_22
+			enable		true
+			visible		true
+			layer		103
+			align		center
+			position	center top
+			rect		-150 0 300 13
+			<title>
+				color		ffffffff
+				fontIndex	3
+				text		"abc"
+			</title>
+		</label>
+	</panel>
+
+</window>

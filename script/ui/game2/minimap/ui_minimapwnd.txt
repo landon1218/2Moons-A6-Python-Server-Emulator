@@ -1,0 +1,488 @@
+<window>
+	name			minimap_win
+	enable			true
+	visible			true
+	layer			100
+	position		right top
+	rect			-182 0 0 230
+	titlerect		0 0 0 0
+	layertype		normal
+	<panel>
+		id			pan_time
+		enable		true
+		visible		true
+		layer		100
+		rect		8 8 43 41
+		<panel>
+			id			pan_time_rect
+			enable		true
+			visible		true
+			layer		50
+			rect		0 0 45 45
+			<panel>
+				id			pan_timebar1
+				enable		true
+				visible		true
+				layer		50
+				rect		0 0 512 45
+				<image>
+					key		0
+					screen	mainbar_minimap
+					index	90
+				</image>
+			</panel>
+			<panel>
+				id			pan_timebar2
+				enable		true
+				visible		true
+				layer		51
+				rect		0 0 512 45
+				<image>
+					key		0
+					screen	mainbar_minimap
+					index	91
+				</image>
+			</panel>
+			<panel>
+				id			pan_time_sun
+				enable		true
+				visible		false
+				layer		100
+				rect		0 0 38 31
+				<image>
+					key		0
+					screen	mainbar_minimap
+					index	71
+				</image>
+			</panel>
+			<panel>
+				id			pan_time_moon
+				enable		true
+				visible		false
+				layer		100
+				rect		0 0 38 31
+				<image>
+					key		0
+					screen	mainbar_minimap
+					index	72
+				</image>
+			</panel>
+		</panel>
+	</panel>
+	<panel>
+		id			pan_top
+		enable		true
+		visible		true
+		layer		300
+		rect		0 0 181 54
+		<image>
+			key		0
+			screen	mainbar_minimap
+			index	40
+		</image>
+		<label>
+			id			lbl_mapName
+			enable		true
+			visible		true
+			layer		100
+			align		center
+			rect		57 11 108 15
+			<title>
+				color		ffffffff
+				fontIndex	2
+				text2		40 25
+			</title>
+		</label>
+		<label>
+			id			lbl_position
+			enable		true
+			visible		true
+			layer		100
+			align		center
+			rect		63 35 76 15
+			<title>
+				color		ffffffff
+				fontIndex	2
+				text2		40 26
+			</title>
+		</label>
+		
+		<button>
+			id			btn_bigmap_show
+			enable		true
+			visible		true
+			layer		500
+			type		0
+			rect		150 34 15 19
+			<image>
+				key		none
+				screen	mainbar_minimap
+				index	60
+			</image>
+		</button>
+		<button>
+			id			btn_bigmap_hide
+			enable		true
+			visible		false
+			layer		500
+			type		0
+			rect		150 34 15 19
+			<image>
+				key		none
+				screen	mainbar_minimap
+				index	61
+			</image>
+		</button>
+		<button>
+			id			btn_minimap_show
+			enable		true
+			visible		false
+			layer		500
+			type		0
+			rect		165 34 15 19
+			<image>
+				key		none
+				screen	mainbar_minimap
+				index	20
+			</image>
+			<image>
+				key		over
+				screen	mainbar_minimap
+				index	21
+			</image>
+			<image>
+				key		down
+				screen	mainbar_minimap
+				index	22
+			</image>
+			<image>
+				key		disable
+				screen	mainbar_minimap
+				index	23
+			</image>
+		</button>
+		<button>
+			id			btn_minimap_hide
+			enable		true
+			visible		true
+			layer		500
+			type		0
+			rect		165 34 15 19
+			<image>
+				key		none
+				screen	mainbar_minimap
+				index	10
+			</image>
+			<image>
+				key		over
+				screen	mainbar_minimap
+				index	11
+			</image>
+			<image>
+				key		down
+				screen	mainbar_minimap
+				index	12
+			</image>
+			<image>
+				key		disable
+				screen	mainbar_minimap
+				index	13
+			</image>
+		</button>
+	</panel>
+	<panel>
+		id			pan_minimap
+		enable		true
+		visible		true
+		layer		100
+		rect		19 54 162 162
+		<panel>
+			id			pan_minimap_border
+			enable		true
+			visible		true
+			layer		300
+			intersect 	false
+			rect		0 0 162 162
+			<image>
+				key		0
+				screen	mainbar_minimap
+				index	50
+			</image>
+			<panel>
+				id			pan_pointArrow
+				enable		true
+				visible		true
+				layer		100
+				rect		79 75 14 21
+				<image>
+					key		0
+					screen	mainbar_minimap
+					index	30
+				</image>
+			</panel>
+		</panel>
+		<panel>
+			id			pan_minimap_bg
+			enable		true
+			visible		true
+			layer		50
+			rect		1 1 158 158
+			<image>
+				key		0
+				screen	mainbar_minimap
+				index	110
+			</image>
+			<panel>
+				id			pan_sentry
+				enable		true
+				visible		false
+				layer		1000
+				rect		44 10 113 31
+				intersect	false
+				<image>
+					key		0
+					screen	siege
+					index	7
+				</image>
+				<label>
+					id			lbl_sentry
+					enable		true
+					visible		true
+					layer		110
+					align 		center
+					rect		0 8 113 16
+					intersect	false
+					<title>
+						color		FFFFFFFF
+						fontIndex	2
+					</title>					
+				</label>
+			</panel>
+			<panel>
+				id			pan_map
+				enable		true
+				visible		true
+				layer		50
+				rect		0 0 512 512
+				<panel>
+					id			pan_movetargetmini
+					enable		true
+					visible		false
+					layer		200
+					rect		100 100 34 38
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	32
+					</image>
+				</panel>
+				<panel>
+					id			pan_flag
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 15 19
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	141
+					</image>
+				</panel>
+				<panel>
+					id			pan_party_0
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 10 10
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	126
+					</image>
+				</panel>
+				<panel>
+					id			pan_party_1
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 10 10
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	126
+					</image>
+				</panel>
+				<panel>
+					id			pan_party_2
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 10 10
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	126
+					</image>
+				</panel>
+				<panel>
+					id			pan_party_3
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 10 10
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	126
+					</image>
+				</panel>
+				<panel>
+					id			pan_party_4
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 10 10
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	126
+					</image>
+				</panel>
+				<panel>
+					id			pan_party_5
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 10 10
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	126
+					</image>
+				</panel>
+				
+				//
+				<panel>
+					id			pan_partyindicate_0
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 14 21
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	140
+					</image>
+				</panel>
+				<panel>
+					id			pan_partyindicate_1
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 14 21
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	140
+					</image>
+				</panel>
+				<panel>
+					id			pan_partyindicate_2
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 14 21
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	140
+					</image>
+				</panel>
+				<panel>
+					id			pan_partyindicate_3
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 14 21
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	140
+					</image>
+				</panel>
+				<panel>
+					id			pan_partyindicate_4
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 14 21
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	140
+					</image>
+				</panel>
+				<panel>
+					id			pan_partyindicate_5
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 14 21
+					<image>
+						key		0
+						screen	mainbar_minimap
+						index	140
+					</image>
+				</panel>
+				<panel>
+					id			pan_selected_npc
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 12 14
+					<image>
+						key		0
+						screen	bigmap
+						index	59
+					</image>
+				</panel>
+				<panel>
+					id			pan_selected_npc_up
+					enable		true
+					visible		false
+					layer		120
+					rect		79 75 12 14
+					<image>
+						key		0
+						screen	bigmap
+						index	60
+					</image>
+				</panel>
+				<panel>
+					id			pan_selected_npc_out
+					enable		true
+					visible		false
+					layer		110
+					rect		79 75 28 29
+					<image>
+						key		0
+						screen	bigmap
+						index	71
+					</image>
+				</panel>
+				<panel>
+					id			pan_selected_npc_out_up
+					enable		true
+					visible		false
+					layer		330
+					rect		79 75 28 29
+					<image>
+						key		0
+						screen	bigmap
+						index	72
+					</image>
+				</panel>
+			</panel>
+		</panel>		
+	</panel>
+</window>

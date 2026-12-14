@@ -1,0 +1,354 @@
+<cate> 330
+code 1
+{
+Would you like to hatch the egg?
+}
+
+code 2
+{
+* From the moment it hatches, the pet's 
+time of activity begins to count down.
+}
+
+code 3
+{
+You already own a pet.
+}
+
+code 4
+{
+* If you possess a hatched pet in the stash or inventory, you cannot hatch another pet.
+}
+
+code 5
+{
+You cannot store a hatched pet in a stash.
+}
+
+code 6
+{
+You cannot sell a pet item to a shop.
+}
+
+code 7
+{
+About
+}
+
+code 8
+{
+Pet
+}
+
+code 9
+{
+Remaining Life
+}
+
+code 10
+{
+00 Day(s) 00 Hour(s)
+}
+
+code 11
+{
+Settings
+}
+
+code 12
+{
+Auto Item Pick-Up Function
+}
+
+code 13
+{
+Item Settings
+}
+
+code 14
+{
+Equipable Item Pick-Up Settings
+}
+
+code 15
+{
+Unequipable Item Pick-Up Settings
+}
+
+code 16
+{
+Accessories
+}
+
+code 17
+{
+Normal Item
+}
+
+code 18
+{
+Magic Item
+}
+
+code 19
+{
+Noble Item
+}
+
+code 20
+{
+Divine Noble Item
+}
+
+code 21
+{
+Legend Item
+}
+
+code 22
+{
+Would you like to go with the name you've
+chosen?
+}
+
+code 23
+{
+* You cannot change the name once it is
+decided until the pet is awakened again.
+}
+
+code 24
+{
+Would you like to wake up [Pet][<NAME>]?
+}
+
+code 25
+{
+* You can reset the name once the pet is awakened again.
+}
+
+code 26
+{
+DIL
+}
+
+code 27
+{
+Name
+}
+
+code 28 #when PC dies and the pet can't be hatched
+{
+You cannot hatch a pet when you are dead.
+}
+
+code 29 #When the selected item does not exist
+{
+Pet item does not exist.
+}
+
+code 30 #IS_NOT_FLYWEIGHT Error
+{
+This is not FLYWEIGHT.
+}
+
+code 31 #IS_NOT_PETAWAKEITEM Error
+{
+This is not an awakening item.
+}
+
+code 32 #IS_NOT_PETHATCHINGITEM Error
+{
+This is not an item for hatching pet.
+}
+
+code 33 #If it is not a pet item
+{
+This is not a pet item.
+}
+
+code 34 #FLYWEIGHT Error
+{
+FLYWEIGHT Error
+}
+
+code 35 #When user does not own a hatched pet
+{
+You do not own a hatched pet item.
+}
+
+code 36 #Server error
+{
+Server error
+}
+
+code 37
+{
+Hatch
+}
+
+code 38
+{
+Change
+}
+
+code 49
+{
+You cannot change the chosen name until the pet is awaken.
+}
+
+code 50
+{
+Would you like to change the pet's name?
+}
+
+code 51
+{
+Rename
+}
+
+code 52
+{
+Ocarina of Awakening
+}
+
+code 53
+{
+Would you like to use Ocarina of Awakening?
+You can wake up a pet in [sleeping period].
+}
+
+code 54
+{
+You may reset the name of pet that has been awakened.
+}
+
+code 55 #Pet summon window delay message
+{
+Waiting for the pet to be summoned
+}
+
+code 56 #Pet unsummon window delay message
+{
+Waiting for pet to be unsummoned
+}
+
+code 57 #message when trying to summon the pet in sleeping state
+{
+[message] You cannot summon a pet that is sleeping.
+}
+
+code 58
+{
+You cannot set a name while summoning a pet.
+}
+
+code 59
+{
+Rooting is possible after summoning a pet
+}
+
+code 60
+{
+You cannot summon a pet on this map.
+}
+
+code 61
+{
+A pet item has not been equipped.
+}
+
+code 62 #Pet name
+{
+[<NAME>]
+}
+
+code 63 #Pet summon/unsummon icon
+{
+Pet summon/unsummon ( T )
+}
+
+code 64 #Pet setting icon
+{
+Pet maintenance ( Y )
+}
+
+code 65
+{
+You cannot summon or unsummon while doing other activities.
+}
+
+code 66
+{
+You cannot open pet inventory while engaging in a trade.
+}
+
+code 67
+{
+On
+}
+
+code 68
+{
+Off
+}
+
+code 69
+{
+Fortifying Item (Argate)
+}
+
+code 70
+{
+Socket Item
+}
+
+code 71
+{
+Supplies
+}
+
+code 72
+{
+Misc Item (Potions, etc.)
+}
+
+code 73
+{
+*DIL will be automatically earned without any settings.
+*Quest items will not be picked up or stored.
+}
+
+code 74
+{
+Please choose a name for the pet.
+}
+
+code 75
+{
+Type the desired name in the blank
+and press the "Confirm" button.
+}
+
+code 76 #Message when trying to divide or merge items
+{
+You cannot divide or merge items while in sleep.
+}
+
+code 77 #Message when trying to divide a single item in the pet inventory
+{
+You cannot divide the selected item.
+}
+
+code 78 #When user entered a number that exceeds divideable amount
+{
+You have exceeded the maximum number of division for this item.
+}
+
+code 79 #Message when trying to open pet inventory during item fortification, removing socket stone, or socket refining
+{
+You cannot open the pet inventory during socket stone removal, socket refinement, or fortification.
+}
+
+</cate>
+

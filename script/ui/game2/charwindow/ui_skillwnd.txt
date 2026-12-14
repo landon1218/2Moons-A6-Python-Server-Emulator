@@ -1,0 +1,306 @@
+<window>
+	name			skill
+	enable			true
+	visible			true
+	layer			100
+	rect			0 0 304 410
+	titlerect		0 0 280 23
+	<panel>
+		id			pan_skill
+		enable		true
+		visible		true
+		layer		103
+		rect		0 0  304 410
+		<image>
+			key		0
+			screen	new_skill
+			index	1
+		</image>
+
+		<button>
+			id			btn_exit
+			enable		true
+			visible		true
+			layer		100
+			type		0
+			rect		280 2 13 13
+			<image>
+				key		0
+				screen	item_shop
+				index	71
+			</image>
+			<image>
+				key		over
+				screen	item_shop
+				index	72
+			</image>
+			<image>
+				key		down
+				screen	item_shop
+				index	73
+			</image>
+		</button>
+		
+		<panel>
+			id			pan_Skill_bg
+			enable		true
+			visible		true
+			layer		100
+			rect		0 21 304 389
+			<button>
+				id			btn_skill_tab_1
+				enable		true
+				visible		true
+				layer		100
+				rect		7 0 70 23
+				<image>
+					key		none
+					screen	new_skill
+					index	62
+				</image>
+				<image>
+					key		check
+					screen	new_skill
+					index	61
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+				</title>
+			</button>
+			<button>
+				id			btn_skill_tab_2
+				enable		true
+				visible		true
+				layer		100
+				rect		77 0 70 23
+				<image>
+					key		none
+					screen	new_skill
+					index	62
+				</image>
+				<image>
+					key		check
+					screen	new_skill
+					index	61
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+				</title>
+			</button>
+			<button>
+				id			btn_skill_tab_3
+				enable		true
+				visible		true
+				layer		100
+				rect		147 0 70 23
+				<image>
+					key		none
+					screen	new_skill
+					index	62
+				</image>
+				<image>
+					key		check
+					screen	new_skill
+					index	61
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+				</title>
+			</button>
+			<button>
+				id			btn_skill_tab_4
+				enable		true
+				visible		true
+				layer		100
+				rect		217 0 70 23
+				<image>
+					key		none
+					screen	new_skill
+					index	62
+				</image>
+				<image>
+					key		check
+					screen	new_skill
+					index	61
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+				</title>
+			</button>
+			<button>
+				id			btn_skill_tab_5
+				enable		true
+				visible		true
+				layer		100
+				rect		287 0 70 23
+				<image>
+					key		none
+					screen	new_skill
+					index	62
+				</image>
+				<image>
+					key		check
+					screen	new_skill
+					index	61
+				</image>
+				<title>
+					state 		none
+					color		ff929292
+				</title>
+				<title>
+					state 		over
+					color		ffffffff
+				</title>
+				<title>
+					state 		down
+					color		ff929292
+				</title>
+				<title>
+					state 		check
+					color		ffffffff
+				</title>
+			</button>
+			
+			<skilltree>
+				id			skill_tree
+				enable		true
+				visible		true
+				layer		150
+				rect		25 40 271 311
+				<vscroll>
+					id			skill_tree_scroll
+					enable		true
+					visible		true
+					layer		1
+					rect		255 0 16  311
+					maxvalue	2
+					buttontick  1
+					<button>
+						id			skill_tree_scroll_upbtn
+						enable		true
+						visible		true
+						layer		100
+						rect		0 0 16 19
+						type		1
+						<image>
+							key		0
+							screen	new_skill
+							index	11
+						</image>
+						<image>
+							key		over
+							screen	new_skill
+							index	12
+						</image>
+						<image>
+							key		down
+							screen	new_skill
+							index	13
+						</image>
+					</button>
+					<button>
+						id			skill_tree_scroll_downbtn
+						enable		true
+						visible		true
+						layer		100
+						rect		0 292 16 19
+						type		1
+						<image>
+							key		0
+							screen	new_skill
+							index	21
+						</image>
+						<image>
+							key		over
+							screen	new_skill
+							index	22
+						</image>
+						<image>
+							key		down
+							screen	new_skill
+							index	23
+						</image>
+					</button>
+					<panel>
+						id			skill_tree_scroll_bar
+						enable		true
+						visible		true
+						layer		100
+						rect		0 20 16 31
+						moveable	true
+						<image>
+							key		0
+							screen	new_skill
+							index	31
+						</image>
+					</panel>
+				</vscroll>
+			</skilltree>
+			<label>
+				id			lbl_point
+				enable		true
+				visible		true
+				layer		100
+				align		center
+				rect		142 360 23 12
+				<title>
+					color		ffffffff
+					fontIndex	2
+					position	0 0
+				</title>
+			</label>
+		</panel>	
+	</panel>
+</window>

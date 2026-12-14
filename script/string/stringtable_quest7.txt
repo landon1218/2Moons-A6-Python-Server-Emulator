@@ -1,0 +1,1790 @@
+<cate> 1200
+code 1
+{
+Jericho's Booze (Lv 28)
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Liver Brews Best</color></font>
+
+Well, I got his livers for him now. What a crazy coot, but
+he wasn't kidding about that ale. What a total blind
+f8cking seven hells drunk you get from Heliom liver ale.
+Tastes like old barn scrapings, but kicks like a crazed lizard
+lord. But just so I don't forget, the hangover nearly killed
+me. I think I'll leave the ale to the old coot. No wonder the
+wife prefers the wine.
+}
+
+</cate>
+
+<cate> 1201
+code 11
+{
+Liver Brews Best
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Jerichos Booze
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Liver Brews Best
+
+<color=c1c1ff><font=4>Details</color></font>
+Jericho has asked you to go get some Heliom livers so he
+can brew you some top-notch hootch.
+
+Go north through <color=fdb602> Denebe</color> to get to <color=fdb602>Requies Beach</color>. Kill <color=fdb602>50</color>
+<color=fdb602>Heiloms</color> and return to <color=fdb602>Jericho</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Heiloms.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Liver Brews Best</color></font>
+
+Well, I got his livers for him and now. What a 
+crazy coot, but he wasn't kidding about that ale.
+What a total blind f8cking seven hells drunk you
+get from Heliom liver ale. Tastes like old barn
+scrapings, but kicks like a crazed lizard lord. 
+But just so I don't forget, the hangover nearly
+killed me. I think I'll leave the ale to the old coot. 
+No wonder the wife prefers the wine. 
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Heiloms.
+}
+
+code 201
+{
+[message]You've killed all 50 Heiloms.
+}
+
+code 1000
+{
+You'll get your ass handed to you, kid. No
+f8cking way are you ready for Requies. 
+Come back when your voice changes. Ha-ha!
+
+[Req. Level] <color=fdb602>Level 28</color>
+}
+
+code 10000
+{
+The most beautiful sunset in all of Haran is that
+over the ocean waters of Requies.
+
+It was a favorite vacation spot once. F8cking 
+tropical paradise, you know? Well, now it's
+overflowing with vicious Pitborn bastards that 
+sooner suck out your brains than look at you.
+Pouring in from the Abyss, no one knows how.  
+Not many go there now, and even fewer return.
+
+There're things there that bugger the f8cking
+imagination, my friend. And though some of 
+them might be pleasant enough under different
+circumstances, and if you were some screamin'
+loon, most are not much use even to the most
+twisted sister... and yet there's some that come
+in mighty handy if you know how to treat 'em.
+Kill 'em and treat 'em. 
+
+Take the Heliom, for instance. Why you can
+make a brew that'll burn the ball hairs off a black
+dragon with enough of their livers. It's true. 
+And you look like a deadly sort, so how about
+you go to Requies, cut out 50 Heliom livers,
+bring em back and well both get f8cked up? 
+
+
+
+}
+
+code 10001
+{
+Sounds like a plan to me.
+}
+
+code 10002
+{
+No, I gave up booze made from body parts.
+}
+
+code 10010
+{
+Oh, Trieste's lily white ass are we gonna get 
+loaded when you get back! 
+
+Go north of here to find the road that leads to
+Requies.  
+}
+
+code 10020
+{
+Well, I never pegged you for a pile of Langarama 
+sh*t, but I guess you're not all you appear 
+to be.
+}
+
+code 11000
+{
+Oh, Trieste's lily white ass are we gonna get 
+loaded when you get back! 
+
+Go north of here to find the road that leads to
+Requies.  
+}
+
+code 20000
+{
+F8cking decent work, friend. I need this to let
+my hair down, don't you know? It's gonna take
+me a little while to brew up the Heliom liver pale
+ale. In the meantime, you could go and talk to
+my wife over there. She's got a nice taste for
+the Sylvan wine, herself. Been a might bitchy
+lately, as I think she's running out. She's a
+buttload of fun when she's got her wine. Total
+lush, don't you know? But she's mighty
+charming when she's loaded, if you 
+follow me.
+
+
+
+}
+
+code 20001
+{
+Alrighty, then.
+}
+
+</cate>
+
+<cate> 1210
+code 1
+{
+Blood-brewed Wine (Lv 30)
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Sylvan's Blood</color></font>
+
+You never know what you're going to find in
+the world outside the castle. People are really
+weird, and this couple really lives in a world
+of their own. I guess I'm glad I'm not married.
+}
+
+</cate>
+
+<cate> 1211
+code 11
+{
+Sylvan's Blood
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Blood-brewed Wine
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Sylvan's Blood
+
+<color=c1c1ff><font=4>Details</color></font>
+Agatha likes wine made from Sylvan blood.
+
+<color=fdb602>Hunt 50 Sylvans in Requies Beach</color> and come back to
+Agatha.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've collected <COUNT1>/50 Sylvan's blood.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Sylvan's Blood</color></font>
+
+Man, these people piss me off. I did everything everyone
+asked and I still don't have a goddamn drop of booze to
+show for it.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20, including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've collected <COUNT1>/50 Sylvan's blood.
+}
+
+code 201
+{
+[message]You've finished collecting Sylvan's Blood in the bottle.
+}
+
+code 1000
+{
+I don't think you'd last ten steps in Requies; I'll
+find someone else.
+
+[Req. Level] <color=fdb602>Level 30</color>
+}
+
+code 1100
+{
+Let me tell you, dearie, a full pack is fine, and
+all, but sometimes you need to drop something
+to make room for something better. 
+}
+
+code 10000
+{
+That dipsh*t of a husband bitching about my
+drinking while he makes that foul liver
+brew of his? Figures. Worthless old bastard.  
+
+Aw, I really love the old coot, but he likes to 
+think of me as something of a lush. Whatever
+hoes his rows, I say. But truth be told, dearie,
+I do admire a small sip of the Sylvan wine on
+a daily basis... We, who doesn't, I ask ye?
+
+It's made from the blood of those Sylvans - 
+strange folk with who knows what wretched
+beliefs. I think it's an old Segnale recipe. 
+
+So, what do you say? Get me... let me calculate
+a second.... 50. I think the blood of 50 Sylvans
+will keep me in drink and my old coot husband
+happily plowing a way. I'll probably have a few
+bottles to spare for you, too. 
+
+
+
+}
+
+code 10001
+{
+Need to keep domestic harmony. Odd couple.
+}
+
+code 10002
+{
+Sylvan wine is bad for you; death is bad for me. 
+}
+
+code 10010
+{
+You have a true sense of the priorities of life. 
+Someday maybe you'll find a mate, and realize
+that small sacrifices make the loving longer and
+stronger.
+
+Head west once you get to Requies and you'll
+run into more than enough of them.  
+}
+
+code 10020
+{
+What's health without happiness?
+}
+
+code 11000
+{
+The road to Requies is north of here. 
+Don't take the road to Heiharp by accident.
+
+Please do hurry, though. My supply is almost
+gone.
+}
+
+code 12000
+{
+Oh my... I think I may faint from the shock. 
+Please don't tell me you actually lost the bottle.
+
+<color=fdb602>[In order to receive the item again, you need</color>
+<color=fdb602>to resign the quest and receive it.]</color>
+}
+
+code 20000
+{
+You have preserved the sanctity of marriage,
+friend. And my besotted old husband, the
+clueless old bastard, will be happy that he's 
+still married to the randy lush he loves to hate.
+
+
+
+}
+
+code 20001
+{
+Yeah. Right.
+}
+
+</cate>
+
+<cate> 1220
+code 1
+{
+Lukas (Lv 32)
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Nihilis</color></font>
+
+Well, I killed a hundred of them.
+Hope it helps that poor son of a bitch out.
+
+<color=c1c1ff><font=4>Cry of the Echidna</color></font>
+
+That sonic attack the Echidna uses really scrambled my
+brains for a bit there. It was like getting a fist on the
+inside of your skull.
+}
+
+</cate>
+
+<cate> 1221
+code 11
+{
+Nihilis
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Lukas
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Nihilis
+
+<color=c1c1ff><font=4>Details</color></font>
+Lukas is worried that the Nihilises are going to get
+together and ambush him at night.
+
+Kill <color=fdb602>100 Nihilises</color> and come back to Lukas.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Nihilises.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Nihilis</color></font>
+
+Well, I killed a hundred of those f8cking Nihilis.
+Hope it helps that poor son of a bitch out.  
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20,including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Nihilises.
+}
+
+code 201
+{
+[message]You've killed all Nihilises.
+}
+
+code 1000
+{
+You have a high opinion of yourself. That's nice. 
+But unless you're ready to die quickly, you might
+want to revise that opinion and come back later
+
+[Req. Level] <color=fdb602>Level 32</color>
+}
+
+code 10000
+{
+Ho there, stranger. Nice to see another person
+out here who doesn't look like something barfed
+up by a herd of giant argamas. Listen, I need
+some help here.
+
+See, friend, I spend half my time fighting off
+the f8cking Nihilis at night and worrying about
+them getting wise and ganging up on me during
+the day. I'm a sh*t-brained bastard, half crazy
+from the constant pressure. 
+
+Do me a favor, if you've got something behind
+that weaponry you carry. Go do some thinning
+for me. If you could reduce their numbers by
+a small amount - say 100 Nihilis - I could sleep
+at night. Just kill 100 of them. I'll show my 
+gratitude, I promise. 
+
+
+
+}
+
+code 10001
+{
+Solid. Death is my business, after all.
+}
+
+code 10002
+{
+You know SEP? "Somebody Else's Problem."
+}
+
+code 10010
+{
+You're a good friend, though I just met you. But
+I'll be your buddy if you'll be mine. Ok? 
+
+You'll find plenty of Nihilis south of here and a 
+little to the west.  
+}
+
+code 10020
+{
+Yeah? Well I have a saying, too. "If you're not
+part of the solution, you're part of the problem."
+So get lost before I give you the welcome I give
+them f8cked up Nihilis.
+}
+
+code 11000
+{
+What're you waiting for? I don't want to spend
+another sleepless night.
+}
+
+code 20000
+{
+You're not a bad sort, you know? Knew it the 
+moment I set eyes on you. Thanks for the help.
+Hey... before you go back to your aimless
+wandering, how about one more favor?
+
+
+
+}
+
+code 20001
+{
+Now what?
+}
+
+</cate>
+
+<cate> 1222
+code 11
+{
+Cry of the Echidna
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Lukas
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Cry of the Echidna
+
+<color=c1c1ff><font=4>Details</color></font>
+Screeching Echidnas keep Lukas awake all night.  
+
+Kill <color=fdb602>100 Echidnas</color> and come back to Lukas.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Echidnas.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Nihilis</color></font>
+
+Well, I killed a hundred of those f8cking Nihilis. Hope it
+helps that poor son of a bitch out.
+
+<color=c1c1ff><font=4>Cry of the Echidna</color></font>
+
+That sonic attack the Echidna uses really scrambled my
+brains for a bit there. It was like a fist punching the inside
+of your skull.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20,including commissioned and normal quests.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Echidnas.
+}
+
+code 201
+{
+[message]You've killed all the Echidnas.
+}
+
+code 10000
+{
+Something I didn't mention before... Well, the 
+Nihilis were trying to kill me, so you can forgive
+me for being a little spaced out. You know?
+I mean, a guy needs sleep. Everyone does. 
+
+Problem is, even with the Nihilis... controlled...
+I probably won't get a wink if someone doesn't
+do something about those godsbedamned 
+Echidnas screaming all night long. They screech
+all the f8cking night long. 
+
+What do you say? Do some of your magic again
+for me so I can sleep? The way I figure it, just
+another 100 Echidnas would quiet things down
+enough for a decent night's sleep.
+
+
+
+}
+
+code 10001
+{
+I hate things that screech in the night.
+}
+
+code 10002
+{
+I didn't come to babysit an insomniac fool.
+}
+
+code 10010
+{
+Follow this river to the beach and you'll find
+those screaming bitches.
+}
+
+code 10020
+{
+Don't underestimate sleep. It helps with clear 
+thinking and self control. For instance, with 
+enough sleep, I could resist the urge to 
+behead self-centered assholes like you, but 
+when I'm really tired, I can hardly restrain 
+myself.
+}
+
+code 11000
+{
+Go west along the river to find them. Hunt
+them down and kill them.
+}
+
+code 20000
+{
+Oh sweet f8cking holy white lady.
+I can finally get some sleep. You rock.
+
+
+
+}
+
+code 20001
+{
+No sweat, Lukas.
+}
+
+</cate>
+
+<cate> 1230
+code 1
+{
+Bingo's Nose(Lv 36)
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Allergies</color></font>
+
+What a loser, the poor bastard. I wonder what 
+keeps a guy like him going? Maybe he just likes
+to complain. Who knows? Who cares? 
+}
+
+</cate>
+
+<cate> 1231
+code 11
+{
+Allergies
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Bingo's Nose
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Allergies
+
+<color=c1c1ff><font=4>Details</color></font>
+Bingos allergic to Asrons.  
+
+Kill <color=fdb602>100 Asrons</color> and return to Bingo.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/100 Asrons.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>Exp.</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Allergies</color></font>
+
+What a loser, the poor bastard. I wonder what 
+keeps a guy like him going? Maybe he just likes
+to complain. Who knows? Who cares? 
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20 including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 200
+{
+You've killed <COUNT1>/100 Asrons.
+}
+
+code 201
+{
+[message]You've killed all the Asrons.
+}
+
+code 1000
+{
+Youre not tough enough to handle a bunch of
+Asrons yet.  
+
+[Req. Level] <color=fdb602>Level 36</color>
+}
+
+code 10000
+{
+Hey.... Are you allergic to animals? Plants?
+Food? Trees? Well, I am... allergic to everything.
+I'm probably allergic to sand. 
+
+To escape it all, I.... (aaaaaachooooie)... I 
+sailed the oceans (sniff) to escape the misery.
+You don't know what it's like, stranger. Only
+on the high seas could I breath without (sniff)
+a torrent of snot coming out of my schnozz. 
+
+But maybe I don't sniff and sneeze and cough, 
+and my eyes don't itch and water and turn red,
+but the ocean has its own problems... way too
+many nasty f8cking monsters for my health. And
+puking over the rail... that's no fun, either. I'm
+damned on land and near death half the time 
+on water. F8ck me. 
+
+One of the worst is that poisonous vapor that 
+comes off those Asron creatures. You seen
+them? Well, they're nothing to write home 
+about, but they make my allergies ten times
+worse. 
+
+Do me a real big f-f-f-(achooo)... favor, and 
+kill a few. An even 100 should help. 
+
+I'll make it worth your while.
+
+
+
+}
+
+code 10001
+{
+Don't worry. Asrons are allergic to me.
+}
+
+code 10002
+{
+Get a new snot rag, ok? And leave me out. 
+}
+
+code 10010
+{
+(sniffle) Hey, thanks. Just 100 of them. I 
+might have asked for m-m-more... Didn't want
+to be pushy... 
+
+}
+
+code 10020
+{
+Heartless bastard. Get out of here before I 
+sneeze on you and cover you with snot.
+}
+
+code 11000
+{
+Head east along the river and you'll find more
+than enough of them.  
+}
+
+code 20000
+{
+Thank you, stranger. I can breathe easier
+already. But what a stench! What are they
+dumping in this river? Raw sewage? I never
+knew how lucky I was not to smell this sh*thole.
+
+I guess that's not your problem. Here. Thanks
+anyway.
+}
+
+code 20001
+{
+Funny. You really can't catch a break, can you?
+}
+
+</cate>
+
+<cate> 1240
+code 1
+{
+[Lv 100] Lord of Avalon
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Ancient Archive</color></font>
+
+The Gielogun Lords are all that remains of whatever
+forsaken race once dwelt here.
+F8ck em and the horse they rode in on.
+
+<color=c1c1ff><font=4>Guardians</color></font>
+
+This job sucked seven different kinds of balls. I almost got
+killed more times than I can remember. It ain't easy being
+greasy, thats for sure.
+
+<color=c1c1ff><font=4>Thuban</color></font>
+
+Thuban sure got f8cked over by Azazel. I thought he was
+going to eat my sorry ass for a second there. But f8ck,
+the thing only has a head and a neck. Wheres the food
+gonna go?
+
+<color=c1c1ff><font=4>Servant of Azazel</color></font>
+
+F8ck me, but that was insane. That's the biggest damn
+dragon Ive ever seen. I better get some kind of sweet
+ass reward for all the bullsh*t I've gone through on this
+island.
+
+<color=c1c1ff><font=4>Servant of Azazel</color></font>
+
+What can I say? Enter the dragon. Exit the dragon. I
+totally own them.
+}
+
+</cate>
+
+<cate> 1241
+code 11
+{
+Ancient Archive
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Lord of Avalon
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Ancient Archive
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Molokai</color> has found an ancient archive. It can't be read
+completely yet.
+
+Kill <color=fdb602>50 Gielogun Lords</color> and return to <color=fdb602>Molokai</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Gielogun Lords.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Ancient Archive</color></font>
+
+The Gielogun Lords are all that remains of whatever
+forsaken race once dwelt here.
+Somehow killing a bunch of them is going to prove useful.
+
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20 including commissioned and normal quests.
+}
+
+code 100
+{
+Cannot continue the quest because your level is
+too low.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Gielogun Lords.
+}
+
+code 201
+{
+[message]You've killed all the Gielogun Lords.
+}
+
+code 1000
+{
+Are you f8cking kidding me? You want to take
+this on? Ha! Come back when you've got
+some more experience.
+
+[Req. Level: <color=fdb602>Level 100</color>]
+}
+
+code 1100
+{
+I can't give you anything because your 
+goddamn inventory's full. Get rid of something
+so I can give you this book.  
+}
+
+code 10000
+{
+Hey. You. Come look at this. Strangest thing... 
+It was buried here. Did I put it here? I really 
+don't remember. But here it is. It's a book. See? 
+I think it's something important. I used to know 
+things. I know I did. I don't know them now, but 
+I did, I swear.
+
+Look, there's parts missing, and I think I know 
+that maybe there are more parts. I mean, look 
+here... you can read some of it. Can't you? 
+There is a book here, isn't there? I can't 
+remember.
+
+
+}
+
+code 10001
+{
+Why do you think there's more?
+}
+
+code 10010
+{
+Listen, don't ask me how I know this, but I do. 
+The book is an Old Ones book... not from these 
+Segnale who run around here and never talk to 
+me. I hear them and I think this the book they 
+think is special. But they can't have it. It's mine 
+now. Mine. 
+
+Old Ones. Old Ones. I remember them, but I 
+forget what I remember.
+
+Oh? The book. Yes, it says things... important 
+things. But not enough things. It needs to say 
+more. 
+
+You know the Gliegun? Fierce, unfriendly people, 
+but closest living relatives of Old Ones. No. 
+That's not right.
+
+Yes it is! I'm confused. What? Oh, they might 
+have more information. I bet they do. How do 
+I know? I don't.
+
+Yes I do. Go kill some... what's a good number? 
+Hmm. Kill 50 and see what you can get from 
+them. They're mean, so even if we don't learn 
+anything, they should die anyway. Mean 
+peoples should die. 
+
+}
+
+code 10011
+{
+Um. Ok. But what are you after?  
+}
+
+code 10100
+{
+Ah... What I'm after...
+
+(whispers) It has many names, they say. 
+Has lived as long as the heavens, and no man
+has ever seen it. So they say. But I... I think
+I have seen it in the night sky - a great beast
+of fire and glittering fangs. I remember, but I 
+don't remember. But I saw it, I know it. I just
+don't remember. But the picture is there, its 
+wings obscure the moon as it passes, and a
+sound that roars in my hears. I have seen it
+even if I don't remember. It was a dragon, 
+of the old times, in purest crimson. I tell you
+it was!  
+
+}
+
+code 10101
+{
+What were you smoking when you saw it?
+}
+
+code 10110
+{
+Ah... that's the irony of it, stranger. I was stone
+cold sober. I know I was... even if I don't
+remember. Something's wrong. I remember.
+It was with my eyes wide f8cking open and I 
+saw him... It's here in the book. Thuban. 
+The Crimson Lord.  
+
+I know whoever wrote this book was a great
+magician. Don't ask me, but I know. I think 
+I was once a great magician. I think so, but I
+don't remember. But I know without knowing 
+why, that there is a blood bond on this book.
+A blood bond means that the book only reveals 
+its secrets when bonded blood is spilled. 
+
+Here. It says it here. Look. Something about 
+the blood of 50 Gielogun Lords.
+
+This is it... the method of unlocking the book's 
+secrets. Haha. Would really f8cking piss off
+the Segnales if they knew, but they only drink
+blood, the fools. They don't know, but I do. 
+Don't I? Me... Molokai. 
+
+ Go on stranger. Kill 50 Gielogun Lords.
+
+
+
+}
+
+code 10111
+{
+Sounds like a dumb superstition to me, but ok.
+}
+
+code 10112
+{
+You're a bloodthirsty bastard, aren't you? Nope.
+}
+
+code 10200
+{
+I have method to my artifice, friend. If we can
+win this dragon to our cause, we will prosper...
+However, even as we speak, Abaddon weaves
+his webs of darkness, and perhaps he will snare
+this dragon to HIS cause. Think about that. 
+}
+
+code 10300
+{
+You are a fool if you do not see the truth of
+this matter. I may not know why I know,
+but I know. Tell me, stranger, why should I 
+trust a fool like you with oozing slime between 
+his ears?
+}
+
+code 11000
+{
+You'll find the Gielogun Lords on the north side
+of the island.  
+}
+
+code 12000
+{
+How in the holy f8ck could you lose it? Of all
+the ten thousand hells of the Abyss, how did
+I end up with a moron like you?  
+
+[In order to receive the item again, you need
+to resign the quest and receive it.]
+}
+
+code 20000
+{
+You have done the killing the book demanded. 
+Please pour the blood on the pages.
+
+Look. It is working.... Oh... How extraordinary.
+
+
+}
+
+code 20001
+{
+No sh*t. It actually works.
+}
+
+</cate>
+
+<cate> 1242
+code 11
+{
+Guardians
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Lord of Avalon
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Guardians
+
+<color=c1c1ff><font=4>Details</color></font>
+The book revealed other monsters you need to kill.
+
+There are 4 kinds of monsters in the book, and they all
+appear in the Avalon Island. They are: <color=fdb602>East: Flow; West:
+Desayer</color>, <color=fdb602>South:</color> <color=fdb602>Aeries; North: Gielogun Lord</color>.
+You've killed the Gielogun Lords, so you need to kill the
+monsters in the East, West, and South.
+
+Kill <color=fdb602>50 each of Flow, Desayer, and Aeries</color>. Then, return to
+Molokai.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You've killed <COUNT1>/50 Flows</color>
+<color=fdb601>You've killed <COUNT2>/50 Desayers</color>
+<color=fdb602>You've killed <COUNT3>/50 Aerieses.</color>
+
+<color=c1c1ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Ancient Archive</color></font>
+
+The Gielogun Lords are all that remains of whatever
+forsaken race once dwelt here.
+Somehow killing a bunch of them is going to prove useful.
+
+<color=c1c1ff><font=4>Guardians</color></font>
+
+I don't know what the Abyss gets into people, but this
+blood-soaked book is disgusting. I hope it proves to be
+worth all this killing.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20 including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 200
+{
+You've killed <COUNT1>/50 Flows
+}
+
+code 201
+{
+[message]You've killed all Flows.
+}
+
+code 210
+{
+You've killed <COUNT2>/50 Desayers.
+}
+
+code 211
+{
+[message]You've killed all Desayers.
+}
+
+code 220
+{
+You've killed <COUNT3>/50 Aerieses
+}
+
+code 221
+{
+[message]You've killed all Aerieses.
+}
+
+code 230
+{
+[message]You've killed all Flows, Desayers, and Aerieses.
+}
+
+code 1100
+{
+Like I told you before, I can't give you the book
+because your inventory is full. Use the stash
+or sell stuff at the shop.
+}
+
+code 10000
+{
+You see? You see? I was right. I was right! 
+Do you doubt me now? No. You cannot doubt
+me now. Here... I will read this and you will
+see. I remember.... What it is, I can't remember
+but I do... It says. 
+
+"The four ways of the island of dead
+Each guarded by the faithful and the fierce.
+The color black is of death... 
+but dying is red,
+And perish all, they must, to see 
+who has lost his head." 
+
+It is a very ancient language. But I can decipher
+it. I don't know how, but I can. 
+
+Shall I go on?
+
+
+}
+
+code 10001
+{
+Sure. I'll bite. Let's hear the punchline.
+}
+
+code 10002
+{
+Dumb poetry. I hate dumb poetry. 
+}
+
+code 10010
+{
+The poem reveals the secret of the four
+guardians of the four directions - east, west, 
+north, south. 
+
+It names them, too:
+
+Flows are on the east, 
+Desayers in west, 
+Aerieses on south
+Gielogun Lords to the north. 
+
+You have already begun, stranger. Now you 
+must only complete the job. Kill 50 each of the 
+other creatures listed here.
+}
+
+code 10020
+{
+I understand. You are afraid and so you 
+lash out at the words of the Old Ones. You
+may never know glory or greatness. I do...
+er.... I did. I know I did. Do not laugh. I was
+great once... I just don't remember. Go 
+away. I will do it. I will remember.  
+}
+
+code 11000
+{
+Flows are in the east, Desayers in the west,
+and Aerieses in the south. Kill 50 each. You
+must have the book with you when you kill
+them for the magic to work.  
+}
+
+code 12000
+{
+I told you several times about the importance
+of this book. Don't ever lose it.
+
+<color=fdb602>[In order to receive the item again, you need</color>
+<color=fdb602>to resign the quest and receive it.]</color>
+}
+
+code 20000
+{
+I never doubted you, stranger. Really. Or
+at least I don't remember doubting you.
+Or, at least not too much. I think I always
+had confidence... 
+
+No matter. Bring the book and let's see... 
+
+}
+
+code 20001
+{
+Here's the bloody book... so to speak.
+}
+
+</cate>
+
+<cate> 1243
+code 11
+{
+Thuban
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Lord of Avalon
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Thuban
+
+<color=c1c1ff><font=4>Details</color></font>
+The book revealed the location of Thuban. He can be
+found <color=fdb602>on a</color> <color=fdb602>small penninsula</color> southwest of Avalon.
+
+Go speak to<color=fdb602>Thuban</color> and return to <color=fdb602>Molokai</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Speak with Thuban.</color>
+
+<color=c1c2ff><font=4>Rewards</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Ancient Archive</color></font>
+
+The Gielogun Lords are all that remains of whatever
+forsaken race once dwelt here.
+f8ck em and the horse they rode in on.
+
+<color=c1c1ff><font=4>Guardians</color></font>
+
+This job sucked seven different kinds of balls. I almost got
+killed more times than I can remember. It ain't easy being
+greasy, thats for sure.
+
+<color=c1c1ff><font=4>Thuban</color></font>
+
+Thuban sure got f8cked over by Azazel.
+I thought he was going to eat my sorry ass for a second
+there. But f8ck, the thing only has a head and a neck.
+Wheres the food gonna go?
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20 including commissioned and normal quests.
+}
+
+code 10000
+{
+For all that work, it says little. But then, great 
+moments sometimes spring from simple
+beginnings. 
+
+From what I can tell, the dragon, Thuban, is on
+a small peninsula in the southwest region of
+Avalon.
+
+Ready to meet the dragon?
+
+
+}
+
+code 10001
+{
+You bet. Dragons are a total turn on.
+}
+
+code 10002
+{
+No thanks. I've had it with this sh*t.
+}
+
+code 10010
+{
+There's a little more information here. I almost
+overlooked it. Nothing particularly important, 
+but it says that Thuban will eat the flesh of any
+living creature, but only when he's hungry. 
+
+I guess you had better hope he's just eaten,
+eh? Oh, and it does add that the dragon has 
+a particular fondness for human, segnale and 
+bagi meat. I suppose that's not comforting, is it?
+
+Hey, I'm only reading what it says.
+}
+
+code 10020
+{
+It would take a great hero to confront the 
+Crimson Lord. Obviously, you are less than 
+second-rate material. Perhaps you can find 
+some half-dead blaveruses to beat up on.
+
+}
+
+code 11000
+{
+What? Who are you? Oh, I remember. You're
+the idiot.... er the hero who is going to go
+find the dragon. You probably don't remember
+the way, but I do. Go to the peninsula
+off the southwest of the island. The Crimson
+Lord is there. I am certain. Return here
+and tell me what you've learned if you do
+indeed find him.  
+}
+
+code 15000
+{
+So, at last some one has come... Shall I eat
+you now, or tell you tales so old that your 
+history will know nothing of them? 
+
+Well, I can eat you at any time, mortal, so 
+perhaps you will indulge an old soul with a bit
+of talk... I... talk... You... listen. 
+
+Many, many ages ago, long before your
+goddess Trieste made her sacrifice, I was the
+powerful lord if this place. I was terrible to 
+behold, but I made a paradise of this place.
+Azazel was one of the Augur, and yet he was
+flawed deep inside. He betrayed the sacred
+trust of his order, consumed by bitterness and 
+lust for that which he could never have. But
+such is the power of the Augur that they
+cannot truly be stopped by any power in Haran
+or the Abyss, save perhaps the Dark Lord or the 
+White Lady. 
+
+Azazel broke the sacred trust of the Augur and
+took my eyes. He cut my head from my body, 
+and he left me here. He did not stop then. He
+summoned Favnil from a nether dimension of
+great darkness and installed him at the center
+of my island to spread his corruption and
+prevent my return.
+
+Azazel was punished... destroyed by the other
+Augur for what he had done, but the Augur 
+never moved to undo his treachery, and so it
+stands today, as it did so long ago. 
+
+Stranger, if you have come this far, will you
+not set things right? Will you not help restore
+this beautiful island to its greatness of old?
+
+If you will agree to do so, I will not eat you...
+given of course that you succeed.
+
+
+
+}
+
+code 15001
+{
+Hmm. You eat me? Favnir eats me? Nice choice! 
+}
+
+code 15010
+{
+Azazel is long dead, but Favnil, was the
+sentinel he left to hold his evil in place. 
+To free me, you must kill him.  
+
+[Meet Molokai and finish the quest]
+}
+
+code 15100
+{
+Azazel is long dead, but Favnil, was the
+sentinel he left to hold his evil in place. 
+To free me, you must kill him.  
+
+[Meet Molokai and finish the quest]
+}
+
+code 20000
+{
+So it was the work of Azazel. I've heard tales
+of the fallen Augur, but never knew if they
+were true. It was he that turned this once
+beautiful place into the Isle of The Dead.
+
+
+
+}
+
+code 20001
+{
+How do I get to Favnil?
+}
+
+</cate>
+
+<cate> 1244
+code 11
+{
+Servant of Azazel
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Main Quest Title</color></font>
+Lord of Avalon
+
+<color=c1c1ff><font=4>Sub Quest Title</color></font>
+Servant of Azazel
+
+<color=c1c1ff><font=4>Details</color></font>
+The book has revealed a transportation spell that will send
+you to the lair of <color=fdb602>Favnil</color>
+
+Kill <color=fdb602>Favnil </color>and return to <color=fdb602>Molokai</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>Defeated <COUNT1>/1 Favnil.</color>
+
+<color=c1c2ff><font=4>Rewards</color></font>
+Select one of:
+<color=00ff00>Attack Cube (Ice Atk +%5)</color>
+<color=00ff01>Attack Bead (Fire Atk +%5)</color>
+<color=00ff00>Attack Spear (Lightning Atk +%5)</color>
+<color=00ff01>Attack Skull (Poison Atk +%5)</color>
+<color=00ff00>Attack Crystal (Curse Atk +%5) </color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Ancient Archive</color></font>
+
+The Gielogun Lords are all that remains of whatever
+forsaken race once dwelt here.
+F8ck em and the horse they rode in on.
+
+<color=c1c1ff><font=4>Guardians</color></font>
+
+This job sucked seven different kinds of balls. I almost got
+killed more times than I can remember. It ain't easy being
+greasy, thats for sure.
+
+<color=c1c1ff><font=4>Thuban</color></font>
+
+Thuban sure got f8cked over by Azazel.
+I thought he was going to eat my sorry ass for a second
+there. But f8ck, the thing only has a head and a neck.
+Wheres the food gonna go?
+
+<color=c1c1ff><font=4>Servant of Azazel</color></font>
+
+What can I say? Enter the dragon. Exit the dragon. I
+totally own them.
+}
+
+code 99
+{
+[message]The maximum number of active quests is 20 including commissioned and normal quests.
+}
+
+code 110
+{
+Cannot continue the quest because your inventory
+is full.
+}
+
+code 201
+{
+[message]You've killed Favnil.
+}
+
+code 1100
+{
+Now here's a bit of news you might have missed.
+No book? No way you''ll kill Favnil. 
+
+So how about making some room, because 
+you're sure as sh*t going to need this book
+and its spells.
+
+}
+
+code 10000
+{
+Look! There's something appearing in the book
+now! It's a spell that will transport you to
+Favnil's lair. Hold the book and read the words
+of the spell. Go and kill Favnil and you'll be 
+the biggest hero this side of Denebe... Maybe
+bigger!  
+
+<color=fdb602>[This magical book is a usable item. When you</color>
+<color=fdb602>right-click on the book in inventory, a window</color>
+<color=fdb602>will pop up.]</color>
+
+
+
+}
+
+code 10001
+{
+Yeah... Maybe they'll build a statue.
+}
+
+code 11000
+{
+You've returned without killing Favnil? Did you
+use a return scroll or something? I guess you
+needed more time to get ready.
+Here, let me send you? Again.
+
+<color=fdb602>[This magical book is a usable item. When you</color>
+<color=fdb602>right-click on the book in inventory, a window</color>
+<color=fdb602>will pop up.]</color>
+
+
+
+}
+
+code 11001
+{
+You bet. I'm all giddy with excitement.
+}
+
+code 12000
+{
+I may die, but the curse of Azazel will never be
+lifted! Avalon is forever stained with my blood
+over all the land!
+}
+
+code 14000
+{
+(I can't say the spell yet since I haven't killed
+Favnil.)
+
+<color=fdb602>[After killing Favnil, right-click the book in the</color>
+<color=fdb602>inventory. A window will pop up.</color>
+<color=fdb602>Select the destination to warp to where</color>
+<color=fdb602>Molokai is.]</color>
+}
+
+code 15000
+{
+(I can get out by saying this spell.)
+
+<color=fdb602>[You can only use the magical book once, so be</color>
+<color=fdb602>careful.]</color>
+
+
+
+}
+
+code 15001
+{
+Hold the book and say the spell.
+}
+
+code 20000
+{
+You've killed Favnil? That's beyond belief....
+I tell you, I was sure you would be a toasted
+morsel... I mean, I had all kinds of faith in you,
+I think. But to be sure, you're a real baddass 
+hero, now. 
+
+Too bad about the curse, though. I don't
+suppose
+you could have, like, forced him to reverse it?
+
+Well... I can't remember why it was important,
+anyway, so it's all good. I hope old Thuban will
+connect his head and his body again. I want to
+see him fly across the moon again. I did see it!
+
+Here. I dug these out of the swamp just for you.
+Take one.
+
+
+
+}
+
+code 20001
+{
+Attack Cube
+}
+
+code 20002
+{
+Attack Bead
+}
+
+code 20003
+{
+Attack Spear
+}
+
+code 20004
+{
+Attack Skull
+}
+
+code 20005
+{
+Attack Crystal
+}
+
+</cate>
+
+<cate> 1260
+code 1
+{
+Entering the Lava Bed
+}
+
+</cate>
+
+<cate> 1261
+code 11
+{
+Entering the Lava Bed
+}
+
+code 10000
+{
+You've destroyed a great evil in Haran, and for
+that you have the eternal gratitude of Trieste
+and all the peoples of the land. But evil lingers
+still in the lava bed where Favnil dwelt.  
+
+Will you return to that dreadful place one last
+time?  
+
+<color=fdb602>[When you wish to return, click the altar of</color>
+<color=fdb602>Favnil near where you've warped, and click on</color>
+<color=fdb602>the quest "Retreat from lava bed"]</color>
+
+
+
+}
+
+code 10001
+{
+One last time? Why don't I believe you?
+}
+
+code 10002
+{
+Have you noticed... LAVA IS FREAKING HOT?
+}
+
+code 10020
+{
+Ha. Perhaps it is, but your toes will recover, and
+the evil will still be waiting.
+}
+
+</cate>
+
+<cate> 1280
+code 1
+{
+Retreat from the Lava Bed
+}
+
+</cate>
+
+

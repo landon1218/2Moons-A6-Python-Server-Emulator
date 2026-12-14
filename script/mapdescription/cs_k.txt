@@ -1,0 +1,4 @@
+load_map		cs_k.map
+load_object		cs_k.mol
+load_effect		cs_k.mel
+load_attribute		cs_k.mal

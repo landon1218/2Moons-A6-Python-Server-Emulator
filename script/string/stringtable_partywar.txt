@@ -1,0 +1,366 @@
+<cate> 100 #Regarding to Application
+code 1
+{
+[message]You've applied for advance attack force.
+}
+
+code 2
+{
+All party members need to be in appropriate level range in order to apply.
+}
+
+code 3
+{
+Maximum # of party reached. You cannot apply.
+}
+
+code 4
+{
+All party members need to have the fortress map in order to apply.
+}
+
+code 5
+{
+All party members need to be in appropriate level range in order to apply.
+}
+
+code 6
+{
+You need to form a party in order to apply.
+}
+
+code 7
+{
+Only the party leader can apply.
+}
+
+code 8
+{
+This party has already applied for advance attack force.
+}
+
+code 9
+{
+This is not the time for application.
+}
+
+code 10
+{
+Advance attack force application failed.
+}
+
+code 11
+{
+<color=FFFF00>Application Wait : </color>%02d Min %02d Sec
+}
+
+code 12
+{
+<color=FDB602>Application Time : </color>%02d Min %02d Sec
+}
+
+code 13
+{
+All party members need to have the fortress map in order to apply.
+}
+
+code 14
+{
+The party needs to have at least 4 members to apply.
+}
+
+code 100
+{
+Dead Front advance attack force application will begin shortly.@<effectui>2042,1,15000,1
+}
+
+code 101
+{
+Dead Front advance attack force application has started.@<effectui>2043,1,15000,1
+}
+
+code 102
+{
+[message]1 minute left until advance attack force application ends.
+}
+
+code 103
+{
+[message]Advance attack force application has ended.
+}
+
+code 104 #Unknown
+{
+[message]1 minute left until advance attack force application ends.
+}
+
+code 105
+{
+[message]You have been chosen as a member of the advance attack force.@<effectui>2045,1,5000,1
+}
+
+code 106
+{
+[message]You have been excluded as a member of the advance attack force.@<effectui>2046,1,5000,1
+}
+
+code 107
+{
+This battle, called "Dead Front," 
+is the final line of this war. We 
+are infiltrating one of the fortresses of
+the Serpents. We are expecting a 
+bloody battle.
+
+Because of the steepness of the location
+of this fortress, we need to pick few
+elite soldiers as the advance attack 
+force to fight the battle.
+
+Do you wish to apply for Dead Front
+advance attack force?
+
+
+
+}
+
+code 108
+{
+Yes, I apply for advance attack force.
+}
+
+code 109
+{
+The party selected for Dead Front
+cannot be disbanded.
+}
+
+</cate>
+
+<cate> 200 #Regarding the Entrance
+code 1
+{
+You need to possess the fortress map in order to enter.
+}
+
+code 2
+{
+It is not the time to enter.
+}
+
+code 3
+{
+You need to be in appropriate level to enter.
+}
+
+code 4
+{
+Only the party members chosen for the attack force can enter.
+}
+
+code 5
+{
+You failed to enter the Dead Front.
+}
+
+code 6
+{
+A Niete user cannot enter.
+}
+
+code 7
+{
+[message]Those who were chosen for the advance force, please enter the Dead Front.
+}
+
+code 100
+{
+[message]2 minutes until Dead Front battle starts.
+}
+
+code 101
+{
+[message]1 minute until Dead Front battle starts.
+}
+
+code 102
+{
+[message]30 seconds until Dead Front battle starts.
+}
+
+code 103
+{
+<color=00FF00>Waiting for Entrance : </color>%02d Min %02d Sec
+}
+
+code 104
+{
+<color=00FF00>Entrance Ends</color>
+}
+
+code 105
+{
+Because we need to infiltrate the enemy
+with a small force, you will need
+more preparation than before.
+
+According to what have been reported
+so far, Serpents are strong against
+poison and curse. Also, the ones 
+helping Serpents are known to be
+chained to the law of fire.
+
+If you have already done your 
+preparation, proceed to Dead Front 
+now.
+
+
+}
+
+code 106
+{
+Yes, I'll enter Dead Front.
+}
+
+</cate>
+
+<cate> 300 #Dead Front
+code 1 #postpone
+{
+<NPC_NAME>(End)
+}
+
+code 2 #postponed
+{
+<NPC_NAME>(End)
+<color=00FFFF>Occupation : </color>(<PARTYNAME>) Team
+}
+
+code 3
+{
+<color=FFFF00>Waiting to Start :</color> %02d Min %02d Sec
+}
+
+code 4
+{
+<color=FDB602>Time Limit :</color> %02d Min %02d Sec
+}
+
+code 5
+{
+<color=FFFF00>Waiting for Battle :</color> %02d Min %02d Sec
+}
+
+code 6
+{
+<color=00FF00>Battle Time :</color> %02d Min %02d Sec
+}
+
+code 7
+{
+<color=FFFF00>Waiting for Extra Time :</color> %02d Min %02d Sec
+}
+
+code 8
+{
+<color=D800FF>Extra Time Time :</color> %02d Min %02d Sec
+}
+
+code 9
+{
+<color=FFFF00>Waiting for End :</color> %02d Min %02d Sec
+}
+
+code 10
+{
+Occupying the %d Supply Depot.
+}
+
+code 11
+{
+<CHECKPOINT> : Occupation Ended
+}
+
+code 12
+{
+<CHECKPOINT> : Occupation Ended
+Occupied Team : <PARTYNAME>
+}
+
+code 100
+{
+Starting the Dead Front battle.@<effectui>2044,1,10000,1
+}
+
+code 101 #postponed
+{
+[message]Dead Front battle ended.
+}
+
+code 102 #unknown
+{
+You will not be revived at Dead Front if you are not in battle mode.
+}
+
+code 103
+{
+[message]The final battle start in a moment.
+}
+
+code 104
+{
+[message]The extra time will begin shortly.
+}
+
+code 105
+{
+[message]Team <PARTYNAMES> has become the best attack force in Dead Front battle.
+}
+
+code 106
+{
+[message]Dead Front will end in 3 minutes.
+}
+
+code 107
+{
+This supply depot has already been occupied.
+}
+
+code 120
+{
+[message]Occupying the enemy's supply depot.
+}
+
+code 121
+{
+[message]The %d Supply Depot has been occupied by team <PARTYNAME>.@<effectsound>22,1001,25,2
+}
+
+code 122
+{
+You have acquired %d points for occupying the supply depot.
+}
+
+code 123
+{
+You failed to occupy the supply depot.
+}
+
+code 124
+{
+You failed to empathize because you moved.
+}
+
+code 125
+{
+You failed to empathize because you were attacked.
+}
+
+code 126
+{
+You failed to empathize because you left the map.
+}
+
+</cate>
+
