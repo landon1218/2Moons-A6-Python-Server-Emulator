@@ -30,6 +30,7 @@ mapredcell/<maplist MapAttribute>.mac (u32 w, u32 h, u16 attribute per cell).
 import asyncio, csv, logging, os, random, struct
 
 from .gamedata import SHARE
+from .paths import ci
 from .net import now_ms
 from . import items as I
 
@@ -107,7 +108,7 @@ class FishData:
             g = None
             name = self.map_attr.get(map_id)
             if name:
-                p = os.path.join(SHARE, "mapredcell", name)
+                p = ci(os.path.join(SHARE, "mapredcell", name))
                 if os.path.exists(p):
                     b = open(p, "rb").read()
                     w, h = struct.unpack_from("<II", b, 0)

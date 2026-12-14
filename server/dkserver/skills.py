@@ -10,7 +10,7 @@ Skill keys on the wire pack index and level into one u16: (index << 4) | (level 
 import csv, glob, logging, os
 
 log = logging.getLogger("skills")
-from .paths import SHARE as _SHARE
+from .paths import SHARE as _SHARE, ci
 DIR = os.path.join(_SHARE, "skill")
 CLASS_FLAG = {"SWD": 0, "ARC": 1, "SOR": 2, "SUM": 3, "SEG": 4, "WAR": 5}
 
@@ -126,7 +126,7 @@ class SkillData:
         """Lower-case file names of the skills listed in SkillTable.csv (the client's skill-window tree)."""
         if self._tree is None:
             self._tree = set()
-            p = os.path.join(DIR, "SkillTable.csv")
+            p = ci(os.path.join(DIR, "SkillTable.csv"))
             if os.path.exists(p):
                 for r in csv.reader(open(p, encoding="cp949", errors="replace")):
                     self._tree.update(c.strip().lower() for c in r if c.strip().lower().endswith(".csv"))

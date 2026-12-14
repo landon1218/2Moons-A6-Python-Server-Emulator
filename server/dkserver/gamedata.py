@@ -107,7 +107,7 @@ class GameData:
             m["aggressive"] = m["ai"] in (1, 3)
         # exp.csv: level -> exp needed to reach the next level (the client keeps exp per level, carrying the rest)
         self.exp_next = {}
-        with open(os.path.join(SHARE, "pc", "exp.csv"), newline="") as f:
+        with open(os.path.join(SHARE, "pc", "exp.csv"), newline="", encoding="latin-1") as f:
             rd = csv.reader(f); next(rd)
             for r in rd:
                 if r and r[0].strip().isdigit():
@@ -174,7 +174,7 @@ class GameData:
         p = self.maps.get(map_id, {}).get("mon")
         out = []
         if p and os.path.exists(p):
-            with open(p, newline="") as f:
+            with open(p, newline="", encoding="latin-1") as f:
                 for r in csv.reader(f):
                     if len(r) >= 4 and r[0].strip().isdigit():
                         idx = int(r[0])

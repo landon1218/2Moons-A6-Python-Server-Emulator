@@ -44,3 +44,24 @@ def missing_message():
             "    %s\n"
             "    %s\n\n"
             "  then start the server again.\n" % (os.path.join(ROOT_DIR, "share"), os.path.join(ROOT_DIR, "script")))
+
+
+def ci(path):
+    """Return `path` with its case fixed to match the disk. Linux file names are case-sensitive, while the
+    game tables name files in whatever case they like (maplist.csv "Arena.mac" is arena.mac on disk).
+    Returns `path` unchanged when it exists as given or cannot be matched."""
+    if os.path.exists(path):
+        return path
+    head, tail = os.path.split(path)
+    if not tail:
+        return path
+    head = ci(head) if head and head != path else head
+    try:
+        names = os.listdir(head or ".")
+    except OSError:
+        return os.path.join(head, tail)
+    low = tail.lower()
+    for n in names:
+        if n.lower() == low:
+            return os.path.join(head, n)
+    return os.path.join(head, tail)

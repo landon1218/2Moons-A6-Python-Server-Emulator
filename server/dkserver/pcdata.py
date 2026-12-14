@@ -31,7 +31,7 @@ class Tables:
         for i in range(6):
             self.classes[i] = {k: (_num(v[i]) if k not in ("name_eng", "name_kor") else v[i])
                                for k, v in pc.items() if k != "class" and len(v) > i}
-        with open(os.path.join(SHARE, "pc", "startpoint.csv"), newline="") as f:
+        with open(os.path.join(SHARE, "pc", "startpoint.csv"), newline="", encoding="latin-1") as f:
             rd = csv.reader(f); next(rd)
             self.start = {int(r[0]): (int(r[1]), int(r[2])) for r in rd if r}
         with open(os.path.join(SHARE, "arrange", "location.csv"), newline="", encoding="latin-1") as f:

@@ -5,8 +5,9 @@ A Python (asyncio + SQLite) login/game server emulator for the 2Moons (Dekaron A
 ## Layout
 
 ```
-Start Server.bat         starts the server (works from any folder)
-Item and Mob Editor.bat  starts the item / mob drop / itemset editor
+Start Server.bat         starts the server on Windows (works from any folder)
+start_server.sh          starts the server on Linux / macOS
+Item and Mob Editor.bat  starts the item / mob drop / itemset editor (Windows)
 editor/                  editor code (web UI on http://127.0.0.1:8765)
 share/                   server-side game tables (maps, spawns, items, skills, quests)
 script/                  client script/string tables the server reads
@@ -23,9 +24,22 @@ also accepted, and the `DEKARON_DATA` environment variable can point at another 
 
 ## Running
 
-1. Install Python 3 (tested with 3.13; no extra packages needed).
-2. Double-click `Start Server.bat` (or `cd server` then `python run_server.py`).
-3. Point the client's `data\share\loginlist.csv` and `channellist.csv` at `127.0.0.1`, ports `17880` (login) and `15005` (game). The copies in `share` already have these entries.
+Needs Python 3.8 or newer (tested with 3.13 on Windows and 3.12 on Ubuntu). No extra packages.
+
+**Windows:** double-click `Start Server.bat`.
+
+**Linux:**
+
+```sh
+sudo apt install python3        # if Python is not installed yet
+chmod +x start_server.sh        # once, if the execute bit was lost when copying
+./start_server.sh
+```
+
+Either way you can also run `cd server` then `python3 run_server.py`.
+
+Point the client's `data\share\loginlist.csv` and `channellist.csv` at the server's address, ports `17880`
+(login) and `15005` (game). The copies in `share` already point at `127.0.0.1`.
 
 | Port  | Service                                         |
 |-------|-------------------------------------------------|
@@ -34,7 +48,9 @@ also accepted, and the `DEKARON_DATA` environment variable can point at another 
 | 8080  | Web control panel: http://127.0.0.1:8080        |
 | 15099 | Admin console (localhost only)                  |
 
-Everything binds to 127.0.0.1. Accounts are created automatically on first login (`auto_create_accounts`).
+Everything binds to 127.0.0.1, so only clients on the same machine can connect. To accept clients from
+other machines (for example a Linux box running the server for a Windows PC running the client), set `host`
+to `0.0.0.0` in `server/config.json` and point the client's `loginlist.csv` / `channellist.csv` at that IP. Accounts are created automatically on first login (`auto_create_accounts`).
 
 ## GM / staff accounts
 
