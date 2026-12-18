@@ -10,8 +10,8 @@ Target,4
 AvailFlag,1
 IconIndex,1008
 IconPosX,1
-IconPosY,5
-IconTabIndex,1
+IconPosY,4
+IconTabIndex,2
 Description,소드 계열\ 몸을 회전시켜 원심력으로 적을 베는 청기사단의\기본 기술로서 가장 보편적으로 사용된다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

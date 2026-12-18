@@ -253,8 +253,8 @@ code 99
 
 code 100
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 101
@@ -609,8 +609,8 @@ too low.
 
 code 101
 {
-Maybe if you got rid of something, sometimes, you
-could carry more.
+Maybe if you got rid of something, sometimes,
+you could carry more.
 }
 
 code 102
@@ -782,8 +782,8 @@ You've killed all 20 Yetarian Bows.
 
 code 102
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -927,8 +927,8 @@ too low.
 
 code 101
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 102
@@ -1135,8 +1135,8 @@ too low.
 
 code 101
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 102
@@ -1547,8 +1547,8 @@ You've finished hunting Venomoths.
 
 code 103
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -1883,8 +1883,8 @@ You've finished hunting Penril Warriors.
 
 code 103
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1010
@@ -2040,8 +2040,8 @@ too low.
 
 code 101
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 102
@@ -2246,8 +2246,8 @@ You've finished hunting Frozen Giants.
 
 code 103
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -2438,8 +2438,8 @@ You've killed all the Fallen Bishops.
 
 code 103
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -2593,14 +2593,14 @@ You've finished hunting Valkyries.
 
 code 103
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1010
 {
-May peace be unto their tormented souls. Oh, our
-children! Trieste help them...
+May peace be unto their tormented souls. Oh,
+our children! Trieste help them...
 }
 
 code 1020
@@ -2778,8 +2778,8 @@ Knights.
 
 code 106
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -2992,8 +2992,8 @@ Knights.
 
 code 106
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -3180,8 +3180,8 @@ You've finished hunting Lasputin Hunters.
 
 code 103
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000

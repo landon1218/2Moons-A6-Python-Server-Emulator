@@ -1968,7 +1968,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -2053,8 +2054,8 @@ monsters!
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -2078,15 +2079,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -2259,8 +2260,8 @@ I will assign you something then.
 code 10100 #Level-up description
 {
 That means you have leveled up. In other words,
-you have grown a little. Once you level up, you can
-fight monsters more easily.
+you have grown a little. Once you level up, you
+can fight monsters more easily.
 
 
 
@@ -2278,11 +2279,11 @@ even if you level up. You have to click on the
 Status Window icon on the bottom of the screen,
 or press the shortcut key "<color=fdb602>C</color>".
 
-Then, you will see the <color=fdb602>Character Status Window</color>on
-the screen. In the center of it, there are
-sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
-<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
-level up, you are given <color=fdb602>5</color> stat points. The
+Then, you will see the <color=fdb602>Character Status</color>
+<color=fdb602>Window</color>on the screen. In the center of it, there
+are sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>,
+and <color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time
+you level up, you are given <color=fdb602>5</color> stat points. The
 character's characteristics change as you
 distribute the points to different attributes.
 
@@ -2476,7 +2477,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -2565,8 +2567,8 @@ lose your training wheels, eh?
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -2590,15 +2592,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -2797,11 +2799,11 @@ even if you level up. You have to click on the
 Status Window icon on the bottom of the screen,
 or press the shortcut key "<color=fdb602>C</color>".
 
-Then, you will see the <color=fdb602>Character Status Window</color>on
-the screen. In the center of it, there are
-sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
-<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
-level up, you are given <color=fdb602>5</color> stat points. The
+Then, you will see the <color=fdb602>Character Status</color>
+<color=fdb602>Window</color>on the screen. In the center of it, there
+are sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>,
+and <color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time
+you level up, you are given <color=fdb602>5</color> stat points. The
 character's characteristics change as you
 distribute the points to different attributes.
 
@@ -2989,7 +2991,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -3079,8 +3082,8 @@ cause... if you ever get off your ass, that is.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -3105,15 +3108,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -3312,11 +3315,11 @@ even if you level up. You have to click on the
 Status Window icon on the bottom of the screen,
 or press the shortcut key "<color=fdb602>C</color>".
 
-Then, you will see the <color=fdb602>Character Status Window</color>on
-the screen. In the center of it, there are
-sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
-<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
-level up, you are given <color=fdb602>5</color> stat points. The
+Then, you will see the <color=fdb602>Character Status</color>
+<color=fdb602>Window</color>on the screen. In the center of it, there
+are sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>,
+and <color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time
+you level up, you are given <color=fdb602>5</color> stat points. The
 character's characteristics change as you
 distribute the points to different attributes.
 
@@ -3504,7 +3507,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -3582,8 +3586,8 @@ I'll be right here... waiting. <grin>
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -3607,15 +3611,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -3817,11 +3821,11 @@ even if you level up. You have to click on the
 Status Window icon on the bottom of the screen,
 or press the shortcut key "<color=fdb602>C</color>".
 
-Then, you will see the <color=fdb602>Character Status Window</color>on
-the screen. In the center of it, there are
-sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
-<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
-level up, you are given <color=fdb602>5</color> stat points. The
+Then, you will see the <color=fdb602>Character Status</color>
+<color=fdb602>Window</color>on the screen. In the center of it, there
+are sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>,
+and <color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time
+you level up, you are given <color=fdb602>5</color> stat points. The
 character's characteristics change as you
 distribute the points to different attributes.
 
@@ -3996,7 +4000,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -4080,8 +4085,8 @@ still be here.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -4106,15 +4111,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -4313,11 +4318,11 @@ even if you level up. You have to click on the
 Status Window icon on the bottom of the screen,
 or press the shortcut key "<color=fdb602>C</color>".
 
-Then, you will see the <color=fdb602>Character Status Window</color>on
-the screen. In the center of it, there are
-sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
-<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
-level up, you are given <color=fdb602>5</color> stat points. The
+Then, you will see the <color=fdb602>Character Status</color>
+<color=fdb602>Window</color>on the screen. In the center of it, there
+are sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>,
+and <color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time
+you level up, you are given <color=fdb602>5</color> stat points. The
 character's characteristics change as you
 distribute the points to different attributes.
 
@@ -4496,7 +4501,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -4575,8 +4581,8 @@ the Bagi!
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -4600,15 +4606,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -4795,11 +4801,11 @@ even if you level up. You have to click on the
 Status Window icon on the bottom of the screen,
 or press the shortcut key "<color=fdb602>C</color>".
 
-Then, you will see the <color=fdb602>Character Status Window</color>on
-the screen. In the center of it, there are
-sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
-<color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time you
-level up, you are given <color=fdb602>5</color> stat points. The
+Then, you will see the <color=fdb602>Character Status</color>
+<color=fdb602>Window</color>on the screen. In the center of it, there
+are sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>,
+and <color=fdb602>Spirit</color>. We call these <color=fdb602>Stat points</color>. Every time
+you level up, you are given <color=fdb602>5</color> stat points. The
 character's characteristics change as you
 distribute the points to different attributes.
 
@@ -4969,7 +4975,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -5067,8 +5074,8 @@ probaby all yellow.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -5092,15 +5099,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -5304,10 +5311,10 @@ So I became stronger?
 code 10110 #Stats description
 {
 Well, you don't instantly become stronger even
-when you level up. You have to click on the Status
-Window icon on the bottom of the screen, or
-press the shortcut key "<color=fdb602>C</color>". Then, you will see the
-<color=fdb602>Character Status Window </color>on the screen.
+when you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>". Then, you will see
+the <color=fdb602>Character Status Window </color>on the screen.
 
 In the center of the status window, there are
 sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
@@ -5328,13 +5335,13 @@ code 10120 #Continued description
 {
 You need to remember that how much one stat
 point affects the character varies according to
-the character's class. Even if same number of
-stat points are put in same stat, the actual
-effect on the characters may vary.
+the character's class. Even if same number of stat
+points are put in same stat, the actual effect on
+the characters may vary.
 
-Also, it is very difficult to retrieve stat points
-once you distribute them. You need to spend them
-with caution.
+Also, it is very difficult to retrieve stat points once
+you distribute them. You need to spend them with
+caution.
 
 
 }
@@ -5509,7 +5516,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -5600,8 +5608,8 @@ probaby all yellow.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -5625,15 +5633,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -5834,8 +5842,8 @@ back to get your assignment.
 code 10100 #Level-up description
 {
 That means you have leveled up. In other words,
-you have grown a little. Once you level up, you can
-fight monsters more easily.
+you have grown a little. Once you level up, you
+can fight monsters more easily.
 
 
 
@@ -5849,10 +5857,10 @@ So I became stronger?
 code 10110 #Stats description
 {
 Well, you don't instantly become stronger even
-when you level up. You have to click on the Status
-Window icon on the bottom of the screen, or
-press the shortcut key "<color=fdb602>C</color>". Then, you will see the
-<color=fdb602>Character Status Window </color>on the screen.
+when you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>". Then, you will see
+the <color=fdb602>Character Status Window </color>on the screen.
 
 In the center of the status window, there are
 sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
@@ -5873,13 +5881,13 @@ code 10120 #Continued description
 {
 You need to remember that how much one stat
 point affects the character varies according to
-the character's class. Even if same number of
-stat points are put in same stat, the actual
-effect on the characters may vary.
+the character's class. Even if same number of stat
+points are put in same stat, the actual effect on
+the characters may vary.
 
-Also, it is very difficult to retrieve stat points
-once you distribute them. You need to spend them
-with caution.
+Also, it is very difficult to retrieve stat points once
+you distribute them. You need to spend them with
+caution.
 
 
 }
@@ -6066,7 +6074,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -6156,8 +6165,8 @@ again.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -6181,15 +6190,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -6398,10 +6407,10 @@ So I became stronger?
 code 10110 #Stats description
 {
 Well, you don't instantly become stronger even
-when you level up. You have to click on the Status
-Window icon on the bottom of the screen, or
-press the shortcut key "<color=fdb602>C</color>". Then, you will see the
-<color=fdb602>Character Status Window </color>on the screen.
+when you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>". Then, you will see
+the <color=fdb602>Character Status Window </color>on the screen.
 
 In the center of the status window, there are
 sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
@@ -6422,13 +6431,13 @@ code 10120 #Continued description
 {
 You need to remember that how much one stat
 point affects the character varies according to
-the character's class. Even if same number of
-stat points are put in same stat, the actual
-effect on the characters may vary.
+the character's class. Even if same number of stat
+points are put in same stat, the actual effect on
+the characters may vary.
 
-Also, it is very difficult to retrieve stat points
-once you distribute them. You need to spend them
-with caution.
+Also, it is very difficult to retrieve stat points once
+you distribute them. You need to spend them with
+caution.
 
 
 }
@@ -6597,7 +6606,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -6692,8 +6702,8 @@ yourself dirty. Otherwise, stay out of my way.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -6717,15 +6727,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -6939,10 +6949,10 @@ So I became stronger?
 code 10110 #Stats description
 {
 Well, you don't instantly become stronger even
-when you level up. You have to click on the Status
-Window icon on the bottom of the screen, or
-press the shortcut key "<color=fdb602>C</color>". Then, you will see the
-<color=fdb602>Character Status Window </color>on the screen.
+when you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>". Then, you will see
+the <color=fdb602>Character Status Window </color>on the screen.
 
 In the center of the status window, there are
 sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
@@ -6963,13 +6973,13 @@ code 10120 #Continued description
 {
 You need to remember that how much one stat
 point affects the character varies according to
-the character's class. Even if same number of
-stat points are put in same stat, the actual
-effect on the characters may vary.
+the character's class. Even if same number of stat
+points are put in same stat, the actual effect on
+the characters may vary.
 
-Also, it is very difficult to retrieve stat points
-once you distribute them. You need to spend them
-with caution.
+Also, it is very difficult to retrieve stat points once
+you distribute them. You need to spend them with
+caution.
 
 
 }
@@ -7129,7 +7139,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -7206,8 +7217,8 @@ but you will not like the pain, child.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -7231,15 +7242,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -7466,10 +7477,10 @@ So I became stronger?
 code 10110 #Stats description
 {
 Well, you don't instantly become stronger even
-when you level up. You have to click on the Status
-Window icon on the bottom of the screen, or
-press the shortcut key "<color=fdb602>C</color>". Then, you will see the
-<color=fdb602>Character Status Window </color>on the screen.
+when you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>". Then, you will see
+the <color=fdb602>Character Status Window </color>on the screen.
 
 In the center of the status window, there are
 sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
@@ -7490,13 +7501,13 @@ code 10120 #Continued description
 {
 You need to remember that how much one stat
 point affects the character varies according to
-the character's class. Even if same number of
-stat points are put in same stat, the actual
-effect on the characters may vary.
+the character's class. Even if same number of stat
+points are put in same stat, the actual effect on
+the characters may vary.
 
-Also, it is very difficult to retrieve stat points
-once you distribute them. You need to spend them
-with caution.
+Also, it is very difficult to retrieve stat points once
+you distribute them. You need to spend them with
+caution.
 
 
 }
@@ -7652,7 +7663,8 @@ code 201 #Finish counting
 code 1100 #Inefficient inventory dialogue
 {
 It seems like your inventory is full and you can't
-carry any more. Empty your bag out and try again.
+carry any more. Empty your bag out and try
+again.
 }
 
 code 10000 #Quest issue dialogue
@@ -7750,8 +7762,8 @@ capable, and decide right next time.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right mouse
-button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
+<color=fdb602>mouse button</color> will attackthe target.
 
 When using this method, click on the <color=fdb602>skill icon</color> in
 one of your shortcut slots on the bottom of the
@@ -7775,15 +7787,15 @@ code 10200 #B Type description
 {
 When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
 order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left
-mouse button</color>. Click again to attack the target.
+target by clicking once on the monster with <color=fdb602>left</color>
+<color=fdb602>mouse button</color>. Click again to attack the target.
 You may also press "<color=fdb602> ~</color> " after selecting a target
 to attack.
 
 When you are using a skill, the target must be
 selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of the
-desired skill to execute it.
+mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
+the desired skill to execute it.
 
 }
 
@@ -7998,10 +8010,10 @@ So I became stronger?
 code 10110 #Stats description
 {
 Well, you don't instantly become stronger even
-when you level up. You have to click on the Status
-Window icon on the bottom of the screen, or
-press the shortcut key "<color=fdb602>C</color>". Then, you will see the
-<color=fdb602>Character Status Window </color>on the screen.
+when you level up. You have to click on the
+Status Window icon on the bottom of the screen,
+or press the shortcut key "<color=fdb602>C</color>". Then, you will see
+the <color=fdb602>Character Status Window </color>on the screen.
 
 In the center of the status window, there are
 sections such as <color=fdb602>Strength</color>, <color=fdb602>Dexterity</color>, <color=fdb602>Health</color>, and
@@ -8022,13 +8034,13 @@ code 10120 #Continued description
 {
 You need to remember that how much one stat
 point affects the character varies according to
-the character's class. Even if same number of
-stat points are put in same stat, the actual
-effect on the characters may vary.
+the character's class. Even if same number of stat
+points are put in same stat, the actual effect on
+the characters may vary.
 
-Also, it is very difficult to retrieve stat points
-once you distribute them. You need to spend them
-with caution.
+Also, it is very difficult to retrieve stat points once
+you distribute them. You need to spend them with
+caution.
 
 
 }

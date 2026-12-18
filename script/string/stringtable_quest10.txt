@@ -97,8 +97,8 @@ You've gathered all the feathers of Eliaden.
 
 code 210
 {
-You've gathered <COUNT2>/30 fistful of Thunderbulls's light
-dust.
+You've gathered <COUNT2>/30 fistful of Thunderbulls's
+light dust.
 }
 
 code 211
@@ -557,19 +557,19 @@ Sounds like he screwed you. So what?
 
 code 10100
 {
-Do not test my patience. You will do my bidding. 
-I will not hear any argument. You must find the 
-contract I signed so long ago. It was taken and 
-ripped into three pieces by Abaddon's servants. 
-I have not found them, but you may succeed, for 
-Abaddon has not shielded the fragments from 
-your sight as he has from mine. 
+Do not test my patience. You will do my bidding. I
+will not hear any argument. You must find the
+contract I signed so long ago. It was taken and
+ripped into three pieces by Abaddon's servants. I
+have not found them, but you may succeed, for
+Abaddon has not shielded the fragments from
+your sight as he has from mine.
 
-Put the three pieces together. You must do that 
-first. Then, you must take the assembled 
-contract to the Fire Pot of Hell in the Chamber 
-of Fire. I am dangerous to refuse, but I can also 
-be generous to those who offer their help.  
+Put the three pieces together. You must do that
+first. Then, you must take the assembled contract
+to the Fire Pot of Hell in the Chamber of Fire. I am
+dangerous to refuse, but I can also be generous
+to those who offer their help.
 
 
 
@@ -591,27 +591,27 @@ Good. Then listen to me carefully. I don't want
 you dying in there. I would have to find another
 fool like you to do this, and I am losing patience
 with you already. If I had to deal with others of
-your sort, I am certain I would simply boil and
-eat them.
+your sort, I am certain I would simply boil and eat
+them.
 
 I have learned this much, though it came at the
 cost of more of your kind. Perhaps you will be the
 first to succeed. Listen then. There are three
-monsters called Looper, Bellita, and Adonion. Each
-has a piece of the contract. They will not simply
-hand you the pieces, however. You will have to pry
-it from their stiffened, dead claws. And they will
-show you no mercy.
+monsters called Looper, Bellita, and Adonion.
+Each has a piece of the contract. They will not
+simply hand you the pieces, however. You will
+have to pry it from their stiffened, dead claws.
+And they will show you no mercy.
 
-Take the contract, when you have all three pieces
-and find the Chamber of Fire. Be wary. South of
-this location are four chambers of identical
-appearance. Only one is the true Chamber of Fire,
-and even I do now know which it is. Look for the
-fire pots and seek the middle one. If you find it,
-then you can destroy the contract. Only the real
-Pot of Fire can destroy the contract, so do not
-fail.
+Take the contract, when you have all three
+pieces and find the Chamber of Fire. Be wary.
+South of this location are four chambers of
+identical appearance. Only one is the true
+Chamber of Fire, and even I do now know which
+it is. Look for the fire pots and seek the middle
+one. If you find it, then you can destroy the
+contract. Only the real Pot of Fire can destroy
+the contract, so do not fail.
 }
 
 code 10120
@@ -752,7 +752,8 @@ I can't believe I actually killed it.
 
 code 110
 {
-Make room. Make room. You're carrying too much.
+Make room. Make room. You're carrying too
+much.
 }
 
 code 201
@@ -1020,7 +1021,8 @@ Talk is cheap. Hand it over.
 
 code 10022
 {
-You might have been hotsh*t once, but now? Bah.
+You might have been hotsh*t once, but now?
+Bah.
 }
 
 code 10030
@@ -1462,9 +1464,9 @@ Bah. I think I'll come back later.
 
 code 20020
 {
-My advice? Be prepared like you've never prepared
-before. Avalon is a nightmare, and you're about to
-walk into it with your eyes open.
+My advice? Be prepared like you've never
+prepared before. Avalon is a nightmare, and
+you're about to walk into it with your eyes open.
 }
 
 </cate>
@@ -1541,8 +1543,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -1628,8 +1630,8 @@ Hey not bad. Getting better. Ok, I'm off.
 
 code 10110
 {
-Do not return to me. Take the thingy... um, the 
-specimen and the recon, um, information back to, 
+Do not return to me. Take the thingy... um, the
+specimen and the recon, um, information back to,
 you know... Baron.
 
 Farewell, brother. Um... watch your back.
@@ -1645,7 +1647,7 @@ code 12000
 {
 What, you've lost the letter?
 
-Are you sure you're a White Blade and not a total 
+Are you sure you're a White Blade and not a total
 dumsh*t?
 }
 
@@ -2228,7 +2230,8 @@ way of the Augur to know what you seek.
 
 code 10001
 {
-Whatever you say. I'm all ears...er, and heart. OK?
+Whatever you say. I'm all ears...er, and heart.
+OK?
 }
 
 code 10010
@@ -2389,8 +2392,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -2967,7 +2970,8 @@ determine that 100 is the number that must die.
 
 code 10001
 {
-I'm eager to go, heh, kill those Eager Hand freaks.
+I'm eager to go, heh, kill those Eager Hand
+freaks.
 }
 
 code 10002

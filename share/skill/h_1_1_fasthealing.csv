@@ -10,7 +10,7 @@ Target,2
 AvailFlag,0
 IconIndex,803
 IconPosX,0
-IconPosY,5
+IconPosY,3
 IconTabIndex,1
 Description,모든 무기\ 상대방의 HP회복력을 일정시간 동안 상승시켜 준다.
 ActionType,PREPARE

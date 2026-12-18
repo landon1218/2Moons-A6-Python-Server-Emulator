@@ -7,9 +7,9 @@ code 1
 
 code 2
 {
-Prove your mastery over Python Castle's dread lords.
-Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
-then return to the Rebirth Master to claim your
+Prove your mastery over Python Castle's dread
+lords. Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil, then
+return to the Rebirth Master to claim your
 class-specific Lv. 130 Ascendant Wings.
 }
 
@@ -31,9 +31,9 @@ code 1
 
 code 2
 {
-Prove your mastery over Python Castle's dread lords.
-Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
-then return to the Rebirth Master to claim your
+Prove your mastery over Python Castle's dread
+lords. Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil, then
+return to the Rebirth Master to claim your
 class-specific Lv. 130 Ascendant Wings.
 }
 

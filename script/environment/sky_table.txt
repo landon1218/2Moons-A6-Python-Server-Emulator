@@ -9,3 +9,6 @@ INDEX,SKYTEX,CLOUDTEX,FLARE,DESC
 7,Environment/Sky/sky_dead.dds,Environment/Sky/cloud02.dds,7,DEADFRONT
 8,Environment/Sky/sky_pilgrimage_01.dds,Environment/Sky/cloud_pilgrimage_01.dds,7,pilgrimage1
 9,Environment/Sky/sky_pilgrimage_02.dds,Environment/Sky/cloud_pilgrimage_02.dds,7,pilgrimage2
+10,Environment/Sky/sky_death_land.dds,Environment/Sky/cloud02.dds,7,DEATHLAND
+11,Environment/Sky/sky_pilgrimage_01_fog.dds,Environment/Sky/cloud_pilgrimage_01.dds,7,pilgrimage1fog
+12,Environment/Sky/sky_pilgrimage_02_fog.dds,Environment/Sky/cloud_pilgrimage_02.dds,7,pilgrimage2fog

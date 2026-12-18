@@ -11,7 +11,7 @@ AvailFlag,0
 IconIndex,604
 IconPosX,0
 IconPosY,3
-IconTabIndex,1
+IconTabIndex,4
 Description,모든 무기\ 불의 힘을 가진 셀라임을 소환한다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

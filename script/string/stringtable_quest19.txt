@@ -1063,9 +1063,8 @@ Well, at the moment, I haven't a clue.
 
 code 10100 #issue dialogue2
 {
-Ah.. right. It's written in a special Incar
-passcode, so you would not have been able to read
-it.
+Ah.. right. It's written in a special Incar passcode,
+so you would not have been able to read it.
 }
 
 code 10101 #accept issue dialogue 2
@@ -1082,20 +1081,20 @@ that they would gladly sacrifice their spirits.
 
 code 12000 #issue dialogue3
 {
-This inquiry journal contains much information.
-It includes details of the Aquirai history, and the
-story of how it fell into ruins - of the epic
-struggle between the Aquirai race and the minions
-of Abaddon. But why did they fail? That is still a
+This inquiry journal contains much information. It
+includes details of the Aquirai history, and the
+story of how it fell into ruins - of the epic struggle
+between the Aquirai race and the minions of
+Abaddon. But why did they fail? That is still a
 mystery. They were once powerful - seemingly
 invincible, yet now they are no more.
 
 But the forces of evil that defeated them still
 remain, and they appear to be growing stronger
 still. I can see disaster in the making, and I know
-there is little time to respond. This is not the
-time to consider and ponder history. This is a
-time when action is required, so we must act now!
+there is little time to respond. This is not the time
+to consider and ponder history. This is a time
+when action is required, so we must act now!
 
 
 }
@@ -1140,10 +1139,10 @@ Sure. One magical stone, coming up.
 code 12020 #reject dialogue
 {
 Ah... I overcame my distaste at your presence
-because Coerth seemed to have confidence in you,
-but apparently my first instinct was correct. You
-are craven and useless. Think about it. Do you
-want to amount to something, or remain a
+because Coerth seemed to have confidence in
+you, but apparently my first instinct was correct.
+You are craven and useless. Think about it. Do
+you want to amount to something, or remain a
 coward?
 
 Come back if you change your mind, but hurry. I
@@ -1564,8 +1563,8 @@ to receive the reward.
 
 code 2000 #dialogue if item is lost Carmen
 {
-What are you doing here! You haven't gone back to
-see Mystra?
+What are you doing here! You haven't gone back
+to see Mystra?
 Please deliver the Magical Stone of Soul to
 Mystra. You haven't lost it, have you?
 
@@ -4169,11 +4168,11 @@ code 500 #exchange completion message
 
 code 1100 #Insufficient inventory dialogue
 {
-Your bag is full, so I can't give this reward to
-you. Please empty your inventory and come back.
+Your bag is full, so I can't give this reward to you.
+Please empty your inventory and come back.
 
-<color=fdb602>[You need at least 1 space empty in the </color> <color=fdb602>inventory
-in order to receive the reward.]</color>
+<color=fdb602>[You need at least 1 space empty in the </color>
+<color=fdb602>inventory in order to receive the reward.]</color>
 }
 
 code 10000 #issue dialogue
@@ -4351,10 +4350,10 @@ Yes, I will upgrade it.
 code 15000 #Insufficient item for upgrade
 {
 Hmm. It seems like I can't upgrade it right now.
-You need certain preparation for upgrading your 
+You need certain preparation for upgrading your
 mount.
 
-<color=ff8040>[In order to upgrade your mount, you must have  </color>
+<color=ff8040>[In order to upgrade your mount, you must have </color>
 <color=ff8040>an existing mount (Equus Special, Sylphid </color>
 <color=ff8040>Special, or Ventus Special) and the Seal of </color>
 <color=ff8040>Growth in your inventory.</color>
@@ -4489,10 +4488,10 @@ Yes, I will upgrade it.
 code 15000 #Insufficient item for upgrade
 {
 Hmm. It seems like I can't upgrade it right now.
-You need certain preparation for upgrading your 
+You need certain preparation for upgrading your
 mount.
 
-<color=ff8040>[In order to upgrade your mount, you must have  </color>
+<color=ff8040>[In order to upgrade your mount, you must have </color>
 <color=ff8040>an existing mount (Equus Special, Sylphid </color>
 <color=ff8040>Special, or Ventus Special) and the Seal of </color>
 <color=ff8040>Growth in your inventory.</color>

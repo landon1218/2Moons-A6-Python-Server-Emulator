@@ -1,5 +1,5 @@
 Creature,RIDER,,,,,,,,,,,,,
-Index,24,,,,,,,,,,,,,
+Index,204,,,,,,,,,,,,,
 Skeleton,Character\HIL.skel,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime

@@ -1,0 +1,6797 @@
+<cate> 24500
+
+code 1
+{
+[Lv.1] The Purification of Braiken
+}
+
+code 2
+{
+<color=c1c1ff><font=4>The Purification of Braiken</color></font>
+The magicians of the Incar Order are holding a
+ritual at Braiken Castle to cleanse the land of the
+otherworldly contamination. Carmen sent me to
+Axion, the smith of the castle.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Purification of Braiken</color></font>
+The magicians of the Incar Order are holding a ritual at
+Braiken Castle to cleanse the land of the otherworldly
+contamination. Carmen sent me to Axion, the smith of the
+castle.
+}
+</cate>
+
+<cate> 24501
+
+code 11
+{
+The Purification of Braiken
+}
+
+code 12
+{
+<color=c1c1ff><font=4>The Purification of Braiken</color></font>
+Carmen told you about the purification ritual at Braiken
+Castle. <color=fdb602>Axion</color> knows more about it.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Speak with Axion.
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>25 EXP</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Purification of Braiken</color></font>
+The magicians of the Incar Order are holding a ritual at
+Braiken Castle to cleanse the land of the otherworldly
+contamination. Carmen sent me to Axion, the smith of the
+castle.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>1</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Good day, traveler. I help those who want to
+take part in the purification of Braiken. Is this
+your first time here?
+}
+
+code 10001
+{
+Yes. What is the purification about?
+}
+
+code 10002
+{
+I'm sorry, but I'm busy.
+}
+
+code 10010
+{
+When the Grand Fall came, the demons of the
+Otherworld poisoned the land around <color=fdb602>Braiken</color>
+<color=fdb602>Castle</color>. The magicians of the Incar Order and
+the Blue Knights have begun to cleanse it, and
+they need every hand. <color=fdb602>Axion</color>, our smith, equips
+the volunteers and can tell you more.
+}
+
+code 10011
+{
+I'm on my way.
+}
+
+code 10020
+{
+I understand if you're busy.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Have you seen Axion? You will find the forge
+inside the castle.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Carmen sent you? Then you want to help with
+the ritual. I have forged weapons in Braiken
+Castle for a long time, and I have seen many
+leave through its gates. Their cause is good, but
+the beasts out there don't care about that. Be
+careful.
+}
+
+code 20001
+{
+Thank you for the advice.
+}
+</cate>
+
+<cate> 24502
+
+code 11
+{
+Equipment for a Volunteer
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Equipment for a Volunteer</color></font>
+Axion told you how the land is being cleansed. Go to
+<color=fdb602>Avid</color>, who hands out equipment to the volunteers.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Speak with Avid.
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>30 EXP</color>
+<color=00ff00>Azure Knight: Valor Pants</color>
+<color=00ff00>Segita Hunter: Rapid Pants</color>
+<color=00ff00>Incar Magician: Breath Pants</color>
+<color=00ff00>Vicious Summoner: Arcane Pants</color>
+<color=00ff00>Segnale: Rose Pants</color>
+<color=00ff00>Bagi Warrior: Spine Pants</color>
+<color=00ff00>Aloken: Meltiria Pants</color>   <font=4> </font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Equipment for a Volunteer</color></font>
+Axion explained the ritual to me. Avid keeps the
+equipment for those who want to help.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>1</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The contamination came with the demons and
+sank into the ground of North Ares. Beasts drink
+from its streams and go mad. Do you want to
+know how we fight it?
+}
+
+code 10001
+{
+What are the magicians doing about it?
+}
+
+code 10002
+{
+I'm not interested in that story.
+}
+
+code 10010
+{
+For a long time nobody dared to leave the
+castle. Then the Incar Order found that some of
+the elemental fairies had survived. With their
+help the magicians cleanse the land, field by
+field, while we keep the beasts away. If you
+want to join, go to the guard <color=fdb602>Avid</color>. There is
+equipment for every volunteer.
+}
+
+code 10011
+{
+I'm on my way.
+}
+
+code 10020
+{
+As you say. Have a good day.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Did you meet Avid? The equipment is simple, but
+it will last for a while.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Axion must have sent you. Welcome! We can
+use everyone who can hold a weapon. Take this
+equipment and wear it with honor.
+}
+
+code 20001
+{
+Thank you. I will do my part.
+}
+</cate>
+
+<cate> 24503
+
+code 11
+{
+Exterminating Spiders
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Exterminating Spiders</color></font>
+The land around Braiken Castle is being restored, but
+Spiders still spread their poison there. Defeat 10 <color=fdb602>Spiders</color>
+in <color=fdb602>North Ares</color> and return to <color=fdb602>Avid</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Spider
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>120 EXP</color>
+<color=00ff00>HP Potion 10 EA</color>
+<color=00ff00>MP Potion 10 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Exterminating Spiders</color></font>
+The purification makes progress, but the Spiders of North
+Ares spread the contamination again. Avid asked me to
+thin them out.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Spider (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Spider: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Avid.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>1</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Thanks to the magicians the fields outside the
+gate are turning green again. But the <color=fdb602>Spiders</color>
+carry the contamination from one place to the
+next and undo our work. Would you defeat 10
+of them in <color=fdb602>North Ares</color>?
+}
+
+code 10001
+{
+Of course, not a problem.
+}
+
+code 10002
+{
+Ugh... I'd rather not touch those things.
+}
+
+code 10010
+{
+Thank you. They are small, but be careful: there
+is poison in them.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I thought you wanted to help us. Come back if
+you change your mind.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+There are still too many Spiders out there.
+Please keep at it.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+I can see fewer Spiders from the wall already.
+We will never be rid of all of them, but this helps
+a lot. Thank you!
+}
+
+code 20001
+{
+I'm glad I could help.
+}
+</cate>
+
+<cate> 24510
+
+code 1
+{
+[Lv.4] Raids on the Stores
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Raids on the Stores</color></font>
+Something attacks the supply camp outside
+Braiken Castle every night. The tracks belong to
+Argamas and Spider Souls. Avid asked me to drive
+them off.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Raids on the Stores</color></font>
+Something attacks the supply camp outside Braiken Castle
+every night. The tracks belong to Argamas and Spider
+Souls. Avid asked me to drive them off.
+}
+</cate>
+
+<cate> 24511
+
+code 11
+{
+Who Raids the Stores?
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Who Raids the Stores?</color></font>
+Beasts break into the supply camp of Braiken Castle at
+night. <color=fdb602>Avid</color> asked you to punish 10 <color=fdb602>Argamas</color> and 5 <color=fdb602>Spider</color>
+<color=fdb602>Souls</color> in <color=fdb602>North Ares</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Argama
+<COUNT2>/5 Spider Soul
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>300 EXP</color>
+<color=00ff00>200 DIL</color>
+<color=00ff00>Knight: Valor Armor</color>
+<color=00ff00>Hunter: Rapid Armor</color>
+<color=00ff00>Magician: Breath Armor</color>
+<color=00ff00>Summoner: Arcane Armor</color>
+<color=00ff00>Segnale: Rose Armor</color>
+<color=00ff00>Bagi Warrior: Spine Armor</color>
+<color=00ff00>Aloken: Meltiria Armor</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Who Raids the Stores?</color></font>
+Something attacks the supply camp outside Braiken Castle
+every night. The tracks belong to Argamas and Spider
+Souls. Avid asked me to drive them off.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Argama (<COUNT1>/10)
+}
+
+code 201
+{
+[Message] Spider Soul (<COUNT2>/5)
+}
+
+code 202
+{
+[Message] Argama: complete.
+}
+
+code 203
+{
+[Message] Spider Soul: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Avid.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>4</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Every night something tears open our stores
+outside the wall. We have lost much of the food
+that was meant for the volunteers. I looked at
+the tracks this morning: they belong to
+<color=fdb602>Argamas</color>, and <color=fdb602>Spider Souls</color> came behind them.
+Hunger drives them, but we can't let them go
+on. Will you teach them to stay away?
+}
+
+code 10001
+{
+Count on me!
+}
+
+code 10002
+{
+Maybe somebody else did it.
+}
+
+code 10010
+{
+Good. 10 <color=fdb602>Argamas</color> and 5 <color=fdb602>Spider Souls</color> should be
+enough. They move in groups, but they don't
+fight together.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+The tracks don't lie. But I can't force you.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+They came again last night. Please defeat a few
+more of them.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+It was quiet last night, for the first time in
+weeks. Well done! Take this as a token of our
+thanks.
+}
+
+code 20001
+{
+It was the right thing to do.
+}
+</cate>
+
+<cate> 24520
+
+code 1
+{
+[Lv.6] The Post of the Blue Knights
+}
+
+code 2
+{
+<color=c1c1ff><font=4>The Post of the Blue Knights</color></font>
+Blue Knight Amor Judius was a legendary Sword
+Master who went missing while fighting the
+otherworldly enemy. Adrian in North Ares follows
+in his footsteps.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Post of the Blue Knights</color></font>
+Blue Knight Amor Judius was a legendary Sword Master
+who went missing while fighting the otherworldly enemy.
+Adrian in North Ares follows in his footsteps.
+}
+</cate>
+
+<cate> 24521
+
+code 11
+{
+Legend of the Blue Knights
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Legend of the Blue Knights</color></font>
+Avid told you to meet the Blue Knight <color=fdb602>Adrian</color> in <color=fdb602>North</color>
+<color=fdb602>Ares</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Speak with Adrian.
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>100 EXP</color>
+<color=00ff00>10 Health Potions</color>
+<color=00ff00>10 Mana Potions</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Legend of the Blue Knights</color></font>
+Blue Knight Amor Judius was a legendary Sword Master
+who went missing while fighting the otherworldly enemy.
+Adrian in North Ares follows in his footsteps.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>6</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Have you heard of the Blue Knights? One of
+them keeps watch in <color=fdb602>North Ares</color>, outside this
+castle. <color=fdb602>Adrian</color> can tell you about the knights,
+and surely has work for you.
+}
+
+code 10001
+{
+That sounds interesting.
+}
+
+code 10002
+{
+I'm sorry, but I'm busy.
+}
+
+code 10010
+{
+Leave through the gate to North Ares; Adrian's
+post is near the road. If you can't find it, open
+the map with M.
+}
+
+code 10011
+{
+I'm on my way.
+}
+
+code 10020
+{
+I understand if you're busy.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Have you met Adrian in North Ares?
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Ah, Avid told me about you. You want to know
+who we are? Our order was founded by Amor
+Judius, the first Blue Knight who earned the title
+of Sword Master. He is no longer with us, but we
+still follow in his footsteps. Thank you for
+listening to me. Here, take something for your
+journey.
+}
+
+code 20001
+{
+Thank you.
+}
+</cate>
+
+<cate> 24522
+
+code 11
+{
+Exterminating Dark Zombies
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Exterminating Dark Zombies</color></font>
+The beasts of North Ares grow stronger every day.
+Defeat 10 <color=fdb602>Dark Zombies</color> and return to <color=fdb602>Adrian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Dark Zombie
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>570 EXP</color>
+<color=00ff00>500 DIL</color>
+<color=00ff00>HP Potion 10EA</color>
+<color=00ff00>MP Potion 10EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Exterminating Dark Zombies</color></font>
+The Blue Knights fight the otherworldly creatures of North
+Ares day and night. I decided to help them.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Dark Zombie (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Dark Zombie: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Adrian.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>6</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The ritual works, I can see the land clearing. But
+the creatures of the Otherworld feel it too, and
+they grow stronger and angrier every day. We
+have held them off so far, but we can never
+rest. Will you help us?
+}
+
+code 10001
+{
+Of course.
+}
+
+code 10002
+{
+I don't want to risk my life.
+}
+
+code 10010
+{
+How brave! Start with the <color=fdb602>Dark Zombies</color>. They
+are more ferocious than anything you have met
+near the castle. Please hunt down <color=fdb602>10 of them</color>.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand, but I can't deny that I feel let
+down.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Have you hunted the Dark Zombies yet? The
+sooner, the better.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Outstanding! I am impressed that you took care
+of them so easily.
+}
+
+code 20001
+{
+It wasn't too difficult.
+}
+</cate>
+
+<cate> 24530
+
+code 1
+{
+[Lv.7] Servants of Darkness
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Servants of Darkness</color></font>
+The Devil Workers of North Ares want to open
+the way for more demons. Adrian asked me to
+stop them and the Lizardmen who guard them.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Servants of Darkness</color></font>
+The Devil Workers of North Ares want to open the way
+for more demons. Adrian asked me to stop them and the
+Lizardmen who guard them.
+}
+</cate>
+
+<cate> 24531
+
+code 11
+{
+Servants of Darkness
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Servants of Darkness</color></font>
+In the far corners of North Ares the <color=fdb602>Devil Workers</color>
+prepare a dark ritual, and Lizardmen guard them. Defeat
+10 <color=fdb602>Devil Workers</color> and 3 <color=fdb602>Lizardmen</color>, then return to <color=fdb602>Adrian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Devil Worker
+<COUNT2>/3 Lizardman
+
+<color=c1c1ff><font=4>Reward</color>  </font>
+<color=00ff00><font=4>1750 EXP</color></font>
+
+<color=00ff00><font=4>Select One: </color></font>
+<color=00ff00><font=4>Knight - Brave Sword (1 Socket), </color></font>
+<color=00ff00><font=4>Grand Sword (1 Socket),</color></font>
+<color=00ff00><font=4>Ruin Mace (1 Socket), </color></font>
+<color=00ff00><font=4>Crush Hammer (1 Socket),</color></font>
+<color=00ff00><font=4>or Patrol Axe (1 Socket)</color></font>
+
+<color=00ff00><font=4>Hunter -  Claw Palkata (1 Socket), </color></font>
+<color=00ff00><font=4>Tiny, or Cannon Cross (1 Socket)</color></font>
+
+<color=00ff00><font=4>Magician - Hermit Stick (1 Socket) or </color></font>
+<color=00ff00><font=4>Grace Cane (1 Socket)</color></font>
+
+<color=00ff00><font=4>Summoner - Grace Cane (1 Socket) or </color></font>
+<color=00ff00><font=4>Mandau (1 Socket)</color></font>
+
+<color=00ff00><font=4>Segnale - Galbaria (1 Socket)</color></font>
+<color=00ff00><font=4>Bagi Warrior - Cestus (1 Socket)</color></font>
+<color=00ff00><font=4>Aloken - Soliderity (1 Socket)</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Servants of Darkness</color></font>
+The Devil Workers of North Ares want to open the way
+for more demons. Adrian asked me to stop them and the
+Lizardmen who guard them.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Devil Worker (<COUNT1>/10)
+}
+
+code 201
+{
+[Message] Lizardman (<COUNT2>/3)
+}
+
+code 202
+{
+[Message] Devil Worker: complete.
+}
+
+code 203
+{
+[Message] Lizardman: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Adrian.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>7</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+We are not the only ones who hold a ritual here.
+Far out in North Ares the <color=fdb602>Devil Workers</color> gather
+at night and call to the Otherworld, and they
+have hired <color=fdb602>Lizardmen</color> to guard them. If they
+succeed, all our work was for nothing. They
+have to be stopped!
+}
+
+code 10001
+{
+You can count on me.
+}
+
+code 10002
+{
+I'm not fighting demons. That's crazy!
+}
+
+code 10010
+{
+Thank you. Defeat <color=fdb602>10 Devil Workers</color> and <color=fdb602>3</color>
+<color=fdb602>Lizardmen</color>. They are formidable enemies, so
+please be careful.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I'm sorry if I asked you for too much. I must
+find someone who is up to this task...
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The Devil Workers still hold their ritual. Please
+stop them as soon as you can.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+You're amazing! That was hard even for us Blue
+Knights. Give me a moment, I have a weapon
+that might be useful for you.
+}
+
+code 20001
+{
+What kind of weapon do you have?
+}
+
+code 21000
+{
+Please select one of the following items:
+}
+
+code 21001
+{
+Brave Sword (One-handed Sword)
+}
+
+code 21002
+{
+Grand Sword (Two-handed Sword)
+}
+
+code 21003
+{
+Ruin Mace (One-handed Bludgeon)
+}
+
+code 21004
+{
+Crush Hammer (Two-handed Bludgeon)
+}
+
+code 21005
+{
+Patrol Axe (Two-handed Axe)
+}
+
+code 22000
+{
+Please select one of the following items:
+}
+
+code 22001
+{
+Claw Palkata (Dagger)
+}
+
+code 22002
+{
+Tiny (Bow)
+}
+
+code 22003
+{
+Cannon Cross (Crossbow)
+}
+
+code 23000
+{
+Please select one of the following items:
+}
+
+code 23001
+{
+Hermit Stick (Wand)
+}
+
+code 23002
+{
+Grace Cane (Staff)
+}
+
+code 24000
+{
+Please select one of the following items:
+}
+
+code 24001
+{
+Grace Cane (Staff)
+}
+
+code 24002
+{
+Mandau (Twin Swords)
+}
+</cate>
+
+<cate> 24540
+
+code 1
+{
+[Lv.12] Spirits of the Den of Norak
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Spirits of the Den of Norak</color></font>
+Many soldiers of Braiken fell in the Den of Norak,
+and their spirits found no rest. Adrian asked me
+to free them.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Spirits of the Den of Norak</color></font>
+Many soldiers of Braiken fell in the Den of Norak, and
+their spirits found no rest. Adrian asked me to free them.
+}
+</cate>
+
+<cate> 24541
+
+code 11
+{
+Liberating Wandering Spirits
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Liberating Wandering Spirits</color></font>
+Adrian asked you to free the spirits in the <color=fdb602>Den of Norak</color>.
+Defeat 15 <color=fdb602>Crude Nightmares</color> there and report to <color=fdb602>Aaron</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/15 Crude Nightmare
+
+<color=c1c1ff><font=4>Reward</color>  </font>
+<color=00ff00><font=4>3300 EXP</color></font>
+
+<color=00ff00><font=4>Select One:</color></font>
+<color=00ff00><font=4>Rhombus</color></font>
+<color=00ff00><font=4>or Pyramid</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Liberating Wandering Spirits</color></font>
+Many soldiers of Braiken fell in the Den of Norak, and
+their spirits found no rest. Adrian asked me to free them.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Crude Nightmare (<COUNT1>/15)
+}
+
+code 202
+{
+[Message] Crude Nightmare: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Aaron.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>12</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+When the Grand Fall broke out, many soldiers of
+Braiken fell in the Den of Norak. Their fear never
+left the place. It took shape, and now <color=fdb602>Crude</color>
+<color=fdb602>Nightmares</color> walk the upper halls. Please help me
+to give them peace.
+}
+
+code 10001
+{
+Okay.
+}
+
+code 10002
+{
+That sounds too difficult.
+}
+
+code 10010
+{
+Thank you. Enter the <color=fdb602>Den of Norak</color> and defeat
+<color=fdb602>15 Crude Nightmares</color>. It is the only way to free
+the souls that are bound there. Then report to
+<color=fdb602>Aaron</color>, who keeps watch in the cave. I'll send
+word that you are coming.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand that you don't feel comfortable
+doing this.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Please defeat the Crude Nightmares in the Den
+of Norak and report to Aaron.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+So you are the one who freed those spirits!
+Adrian told me about you. I hope the dead can
+rest in peace now. Please take this small token
+of our appreciation.
+}
+
+code 20001
+{
+Thank you.
+}
+
+code 21000
+{
+Which reward would you like to choose?
+}
+
+code 21001
+{
+Rhombus (Short/Long-ranged Attack Strength 
+Bonus Socket Item)
+}
+
+code 21002
+{
+Pyramid (Magic Attack Strength Bonus Socket 
+Item)
+}
+</cate>
+
+<cate> 24550
+
+code 1
+{
+[Lv.15] The Fallen Watch Post
+}
+
+code 2
+{
+<color=c1c1ff><font=4>The Fallen Watch Post</color></font>
+The Blue Knight Damoth commanded a watch post
+in the Den of Norak. It fell, and now Yetarians
+hold it. Aaron wants to win it back.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Fallen Watch Post</color></font>
+The Blue Knight Damoth commanded a watch post in the
+Den of Norak. It fell, and now Yetarians hold it. Aaron
+wants to win it back.
+}
+</cate>
+
+<cate> 24551
+
+code 11
+{
+The Fallen Watch Post
+}
+
+code 12
+{
+<color=c1c1ff><font=4>The Fallen Watch Post</color></font>
+Aaron told you about Damoth's watch post in the Den of
+Norak. Defeat 10 <color=fdb602>Yetarians</color> there and return.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Yetarian
+
+<color=c1c1ff><font=4>Reward</color>  </font>
+<color=00ff00><font=4>3750 EXP</color></font>
+
+<color=00ff00><font=4>Knight: East Saber +1 (1 Socket), </color></font>
+<color=00ff00><font=4>Death Flail +1 (1 Socket),</color></font>
+<color=00ff00><font=4>or Brass Axe +1 (1 Socket)</color></font>
+
+<color=00ff00><font=4>Hunter: Stiletto +1 (1 Socket), </color></font>
+<color=00ff00><font=4>Arachni +1 (1 Socket),</color></font>
+<color=00ff00><font=4>or Sniper Eye +1 (1 Socket)</color></font>
+
+<color=00ff00><font=4>Magician: Marble Chapter +1 (1 Socket) or </color></font>
+<color=00ff00><font=4>Sage Step +1 (1 Socket),</color></font>
+<color=00ff00><font=4>Summoner: Sage Step +1 (1 Socket) or </color></font>
+<color=00ff00><font=4>Kashtan +1 (1 Socket)</color></font>
+<color=00ff00><font=4>Segnale: Kerev +1 (+1 Socket)</color></font>
+<color=00ff00><font=4>Bagi Warrior: Slugger +1 (+1 Socket)</color></font>
+<color=00ff00><font=4>Aloken: Glave +1 (+1 Socket)</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Fallen Watch Post</color></font>
+The Blue Knight Damoth commanded a watch post in the
+Den of Norak. It fell, and now Yetarians hold it. Aaron
+wants to win it back.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Yetarian (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Yetarian: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Aaron.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>15</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The Blue Knights once kept a watch post down
+here, and my old friend Damoth was its captain.
+The <color=fdb602>Yetarians</color> stormed it in a single night and
+have lived in its halls ever since. I want it back.
+Will you help me?
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+No, this sounds too difficult.
+}
+
+code 10010
+{
+Thank you so much. Defeat <color=fdb602>10 Yetarians</color> in this
+cave. Once there are fewer of them, we can
+search the post.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand that this is too difficult for you.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The Yetarians still hold the post. Please hurry.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Outstanding! My people are already on their
+way to the post. Now, I have something useful
+for you.
+}
+
+code 20001
+{
+Thank you.
+}
+
+code 21000
+{
+Please pick one.
+}
+
+code 21001
+{
+East Saber +1
+}
+
+code 21002
+{
+Death Flail +1
+}
+
+code 21003
+{
+Brass Axe +1
+}
+
+code 22000
+{
+Please pick one.
+}
+
+code 22001
+{
+Stiletto +1 (Dagger)
+}
+
+code 22002
+{
+Arachni +1
+}
+
+code 23000
+{
+Please pick one.
+}
+
+code 23001
+{
+Marble Chapter +1 (Wand)
+}
+
+code 23002
+{
+Sage Step +1  (Staff)
+}
+
+code 24000
+{
+Please pick one.
+}
+
+code 24001
+{
+Sage Step +1  (Staff)
+}
+
+code 24002
+{
+Kashtan +1  (Twin Swords)
+}
+</cate>
+
+<cate> 24552
+
+code 11
+{
+Honoring a Brave Comrade
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Honoring a Brave Comrade</color></font>
+Damoth's seal is still in the Den of Norak. Take the <color=fdb602>Seal of</color>
+<color=fdb602>the Blue Knights</color> from one of the <color=fdb602>Yetarian Bows</color> and bring
+it to <color=fdb602>Avid</color> in Braiken Castle.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Seal of the Blue Knights
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>4800 EXP</color>
+<color=00ff00>Large HP Potion 10EA</color>
+<color=00ff00>Large MP Potion 10EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Honoring a Brave Comrade</color></font>
+The watch post was empty: the Yetarian Bows carried
+everything away. Aaron asked me to find Damoth's seal
+and to bring it home to Braiken Castle.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Seal of the Blue Knights (<COUNT1>/1)
+}
+
+code 202
+{
+[Message] Seal of the Blue Knights: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Avid.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>16</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+We searched the post, but there was nothing
+left of Damoth. The <color=fdb602>Yetarian Bows</color> carried it all
+away as loot. Every captain of the Blue Knights
+wears a seal, and his belongs in the hall of
+Braiken Castle, not in this hole. Will you find it?
+}
+
+code 10001
+{
+Of course, I'll do my best.
+}
+
+code 10002
+{
+That's impossible.
+}
+
+code 10010
+{
+Thank you. I don't know which of the <color=fdb602>Yetarian</color>
+<color=fdb602>Bows</color> has it, so you may have to fight a few.
+When you have the seal, bring it to <color=fdb602>Avid</color> in
+<color=fdb602>Braiken Castle</color>. Avid served under Damoth.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand. Sigh... Where can I find someone
+who can help me?
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+One of the Yetarian Bows must have the seal.
+Please bring it to Avid in Braiken Castle.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+That is Damoth's seal! I never thought I would
+see it again. It will hang in the hall, next to the
+names of the others. Thank you, also in his
+name.
+}
+
+code 20001
+{
+I'm just glad to help.
+}
+</cate>
+
+<cate> 24560
+
+code 1
+{
+[Lv.17] Endless Circle of Corruption
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Endless Circle of Corruption</color></font>
+As long as the Den of Norak is full of corrupted
+creatures, the darkness in its depths grows.
+Manthalena asked me to break the circle.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Endless Circle of Corruption</color></font>
+As long as the Den of Norak is full of corrupted creatures,
+the darkness in its depths grows. Manthalena asked me
+to break the circle.
+}
+</cate>
+
+<cate> 24561
+
+code 11
+{
+Endless Circle of Corruption
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Endless Circle of Corruption</color></font>
+Something in the depths of the Den of Norak calls the
+creatures there. Defeat 10 <color=fdb602>Yetarians</color> and 10 <color=fdb602>Yetarian</color>
+<color=fdb602>Bows</color> and return to <color=fdb602>Manthalena</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Yetarian
+<COUNT2>/10 Yetarian Bow
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>3100 EXP</color>
+<color=00ff00>1000 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Endless Circle of Corruption</color></font>
+As long as the Den of Norak is full of corrupted creatures,
+the darkness in its depths grows. Manthalena asked me
+to break the circle.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Yetarian (<COUNT1>/10)
+}
+
+code 201
+{
+[Message] Yetarian Bow (<COUNT2>/10)
+}
+
+code 202
+{
+[Message] Yetarian: complete.
+}
+
+code 203
+{
+[Message] Yetarian Bow: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Manthalena.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>17</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The Yetarians did not come on their own.
+Something in the depths of this den calls them
+and feeds on those who die here, be they men
+or beasts. The more of them walk these halls,
+the stronger it becomes, and the more will
+follow. This circle has to be broken. Will you
+help?
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+No, it sounds too difficult.
+}
+
+code 10010
+{
+Thank you so much. I know it wasn't an easy
+decision. Please defeat <color=fdb602>10 Yetarians</color> and <color=fdb602>10</color>
+<color=fdb602>Yetarian Bows</color>.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand. That's alright, I'll ask someone
+else.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The circle isn't broken yet. I can still feel it.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+It has become quieter down there. Can you
+hear it? Thank you. You have done more for
+Braiken than you know.
+}
+
+code 20001
+{
+I'm glad to hear that.
+}
+</cate>
+
+<cate> 24900
+
+code 1
+{
+[Lv.2] Spider Venom
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Spider Venom</color></font>
+No matter how many Spiders we defeat, more of
+them come. The magicians need Spider Venom to
+find a cure for the land.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Spider Venom</color></font>
+No matter how many Spiders we defeat, more of them
+come. The magicians need Spider Venom to find a cure for
+the land.
+}
+</cate>
+
+<cate> 24901
+
+code 11
+{
+Spider Venom
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Spider Venom</color></font>
+The Incar magicians want to study the poison of the
+Spiders. Collect 10 <color=fdb602>Spider Venom</color> from <color=fdb602>Spiders</color> in North
+Ares and bring them to <color=fdb602>Avid</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Spider Venom
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>120 EXP</color>
+
+<color=00ff00>Knight - Valor Boots, Valor Gloves</color>
+<color=00ff00>Hunter - Rapid Boots, Rapid Gloves</color>
+<color=00ff00>Magician - Breath Boots, Breath Gloves</color>
+<color=00ff00>Summoner - Arcane Boots, Arcane Gloves</color>
+<color=00ff00>Segnale - Rose Boots, Rose Gloves</color>
+<color=00ff00>Bagi Warrior - Spine Boots and Spine Gloves</color>
+<color=00ff00>Aloken - Meltiria Boots and Meltiria Gloves</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Spider Venom</color></font>
+No matter how many Spiders we defeat, more of them
+come. The magicians need Spider Venom to find a cure for
+the land.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Spider Venom (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Spider Venom: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Avid.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>2</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The Spiders multiply faster than we can fight
+them, and the ground they touch goes bad
+again. The magicians want to find a remedy, but
+they need <color=fdb602>Spider Venom</color> for that. Can you bring
+me 10 of them?
+}
+
+code 10001
+{
+I'll be right back.
+}
+
+code 10002
+{
+I don't want to touch those gross creatures!
+}
+
+code 10010
+{
+Thank you. You find the <color=fdb602>Spiders</color> in <color=fdb602>North Ares</color>,
+not far from the gate. Don't get any of it on
+your skin.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand. I'll ask someone else.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+That isn't enough yet. The magicians need 10
+Spider Venom.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Excellent! That will keep the magicians busy for
+a while. I know it wasn't pleasant. Please take
+this.
+}
+
+code 20001
+{
+I'm just glad to help.
+}
+</cate>
+
+<cate> 24910
+
+code 1
+{
+[Lv.4] Soul Silk
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Soul Silk</color></font>
+The beasts keep coming back to the stores. The
+magicians know a ward that keeps them away,
+but they need Soul Silk for it.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Soul Silk</color></font>
+The beasts keep coming back to the stores. The
+magicians know a ward that keeps them away, but they
+need Soul Silk for it.
+}
+</cate>
+
+<cate> 24911
+
+code 11
+{
+Soul Silk
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Soul Silk</color></font>
+The magicians can weave a ward against the beasts from
+Soul Silk. Collect 10 <color=fdb602>Soul Silk</color> from <color=fdb602>Spider Souls</color> in North
+Ares and bring them to <color=fdb602>Avid</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Soul Silk
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>300 EXP</color>
+
+<color=00ff00>Knight - Valor Helmet</color>
+<color=00ff00>Hunter - Rapid Helmet</color>
+<color=00ff00>Magician - Breath Helmet</color>
+<color=00ff00>Summoner - Arcane Helmet</color>
+<color=00ff00>Segnale - Rose Helmet</color>
+<color=00ff00>Bagi Warrior - Spine Helmet</color>
+<color=00ff00>Aloken - Meltiria Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Soul Silk</color></font>
+The beasts keep coming back to the stores. The
+magicians know a ward that keeps them away, but they
+need Soul Silk for it.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Soul Silk (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Soul Silk: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Avid.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>4</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+We can't fight the beasts every night. The
+magicians say they can put a ward around the
+stores, but they need <color=fdb602>Soul Silk</color>. Only the <color=fdb602>Spider</color>
+<color=fdb602>Souls</color> have it. Will you collect 10 of them for us?
+}
+
+code 10001
+{
+Okay, where do I find them?
+}
+
+code 10002
+{
+No, that sounds too dangerous.
+}
+
+code 10010
+{
+The <color=fdb602>Spider Souls</color> live in <color=fdb602>North Ares</color>, farther from
+the gate than the Argamas. They are stronger
+too, so look after yourself.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand. I'll ask someone else.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+We need 10 Soul Silk for the ward. Please bring
+a few more.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+That is enough for the ward. Tonight the guards
+will sleep for once. Please take this with our
+thanks!
+}
+
+code 20001
+{
+Thank you.
+}
+</cate>
+
+<cate> 24920
+
+code 1
+{
+[Lv.8] Corrupt Darkness
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Corrupt Darkness</color></font>
+When the Dimensional Gate closed, many of
+Karon's creatures were left behind. The
+Langramas are among them. Adrian asked me to
+fight them.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Corrupt Darkness</color></font>
+When the Dimensional Gate closed, many of Karon's
+creatures were left behind. The Langramas are among
+them. Adrian asked me to fight them.
+}
+</cate>
+
+<cate> 24921
+
+code 11
+{
+Corrupt Darkness
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Corrupt Darkness</color></font>
+The Langramas of North Ares attack everybody who
+works on the purification. Defeat 10 <color=fdb602>Langramas</color> and
+return to <color=fdb602>Adrian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Langrama
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>570 EXP</color>
+<color=00ff00>Knight : Valor Helmet</color>
+<color=00ff00>Hunter : Rapid Helmet</color>
+<color=00ff00>Magician : Breath Helmet</color>
+<color=00ff00>Summoner : Arcane Helmet</color>
+<color=00ff00>Segnale : Rose Helmet</color>
+<color=00ff00>Bagi : Spine Helmet</color>
+<color=00ff00>Aloken : Meltiria Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Corrupt Darkness</color></font>
+When the Dimensional Gate closed, many of Karon's
+creatures were left behind. The Langramas are among
+them. Adrian asked me to fight them.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Langrama (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Langrama: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Adrian.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>8</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Centuries ago Karon led his army of demons
+through the Dimensional Gate. The gate closed
+before he reached his goal, but many of his
+creatures were left behind, and they bring
+chaos wherever they go. Among them are the
+<color=fdb602>Langramas</color>. They attack the magicians at their
+work.
+}
+
+code 10001
+{
+I see. I want to help.
+}
+
+code 10002
+{
+Demons? I'm scared!
+}
+
+code 10010
+{
+Thank you. The Langramas roam <color=fdb602>North Ares</color>.
+Please defeat <color=fdb602>10 of them</color> and come back to me.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand your fears. I'm sorry if I asked too
+much.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The Langramas still attack our people. Please
+don't give up.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+The magicians tell me they can work in peace
+again. I couldn't be happier. Please take this
+with my thanks.
+}
+
+code 20001
+{
+I'm just glad to help.
+}
+</cate>
+
+<cate> 24930
+
+code 1
+{
+[Lv.9] Shadow Summon Ritual
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Shadow Summon Ritual</color></font>
+The Devil Workers have not given up. Without
+their scrolls they can't go on with the ritual.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Shadow Summon Ritual</color></font>
+The Devil Workers have not given up. Without their
+scrolls they can't go on with the ritual.
+}
+</cate>
+
+<cate> 24931
+
+code 11
+{
+Shadow Summon Ritual
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Shadow Summon Ritual</color></font>
+The Devil Workers summon demons with Otherworld
+Summon Scrolls. Take 10 <color=fdb602>Otherworld Summon Scrolls</color> from
+<color=fdb602>Devil Workers</color> in North Ares and bring them to <color=fdb602>Adrian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Otherworld Summon Scroll
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>1250 EXP</color>
+<color=00ff00>1000 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Shadow Summon Ritual</color></font>
+The Devil Workers have not given up. Without their
+scrolls they can't go on with the ritual.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Otherworld Summon Scroll (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Otherworld Summon Scroll: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Adrian.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>9</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The Devil Workers are at it again. My scouts
+found out how they do it: they use <color=fdb602>Otherworld</color>
+<color=fdb602>Summon Scrolls</color>. If we take those away, their
+ritual is over, at least for a while. Will you collect
+10 of them?
+}
+
+code 10001
+{
+Not a problem.
+}
+
+code 10002
+{
+I don't want to go near them!
+}
+
+code 10010
+{
+I knew you'd help us. Almost every one of the
+<color=fdb602>Devil Workers</color> carries such a scroll.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand that this is too difficult for you.
+I'll ask someone else.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+This isn't enough to stop the ritual. Please take
+more scrolls from the Devil Workers.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Excellent! These will burn tonight. The Devil
+Workers won't summon anything for a long time.
+Thank you again!
+}
+
+code 20001
+{
+I'm just glad to help.
+}
+</cate>
+
+<cate> 24940
+
+code 1
+{
+[Lv.16] Corrupt Arrowhead
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Corrupt Arrowhead</color></font>
+The arrows of the Yetarian Bows carry the
+contamination of the Otherworld. Aaron needs
+their heads to make an antidote.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Corrupt Arrowhead</color></font>
+The arrows of the Yetarian Bows carry the contamination
+of the Otherworld. Aaron needs their heads to make an
+antidote.
+}
+</cate>
+
+<cate> 24941
+
+code 11
+{
+Corrupt Arrowhead
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Corrupt Arrowhead</color></font>
+The Yetarian Bows shoot with poisoned arrows. Collect 15
+<color=fdb602>Corrupt Arrowheads</color> from <color=fdb602>Yetarian Bows</color> in the Den of
+Norak and bring them to <color=fdb602>Aaron</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/15 Corrupt Arrowhead
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>3,000 EXP</color>
+<color=00ff00>Select One: Bone Gold Ring or Bone Indigo Ring</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Corrupt Arrowhead</color></font>
+The arrows of the Yetarian Bows carry the contamination
+of the Otherworld. Aaron needs their heads to make an
+antidote.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Corrupt Arrowhead (<COUNT1>/15)
+}
+
+code 202
+{
+[Message] Corrupt Arrowhead: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Aaron.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>16</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Three of my scouts are lying in the camp with
+fever. The <color=fdb602>Yetarian Bows</color> dip their arrows in
+something that burns in the blood. I need 15
+<color=fdb602>Corrupt Arrowheads</color>, then the magicians can
+make an antidote.
+}
+
+code 10001
+{
+Okay.
+}
+
+code 10002
+{
+No, this sounds too difficult.
+}
+
+code 10010
+{
+Good, I knew you'd agree. Keep out of their line
+of fire, and I'll reward you well for your work.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+Why are you a coward all of a sudden? I'm
+disappointed in you.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+This isn't enough. Please bring more Corrupt
+Arrowheads.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+You are very reliable, my friend. This will save
+lives. I'd like to reward you with a ring. I hope it
+will be useful for you.
+}
+
+code 20001
+{
+Thank you.
+}
+
+code 21000
+{
+Which ring would you like to have?
+}
+
+code 21001
+{
+Bone Gold Ring 
+(Short/Long-ranged Attack Strength Bonus)
+}
+
+code 21002
+{
+Bone Indigo Ring (Magic Attack Strength Bonus)
+}
+</cate>
+
+<cate> 25500
+
+code 1
+{
+[Lv.1] The Purification of Loa
+}
+
+code 2
+{
+<color=c1c1ff><font=4>The Purification of Loa</color></font>
+The magicians of the Incar Order are holding a
+ritual at Loa Castle to cleanse the land of the
+otherworldly contamination. Isadora sent me to
+Pablos, the smith of the castle.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Purification of Loa</color></font>
+The magicians of the Incar Order are holding a ritual at
+Loa Castle to cleanse the land of the otherworldly
+contamination. Isadora sent me to Pablos, the smith of
+the castle.
+}
+</cate>
+
+<cate> 25501
+
+code 11
+{
+The Purification of Loa
+}
+
+code 12
+{
+<color=c1c1ff><font=4>The Purification of Loa</color></font>
+Isadora told you about the purification ritual at Loa
+Castle. <color=fdb602>Pablos</color> knows more about it.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Speak with Pablos.
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>25 EXP</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Purification of Loa</color></font>
+The magicians of the Incar Order are holding a ritual at
+Loa Castle to cleanse the land of the otherworldly
+contamination. Isadora sent me to Pablos, the smith of
+the castle.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>1</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Good day, traveler. I help those who want to
+take part in the purification of Loa. Is this your
+first time here?
+}
+
+code 10001
+{
+Yes. What is the purification about?
+}
+
+code 10002
+{
+I'm sorry, but I'm busy.
+}
+
+code 10010
+{
+When the Grand Fall came, the demons of the
+Otherworld poisoned the land around <color=fdb602>Loa</color>
+<color=fdb602>Castle</color>. The magicians of the Incar Order and
+the Blue Knights have begun to cleanse it, and
+they need every hand. <color=fdb602>Pablos</color>, our smith, equips
+the volunteers and can tell you more.
+}
+
+code 10011
+{
+I'm on my way.
+}
+
+code 10020
+{
+I understand if you're busy.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Have you seen Pablos? You will find the forge
+inside the castle.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Isadora sent you? Then you want to help with
+the ritual. I have forged weapons in Loa Castle
+for a long time, and I have seen many leave
+through its gates. Their cause is good, but the
+beasts out there don't care about that. Be
+careful.
+}
+
+code 20001
+{
+Thank you for the advice.
+}
+</cate>
+
+<cate> 25502
+
+code 11
+{
+Equipment for a Volunteer
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Equipment for a Volunteer</color></font>
+Pablos told you how the land is being cleansed. Go to
+<color=fdb602>Mighty</color>, who hands out equipment to the volunteers.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Speak with Mighty.
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>30 EXP</color>
+<color=00ff00>Azure Knight: Valor Pants</color>
+<color=00ff00>Segita Hunter: Rapid Pants</color>
+<color=00ff00>Incar Magician: Breath Pants</color>
+<color=00ff00>Vicious Summoner: Arcane Pants</color>
+<color=00ff00>Segnale: Rose Pants</color>
+<color=00ff00>Bagi Warrior: Spine Pants</color>
+<color=00ff00>Aloken: Meltiria Pants</color>   <font=4> </font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Equipment for a Volunteer</color></font>
+Pablos explained the ritual to me. Mighty keeps the
+equipment for those who want to help.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>1</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The contamination came with the demons and
+sank into the ground of North Morte. Beasts
+drink from its streams and go mad. Do you want
+to know how we fight it?
+}
+
+code 10001
+{
+What are the magicians doing about it?
+}
+
+code 10002
+{
+I'm not interested in that story.
+}
+
+code 10010
+{
+For a long time nobody dared to leave the
+castle. Then the Incar Order found that some of
+the elemental fairies had survived. With their
+help the magicians cleanse the land, field by
+field, while we keep the beasts away. If you
+want to join, go to the guard <color=fdb602>Mighty</color>. There is
+equipment for every volunteer.
+}
+
+code 10011
+{
+I'm on my way.
+}
+
+code 10020
+{
+As you say. Have a good day.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Did you meet Mighty? The equipment is simple,
+but it will last for a while.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Pablos must have sent you. Welcome! We can
+use everyone who can hold a weapon. Take this
+equipment and wear it with honor.
+}
+
+code 20001
+{
+Thank you. I will do my part.
+}
+</cate>
+
+<cate> 25503
+
+code 11
+{
+Exterminating Mofas
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Exterminating Mofas</color></font>
+The land around Loa Castle is being restored, but Mofas
+still spread their poison there. Defeat 10 <color=fdb602>Mofas</color> in <color=fdb602>North</color>
+<color=fdb602>Morte</color> and return to <color=fdb602>Mighty</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Mofa
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>120 EXP</color>
+<color=00ff00>HP Potion 10 EA</color>
+<color=00ff00>MP Potion 10 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Exterminating Mofas</color></font>
+The purification makes progress, but the Mofas of North
+Morte spread the contamination again. Mighty asked me
+to thin them out.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Mofa (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Mofa: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Mighty.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>1</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Thanks to the magicians the fields outside the
+gate are turning green again. But the <color=fdb602>Mofas</color>
+carry the contamination from one place to the
+next and undo our work. Would you defeat 10
+of them in <color=fdb602>North Morte</color>?
+}
+
+code 10001
+{
+Of course, not a problem.
+}
+
+code 10002
+{
+Ugh... I'd rather not touch those things.
+}
+
+code 10010
+{
+Thank you. They are small, but be careful: there
+is poison in them.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I thought you wanted to help us. Come back if
+you change your mind.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+There are still too many Mofas out there. Please
+keep at it.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+I can see fewer Mofas from the wall already. We
+will never be rid of all of them, but this helps a
+lot. Thank you!
+}
+
+code 20001
+{
+I'm glad I could help.
+}
+</cate>
+
+<cate> 25510
+
+code 1
+{
+[Lv.4] Raids on the Stores
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Raids on the Stores</color></font>
+Something attacks the supply camp outside Loa
+Castle every night. The tracks belong to Argamas
+and Mollusks. Mighty asked me to drive them off.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Raids on the Stores</color></font>
+Something attacks the supply camp outside Loa Castle
+every night. The tracks belong to Argamas and Mollusks.
+Mighty asked me to drive them off.
+}
+</cate>
+
+<cate> 25511
+
+code 11
+{
+Who Raids the Stores?
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Who Raids the Stores?</color></font>
+Beasts break into the supply camp of Loa Castle at night.
+<color=fdb602>Mighty</color> asked you to punish 10 <color=fdb602>Argamas</color> and 5 <color=fdb602>Mollusks</color> in
+<color=fdb602>North Morte</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Argama
+<COUNT2>/5 Mollusk
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>300 EXP</color>
+<color=00ff00>200 DIL</color>
+<color=00ff00>Knight: Valor Armor</color>
+<color=00ff00>Hunter: Rapid Armor</color>
+<color=00ff00>Magician: Breath Armor</color>
+<color=00ff00>Summoner: Arcane Armor</color>
+<color=00ff00>Segnale: Rose Armor</color>
+<color=00ff00>Bagi Warrior: Spine Armor</color>
+<color=00ff00>Aloken: Meltiria Armor</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Who Raids the Stores?</color></font>
+Something attacks the supply camp outside Loa Castle
+every night. The tracks belong to Argamas and Mollusks.
+Mighty asked me to drive them off.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Argama (<COUNT1>/10)
+}
+
+code 201
+{
+[Message] Mollusk (<COUNT2>/5)
+}
+
+code 202
+{
+[Message] Argama: complete.
+}
+
+code 203
+{
+[Message] Mollusk: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Mighty.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>4</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Every night something tears open our stores
+outside the wall. We have lost much of the food
+that was meant for the volunteers. I looked at
+the tracks this morning: they belong to
+<color=fdb602>Argamas</color>, and <color=fdb602>Mollusks</color> came behind them.
+Hunger drives them, but we can't let them go
+on. Will you teach them to stay away?
+}
+
+code 10001
+{
+Count on me!
+}
+
+code 10002
+{
+Maybe somebody else did it.
+}
+
+code 10010
+{
+Good. 10 <color=fdb602>Argamas</color> and 5 <color=fdb602>Mollusks</color> should be
+enough. They move in groups, but they don't
+fight together.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+The tracks don't lie. But I can't force you.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+They came again last night. Please defeat a few
+more of them.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+It was quiet last night, for the first time in
+weeks. Well done! Take this as a token of our
+thanks.
+}
+
+code 20001
+{
+It was the right thing to do.
+}
+</cate>
+
+<cate> 25520
+
+code 1
+{
+[Lv.6] The Post of the Blue Knights
+}
+
+code 2
+{
+<color=c1c1ff><font=4>The Post of the Blue Knights</color></font>
+Blue Knight Amor Judius was a legendary Sword
+Master who went missing while fighting the
+otherworldly enemy. Julian in North Morte
+follows in his footsteps.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Post of the Blue Knights</color></font>
+Blue Knight Amor Judius was a legendary Sword Master
+who went missing while fighting the otherworldly enemy.
+Julian in North Morte follows in his footsteps.
+}
+</cate>
+
+<cate> 25521
+
+code 11
+{
+Legend of the Blue Knights
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Legend of the Blue Knights</color></font>
+Mighty told you to meet the Blue Knight <color=fdb602>Julian</color> in <color=fdb602>North</color>
+<color=fdb602>Morte</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Speak with Julian.
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>100 EXP</color>
+<color=00ff00>10 Health Potions</color>
+<color=00ff00>10 Mana Potions</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Legend of the Blue Knights</color></font>
+Blue Knight Amor Judius was a legendary Sword Master
+who went missing while fighting the otherworldly enemy.
+Julian in North Morte follows in his footsteps.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>6</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Have you heard of the Blue Knights? One of
+them keeps watch in <color=fdb602>North Morte</color>, outside this
+castle. <color=fdb602>Julian</color> can tell you about the knights, and
+surely has work for you.
+}
+
+code 10001
+{
+That sounds interesting.
+}
+
+code 10002
+{
+I'm sorry, but I'm busy.
+}
+
+code 10010
+{
+Leave through the gate to North Morte; Julian's
+post is near the road. If you can't find it, open
+the map with M.
+}
+
+code 10011
+{
+I'm on my way.
+}
+
+code 10020
+{
+I understand if you're busy.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Have you met Julian in North Morte?
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Ah, Mighty told me about you. You want to
+know who we are? Our order was founded by
+Amor Judius, the first Blue Knight who earned
+the title of Sword Master. He is no longer with
+us, but we still follow in his footsteps. Thank you
+for listening to me. Here, take something for
+your journey.
+}
+
+code 20001
+{
+Thank you.
+}
+</cate>
+
+<cate> 25522
+
+code 11
+{
+Exterminating Cerberuses
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Exterminating Cerberuses</color></font>
+The beasts of North Morte grow stronger every day.
+Defeat 10 <color=fdb602>Cerberuses</color> and return to <color=fdb602>Julian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Cerberus
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>570 EXP</color>
+<color=00ff00>500 DIL</color>
+<color=00ff00>HP Potion 10EA</color>
+<color=00ff00>MP Potion 10EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Exterminating Cerberuses</color></font>
+The Blue Knights fight the otherworldly creatures of North
+Morte day and night. I decided to help them.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Cerberus (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Cerberus: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Julian.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>6</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The ritual works, I can see the land clearing. But
+the creatures of the Otherworld feel it too, and
+they grow stronger and angrier every day. We
+have held them off so far, but we can never
+rest. Will you help us?
+}
+
+code 10001
+{
+Of course.
+}
+
+code 10002
+{
+I don't want to risk my life.
+}
+
+code 10010
+{
+How brave! Start with the <color=fdb602>Cerberuses</color>. They are
+more ferocious than anything you have met
+near the castle. Please hunt down <color=fdb602>10 of them</color>.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand, but I can't deny that I feel let
+down.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Have you hunted the Cerberuses yet? The
+sooner, the better.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Outstanding! I am impressed that you took care
+of them so easily.
+}
+
+code 20001
+{
+It wasn't too difficult.
+}
+</cate>
+
+<cate> 25530
+
+code 1
+{
+[Lv.7] Servants of Darkness
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Servants of Darkness</color></font>
+The Aramons of North Morte want to open the
+way for more demons. Julian asked me to stop
+them and the Lizardmen who guard them.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Servants of Darkness</color></font>
+The Aramons of North Morte want to open the way for
+more demons. Julian asked me to stop them and the
+Lizardmen who guard them.
+}
+</cate>
+
+<cate> 25531
+
+code 11
+{
+Servants of Darkness
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Servants of Darkness</color></font>
+In the far corners of North Morte the <color=fdb602>Aramons</color> prepare a
+dark ritual, and Lizardmen guard them. Defeat 10
+<color=fdb602>Aramons</color> and 3 <color=fdb602>Lizardmen</color>, then return to <color=fdb602>Julian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Aramon
+<COUNT2>/3 Lizardman
+
+<color=c1c1ff><font=4>Reward</color>  </font>
+<color=00ff00><font=4>1750 EXP</color></font>
+
+<color=00ff00><font=4>Select One: </color></font>
+<color=00ff00><font=4>Knight - Brave Sword (1 Socket), </color></font>
+<color=00ff00><font=4>Grand Sword (1 Socket),</color></font>
+<color=00ff00><font=4>Ruin Mace (1 Socket), </color></font>
+<color=00ff00><font=4>Crush Hammer (1 Socket),</color></font>
+<color=00ff00><font=4>or Patrol Axe (1 Socket)</color></font>
+
+<color=00ff00><font=4>Hunter -  Claw Palkata (1 Socket), </color></font>
+<color=00ff00><font=4>Tiny, or Cannon Cross (1 Socket)</color></font>
+
+<color=00ff00><font=4>Magician - Hermit Stick (1 Socket) or </color></font>
+<color=00ff00><font=4>Grace Cane (1 Socket)</color></font>
+
+<color=00ff00><font=4>Summoner - Grace Cane (1 Socket) or </color></font>
+<color=00ff00><font=4>Mandau (1 Socket)</color></font>
+
+<color=00ff00><font=4>Segnale - Galbaria (1 Socket)</color></font>
+<color=00ff00><font=4>Bagi Warrior - Cestus (1 Socket)</color></font>
+<color=00ff00><font=4>Aloken - Soliderity (1 Socket)</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Servants of Darkness</color></font>
+The Aramons of North Morte want to open the way for
+more demons. Julian asked me to stop them and the
+Lizardmen who guard them.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Aramon (<COUNT1>/10)
+}
+
+code 201
+{
+[Message] Lizardman (<COUNT2>/3)
+}
+
+code 202
+{
+[Message] Aramon: complete.
+}
+
+code 203
+{
+[Message] Lizardman: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Julian.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>7</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+We are not the only ones who hold a ritual here.
+Far out in North Morte the <color=fdb602>Aramons</color> gather at
+night and call to the Otherworld, and they have
+hired <color=fdb602>Lizardmen</color> to guard them. If they succeed,
+all our work was for nothing. They have to be
+stopped!
+}
+
+code 10001
+{
+You can count on me.
+}
+
+code 10002
+{
+I'm not fighting demons. That's crazy!
+}
+
+code 10010
+{
+Thank you. Defeat <color=fdb602>10 Aramons</color> and <color=fdb602>3</color>
+<color=fdb602>Lizardmen</color>. They are formidable enemies, so
+please be careful.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I'm sorry if I asked you for too much. I must
+find someone who is up to this task...
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The Aramons still hold their ritual. Please stop
+them as soon as you can.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+You're amazing! That was hard even for us Blue
+Knights. Give me a moment, I have a weapon
+that might be useful for you.
+}
+
+code 20001
+{
+What kind of weapon do you have?
+}
+
+code 21000
+{
+Please select one of the following items:
+}
+
+code 21001
+{
+Brave Sword (One-handed Sword)
+}
+
+code 21002
+{
+Grand Sword (Two-handed Sword)
+}
+
+code 21003
+{
+Ruin Mace (One-handed Bludgeon)
+}
+
+code 21004
+{
+Crush Hammer (Two-handed Bludgeon)
+}
+
+code 21005
+{
+Patrol Axe (Two-handed Axe)
+}
+
+code 22000
+{
+Please select one of the following items:
+}
+
+code 22001
+{
+Claw Palkata (Dagger)
+}
+
+code 22002
+{
+Tiny (Bow)
+}
+
+code 22003
+{
+Cannon Cross (Crossbow)
+}
+
+code 23000
+{
+Please select one of the following items:
+}
+
+code 23001
+{
+Hermit Stick (Wand)
+}
+
+code 23002
+{
+Grace Cane (Staff)
+}
+
+code 24000
+{
+Please select one of the following items:
+}
+
+code 24001
+{
+Grace Cane (Staff)
+}
+
+code 24002
+{
+Mandau (Twin Swords)
+}
+</cate>
+
+<cate> 25540
+
+code 1
+{
+[Lv.12] Spirits of the Castor Cave
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Spirits of the Castor Cave</color></font>
+Many soldiers of Loa fell in the Castor Cave, and
+their spirits found no rest. Julian asked me to
+free them.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Spirits of the Castor Cave</color></font>
+Many soldiers of Loa fell in the Castor Cave, and their
+spirits found no rest. Julian asked me to free them.
+}
+</cate>
+
+<cate> 25541
+
+code 11
+{
+Liberating Wandering Spirits
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Liberating Wandering Spirits</color></font>
+Julian asked you to free the spirits in the <color=fdb602>Castor Cave</color>.
+Defeat 15 <color=fdb602>Zombie Hosts</color> there and report to <color=fdb602>Barthol</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/15 Zombie Host
+
+<color=c1c1ff><font=4>Reward</color>  </font>
+<color=00ff00><font=4>3300 EXP</color></font>
+
+<color=00ff00><font=4>Select One:</color></font>
+<color=00ff00><font=4>Rhombus</color></font>
+<color=00ff00><font=4>or Pyramid</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Liberating Wandering Spirits</color></font>
+Many soldiers of Loa fell in the Castor Cave, and their
+spirits found no rest. Julian asked me to free them.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Zombie Host (<COUNT1>/15)
+}
+
+code 202
+{
+[Message] Zombie Host: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Barthol.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>12</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+When the Grand Fall broke out, many soldiers of
+Loa fell in Castor Cave. Nobody could bury
+them, and Karon's power raised them again.
+Now they walk the upper halls as <color=fdb602>Zombie Hosts</color>.
+Please help me to give them peace.
+}
+
+code 10001
+{
+Okay.
+}
+
+code 10002
+{
+That sounds too difficult.
+}
+
+code 10010
+{
+Thank you. Enter the <color=fdb602>Castor Cave</color> and defeat
+<color=fdb602>15 Zombie Hosts</color>. It is the only way to free the
+souls that are bound there. Then report to
+<color=fdb602>Barthol</color>, who keeps watch in the cave. I'll send
+word that you are coming.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand that you don't feel comfortable
+doing this.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Please defeat the Zombie Hosts in the Castor
+Cave and report to Barthol.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+So you are the one who freed those spirits!
+Julian told me about you. I hope the dead can
+rest in peace now. Please take this small token
+of our appreciation.
+}
+
+code 20001
+{
+Thank you.
+}
+
+code 21000
+{
+Which reward would you like to choose?
+}
+
+code 21001
+{
+Rhombus (Short/Long-ranged Attack Strength 
+Bonus Socket Item)
+}
+
+code 21002
+{
+Pyramid (Magic Attack Strength Bonus Socket 
+Item)
+}
+</cate>
+
+<cate> 25550
+
+code 1
+{
+[Lv.15] The Fallen Watch Post
+}
+
+code 2
+{
+<color=c1c1ff><font=4>The Fallen Watch Post</color></font>
+The Blue Knight Damoth commanded a watch post
+in the Castor Cave. It fell, and now Skeleton
+Knights hold it. Barthol wants to win it back.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Fallen Watch Post</color></font>
+The Blue Knight Damoth commanded a watch post in the
+Castor Cave. It fell, and now Skeleton Knights hold it.
+Barthol wants to win it back.
+}
+</cate>
+
+<cate> 25551
+
+code 11
+{
+The Fallen Watch Post
+}
+
+code 12
+{
+<color=c1c1ff><font=4>The Fallen Watch Post</color></font>
+Barthol told you about Damoth's watch post in the Castor
+Cave. Defeat 10 <color=fdb602>Skeleton Knights</color> there and return.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Skeleton Knight
+
+<color=c1c1ff><font=4>Reward</color>  </font>
+<color=00ff00><font=4>3750 EXP</color></font>
+
+<color=00ff00><font=4>Knight: East Saber +1 (1 Socket), </color></font>
+<color=00ff00><font=4>Death Flail +1 (1 Socket),</color></font>
+<color=00ff00><font=4>or Brass Axe +1 (1 Socket)</color></font>
+
+<color=00ff00><font=4>Hunter: Stiletto +1 (1 Socket), </color></font>
+<color=00ff00><font=4>Arachni +1 (1 Socket),</color></font>
+<color=00ff00><font=4>or Sniper Eye +1 (1 Socket)</color></font>
+
+<color=00ff00><font=4>Magician: Marble Chapter +1 (1 Socket) or </color></font>
+<color=00ff00><font=4>Sage Step +1 (1 Socket),</color></font>
+<color=00ff00><font=4>Summoner: Sage Step +1 (1 Socket) or </color></font>
+<color=00ff00><font=4>Kashtan +1 (1 Socket)</color></font>
+<color=00ff00><font=4>Segnale: Kerev +1 (+1 Socket)</color></font>
+<color=00ff00><font=4>Bagi Warrior: Slugger +1 (+1 Socket)</color></font>
+<color=00ff00><font=4>Aloken: Glave +1 (+1 Socket)</color></font>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Fallen Watch Post</color></font>
+The Blue Knight Damoth commanded a watch post in the
+Castor Cave. It fell, and now Skeleton Knights hold it.
+Barthol wants to win it back.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Skeleton Knight (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Skeleton Knight: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Barthol.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>15</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The Blue Knights once kept a watch post down
+here, and my old friend Damoth was its captain.
+He and his men held it to the last. Now they
+stand guard again as <color=fdb602>Skeleton Knights</color>, without
+any memory of who they were. I want it back.
+Will you help me?
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+No, this sounds too difficult.
+}
+
+code 10010
+{
+Thank you so much. Defeat <color=fdb602>10 Skeleton Knights</color>
+in this cave. Once there are fewer of them, we
+can search the post.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand that this is too difficult for you.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The Skeleton Knights still hold the post. Please
+hurry.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Outstanding! My people are already on their
+way to the post. Now, I have something useful
+for you.
+}
+
+code 20001
+{
+Thank you.
+}
+
+code 21000
+{
+Please pick one.
+}
+
+code 21001
+{
+East Saber +1
+}
+
+code 21002
+{
+Death Flail +1
+}
+
+code 21003
+{
+Brass Axe +1
+}
+
+code 22000
+{
+Please pick one.
+}
+
+code 22001
+{
+Stiletto +1 (Dagger)
+}
+
+code 22002
+{
+Arachni +1
+}
+
+code 23000
+{
+Please pick one.
+}
+
+code 23001
+{
+Marble Chapter +1 (Wand)
+}
+
+code 23002
+{
+Sage Step +1  (Staff)
+}
+
+code 24000
+{
+Please pick one.
+}
+
+code 24001
+{
+Sage Step +1  (Staff)
+}
+
+code 24002
+{
+Kashtan +1  (Twin Swords)
+}
+</cate>
+
+<cate> 25552
+
+code 11
+{
+Honoring a Brave Comrade
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Honoring a Brave Comrade</color></font>
+Damoth's seal is still in the Castor Cave. Take the <color=fdb602>Seal of</color>
+<color=fdb602>the Blue Knights</color> from one of the <color=fdb602>Skeleton Archers</color> and
+bring it to <color=fdb602>Mighty</color> in Loa Castle.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Seal of the Blue Knights
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>4800 EXP</color>
+<color=00ff00>Large HP Potion 10EA</color>
+<color=00ff00>Large MP Potion 10EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Honoring a Brave Comrade</color></font>
+The watch post was empty: the Skeleton Archers carried
+everything away. Barthol asked me to find Damoth's seal
+and to bring it home to Loa Castle.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Seal of the Blue Knights (<COUNT1>/1)
+}
+
+code 202
+{
+[Message] Seal of the Blue Knights: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Mighty.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>16</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+We searched the post, but there was nothing
+left of Damoth. The <color=fdb602>Skeleton Archers</color> carried it
+all away as loot. Every captain of the Blue
+Knights wears a seal, and his belongs in the hall
+of Loa Castle, not in this hole. Will you find it?
+}
+
+code 10001
+{
+Of course, I'll do my best.
+}
+
+code 10002
+{
+That's impossible.
+}
+
+code 10010
+{
+Thank you. I don't know which of the <color=fdb602>Skeleton</color>
+<color=fdb602>Archers</color> has it, so you may have to fight a few.
+When you have the seal, bring it to <color=fdb602>Mighty</color> in
+<color=fdb602>Loa Castle</color>. Mighty served under Damoth.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand. Sigh... Where can I find someone
+who can help me?
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+One of the Skeleton Archers must have the seal.
+Please bring it to Mighty in Loa Castle.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+That is Damoth's seal! I never thought I would
+see it again. It will hang in the hall, next to the
+names of the others. Thank you, also in his
+name.
+}
+
+code 20001
+{
+I'm just glad to help.
+}
+</cate>
+
+<cate> 25560
+
+code 1
+{
+[Lv.17] Endless Circle of Corruption
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Endless Circle of Corruption</color></font>
+As long as the Castor Cave is full of corrupted
+creatures, the darkness in its depths grows. Kana
+asked me to break the circle.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Endless Circle of Corruption</color></font>
+As long as the Castor Cave is full of corrupted creatures,
+the darkness in its depths grows. Kana asked me to break
+the circle.
+}
+</cate>
+
+<cate> 25561
+
+code 11
+{
+Endless Circle of Corruption
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Endless Circle of Corruption</color></font>
+Something in the depths of the Castor Cave calls the
+creatures there. Defeat 10 <color=fdb602>Skeleton Knights</color> and 10
+<color=fdb602>Skeleton Archers</color> and return to <color=fdb602>Kana</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Skeleton Knight
+<COUNT2>/10 Skeleton Archer
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>3100 EXP</color>
+<color=00ff00>1000 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Endless Circle of Corruption</color></font>
+As long as the Castor Cave is full of corrupted creatures,
+the darkness in its depths grows. Kana asked me to break
+the circle.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Skeleton Knight (<COUNT1>/10)
+}
+
+code 201
+{
+[Message] Skeleton Archer (<COUNT2>/10)
+}
+
+code 202
+{
+[Message] Skeleton Knight: complete.
+}
+
+code 203
+{
+[Message] Skeleton Archer: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Kana.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>17</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The dead of this cave did not rise on their own.
+Something in the depths calls them and binds
+their souls to their bones. The more of them
+walk these halls, the stronger it becomes, and
+the more will follow. This circle has to be broken.
+Will you help?
+}
+
+code 10001
+{
+Yes.
+}
+
+code 10002
+{
+No, it sounds too difficult.
+}
+
+code 10010
+{
+Thank you so much. I know it wasn't an easy
+decision. Please defeat <color=fdb602>10 Skeleton Knights</color> and
+<color=fdb602>10 Skeleton Archers</color>.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand. That's alright, I'll ask someone
+else.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The circle isn't broken yet. I can still feel it.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+It has become quieter down there. Can you
+hear it? Thank you. You have done more for Loa
+than you know.
+}
+
+code 20001
+{
+I'm glad to hear that.
+}
+</cate>
+
+<cate> 25900
+
+code 1
+{
+[Lv.2] Mofa Powder
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Mofa Powder</color></font>
+No matter how many Mofas we defeat, more of
+them come. The magicians need Mofa Powder to
+find a cure for the land.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Mofa Powder</color></font>
+No matter how many Mofas we defeat, more of them
+come. The magicians need Mofa Powder to find a cure for
+the land.
+}
+</cate>
+
+<cate> 25901
+
+code 11
+{
+Mofa Powder
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Mofa Powder</color></font>
+The Incar magicians want to study the poison of the
+Mofas. Collect 10 <color=fdb602>Mofa Powder</color> from <color=fdb602>Mofas</color> in North Morte
+and bring them to <color=fdb602>Mighty</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Mofa Powder
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>120 EXP</color>
+
+<color=00ff00>Knight - Valor Boots, Valor Gloves</color>
+<color=00ff00>Hunter - Rapid Boots, Rapid Gloves</color>
+<color=00ff00>Magician - Breath Boots, Breath Gloves</color>
+<color=00ff00>Summoner - Arcane Boots, Arcane Gloves</color>
+<color=00ff00>Segnale - Rose Boots, Rose Gloves</color>
+<color=00ff00>Bagi Warrior - Spine Boots and Spine Gloves</color>
+<color=00ff00>Aloken - Meltiria Boots and Meltiria Gloves</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Mofa Powder</color></font>
+No matter how many Mofas we defeat, more of them
+come. The magicians need Mofa Powder to find a cure for
+the land.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Mofa Powder (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Mofa Powder: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Mighty.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>2</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The Mofas multiply faster than we can fight
+them, and the ground they touch goes bad
+again. The magicians want to find a remedy, but
+they need <color=fdb602>Mofa Powder</color> for that. Can you bring
+me 10 of them?
+}
+
+code 10001
+{
+I'll be right back.
+}
+
+code 10002
+{
+I don't want to touch those gross creatures!
+}
+
+code 10010
+{
+Thank you. You find the <color=fdb602>Mofas</color> in <color=fdb602>North Morte</color>,
+not far from the gate. Don't get any of it on
+your skin.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand. I'll ask someone else.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+That isn't enough yet. The magicians need 10
+Mofa Powder.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Excellent! That will keep the magicians busy for
+a while. I know it wasn't pleasant. Please take
+this.
+}
+
+code 20001
+{
+I'm just glad to help.
+}
+</cate>
+
+<cate> 25910
+
+code 1
+{
+[Lv.4] Mollusk Shell
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Mollusk Shell</color></font>
+The beasts keep coming back to the stores. The
+magicians know a ward that keeps them away,
+but they need Mollusk Shell for it.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Mollusk Shell</color></font>
+The beasts keep coming back to the stores. The
+magicians know a ward that keeps them away, but they
+need Mollusk Shell for it.
+}
+</cate>
+
+<cate> 25911
+
+code 11
+{
+Mollusk Shell
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Mollusk Shell</color></font>
+The magicians can weave a ward against the beasts from
+Mollusk Shell. Collect 10 <color=fdb602>Mollusk Shell</color> from <color=fdb602>Mollusks</color> in
+North Morte and bring them to <color=fdb602>Mighty</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Mollusk Shell
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>300 EXP</color>
+
+<color=00ff00>Knight - Valor Helmet</color>
+<color=00ff00>Hunter - Rapid Helmet</color>
+<color=00ff00>Magician - Breath Helmet</color>
+<color=00ff00>Summoner - Arcane Helmet</color>
+<color=00ff00>Segnale - Rose Helmet</color>
+<color=00ff00>Bagi Warrior - Spine Helmet</color>
+<color=00ff00>Aloken - Meltiria Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Mollusk Shell</color></font>
+The beasts keep coming back to the stores. The
+magicians know a ward that keeps them away, but they
+need Mollusk Shell for it.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Mollusk Shell (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Mollusk Shell: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Mighty.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>4</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+We can't fight the beasts every night. The
+magicians say they can put a ward around the
+stores, but they need <color=fdb602>Mollusk Shell</color>. Only the
+<color=fdb602>Mollusks</color> have it. Will you collect 10 of them for
+us?
+}
+
+code 10001
+{
+Okay, where do I find them?
+}
+
+code 10002
+{
+No, that sounds too dangerous.
+}
+
+code 10010
+{
+The <color=fdb602>Mollusks</color> live in <color=fdb602>North Morte</color>, farther from
+the gate than the Argamas. They are stronger
+too, so look after yourself.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand. I'll ask someone else.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+We need 10 Mollusk Shell for the ward. Please
+bring a few more.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+That is enough for the ward. Tonight the guards
+will sleep for once. Please take this with our
+thanks!
+}
+
+code 20001
+{
+Thank you.
+}
+</cate>
+
+<cate> 25920
+
+code 1
+{
+[Lv.8] Corrupt Darkness
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Corrupt Darkness</color></font>
+When the Dimensional Gate closed, many of
+Karon's creatures were left behind. The
+Langramas are among them. Julian asked me to
+fight them.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Corrupt Darkness</color></font>
+When the Dimensional Gate closed, many of Karon's
+creatures were left behind. The Langramas are among
+them. Julian asked me to fight them.
+}
+</cate>
+
+<cate> 25921
+
+code 11
+{
+Corrupt Darkness
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Corrupt Darkness</color></font>
+The Langramas of North Morte attack everybody who
+works on the purification. Defeat 10 <color=fdb602>Langramas</color> and
+return to <color=fdb602>Julian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Langrama
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>570 EXP</color>
+<color=00ff00>Knight : Valor Helmet</color>
+<color=00ff00>Hunter : Rapid Helmet</color>
+<color=00ff00>Magician : Breath Helmet</color>
+<color=00ff00>Summoner : Arcane Helmet</color>
+<color=00ff00>Segnale : Rose Helmet</color>
+<color=00ff00>Bagi : Spine Helmet</color>
+<color=00ff00>Aloken : Meltiria Helmet</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Corrupt Darkness</color></font>
+When the Dimensional Gate closed, many of Karon's
+creatures were left behind. The Langramas are among
+them. Julian asked me to fight them.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Langrama (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Langrama: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Julian.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>8</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Centuries ago Karon led his army of demons
+through the Dimensional Gate. The gate closed
+before he reached his goal, but many of his
+creatures were left behind, and they bring
+chaos wherever they go. Among them are the
+<color=fdb602>Langramas</color>. They attack the magicians at their
+work.
+}
+
+code 10001
+{
+I see. I want to help.
+}
+
+code 10002
+{
+Demons? I'm scared!
+}
+
+code 10010
+{
+Thank you. The Langramas roam <color=fdb602>North Morte</color>.
+Please defeat <color=fdb602>10 of them</color> and come back to me.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand your fears. I'm sorry if I asked too
+much.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The Langramas still attack our people. Please
+don't give up.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+The magicians tell me they can work in peace
+again. I couldn't be happier. Please take this
+with my thanks.
+}
+
+code 20001
+{
+I'm just glad to help.
+}
+</cate>
+
+<cate> 25930
+
+code 1
+{
+[Lv.9] Shadow Summon Ritual
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Shadow Summon Ritual</color></font>
+The Aramons have not given up. Without their
+scrolls they can't go on with the ritual.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Shadow Summon Ritual</color></font>
+The Aramons have not given up. Without their scrolls
+they can't go on with the ritual.
+}
+</cate>
+
+<cate> 25931
+
+code 11
+{
+Shadow Summon Ritual
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Shadow Summon Ritual</color></font>
+The Aramons summon demons with Otherworld Summon
+Scrolls. Take 10 <color=fdb602>Otherworld Summon Scrolls</color> from <color=fdb602>Aramons</color>
+in North Morte and bring them to <color=fdb602>Julian</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Otherworld Summon Scroll
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>1250 EXP</color>
+<color=00ff00>1000 DIL</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Shadow Summon Ritual</color></font>
+The Aramons have not given up. Without their scrolls
+they can't go on with the ritual.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Otherworld Summon Scroll (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Otherworld Summon Scroll: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Julian.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>9</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+The Aramons are at it again. My scouts found
+out how they do it: they use <color=fdb602>Otherworld</color>
+<color=fdb602>Summon Scrolls</color>. If we take those away, their
+ritual is over, at least for a while. Will you collect
+10 of them?
+}
+
+code 10001
+{
+Not a problem.
+}
+
+code 10002
+{
+I don't want to go near them!
+}
+
+code 10010
+{
+I knew you'd help us. Almost every one of the
+<color=fdb602>Aramons</color> carries such a scroll.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand that this is too difficult for you.
+I'll ask someone else.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+This isn't enough to stop the ritual. Please take
+more scrolls from the Aramons.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Excellent! These will burn tonight. The Aramons
+won't summon anything for a long time. Thank
+you again!
+}
+
+code 20001
+{
+I'm just glad to help.
+}
+</cate>
+
+<cate> 25940
+
+code 1
+{
+[Lv.16] Corrupt Arrowhead
+}
+
+code 2
+{
+<color=c1c1ff><font=4>Corrupt Arrowhead</color></font>
+The arrows of the Skeleton Archers carry the
+contamination of the Otherworld. Barthol needs
+their heads to make an antidote.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Corrupt Arrowhead</color></font>
+The arrows of the Skeleton Archers carry the
+contamination of the Otherworld. Barthol needs their
+heads to make an antidote.
+}
+</cate>
+
+<cate> 25941
+
+code 11
+{
+Corrupt Arrowhead
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Corrupt Arrowhead</color></font>
+The Skeleton Archers shoot with poisoned arrows. Collect
+15 <color=fdb602>Corrupt Arrowheads</color> from <color=fdb602>Skeleton Archers</color> in the
+Castor Cave and bring them to <color=fdb602>Barthol</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/15 Corrupt Arrowhead
+
+<color=c1c1ff>Reward</color>
+<color=00ff00>3,000 EXP</color>
+<color=00ff00>Select One: Bone Gold Ring or Bone Indigo Ring</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Corrupt Arrowhead</color></font>
+The arrows of the Skeleton Archers carry the
+contamination of the Otherworld. Barthol needs their
+heads to make an antidote.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Corrupt Arrowhead (<COUNT1>/15)
+}
+
+code 202
+{
+[Message] Corrupt Arrowhead: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Barthol.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>16</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Three of my scouts are lying in the camp with
+fever. The <color=fdb602>Skeleton Archers</color> dip their arrows in
+something that burns in the blood. I need 15
+<color=fdb602>Corrupt Arrowheads</color>, then the magicians can
+make an antidote.
+}
+
+code 10001
+{
+Okay.
+}
+
+code 10002
+{
+No, this sounds too difficult.
+}
+
+code 10010
+{
+Good, I knew you'd agree. Keep out of their line
+of fire, and I'll reward you well for your work.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+Why are you a coward all of a sudden? I'm
+disappointed in you.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+This isn't enough. Please bring more Corrupt
+Arrowheads.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+You are very reliable, my friend. This will save
+lives. I'd like to reward you with a ring. I hope it
+will be useful for you.
+}
+
+code 20001
+{
+Thank you.
+}
+
+code 21000
+{
+Which ring would you like to have?
+}
+
+code 21001
+{
+Bone Gold Ring 
+(Short/Long-ranged Attack Strength Bonus)
+}
+
+code 21002
+{
+Bone Indigo Ring (Magic Attack Strength Bonus)
+}
+</cate>
+
+<cate> 26000
+
+code 1
+{
+[Lv.172] The Valley of Dravice
+}
+
+code 2
+{
+<color=c1c1ff><font=4>The Valley of Dravice</color></font>
+Since strangers came to the Valley of Dravice, its
+beasts attack everybody. Sotzius asked me to
+thin out the Wombats.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Valley of Dravice</color></font>
+Since strangers came to the Valley of Dravice, its beasts
+attack everybody. Sotzius asked me to thin out the
+Wombats.
+}
+</cate>
+
+<cate> 26001
+
+code 11
+{
+Beasts of the Valley
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Beasts of the Valley</color></font>
+The Wombats of the valley have turned wild. Defeat 40
+<color=fdb602>Wombats</color> in the <color=fdb602>field of Dravice</color> and return to <color=fdb602>Sotzius</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Wombat
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>16,000,000 EXP</color>
+<color=00ff00>Enormous HP Potion 50 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Beasts of the Valley</color></font>
+Since strangers came to the Valley of Dravice, its beasts
+attack everybody. Sotzius asked me to thin out the
+Wombats.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Wombat (<COUNT1>/40)
+}
+
+code 202
+{
+[Message] Wombat: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Sotzius.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>172</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+You are not one of them, I can see that. Then
+listen. The <color=fdb602>Wombats</color> out there used to eat from
+our hands. Since the Leggio made their camp in
+the valley, they attack our gatherers, and we
+are running out of food. Will you help us?
+}
+
+code 10001
+{
+I will.
+}
+
+code 10002
+{
+This isn't my fight.
+}
+
+code 10010
+{
+Go through the <color=fdb602>Field Gate</color> and defeat <color=fdb602>40</color>
+<color=fdb602>Wombats</color>. It hurts me to ask for it.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+Then leave us in peace, as you found us.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+The gatherers still don't dare to leave the
+village.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+The gatherers went out this morning, and all of
+them came back. You have earned our trust,
+stranger.
+}
+
+code 20001
+{
+I'm glad they are safe.
+}
+</cate>
+
+<cate> 26002
+
+code 11
+{
+The Leggio Vanguard
+}
+
+code 12
+{
+<color=c1c1ff><font=4>The Leggio Vanguard</color></font>
+The Leggio occupy the field before the village. Defeat 30
+<color=fdb602>Leggio Warriors</color> and 30 <color=fdb602>Leggio Archers</color>, then speak with
+<color=fdb602>Sofos</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/30 Leggio Warrior
+<COUNT2>/30 Leggio Archer
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>20,000,000 EXP</color>
+<color=00ff00>Fortress Voucher [Hell] 10 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Leggio Vanguard</color></font>
+The Leggio have set up camp in the valley and wait for
+the order to attack the village. Sotzius wants to strike
+first.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Leggio Warrior (<COUNT1>/30)
+}
+
+code 201
+{
+[Message] Leggio Archer (<COUNT2>/30)
+}
+
+code 202
+{
+[Message] Leggio Warrior: complete.
+}
+
+code 203
+{
+[Message] Leggio Archer: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Sofos.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>174</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+It was never the beasts that worried me. The
+<color=fdb602>Leggio</color> are gathering in the field, and they count
+our houses. If they attack, we can't hold the
+gate for an hour. We have to strike before they
+are ready.
+}
+
+code 10001
+{
+Tell me what to do.
+}
+
+code 10002
+{
+They are too many.
+}
+
+code 10010
+{
+Defeat <color=fdb602>30 Leggio Warriors</color> and <color=fdb602>30 Leggio</color>
+<color=fdb602>Archers</color>. Then go to <color=fdb602>Sofos</color>. I know this valley,
+but Sofos knows how the Leggio think.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+Yes, they are. That is why I asked you.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Their camp is still full. Please go on.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Sotzius sent you? I watched you from the gate.
+Nobody has fought the Leggio like that for a
+long time.
+}
+
+code 20001
+{
+What will they do now?
+}
+</cate>
+
+<cate> 26003
+
+code 11
+{
+The Healers behind the Lines
+}
+
+code 12
+{
+<color=c1c1ff><font=4>The Healers behind the Lines</color></font>
+The Leggio Healers put every wounded Leggio back on
+the field. Defeat 40 <color=fdb602>Leggio Healers</color> and return to <color=fdb602>Sofos</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Leggio Healer
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>24,000,000 EXP</color>
+<color=00ff00>Fortress Voucher [Hell] 15 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Healers behind the Lines</color></font>
+The Leggio don't grow fewer, because their healers stay
+out of sight and do their work. Sofos wants them gone.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Leggio Healer (<COUNT1>/40)
+}
+
+code 202
+{
+[Message] Leggio Healer: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Sofos.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>176</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+You defeated many, and yet their fires are as
+many as yesterday. It is the <color=fdb602>Leggio Healers</color>. As
+long as they work in peace, the Leggio will stand
+up again and again.
+}
+
+code 10001
+{
+Then I'll start with them.
+}
+
+code 10002
+{
+I don't attack healers.
+}
+
+code 10010
+{
+Defeat <color=fdb602>40 Leggio Healers</color>. Look behind the
+warriors: they never stand in the first row.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+That does you credit. But I can't think of
+another way.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+I still see their light at night. Please defeat more
+of the Leggio Healers.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Half of their fires went out last night. Now only
+one thing holds them together: the one who
+leads them.
+}
+
+code 20001
+{
+Who is that?
+}
+</cate>
+
+<cate> 26004
+
+code 11
+{
+The Traitor
+}
+
+code 12
+{
+<color=c1c1ff><font=4>The Traitor</color></font>
+The <color=fdb602>Traitor Erupt</color> leads the Leggio. Defeat the traitor in
+the field of Dravice and return to <color=fdb602>Sofos</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Traitor Erupt
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>32,000,000 EXP</color>
+<color=00ff00>Fortress Voucher [Hell] 20 EA</color>
+<color=00ff00>Enormous HP Potion 50 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Traitor</color></font>
+Erupt once ate at the table of the village. Now Erupt
+leads the Leggio against it.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Traitor Erupt (<COUNT1>/1)
+}
+
+code 202
+{
+[Message] Traitor Erupt: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Sofos.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>178</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+I hoped I would never have to speak about this.
+The one who leads the Leggio knows every path
+in this valley, because we showed them
+ourselves. <color=fdb602>Erupt</color> lived among us, and sold us to
+Karbis. I'm too old to settle this. Will you do it?
+}
+
+code 10001
+{
+The traitor will fall.
+}
+
+code 10002
+{
+Settle your quarrels yourself.
+}
+
+code 10010
+{
+You find the <color=fdb602>Traitor Erupt</color> in the middle of the
+Leggio camp. Don't go alone if you can help it.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I understand.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Erupt is still alive. I can hear the drums of the
+Leggio.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+So it is done. I thought I would feel joy... Thank
+you. The village will not forget your name.
+}
+
+code 20001
+{
+May the valley find peace.
+}
+</cate>
+
+<cate> 26010
+
+code 1
+{
+[Lv.172] The Laboratory of Karbis
+}
+
+code 2
+{
+<color=c1c1ff><font=4>The Laboratory of Karbis</color></font>
+Karbis takes the people of the valley into the
+laboratory under the mountain. Reezena
+escaped, but stayed there to help the others.
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Laboratory of Karbis</color></font>
+Karbis takes the people of the valley into the laboratory
+under the mountain. Reezena escaped, but stayed there
+to help the others.
+}
+</cate>
+
+<cate> 26011
+
+code 11
+{
+Taken Away
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Taken Away</color></font>
+Mater's people are held in the laboratory of Karbis in the
+<color=fdb602>Sacred Claw</color>. Find <color=fdb602>Reezena</color>, who hides there.
+
+<color=c1c1ff><font=4>Progress</color></font>
+Speak with Reezena.
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>6,000,000 EXP</color>
+<color=00ff00>Enormous HP Potion 30 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Taken Away</color></font>
+Karbis takes the people of the valley into the laboratory
+under the mountain. Reezena escaped, but stayed there
+to help the others.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>172</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+They come at night and take the strong ones
+first. My children, too. They bring them to the
+laboratory of Karbis in the <color=fdb602>Sacred Claw</color>, and
+nobody has come back. Only one could send us
+a message: <color=fdb602>Reezena</color>. Please go there.
+}
+
+code 10001
+{
+Where is the laboratory?
+}
+
+code 10002
+{
+I can't help you.
+}
+
+code 10010
+{
+The way to the <color=fdb602>Sacred Claw</color> leads through the
+field of Dravice. Reezena hides inside, near the
+entrance. Say that Mater sent you.
+}
+
+code 10011
+{
+I'm on my way.
+}
+
+code 10020
+{
+Nobody can. I should have known.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+Have you found Reezena? Please hurry.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Not so loud! Mater sent you? Then there is still
+hope in the village. I could have run away, but
+so many of us are still down here.
+}
+
+code 20001
+{
+How can I help?
+}
+</cate>
+
+<cate> 26012
+
+code 11
+{
+Breaking the Chains
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Breaking the Chains</color></font>
+The <color=fdb602>Karbis Sentries</color> guard the prisoners. Defeat 60 <color=fdb602>Karbis</color>
+<color=fdb602>Sentries</color> in the laboratory and return to <color=fdb602>Reezena</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/60 Karbis Sentry
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>22,000,000 EXP</color>
+<color=00ff00>Fortress Voucher [Hell] 10 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Breaking the Chains</color></font>
+Reezena can lead the prisoners out, if somebody keeps
+the sentries busy.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Karbis Sentry (<COUNT1>/60)
+}
+
+code 202
+{
+[Message] Karbis Sentry: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Reezena.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>175</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+They let our people carry boxes and barrels until
+they drop. I know a way out, but the <color=fdb602>Karbis</color>
+<color=fdb602>Sentries</color> stand at every corner. If somebody
+drew them away, I could bring out a group
+every night.
+}
+
+code 10001
+{
+Leave the sentries to me.
+}
+
+code 10002
+{
+That's too dangerous.
+}
+
+code 10010
+{
+Defeat <color=fdb602>60 Karbis Sentries</color>. It doesn't matter
+where, as long as they run after you and not
+after us.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I thought so. Please don't tell anybody that I'm
+here.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+There are still too many of them. I can't move
+the prisoners yet.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+Twelve! I brought out twelve of them while you
+fought. They are on their way to the village.
+}
+
+code 20001
+{
+Then let's go on.
+}
+</cate>
+
+<cate> 26013
+
+code 11
+{
+The Sap Must Not Flow
+}
+
+code 12
+{
+<color=c1c1ff><font=4>The Sap Must Not Flow</color></font>
+Karbis draws a sap from the mountain that changes the
+living. Destroy 20 <color=fdb602>Sap Bulwarks</color> and 20 <color=fdb602>Spurt Saps</color>, then
+return to <color=fdb602>Reezena</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/20 Sap Bulwark
+<COUNT2>/20 Spurt Sap
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>26,000,000 EXP</color>
+<color=00ff00>Fortress Voucher [Hell] 15 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>The Sap Must Not Flow</color></font>
+The sap that Karbis takes from the mountain turns people
+into monsters. Without the bulwarks it can't be collected.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Sap Bulwark (<COUNT1>/20)
+}
+
+code 201
+{
+[Message] Spurt Sap (<COUNT2>/20)
+}
+
+code 202
+{
+[Message] Sap Bulwark: complete.
+}
+
+code 203
+{
+[Message] Spurt Sap: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Reezena.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>177</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Do you know what is in those barrels? It is a <color=fdb602>sap</color>
+from deep inside the mountain. They pour it into
+our people to see what becomes of them. I have
+seen it. It must not flow any longer.
+}
+
+code 10001
+{
+How do I stop it?
+}
+
+code 10002
+{
+I don't want to know more.
+}
+
+code 10010
+{
+Destroy <color=fdb602>20 Sap Bulwarks</color> and <color=fdb602>20 Spurt Saps</color>.
+Don't let any of it touch you.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I wish I didn't know either.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+I can still hear it flowing through the pipes.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+It's quiet. You did it. But for some of us it is too
+late...
+}
+
+code 20001
+{
+What do you mean?
+}
+</cate>
+
+<cate> 26014
+
+code 11
+{
+What They Made of Us
+}
+
+code 12
+{
+<color=c1c1ff><font=4>What They Made of Us</color></font>
+Those who were given the sap can't be saved any more.
+Release 10 <color=fdb602>Failed Sap Testees</color>, then bring the news to
+<color=fdb602>Mater</color> in the village of Dravice.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/10 Failed Sap Testee
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>36,000,000 EXP</color>
+<color=00ff00>Fortress Voucher [Hell] 20 EA</color>
+<color=00ff00>Enormous HP Potion 50 EA</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>What They Made of Us</color></font>
+The Failed Sap Testees were people of the valley once.
+Reezena asked me to release them and to tell Mater.
+}
+
+code 99
+{
+[Message] You can only accept up to 20 Normal
+quests at a time.
+}
+
+code 100
+{
+[Message] Your character level is not eligible to
+perform this quest.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Failed Sap Testee (<COUNT1>/10)
+}
+
+code 202
+{
+[Message] Failed Sap Testee: complete.
+}
+
+code 204
+{
+[Message] You have done everything. Go to
+Mater.
+}
+
+code 1000
+{
+I'm sorry, but I don't think you're ready for this
+yet.
+
+[Level Requirement] <color=fdb602>180</color>
+}
+
+code 1001
+{
+OK
+}
+
+code 10000
+{
+Those who survived the sap are kept at the end
+of the laboratory. They don't know their names
+any more, and they attack everyone. I grew up
+with them. I can't do it. Please... release them.
+}
+
+code 10001
+{
+I will make it quick.
+}
+
+code 10002
+{
+I can't do that either.
+}
+
+code 10010
+{
+Thank you. There are many, but <color=fdb602>10 Failed Sap</color>
+<color=fdb602>Testees</color> are from our village; they still wear our
+colors. Then go to <color=fdb602>Mater</color>, and tell the truth.
+Mater deserves it.
+}
+
+code 10011
+{
+I'll be right back.
+}
+
+code 10020
+{
+I can't blame you.
+}
+
+code 10021
+{
+OK
+}
+
+code 11000
+{
+It isn't over yet. Please release them, then go to
+Mater.
+}
+
+code 11001
+{
+OK
+}
+
+code 20000
+{
+You don't have to say anything. I can see it in
+your face. At least they are free now, and
+Reezena brings home those who are left. Take
+this. The whole village put it together for you.
+}
+
+code 20001
+{
+I'm sorry.
+}
+</cate>

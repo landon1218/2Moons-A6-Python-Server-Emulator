@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36753,,,,,,,,,,,,,
+Skeleton,Brick\fa_dragon_boss04.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,brick\fa_dragon_boss04.anim,1,1,2,0,0,0,0,0,0,102,0
+0,CLOSEBRICK,0,brick\fa_dragon_boss04.anim,1,1,2,0,0,0,0,0,0,0,0
+0,DEAD,0,brick\fa_dragon_boss04.anim,1,1,2,0,0,0,0,0,0,102,0

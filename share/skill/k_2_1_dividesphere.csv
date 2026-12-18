@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,1 4
 AvailFlag,1
 IconIndex,86
-IconPosX,0
-IconPosY,5
-IconTabIndex,2
+IconPosX,1
+IconPosY,4
+IconTabIndex,4
 Description,
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

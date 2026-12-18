@@ -9,8 +9,8 @@ PCClassFlag,SEG
 Target,2 32
 AvailFlag,0
 IconIndex,805
-IconPosX,0
-IconPosY,4
+IconPosX,1
+IconPosY,2
 IconTabIndex,1
 Description,모든 무기\ 원하는 유저를 부활 시킨다.
 ActionType,PREPARE

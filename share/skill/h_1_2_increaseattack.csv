@@ -9,8 +9,8 @@ PCClassFlag,SEG
 Target,2
 AvailFlag,0
 IconIndex,823
-IconPosX,1
-IconPosY,5
+IconPosX,2
+IconPosY,3
 IconTabIndex,1
 Description,모든 무기\ 일정시간 동안 대상의 물리 공격력을 올려준다.
 ActionType,PREPARE

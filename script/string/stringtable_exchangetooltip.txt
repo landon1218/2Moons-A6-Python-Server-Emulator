@@ -1,99 +1,971 @@
 <cate> 2007
 
+code 1573
+{
+Armor for Azure Knight.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 1723
+{
+Armor for Segita Hunter.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 1873
+{
+Armor for Incar Magician.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 2323
+{
+Armor for Bagi Warrior.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 3200
+{
+Dice made by legendary gambler Shuril
+<color=fdb602>Waste item</color>
+}
+
 code 6097
 {
-It is a blade of a broken sword. It seems very old since the color is faded.
+It is a blade of a broken sword. It seems very old
+since the color is faded.
+<color=f000ff>Quest Item</color>
+<color=fdb602>Personal Item </color>
+}
 
-<color=F000FF>Quest Item </color>
+code 6116
+{
+Entrance ticket of the Dead Front of the same rank.
+Its keeper stands in the hall before it.
+<color=F000FF>Exchange Item</color>
+}
 
-<color=FDB602>Personal Item </color>
+code 6117
+{
+Entrance ticket of the Dead Front of the same rank.
+Its keeper stands in the hall before it.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6118
+{
+Entrance ticket of the Dead Front of the same rank.
+Its keeper stands in the hall before it.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6119
+{
+Entrance ticket of the Dead Front of the same rank.
+Its keeper stands in the hall before it.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6120
+{
+Entrance ticket of the Dead Front of the same rank.
+Its keeper stands in the hall before it.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6221
+{
+Entrance ticket of the Dead Front of the same rank.
+Its keeper stands in the hall before it.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6229
+{
+This Moonstone is imbued with a mysterious magic power.
+
+<color=fdb602>Exchange Item</color>
+}
+
+code 6231
+{
+This scroll can be used in the Magic Field of Crack: Abyss;
+use on Reezena to immediately summon the next boss.
+
+<color=fdb602>Can be Traded between Users</color>
+}
+
+code 6232
+{
+This mysterious metal is also known as God's Ore.
+
+<color=fdb602>Can be Traded between Users</color>
+}
+
+code 6731
+{
+Entrance ticket of the Dead Front of the same rank.
+Its keeper stands in the hall before it.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6733
+{
+One key opens the way into this part of Ice Castle.
+It is used up at the gate.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6734
+{
+One key opens the way into this part of Ice Castle.
+It is used up at the gate.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6735
+{
+One key opens the way into this part of Ice Castle.
+It is used up at the gate.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6736
+{
+One key opens the way into this part of Ice Castle.
+It is used up at the gate.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6737
+{
+One key opens the way into this part of Ice Castle.
+It is used up at the gate.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6738
+{
+One key opens the way into this part of Ice Castle.
+It is used up at the gate.
+<color=F000FF>Exchange Item</color>
+}
+
+code 6739
+{
+One key opens the way into this part of Ice Castle.
+It is used up at the gate.
+<color=F000FF>Exchange Item</color>
+}
+
+code 7226
+{
+One key opens the way into this part of Ice Castle.
+It is used up at the gate.
+<color=F000FF>Exchange Item</color>
+}
+
+code 7779
+{
+This ring is made of Jebaheu, a type of metal that is only produced in the Otherworld.
+
+<color=F000FF>+300 Critical Attack</color>
+<color=F000FF>+60 Vigor</color>
+<color=F000FF>+90 Block</color>
+
+<color=FDB602>Dual-Equipment Not Available, Binding Item</color>
+}
+
+code 7819
+{
+Accessory for every class.
+<color=F000FF>Level 170 and up</color>
+<color=FDB602>Required Item: Heavenly Soul</color>
+}
+
+code 8151
+{
+Effect: This continuous buff item increases your Attack Power by 10% for 60 minutes.
+* Requires 1 Inventory slot/20 Count
+
+Consumable Item
+
+Caution: This item's effect lasts until the time limit expires.
+(Its duration pauses between logins.)
+
+Caution: A character can use
+only up to 10 continuous buffs at a time.
+(Buffs of the same kind cannot be used at the same time.)
+}
+
+code 8154
+{
+Effect: This continuous buff item increases your Defense by 15% for 60 minutes.
+* Requires 1 Inventory slot/20 Count
+
+Consumable Item
+
+Caution: This item's effect lasts until the time limit expires.
+(Its duration pauses between logins.)
+
+Caution: A character can use
+only up to 10 continuous buffs at a time.
+(Buffs of the same kind cannot be used at the same time.)
+}
+
+code 8157
+{
+Effect: This continuous buff item increases your Attack Power by 7% and Defense by 12% for 60 minutes.
+* Requires 1 Inventory slot/20 Count
+
+Consumable Item
+
+Caution: This item's effect lasts until the time limit expires.
+(Its duration pauses between logins.)
+
+Caution: A character can use
+only up to 10 continuous buffs at a time.
+(Buffs of the same kind cannot be used at the same time.)
+}
+
+code 8160
+{
+Effect: This continuous buff item increases your Vitality by 50 for 60 minutes.
+* Requires 1 Inventory slot/20 Count
+
+Consumable Item
+
+Caution: This item's effect lasts until the time limit expires.
+(Its duration pauses between logins.)
+
+Caution: A character can use
+only up to 10 continuous buffs at a time.
+(Buffs of the same kind cannot be used at the same time.)
+}
+
+code 8951
+{
+Wings for Dragon Knight.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 33600
+{
+Weapon for Aloken.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 33631
+{
+Weapon for Aloken.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 34240
+{
+Weapon for Dragon Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 35106
+{
+Armor for Dragon Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 35352
+{
+Weapon for Black Wizard.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 35515
+{
+Armor for Black Wizard.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 36249
+{
+Weapon for Concerra Summoner.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 36423
+{
+Armor for Concerra Summoner.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 37189
+{
+Weapon for Segeuriper.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 37341
+{
+Armor for Segeuriper.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 38085
+{
+Weapon for Half Bagi.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 38266
+{
+Weapon for Half Bagi.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 38451
+{
+Armor for Half Bagi.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 39090
+{
+Wings for Aloken.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 39100
+{
+Wings for Dragon Knight.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 39110
+{
+Wings for Black Wizard.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 39120
+{
+Wings for Concerra Summoner.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 39130
+{
+Wings for Segeuriper.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 39140
+{
+Wings for Half Bagi.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 40110
+{
+Wings for Azure Knight.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 40111
+{
+Wings for Segita Hunter.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 40112
+{
+Wings for Incar Magician.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 40113
+{
+Wings for Vicious Summoner.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 40114
+{
+Wings for Segnale.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 40115
+{
+Wings for Bagi Warrior.
+<color=F000FF>Level 45 and up</color>
+}
+
+code 43980
+{
+Armor for Aloken.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 46846
+{
+Weapon for Azure Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 46877
+{
+Weapon for Segita Hunter.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 46919
+{
+Weapon for Azure Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 46961
+{
+Weapon for Azure Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47003
+{
+Weapon for Azure Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47045
+{
+Weapon for Azure Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47087
+{
+Weapon for Azure Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47129
+{
+Weapon for Azure Knight.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47171
+{
+Weapon for Vicious Summoner.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47213
+{
+Weapon for Segita Hunter.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47255
+{
+Weapon for Segita Hunter.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47297
+{
+Weapon for Incar Magician.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47339
+{
+Weapon for Incar Magician, Vicious Summoner,
+Concerra Summoner.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47381
+{
+Weapon for Segnale.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 47423
+{
+Weapon for Bagi Warrior.
+<color=F000FF>Level 170 and up</color>
+}
+
+code 48217
+{
+Armor for Vicious Summoner.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 48224
+{
+Armor for Segnale.
+<color=F000FF>Level 185 and up</color>
+}
+
+code 48612
+{
+Special scroll that lets you move to Kualrin Islands
+from anywhere <color=fdb602> Instant move to Kualrin islands' </color>
+}
+
+code 50005
+{
+Wings for Azure Knight.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 50405
+{
+Wings for Concerra Summoner.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 50805
+{
+Wings for Segita Hunter.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 51205
+{
+Wings for Segeuriper.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 51605
+{
+Wings for Incar Magician.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 52004
+{
+Wings for Black Wizard.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 52405
+{
+Wings for Vicious Summoner.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 52804
+{
+Wings for Half Bagi.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 53205
+{
+Wings for Segnale.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 54005
+{
+Wings for Bagi Warrior.
+<color=F000FF>Level 151 and up</color>
+}
+
+code 54305
+{
+Wings for Aloken.
+<color=F000FF>Level 151 and up</color>
 }
 
 code 56501
 {
-This is a pet Argama, recently getting popular to some maniacs.
-
-<color=F000FF>Accessories </color>
-
-<color=FDB602>Personal Item </color>
+This is a pet Argama, recently getting popular to
+some maniacs.
+<color=f000ff>Accessories</color>
+<color=fdb602>Personal Item </color>
 }
 
 code 56502
 {
-A souvenir created by a blacksmith in remembrance of meeting Tuban, the ancient dragon.
-
-<color=F000FF>Accessories </color>
-
-<color=FDB602>Personal Item </color>
+A souvenir created by a blacksmith in
+remembrance of meeting Tuban, the ancient
+dragon.
+<color=f000ff>Accessories</color>
+<color=fdb602>Personal Item </color>
 }
 
 code 56531
 {
-A steak that cooked Laker sirloin to perfection
+This well-done steak is made with the finest Laker sirloin.
 
-<color=F000FF>When used, physical attack power will increase by 5% for 5 minutes. </color>
+<color=F000FF>Increase Short and Long-ranged Attack Strength by 5% for 5 minutes.</color>
+
+<color=FDB602>Buff Food</color>
 }
 
 code 56532
 {
-A special stew that cooked mullet with various sorts of vegetable
-
-<color=F000FF>When used, magiical attack power will increase by 5% for 5 minutes. </color>
+A special stew that cooked mullet with various
+sorts of vegetable
+<color=f000ff>When used, magical attack</color>
+<color=f000ff>power will increase by 5% for 5 minutes. </color>
 }
 
 code 56533
 {
-A rich cuisine that cooked Carmin's meat with oak tree charcoal.
-
-<color=F000FF>When used, physical defenser will increase by 5% for 5 minutes. </color>
+A rich cuisine that cooked Carmin's meat with
+oak tree charcoal.
+<color=f000ff>When used, physical defense</color>
+<color=f000ff>will increase by 5% for 5 minutes. </color>
 }
 
 code 56534
 {
-A clear water that only springs in between volcanic rocks of Avalon Island
+This pure, icy water wells up between volcanic rocks on Avalon Island.
 
-<color=F000FF>When used, all resitances will increase by 5% for 5 minutes. </color>
+<color=F000FF>Increase all elemental resistances by 150 for 5 minutes.</color>
+
+<color=FDB602>Buff Food</color>
 }
 
 code 56535
 {
-It refines existing Dark Eye to make it even stronger. (Dark Eye required)
+Reprocess Dark Eye to enhance its power.
+<color=FDB602>Required Item: Dark Eye</color>
 
-<color=F000FF>All elemental resistance increased by 17% </color>
+<color=F000FF>+320 All Elemental Resistances</color>
 
-<color=FDB602>Personal Item </color>
+<color=FDB602>Binding Item</color>
 }
 
 code 56536
 {
-A ring made out of metal named Zavach that is only found in the Foreign Realm
+This ring is made of Jebaheu, a type of metal that is only produced in the Otherworld.
 
-<color=F000FF>Critical rate raised by 3%</color>
-<color=F000FF>Critical attack power raised by 10%</color>
-<color=F000FF>Blocking rate increased by 5%</color>
+<color=F000FF>+300 Critical Attack</color>
+<color=F000FF>+60 Vigor</color>
+<color=F000FF>+90 Block</color>
 
-<color=FDB602>Personal Item </color>
+<color=FDB602>Dual-Equipment Not Available, Binding Item</color>
 }
 
 code 56537
 {
-A fishing rod in shape of an eagle that has been given special attributes by some magician
-
-<color=F000FF>Casting success rate increased by 40%</color>
-
-<color=FDB602>Personal Item </color>
+A fishing rod in shape of an eagle that has been
+given special attributes by some magician
+<color=f000ff>Casting success rate increased by 40%</color>
+<color=fdb602>Personal Item </color>
 }
 
 code 56538
 {
-A relic from the ancient age that is believed to store demon's power
+This ancient artifact is rumored to possess some demonic power.
 
-<color=F000FF>Physical resistance increased by 5%</color>
-<color=F000FF>Max shield value increased by 8%</color>
-<color=F000FF>Guard rate increased by 3%</color>
+<color=F000FF>+9% Defense</color>
+<color=F000FF>+8% Max Shield</color>
+<color=F000FF>+100 Shield</color>
+<color=F000FF>+2% Physical Defense</color>
 
-<color=FDB602>Personal Item </color>
+<color=FDB602>Dual-Equipment Not Available, Binding Item</color>
+}
+
+code 56560
+{
+Fried Mantis mixed with the special Deneb sauce
+<color=f000ff>Maximum shield is increased by 5% for 5 minutes</color>
+<color=fdb602>Buff food</color>
+}
+
+code 56561
+{
+This holy water with mystic power was bottled at Parca Temple.
+
+<color=F000FF>Increase Defense by 10% for 5 minutes.</color>
+
+<color=FDB602>Buff Food</color>
+}
+
+code 59004
+{
+Accessory for every class.
+<color=F000FF>Level 145 and up</color>
+<color=FDB602>Required Item: Link of Hallucination</color>
+}
+
+code 59005
+{
+Accessory for every class.
+<color=F000FF>Level 155 and up</color>
+<color=FDB602>Required Item: Seal of Destruction</color>
+}
+
+code 59007
+{
+Accessory for every class.
+<color=F000FF>Level 155 and up</color>
+<color=FDB602>Required Item: Daes Arie</color>
+}
+
+code 59011
+{
+Accessory for every class.
+<color=F000FF>Level 155 and up</color>
+<color=FDB602>Required Item: Spell Plume</color>
+}
+
+code 59012
+{
+Reprocess Reinforced Dark Eye to greatly enhance its power.
+<color=fdb602>Required Item: Dark Eye</color>
+
+<color=F000FF>+400 All Elemental Resistances</color>
+
+<color=fdb602>Binding Item</color>
+<color=FDB602>Required Item: Strengthened Dark Eye</color>
+}
+
+code 59013
+{
+Reprocess Gibor's Necklace to enhance its power.
+<color=fdb602>Required Item: Gibor's Necklace</color>
+
+<color=F000FF>+12% Defense</color>
+<color=F000FF>+8% Max Shield</color>
+<color=F000FF>+125 Guard</color>
+<color=F000FF>+2% Physical Defense</color>
+<color=fdb602>Binding Item</color>
+}
+
+code 59015
+{
+Accessory for every class.
+<color=F000FF>Level 160 and up</color>
+<color=FDB602>Required Item: Dead Protector's Ring</color>
+}
+
+code 59016
+{
+Accessory for every class.
+<color=F000FF>Level 170 and up</color>
+<color=FDB602>Required Item: Signet of Despair</color>
+}
+
+code 59018
+{
+Accessory for every class.
+<color=F000FF>Level 170 and up</color>
+<color=FDB602>Required Item: Avis Irea</color>
+}
+
+code 59020
+{
+Accessory for every class.
+<color=F000FF>Level 170 and up</color>
+<color=FDB602>Required Item: Noble Soul</color>
+}
+
+code 59021
+{
+Accessory for every class.
+<color=F000FF>Level 170 and up</color>
+<color=FDB602>Required Item: Spell Weaver</color>
+}
+
+code 59022
+{
+Reprocess Dead Man's Black Eye to enhance its power.
+<color=fdb602>Required Item: Dead Man's Black Eye</color>
+
+<color=F000FF>+490 All Elemental Resistances</color>
+
+<color=fdb602>Binding Item</color>
+}
+
+code 59023
+{
+Reprocess Leviathan Necklace to enhance its power.
+<color=fdb602>Required Item: Leviathan Necklace</color>
+
+<color=F000FF>+15% Defense</color>
+<color=F000FF>+8% Max Shield</color>
+<color=F000FF>+150 Guard</color>
+<color=F000FF>+2% Physical Defense</color>
+<color=fdb602>Binding Item</color>
+}
+
+code 59024
+{
+Reprocess Demon's Black Eye to enhance its power.
+<color=fdb602>Required Item: Demon's Black Eye</color>
+
+<color=F000FF>+600 All Elemental Resistances</color>
+
+<color=fdb602>Binding Item</color>
+}
+
+code 59025
+{
+Reprocess Belphegor Necklace to enhance its power.
+<color=fdb602>Required Item: Belphegor Necklace</color>
+
+<color=F000FF>+18% Defense</color>
+<color=F000FF>+8% Max Shield</color>
+<color=F000FF>+180 Guard</color>
+<color=F000FF>+2% Physical Defense</color>
+<color=fdb602>Binding Item</color>
+}
+
+code 60003
+{
+The Master's Mistake gives you another chance to reset all your skills and
+gain your skill points back.  Usually, your skill master will only reset your
+skills once, but after using Master's Mistake you can go back to your skill
+master and reset your skills, even if you already did it once.
+You will have to purchase all your skill books again after using Master's
+Mistake.  Right-click the mouse to use this disposable item.
+
+* This item cannot be gifted or traded
+}
+
+code 60004
+{
+Use the Strength Regenerator to redistribute your character's Strength
+points.  Remember, you can also redistribute all your stat points by going
+to Kata in Parca Temple, but you can only do it once!  Right-click the
+mouse to use this disposable item.
+
+* This item cannot be gifted or traded
+}
+
+code 60005
+{
+Use the Health Regenerator to redistribute your character's Health points.
+Remember, you can also redistribute all your stat points by going to Kata
+in Parca Temple, but you can only do it once!  Right-click the mouse to
+use this disposable item.
+
+* This item cannot be gifted or traded
+}
+
+code 60006
+{
+Use the Dexterity Regenerator to redistribute your character's Dexterity
+points.  Remember, you can also redistribute all your stat points by going
+to Kata in Parca Temple, but you can only do it once!  Right-click the
+mouse to use this disposable item.
+
+* This item cannot be gifted or traded
+}
+
+code 60007
+{
+Use the Spirit Regenerator to redistribute your character's Sprit points.
+Remember, you can also redistribute all your stat points by going to Kata
+in Parca Temple, but you can only do it once!  Right-click the mouse to
+use this disposable item.
+
+* This item cannot be gifted or traded
+}
+
+code 60089
+{
+Awaken a sleeping pet by using the Awakening Ocarina.  This item 
+occupies 1 cell of inventory space.  You can use this item when you have 
+a sleeping pet in your inventory.
+The Awakening Ocarina can only be used once, and will disappear from
+inventory after use.  An awakened pet will live for 30 days before going 
+back to the egg again to sleep.  Purchase another Awakening Ocarina to 
+awaken the pet again
+
+* This item cannot be gifted or traded
+}
+
+code 60222
+{
+Details : 
+It protects item from being destroyed when tring
+to fortify.
+
+Effect : 
+When trying to fortify item level between +1 ~ +5
+the item's fortify level will becom [0 Level] when fortify
+fails, or [1 level below current fortify level] in very
+low chance.
+
+When trying to fortify item level between +6 ~ +8
+the item's fortify level will becom [0 Level] when fortify
+fails, or [1 level below current fortify level] in very
+low chance..
+
+Item can be used when item is fortified 1 level or above
+
+Disposable : 
+To use item you have to put item 
+at the Item fortification window.
+}
+
+code 64046
+{
+Accessory for every class.
+}
+
+code 64086
+{
+Its name meaning "Noble Soul," this necklace was made in
+remembrance of the glorious past of the Cherubim.
+
+<color=F000FF>+120 All Elemental Resistances</color>
+<color=F000FF>+460 Defense</color>
+<color=F000FF>+1% Physical Defense</color>
+
+<color=FDB602>Dual-Equipment Available, Cannot be Traded</color>
+}
+
+code 64091
+{
+Its name meaning "Beautiful Sun," this necklace was made to
+praise Helion, the Father of the Incar gods and men.
+
+<color=F000FF>+10% Defense</color>
+
+<color=FDB602>Time-limited Item (3 Days)</color>
+<color=FDB602>Dual-Equipment Available</color>
+}
+
+code 64617
+{
+Its name meaning "Judgment Day," this sealed ring is the last artifact of the Aquirais
+that were condemned and ruined by God.
+In order to use the power of this artifact, you must break its seal
+by melting Ring of Jebaheu that was processed with special metal.
+<color=FDB602>Required Item: Ring of Jebaheu</color>
+
+<color=F000FF>+420 Critical Attack</color>
+<color=F000FF>+120 Vitality</color>
+<color=F000FF>+170 All Elemental Resistances</color>
+<color=F000FF>+12% Defense</color>
+<color=F000FF>+2% Physical Defense</color>
+
+<color=FDB602>Dual-Equipment Not Available, Binding Item</color>
+}
+
+code 64618
+{
+This is a ring called 'Evil Elf' which was made by
+now-extinct fairies who were seeking Banzer's
+son.<color=f000ff></color>
+<color=f000ff>Physical attacking power is increased by 3%</color>
+<color=f000ff>Magic attacking power is increased by 3%</color>
+<color=fdb602>Termed item/3 daysCan be double equipped </color>
+}
+
+code 65161
+{
+Accessory for every class.
+<color=F000FF>Level 30 and up</color>
 }
 
 </cate>
-

@@ -9,8 +9,8 @@ PCClassFlag,SEG
 Target,2
 AvailFlag,0
 IconIndex,822
-IconPosX,1
-IconPosY,3
+IconPosX,2
+IconPosY,2
 IconTabIndex,1
 Description,모든 무기\ 일정시간 동안 대상의 방어력을 높여준다.
 ActionType,PREPARE

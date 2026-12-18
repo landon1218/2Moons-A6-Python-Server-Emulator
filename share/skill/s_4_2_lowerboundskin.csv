@@ -11,7 +11,7 @@ AvailFlag,0
 IconIndex,741
 IconPosX,0
 IconPosY,1
-IconTabIndex,4
+IconTabIndex,3
 Description,모든 무기\ 자신의 피부를 변형하여 상대의 공격력을 일부 돌려준다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

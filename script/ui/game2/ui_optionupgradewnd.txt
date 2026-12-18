@@ -1,0 +1,1200 @@
+<window>
+name optionupgradewnd
+enable true
+visible true
+layer 100
+position center center
+rect -357 -283 356 282
+titlerect 7 3 700 30
+<panel>
+id pan_base
+enable true
+visible true
+layer 1
+rect 0 0 380 565
+<image>
+key none
+screen New2018_optionupgrade
+index 1
+</image>
+<label>
+id lbl_defaulttitle
+enable true
+visible true
+layer 100
+align center
+rect 8 12 340 24
+<title>
+state title
+color FFFFFFFF
+fontIndex 4
+text2 1001 122
+</title>
+</label>
+<label>
+id lbl_degradetitle
+enable true
+visible false
+layer 100
+align center
+rect 8 12 340 24
+<title>
+state title
+color FFFFFFFF
+fontIndex 4
+text2 1001 92
+</title>
+</label>
+<label>
+id lbl_pvptitle
+enable true
+visible false
+layer 100
+align center
+rect 8 12 340 24
+<title>
+state title
+color FFFFFFFF
+fontIndex 4
+text2 1001 93
+</title>
+</label>
+<label>
+id lbl_normaltitle
+enable true
+visible false
+layer 100
+align center
+rect 8 12 340 24
+<title>
+state title
+color FFFFFFFF
+fontIndex 4
+text2 1001 94
+</title>
+</label>
+<button>
+id btn_exit
+enable true
+visible true
+layer 120
+rect 354 15 13 13
+sound 0
+<image>
+key 0
+screen etc_01
+index 3
+</image>
+<image>
+key over
+screen etc_01
+index 4
+</image>
+<image>
+key down
+screen etc_01
+index 4
+</image>
+</button>
+<item>
+id upgrade_item
+enable true
+visible true
+layer 10
+rect 68 125 64 128
+cellsize 32 32
+moveable true
+type suit
+</item>
+<panel>
+id pan_optiondetail
+enable true
+visible true
+layer 100
+intersect false
+rect 208 150 136 110
+<textbox>
+id textbox_detail
+enable true
+visible true
+layer 100
+rect 1 1 134 108
+lineheight 16
+fonttype 2
+color FFFFFFFF
+</textbox>
+</panel>
+<panel>
+id pan_underline
+enable true
+visible true
+layer 300
+intersect true
+rect 220 150 120 2
+<image>
+key none
+screen siege
+index 8
+</image>
+</panel>
+<item>
+id stone_item
+enable true
+visible true
+layer 10
+rect 84 78 32 32
+cellsize 32 32
+moveable true
+</item>
+<panel>
+id pan_stone_item_bg
+enable true
+visible false
+layer 1
+rect 77 71 46 52
+<image>
+key 0
+screen New2018_optionupgrade
+index 8
+</image>
+</panel>
+<item>
+id ruin_stone_item
+enable true
+visible true
+layer 10
+rect 154 109 32 32
+cellsize 32 32
+moveable true
+</item>
+<panel>
+id pan_ruin_stone_item_bg
+enable true
+visible false
+layer 1
+rect 145 102 48 47
+<image>
+key 0
+screen New2018_optionupgrade
+index 9
+</image>
+</panel>
+<panel>
+id pan_upgradeItem_bg
+enable true
+visible false
+layer 1
+rect 40 124 120 120
+<image>
+key 0
+screen New2018_optionupgrade
+index 7
+</image>
+</panel>
+<button>
+id btn_normaltitle
+enable false
+visible false
+align center
+layer 100
+rect 260 436 98 74
+sound 0
+<image>
+key none
+screen New2018_itemStrength
+index 2
+</image>
+<image>
+key over
+screen New2018_itemStrength
+index 3
+</image>
+<image>
+key down
+screen New2018_itemStrength
+index 4
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 0 28
+text2 1001 95
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 28
+</title>
+<title>
+state down
+color ffffffff
+fontIndex 4
+position 0 30
+</title>
+</button>
+<button>
+id btn_degradetitle
+enable false
+visible false
+align center
+layer 101
+rect 260 436 98 74
+sound 0
+<image>
+key none
+screen New2018_optionupgrade
+index 4
+</image>
+<image>
+key over
+screen New2018_optionupgrade
+index 5
+</image>
+<image>
+key disable
+screen New2018_optionupgrade
+index 6
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 0 28
+text2 1001 96
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 28
+</title>
+<title>
+state down
+color ffffffff
+fontIndex 4
+position 0 30
+</title>
+</button>
+<panel>
+id pan_effect
+enable true
+visible true
+layer 160
+intersect false
+rect 160 60 48 72
+</panel>
+<item>
+id cash_upper_item
+enable true
+visible true
+layer 10
+rect 84 286 32 32
+cellsize 32 32
+moveable true
+</item>
+<panel>
+id pan_cash_upper_item_bg
+enable true
+visible false
+layer 1
+rect 79 245 42 78
+<image>
+key 0
+screen New2018_optionupgrade
+index 10
+</image>
+</panel>
+<item>
+id cash_lower_item
+enable true
+visible true
+layer 10
+rect 154 277 32 32
+cellsize 32 32
+moveable true
+</item>
+<panel>
+id pan_cash_lower_item_bg
+enable true
+visible false
+layer 1
+rect 132 232 64 87
+<image>
+key 0
+screen New2018_optionupgrade
+index 11
+</image>
+</panel>
+<label>
+id lbl_tagcost
+enable false
+visible false
+layer 100
+align center
+rect 22 266 89 14
+<title>
+color ffffffff
+fontIndex 4
+text2 1001 97
+</title>
+</label>
+<label>
+id lbl_cost
+enable true
+visible true
+layer 100
+align right
+rect 291 338 70 15
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_probability
+enable true
+visible true
+layer 100
+align center
+rect 260 411 56 14
+<title>
+color ff929292
+fontIndex 4
+text2 1001 98
+</title>
+</label>
+<label>
+id lbl_double
+enable true
+visible true
+layer 100
+align center
+rect 310 411 36 14
+<title>
+color ff929292
+fontIndex 4
+text2 1001 99
+</title>
+</label>
+<panel>
+id pan_effect_double
+enable false
+visible false
+layer 60
+rect 210 294 36 14
+</panel>
+<label>
+id lbl_tagmaterial
+enable true
+visible true
+layer 100
+align center
+rect 34 411 214 13
+<title>
+color ffffffff
+fontIndex 4
+text2 1001 100
+</title>
+</label>
+<label>
+id lbl_tagmagic
+enable true
+visible true
+layer 100
+align center
+rect 18 480 46 16
+<title>
+color ffff0000
+fontIndex 4
+text2 1001 101
+</title>
+</label>
+<label>
+id lbl_tagnoble
+enable true
+visible true
+layer 100
+align center
+rect 69 480 46 16
+<title>
+color ff92e0ff
+fontIndex 4
+text2 1001 102
+</title>
+</label>
+<label>
+id lbl_tagdivine
+enable true
+visible true
+layer 100
+align center
+rect 120 480 46 16
+<title>
+color ffff8e07
+fontIndex 4
+text2 1001 103
+</title>
+</label>
+<label>
+id lbl_tagPvP
+enable false
+visible false
+layer 100
+align center
+rect 157 376 52 14
+<title>
+color ffe7ff9c
+fontIndex 4
+text2 1001 104
+</title>
+</label>
+<label>
+id lbl_tagColosseum
+enable true
+visible true
+layer 100
+align center
+rect 166 480 68 16
+<title>
+color ff00bff3
+fontIndex 4
+text2 1001 121
+</title>
+</label>
+<label>
+id lbl_tagCashItem
+enable true
+visible true
+layer 100
+align center
+rect 140 335 100 14
+<title>
+color ffffffff
+fontIndex 4
+text2 1001 123
+</title>
+</label>
+<label>
+id lbl_tagCashItemName
+enable true
+visible true
+layer 100
+align left
+rect 60 335 200 14
+<title>
+color ffff8e07
+fontIndex 4
+text2 1001 106
+</title>
+</label>
+</panel>
+<panel>
+id pan_inven
+enable true
+visible true
+layer 1
+rect 380 0 333 524
+<label>
+id lbl_title
+enable true
+visible true
+layer 108
+rect 147 2 36 14
+<title>
+color ffffffff
+fontIndex 4
+text2 260 1
+</title>
+</label>
+<button>
+id btn_exit
+enable true
+visible true
+layer 108
+rect 317 3 13 13
+sound 0
+<image>
+key 0
+screen etc_01
+index 3
+</image>
+<image>
+key over
+screen etc_01
+index 4
+</image>
+<image>
+key down
+screen etc_01
+index 5
+</image>
+</button>
+<label>
+id lbl_tagSuit
+enable true
+visible true
+layer 108
+rect 16 25 62 14
+<title>
+color ffffffff
+fontIndex 4
+text2 260 2
+</title>
+</label>
+<button>
+id btn_equip_item
+enable true
+visible true
+check true
+align center
+layer 108
+rect 198 23 70 22
+<image>
+key none
+screen etc_01
+index 55
+</image>
+<image>
+key check
+screen etc_01
+index 54
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 6
+text2 260 4
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 2 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 4
+</title>
+</button>
+<button>
+id btn_cos_item
+enable false
+visible true
+align center
+layer 110
+rect 262 23 70 22
+<image>
+key none
+screen etc_01
+index 55
+</image>
+<image>
+key check
+screen etc_01
+index 54
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 6
+text2 260 5
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 2 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 4
+</title>
+</button>
+<button>
+id btn_equip_unlock
+enable true
+visible false
+layer 108
+rect 88 23 23 23
+<image>
+key none
+screen Inven_03
+index 16
+</image>
+<image>
+key over
+screen Inven_03
+index 17
+</image>
+<image>
+key click
+screen Inven_03
+index 18
+</image>
+</button>
+<button>
+id btn_equip_lock
+enable true
+visible true
+layer 108
+rect 88 23 23 23
+<image>
+key none
+screen Inven_03
+index 13
+</image>
+<image>
+key over
+screen Inven_03
+index 14
+</image>
+<image>
+key click
+screen Inven_03
+index 15
+</image>
+</button>
+<panel>
+id pan_bg_equip
+enable true
+visible true
+layer 1
+rect 0 0 333 302
+<image>
+key 0
+screen inventory
+index 1
+</image>
+</panel>
+<panel>
+id pan_bg_inven
+enable true
+visible true
+layer 1
+rect 0 302 333 222
+<image>
+key 0
+screen inventory
+index 2
+</image>
+</panel>
+<panel>
+id pan_bg_cos
+enable true
+visible false
+layer 120
+rect 6 48 321 248
+<image>
+key 0
+screen inventory
+index 3
+</image>
+<item>
+id suititem_18
+enable true
+visible true
+layer 100
+rect 119 68 94 127
+cellsize 31 31
+type suit
+</item>
+</panel>
+<panel>
+id pan_bg_cos_lock
+enable true
+visible false
+layer 140
+rect 113 60 94 127
+<image>
+key 0
+screen Inven_03
+index 2
+</image>
+</panel>
+<panel>
+id pan_equip_lock
+enable true
+visible false
+layer 140
+rect 6 48 321 248
+<image>
+key 0
+screen Inven_03
+index 1
+</image>
+</panel>
+<panel>
+id pan_equip
+enable true
+visible true
+layer 100
+rect 0 0 333 524
+<item>
+id suititem_0
+enable true
+visible true
+layer 100
+rect 96 155 31 31
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_1
+enable true
+visible true
+layer 100
+rect 206 155 31 31
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_2
+enable true
+visible true
+layer 100
+rect 96 237 31 31
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_3
+enable true
+visible true
+layer 100
+rect 206 237 31 31
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_4
+enable true
+visible true
+layer 100
+rect 25 89 63 127
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_5
+enable true
+visible true
+layer 100
+rect 245 89 63 127
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_6
+enable true
+visible true
+layer 100
+rect 28 54 30 30
+cellsize 30 30
+type suit
+</item>
+<item>
+id suititem_7
+enable true
+visible true
+layer 100
+rect 82 54 30 30
+cellsize 30 30
+type suit
+</item>
+<item>
+id suititem_8
+enable true
+visible true
+layer 100
+rect 135 56 63 63
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_9
+enable true
+visible true
+layer 100
+rect 135 123 63 95
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_10
+enable true
+visible true
+layer 100
+rect 135 222 63 63
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_11
+enable true
+visible true
+layer 100
+rect 25 221 63 72
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_12
+enable true
+visible true
+layer 100
+rect 245 221 63 72
+cellsize 31 31
+type suit
+</item>
+<item>
+id suititem_19
+enable true
+visible true
+layer 100
+rect 217 54 30 30
+cellsize 30 30
+type suit
+</item>
+<item>
+id suititem_20
+enable true
+visible true
+layer 100
+rect 271 54 30 30
+cellsize 30 30
+type suit
+</item>
+<tab>
+id tab_chang_weapon
+enable true
+visible true
+layer 200
+type false
+rect 85 93 16 45
+<image>
+key tab1
+screen inventory
+index 4
+</image>
+<image>
+key tab2
+screen inventory
+index 8
+</image>
+<button>
+id tab_chang_weapon_tab1
+enable true
+visible true
+layer 100
+rect 0 1 13 20
+</button>
+<button>
+id tab_chang_weapon_tab2
+enable true
+visible true
+layer 100
+rect 0 22 16 20
+</button>
+</tab>
+<tab>
+id tab_chang_shield
+enable true
+visible true
+layer 200
+type false
+rect 231 93 16 45
+<image>
+key tab1
+screen inventory
+index 5
+</image>
+<image>
+key tab2
+screen inventory
+index 9
+</image>
+<button>
+id tab_chang_shield_tab1
+enable true
+visible true
+layer 100
+rect 0 1 13 20
+</button>
+<button>
+id tab_chang_shield_tab2
+enable true
+visible true
+layer 100
+rect 0 22 16 20
+</button>
+</tab>
+</panel>
+<label>
+id lbl_tagSlot
+enable true
+visible true
+layer 10
+rect 16 308 62 14
+<title>
+color ffffffff
+fontIndex 4
+text2 260 3
+</title>
+</label>
+<button>
+id btn_changebag_0
+enable true
+visible true
+align center
+layer 200
+rect 96 306 46 22
+<image>
+key none
+screen etc_01
+index 76
+</image>
+<image>
+key check
+screen etc_01
+index 75
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 6
+text "I"
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 2 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 4
+position 0 4
+</title>
+</button>
+<button>
+id btn_changebag_1
+enable true
+visible true
+align center
+layer 200
+rect 142 306 46 22
+<image>
+key none
+screen etc_01
+index 76
+</image>
+<image>
+key check
+screen etc_01
+index 75
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 6
+text "II"
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 2 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 4
+position 0 4
+</title>
+</button>
+<button>
+id btn_changebag_2
+enable true
+visible true
+align center
+layer 200
+rect 188 306 46 22
+<image>
+key none
+screen etc_01
+index 76
+</image>
+<image>
+key check
+screen etc_01
+index 75
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 6
+text "III"
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 2 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 4
+position 0 4
+</title>
+</button>
+<button>
+id btn_changebag_3
+enable true
+visible true
+align center
+layer 200
+rect 234 306 46 22
+<image>
+key none
+screen etc_01
+index 76
+</image>
+<image>
+key check
+screen etc_01
+index 75
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 6
+text "IV"
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 2 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 4
+position 0 4
+</title>
+</button>
+<button>
+id btn_changebag_4
+enable true
+visible true
+align center
+layer 200
+rect 280 306 46 22
+<image>
+key none
+screen etc_01
+index 76
+</image>
+<image>
+key check
+screen etc_01
+index 75
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 6
+text "V"
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 2 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 4
+position 0 4
+</title>
+</button>
+<itemslot>
+id slotbag
+enable true
+visible true
+layer 200
+rect 7 332 319 160
+cellsize 32 32
+</itemslot>
+<label>
+id lbl_money
+enable true
+visible true
+layer 101
+align right
+rect 77 500 143 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+</panel>
+</window>

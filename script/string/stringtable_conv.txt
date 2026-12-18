@@ -529,15 +529,15 @@ code 4500
 {
 His music flows inside me like the gods' own song.
 Why does he sing only for the White Lady, then?
-Does he not see me? Does he not know my love for
-him?
+Does he not see me? Does he not know my love
+for him?
 
 He must!
 
 Yet his every song worships the White Lady, a
 bitch goddess who gives with one hand and takes
-twice with the other! To the abyss with Trieste!
-I hope she never returns.
+twice with the other! To the abyss with Trieste! I
+hope she never returns.
 
 
 
@@ -1199,11 +1199,11 @@ Condition
 code 9800
 {
 Alas, my tongue runs dry and my joyous paeans
-are all but forgotten. Only death and blood remain 
-in Haran and Beauty is but a memory. And so I 
-play "The Lament of The White Lady". Perhaps, I 
-tell myself, Trieste will hear my plea and return
-to deliver us from the Pitborn plague.
+are all but forgotten. Only death and blood
+remain in Haran and Beauty is but a memory. And
+so I play "The Lament of The White Lady".
+Perhaps, I tell myself, Trieste will hear my plea
+and return to deliver us from the Pitborn plague.
 
 
 
@@ -2216,9 +2216,9 @@ to prevail! Remember that!
 code 18600
 {
 
-Seige Battle Tunnel 
+Siege Battle Tunnel 
 
-Move to the Seige Battle Map.
+Move to the Siege Battle Map.
 
 
 
@@ -2226,7 +2226,7 @@ Move to the Seige Battle Map.
 
 code 18700
 {
-Seige Return
+Siege Return
 
 Return to Braiken Castle.
 
@@ -2235,9 +2235,9 @@ Return to Braiken Castle.
 
 code 18800
 {
-Seige Battle NPC
+Siege Battle NPC
 
-If you want to join in the seige battle, you've 
+If you want to join in the siege battle, you've 
 come to the right place. Or maybe you don't
 have the guts for it... Tell me when you're 
 ready. I've got all day.
@@ -2277,8 +2277,8 @@ will be rewarded.
 code 19100
 {
 
-Seige Battle Gate
-Under Construction
+Welcome, my lord.
+What shall I do for Genoa Castle?
 
 
 
@@ -2360,15 +2360,15 @@ This is the place of sacrifce, where for hundreds
 of generations the Bonereavers have practiced
 their dark arts, corrupting the face of Haran.
 Many are the treasures they have hidden, and
-many the beasts that guard them.  
+many the beasts that guard them.
 
 If you would seek such wealth, pass through the
-steel gate, and then the wooden gate in the hall.  
+steel gate, and then the wooden gate in the hall.
 
-You must prevail over the Coffin of The Dead, 
-pass the Test of The Altar and the Test
-of Death. Survive and pass the many tests
- to reap your reward.  
+You must prevail over the Coffin of The Dead,
+pass the Test of The Altar and the Test of Death.
+Survive and pass the many tests to reap your
+reward.
 
 Time Limit : 45 Min
 Required DIL : 300,000 DIL
@@ -2651,7 +2651,7 @@ code 23400
 [All Level] Cave of The Abyss
 
 Completing the Seal Ritual is a requirement for 
-Seige Battle qualification.
+Siege Battle qualification.
 
 Dungeon Type : Guild Party
 Time Limit : 60 Min
@@ -3925,6 +3925,3819 @@ through Rebirth. You return to Lv. 1, keep
 all stats, reset your skills, earn a Rebirth
 prefix on your name, and claim rewards!
 
+}
+
+code 39999
+{
+Greetings, traveler. What can I do for you?
+}
+
+code 40000
+{
+After taking a closer look, you  found a special 
+device on the altar.It's blazing with fire that 
+doesn't actually feel hot to the touch.
+
+Why don't you try putting your hand in it?
+}
+
+code 40001
+{
+These tedious spiders!
+}
+
+code 40002
+{
+Good day! Hunting is always fun, isn't it?
+}
+
+code 40003
+{
+Nice to meet you.
+I'm a guardian knight of the Incar Order.
+If you're ready to learn a new skill,
+feel free to look at my skill scrolls.
+I only carry skill scrolls for Knights,
+Summoners, and Bagi Warriors.
+Please talk to Luichelle or Amanel
+if you want to learn skills for other classes.
+}
+
+code 40004
+{
+This Cartel [Infinite Battle] is where
+endless battles take place. 
+If you want to test your strength,
+then this is the perfect place to be
+}
+
+code 40005
+{
+Welcome to
+the Marblai Fortress.
+The Incar guardian knights are here to eradicate
+the traces of Karon's evil and purify the Trieste
+Continent.
+
+Merchants like me are here to make and sell
+supplies that they'll need for the purification
+process.
+}
+
+code 40006
+{
+This Colosseum [Infinite Battle] is where
+endless battles take place. 
+If you want to test your strength,
+then this is the perfect place to be
+}
+
+code 40007
+{
+I'm selling skill scrolls
+that will be useful
+for purifying Ardeca.
+I carry skill scrolls for Hunters, Magicians,
+Segnales,
+and Alokens.
+Please talk to Deacon or Lean
+if you want to learn skills for other classes.
+}
+
+code 40008
+{
+Some items bind to their owners
+and no ordinary man can unbind them once they
+do. We Sealers are here to provide
+services to seal such items and relieve you from
+their binding properties.
+If you're here to seek my help, then please show
+me which item you want to seal.
+
+<color=ff0000>[A Binding accessory and</color><color=fdb602>Sealing Powder</color><color=ff0000> is</color>
+<color=ff0000>required.</color> <color=ff0000>Time-limited/Event accessories cannot</color>
+<color=ff0000>be Sealed.]</color>
+}
+
+code 40009
+{
+I can transport you to
+another location.
+Please feel free to tell me
+where you want to go. I'll teleport you safely to
+your destination.
+}
+
+code 40010
+{
+I've been waiting for you. I'm here to
+guard the last gate of the branding ritual
+and help you make a decision.
+Whatever you decide,
+I'm here for you.
+}
+
+code 40011
+{
+Welcome to my workshop. I'm Karin,
+an alchemist of Ardeca.
+
+<color=3dcfff>I can open new sockets in your equipment,</color>
+<color=3dcfff>clear a socket of the stone set in it,</color>
+<color=3dcfff>or create and remove options on your gear.</color>
+
+What would you like me to do?
+}
+
+code 40012
+{
+We at the Research Academy came to this
+Phantomland
+to seek power that would help us resist Karon.
+
+We believe that Elonohm, the Sanctum of the
+Dravices, is the key to such power.
+}
+
+code 40013
+{
+I'm Guardian Knight Fionelle of the Incar Order.
+I came here to Marblain Fortress
+assist our magicians in
+purifying Deneb. 
+}
+
+code 40014
+{
+Every artifact will become ours eventually.
+
+If you have so much time to play around, help us
+and make yourself useful!
+}
+
+code 40015
+{
+Are you looking for good ores?
+The ores of Marblai have been known for their
+high quality since ancient times. What's Marblai,
+you ask?
+Marblai is the god of mountains, rocks,
+craftsmen, and fortune.
+He loves talking to us Humans
+and brings piles of gems, which we craftsmen
+love, wherever he goes.
+I heard that he's around here somewhere, but in
+seventy years of my life,
+I've never seen him for myself.
+}
+
+code 40016
+{
+Good day.
+
+I'm Rosee from the Research Academy, and I'm
+here to conduct various research projects and
+carry out other tasks.
+}
+
+code 40017
+{
+We Incar Magicians have gathered
+here at Mistra Shrine to purify Deneb. 
+High Magician Mistra believes that
+the power of elemental magic can cure Trieste, 
+and has decided to begin his purification ritual 
+at the upper region of 
+the Deneb River.
+}
+
+code 40018
+{
+Darkness is falling...
+
+Which side are you on?
+}
+
+code 40019
+{
+I really hope we can purify Trieste.
+High Magician Mistra believes we can do it,
+but our elemental magic power
+is somehow growing weaker each day.
+That must be why I keep hearing 
+the wailing of elemental fairies 
+that are suffering from corruption and darkness 
+in Acquirai.
+}
+
+code 40020
+{
+We must claim their sanctum at all costs.
+
+Are you ready?
+}
+
+code 40021
+{
+I'm a priest that serves Helion
+and the Incar Order. We Incars
+built this Mistra Shrine, and
+have been performing a purification ritual in
+Ardeca, the fountain of life and natural elements,
+to purify the corrupt Trieste Continent.
+}
+
+code 40022
+{
+Well done!
+We can finally strike the enemy where they're
+vulnerable!
+
+Time is running out.
+Find the halidom while we're holding off the
+enemy. They'll definitely be back to try to reclaim
+their sanctum.
+}
+
+code 40023
+{
+It's been a few months
+since we started the purification ritual, but this
+place is still swarming with otherworldly
+monsters.
+The only good news is that
+we haven't had any rain.
+I hate being on duty in the cold rain.
+}
+
+code 40024
+{
+Those otherworldly monsters don't approach this
+area. I think they're afraid of this guard tower.
+Ah, you should know there's a graveyard north
+from here where thousands of people were
+buried after the Grand Fall.
+You shouldn't go there since that place is filled
+with walking skeletons.
+}
+
+code 40025
+{
+Close your eyes and let your mind 
+guide you to what you seek.
+You'll see that what you're looking for is in there.
+Can you see it?
+}
+
+code 40026
+{
+The collapsed castle ahead of you
+used to be a powerful stronghold for us Blue
+Knights. My old friend Damoth
+was stationed there.
+...
+When the day the Grand Fall happened, Damoth
+suddenly vanished.
+After years of searching, I was able to find him,
+but...
+He's no longer the friend
+that I fondly remember.
+He became one of the fallen.
+}
+
+code 40027
+{
+This gate leads to the Sanctum. 
+Get ready for a sudden departure. 
+}
+
+code 40028
+{
+We Blue Knights are under the command of 
+Captain Siegfried
+to purify Ardeca.
+The collapsed castle ahead of you
+used to be our stronghold,
+but the castle and everyone in it was decimated 
+by the otherworldly invaders.
+Now we call that place the Forgotten Bastion.
+}
+
+code 40029
+{
+This slab, surrounded by cold air, 
+looks different from the others. 
+
+ 
+}
+
+code 40030
+{
+Some of those monsters used Humans like us, but
+their memories and emotions are all gone. Their
+minds were too corrupted by the otherworldly
+influence.
+There's no shred of humanity left in them. All of
+the ones
+I've found never showed any feeling or mercy.
+}
+
+code 40031
+{
+Good day. 
+Are you here to help purify Ardeca?
+I'm selling skill scrolls for Hunters, 
+Magicians, Senales, and Alokens. 
+Please talk to Deacon or Lean
+if you want to learn skills for other classes.
+}
+
+code 40032
+{
+This portal is connected to the Crack in the
+Valley.
+}
+
+code 40033
+{
+Geez, I caught almost no fish today...
+Did you come here to learn fishing?
+If I were you, I'd ask more 
+experienced fishermen to teach me,
+like Rodbal at Braiken Castle
+or Bilardo at Loa Castle.
+They can teach you way more than I can.
+You can visit those castles by talking to 
+Teleporter Vincent at the Marblai Fortress.
+He can teleport for a small service fee.
+}
+
+code 40034
+{
+Doomed Maze Commission Center
+
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security 
+deposit.
+<color=00ff00>(The security deposit is fully refundable</color> 
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply to</color> 
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job, 
+please come back to receive your reward.
+}
+
+code 40035
+{
+Like hot blood pumped to a cold heart,
+the flames run deep inside
+the dark, cold continent.
+}
+
+code 40036
+{
+What brings you to me?
+}
+
+code 40037
+{
+This fortress is our last line of defense.
+Don't let the Aeshmas take the Crevasse.
+}
+
+code 40038
+{
+Ugh...
+}
+
+code 40039
+{
+The Aeshmas have 3 fortresses here in the
+Crevasse of Revenge. We also have 3 camps,
+but now that they got the Giants to join their
+forces, they totally outnumber us.
+}
+
+code 40040
+{
+We meet again. We've met here before,
+in case you don't remember. The flow of time, 
+past and present,
+have no meaning in this place.
+}
+
+code 40041
+{
+damn...
+}
+
+code 40042
+{
+We will certainly win.
+}
+
+code 40043
+{
+Wa! Waaah~!
+Who...Who are you?!
+
+H-HEL..P!!!
+}
+
+code 40044
+{
+Hello friend. My name is Sinan. I'm sort of a
+traveling salesman. You could call me that,
+anyway. Even though this is my first time
+coming to Braiken Castle, I think you'll find I
+can be good to deal with. All I ask is some
+politeness. A lot of the people around here are
+regular bastards and bitches, if you ask my
+opinion - which you did not, I admit. But I'm
+the kind of regular folks that thinks you get
+more flies with honey than vinegar, if you get
+my drift. Hey, and if you find someone just like
+me over at Loa Castle, he's my friend. In fact,
+we've been friends so long that we have started
+to look just alike. Go figure. Hey, what is that
+you're carrying?
+}
+
+code 40045
+{
+This giant magic stone is surrounded by
+an intense light. Looking at the stone
+makes your mind feel hazy,  so you quickly 
+turn your eyes away from it.
+}
+
+code 40046
+{
+Today is very peaceful. However, we mustn't be
+numbed by this peace. Our enemies still stand
+still in front of us. You need more skills and more
+knowledge. When you are ready to learn from
+me, come to me anytime.
+}
+
+code 40047
+{
+It is carved with a mysterious pattern 
+that radiates magical energy.
+}
+
+code 40048
+{
+What's up? I sell weapons for Alokens. Are you
+looking for something? Come take a look!
+}
+
+code 40049
+{
+None of us expected the Miserias to
+betray us. I'm afraid that they're trying to
+summon "Anar Anan," the ancient demon, 
+by using the Guardian Stone of the Sun 
+in the center of this area...
+
+We of the Ricchez Army must neutralize 
+the magic stone and stop the Miserias 
+at all costs!
+}
+
+code 40050
+{
+Hello! Good weather, isn't it? I have a lot of
+superb goods for you. Come check it out! 
+}
+
+code 40051
+{
+Nice to meet you.
+Isn't it just wonderful today? This weather is 
+perfect for hunting.
+}
+
+code 40052
+{
+What? What do you want? Don't mess with me.
+I could crush you into pieces with these muscles.
+}
+
+code 40053
+{
+The Crevasse of Revenge Commission Center
+
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security 
+deposit.
+<color=00ff00>(The security deposit is fully refundable</color> 
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply to </color>
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job, 
+please come back to receive your reward.
+}
+
+code 40054
+{
+Hmm? Hey, that weapon you are wearing right
+now. Didnt you steal it from somewhere? No?
+Hmm.... Fine I belive you. Some guy came
+to me crying saying that he's been
+robbed. So, what's going on?
+}
+
+code 40055
+{
+This shop provides combat supplies 
+in exchange for Purchase Points
+that are awarded on the Battlefield.
+}
+
+code 40056
+{
+Hmm... this looks like a cheapo. Ah, welcome!
+Just name what you want, and I'll find it for you
+right away. Well... you don't have to buy
+anything, but just take a look around. Maybe
+you'll decide to buy one after all.
+What're you looking for?
+}
+
+code 40057
+{
+Nice to meet you... I'm Santa Maria Kenzo
+from the Incar Order.
+
+I'm a cousin of Timon Kenzo, who served the 
+Zodiac Council as a secretary. In celebration 
+of the 4th anniversary of Dekaron, 
+the Incar Order is planning various events for
+a festival. I hope to see you participate!
+}
+
+code 40058
+{
+It's surprising to see an adventurer deep down 
+in this place............
+You see, this Den of Norak is one of the most 
+mysterious dungeons in Trieste. 
+Explorers have only gone down as far as
+underground Level 2, but I'm sure more levels 
+are waiting to be discovered.
+}
+
+code 40059
+{
+This Castor Dungeon is pretty amazing...
+Compared to Norak, this dungeon
+seems to have been created more naturally.
+ 
+Oh, be careful while you're here.
+All sorts of unknown subterranean creatures
+may jump out at you!
+}
+
+code 40060
+{
+Welcome, I'm Tactical Officer Iolo. I'm in charge
+of Dead Front [Duke].
+
+[Level Limit] <color=fdb602>111~130</color>
+[Necessary Item] <color=fdb602>Fortress Map [Duke]</color>
+
+<color=f000ff>Caution: The winners of the final Dead Front</color>
+<color=f000ff>match</color> <color=f000ff>must secure at least 2 empty Inventory</color>
+<color=f000ff>slots</color> <color=f000ff>before regular maintenance starts on</color>
+<color=f000ff>August 26, 2009.</color>
+}
+
+code 40061
+{
+This shop provides combat supplies 
+in exchange for Purchase Points
+that are awarded on the Battlefield.
+}
+
+code 40062
+{
+Welcome to the Crevasse of Revenge. You must
+be from Heihaff, eh?
+Heihaff is like heaven compared to this place--it's
+always cold, and you'll never know when
+something will attack.
+}
+
+code 40063
+{
+Drink Cruiser Beer and win a prize!
+Bring 10 Cruiser Beer Trademarks 
+and exchange them
+for 1 Entry Ticket. 
+}
+
+code 40064
+{
+I came to this area because I heard
+that Manthalena made a fortune
+by selling her stuff over here.
+}
+
+code 40065
+{
+My accessories are
+a gift from adventurers
+that admire me.
+I don't think they'd care if I sold off their gifts.
+Why don't you take a look? I'll give you a special 
+discount!
+}
+
+code 40066
+{
+Please don't interrupt me.
+I'm reading a very important part.
+I never seem to have enough time
+to read all the books I have.
+}
+
+code 40067
+{
+Summoning Freezing Kamat
+
+The air is so cold that you can't stop shivering.
+Let's put your hand into the Freezing Altar.
+}
+
+code 40068
+{
+Norak Commission Center
+
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security 
+deposit.
+<color=00ff00>(The security deposit is fully refundable</color> 
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply to </color>
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job, 
+please come back to receive your reward.
+}
+
+code 40069
+{
+Summoning Blazing Kamat
+
+The air is scorching hot that your skin is burning.
+Let's place your hand on the Blazing Altar.
+}
+
+code 40070
+{
+This controller of Earth Property 
+removes falling rocks.   
+}
+
+code 40071
+{
+Leave those annoying thunderbolts to me!
+}
+
+code 40072
+{
+This is one of a few caves
+that still remain in Trieste,
+and it's the hottest place
+I've ever been.
+}
+
+code 40073
+{
+Use this gate to exit the Debater's Chamber.
+}
+
+code 40074
+{
+I'm testing new alchemy formulas in here.
+This place is filled with unusual energy.
+}
+
+code 40075
+{
+You have found a gleaming blue stone.
+}
+
+code 40076
+{
+Deneb is an important military strategic point.
+We're fighting here to bring peace and hope back
+to Trieste.
+}
+
+code 40077
+{
+What brings you to this campsite?
+If you have no business here,
+then you'd better leave before you find yourself 
+in danger.
+}
+
+code 40078
+{
+Welcome. I'm Tactician Dilios in charge of
+Dead Front [Hell].
+
+[Entry Level] <color=fdb602>166~</color>
+[Necessary Item] <color=fdb602>Map of Fortress [Hell]</color>
+}
+
+code 40079
+{
+I can help Hunters, Magicians,
+Segnales, and Alokens improve 
+their skills. If you're in a different class,
+please go to Larma. 
+If you want to reset your skills,
+please go to the Skill Master 
+in Braiken or Loa Castle.   
+}
+
+code 40080
+{
+Geez, it's so cold that
+I can barely stand still.
+}
+
+code 40081
+{
+My name is Larma and I sell skill scrolls for
+Knights, Summoners, and Bagi Warriors. If you're
+in a different class, please go to Rosa. Feel free
+to ask me if
+you want to become an even stronger hero. If
+you want to reset your skills,
+go to the Skill Master in Braiken or Loa Castle.
+}
+
+code 40082
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602> Secret Arena [Infinite Battle]</color>
+Be prepared for an army of monsters
+whose number will grow over time. Eliminate as 
+many of them as possible within the time limit. 
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 44 ~ Lv. 90 </color>
+<color=fdb602>Time Limit: 5 minutes</color>
+(The first character to enter must relinquish his 
+admission ticket.) 
+}
+
+code 40083
+{
+I'm Guard Dunan,
+and it's my duty to protect the borders of
+Heihaff.
+}
+
+code 40084
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602> Cartel [Infinite Battle]</color>
+Be prepared for an army of monsters whose
+number will grow over time. Eliminate as many of
+them as possible within the time limit.
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 91 ~ Lv. 130 </color>
+<color=fdb602>Time Limit: 5 minutes</color>
+(The first character to enter must relinquish his
+admission ticket.)
+}
+
+code 40085
+{
+Are you here to
+collect Penril's Skin like we're doing?
+Penril's Skin is very useful, you know.
+}
+
+code 40086
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602> Colosseum [Infinite Battle]</color>
+Be prepared for an army of monsters whose
+number increases over time. Eliminate them as
+many as possible within the time limit.
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 131~</color>
+<color=fdb602>Time Limit: 5 minutes</color>
+(The first character to enter must relinquish his
+admission ticket.)
+}
+
+code 40087
+{
+Are you here to
+collect Penril's Skin like we're doing? Penril's Skin is
+very useful, you know. Have you met my brother
+Nathan? Well, I suppose that's why you've come
+to me.
+}
+
+code 40088
+{
+This Secret Arena [Infinite Battle] is where
+endless battles take place. 
+If you want to test your strength,
+then this is the perfect place to be.
+}
+
+code 40089
+{
+Heihaff Commission Center
+
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security
+deposit. <color=00ff00>(The security deposit is fully refundable</color>
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply</color> <color=ff0000>to</color>
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job,
+please come back to receive your reward.
+}
+
+code 40090
+{
+Greetings.
+}
+
+code 40091
+{
+Collecting rare books is a bit of a hobby of mine.
+I've come to this maze to
+find books that can't be found anywhere else,
+but now that I'm here, I'm finding that it's
+too dangerous for me to just wander around.
+}
+
+code 40092
+{
+This stone is covered in thick dust after being
+abandoned for a long time. You clear away the
+dust to reveal its shining engraving.
+}
+
+code 40093
+{
+May Incar bless you, and the
+Vinaelr Paray protect you.
+}
+
+code 40094
+{
+The eyes of the halidom stare at you
+as if they were alive.
+Your body suddenly feels hot,
+as if you were set on fire.  
+}
+
+code 40095
+{
+Please leave immediately.
+
+Only authorized personnel are permitted in this
+area.
+}
+
+code 40096
+{
+Welcome. I'm Tactician Rosen in charge of
+Dead Front [Doom].
+
+[Entry Level] <color=fdb602>151~165</color>
+[Necessary Item] <color=fdb602>Map of Fortress [Doom]</color>
+}
+
+code 40097
+{
+I'm Incar Knight Iyad. 
+We Incars don't hesitate to shed blood
+if it can drive away 
+the otherworldly invaders. 
+I've been waiting to meet a hero 
+that can help save the continent from this crisis. 
+}
+
+code 40098
+{
+I... I don't know anything.
+}
+
+code 40099
+{
+Hi! How are you? My name is Dolke. I'm something
+of a traveling salesman, and I would like to do
+some business with you. I like it here at Loa
+Castle. Nice friendly place. Well, mostly. There
+are some noisy freaks here, too, but I avoid
+them. Maybe you think you met me before over
+at Braiken, but that's just Sinan. He looks a lot
+like me, maybe 'cause we're friends, but I'm
+better looking, don't you think? Hey, do you
+have something you want to show me?
+}
+
+code 40100
+{
+None of us expected the Ricchezes to
+betray us. I'm afraid that they're trying to
+summon "Anar Anan," the ancient demon, 
+by using the Guardian Stone of the Sun 
+in the center of this area....
+
+We of the Miseria Army must neutralize 
+the magic stone and stop the Ricchezes 
+at all costs!
+}
+
+code 40101
+{
+My name is Ainu. I have the knowledge to instruct
+those Alokens that want to improve on their skills.
+If you are ready, that is. Dear Aloken, please do
+not lose your hope and dignity...
+}
+
+code 40102
+{
+Hello there! I recently got some new weapons in.
+Would you like to check them out? May be you
+need them!
+}
+
+code 40103
+{
+Welcome to the Quartermain Bivouac.
+All of us here really need your help.,,
+}
+
+code 40104
+{
+Hey, let me recommend something better than
+what you're wearing right now. I'll give it to you
+at a discounted price. You won't find anything
+nicer than what you see here!
+}
+
+code 40105
+{
+Shush, keep your voice down!
+You'll ruin everything if that monster detects us.
+}
+
+code 40106
+{
+Hello there, isn't it lovely today?
+
+Do you need anything? 
+Please feel free to look around.
+}
+
+code 40107
+{
+This mineral vein is surrounded by 
+a mysterious blue light. If you want to know 
+more about the vein, you'd better ask the 
+dungeon exploration team.
+}
+
+code 40108
+{
+I'm Lusia, sister of Orfina.
+}
+
+code 40109
+{
+The wind has informed me of your arrival. 
+It's nice to meet you, young adventurer.
+}
+
+code 40110
+{
+Any fool can slash a blade across the face of an
+enemy, but it takes courage and strength to
+harness the black arts. The Summoner's path is
+open only to the elite among warrior mages.
+}
+
+code 40111
+{
+Hello there! I recently got some new weapons in.
+Would you like to check them out? May be you
+need them!
+}
+
+code 40112
+{
+Hey, let me recommend something better than
+what you're wearing right now. I'll give it to you
+at a discounted price. You won't find anything
+nicer than what you see here!
+}
+
+code 40113
+{
+The touch can heal, the touch can burn;
+we pledge our lives this craft to learn. From
+blood we take, to blood we give; while others
+die Segnale live.
+}
+
+code 40114
+{
+Hello there! I recently got some new weapons in.
+Would you like to check them out? May be you
+need them!
+}
+
+code 40115
+{
+Hey, let me recommend something better than
+what you're wearing right now. I'll give it to you
+at a discounted price. You won't find anything
+nicer than what you see here!
+}
+
+code 40116
+{
+The Incar must wield great power, and only with
+strength and wisdom can they truly achieve
+mastery. Oh, and it doesn't hurt to have Trieste's
+blessing. The oath of the magician is a holy
+covenant with the White Goddess, and I believe
+in covering my ass.
+}
+
+code 40117
+{
+Hey, let me recommend something better than
+what you're wearing right now. I'll give it to you
+at a discounted price. You won't find anything
+nicer than what you see here!
+}
+
+code 40118
+{
+Hello there! I recently got some new weapons in.
+Would you like to check them out? May be you
+need them!
+}
+
+code 40119
+{
+The Bagi bend their knee to no one, man or
+beast. Remember that! In the heart of the Bagi
+people beats the war drum. Remember that!
+Your path is the Way of Battle! Your only task is
+to prevail! Remember that!
+}
+
+code 40120
+{
+Hello there! I recently got some new weapons in.
+Would you like to check them out? May be you
+need them!
+}
+
+code 40121
+{
+Hey, let me recommend something better than
+what you're wearing right now. I'll give it to you
+at a discounted price. You won't find anything
+nicer than what you see here!
+}
+
+code 40122
+{
+W-wait!  I'm not your enemy.
+Not all of us Beasts have fallen to
+the power of the Abyess and Karon...
+Some of us, like me, have chosen to fight 
+against Karon....!
+}
+
+code 40123
+{
+Hi.
+}
+
+code 40124
+{
+Do not talk to me if you haven't suffered. Only
+those that have felt pain can understand it...
+}
+
+code 40125
+{
+Hahaha!
+
+I'm Bainadar, the elder of Estelle.
+}
+
+code 40126
+{
+I'm Polon, and people call me the best monster
+hunter in this maze.
+...You want to challenge me?
+Ha ha, that's funny.
+}
+
+code 40127
+{
+Secret Study Entry Conditions
+
+   Quest
+ * Nasal's Magnifier
+}
+
+code 40128
+{
+Alchemy is like cooking; good ingredients and 
+your surroundings are vital... It's really strange 
+that I get different results every time I try 
+the same formula in this dungeon.
+}
+
+code 40129
+{
+I used to be in charge of teleportation
+between Castor and Norak.
+When Castor became much more dangerous
+than Norak,
+I was ordered to move to Crespo,
+but then I quit.
+I hate cold places,
+and I want to learn more about the 
+Chamber of Confinement
+that has recently emerged in Castor.
+}
+
+code 40130
+{
+A fine day to sail; a fine day to fish; my
+wandering friend, it gets no betterthan this.
+}
+
+code 40131
+{
+Leave the Chamber of Confinement.
+}
+
+code 40132
+{
+(Reciting prayers)
+
+The power of the pure elements...
+The spirit of pure nature... 
+Let the world bask in your grace... 
+
+Oh, Ruler of Darkness,
+your pride shall come 
+before a fall.
+}
+
+code 40133
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602>Ruins of Rudene</color>
+
+Fairy Tyrant Rudene and his fairies have
+succumbed to the influence of the Otherworld.
+Protect the elemental magic from them. <color=c1c1ff>[You will</color>
+<color=c1c1ff>not be rewarded if your Inventory is full.]</color>
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 131~</color>
+<color=fdb602>Time Limit: 40 minutes</color>
+<color=fdb602>Entry Fee: 150,000 dil</color>
+<color=fdb602>Miscellaneous: Party of 2 or more players</color>
+}
+
+code 40134
+{
+This is the coldest place
+I've ever been. I don't like being cold,
+but I'm willing go anywhere if I can help people.
+}
+
+code 40135
+{
+(Reciting prayers)
+
+The power of the pure elements...
+The spirit of pure nature... 
+Let the world bask in your grace... 
+
+Oh, Ruler of Darkness,
+your pride shall come 
+before a fall.
+}
+
+code 40136
+{
+The Aeshmas have taken over the lake bridge.
+We have to take it back,
+or we'll ultimately lose this war.
+}
+
+code 40137
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602>Ruins of Baz</color>
+
+Fairy Emperor Baz and his fairies have succumbed
+to the influence of the Otherworld. Protect the
+elemental magic from them. <color=c1c1ff>[You will not be</color>
+<color=c1c1ff>rewarded if your Inventory is full.]</color>
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 131~</color>
+<color=fdb602>Time Limit: 40 minutes</color>
+<color=fdb602>Entry Fee: 150,000 dil</color>
+<color=fdb602>Miscellaneous: Party of 2 or more players</color>
+}
+
+code 40138
+{
+I'm the captain of the Lake Camp Guards. The
+enemy can attack us anytime despite the cold
+weather. We're trying to keep security as tight
+as we can around here.
+}
+
+code 40139
+{
+My name is Bartis, and I'm in charge of this
+Crevasse.
+You're welcome here, but you should know that
+our situation isn't very good.
+We're fighting a tough battle against the
+Aeshmas. If you want to survive here,
+you've got to do your best to fulfill your duties.
+}
+
+code 40140
+{
+Shh, keep your voice down!
+You don't want anyone to see you talking to an 
+Aeshma prisoner, do you?
+You should be thankful that you met me like this.
+If I weren't being held captive,
+then you'd already be dead!
+}
+
+code 40141
+{
+The Aeshmas are acting strangely.
+I'd better keep a closer watch on them.
+}
+
+code 40142
+{
+Challenger's Chamber Entry Conditions
+
+   Entry Item
+ * First, Second, and
+   Third Letter of Challenge
+
+   Quests
+ * Illusion of the Dragon, Shadow Knight Kamat,
+   and First, Second, and Third Challenge
+}
+
+code 40143
+{
+Use this gate to exit the Challenger's Chamber.
+}
+
+code 40144
+{
+Debater's Chamber Entry Conditions
+
+   Quest
+ * Endless Debate
+}
+
+code 40145
+{
+We don't have time. Before they break the seal,
+we must strengthen our power.
+}
+
+code 40146
+{
+You're in the Shadow Shield,
+a place that has been confined in darkness since
+ancient times.
+
+It was buried in time
+
+and abandoned because of envy over greatness.
+
+If you're looking for something, you must be
+prepared to throw yourself into the pitch
+darkness.
+}
+
+code 40147
+{
+Use the Warp Stone to 
+move to a different location.
+
+[You must first complete 
+the "Broken Warp Stone" quest.]
+}
+
+code 40148
+{
+Use this gate to exit the Forgotten Study.
+}
+
+code 40149
+{
+I sell basic supplies
+that you can use in combat.
+}
+
+code 40150
+{
+This Shadow chapter of the Book of Shadow
+is covered with dark, thick dust.
+As you open it, it summons a dark twister.
+}
+
+code 40151
+{
+Thank you for protecting the seal of Karon's
+Remnants from the enemy.
+Do you remember that they
+looked transparent? It's because their minds
+were evil, and this holy ground of Vinaelr Paray
+can see right through them. The fact that your
+body still looks normal is undeniable proof of your
+innocence. There's no doubt in my mind that you
+deserve this reward.
+}
+
+code 40152
+{
+<color=c1c1ff><font=4>- Instance Dungeon -</color></font>
+
+<color=fdb602>Chamber of Confinement</color>
+
+Only one party can enter the
+Chamber of Confinement at a time. This dungeon
+allows another party to enter within 10 minutes
+after it is closed.
+<color=c1c1ff>[You cannot receive a reward</color>
+<color=c1c1ff>if your Inventory is full.]</color>
+
+<color=fdb602><Entry Conditions></color>
+<color=fdb602>Entry Level: Lv. 122 </color>
+<color=fdb602>Time Limit: 5 minutes</color>
+<color=fdb602>Other Requirements: Party of 2 or More Players</color>
+}
+
+code 40153
+{
+This mysterious-looking stone
+is rotating slowly.
+}
+
+code 40154
+{
+My name is Parak,
+and I keep watch over the frozen lakeside of
+Crespo. Do you mind telling me who you are?
+}
+
+code 40155
+{
+Crespo Commission Center
+
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security 
+deposit.
+<color=00ff00>(The security deposit is fully refundable</color> 
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply to </color>
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job, 
+please come back to receive your reward.
+}
+
+code 40156
+{
+Do you wish to test your strength?
+If you come back alive, you'll be rewarded 
+with power.........
+}
+
+code 40157
+{
+What is it?
+}
+
+code 40158
+{
+...This stupid maze!
+*Hiccup* I guess if it's called the Doomed Maze, 
+I should've expected something like this.
+...
+I can't find my way out of here!
+Well, I guess it's lucky I found this tavern. 
+I can stick around until I sober up.
+Hey buddy, come over here.
+It's been a while since I had someone to talk to.
+Care for a drink?
+}
+
+code 40159
+{
+Can you spare any change?
+...
+I've come all the way here hoping to make some
+money, but no one has shown me any kindness
+whatsoever.
+Bah...
+}
+
+code 40160
+{
+The gash on this body looks peculiar...
+Whoever did this must be extremely skillful....
+Oh, who are you? I'm busy, so come back later.
+}
+
+code 40161
+{
+Fishin's patient work. Not for your restless
+types, you know, who can't sit still for five
+seconds at a time? Naw. If you want to be good
+at fishing, you need patience and the right kind of
+bait. I'm tellin' ya, good bait will help you catch
+the good fish. I mean, it's not that I'm selling
+bait or anything, but I'm just the type to offer
+friendly advice. My advice is to buy some bait
+from me.
+}
+
+code 40162
+{
+This statue glows with a blue aura.
+}
+
+code 40163
+{
+Some call us grave robbers,
+but we're simply researchers studying
+the Tomb of the Black Dragon.
+All we want is to learn what we can,
+not make money.
+}
+
+code 40164
+{
+This place has recently become popular, and it's
+the shelter of the worshippers of the Tower of
+Spell
+that stands alone in the dark sea.
+Here, the worshippers pray to the ancient gods
+and are granted magic power to protect the
+tower.
+}
+
+code 40165
+{
+We're the most organized grave robbers in
+Trieste. Yotz wants to think that we're
+researchers, but we're not like that at all.
+He's just ashamed of what we do.
+We're here to find the Tomb of the Black Dragon.
+}
+
+code 40166
+{
+I've been locked in this place for so long that
+nothing feels real. It's like I'm in a weird dream
+that never ends.
+I have the feeling that something bad will happen
+soon. You know what it is, don't you?
+}
+
+code 40167
+{
+I'm the leader of the Black Dragon Grave
+Robbers. Our goal here is to find
+the Tomb of the Black Dragon.
+}
+
+code 40168
+{
+This place is pretty spooky. 
+Geez, I didn't think I'd come this far. 
+Do you see the tower in the sea?
+I've got a really bad feeling about that place...
+}
+
+code 40169
+{
+What are you looking at?
+You've never seen a homeless man before?
+}
+
+code 40170
+{
+I've studied this tower at
+the Ancient God Mana Research Center,
+but now that I see it... It's far more scary than 
+I imagined.
+
+It's definitely worthy of scientific attention,
+though.
+}
+
+code 40171
+{
+If you run out of potions,
+feel free to restock at my shop.
+}
+
+code 40172
+{
+All I know is that Duex Marble has taken away
+something important from me.
+I can't remember anything else.
+...Who am I?
+...
+}
+
+code 40173
+{
+Unable to equip this skill.
+}
+
+code 40174
+{
+Deux Marble is keeping me in the Mana Crevice
+to suck the mana out of me,
+but this castle also needs my mana to exist.
+...
+}
+
+code 40175
+{
+We've come here to figure out the secret of Neo
+Deux Marble
+and the Tower of Spell.
+
+Hey, if you know something, why don't you tell
+me?
+}
+
+code 40176
+{
+I'm one of the last survivors of the Good
+Tentacles. Deux Marble bound me here with his
+magic power. ...
+}
+
+code 40177
+{
+Deux Marble
+doesn't know of my existence.
+You can only escape this place through me.
+...
+}
+
+code 40178
+{
+...
+
+(His body is covered with deep gashes.
+He must have died in excruciating pain.)
+}
+
+code 40179
+{
+I'm the master of the Secret Hallway.
+I don't tolerate intruders.
+Show me your strength
+if you want to enter my hallway.
+}
+
+code 40180
+{
+My name is Alfeus.
+My tribe and I have kept watch over this Secret
+Hallway since ancient times. These lovely King
+Horaces love to listen to my music.
+}
+
+code 40181
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602>Shadow Shield</color>
+Illipia is sealed within the powerful shield. If you
+want his power, you may enter but your safety is
+not guaranteed. <color=c1c1ff>[You will not be rewarded if your</color>
+<color=c1c1ff>Inventory is full.]</color>
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 105~</color>
+<color=fdb602>Time Limit: 35 minutes</color>
+<color=fdb602>Entry Fee: 90,000 dil</color>
+<color=fdb602>Miscellaneous: Party of 2 or more players</color>
+}
+
+code 40182
+{
+Mailbox
+
+
+\\<color=ff0000>Mail is automatically deleted after a 30 day</color>
+<color=ff0000>storage period,</color> <color=ffffff>along with their attached items</color>
+<color=ffffff>and dil.</color> <color=ffffff>Please frequently check for new mail to</color>
+<color=ffffff>get</color> <color=ffffff>your items and dil so that you can avoid losing</color>
+<color=ffffff>them.</color>
+}
+
+code 40183
+{
+I'm a cartographer,
+and I've come here to complete the map
+of this Doomed Maze.
+My pride in my work won't let me leave any map 
+unfinished...
+}
+
+code 40184
+{
+Who would know
+such an amazing place was hidden under Python
+Castle? We Black Alchemists have decided
+to use this area as our laboratory. If our first
+test succeeds, then Headquarters will send us
+more researchers.
+Until then, I hope you won't mind if I ask for your
+assistance in the future.
+}
+
+code 40185
+{
+Have you seen the weapons used by the
+Seetooth warriors in the maze? I want to see if I
+can reproduce them.
+}
+
+code 40186
+{
+Feel free to come to my shop
+and restock your supplies.
+}
+
+code 40187
+{
+If you don't know me, Bounty Hunter Monkana,
+then you're not a seasoned adventurer.
+Every hunter claims he's the best,
+but I'm the first hunter that
+managed to best this maze.
+I welcome experienced warriors,
+so feel free to join me anytime.
+}
+
+code 40188
+{
+Use this gate to exit the Secret Study.
+}
+
+code 40189
+{
+Forgotten Study Entry Conditions
+
+   Quest
+ * Crude Book or Mystic Ancient Book
+}
+
+code 40190
+{
+This must be the Ceremonial Altar
+that Master Bainadar mentioned.
+}
+
+code 40191
+{
+Orphena quickly advanced through the
+ranks in the Braiken government
+by exploiting loopholes in the system.
+}
+
+code 40192
+{
+Plane of Pilgrimage Commission Center. This
+message board lists tasks that need completion.
+Use this message board to receive commissioned
+quests. To receive the quest, you must pay the
+corresponding fee. Return to receive the quest
+reward when you have fulfilled its requirements.
+}
+
+code 40193
+{
+Welcome, I'm Tactical Officer Dupre. I'm in
+charge of Dead Front [Rabble].
+
+[Level Limit] <color=fdb602>21~45</color>
+[Necessary Item] <color=fdb602>Fortress Map [Rabble]</color>
+
+<color=f000ff>Caution: The winners of the final Dead Front</color>
+<color=f000ff>match</color> <color=f000ff>must secure at least 2 empty Inventory</color>
+<color=f000ff>slots</color> <color=f000ff>before regular maintenance starts on</color>
+<color=f000ff>August 26, 2009.</color>
+}
+
+code 40194
+{
+What?your business? If you don't have
+business with me, go away. I have a low
+tolerance for interruptions.
+}
+
+code 40195
+{
+Welcome, I'm Tactical Officer Olsen. I'm in
+charge of Dead Front [Fear].
+
+[Level Limit] <color=fdb602>46~70</color>
+[Necessary Item] <color=fdb602>Fortress Map [Fear]</color>
+
+<color=f000ff>Caution: The winners of the final Dead Front</color>
+<color=f000ff>match</color> <color=f000ff>must secure at least 2 empty Inventory</color>
+<color=f000ff>slots</color> <color=f000ff>before regular maintenance starts on</color>
+<color=f000ff>August 26, 2009.</color>
+}
+
+code 40196
+{
+Basic Dialog in Preparation
+}
+
+code 40197
+{
+Welcome, I'm Tactical Officer Shamino. I'm in
+charge of Dead Front [Baron].
+
+[Level Limit] <color=fdb602>71~90</color>
+[Necessary Item] <color=fdb602>Fortress Map [Baron]</color>
+
+<color=f000ff>Caution: The winners of the final Dead Front</color>
+<color=f000ff>match</color> <color=f000ff>must secure at least 2 empty Inventory</color>
+<color=f000ff>slots</color> <color=f000ff>before regular maintenance starts on</color>
+<color=f000ff>August 26, 2009.</color>
+}
+
+code 40198
+{
+Hi, there! Lately, the Pitborn monsters seem to
+be more ferocious, if that is possible. Their power
+seems to be expanding. We need to beef up our
+troops, soldier. We need all the retired Dekaron
+soldiers to return to the fray. Maybe they've
+been gone too long. Who knows? They have
+forgotten what it's like to fight for the land. But
+maybe they can still help. We decided to provide
+special supplies to the retired Dekaron soldiers.
+Our plan is to provide supplies each time we are
+given an Exchange Ticket. Each Exchange Ticket
+is good for a load of supplies.
+}
+
+code 40199
+{
+Welcome, I'm Tactical Officer Kiba. I'm in charge
+of Dead Front [Earl].
+
+[Level Limit] <color=fdb602>91~110</color>
+[Necessary Item] <color=fdb602>Fortress Map [Earl]</color>
+
+<color=f000ff>Caution: The winners of the final Dead Front</color>
+<color=f000ff>match</color> <color=f000ff>must secure at least 2 empty Inventory</color>
+<color=f000ff>slots</color> <color=f000ff>before regular maintenance starts on</color>
+<color=f000ff>August 26, 2009.</color>
+}
+
+code 40200
+{
+Karon's Transport Ship Commission Center
+
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security
+deposit. <color=00ff00>(The security deposit is fully refundable</color>
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply to</color>
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job, please come
+back to receive your reward.
+}
+
+code 40201
+{
+<color=c1c1ff>[Lv.60 ~ 80] Karon's Transport Ship [Expedition</color>
+<color=c1c1ff>Instance Dungeon]</color>
+
+Karon's army, with assistance from Traitor Harold,
+has invaded the Qualines and taken a hold of our
+transport ship. Please reclaim the ship for the
+Incar Order.
+
+<color=fdb602><Entry Condition and Caution></color>
+
+<color=fdb602>Entry Fee: 50,000 dil</color>
+
+<color=fdb602>[Your Therma's Decision disappears</color> <color=fdb602>upon entering</color>
+<color=fdb602>Karon's Transport Ship.] </color>
+}
+
+code 40202
+{
+Welcome, I'm Tactical Officer Hwan. I'm in
+charge of Dead Front [Arc].
+
+[Level Limit] <color=fdb602>131~150</color>
+[Necessary Item] <color=fdb602>Fortress Map [Arc]</color>
+
+<color=f000ff>Caution: The winners of the final Dead Front</color>
+<color=f000ff>match</color> <color=f000ff>must secure at least 2 empty Inventory</color>
+<color=f000ff>slots</color> <color=f000ff>before regular maintenance starts on</color>
+<color=f000ff>August 26, 2009.</color>
+}
+
+code 40203
+{
+Welcome, I'm Tactical Officer Rosen. I'm in
+charge of Dead Front [Doom].
+
+[Level Limit] <color=fdb602>151~</color>
+[Necessary Item] <color=fdb602>Fortress Map [Doom]</color>
+
+<color=f000ff>Caution: The winners of the final Dead Front</color>
+<color=f000ff>match</color> <color=f000ff>must secure at least 2 empty Inventory</color>
+<color=f000ff>slots</color> <color=f000ff>before regular maintenance starts on</color>
+<color=f000ff>August 26, 2009.</color>
+}
+
+code 40204
+{
+I'm the lingering afterimage of the remnants,
+everything that had been created,
+before it was all destroyed.
+Destruction is merely the beginning of another
+creation.
+}
+
+code 40205
+{
+Adventurer,
+what is it that
+you wish to see in the Deadlands?
+}
+
+code 40206
+{
+Oh, hello? You seem... new around here!
+Do..... you want to know about... the Army of 
+Destruction? Well then....., have you heard of 
+Umbar?
+}
+
+code 40207
+{
+<color=c1c1ff>[Level 140 and above] Nest of Cherubim</color>
+<color=c1c1ff>[Expedition Instance Dungeon]</color>
+The Cherubim have blighted the Space of
+Pilgrimage and absorbed the Light Power.
+They have used that power to expand and
+become more dangerous than ever.
+<color=fdb602>< Entry Requirements and Matters to be noted ></color>
+<color=fdb602>Admission Time: Admissible only within 3 minutes</color>
+<color=fdb602>of the Instance dungeon waiting time </color> <color=fdb602>DIL</color>
+<color=fdb602>Consumed: 300,000 DIL</color>
+<color=fdb602>[When you enter the Nest of Cherubim, the item</color>
+<color=fdb602>Acquirai Soul?</color> <color=fdb602> will be automatically</color>
+<color=fdb602>deleted from your possession.] </color>
+}
+
+code 40208
+{
+I can see a lever that might still function.
+}
+
+code 40209
+{
+This is the jail of Cherubim Soul. This jail cannot
+be damaged. It can withstand any attack you
+can immagine. Face it, you're over your head,
+and the way I see it, you need help. Do you
+want me tell you how to get out of here?
+}
+
+code 40210
+{
+Reezena's body emanates a strange light.
+}
+
+code 40211
+{
+Do you need something? Feel free to look around.
+You don't have to buy anything. I'm not
+pushy. I get along with cheapskates, too.
+}
+
+code 40212
+{
+<color=c1c1ff>[Level 81 - 101] Transport Ship of Karon</color>
+<color=c1c1ff>[Expedition Instance Dungeon]</color> The betrayer
+Harold and the people who attacked Karon after
+invading the Qualines took the Incar?transpor
+ ship. Please, bring the transport supply ship
+back to us.
+<color=fdb602>< Entry Requirements and Matters to be noted ></color>
+<color=fdb602> DIL Consumed: 100,000 DIL </color>
+<color=fdb602>[When you enter the Transport Ship of Karon,</color>
+<color=fdb602>the therma Crystal?</color> <color=fdb602> will be deleted from</color>
+<color=fdb602>your possession.] </color>
+}
+
+code 40213
+{
+<color=c1c1ff>[Level 102 - 120] Transport Ship of Karon</color>
+<color=c1c1ff>[Expedition Instance Dungeon]</color>
+The betrayer Harold and the people who
+attacked Karon after invading the Qualines took
+the Incar?transport ship. Please, bring the
+transport supply ship back to us. 
+<color=fdb602>< Entry Requirements and Matters to be noted ></color> <color=fdb602></color>
+<color=fdb602>DIL Consumed: 150,000 DIL </color>
+<color=fdb602>[When you enter the Transport Ship of Karon,</color>
+<color=fdb602>the herma Crystal?</color> <color=fdb602>will be deleted from</color>
+<color=fdb602>your possession.] </color>
+}
+
+code 40214
+{
+<color=c1c1ff>[Level 120 and above] Transport Ship of Karon </color>
+<color=c1c1ff>[Expedition Instance Dungeon]</color> 
+The betrayer Harold and the people who
+attacked Karon after invading the Qualines
+took the Incar?transport ship. Please, bring the
+transport supply ship back to us. 
+<color=fdb602>< Entry Requirements and Matters to be noted ></color> <color=fdb602> </color>
+<color=fdb602>DIL Consumed: 200,000 DIL </color>
+<color=fdb602>[When you enter the Transport Ship of Karon, </color>
+<color=fdb602>the herma Crystal?</color> <color=fdb602> will be deleted from </color>
+<color=fdb602>your possession.] </color>
+}
+
+code 40215
+{
+Rumor has it that the monsters on the island eat
+people alive. This is something I've never seen,
+myself, but then, that's probably just as well.
+I imagine the people who could confirm the
+rumors probably ended up as lunch. Still, more
+people go hunting, and not all of them come
+back, so it may be true. The problem is, without
+repeat customers, I don't do so well. Oh, did you
+have something you wanted to say to me?
+}
+
+code 40216
+{
+Did you come here to liberate the Incar
+transport supply ship?
+}
+
+code 40217
+{
+Hey you, over there... Can you help me out?
+}
+
+code 40218
+{
+What is it?
+}
+
+code 40219
+{
+If you were a monster, I would have killed you 
+with this spear.
+}
+
+code 40220
+{
+Are you here to support us in the fight against 
+the Army of Destruction? 
+
+Welcome, let me introduce myself!
+
+I am Sadron, and I'm in command of this 
+Outpost on behalf of Sir Garion Choi......
+
+You must be fairly seasoned in battle to have 
+come this far. Would you fight with us?
+}
+
+code 40221
+{
+A mysterious light is coming out of the large hall.
+}
+
+code 40222
+{
+Can't you see I'm in the middle of a meeting?
+
+..Wait..!!
+
+I think I have the perfect job for you!!
+}
+
+code 40223
+{
+A light is coming out of
+the large, mysteriously shaped tombstone.
+}
+
+code 40224
+{
+I'm Audrina.
+Leave me alone unless you've got business 
+with me.
+}
+
+code 40225
+{
+Do you also need to repair a weapon?
+We're always running short on materials,
+especially iron. 
+I can't be happy to have so many customers
+when I can't help them without any materials.
+}
+
+code 40226
+{
+Hahaaa.., welcome to the Land of Death!
+I'm here on behalf of the Peddler Association 
+because no one else would come here. 
+The others feared for their lives... 
+We, Peddlers, go wherever the money is......
+
+We don't carry many goods, but you'll find all 
+you need from us. Oh, and you're welcome 
+anytime if you've got something to sell.
+}
+
+code 40227
+{
+Python Castle Commission Center
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security 
+deposit.
+<color=00ff00>(The security deposit is fully refundable</color> 
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply to </color>
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job, 
+please come back to receive your reward.
+}
+
+code 40228
+{
+The enormous flames ahead of you
+look like they're almost impossible to put out...
+
+Wait,...there is some strange device near you!!
+}
+
+code 40229
+{
+Regena is smiling with a bright aura around her.
+}
+
+code 40230
+{
+I can't count how many monsters...........
+I've shot today to keep them from entering this 
+Outpost...My arrows never miss their target!
+}
+
+code 40231
+{
+I'm an intelligent Warp Stone.
+Have you read one of my books?
+*Heavy Breath*
+}
+
+code 40232
+{
+What happened to this place?   
+Look at this pile of corpses...!!!!
+}
+
+code 40233
+{
+The Deadlands is where
+every soul waits until they go to Heaven or Hell.
+I am the afterimage of their memories.
+}
+
+code 40234
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602>Tower of Spell</color>
+Ritual Executors have sealed this tower with the
+power of the Otherworld
+to perform a resurrection ritual for Deux Marble.
+If Deux Marble resurrects, he'll open the
+long-forgotten Gate of Dimensions and bring
+catastrophe to the entire world. <color=c1c1ff>[You will not be</color>
+<color=c1c1ff>rewarded if your Inventory is full.]</color>
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 150~</color>
+<color=fdb602>Time Limit: 65 minutes/Rank S: 90 minutes</color> <color=fdb602>Entry</color>
+<color=fdb602>Fee: 200,000 dil</color>
+<color=fdb602>Miscellaneous: Party of 2 or more players</color>
+}
+
+code 40235
+{
+This path leads to a different area.
+}
+
+code 40236
+{
+This giant stone gate
+is inscribed with a crude image
+of the dragon eyes.
+You can faintly hear some kind of sound beyond
+the gate.
+}
+
+code 40237
+{
+There's a path in the darkness connects to the
+next floor.
+}
+
+code 40238
+{
+The Tower of Spell is sinking slowly.
+The bridge ahead of us used to connect
+to the tower entrance, but half of it
+is submerged under the water now.
+
+If you want to go in the tower, 
+then you'll have to swim.
+}
+
+code 40239
+{
+I've brought loads of goods here, as you can see.
+Considered the distance I traveled and all the
+trouble I went through, I could justify charging
+twice as much for this stuff.
+Then again, I really want to help you
+adventurers. You're here for the greater good,
+after all.
+
+I'll sell you my goods without adding a premium.
+}
+
+code 40240
+{
+My expedition has come here several times to
+build an advance base
+and solve the secret of the Tower of Spell. We
+want to know why the Ritual Performers
+destroyed the tower,
+
+but we've failed to find any answers yet.
+}
+
+code 40241
+{
+Only adventurers at Level 122 and higher can
+pass through this entrance to the Castor
+Dungeon.
+}
+
+code 40242
+{
+Dulce bellum inexpertis!
+(War is sweet to those who have never
+experienced it. )
+}
+
+code 40243
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+<color=fdb602>Elonohm</color>
+
+The halidom of the arcane Gold Dragon lies in 
+this sanctum.
+It's time to fight the Halidom Protector Dravices
+to obtain the power to resist Karon.
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 160~ 
+<color=fdb602>Time Limit: 40 minutes</color>
+<color=fdb602>Entry Fee: 200,000 dil</color>
+<color=fdb602>Miscellaneous: Party of 2 or more players</color>
+}
+
+code 40244
+{
+Welcome, warrior.
+
+How may I help you?
+}
+
+code 40245
+{
+What do you want?
+}
+
+code 40246
+{
+<color=c1c1ff><font=4>-Instance Dungeon-</color></font>
+
+<color=fdb602>Karon's Remnants</color>
+The Otherworld Demons have invaded this holy
+ground in which Karon's remnants are sealed by
+Vinaelr. Defeat the enemy and protect the seal of
+Karon. <color=c1c1ff>[You will not be rewarded if your</color>
+<color=c1c1ff>Inventory is full.]</color>
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv.131/Rank S: Lv.151~</color> <color=fdb602>Required</color>
+<color=fdb602>Purchase Points: 3,000</color>
+<color=fdb602>Miscellaneous: Party of 2 or more players</color>
+}
+
+code 40247
+{
+Deadlands Commission Center
+
+This bulletin board was built by Incar to solicit
+adventurers to help them with various jobs and
+tasks.
+
+If you'd like to accept a request,
+please have the money ready to pay the
+commission fee.
+
+When you are finished with a request, please
+come back to receive your reward.
+}
+
+code 40248
+{
+This gleaming crystal
+is illuminating its surroundings.
+}
+
+code 40249
+{
+So you think my uniform looks kind of familiar?
+...
+You must have seen the Black Alchemists.
+I don't know why, but they started copying
+our uniform recently.
+Ugh, they're kind of creepy,
+always carrying out these strange experiments.
+}
+
+code 40250
+{
+This place is so hot and it smells like dust.
+Ugh, don't get me started on how terrible this is.
+I feel like I'm suffocating in this thick armor.
+}
+
+code 40251
+{
+This desert is so hot and dry
+that I'm always thirsty. Do you have any water?
+}
+
+code 40252
+{
+This place is too thickly wooded and dark
+to travel alone.
+Let me know if I can help you out.
+}
+
+code 40253
+{
+Don't forget:
+strike first or you'll die.
+Making quick decisions is the only key to survival.
+
+<color=ff0000><font=4> [Battle Royal]</font> </color>
+76 ~ 99: <color=ff00ff><font=4>Rank F</font></color> 100 ~ 114: <color=ff00ff><font=4>Rank E</font></color> 115 ~ 130:
+<color=ff00ff><font=4>Rank</color> <color=ff00ff>D</font></color> 131 ~ 144: <color=ff00ff><font=4>Rank C</font></color> 145 ~ 159: <color=ff00ff><font=4>Rank B</font></color>
+160 ~ 170: <color=ff00ff><font=4>Rank A</font></color> 171 ~ 200: <color=ff00ff><font=4>Rank S</font></color>
+
+<color=ff0000>[You will not be rewarded if your Inventory is</color>
+<color=ff0000>full.]</color>
+}
+
+code 40254
+{
+Anyone can think he's a great warrior, but you
+can never become one unless you train hard and
+work together with others. Challenge the
+Colosseum if you want to become a great warrior
+of Trieste!
+
+<color=ff0000><font=4> [Party Ranking]</font> </color>
+76 ~ 99: <color=ff00ff><font=4>Rank F</font></color> 100 ~ 114: <color=ff00ff><font=4>Rank E</font></color> 115 ~ 130:
+<color=ff00ff><font=4>Rank</color> <color=ff00ff>D</font></color> 131 ~ 144: <color=ff00ff><font=4>Rank C</font></color> 145 ~ 159: <color=ff00ff><font=4>Rank B</font></color>
+160 ~ 170: <color=ff00ff><font=4>Rank A</font></color> 171 ~ 200:<color=ff00ff><font=4>Rank S</font></color>
+
+<color=ff0000>[You will not be rewarded if your Inventory is</color>
+<color=ff0000>full.]</color>
+}
+
+code 40255
+{
+Have you ever felt the power of Heaven? Join
+forces with your friends, and you'll have an
+incredible experience.
+}
+
+code 40256
+{
+I really didn't want to come here
+because I heard the land is still contaminated.
+In the end, though,
+I couldn't let down my loyal customers.
+}
+
+code 40257
+{
+I came to purify this area,
+but I feel like I'm wasting my time.
+Hey, don't patronize me!
+I'm more competent than you might think!
+}
+
+code 40258
+{
+No need to travel afar to store your assets.
+Here, let me help you store your things.
+}
+
+code 40259
+{
+How may I help you today?
+}
+
+code 40260
+{
+I'm always running on a tight budget. 
+I can't run my business like this anymore. 
+}
+
+code 40261
+{
+Hey, stop gawking and give it a try yourself.
+Hey, today could be your lucky day.
+
+<color=00ff00>[Up to 100,000 reward coins can be received.]</color>
+}
+
+code 40262
+{
+What can I do for you?
+}
+
+code 40263
+{
+We must vanquish the heretics.
+}
+
+code 40264
+{
+This place is contaminated beyond salvation.
+Will you help?
+}
+
+code 40265
+{
+Welcome to Ice Castle [Core].
+I'm Commander Nielson.
+
+[Entry Level] <color=fdb602>176 ~</color>
+[Necessary Item] <color=fdb602>Castle Key [Core]</color>
+}
+
+code 40266
+{
+Welcome to Ice Castle [Fear].
+I'm Commander Cohen.
+
+[Entry Level] <color=fdb602>21~70</color>
+[Required Item] <color=fdb602>Castle Key [Fear]</color>
+}
+
+code 40267
+{
+Welcome to Ice Castle [Baron].
+I'm Commander Mirk.
+
+[Entry Level] <color=fdb602>71 ~ 90</color>
+[Necessary Item] <color=fdb602>Castle Key [Baron]</color>
+}
+
+code 40268
+{
+Welcome to Ice Castle [Earl].
+I'm Commander Claude.
+
+[Entry Level] <color=fdb602>91 ~ 110</color>
+[Necessary Item] <color=fdb602>Castle Key [Earl]</color>
+}
+
+code 40269
+{
+Welcome to Ice Castle [Duke].
+I'm Commander Jonsi.
+
+[Entry Level] <color=fdb602>111 ~ 130</color>
+[Necessary Item] <color=fdb602>Castle Key [Duke]</color>
+}
+
+code 40270
+{
+Welcome to Ice Castle [Arc].
+I'm Commander Elio.
+
+[Entry Level] <color=fdb602>131 ~ 150</color>
+[Necessary Item] <color=fdb602>Castle Key [Arc]</color>
+}
+
+code 40271
+{
+Welcome to Ice Castle [Doom].
+I'm Commander Benson.
+
+[Entry Level] <color=fdb602>151 ~ 165</color>
+[Necessary Item] <color=fdb602>Castle Key [Doom]</color>
+}
+
+code 40272
+{
+Welcome to Ice Castle [Hell].
+I'm Commander Rodios.
+
+[Entry Level] <color=fdb602>166~</color>
+[Necessary Item] <color=fdb602>Castle Key [Hell]</color>
+}
+
+code 40273
+{
+The word around town is that
+a great disaster will befall Trieste
+if the enemy destroys the Tower of Shield.
+
+Please warrior,
+don't let them win.
+}
+
+code 40274
+{
+<color=c1c1ff><font=4>-Solo Play Instance Dungeon-</color></font>
+<color=fdb602>[Lv. 95 ~ 139] Python Dungeon</color>
+
+Since the evil Deux Marble has conquered Python
+Dungeon, endless screams echo in the
+Underground Prison where Swordmaster Sumatra
+Choi is held prisoner. Reclaim Python Dungeon
+and thwart Zodiac Deux Marble's plot for world
+domination.
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>1 Python Dungeon Admission Ticket</color>
+}
+
+code 40275
+{
+You eliminated Deux Marble.
+Congratulations!
+I can't say the same about the swordmaster's
+death, though...
+}
+
+code 40276
+{
+...
+}
+
+code 40277
+{
+Ugh...
+}
+
+code 40278
+{
+The Swordmaster is locked deep inside...
+}
+
+code 40279
+{
+Let me out...
+}
+
+code 40280
+{
+I don't want to die in here...
+}
+
+code 40281
+{
+I'm done...
+}
+
+code 40282
+{
+I didn't do anything wrong!
+}
+
+code 40283
+{
+...
+}
+
+code 40284
+{
+I want to see the sun...
+}
+
+code 40285
+{
+How did you find this place?
+Did you come to subjugate the Hiding?
+They're more dangerous than you can imagine.
+}
+
+code 40286
+{
+You're in Elleghos.
+You can only leave after you eliminate Illias.
+}
+
+code 40287
+{
+<color=c1c1ff><font=4>-Solo Play Instance Dungeon-</color></font>
+<color=fdb602>[Lv. 140~] Elleghos</color>
+
+It takes more than courage to face an army of 
+enemies alone.
+Be prepared to deal with the wave of monsters in 
+each stage.  
+You'll be greatly rewarded 
+if you can eliminate them quickly.
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>1 Elleghos Admission Ticket</color>
+}
+
+code 40288
+{
+<color=c1c1ff><font=4>-Solo Play Instance Dungeon-</color></font>
+<color=fdb602>[Lv. 70 ~ 100] Favnil's Nest</color>
+
+The wicked Red Dragon Favnil resides in this nest.
+Many ways lead to this nest of foulness, but only
+the brave shall claim his treasure.
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>1 Solo Instance Dungeon Admission Ticket</color>
+}
+
+code 40289
+{
+Good job eliminating the wicked Favnil.
+Do you want to exit now?
+}
+
+code 40290
+{
+Ryder Quartermain from Requies. 
+Last time I saw him, he said he was leaving to 
+hunt Favnil.
+Apparently, he still hasn't accomplished his goal.
+}
+
+code 40291
+{
+You have found a lusterless magic stone.
+}
+
+code 40292
+{
+Donate 37,500 dil
+and receive a blessing
+that resurrects you for one time.
+}
+
+code 40293
+{
+They're completely oblivious about this
+because officially I'm here to
+negotiate with their chief.
+
+This is our chance to wipe them out.
+Take them all out!
+}
+
+code 40294
+{
+These Dravices must be on their way to the
+Ellonom Sanctum.
+We should get rid of them
+for the sake of our brethren fighting for their
+lives in the Sanctum.
+}
+
+code 40295
+{
+How barbaric!
+Look at them hurl rocks at us!
+}
+
+code 40296
+{
+What are these stone statues?
+Wait, the pictures on the wall match the statues.
+
+Why don't you take a closer look at them?
+We don't have to hurry at the moment.
+}
+
+code 40297
+{
+This statue is engraved with a dragon motif. It
+seems the magic stone inset in the center of the
+stone resonates with the others in the <color=ff00ff>adjacent</color>
+<color=ff00ff>statues</color>.
+
+There's a small message engraved on the magic
+stone:
+
+<color=ffff00>He, shining with golden light, came from the <font=4>west</font>.</color>
+<color=ffff00>He shed his blood to save us,</color>
+<color=ffff00>and then left to <font=4>east</font>, dragging his feet in sorrow.</color>
+<color=ffff00>We must remember him... (Omitted)</color>
+}
+
+code 40298
+{
+Someone who is directly connected to Karon
+still poses a great threat to Trieste.
+Our troubles aren't over just yet.
+
+Anyway, do you want to exit the dungeon?
+
+<color=ff00ff>* Rubisin is accessible through the Door of Will.</color>
+}
+
+code 40299
+{
+Have you heard about the history of this place?
+It's the story of my ancestors
+and our long-lost dream.
+}
+
+code 40300
+{
+I'll help you if it also helps my tribe. Don't try to
+hurt us. Otherwise, we'll do worse to you.
+}
+
+code 40301
+{
+I just hope there'll be no more destruction...
+}
+
+code 40302
+{
+Always be on your guard.
+Danger can spring at any time.
+}
+
+code 40303
+{
+Don't judge a book by its cover.
+I pride myself on my meticulous and
+exquisite workmanship.
+}
+
+code 40304
+{
+Don't judge a book by its cover.
+I pride myself on my meticulous and exquisite
+workmanship.
+}
+
+code 40305
+{
+...
+
+(He stares at you with mixed feelings in his eyes.)
+}
+
+code 40306
+{
+I can't help but pray...
+}
+
+code 40307
+{
+I can't help but pray...
+}
+
+code 40308
+{
+No one can invade the Demesne, not on our
+watch!
+}
+
+code 40309
+{
+Use this ares to move to the other side of the
+boundary.
+}
+
+code 40310
+{
+Use this area to move to the village of the
+Dravices.
+}
+
+code 40311
+{
+Strange rays of light are pouring out of
+this newly discovered rift.
+}
+
+code 40312
+{
+Use this area to move to the Valley Rift.
+}
+
+code 40313
+{
+... (It's written in a language that's unfamiliar to
+you.)
+}
+
+code 40314
+{
+Kalizio Batsh and Binaelle Fairy.
+How did they end up like this?
+}
+
+code 40315
+{
+Have you seen those insects
+
+that have been infecting monsters and spreading
+disease over the entire continent?
+
+I'm trying to develop a vaccine against them.
+Please take this bottle, and collect samples from
+monsters.
+
+You'll never get this chance again if you give up
+halfway through.
+
+<color=fdb602>[Vaccine Sample Bottle can only be obtained 1</color>
+<color=fdb602>time</color> <color=fdb602>per character.]</color>
+}
+
+code 40316
+{
+*Sob* Santa has disappeared,
+and now Karon is disguised as Santa are
+kidnapping children!
+Santa Karon is trying to taint
+the pure children with evil. I-I can't save them on
+my own. Please rescue the Kidnapped Children
+and bring hope and dreams back to my village.
+
+Please.
+
+<color=fdb602>To rescue Kidnapped Children,</color>
+<color=fdb602>Evidence Collection Card is required.</color>
+}
+
+code 40317
+{
+I'm Time Wanderer Zyte.
+I came to warn you
+of the impending destruction of the Trieste
+Continent. Soon, Trieste will be reduced to
+ashes... I left Karon's army
+because I realized the future I came from wasn't
+what I wanted.
+}
+
+code 40318
+{
+As you know, Juto, patron god of the Knights, 
+has granted me his holy power.
+The longer I stay in the past, 
+the weaker my body becomes. 
+Please, you've got to follow my instructions 
+before I completely lose my power. 
+}
+
+code 40319
+{
+You're still in the beginning stage.
+Keep up the good work practicing.
+Soon, the god will grant you 
+his might.
+}
+
+code 40320
+{
+You'd better keep your eyes open,
+or the monsters will eat you alive
+before you even know it. Can you endure my
+training?
+}
+
+code 40321
+{
+You're doing better than I thought.  
+Maybe we should  
+take your training up a notch.  
+...You're not afraid, are you?
+}
+
+code 40322
+{
+From now on, you'll be your own worst enemy.
+You must fight through the pain without fail. You
+cannot slack off on this part of your training. Got
+it?
+}
+
+code 40323
+{
+I'll admit that you're patient.
+Keep up with my training, 
+and then you'll learn to enjoy
+those moments that decide life and death.
+}
+
+code 40324
+{
+Are you looking for rare goods that are hard to
+be found in here in Haran? Yes? Then talk to me.
+I'm Stacy. You won't be disappointed in my
+collection.
+}
+
+code 40325
+{
+A blacksmith's life is not an easy one, slaving at
+the anvil day in and day out. Not that my slut of
+a wife Hestia gives a damn. Not that you care,
+either, but if you see her tell her what I said. Ok.
+I can see you don't much care, either. So... what
+can I do for you?
+
++1~4 - If you fail the item level stays the same. 
++4~6 - If you fail the item level goes to zero. 
++7~9 - If you fail the item gets destroyed. 
+
+If you have a blacksmith protector, the items do
+not get destroyed most of the time. Read the
+Blacksmith Protector's description for info.
+}
+
+code 40326
+{
+Nice to meet you. I'm Hurichelle.
+The road to the Morte Plains
+is blocked by the Incar Order.
+I get the feeling something is happening.
+I wonder what it might be...
+}
+
+code 40327
+{
+The stone statue is locked. What could unlock it.
+Wherever there's a lock, there has to be a key.
+Something. I think if the right item were to be
+placed in the right location, the statue might
+unlock.
+}
+
+code 40328
+{
+In the Chamber of ice, the blood runs cold. Enter
+if you must, but be bold, friend... be bold.
+[Conditions to pass] 
+<color=fdb602>Carrying the Key of Ice or</color>
+<color=fdb602>Completed the Quest of the</color> 
+<color=fdb602>Chamber of the goddess (5)</color>
+}
+
+code 40329
+{
+Touch and operate this device.
+}
+
+code 40330
+{
+You can use this lever to operate some
+mechanism.
+}
+
+code 40331
+{
+The cover of this old book, made of parchment, 
+is scribbled with the name, Darua.
+You open the book, and the following message 
+appears:
+}
+
+code 40332
+{
+This gleaming crystal
+is illuminating its surroundings.
+}
+
+code 40333
+{
+Draco Commission Center
+ 
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security 
+deposit.
+<color=00ff00>(The security deposit is fully refundable </color>
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply to</color> 
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job, 
+please come back to receive your reward.
+}
+
+code 40334
+{
+The small boat is tied the dock with a rope.
+What might you do with a rope if you wanted to
+row, row, row the boat?
+}
+
+code 40335
+{
+Avalon Commission Center
+
+This bulletin board is provided by the Incar Order
+to recruit adventurers to
+help them with various jobs and tasks.
+
+If you'd like to accept a job,
+please have the money ready to pay the security 
+deposit.
+<color=00ff00>(The security deposit is fully refundable</color> 
+<color=00ff00>after your task is completed.)</color>
+<color=ff0000>(This refund policy, however, does not apply to </color>
+<color=ff0000>characters in the Penalty Level range.)</color>
+
+When you are finished with a job, 
+please come back to receive your reward.
+}
+
+code 40336
+{
+This Book of Darkness
+is divided into two volumes.
+Published by the Shadow Dragon Tribal Sealers,
+it tells the history of the Shadow Dragons.
+}
+
+code 40337
+{
+This lever seems to be connected with some
+other device, but I have no idea if it will work
+or not.
+}
+
+code 40338
+{
+I am Captain Giselle of the Azure Order. I am
+here to send you into battle with the creatures
+of the Abyss. I'm supposed to tell you that the
+battle is almost won, and that we will be
+victorious. In other words, I'm supposed to lie to
+you. So here's the truth. We're outnumbered,
+and under powered. Our position is nominally
+good, if you believe the high command, but that's
+an illusion. The truth on the ground is dismal.
+In all likelyhood, if you go to Aquirai to fight for
+this cause, you will die, like so many before you.
+But you will have our gratitude, and the gratitude
+of the High Command, who will never set foot
+there.
+}
+
+code 40339
+{
+The steel-barred door is locked tight.
+}
+
+code 40340
+{
+The bright light shining through the dust over
+the top reveals a surrounding cool aura. This
+slate does not seem to be from Trieste. It looks
+like a part of a building.
+}
+
+code 40341
+{
+A light is shining through the crevice.
+}
+
+code 40342
+{
+The light emanating from the Warp Gate engulfs
+you and makes your body feel lighter.
+}
+
+code 40343
+{
+The light emanating from the Warp Gate engulfs
+you and makes your body feel lighter.
+}
+
+code 40344
+{
+The stone statue that looks like it has come to
+life has a secret inscription.
+}
+
+code 40345
+{
+There is an unknown device on the stone statue.
+}
+
+code 40346
+{
+There is a strange box.
+}
+
+code 40347
+{
+No monster can pass here, not under my watch!
+}
+
+code 40348
+{
+This place sends chills down your spine...
+This must be the entrance of Umbar Hideout.
+To enter it, you need a token of
+the Army of Destruction.
+}
+
+code 40349
+{
+<color=FF6A00>B.I ?? ~ 24: Undo Masochie</color>
+This statue is a memorial to Undo Masochie, a
+great warrior who died while fighting for Trieste
+during the Grand Fall. <color=fdb602>-Incar Calendar Year 2-</color>
+
+<color=ff0000><font=4>[Caution]</color></font>
+Your ranking may vary
+during each rank progression period.
+}
+
+code 40350
+{
+Wolf's Right Paw Statue
+Something is gleaming
+from the corner of the altar.
+}
+
+code 40351
+{
+Wolf's Left Paw Statue
+Something is gleaming
+from the corner of the altar.
+}
+
+code 40352
+{
+This lever operates something 
+when pulled.
+}
+
+code 40353
+{
+Wolf's Left Paw Statue
+Something is gleaming
+from the corner of the altar.
+}
+
+code 40354
+{
+Wolf's Right Paw Statue
+Something is gleaming
+from the corner of the altar.
+}
+
+code 40355
+{
+This lever operates something 
+when pulled.
+}
+
+code 40356
+{
+This statue of Sage Asla has been in the Tower of
+Spell since the beginning of its history.
+
+A stone sculpture shaped like an open book is laid
+at the feet of his statue.
+}
+
+code 40357
+{
+This place looks clean and organized.
+}
+
+code 40358
+{
+This rusty steel gate leads
+to the basement.
+}
+
+code 40359
+{
+This durable steel gate
+leads to the Escort Lounge.
+}
+
+code 40360
+{
+A gleaming light is seeping through the edges of
+the door.
+}
+
+code 40361
+{
+This keyhole
+has a square shape imprinted above it.
+}
+
+code 40362
+{
+This keyhole
+has a round shape imprinted above it.
+}
+
+code 40363
+{
+This keyhole
+has a triangular shape imprinted above it.
+}
+
+code 40364
+{
+This keyhole
+has a rectangular shape imprinted above it.
+}
+
+code 40365
+{
+This door leads to the Escort Practice Room.
+Its keyhole has a star shape imprinted above it.
+}
+
+code 40366
+{
+This door leads to the basement,
+but it looks too old and battered to be opened
+easily.
+}
+
+code 40367
+{
+This door leads to the basement,
+but it looks too old and battered to be opened
+easily.
+}
+
+code 40368
+{
+This door leads to the basement,
+but it looks too old and battered to be opened
+easily.
+}
+
+code 40369
+{
+Sumatra Choi must be locked in this cell.
+You can hear him moaning behind the door.
+}
+
+code 40370
+{
+You have found a shining warp stone.
+}
+
+code 40371
+{
+This door leads to the hallway
+outside the Escort Practice Room.
+}
+
+code 40372
+{
+This room leads to the main hall
+past the Escort Hallway.
+}
+
+code 40373
+{
+You have found a lever.
+Pull it to open the door.
+}
+
+code 40374
+{
+You have found a gleaming blue stone.
+ 
+}
+
+code 40375
+{
+You have found a gleaming blue stone.
+}
+
+code 40376
+{
+You have found a gleaming blue stone.
+}
+
+code 40377
+{
+You have found a gleaming blue stone.
+}
+
+code 40378
+{
+You have found a gleaming blue stone.
+}
+
+code 40379
+{
+You have found a gleaming blue stone.
+}
+
+code 40380
+{
+Maybe this lever opens the door to the chamber.
+}
+
+code 40381
+{
+This door is radiating powerful magic energy.
+You need a special power to get past it.
+
+<color=00ff00>You must be equipped with</color>
+<color=00ff00>[Dragonic Squama]</color>,
+<color=00ff00>[Shattered Mysterious Pendant]</color>,
+<color=00ff00>or [Mysterious Pendant].</color>
+}
+
+code 40382
+{
+There's a groove under the stone square.
+Its shape looks familiar somehow...
+
+<color=00ff00>[Dravice's Red Badge] is required.</color>
+}
+
+code 40383
+{
+There's a groove under the stone square.
+Its shape looks familiar somehow...
+
+<color=00ff00>[Dravice's Red Badge] is required.</color>
+}
+
+code 40384
+{
+There's a groove under the stone square.
+Its shape looks familiar somehow...
+
+<color=00ff00>[Dravice's Red Badge] is required.</color>
+}
+
+code 40385
+{
+There's a groove under the stone square.
+Its shape looks familiar somehow...
+
+<color=00ff00>[Dravice's Red Badge] is required.</color>
+}
+
+code 40386
+{
+There's an iron gate
+that has rusted from the dampened air.
+}
+
+code 40387
+{
+Maneuver somehow made it here before you did.
+He's already confronting with
+some Dravices
+
+that look different from the ones you saw at the
+entrance.
+}
+
+code 40388
+{
+This door is surrounded by powerful magic
+energy. Just when you think you can't force this
+door to open,
+
+your head resounds with a familiar voice as the
+air thickens with a
+magic energy that feels familiar to you.
+
+<color=8000ff>"Why can't you accept my friendly gesture?"</color>
+
+<color=00ff00>1 [Dream Powder] is required.</color>
+}
+
+code 40389
+{
+Inside the blue crystal is
+a gem that is shaped like a dragon scale.
+}
+
+code 40390
+{
+<color=c1c1ff><font=4>-Solo Instance Dungeon-</color></font>
+<color=fdb602>[Lv. 160~] Dravice Secret Passageway</color>
+
+Maneuver informed you that
+he has found a path to the stronghold of the
+Dravices. You came here to acquire the power to
+stop Karon, but the encounter with Rubisin left a
+bitter taste in your mouth.
+Who are the Dravices?
+What are Maneuver's true intention?
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>1 Solo Instance Dungeon Admission Ticket</color>
+}
+
+code 40391
+{
+This locked treasure chest
+requires a key of the Dravices
+to be opened.
+}
+
+code 40392
+{
+This locked treasure chest
+requires a key of the Dravices
+to be opened.
+}
+
+code 40393
+{
+This locked treasure chest
+requires a key of the Dravices
+to be opened.
+}
+
+code 40394
+{
+This locked treasure chest
+requires a key of the Dravices
+to be opened.
+}
+
+code 40395
+{
+The Lab Chief's Office is beyond this wooden
+door. You can hear the sounds of splashing water
+coming from the other side.
+
+<color=00ff00>[Select Enter to teleport your entire party to the</color>
+<color=00ff00>Lab Chief's Office.</color> <color=00ff00> Once entered, the Instance</color>
+<color=00ff00>Dungeon is locked</color> <color=00ff00>and cannot be reentered until</color>
+<color=00ff00>the Boss battle is completed.]</color>
+}
+
+code 40396
+{
+The Secret Storeroom is beyond this wooden
+door. You can hear the sounds of splashing water
+coming from the other side.
+
+<color=00ff00>[Select Enter to teleport your entire party to the</color>
+<color=00ff00>Lab Chief's Office.</color> <color=00ff00> Once entered, the Instance</color>
+<color=00ff00>Dungeon is locked</color> <color=00ff00>and cannot be reentered until</color>
+<color=00ff00>the Boss battle is completed.]</color>
+}
+
+code 40397
+{
+It's an old tram.
+It looks like it's about to fall apart.
+}
+
+code 40398
+{
+It's an old tram.
+It looks like it's about to fall apart.
+}
+
+code 40399
+{
+It's a giant valve.
+Maybe you can turn it if you try hard enough.
+}
+
+code 40400
+{
+It's a giant valve.
+Maybe you can turn it if you exert enough force.
+}
+
+code 40401
+{
+The Control Room is beyond this wooden door.
+You can hear someone chanting some kind of spell
+on the other side.
+
+<color=ff00ff>[You can enter through the door, even after it is</color>
+<color=ff00ff>closed.]</color>
+
+<color=00ff00>[Select Enter to teleport your entire party to the</color>
+<color=00ff00>Lab Chief's Office.</color> <color=00ff00> Once entered, the Instance</color>
+<color=00ff00>Dungeon is locked</color> <color=00ff00>and cannot be reentered until</color>
+<color=00ff00>the Boss battle is completed.]</color>
+}
+
+code 40402
+{
+This crystal ball is radiating powerful mana
+
+whose signature is familiar to you.
+Your head begins resounding
+with a familiar voice.
+
+<color=8000ff>"Riff-raff like you don't belong in this place."</color>
+
+<color=00ff00>1 [Dream Powder] is required.</color>
+}
+
+code 40403
+{
+This shiny lucid crystal has
+some swirling dragon energy within it.
+}
+
+code 40404
+{
+<color=c1c1ff><font=4>- Instance Dungeon-</color></font>
+<color=fdb602>[Lv. 175~] Sacred Claw</color>
+
+Does this land of the Dravices
+really possess the power to stop Karon?
+Maneauver may have guided the Dekarons to the
+land, but he turned out to be an agent of Karon.
+Now the Dekarons must search
+Sacred Claw for any remaining hope, and Binaelle
+Fairy...
+
+
+<color=fdb602><Entry Condition></color>
+<color=fdb602>Entry Level: Lv. 175~</color>
+<color=fdb602>Time Limit: 60 minutes</color>
+<color=fdb602>Entry Dil: 500,000 dil per character</color> <color=fdb602>Misc: Party</color>
+<color=fdb602>of 3 or more players</color>
+}
+
+code 40405
+{
+A statue of the Gold Dragon Rubisin stands
+above the altar,
+
+and several Dravices are praying before it.
+}
+
+code 48004
+{
+The portal leads into the village.
+}
+
+code 48010
+{
+This portal leads back to the castles.
+}
+
+code 48011
+{
+The stone leads back to the Training Ground of
+Space.
+}
+
+code 48012
+{
+A narrow passage between the great hall and the
+corridor of the temple.
+}
+
+code 48013
+{
+The stairs lead up to the first floor.
+}
+
+code 48014
+{
+The portal connects the ring with the upper hall.
+}
+
+code 48015
+{
+The portal connects the ring with the lower hall.
+}
+
+code 48016
+{
+The portal leads to the frozen road outside the
+village.
+}
+
+code 48018
+{
+The portal connects the first with the second
+hall.
+}
+
+code 48019
+{
+The portal connects the second with the third
+hall.
+}
+
+code 48021
+{
+Middlemen and the Sealer work in the Braiken
+Agency. Would you like to go in?
+}
+
+code 48022
+{
+This way leads back to Braiken Castle.
+}
+
+code 48023
+{
+Middlemen and the Sealer work in the Loa
+Agency. Would you like to go in?
+}
+
+code 48024
+{
+This way leads back to Loa Castle.
+}
+
+code 48616
+{
+Behind this portal lie lands that no road leads to:
+forgotten temples, islands and the old arenas.
+}
+
+code 48617
+{
+The portal leads to the islands of Lost Horizon.
+Nobody fights other players there.
+
+<color=fdb602>[Lv. 165~]</color>
+}
+
+code 48618
+{
+The gate leads to the islands of Lost Horizon.
+Players may attack each other there.
+}
+
+code 48634
+{
+The gate of Deadman Island.
+}
+
+code 48643
+{
+The boat takes you back to the mainland.
+}
+
+code 48863
+{
+The gate leads back to the pier.
+}
+
+code 48888
+{
+A heavy door. It is not locked.
+}
+
+code 48889
+{
+A heavy door. It is not locked.
+}
+
+code 48890
+{
+A heavy door. It is not locked.
+}
+
+code 48891
+{
+A heavy door. It is not locked.
+}
+
+code 48892
+{
+A heavy door. It is not locked.
+}
+
+code 48893
+{
+A heavy door. It is not locked.
+}
+
+code 48894
+{
+A heavy door. It is not locked.
+}
+
+code 48895
+{
+A heavy door. It is not locked.
+}
+
+code 48896
+{
+A heavy door. It is not locked.
+}
+
+code 48897
+{
+A heavy door. It is not locked.
+}
+
+code 48898
+{
+A heavy door. It is not locked.
+}
+
+code 48899
+{
+A heavy door. It is not locked.
+}
+
+code 48900
+{
+A heavy door. It is not locked.
+}
+
+code 48901
+{
+A heavy door. It is not locked.
+}
+
+code 48902
+{
+A heavy door. It is not locked.
+}
+
+code 48903
+{
+A heavy door. It is not locked.
+}
+
+code 48904
+{
+This passage ends in the great hall of the
+first floor.
+}
+
+code 48905
+{
+The stairs lead down to the second floor.
+}
+
+code 48909
+{
+A heavy door. It is not locked.
+}
+
+code 48910
+{
+A heavy door. It is not locked.
+}
+
+code 48025
+{
+The portal connects the road of Arkadia with the
+southern hall.
+}
+
+code 48026
+{
+The portal connects the road of Arkadia with the
+northern hall.
 }
 
 </cate>

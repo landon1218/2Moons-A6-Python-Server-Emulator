@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36656,,,,,,,,,,,,,
+Skeleton,Brick\Umbar_brick.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\Umbar\Umbar_brick_b.anim,1,1,5,0,0,0,0,0,0,20,0
+0,CLOSEBRICK,0,Brick\Umbar\Umbar_brick_a.anim,1,1,5,0,0,0,0,0,0,19,0
+0,DEAD,0,,1,1,0,0,0,0,0,0,0,0,0

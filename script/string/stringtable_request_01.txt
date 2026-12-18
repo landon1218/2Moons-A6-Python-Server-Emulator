@@ -16,45 +16,39 @@ code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
 Instructor of Segitas
-	
-<color=c1c1ff><font=4>NPC Commissioner</color></font>	
-Tanesia	
-	
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Tanesia
+
 <color=c1c1ff><font=4>Price</color></font>
-200,000	
-	
+200,000
+
 <color=c1c1ff><font=4>Requirements</color></font>
 [Lv.90] or higher
-	
-<color=c1c1ff><font=4>Details</color></font>
-<color=fdb602>Segita Hunter skill master in Braiken</color>, <color=fdb602>Tanesia</color>, has lost touch with
-her friend <color=fdb602>Hera</color>.  Tanesia heard that Hera died and it depressed
-the sh*t out of her.  
 
-Then, one day, she heard from someone that Hera was seen in
-<color=fdb602>Python Castle</color>.  When Tanesia went there, Hera was not the
-person she used to know; Hera had turned into a zombie.
-Tanesia's request is to give eternal rest to her friend whose soul
-is no longer her own.  Hera isn't alone; her zombie minions are
-killing folks left and right.  This commission is to Kill <color=fdb602>15 Heras</color> and
-come back.
+<color=c1c1ff><font=4>Details</color></font>
+<color=fdb602>Segita Hunter skill master in Braiken</color>, <color=fdb602>Tanesia</color>, has lost
+touch with her friend <color=fdb602>Hera</color>.  Tanesia heard that Hera died
+and it depressed the sh*t out of her.
+
+Then, one day, she heard from someone that Hera was
+seen in <color=fdb602>Python Castle</color>.  When Tanesia went there, Hera
+was not the person she used to know; Hera had turned
+into a zombie. Tanesia's request is to give eternal rest to
+her friend whose soul is no longer her own.  Hera isn't
+alone; her zombie minions are killing folks left and right.
+This commission is to Kill <color=fdb602>15 Heras</color> and come back.
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Heras.</color>
-	
-<color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    335 Distributed</color>
 
+<color=c1c1ff><font=4>Rewards</color></font>
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    170,000 DIL</color>
 <color=00ff00>    230,000 DIL</color>
 <color=00ff00>    +21 Medial</color>
 <color=00ff00>    +25 Medial</color>
-
-
-
 }
 
 code 99
@@ -64,8 +58,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -97,35 +91,32 @@ code 5000
 code 10000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Instructor of Segitas	
+Instructor of Segitas
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Tanesia
-	
+
 <color=c1c1ff><font=4>Price</color></font>
 200,000 DIL
-	
+
 <color=c1c1ff><font=4>Requirements</color></font>
 [Lv.90] or higher
-	
-<color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    335 Distributed</color>
 
+<color=c1c1ff><font=4>Rewards</color></font>
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    170,000 DIL</color>
 <color=00ff00>    230,000 DIL</color>
 <color=00ff00>    +21 Medial</color>
 <color=00ff00>    +25 Medial</color>
-	
+
 <color=c1c1ff><font=4>Details</color></font>
-Hera and I trained together; we grew up 
+Hera and I trained together; we grew up
 together, training in the discipline of Segita.  I
 became a skill master and she an instructor.
 But one day she just disappeared.  I thought
 her dead and it broke my heart.  I searched for
-months and never found a trace of her.  
+months and never found a trace of her.
 
 Not too long ago, a man came from the desert
 and said he had seen her inside Python Castle.
@@ -137,14 +128,11 @@ I didn't have the heart to kill her myself.
 
 I came here to ask you to kill <color=fdb602>15 Heras </color>and
 send her to her eternal rest.
-	
+
 <color=fdb602>[The quest will be commissioned right away</color>
 <color=fdb602>when you purchase it, and you can get the</color>
 <color=fdb602>reward later on the message board of</color>
 <color=fdb602>commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -165,21 +153,15 @@ code 10020
 code 20000
 {
 <font=4><color=c1c1ff>Commissioned Quest Title</font></color>
-[Lv.90] Instructor of Segitas	
+[Lv.90] Instructor of Segitas
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    335 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    170,000 DIL</color>
 <color=00ff00>    230,000 DIL</color>
 <color=00ff00>    +21 Medial</color>
 <color=00ff00>    +25 Medial</color>
-
-
-
 }
 
 code 20001
@@ -189,25 +171,21 @@ Receive the Reward
 
 code 30001
 {
-Adventure Pts: 335
 DIL: Received 170,000 DIL.
 }
 
 code 30002
 {
-Adventure Pts: 335
 DIL: Received 230,000 DIL.
 }
 
 code 30003
 {
-Adventure Pts: 335
 Item: Received +21 Medial.
 }
 
 code 30004
 {
-Adventure Pts: 335
 Item: Received +25 Medial.
 }
 
@@ -262,8 +240,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -312,14 +290,14 @@ Level 100
 <color=c1c1ff><font=4>Details</color></font>
 The beast Aldebaran that I, along with countless
 other Summoners, have called here from The
-Abyss has broken its bond and fled to the Tomb of
-The Black Dragon. It was once well- behaved,
+Abyss has broken its bond and fled to the Tomb
+of The Black Dragon. It was once well- behaved,
 though like all of it's Abyss spawn, it was fierce
 and bloodthirsty. But the Summoner's skill is to
 restrain and use such power and wildness.
-However, for the first time, I lost control and
-the creature broke away and fled far away, to
-the <color=fdb602>Tomb of Black Dragon</color>.
+However, for the first time, I lost control and the
+creature broke away and fled far away, to the
+<color=fdb602>Tomb of Black Dragon</color>.
 
 It used the power there to transform itself into
 the Althelamin and to multiply rapidly in numbers.
@@ -328,9 +306,9 @@ cannot be allowed to happen. I want you to kill
 them. They must be killed for the safety of the
 land. Kill <color=fdb602>100 Althelamins.</color>
 
-<color=fdb602>[The quest will be commissioned right away</color> <color=fdb602>when
-you purchase it, and you can get the</color> <color=fdb602>reward later
-on the message board of</color> <color=fdb602>commission center.]</color>
+<color=fdb602>[The quest will be commissioned right away</color> <color=fdb602>when</color>
+<color=fdb602>you purchase it, and you can get the</color> <color=fdb602>reward later</color>
+<color=fdb602>on the message board of</color> <color=fdb602>commission center.]</color>
 
 
 
@@ -419,8 +397,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -570,8 +548,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -721,8 +699,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -872,8 +850,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1019,8 +997,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1165,8 +1143,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1317,8 +1295,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1469,8 +1447,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -1594,29 +1572,23 @@ Smaraim
 [Lv.75] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-There's a sickness running rampant across the Draco. 
-Smaraim says the only way to cure it is to make a potion from
-Syph eyes.
+There's a sickness running rampant across the Draco.
+Smaraim says the only way to cure it is to make a potion
+from Syph eyes.
 
-Could you help Smaraim by <color=fdb602>hunting Syphs and getting 25 of their</color>
-<color=fdb602>eyes?</color>
+Could you help Smaraim by <color=fdb602>hunting Syphs and getting 25</color>
+<color=fdb602>of their</color> <color=fdb602>eyes?</color>
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/25 eyes of Syph.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    266 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    136,000 DIL</color>
 <color=00ff00>    184,000 DIL</color>
 <color=00ff00>    +18 Medial</color>
 <color=00ff00>    Silver Argate</color>
-
-
-
 }
 
 code 99
@@ -1626,8 +1598,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -1676,9 +1648,6 @@ Smaraim
 [Lv.75] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    266 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    136,000 DIL</color>
@@ -1689,7 +1658,7 @@ Random Rewards
 <color=c1c1ff><font=4>Details</color></font>
 A disease has infected virtually everyone in
 the Draco.  It's curable, but I need Syph eyes
-to make the potion. 
+to make the potion.
 
 If you can <color=fdb602>hunt Syphs and get 20 of their</color>
 <color=fdb602>eyes</color>, you'll be a hero.
@@ -1698,9 +1667,6 @@ If you can <color=fdb602>hunt Syphs and get 20 of their</color>
 <color=fdb602>when you purchase it, and you can get the</color>
 <color=fdb602>reward later on the message board of</color>
 <color=fdb602>commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -1724,18 +1690,12 @@ code 20000
 [Lv.75] Ingredients for Potion
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    266 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    136,000 DIL</color>
 <color=00ff00>    184,000 DIL</color>
 <color=00ff00>    +18 Medial</color>
 <color=00ff00>    Silver Argate</color>
-
-
-
 }
 
 code 20001
@@ -1745,25 +1705,21 @@ Receive the Reward
 
 code 30001
 {
-Adventure Pts: 266
 DIL: Received 136,000 DIL.
 }
 
 code 30002
 {
-Adventure Pts: 266
 DIL: Received 184,000 DIL.
 }
 
 code 30003
 {
-Adventure Pts: 266
 Item: Received +18 Medial.
 }
 
 code 30004
 {
-Adventure Pts: 266
 Item: Received Silver Argate.
 }
 
@@ -1798,26 +1754,20 @@ Bruna
 [Lv.85] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-Bruna the Segita Hunter master has commissioned you to kill <color=fdb602>10</color>
-<color=fdb602>Angelicas</color>, traitors who once followed the Segita way.
-Would you like to <color=fdb602>kill the traitors</color>?
+Bruna the Segita Hunter master has commissioned you to
+kill <color=fdb602>10</color> <color=fdb602>Angelicas</color>, traitors who once followed the Segita
+way. Would you like to <color=fdb602>kill the traitors</color>?
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Angelicas.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    199 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    102,000 Exp.</color>
 <color=00ff00>    138,000 Exp.</color>
 <color=00ff00>    360,000 Exp.</color>
 <color=00ff00>    1,080,000 Exp.</color>
-
-
-
 }
 
 code 99
@@ -1827,8 +1777,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -1872,9 +1822,6 @@ Bruna
 [Lv.85] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    199 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    102,000 Exp.</color>
@@ -1882,11 +1829,10 @@ Random Rewards
 <color=00ff00>    360,000 Exp.</color>
 <color=00ff00>    1,080,000 Exp.</color>
 
-
 <color=c1c1ff><font=4>Details</color></font>
 It's a disgrace that the Angelicas have turned
 to the lord of The Abyss for their power.  They
-were once Segita.  
+were once Segita.
 
 Please go and kill <color=fdb602>10 Angelicas</color>.
 
@@ -1894,9 +1840,6 @@ Please go and kill <color=fdb602>10 Angelicas</color>.
 <color=fdb602>when you purchase it, and you can get the</color>
 <color=fdb602>reward later on the message board of</color>
 <color=fdb602>commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -1920,18 +1863,12 @@ code 20000
 [Lv.85] Angelica the Traitor
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    199 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    102,000 Exp.</color>
 <color=00ff00>    138,000 Exp.</color>
 <color=00ff00>    360,000 Exp.</color>
 <color=00ff00>    1,080,000 Exp.</color>
-
-
-
 }
 
 code 20001
@@ -1941,25 +1878,21 @@ Receive the Reward
 
 code 30001
 {
-Adventure Pts: 199
 Exp.: 102,000.
 }
 
 code 30002
 {
-Adventure Pts: 199
 Exp.: 138,000.
 }
 
 code 30003
 {
-Adventure Pts: 199
 Exp.: 360,000.
 }
 
 code 30004
 {
-Adventure Pts: 199
 Exp.: 1,080,000.
 }
 
@@ -2021,8 +1954,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2158,30 +2091,24 @@ Judene
 [Lv.95] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-Survivors have escaped from the Tomb of The Black Dragon
-saying they were attacked by what appeared to be Azure 
-Knights.  They wore the armor of The Azure Order and called
-themselves Loopers. 
+Survivors have escaped from the Tomb of The Black
+Dragon saying they were attacked by what appeared to
+be Azure Knights.  They wore the armor of The Azure
+Order and called themselves Loopers.
 
-<color=fdb602>Kill 10 Loopers</color> and help The Azure Order clear themselves of the
-false accusation.
+<color=fdb602>Kill 10 Loopers</color> and help The Azure Order clear themselves
+of the false accusation.
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Loopers.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    219 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    127,500 Exp.</color>
 <color=00ff00>    172,500 Exp.</color>
 <color=00ff00>    450,000 Exp.</color>
 <color=00ff00>    1,350,000 Exp.</color>
-
-
-
 }
 
 code 99
@@ -2191,8 +2118,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2236,9 +2163,6 @@ Judene
 [Lv.95] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    219 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    127,500 Exp.</color>
@@ -2248,7 +2172,7 @@ Random Rewards
 
 <color=c1c1ff><font=4>Details</color></font>
 Some son of a bitch is spreading a rumor that
-Azure Knights are killing innocents.  
+Azure Knights are killing innocents.
 Kill <color=fdb602>10 of those who identified themselves as</color>
 <color=fdb602>Loopers</color> and help us clear our name.
 
@@ -2256,9 +2180,6 @@ Kill <color=fdb602>10 of those who identified themselves as</color>
 <color=fdb602>when you purchase it, and you can get the</color>
 <color=fdb602>reward later on the message board of</color>
 <color=fdb602>commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -2282,18 +2203,12 @@ code 20000
 [Lv.95] Fake Azure Knight
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    219 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    127,500 Exp.</color>
 <color=00ff00>    172,500 Exp.</color>
 <color=00ff00>    450,000 Exp.</color>
 <color=00ff00>    1,350,000 Exp.</color>
-
-
-
 }
 
 code 20001
@@ -2303,25 +2218,21 @@ Receive the Reward
 
 code 30001
 {
-Adventure Pts: 219
 Exp.: 127,500.
 }
 
 code 30002
 {
-Adventure Pts: 219
 Exp.: 172,000.
 }
 
 code 30003
 {
-Adventure Pts: 219
 Exp.: 450,000.
 }
 
 code 30004
 {
-Adventure Pts: 219
 Exp.: 1,350,000.
 }
 
@@ -2382,8 +2293,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2513,29 +2424,23 @@ Shock from the Torture
 [Lv.80] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-The person who made this commission doesn't want to reveal his
-name.  He was captured and tortured by Stxes in Python Castle
-and he wants revenge.
+The person who made this commission doesn't want to
+reveal his name.  He was captured and tortured by Stxes
+in Python Castle and he wants revenge.
 
-The commission is simple: Go to Python Castle, kill <color=fdb602>10 Styxes </color>and
-come back.
+The commission is simple: Go to Python Castle, kill <color=fdb602>10</color>
+<color=fdb602>Styxes </color>and come back.
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Styxes.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    132 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    85,000 Exp.</color>
 <color=00ff00>    115,000 Exp.</color>
 <color=00ff00>    300,000 Exp.</color>
 <color=00ff00>    900,000 Exp.</color>
-
-
-
 }
 
 code 99
@@ -2545,8 +2450,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2590,9 +2495,6 @@ Shock from the Torture
 [Lv.80] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    132 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    85,000 Exp.</color>
@@ -2605,7 +2507,7 @@ As you can see, my legs are broken about
 fifty different f*cking ways.  I was hunting in
 the Draco when I was ambushed by a horde of
 Syph.  When I woke up, I was inside Python
-Castle being tortured by Styxes.  I don't know 
+Castle being tortured by Styxes.  I don't know
 how long I was there or how the hell I made it
 back, crawling across the desert.
 
@@ -2615,9 +2517,6 @@ Please, kill those <color=fdb602>10 Styxes</color> that tortured me.
 <color=fdb602>when you purchase it, and you can get the</color>
 <color=fdb602>reward later on the message board of</color>
 <color=fdb602>commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -2641,18 +2540,12 @@ code 20000
 [Lv.80] Shock from the Torture
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    132 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    85,000 Exp.</color>
 <color=00ff00>    115,000 Exp.</color>
 <color=00ff00>    300,000 Exp.</color>
 <color=00ff00>    900,000 Exp.</color>
-
-
-
 }
 
 code 20001
@@ -2662,25 +2555,21 @@ Receive the Reward
 
 code 30001
 {
-Adventure Pts: 132
 Exp.: 85,000.
 }
 
 code 30002
 {
-Adventure Pts: 132
 Exp.: 115,000.
 }
 
 code 30003
 {
-Adventure Pts: 132
 Exp.: 300,000.
 }
 
 code 30004
 {
-Adventure Pts: 132
 Exp.: 900,000.
 }
 
@@ -2715,27 +2604,21 @@ Virakocha
 [Lv.105] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-The Seetooth Fighters that live in The Cursed Maze were once
-Bagi Warriors.  They were changed by infernal experiments and
-thrown into the maze.  It's a disgrace to our kind.
-Could you kill <color=fdb602>15 Seetooth Fighters</color>?
+The Seetooth Fighters that live in The Cursed Maze were
+once Bagi Warriors.  They were changed by infernal
+experiments and thrown into the maze.  It's a disgrace to
+our kind. Could you kill <color=fdb602>15 Seetooth Fighters</color>?
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Seetooth Fighters.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    399 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    204,000 DIL</color>
 <color=00ff00>    276,000 DIL</color>
 <color=00ff00>    +1% All Defense (All Magic Resistance increased)</color>
 <color=00ff00>    +1% Guard Bijou (Guard Rate increased)</color>
-
-
-
 }
 
 code 99
@@ -2745,8 +2628,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2790,9 +2673,6 @@ Virakocha
 [Lv.105] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    399 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    204,000 DIL</color>
@@ -2803,7 +2683,7 @@ Random Rewards
 <color=00ff00>    (Guard Rate increased)</color>
 
 <color=c1c1ff><font=4>Details</color></font>
-The Seetooth Fighters that live in The Cursed 
+The Seetooth Fighters that live in The Cursed
 Maze were once Bagi Warriors.  They were
 changed by infernal experiments and thrown
 into the maze.  It's a disgrace to our kind.
@@ -2813,9 +2693,6 @@ Could you kill <color=fdb602>15 Seetooth Fighters</color>?
 <color=fdb602>when you purchase it, and you can get the</color>
 <color=fdb602>reward later on the message board of</color>
 <color=fdb602>commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -2839,18 +2716,12 @@ code 20000
 [Lv.105] Hunting Seetooth Fighters
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    399 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    204,000 DIL</color>
 <color=00ff00>    276,000 DIL</color>
 <color=00ff00>    +1% All Defense</color>
 <color=00ff00>    +1% Guard Bijou</color>
-
-
-
 }
 
 code 20001
@@ -2860,27 +2731,23 @@ Receive the Reward
 
 code 30001
 {
-Adventure Pts: 399
 DIL: Received 204,000 DIL
 }
 
 code 30002
 {
-Adventure Pts: 399
 DIL: Received 276,000 DIL
 }
 
 code 30003
 {
-Adventure Pts: 399
-Item: Received +1% All Defense 
+Item: Received +1% All Defense
 (All Magic Resistance increased)
 }
 
 code 30004
 {
-Adventure Pts: 399
-Item: Received +1% Guard Bijou 
+Item: Received +1% Guard Bijou
 (Guard Rate increased)
 }
 
@@ -2915,26 +2782,21 @@ Gino
 [Lv.110] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-Gino went to see what kind of monsters were in the Cursed
-Maze. He was chased off by Seetooth hunters and now he 
-feels like a pussy.
-He's looking for some one to go and <color=fdb602>kill 15 Seetooth Hunters</color> .
+Gino went to see what kind of monsters were in the
+Cursed Maze. He was chased off by Seetooth hunters
+and now he feels like a pussy.
+He's looking for some one to go and <color=fdb602>kill 15 Seetooth</color>
+<color=fdb602>Hunters</color> .
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Seetooth Hunters.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-    <color=00ff00>450 Distributed</color>
-
 Random Rewards
     <color=00ff00>229,500 DIL</color>
     <color=00fe00>310,500 DIL</color>
     <color=00ff00>+1% Blocking Bijou (blocking chance increased)</color>
     <color=00fe00>+1% Critical Bijou (critical rate increased)</color>
-
-
-
 }
 
 code 99
@@ -2944,8 +2806,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2989,9 +2851,6 @@ Gino
 [Lv.110] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-    <color=00ff00>450 Distributed</color>
-
 Random Rewards
     <color=00ff00>229,500 DIL</color>
     <color=00fe00>310,500 DIL</color>
@@ -3006,7 +2865,7 @@ of Pitborn were running around in there and I
 was chased off by Seetooth Fighters.  Plus,
 they made fun of me the whole way.  I feel like
 a total pussy and there's only one way to set it
-right.  
+right.
 
 Please kill <color=fdb602>15 Seetooth Hunters</color>.
 
@@ -3014,9 +2873,6 @@ Please kill <color=fdb602>15 Seetooth Hunters</color>.
 <color=fdb602>when you purchase it, and you</color>
 <color=fdb602>can get the reward later on the message</color>
 <color=fdb602>board of commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -3040,17 +2896,11 @@ code 20000
 [Lv.110] Getting Rid of the Threat
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-    <color=00ff00>450 Distributed</color>
-
 Random Rewards
     <color=00ff00>229,500 DIL</color>
     <color=00fe00>310,500 DIL</color>
     <color=00ff00>+1% Blocking Bijou</color>
     <color=00fe00>+1% Critical Bijou</color>
-
-
-
 }
 
 code 20001
@@ -3060,26 +2910,22 @@ Receive the Reward
 
 code 30001
 {
-Adventure Pts: 450
 DIL: Received 229,500 DIL.
 }
 
 code 30002
 {
-Adventure Pts: 450
 DIL: Received 310,500 DIL.
 }
 
 code 30003
 {
-Adventure Pts: 450
 Item: Received +1% Blocking Bijou
 (blocking chance increased).
 }
 
 code 30004
 {
-Adventure Pts: 450
 Item: Received +1% Critical Bijou
 (critical rate increased).
 }
@@ -3144,8 +2990,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -3280,8 +3126,8 @@ Decep
 [Lv.102] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-Decep was almost killed by Altheramins in The Tomb of The Black
-Dragon.  He wants revenge.
+Decep was almost killed by Altheramins in The Tomb of
+The Black Dragon.  He wants revenge.
 
 Please kill <color=fdb602>15 Altheramins</color> give Decep his revenge.
 
@@ -3289,18 +3135,12 @@ Please kill <color=fdb602>15 Altheramins</color> give Decep his revenge.
 <color=fdb602>You've killed <COUNT1>/15 Altheramins.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    391 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    195,500 DIL</color>
 <color=00fe00>    264,500 DIL</color>
 <color=00ff00>    Nymph Gold Ring (Attack +44)</color>
 <color=00fe00>    Mystic Gold Necklace (Defense +32)</color>
-
-
-
 }
 
 code 99
@@ -3310,8 +3150,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -3355,9 +3195,6 @@ Decep
 [Lv.102] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    391 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    195,500 DIL</color>
@@ -3369,7 +3206,7 @@ Random Rewards
 An entire party of us went to The Tomb of The
 Black Dragon to hunt and only I made it back
 alive.  Altheramins attacked us in the darkness,
-our blood bathed the walls of that foul place.  
+our blood bathed the walls of that foul place.
 Please kill <color=fdb602>15 of those Altheramins</color> and help me
 remove the horror that still haunts me.
 
@@ -3377,9 +3214,6 @@ remove the horror that still haunts me.
 <color=fdb602>when you purchase it, and you can get the</color>
 <color=fdb602>reward later on the message board of</color>
 <color=fdb602>commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -3400,22 +3234,16 @@ code 10020
 code 20000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv.102] Revenge at Tomb of Black 
+[Lv.102] Revenge at Tomb of Black
 Dragon
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    391 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>    195,500 DIL</color>
 <color=00fe00>    264,500 DIL</color>
 <color=00ff00>    Nymph Gold Ring (Attack +44)</color>
 <color=00fe00>    Mystic Gold Necklace (Defense +32)</color>
-
-
-
 }
 
 code 20001
@@ -3425,27 +3253,23 @@ Receive the Reward
 
 code 30001
 {
-Adventure Pts: 391
 DIL: Received 195,500 DIL
 }
 
 code 30002
 {
-Adventure Pts: 391
 DIL: Received 264,500 DIL
 }
 
 code 30003
 {
-Adventure Pts: 391
-Item: Received Nymph Gold Ring 
+Item: Received Nymph Gold Ring
 (Attack +44).
 }
 
 code 30004
 {
-Adventure Pts: 391
-Item: Received Mystic Gold Necklace 
+Item: Received Mystic Gold Necklace
 (Defense +32).
 }
 
@@ -3481,7 +3305,7 @@ code 12
 
 <color=c1c1ff><font=4>Details</color></font>
 
-The monsters that exist in Aquarius - 
+The monsters that exist in Aquarius -
 Figura, Imago, and Cascade - were once
 sailors of a sunken ship. However, by the
 evil forces of the Abyss, they have
@@ -3503,18 +3327,12 @@ Could you provide a safe course by
 <color=fdb602>You've hunted <COUNT3>/ 30 Cascades.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-<font=4>Adveture Pts</font>
-<color=00ff00>678 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>142,425 Exp.</color>
 <color=00ff00>203,465 Exp.</color>
 <color=00ff00>406,930 Exp.</color>
 <color=00ff00>1,017,325 Exp.</color>
-
-
-
 }
 
 code 99
@@ -3577,9 +3395,6 @@ code 10000
 <font=4>[Lv.115] or higher</font>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-<font=4>Adveture Pts</font>
-<color=00ff00>678 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>142,425 Exp.</color>
@@ -3602,9 +3417,6 @@ going to Aquarius and <color=fdb602>killing 30 Figuras, 30</color>
 <color=fdb602>when you purchase it, and you can get the</color>
 <color=fdb602>reward later on the message board of</color>
 <color=fdb602>commission center.]</color>
-
-
-
 }
 
 code 10001
@@ -3628,18 +3440,12 @@ code 20000
 </font></color>[Lv.115] Providing a Safe Course
 
 <font=4><color=c1c1ff>Rewards
-</font></color>Adveture Pts
-<color=00ff00>678 Distributed</color>
-
 Random Rewards
 1 of following randomly distributed:
 <color=00ff00>142,425 Exp.</color>
 <color=00ff00>203,465 Exp.</color>
 <color=00ff00>406,930 Exp.</color>
 <color=00ff00>1,017,325 Exp.</color>
-
-
-
 }
 
 code 20001
@@ -3649,247 +3455,22 @@ Receive the Reward
 
 code 30001
 {
-Adveture Pts: 678
 Exp.: 142,425 received.
 }
 
 code 30002
 {
-Adveture Pts: 678
 Exp.: 203,465 received.
 }
 
 code 30003
 {
-Adveture Pts: 678
 Exp.: 406,930 received.
 }
 
 code 30004
 {
-Adveture Pts: 678
 Exp.: 1,017,325 received.
-}
-
-</cate>
-
-<cate> 9360
-code 1
-{
-[Lv.124] Monster in the Undersea
-}
-
-</cate>
-
-<cate> 9361
-code 11
-{
-NPC Commissioner: Molokai
-}
-
-code 12
-{
-<color=c1c1ff><font=4>Quest Title</color></font> 
-Monster in the Undersea
-	
-<color=c1c1ff><font=4>NPC Commissioner</color></font>	
-Molokai	
-	
-<color=c1c1ff><font=4>Price</color></font>
-<font=4>200,000</font>
-<font=4>	</font>
-<color=c1c1ff><font=4>Requirements</color></font>
-<font=4>[Lv.124] or higher</font>
-<font=4>	</font>
-<color=c1c1ff><font=4>Details</color></font>
-Molokai who lives in Avalon Island claims that he saw a monster
-living in the sea while he was fishing.  To make him comfortable
-to fish again, he has requested to <color=fdb602>hunt 30 Noeses, 30 Shuranis,</color>
-<color=fdb602>and 30 Ranteas at Aquarius.</color>
-
-<color=c1c1ff><font=4>Progress</color></font>
-<color=fdb602>You've hunted <COUNT1>/30 Noeses.</color>
-<color=fdb602>You've hunted <COUNT1>/30 Shuranis.</color>
-<color=fdb602>You've hunted <COUNT1>/30 Ranteas.</color>
-	
-<color=c1c1ff><font=4>Rewards</color></font>
-Adveture Pts
-<color=00ff00>    335 Distributed</color>
-
-Random Rewards
-1 of following randomly distributed:
-<color=00ff00>    170,000 DIL</color>
-<color=00ff00>    230,000 DIL</color>
-<color=00ff00>    +21 Medial</color>
-<color=00ff00>    +25 Medial</color>
-
-
-
-}
-
-code 99
-{
-[message]The maximum number of quests given are 20 including commissioned and normal quests.
-}
-
-code 110
-{
-Cannot continue the quest because your inventory
-is full.
-}
-
-code 200
-{
-You've hunted <COUNT1>/30 Noeses.
-}
-
-code 201
-{
-You've hunted <COUNT1>/30 Shuranis.
-}
-
-code 202
-{
-You've hunted <COUNT1>/30 Ranteas.
-}
-
-code 210
-{
-[message]You've finished hunting the monsters.
-}
-
-code 1100
-{
-Not enough space on inventory.
-Make room and come back.
-
-Make space, and re-select "Receive Reward".
-Reward will be given randomly again.
-
-(i.e. the reward could be changed)
-}
-
-code 5000
-{
-[message]You cannot receive the same quest again.
-}
-
-code 10000
-{
-<color=c1c1ff><font=4>Quest Title</font> </color>
-Monster in the Undersea
-
-<color=c1c1ff><font=4>NPC Commissioner</color></font>
-<font=4>Molokai</font>
-<font=4>	</font>
-<color=c1c1ff><font=4>Price</color></font>
-<font=4>200,000 DIL</font>
-<font=4>	</font>
-<color=c1c1ff><font=4>Requirements</color></font>
-<font=4>[Lv.124] or higher </font>
-<font=4>	</font>
-<color=c1c1ff><font=4>Rewards</color></font>
-Adveture Pts
-<color=00ff00>    335 Distributed</color>
-
-Random Rewards
-1 of following randomly distributed:
-<color=00ff00>    170,000 DIL</color>
-<color=00ff00>    230,000 DIL</color>
-<color=00ff00>    +21 Medial</color>
-<color=00ff00>    +25 Medial</color>
-
-<color=c1c1ff><font=4>Details</color></font>
-I have been enjoying fishing at Avalon Island
-for a many years.  I can say that fishing is 
-more than just a hobby.
-
-But recently, I saw a horrible monster in the
-ocean, and I was really shaken up. What's more,
-the fishing hasn't been so great since then, and
-I think the monster is eating all the fish.
-
-I asked around and people are saying that
-the monster may have appeared from a 
-place called <color=fdb602>Aquarius</color>. People are afraid that
-more monsters will come, so I want you to 
-help destroy them. 
-
-I think the monster we have seen is called Undine.
-Please kill <color=fdb602>20 Undines in Aquarius </color>so that I
-can fish safely again.
-	
-<color=fdb602>[The quest will be commissioned right away</color>
-<color=fdb602>when you purchase it, and you can get the</color>
-<color=fdb602>reward later on the message board of</color>
-<color=fdb602>commission center.]</color>
-
-
-
-}
-
-code 10001
-{
-I'll take the commission.
-}
-
-code 10002
-{
-I won't take the commission.
-}
-
-code 10020
-{
-[message]You've declined the quest.
-}
-
-code 20000
-{
-<font=4><color=c1c1ff>Commissioned Quest Title</font></color> 
-[Lv.124] Monster in the Undersea
-
-<font=4><color=c1c1ff>Rewards</font></color>
-Adveture Pts
-<color=00ff00>    335 Distributed</color>
-
-Random Rewards
-1 of following randomly distributed:
-<color=00ff00>    170,000 DIL</color>
-<color=00ff00>    230,000 DIL</color>
-<color=00ff00>    +21 Medial</color>
-<color=00ff00>    +25 Medial</color>
-
-
-
-}
-
-code 20001
-{
-Receive the Reward
-}
-
-code 30001
-{
-Adveture Pts: 335
-DIL: Received 170,000 DIL
-}
-
-code 30002
-{
-Adveture Pts: 335
-DIL: Received 230,000 DIL
-}
-
-code 30003
-{
-Adveture Pts: 335
-Item: Received +21 Medial.
-}
-
-code 30004
-{
-Adveture Pts: 335
-Item: Received +25 Medial.
 }
 
 </cate>

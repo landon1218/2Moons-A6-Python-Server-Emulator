@@ -159,4 +159,15 @@ code 33
 {
 Apply
 }
+
+code 35
+{
+Grade Points
+}
+
+code 36
+{
+Purchase Points
+}
+
 </cate>

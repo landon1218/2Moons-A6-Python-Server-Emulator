@@ -3,14 +3,14 @@
 	enable			true
 	visible			true
 	layer			100
-	rect			0 0 283 415
+	rect			0 0 283 453
 	titlerect		0 0 267 24
 	<panel>
 		id			pan_state
 		enable		true
 		visible		true
 		layer		103
-		rect		0 0  283 415
+		rect		0 0  283 453
 		<image>
 			key		0
 			screen	state
@@ -208,6 +208,18 @@
 			</title>
 		</label>
 		<label>
+			id			lbl_str_add
+			enable		true
+			visible		false
+			layer		101
+			align		center
+			rect		16 127 45 14
+			<title>
+				color		ff9fdcff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
 			id			lbl_tagDex
 			enable		true
 			visible		true
@@ -229,6 +241,18 @@
 			rect		67 127 45 14
 			<title>
 				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_dex_add
+			enable		true
+			visible		false
+			layer		101
+			align		center
+			rect		67 127 45 14
+			<title>
+				color		ff9fdcff
 				fontIndex	2
 			</title>
 		</label>
@@ -258,6 +282,18 @@
 			</title>
 		</label>
 		<label>
+			id			lbl_con_add
+			enable		true
+			visible		false
+			layer		101
+			align		center
+			rect		118 127 45 14
+			<title>
+				color		ff9fdcff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
 			id			lbl_tagSpr
 			enable		true
 			visible		true
@@ -279,6 +315,18 @@
 			rect		169 127 45 14
 			<title>
 				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_spr_add
+			enable		true
+			visible		false
+			layer		101
+			align		center
+			rect		169 127 45 14
+			<title>
+				color		ff9fdcff
 				fontIndex	2
 			</title>
 		</label>
@@ -830,6 +878,54 @@
 			layer		101
 			align		center
 			rect		197 384 69 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_taggradeexp
+			enable		true
+			visible		true
+			layer		101
+			rect		8 405 100 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 35
+			</title>
+		</label>
+		<label>
+			id			lbl_gradeexp
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		114 405 152 14
+			<title>
+				color		ffffffff
+				fontIndex	2
+			</title>
+		</label>
+		<label>
+			id			lbl_tagppoint
+			enable		true
+			visible		true
+			layer		101
+			rect		8 424 100 14
+			<title>
+				color		ffffffff
+				fontIndex	4
+				text2 		270 36
+			</title>
+		</label>
+		<label>
+			id			lbl_ppoint
+			enable		true
+			visible		true
+			layer		101
+			align		center
+			rect		114 424 152 14
 			<title>
 				color		ffffffff
 				fontIndex	2

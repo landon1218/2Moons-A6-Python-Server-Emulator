@@ -17,7 +17,9 @@ The client performs the swap itself on result 0, so the server mirrors the same 
 (payload offsets; see PROTOCOL.md "Items" and re/specs/inventory.md, drops.md)
 """
 import logging, os, struct, time
+from . import conditions as CO
 from . import items as I
+from . import party as PA
 
 log = logging.getLogger("inv")
 
@@ -40,6 +42,15 @@ _ONE_HAND = (0x401, 0x406, 0x408, 0x40e)     # sword, club, axe, shield: may be 
 
 
 def _pair_half(a, b):
+    # A11 types (re/patches/new_classes.py HAND_PAIR): spear only with guardarm, guardarm with spear / short sword
+    if a == 0x416:
+        return b == 0x415
+    if a == 0x415:
+        return b in (0x416, 0x400)
+    if 0x417 <= a <= 0x41c:                     # dual blades, scythe, orb, great falchion, katar, sealforce: alone
+        return False
+    if a == 0x400 and b == 0x415:
+        return True
     if a in (0x401, 0x406, 0x408, 0x40e):
         return b in _ONE_HAND
     if a in (0x40a, 0x40f):
@@ -233,7 +244,7 @@ class InventoryMixin:
         e = self.bag().at(pos) if pos is not None else None
         it = e and I.table().get(e[1]["i"])
         self._use_entry, self._after_use = e, None
-        ok = bool(it) and not self.dead and self._use_effect(it)
+        ok = bool(it) and not self.dead and not (self.statuses and CO.handless(self)) and self._level_ok(it) and self._use_effect(it)
         log.info("%s CQUse_Item raw=%s -> %s %s", ch["name"], p[:4].hex(), it and it["name"], "ok" if ok else "refused")
         self.send(0x5000003, bytes([0 if ok else self.USE_FAIL]) + bytes(15))
         if not ok:
@@ -247,10 +258,22 @@ class InventoryMixin:
             self._after_use()
             self._after_use = None
 
+    def _level_ok(self, it):
+        """The "Required Level" of the tooltip.  The client does not check it for a right click.  Skill books ask for the
+        level of their skill instead (_learn_from_book)."""
+        if it["reqlv"] <= self.ch["level"] or (it["type"], it["code"]) == (3, 2):
+            return True
+        self.sys_msg("%s requires level %d." % (it["name"], it["reqlv"]))
+        return False
+
     def _use_effect(self, it):
         """itemetc.csv: Quality 37/38 = potions (Code 1 HP, 2 MP, Value = amount restored);
         Type 3 Code 0 = scrolls (Value 0 = return point, else arrange/location.csv index)."""
         ch, now = self.ch, time.monotonic()
+        from . import a11items
+        done = a11items.use(self, getattr(self, "_use_entry", None), it)
+        if done is not None:
+            return done
         if it["kind"] == "etc" and it["code"] in (1, 2) and it["value"] > 0 and it["type"] == 0:
             key = "hp" if it["code"] == 1 else "mp"
             top = self.max_hp() if key == "hp" else self.max_mp()
@@ -270,6 +293,8 @@ class InventoryMixin:
             return True
         if it["kind"] == "etc" and it["type"] == 3 and it["code"] == 2:
             return self._learn_from_book(it)
+        if it["kind"] == "etc" and it["type"] == 7 and getattr(self, "_use_entry", None):
+            return self.server.siege.place(self, self._use_entry[1]["i"])        # a guard for Genoa Castle (siege.py)
         if it["type"] == 3 and it["code"] == 4:
             # Portal Scroll: remember this spot (the town's Return Portal NPC, job 16, brings you back) and go to
             # the Return Portal of your return town (arrange/portallocation.csv)
@@ -298,7 +323,7 @@ class InventoryMixin:
         from .gamedata import SHARE
         from .net import now_ms
         from . import pcdata
-        keep = 15
+        keep = 0
         try:
             for r in open(os.path.join(SHARE, "creature", "ornament.csv"), encoding="latin-1"):
                 f = r.strip().split(",")
@@ -306,6 +331,10 @@ class InventoryMixin:
                     keep = int(f[2])
         except (OSError, ValueError):
             pass
+        if not keep:
+            # 0x52f0002 for an item without a row ("pFlyWeight == NULL") kills every client that sees it
+            log.error("ornament %d %s has no row in creature/ornament.csv", it["idx"], it["name"])
+            return False
         srv, ch = self.server, self.ch
         oid = srv.new_oid()
         x, y = self.pos
@@ -330,6 +359,7 @@ class InventoryMixin:
             return False
         ch, now = self.ch, time.monotonic()
         heals = row["hp"] or row["mp"] or row["hp_pct"] or row["mp_pct"]
+        from . import itembuffs
         if heals:
             if now < getattr(self, "_potion_ready", 0.0):
                 return False
@@ -337,12 +367,20 @@ class InventoryMixin:
             if ch["hp"] >= mh and ch["mp"] >= mm and not row["status"]:
                 return False
             self._potion_ready = now + self.POTION_COOLDOWN
-            ch["hp"] = min(mh, ch["hp"] + row["hp"] + mh * row["hp_pct"] // 100)
-            ch["mp"] = min(mm, ch["mp"] + row["mp"] + mm * row["mp_pct"] // 100)
+            CO.heal(self, row["hp"] + mh * row["hp_pct"] // 100, row["mp"] + mm * row["mp_pct"] // 100)
             self.send_points()
         if row["status"]:
-            self.add_status(row["status"], row["life"] or 10000)
+            if not itembuffs.start(self, it, row) and not heals:
+                return False
+            self._provoke(self.mod("AI_PROVOKE"))
         return True                     # the client prints NotifyMessage itself
+
+    def _provoke(self, n):
+        """Steamed Bass (status option AI_PROVOKE n): the n nearest monsters in sight turn on the player."""
+        mp = self.server.maps.get(self.ch["map"]) if n > 0 else None
+        mons = [m for m in (mp.monsters.values() if mp else ()) if not m.dead and m.target is None and self.dist(m.x, m.y) <= 20]
+        for m in sorted(mons, key=lambda m: self.dist(m.x, m.y))[:n]:
+            m.target, m.dest, m.moving, m.next_atk = self.ch["id"], None, False, time.monotonic() + 0.8
 
     def _learn_from_book(self, it):
         """Skill book (itemetc Type 3 Code 2, Value = skill index; sold by the skill masters, shops 8-11/22/25):
@@ -439,6 +477,10 @@ class InventoryMixin:
         pets.on_equipment_changed(self)
         if hasattr(self, "last_mi"):
             self.last_mi = None
+        if hasattr(self, "send_points") and self.ch.get("hp") is not None and (                # gear raised max HP / MP
+                self.ch["hp"] > self.max_hp() or self.ch["mp"] > self.max_mp()):
+            self.ch["hp"], self.ch["mp"] = min(self.ch["hp"], self.max_hp()), min(self.ch["mp"], self.max_mp())
+            self.send_points()
         if hasattr(self, "broadcast_look"):
             self.broadcast_look(include_self=False)  # viewers see new gear; never clobber local PC weapon pose
 
@@ -507,6 +549,8 @@ class InventoryMixin:
                 self.send_pick_result(None, PICK_OWNED)
                 return
         it = g["item"]
+        if PA.take_item(self.server, self, gid, g):              # the party's loot rule
+            return
         if self.give_item(it, quiet_fail=True):
             self.server.ground_remove(ch["map"], gid)
         else:
@@ -524,8 +568,8 @@ class InventoryMixin:
         return t["type"], (t["type"] << 8) | t["code"]
 
     def can_wear(self, it):
-        """0x647e40: class bit (0x80000000 >> cls) of the item's Job mask, ReqLv, and weapon/armor stat requests."""
-        from .gamedata import data
+        """0x647e40: class bit (0x80000000 >> cls) of the item's Job mask, ReqLv, and weapon/armor stat requests, which the
+        stats have to meet with everything that raises them (worn gear, stones, buffs)."""
         ch, t = self.ch, I.table().get(I.norm(it)["i"])
         if not t:
             return False
@@ -533,8 +577,8 @@ class InventoryMixin:
         k = ch["cls"]
         if k < 0 or k >= len(bits) or bits[k] != "1" or ch["level"] < t.get("reqlv", 0):
             return False
-        r = data().weapons.get(t["idx"]) or data().armors.get(t["idx"])
-        return not r or all(ch.get(s, 0) >= v for s, v in r["req"].items())
+        have = self.stat if hasattr(self, "stat") else lambda s: ch.get(s, 0)
+        return all(have(s) >= v for s, v in I.requests(t["idx"]).items())
 
     def suit_accepts(self, pos, it, allow_occupied=False):
         """The per-slot test of the client's suit slots (0x63ab80 + slot vt+0xc)."""
@@ -669,7 +713,8 @@ class InventoryMixin:
                 self.send(0x5030004, struct.pack("<IB", 0, PICK_OWNED) + bytes(11))
                 return
         self.server.ground_remove(ch["map"], gid)
-        self.add_money(g["amount"])
+        if owner is None: PA.take_money(self.server, self, g["amount"])
+        else: self.add_money(g["amount"])
 
     def add_money(self, n):
         """SA_Pick money (0x5030004) doubles as 'you received n DIL' (client adds it and prints '[n DIL]')."""

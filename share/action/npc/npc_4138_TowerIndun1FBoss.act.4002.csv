@@ -1,0 +1,13 @@
+Creature,NPC,,,,,,,,,,,,,
+Index,4002,,,,,,,,,,,,,
+Skeleton,Brick\to_underboss_statue.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,,
+0,STAND,0,Brick\to_underboss_statue\to_underboss_statue.anim,90,1,1,0,0,0,0,0,0,,
+0,STAND,1,Brick\to_underboss_statue\to_underboss_statue.anim,90,1,1,0,0,0,0,0,0,,
+0,REVIVE,0,Brick\to_underboss_statue\to_underboss_statue.anim,90,1,1,0,0,0,0,0,0,,
+0,MOVE,0,,0,1,1,0,0,0,0,0,0,,
+0,MOVE,1,,0,1,1,0,0,0,0,0,0,,
+0,ATTACK,0,,0,1,0,0,0,0,0,1,0,,
+0,DEFEAT,0,,0,1,0,0,0,0,0,0,0,,
+0,DEAD,0,,0,1,0,0,0,0,0,0,0,,

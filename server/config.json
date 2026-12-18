@@ -17,7 +17,9 @@
   "control_panel_host": "127.0.0.1",
   "control_panel_port": 8080,
   "monster_damage_rate": 1.0,
+  "shield_vs_monsters": true,
   "deadfront_schedule_minutes": 240,
   "staff_accounts": {},
+  "skill_reset_limit": 1,
   "client_data_path": ""
 }

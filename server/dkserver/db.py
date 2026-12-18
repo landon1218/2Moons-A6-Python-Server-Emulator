@@ -1,7 +1,14 @@
 """SQLite persistence: accounts + characters (character state stored as JSON blob)."""
-import sqlite3, os, json, hashlib, threading
+import sqlite3, os, json, hashlib, shutil, threading
 
 PATH = os.path.join(os.path.dirname(__file__), "..", "data", "2moons.db")
+
+# Character ids go on the wire as object ids, and the client keys every model it draws by object id in one table it
+# shares with its own models: ids 1..0x29 are constants in the exe, and its id factory (0x409650) hands out
+# 0x2a..0x5fffff for the select screen, effects and previews.  A character whose id is taken there has a name plate
+# and no body (seen with id 18).  So character ids start above those ranges, above the monsters (world.MON_BASE,
+# counting up from 0x10000) and below the NPCs (world.NPC_BASE 0x8000000).
+CHAR_BASE = 0x4000000
 
 
 class DB:
@@ -28,6 +35,35 @@ class DB:
             self.c.execute("alter table accounts add column role text default ''")
             self.c.execute("update accounts set role='gm' where gm=1")
         self.c.commit()
+        self._move_char_ids(path)
+
+    def _move_char_ids(self, path):
+        """One-time: characters numbered from 1 move to CHAR_BASE + id, with the guild and friend lists that name
+        them (see CHAR_BASE).  New characters continue from there."""
+        old = [r[0] for r in self.c.execute("select id from characters where id<?", (CHAR_BASE,))]
+        if old and os.path.exists(path):
+            bak = path + ".before_char_ids.bak"
+            if not os.path.exists(bak):
+                shutil.copy2(path, bak)
+        new = lambda i: i + CHAR_BASE if isinstance(i, int) and 0 < i < CHAR_BASE else i
+        with self.c:
+            for cid, raw in self.c.execute("select id, data from characters").fetchall() if old else ():
+                d = json.loads(raw)
+                for f in d.get("friends") or ():
+                    if isinstance(f, dict) and "id" in f:
+                        f["id"] = new(f["id"])
+                self.c.execute("update characters set id=?, data=? where id=?", (new(cid), json.dumps(d), cid))
+            for gid, raw in self.c.execute("select id, data from guilds").fetchall() if old else ():
+                g = json.loads(raw)
+                g["master"] = new(g.get("master"))
+                for m in g.get("members") or ():
+                    m["id"] = new(m["id"])
+                self.c.execute("update guilds set data=? where id=?", (json.dumps(g), gid))
+            seq = self.c.execute("select seq from sqlite_sequence where name='characters'").fetchone()
+            if seq is None:
+                self.c.execute("insert into sqlite_sequence(name,seq) values('characters',?)", (CHAR_BASE,))
+            elif seq[0] < CHAR_BASE:
+                self.c.execute("update sqlite_sequence set seq=? where name='characters'", (CHAR_BASE + seq[0],))
 
     @staticmethod
     def _h(pw):
@@ -143,6 +179,17 @@ class DB:
         with self.lock:
             self.c.execute("update characters set data=? where id=?", (json.dumps(d), ch["id"]))
             self.c.commit()
+
+    def rename_char(self, char_id, name):
+        with self.lock:
+            if self.c.execute("select 1 from characters where lower(name)=lower(?) and id<>?", (name, char_id)).fetchone():
+                return False
+            try:
+                self.c.execute("update characters set name=? where id=?", (name, char_id))
+                self.c.commit()
+                return True
+            except sqlite3.IntegrityError:
+                return False
 
     def delete_char(self, char_id):
         with self.lock:

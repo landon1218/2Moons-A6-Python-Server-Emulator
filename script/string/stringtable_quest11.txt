@@ -958,8 +958,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100

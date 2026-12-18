@@ -10,7 +10,7 @@ Target,4
 AvailFlag,1
 IconIndex,928
 IconPosX,1
-IconPosY,6
+IconPosY,5
 IconTabIndex,3
 Description,블러드 윕\ 피의 낫을 소환하여 적을 베어버린다.(물리공격)\ 곧 이어 적은 잠시간 이동불가에 빠진다.
 ActionType,PREPARE

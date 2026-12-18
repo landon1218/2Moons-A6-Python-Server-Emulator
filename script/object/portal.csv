@@ -32,3 +32,5 @@ index,name,mesh,tpack,skel,anim,time,twoside,maxdiffuse,shadow,fog,transparent,u
 31,war_warp_05,Object\portal\war_warp_05.mesh,,,,0,,,2,0,0,0,0,0,0,0,30,Object\portal\war_warp_05.mesh,,0
 32,war_warp_06,Object\portal\war_warp_06.mesh,,,,0,,,2,0,0,0,0,0,0,0,30,Object\portal\war_warp_06.mesh,,0
 33,war_warp_07,Object\portal\war_warp_07.mesh,,,,0,,,2,0,0,0,0,0,0,0,30,Object\portal\war_warp_07.mesh,,0
+34,d_portalstone,Object\portal\d_portalstone.mesh,,,,0,1,,1,0,0,0,0,0,0,0,30,Object\portal\d_portalstone.mesh,,0
+35,dr_smallalter_01,Object\portal\dr_smallalter_01.mesh,,,,0,,,2,0,0,0,0,0,0,0,30,Object\portal\dr_smallalter_01.mesh,,0

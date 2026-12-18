@@ -9,9 +9,9 @@ PCClassFlag,ARC
 Target,1 4
 AvailFlag,1
 IconIndex,205
-IconPosX,1
+IconPosX,0
 IconPosY,1
-IconTabIndex,1
+IconTabIndex,3
 Description,보우/크로스보우\ 세지타 헌터가 사용하는 가장 기본적인 기술.\힘이 응축된 강한 화살 또는 볼트를 날린다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

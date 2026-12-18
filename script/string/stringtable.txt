@@ -4394,7 +4394,7 @@ code 29
 
 <center><font=4><color=00ff00>Do you wish to reset the skill points?</center></font></color>
 
-<center>¡î Points to be reset : <SKILLPOINT> Points</center>
+<center>- Points to be reset : <SKILLPOINT> Points</center>
 
 <center>remaining reset count : <COUNT></center>
 

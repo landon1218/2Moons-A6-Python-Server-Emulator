@@ -1760,14 +1760,15 @@ Fortress Vouchers [Arc]
 
 code 12000 #Rabble Conversation Window
 {
-Are you going to give <color=fdb602>Fortress Vouchers [Rabble]</color>?
+Are you going to give <color=fdb602>Fortress Vouchers</color>
+<color=fdb602>[Rabble]</color>?
 
-Then tell me how many you will give.
-Your contribution point will increase by <color=fdb602>1</color>
-for each Supply Good you provide.
+Then tell me how many you will give. Your
+contribution point will increase by <color=fdb602>1</color> for each
+Supply Good you provide.
 
 
- 
+
 }
 
 code 12001 #1 [Rabble] Choice

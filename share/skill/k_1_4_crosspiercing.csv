@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,4
 AvailFlag,1
 IconIndex,62
-IconPosX,3
-IconPosY,1
-IconTabIndex,1
+IconPosX,1
+IconPosY,0
+IconTabIndex,3
 Description,듀얼 무기\ 듀얼로 장착한 무기를 이용해 적을 찌른 후\다시 베는 2연타 기술이다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

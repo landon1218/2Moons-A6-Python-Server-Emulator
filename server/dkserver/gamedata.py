@@ -1,4 +1,5 @@
 """Static game data from data/share: monsters, per-map spawns and NPCs, exp table, map list."""
+from collections import defaultdict
 import csv, os, glob, logging
 
 log = logging.getLogger("data")
@@ -56,6 +57,38 @@ def max_level():
     return _i(read_formula().get("wMaxLevel"), 170) or 170
 
 
+def monster_row(idx, r):
+    """What the server needs of a monster.csv row."""
+    m = dict(
+        idx=idx, name=r["Name"], level=_i(r["Level"]), hp=max(1, _i(r["MaxHP"])),
+        hp_regen=_i(r["HPRecovery"]), def_min=_i(r["Defence_Min"]), def_max=_i(r["Defence_Max"]),
+        walk=_f(r["WalkSpeed"], 1.0), run=_f(r["RunSpeed"], 3.0), width=_f(r.get("Width"), 0.0), exp=_i(r["Exp"]),
+        money_min=_i(r["Money_Min"]), money_max=_i(r["Money_Max"]), money_rate=_i(r["Money_Rate"]),
+        ai=_i(r["AIKey"]), atk_min=_i(r["AttackDamage_Min_Melee"]), atk_max=_i(r["AttackDamage_Max_Melee"]),
+        res_light=_i(r.get("LightResist")), res_fire=_i(r.get("FireResist")), res_ice=_i(r.get("IceResist")),
+        res_poison=_i(r.get("PoisonResist")), res_curse=_i(r.get("CurseResist")),
+        atk_range=max(1, _i(r["CellRange_Melee"], 2)), atk_delay=max(800, _i(r["AttackDelay_Melee"], 2000)))
+    # every attack kind; its index is also the ATTACK action index in the monster's .act file
+    kinds = []
+    for k, sfx in enumerate(("Melee", "Power_Melee", "Special_Melee", "Range", "Power_Range",
+                             "Special__Range", "Heal")):
+        hi = _i(r.get("AttackDamage_Max_" + sfx))
+        if hi <= 0:
+            continue
+        kinds.append(dict(kind=k, ranged=3 <= k <= 5, heal=k == 6,
+                          min=_i(r.get("AttackDamage_Min_" + sfx)), max=hi,
+                          cells=max(1, _i(r.get("CellRange_" + sfx), 2)),
+                          delay=max(800, _i(r.get("AttackDelay_" + sfx), 2000)),
+                          rc=_i(r.get("ResultCode_" + sfx)),
+                          args=[_i(r.get("ResultValue_%s_%d" % (sfx, j))) for j in range(1, 8)]))
+    m["kinds"] = kinds
+    m["max_sets"] = _i(r.get("MaxItemSet"), 1)
+    m["drops"] = [(_i(r.get("ItemSetIndex_%d" % k)), _i(r.get("ItemSetDropRatio_%d" % k)))
+                                   for k in range(1, 16) if _i(r.get("ItemSetIndex_%d" % k)) > 0
+                                   and _i(r.get("ItemSetDropRatio_%d" % k)) > 0]
+    return m
+
+
 class GameData:
     def __init__(self):
         self.monsters = {}
@@ -64,31 +97,17 @@ class GameData:
                 idx = _i(r.get("Index"), -1)
                 if idx < 0:
                     continue
-                self.monsters[idx] = dict(
-                    idx=idx, name=r["Name"], level=_i(r["Level"]), hp=max(1, _i(r["MaxHP"])),
-                    hp_regen=_i(r["HPRecovery"]), def_min=_i(r["Defence_Min"]), def_max=_i(r["Defence_Max"]),
-                    walk=_f(r["WalkSpeed"], 1.0), run=_f(r["RunSpeed"], 3.0), width=_f(r.get("Width"), 0.0), exp=_i(r["Exp"]),
-                    money_min=_i(r["Money_Min"]), money_max=_i(r["Money_Max"]), money_rate=_i(r["Money_Rate"]),
-                    ai=_i(r["AIKey"]), atk_min=_i(r["AttackDamage_Min_Melee"]), atk_max=_i(r["AttackDamage_Max_Melee"]),
-                    atk_range=max(1, _i(r["CellRange_Melee"], 2)), atk_delay=max(800, _i(r["AttackDelay_Melee"], 2000)))
-                # every attack kind; its index is also the ATTACK action index in the monster's .act file
-                kinds = []
-                for k, sfx in enumerate(("Melee", "Power_Melee", "Special_Melee", "Range", "Power_Range",
-                                         "Special__Range", "Heal")):
-                    hi = _i(r.get("AttackDamage_Max_" + sfx))
-                    if hi <= 0:
-                        continue
-                    kinds.append(dict(kind=k, ranged=3 <= k <= 5, heal=k == 6,
-                                      min=_i(r.get("AttackDamage_Min_" + sfx)), max=hi,
-                                      cells=max(1, _i(r.get("CellRange_" + sfx), 2)),
-                                      delay=max(800, _i(r.get("AttackDelay_" + sfx), 2000)),
-                                      rc=_i(r.get("ResultCode_" + sfx)),
-                                      args=[_i(r.get("ResultValue_%s_%d" % (sfx, j))) for j in range(1, 8)]))
-                self.monsters[idx]["kinds"] = kinds
-                self.monsters[idx]["max_sets"] = _i(r.get("MaxItemSet"), 1)
-                self.monsters[idx]["drops"] = [(_i(r.get("ItemSetIndex_%d" % k)), _i(r.get("ItemSetDropRatio_%d" % k)))
-                                               for k in range(1, 16) if _i(r.get("ItemSetIndex_%d" % k)) > 0
-                                               and _i(r.get("ItemSetDropRatio_%d" % k)) > 0]
+                self.monsters[idx] = monster_row(idx, r)
+        # creature/sentry.csv: the guards of Genoa Castle (siege.py), one column each
+        self.sentries = {}
+        p_g = os.path.join(SHARE, "creature", "sentry.csv")
+        if os.path.exists(p_g):
+            with open(p_g, newline="", encoding="latin-1") as f:
+                rows = [r for r in csv.reader(f) if r]
+            for k, i in enumerate(rows[0]):
+                if i.isdigit():
+                    g = defaultdict(str, {r[0]: r[k] for r in rows if k < len(r)})
+                    self.sentries[int(i)] = dict(monster_row(int(i), g), explore=0, sight=14, pursuit=14, stand_ms=2000, move_ms=2000, call=4, aggressive=True)
         # ai/info.csv (keyed by monster index): wander radius, sight, pursuit range, idle timings (ms)
         # ai/patterninfo.csv: AIKey 1 Positive_Attack (aggressive), 2 Negative_Attack (fights back), 3 Range_Attack,
         # 4 NegativeCall_Attack (fights back + calls nearby allies)
@@ -107,7 +126,7 @@ class GameData:
             m["aggressive"] = m["ai"] in (1, 3)
         # exp.csv: level -> exp needed to reach the next level (the client keeps exp per level, carrying the rest)
         self.exp_next = {}
-        with open(os.path.join(SHARE, "pc", "exp.csv"), newline="", encoding="latin-1") as f:
+        with open(os.path.join(SHARE, "pc", "exp.csv"), newline="") as f:
             rd = csv.reader(f); next(rd)
             for r in rd:
                 if r and r[0].strip().isdigit():
@@ -333,8 +352,9 @@ class GameData:
             with open(p, newline="", encoding="latin-1") as f:
                 rows = {r[0].strip().lower(): r[1:] for r in csv.reader(f) if r}
             idx = rows.get("npcindex", [])
+            self.npc_jobs(0)                             # loads npc.csv
             for i, v in enumerate(idx):
-                if not v.strip():
+                if not v.strip() or _i(v) not in self._npc_jobs:      # A11 maps place a few NPCs without a table row
                     continue
                 g = lambda k: rows.get(k, [""] * len(idx))[i] if i < len(rows.get(k, [])) else ""
                 out.append(dict(idx=_i(v), dir=_i(g("direction")), x=_f(g("location_x")), y=_f(g("location_y"))))
@@ -360,7 +380,7 @@ def monster_action_s(idx, action, motion=0):
     global _ACTIONS
     if _ACTIONS is None:
         _ACTIONS = {}
-        for path in glob.glob(os.path.join(SHARE, "action", "monster", "*.act.*.csv")):
+        for path in glob.glob(os.path.join(SHARE, "action", "monster", "*.act.*.csv")) + glob.glob(os.path.join(SHARE, "action", "sentry", "*.act.*.csv")):
             try:
                 i = int(path.rsplit(".", 2)[-2])
                 rows = {}

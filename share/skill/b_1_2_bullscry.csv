@@ -9,7 +9,7 @@ PCClassFlag,WAR
 Target,16
 AvailFlag,0
 IconIndex,1023
-IconPosX,2
+IconPosX,0
 IconPosY,3
 IconTabIndex,1
 Description,소드 계열\ 몸을 회전시켜 원심력으로 적을 베는 청기사단의\기본 기술로서 가장 보편적으로 사용된다.

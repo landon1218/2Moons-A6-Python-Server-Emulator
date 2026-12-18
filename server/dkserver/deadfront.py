@@ -34,6 +34,7 @@ import time
 from .gamedata import data
 from .net import now_ms
 from . import items as I
+from . import variants as VR
 
 log = logging.getLogger("deadfront")
 
@@ -55,7 +56,16 @@ TIERS = {
          "mon_base": 3200, "box_base": 3316, "exp_reward": 1500000, "dil_reward": 350000, "dcoin_reward": 100},
     44: {"tier": 5, "name": "Arc",    "npc": 3108, "ticket": 6120, "min_lv": 131, "max_lv": 255,
          "mon_base": 3250, "box_base": 3320, "exp_reward": 3000000, "dil_reward": 500000, "dcoin_reward": 150},
+    # A11: two more tiers (npc.csv 3109/3110, tickets 6221/6731, same creature order from another base, same map geometry;
+    # rewards and treasure box numbers continue the pattern above)
+    60: {"tier": 6, "name": "Doom",   "npc": 3109, "ticket": 6221, "min_lv": 151, "max_lv": 255,
+         "mon_base": 5000, "box_base": 3324, "exp_reward": 5000000, "dil_reward": 750000, "dcoin_reward": 200},
+    160: {"tier": 7, "name": "Hell",  "npc": 3110, "ticket": 6731, "min_lv": 166, "max_lv": 255,
+          "mon_base": 6142, "box_base": 3328, "exp_reward": 8000000, "dil_reward": 1000000, "dcoin_reward": 250},
 }
+# A11's second set of the same eight fortresses (DK_Chain of Fire, map 84)
+TIERS.update({m: dict(TIERS[t], npc=n, name="DK " + TIERS[t]["name"]) for m, t, n in (
+    (77, 39, 3123), (78, 40, 3124), (79, 41, 3125), (80, 42, 3126), (81, 43, 3127), (82, 44, 3128), (83, 60, 3129), (161, 160, 3130))})
 
 # Verified connected walkable waypoints from (263, 394) straight down the Dead Front fortress bridge
 WAVE_DEFS = [
@@ -305,7 +315,7 @@ class DeadFrontManager:
             ang = (i / max(1, len(offsets))) * 2 * math.pi
             sx = bx + math.cos(ang) * 2.5
             sy = by + math.sin(ang) * 2.5
-            m = Monster(self.world.new_oid(), midx, map_id, sx, sy, 10 ** 9)
+            m = Monster(self.world.new_oid(), midx, map_id, sx, sy, 10 ** 9, VR.roll(midx))
             mp.monsters[m.oid] = m
             run["mobs"].add(m.oid)
         self._broadcast_timer(map_id, stage, dur_s * 1000)

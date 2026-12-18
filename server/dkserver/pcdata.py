@@ -28,10 +28,13 @@ class Tables:
     def __init__(self):
         pc = _rows_by_first_col(os.path.join(SHARE, "pc", "pcclass.csv"))
         self.classes = {}
-        for i in range(6):
-            self.classes[i] = {k: (_num(v[i]) if k not in ("name_eng", "name_kor") else v[i])
-                               for k, v in pc.items() if k != "class" and len(v) > i}
-        with open(os.path.join(SHARE, "pc", "startpoint.csv"), newline="", encoding="latin-1") as f:
+        # columns are class ids ("class,0,1,2,3,4,5,6"): 6 = Aloken, ported from A11 (tools/port_class.py)
+        for i, cid in enumerate(pc.get("class", [])):
+            if not cid.strip().isdigit():
+                continue
+            self.classes[int(cid)] = {k: (_num(v[i]) if k not in ("name_eng", "name_kor") else v[i])
+                                      for k, v in pc.items() if k != "class" and len(v) > i and v[i] != ""}
+        with open(os.path.join(SHARE, "pc", "startpoint.csv"), newline="") as f:
             rd = csv.reader(f); next(rd)
             self.start = {int(r[0]): (int(r[1]), int(r[2])) for r in rd if r}
         with open(os.path.join(SHARE, "arrange", "location.csv"), newline="", encoding="latin-1") as f:
@@ -100,7 +103,13 @@ STARTER_SKILLS = {0: 144,    # Azure Knight     k_3_3_powerstrike.csv   Power St
                   2: 402,    # Incar Magician   m_1_1_energyjap.csv     Energy Jab
                   3: 736,    # Vicious Summoner s_4_1_crosshack.csv     Cross Hack
                   4: 926,    # Segnale          h_3_1_ruinsskull.csv    Ruins Skull
-                  5: 1001}   # Bagi Warrior     b_1_1_wildbash.csv      Wild Bash
+                  5: 1001,   # Bagi Warrior     b_1_1_wildbash.csv      Wild Bash
+                  6: 1202,   # Aloken           l_1_1_thrust.csv        Thrust (ported from A11, as all below)
+                  7: 2202,   # Dragon Knight    k2_1_2_powerseal.csv    Power Seal
+                  9: 1801,   # Black Wizard     m2_1_1_energyshot.csv   Energy Shot
+                  10: 1536,  # Concerra         s2_4_1_crosshack.csv    Cross Hack
+                  11: 1722,  # Segeuriper       h2_3_1_ruinsicle.csv    Ruin Sickle
+                  12: 2001}  # Half Bagi        b2_1_1_bash.csv         Bash
 
 
 # ---------- starting equipment ----------
@@ -119,7 +128,13 @@ STARTER_WEAPON = {0: 2421,   # Azure Knight      Short Sword
                   3: 2401,   # Vicious Summoner  Shave Dagger (all classes, Lv1). Its own Thorson Fatar 2521
                              #   needs Lv2 + STR 5 and a new Summoner has STR 4, so it could not be used.
                   4: 3121,   # Segnale           Elai
-                  5: 3201}   # Bagi Warrior      Iron Knuckle
+                  5: 3201,   # Bagi Warrior      Iron Knuckle
+                  6: 33190,  # Aloken            (AL) Short Spear, A11 45338 (ids from server/data/a11_idmap.json)
+                  7: 34080,  # Dragon Knight     Crusher [DK]
+                  9: 35192,  # Black Wizard      (WZ) Marmon
+                  10: 36089, # Concerra          (CS) Dual Blades
+                  11: 37007, # Segeuriper        Scythe [SR]
+                  12: 37925} # Half Bagi         (HB) Keltis
 
 # Ammunition pairs with the main-hand weapon in suit position 5. Bow = itemweapon Code 10,
 # Arrow = itemetc Type 4 Code 15 (the crossbow's Bolt is Code 16 and is not the Hunter's bow ammo).
@@ -142,20 +157,27 @@ def base_stats(cls):
     return dict(str=c["STR_DEF"], dex=c["DEX_DEF"], con=c["CON_DEF"], spr=c["SPR_DEF"])
 
 
+def grade_points(ch):
+    """(stat points, skill points) the grades gave (grades.py)"""
+    from . import grades
+    return grades.bonus(ch) if ch.get("grade") else (0, 0)
+
+
 def stat_points_left(ch):
     """Derived, so it can never drift: everything earned by levelling minus what is already in the stats."""
     spent = sum(ch[k] - v for k, v in base_stats(ch["cls"]).items())
-    return max(0, (ch["level"] - 1) * stat_per_level() + ch.get("bonus_statpoint", 0) - spent)
+    return max(0, (ch["level"] - 1) * stat_per_level() + ch.get("bonus_statpoint", 0) + grade_points(ch)[0] - spent)
 
 
 def skill_points_left(ch):
     spent = ch.get("skill_spent", 0)
-    return max(0, (ch["level"] - 1) * SKILL_PER_LEVEL + ch.get("bonus_skillpoint", 0) - spent)
+    return max(0, (ch["level"] - 1) * SKILL_PER_LEVEL + ch.get("bonus_skillpoint", 0) + grade_points(ch)[1] - spent)
 
 
 def ensure_char(ch):
     """Fill fields added after a character was created (old saves) and refresh the derived point counters."""
     ch.setdefault("rebirth", 0)
+    if "dark" in ch: ch["gp"] = ch.get("gp", 0) + ch.pop("dark")           # the Grade Points' old name
     ch.setdefault("skills", [])          # [[skill index, level], ...]
     ch.setdefault("skill_slots", [])     # [[quick-slot position, skill index], ...]
     ch.setdefault("skill_spent", 0)
@@ -293,7 +315,7 @@ def loadinfo(ch):
                     u16(ch["str"]), u16(ch["dex"]), u16(ch["con"]), u16(ch["spr"]),
                     ch["x"], ch["y"], ch["rx"], ch["ry"], ch["map"], ch["rmap"],
                     u16(ch["statpoint"]), u16(ch["skillpoint"]), ch["level"],
-                    ch["cls"], ch["dir"] & 0xff, ch["rdir"] & 0xff, ch["skill_clear"], ch["stat_clear"],
+                    ch["cls"], ch["dir"] & 0xff, ch["rdir"] & 0xff, min(255, ch["skill_clear"]), min(255, ch["stat_clear"]),
                     ch["pk"], ch["chaotic"], ch["shield"], bag_flag(ch), ch["pvp"],
                     ch["win"], ch["lose"], ch["draw"], ch["supply"])
     assert len(b) == 0x5b, len(b)

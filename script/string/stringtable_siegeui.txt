@@ -80,7 +80,7 @@ Will be respawned after <color=FFFFFF>(%02d)</color>seconds.
 
 code 42
 {
-<color=F9B600>Time left until completion of response with Juto</color> [ %2d sec ]
+<color=F9B600>Responding with Juto</color> [ %2d sec ]
 }
 
 code 50
@@ -229,7 +229,7 @@ code 128
 
 code 1
 {
-MAX durability for gates
+Max. durability
 }
 
 code 2
@@ -244,7 +244,7 @@ Current DIL
 
 code 4
 {
-Investment amount for fortification
+Investment
 }
 
 code 5
@@ -256,7 +256,7 @@ code 6
 {
 <center>You can enter fortification 
 <center>amount by 1,000 DIL
-[1,000 DIL = 1 durability point increased]
+[1,000 DIL = 1 point]
 }
 
 code 7
@@ -271,22 +271,22 @@ Confirm Fortification
 
 code 21
 {
-Total Expenses
+Cost
 }
 
 code 22
 {
-Additional Durability Points
+Added
 }
 
 code 23
 {
-Total Durability
+New total
 }
 
 code 24
 {
-Would you like to start the fortification?
+Fortify the gate now?
 }
 
 code 25
@@ -311,7 +311,7 @@ Current Status of Gates
 
 code 31
 {
-Current Durability of the Gates
+Durability
 }
 
 code 32

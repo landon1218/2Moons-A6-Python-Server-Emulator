@@ -9,9 +9,9 @@ PCClassFlag,ARC
 Target,4
 AvailFlag,1
 IconIndex,212
-IconPosX,1
+IconPosX,0
 IconPosY,0
-IconTabIndex,1
+IconTabIndex,3
 Description,보우/크로스보우\ 불의 속성을 가진 화살 또는 볼트를 발사하여\적을 화염 상태에 빠뜨린다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

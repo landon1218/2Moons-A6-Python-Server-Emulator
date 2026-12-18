@@ -11,7 +11,7 @@ AvailFlag,0
 IconIndex,41
 IconPosX,2
 IconPosY,0
-IconTabIndex,1
+IconTabIndex,2
 Description,엑스 계열\ 엑스에 대한 기초를 다지고 익히는 기술로\공격력을 올려준다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

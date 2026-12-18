@@ -3,7 +3,7 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 0,,8,Veteran's Amulet,0,0,8,1
 0,,93,Storage Mastery,0,0,93,1
 0,,11,Traveler's Backpack,0,0,11,1
-1,8,10,Gemcraft Booster,0,0,10,2
+1,22,10,Gemcraft Booster,0,0,10,2
 1,,1,Guild of Glory A Pack,0,0,1,0
 1,,9,Guild of Glory B Pack,0,0,9,0
 1,,2,Portal Scroll,0,0,2,0
@@ -11,13 +11,47 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 1,,4,Soul of Alchemist,0,0,4,0
 1,,5,Regenerator Series,0,0,5,0
 1,,6,Master's Mistake,0,0,6,0
-2,6,93,Storage Mastery,0,0,93,1
+1,,167,BLACKSMITH EVENT,0,0,167,1
+1,,142,Ossuary of Blacksmith,0,0,142,1
+1,,143,Ossuary of Alchemist's Will,0,0,143,1
+1,,140,Ossuary of Alchemist's Soul,0,0,140,1
+1,,141,Ossuary of Gemcraft,0,0,141,1
+1,,101,Alchemist's Will,0,0,101,1
+1,,170,Alchemist Solicitude,0,0,170,1
+1,,199,Craftsman's Talisman Treasure Chest,0,0,199,1
+1,,169,Craftsman's Talisman,0,0,169,1
+1,,157,Blacksmith's Protector,0,0,157,1
+1,,171,Alchemist's Protector,0,0,171,1
+1,,227,Guild of Glory B,0,0,227,1
+1,,225,Alliance of Glory A,0,0,225,1
+1,,226,Alliance of Glory B,0,0,226,1
+2,26,93,Storage Mastery,0,0,93,1
 2,,7,Mount Special,0,0,7,1
 2,,8,Veteran's Amulet,0,0,8,2
 2,,11,Traveler's Backpack,0,0,11,2
 2,,94,Deka-Pet,0,0,94,1
 2,,95,Awakening Ocarina,0,0,95,1
-3,14,12,Abaddon Powder,0,0,12,2
+2,,435,Veteran's Periapt,0,0,435,1
+2,,191,Veteran's Lucky Charm,0,0,191,1
+2,,190,Veteran's Talisman,0,0,190,1
+2,,454,WINTER PETS,0,0,454,1
+2,,500,Pet,0,0,500,1
+2,,434,Pet 2,0,0,434,1
+2,,463,Soccer Ball Pet,0,0,463,1
+2,,501,Awakening Ocarina,0,0,501,1
+2,,502,Mount Special,0,0,502,1
+2,,426,Mount Special 2,0,0,426,1
+2,,160,Teleport Scroll (Chain of Fire),0,0,160,1
+2,,161,Teleport Scroll (Space of Pilgrimage),0,0,161,1
+2,,162,Teleport Scroll (The Deadlands),0,0,162,1
+2,,217,Teleport Scroll (Worshipper's Shelter),0,0,217,1
+2,,239,Teleport Scroll (Land of Illusion),0,0,239,1
+2,,224,Sealing Powder,0,0,224,1
+2,,272,Axion's Luck Treasure Box,0,0,272,1
+2,,273,Undo's Luck Treasure Box,0,0,273,1
+2,,172,Super Gladiator Randombox,0,0,172,1
+2,,113,New Namer Seed,0,0,113,1
+3,42,12,Abaddon Powder,0,0,12,2
 3,,13,Trieste Water,0,0,13,2
 3,,21,Super Magic Health Pack,0,0,21,0
 3,,22,Super Magic Mana Pack,0,0,22,0
@@ -31,7 +65,35 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 3,,34,Noble Mana Pack,0,0,34,0
 3,,35,Divine Health Potion,0,0,35,0
 3,,36,Divine Mana Potion,0,0,36,0
-4,36,88,Knight's Adventure Suit,0,0,88,1
+3,,258,Great Abaddon Powder,0,0,258,1
+3,,259,Great Trieste Water,0,0,259,1
+3,,257,Great Holy Ghost Powder,0,0,257,1
+3,,260,Invigorating Powder,0,0,260,1
+3,,152,Holy Ghost Powder,0,0,152,1
+3,,233,Imperial Mana Potion,0,0,233,1
+3,,235,Super Imperial Mana Potion,0,0,235,1
+3,,232,Imperial Health Potion,0,0,232,1
+3,,234,Super Imperial Health Potion,0,0,234,1
+3,,204,Super Blessed Mana Potion,0,0,204,1
+3,,202,Super Mighty Mana Potion,0,0,202,1
+3,,203,Blessed Mana Potion,0,0,203,1
+3,,201,Mighty Mana Potion,0,0,201,1
+3,,189,Super Blessed Health Potion,0,0,189,1
+3,,187,Super Mighty Health Potion,0,0,187,1
+3,,188,Blessed Health Potion,0,0,188,1
+3,,186,Mighty Health Potion,0,0,186,1
+3,,148,Fiore Mix Potion,0,0,148,1
+3,,149,Valis Mix Potion,0,0,149,1
+3,,150,Molly Mix Potion,0,0,150,1
+3,,102,Mazoram HP Potion,0,0,102,1
+3,,103,Mazoram MP Potion,0,0,103,1
+3,,106,Super Mazoram HP Potion,0,0,106,1
+3,,107,Super Mazoram MP Potion,0,0,107,1
+3,,104,Miere HP Potion,0,0,104,1
+3,,105,Miere MP Potion,0,0,105,1
+3,,108,Super Miere HP Potion,0,0,108,1
+3,,109,Super Miere MP Potion,0,0,109,1
+4,146,88,Knight's Adventure Suit,0,0,88,1
 4,,89,Hunter's Adventure Suit,0,0,89,1
 4,,91,Magician's Adventure Suit,0,0,91,1
 4,,90,Summoner's Adventure Suit,0,0,90,1
@@ -67,3 +129,113 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 4,,84,Desayer Summoner Set,0,0,84,0
 4,,85,Succubus Segnale Set,0,0,85,0
 4,,86,Frizkhan Bagi Warrior Set,0,0,86,0
+4,,406,Aloken Yukata Set,0,0,406,1
+4,,444,Aloken Horror Set,0,0,444,1
+4,,427,Aloken Polar Bear Set,0,0,427,1
+4,,428,Aloken Santa Set,0,0,428,1
+4,,417,Aloken Premium Set,0,0,417,1
+4,,247,New Aloken Adventurer,0,0,247,1
+4,,205,Aloken Bad School Girl,0,0,205,1
+4,,192,Aloken School Uniform,0,0,192,1
+4,,178,New Aloken Swimsuit,0,0,178,1
+4,,125,Aloken Adventure Suit,0,0,125,1
+4,,126,Aloken Occasion,0,0,126,1
+4,,129,Ashenshiler Aloken Set,0,0,129,1
+4,,127,Aloken Swimming Suit,0,0,127,1
+4,,128,Rose Aloken Set,0,0,128,1
+4,,410,Dark Wizard Yakuta Set,0,0,410,1
+4,,420,Dark Wizard Premium Set,0,0,420,1
+4,,422,Dark Wizard Formal Set,0,0,422,1
+4,,424,Dark Wizard Belteine Set,0,0,424,1
+4,,407,Concerra Yakuta Set,0,0,407,1
+4,,445,Concerra Horror Set,0,0,445,1
+4,,418,Concerra Premium Set,0,0,418,1
+4,,293,New Conserra SwimSuit,0,0,293,1
+4,,295,Conserra evening gown,0,0,295,1
+4,,287,New Conserra Adventurer,0,0,287,1
+4,,408,Segeuriper Yakuta Set,0,0,408,1
+4,,446,Segeuriper Horror Set,0,0,446,1
+4,,419,Segeuriper Premium Set,0,0,419,1
+4,,294,New Segeuriper SwimSuit,0,0,294,1
+4,,296,Segeuriper dress suit,0,0,296,1
+4,,288,New Segeuriper Adventurer,0,0,288,1
+4,,409,Half Warrior Yakuta Set,0,0,409,1
+4,,421,Half Warrior Premium Set,0,0,421,1
+4,,423,Half Warrior Formal Set,0,0,423,1
+4,,425,Half Warrior Belteine Set,0,0,425,1
+4,,462,Soccer Costume,0,0,462,1
+4,,461,Tattoo Costume,0,0,461,1
+4,,459,Paladin Costume,0,0,459,1
+4,,460,Pirate Costume,0,0,460,1
+4,,213,Wedding Costumes,0,0,213,1
+4,,436,Templar Male Set,0,0,436,1
+4,,437,Templar Female Set,0,0,437,1
+4,,472,Dragon Knight Premium,0,0,472,1
+4,,471,Dragon Knight Horror,0,0,471,1
+4,,473,Dragon Knight Swimsuit,0,0,473,1
+4,,465,Dragon Knight Formal,0,0,465,1
+4,,400,Knight Yakuta Set,0,0,400,1
+4,,401,Hunter Yakuta Set,0,0,401,1
+4,,402,Magician Yakuta Set,0,0,402,1
+4,,403,Summoner Yakuta Set,0,0,403,1
+4,,404,Segnale Yakuta Set,0,0,404,1
+4,,405,Warrior Yakuta Set,0,0,405,1
+4,,438,Knight Horror Set,0,0,438,1
+4,,439,Hunter Horror Set,0,0,439,1
+4,,440,Magician Horror Set,0,0,440,1
+4,,441,Summoner Horror Set,0,0,441,1
+4,,442,Segnale Horror Set,0,0,442,1
+4,,443,Warrior Horror Set,0,0,443,1
+4,,503,Aloken Horror Set,0,0,503,1
+4,,504,Polar Bear Set,0,0,504,1
+4,,505,Santa Set,0,0,505,1
+4,,411,Knight Premium Set,0,0,411,1
+4,,412,Hunter Premium Set,0,0,412,1
+4,,413,Magician Premium Set,0,0,413,1
+4,,414,Summoner Premium Set,0,0,414,1
+4,,415,Segnale Premium Set,0,0,415,1
+4,,416,Warrior Premium Set,0,0,416,1
+4,,506,Aloken Premium Set,0,0,506,1
+4,,507,Concerra Premium Set,0,0,507,1
+4,,508,Segeuriper Premium Set,0,0,508,1
+4,,509,Half Warrior Belteine Set,0,0,509,1
+4,,241,New Knight Adventurer,0,0,241,1
+4,,242,New Hunter Adventurer,0,0,242,1
+4,,243,New Magician Adventurer,0,0,243,1
+4,,244,New Summoner Adventurer,0,0,244,1
+4,,245,New Segnale Adventurer,0,0,245,1
+4,,246,New Bagi Adventurer,0,0,246,1
+4,,210,Knight Bad School Boy,0,0,210,1
+4,,206,Hunter Bad School Girl,0,0,206,1
+4,,208,Magician Bad School Girl,0,0,208,1
+4,,209,Summoner Bad School Boy,0,0,209,1
+4,,207,Segnale Bad School Girl,0,0,207,1
+4,,211,Bagi Bad School Boy,0,0,211,1
+4,,197,Knight School Uniform,0,0,197,1
+4,,193,Hunter School Uniform,0,0,193,1
+4,,195,Magician School Uniform,0,0,195,1
+4,,196,Summoner School Uniform,0,0,196,1
+4,,194,Segnale School Uniform,0,0,194,1
+4,,198,Bagi School Uniform,0,0,198,1
+4,,183,New Knight Swimsuit,0,0,183,1
+4,,179,New Hunter Swimsuit,0,0,179,1
+4,,181,New Magician Swimsuit,0,0,181,1
+4,,182,New Summoner Swimsuit,0,0,182,1
+4,,180,New Segnale Swimsuit,0,0,180,1
+4,,184,New Bagi Swimsuit,0,0,184,1
+4,,219,Male Bunny Rabbit,0,0,219,1
+4,,218,Female Bunny Rabbit,0,0,218,1
+4,,327,Emblem Effects,0,0,327,1
+4,,458,Dragon Wings,0,0,458,1
+4,,457,Bag Wings,0,0,457,1
+4,,221,Thorned Wings,0,0,221,1
+4,,455,Soul Wings,0,0,455,1
+4,,429,Carnival Wings,0,0,429,1
+4,,430,Wings of Fate,0,0,430,1
+4,,431,Sword Master's Wings,0,0,431,1
+4,,432,Wings of Vampire,0,0,432,1
+4,,433,Wings of Protection,0,0,433,1
+4,,447,Inferno Wings,0,0,447,1
+4,,448,Lust Wings,0,0,448,1
+4,,449,Delirious Wings,0,0,449,1
+4,,450,Angelic Wings,0,0,450,1

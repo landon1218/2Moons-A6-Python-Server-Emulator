@@ -9,9 +9,9 @@ PCClassFlag,ARC
 Target,1 4
 AvailFlag,1
 IconIndex,244
-IconPosX,3
-IconPosY,4
-IconTabIndex,1
+IconPosX,2
+IconPosY,3
+IconTabIndex,3
 Description,보우/크로스보우\ 화살 또는 볼트에 폭발의 힘을 달아\발사한다. 명중 시 주위에 있던 다른 적들도\타격을 받을 정도로 놀라운 힘을 발휘한다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,1 4
 AvailFlag,1
 IconIndex,164
-IconPosX,2
-IconPosY,3
-IconTabIndex,3
+IconPosX,0
+IconPosY,6
+IconTabIndex,2
 Description,제노 사이드
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

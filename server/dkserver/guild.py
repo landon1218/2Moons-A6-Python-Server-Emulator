@@ -9,6 +9,7 @@ import csv, logging, os, struct
 
 from . import items as I
 from .pcdata import shown_name, strip_tag
+from .square import client_map
 
 log = logging.getLogger("guild")
 
@@ -138,9 +139,9 @@ def _has_perm(g, member, bit=0):
 
 # ---- packet builders (all offsets verified against FUN_00733420) ----
 
-def pkt_guild_info(g):
-    """S->C 0x11000005 (FUN_007306b0): full guild info + mark_bg/mark_icon/mark_effect."""
-    body = bytearray(0x240)
+def pkt_guild_info(g, siege=0):
+    """S->C 0x11000005 (FUN_007306b0): full guild info + mark_bg/mark_icon/mark_effect; +0x241 u8 the guild's part in the siege (siege.py)."""
+    body = bytearray(0x248); body[0x241] = siege
     body[0x08:0x208] = _enc(g.get("notice", ""), 0x200)
     body[0x208:0x229] = _enc(g.get("name", ""), 0x21)
     struct.pack_into("<HIHHH", body, 0x22a,
@@ -177,7 +178,7 @@ def pkt_guild_members(g):
 def pkt_member_status(name, map_id, lv, cls):
     """S->C 0x11030003 (login) / 0x11030005 (silent info update): +0x08 map, +0x0a lv, +0x0e cls, +0x12 name[25]."""
     body = bytearray(0x2c)
-    struct.pack_into("<H", body, 0x08, int(map_id) & 0xFFFF)
+    struct.pack_into("<H", body, 0x08, client_map(int(map_id)) & 0xFFFF)
     body[0x0a] = int(lv) & 0xFF
     body[0x0e] = int(cls) & 0xFF
     body[0x12:0x2b] = _enc(name, 25)
@@ -316,7 +317,7 @@ class GuildMixin:
 
     def send_guild_state(self, g):
         """Send complete guild state to this session (0x11000005, 6, 7, online statuses, 8)."""
-        self.send(0x11000005, pkt_guild_info(g))
+        self.send(0x11000005, pkt_guild_info(g, self.server.siege.state(g["id"])))
         self.send(0x11000006, pkt_guild_ranks(g))
         self.send(0x11000007, pkt_guild_members(g))
         for s in self._guild_online_sessions(g["id"]):
@@ -463,6 +464,7 @@ class GuildMixin:
         # S->C 0x09000001: +0x00 u32 cost_dil (deducted by client FUN_008275e0), +0x08 u8 res=0
         self.send(0x09000001, struct.pack("<IIB", cost, 0, 0) + bytes(7))
         self.send_guild_state(g)
+        self.server.siege.welcome(self)             # the new guild's part in the siege
         self.broadcast_look()
 
     # ---- disband guild (C->S 0x11010000 -> S->C 0x11010001) ----
@@ -680,6 +682,7 @@ class GuildMixin:
                               pkt_member_status(_sn(self), ch["map"], ch["level"], ch["cls"]),
                               exclude=self)
         self.send_guild_state(g)
+        self.server.siege.welcome(self)             # the new guild's part in the siege
         self.broadcast_look()
 
     # ---- leave / kick / member rank / delegate ----
@@ -843,7 +846,7 @@ class GuildMixin:
         g["points"] = int(g.get("points", 0)) + pts
         self.server.db.save_guild(g)
         self.send(0x09030001, struct.pack("<iII", 0, 0, pts) + bytes(4))
-        self._guild_broadcast(g["id"], 0x11000005, pkt_guild_info(g))
+        self._guild_broadcast(g["id"], 0x11000005, pkt_guild_info(g, self.server.siege.state(g["id"])))
         self._guild_broadcast(g["id"], 0x11000008, bytes(16))
 
     async def on_guild_level_up(self, p, f8):
@@ -866,6 +869,6 @@ class GuildMixin:
         self.server.db.save_guild(g)
         log.info("%s leveled guild '%s' to level %d", ch["name"], g["name"], g["level"])
         self.send(0x09030003, struct.pack("<i", 0) + bytes(12))
-        self._guild_broadcast(g["id"], 0x11000005, pkt_guild_info(g))
+        self._guild_broadcast(g["id"], 0x11000005, pkt_guild_info(g, self.server.siege.state(g["id"])))
         self._guild_broadcast(g["id"], 0x11000008, bytes(16))
         self._broadcast_guild_looks(g["id"])

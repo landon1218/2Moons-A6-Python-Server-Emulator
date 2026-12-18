@@ -6,15 +6,12 @@
 103,BGM\bgm_charselect.mp3,2000,0,1000,0,소환사 선택맵
 104,BGM\bgm_charselect.mp3,2000,0,1000,0,세그 선택맵
 106,BGM\bgm_charselect.mp3,2000,0,1000,0,바기 선택맵
-
 1000,BGM\fishing.mp3,1000,0,500,0,낚시 시작
 1001,BGM\fishing2.mp3,1000,0,500,0,낚시 파이팅
-
 1200,BGM\PvP_accept.mp3,2400,1,0,0,PVP 수락
 1201,BGM\PvP_start.mp3,2220,1,0,0,Battle 시작
 1202,BGM\PvP_defeat.mp3,3740,1,0,0,PVP Lose
 1203,BGM\PvP_victory.mp3,3080,1,0,0,PVP Win
-
 0,BGM\Field_03.mp3,2000,1,0,1
 0,BGM\Battle_03.mp3,2000,1,0,1
 1,BGM\Battle_01.mp3,2000,1,0,1
@@ -144,7 +141,6 @@
 47,BGM\Field_05.mp3,2000,1,0,1
 47,BGM\Field_08.mp3,2000,1,0,1
 47,BGM\Dungeon_04.mp3,2000,1,0,1
-
 2000,BGM\Battle_04.mp3,2000,1,0,1
 2001,BGM\Battle_02.mp3,2000,1,0,1
 2002,BGM\Karon.mp3,2000,1,0,1
@@ -158,3 +154,93 @@
 3002,BGM\Field_14.mp3,2000,1,2000,1,데드 프론트 요새
 3003,BGM\Boss_01.mp3,2000,1,2000,1,데드 프론트 보스
 3004,BGM\Battle_04.mp3,2000,1,2000,1,데드 프론트 대전
+108,BGM\bgm_charselect.mp3,2000,0,1000,0,기사 선택맵
+109,BGM\bgm_charselect.mp3,2000,0,1000,0,마법사 선택맵
+110,BGM\bgm_charselect.mp3,2000,0,1000,0,소환사 선택맵
+111,BGM\bgm_charselect.mp3,2000,0,1000,0,세그 선택맵
+112,BGM\bgm_charselect.mp3,2000,0,1000,0,바기 선택맵
+48,BGM\Dungeon_04.mp3,2000,1,0,1,
+49,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+50,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+51,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+52,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+53,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+54,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+55,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+56,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+57,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+58,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+59,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+63,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+64,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+65,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+66,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+67,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+68,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+69,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+76,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+85,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+86,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+87,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+88,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+89,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+90,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+91,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+92,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+93,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+94,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+95,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+96,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+97,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+98,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+99,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+130,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+131,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+132,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+133,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+134,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+135,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+136,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+137,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+138,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+139,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+140,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+141,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+142,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+143,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+144,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+145,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+146,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+147,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+148,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+149,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+150,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+151,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+152,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+156,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+157,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+158,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+159,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+162,BGM\BGM_Silent_02.mp3,2000,1,0,1,
+163,BGM\battle_09.mp3,2000,1,0,1,
+164,BGM\battle_10.mp3,2000,1,0,1,
+165,BGM\Field_27.mp3,2000,1,0,1,
+166,BGM\Field_12.mp3,2000,1,0,1,
+167,BGM\battle_09.mp3,2000,1,0,1,
+168,BGM\battle_09.mp3,2000,1,0,1,
+169,BGM\Field_25.mp3,2000,1,0,1,
+170,BGM\battle_09.mp3,2000,1,0,1,
+171,BGM\battle_09.mp3,2000,1,0,1,
+172,BGM\battle_09.mp3,2000,1,0,1,
+173,BGM\battle_09.mp3,2000,1,0,1,
+174,BGM\battle_09.mp3,2000,1,0,1,
+176,BGM\battle_09.mp3,2000,1,0,1,
+177,BGM\battle_09.mp3,2000,1,0,1,
+180,BGM\Dungeon_06.mp3,2000,1,0,1,
+181,BGM\Dungeon_07.mp3,2000,1,0,1,
+182,BGM\Field_23.mp3,2000,1,0,1,
+183,BGM\Field_25.mp3,2000,1,0,1,
+184,BGM\Boss_02.mp3,2000,1,0,1,
+533,BGM\BGM_Silent_01.mp3,2000,1,0,1,
+544,BGM\BGM_Silent_01.mp3,2000,1,0,1,
+545,BGM\BGM_Silent_01.mp3,2000,1,0,1,

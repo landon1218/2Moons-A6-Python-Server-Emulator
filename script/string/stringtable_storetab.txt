@@ -274,6 +274,211 @@ code 943
 or higher
 }
 
+code 200
+{
+Trans-Up
+}
+
+code 220
+{
+Protection
+}
+
+code 230
+{
+Destruct
+}
+
+code 240
+{
+Dual
+}
+
+code 250
+{
+Honor
+}
+
+code 760
+{
+Spear
+}
+
+code 770
+{
+Guardarm
+}
+
+code 780
+{
+Spell
+}
+
+code 790
+{
+Knight
+}
+
+code 791
+{
+Summoner
+}
+
+code 792
+{
+Warrior
+}
+
+code 793
+{
+Hunter
+}
+
+code 794
+{
+Magician
+}
+
+code 795
+{
+Segnale
+}
+
+code 796
+{
+Aloken
+}
+
+code 481
+{
+Falchion
+}
+
+code 482
+{
+Katar
+}
+
+code 661
+{
+Weapons
+}
+
+code 691
+{
+Dual Blade
+}
+
+code 701
+{
+Scythe
+}
+
+code 935
+{
+Wings
+}
+
+code 1100
+{
+Rule
+}
+
+code 1101
+{
+Shadow Krie
+}
+
+code 1102
+{
+Transformation
+}
+
+code 1103
+{
+Summon
+}
+
+code 1104
+{
+Heal
+}
+
+code 1105
+{
+Curse
+}
+
+code 1106
+{
+Scythe
+}
+
+code 1107
+{
+Energy
+}
+
+code 1108
+{
+Destruction
+}
+
+code 1109
+{
+Pain
+}
+
+code 1110
+{
+Falchion
+}
+
+code 1111
+{
+Katar
+}
+
+code 1112
+{
+Fury
+}
+
+code 210
+{
+Accessory
+}
+
+code 211
+{
+Misc.
+}
+
+code 212
+{
+Gear
+}
+
+code 213
+{
+Skills 170
+}
+
+code 214
+{
+Skills 180
+}
+
+code 1202
+{
+Supply
+}
+
+code 1903
+{
+Weapon
+}
+
 </cate>
 
 <cate> 2003

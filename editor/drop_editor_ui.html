@@ -92,6 +92,9 @@
             <label class="fld">Walk Speed<input id="m-walk" type="number" step="0.1"></label>
             <label class="fld">Run Speed<input id="m-run" type="number" step="0.1"></label>
             <label class="fld">Max Drop Sets<input id="m-maxsets" type="number"></label>
+            <label class="fld">Gear with options %<input id="m-option_chance" type="number" step="0.1" min="0" max="100"></label>
+            <label class="fld">Gear with sockets %<input id="m-socket_chance" type="number" step="0.1" min="0" max="100"></label>
+            <label class="fld">Gear with both %<input id="m-both_chance" type="number" step="0.1" min="0" max="100"></label>
           </div>
         </div>
       </div>
@@ -449,6 +452,10 @@ async function selectMonster(id) {
   document.getElementById("m-walk").value = m.walk;
   document.getElementById("m-run").value = m.run;
   document.getElementById("m-maxsets").value = m.max_sets;
+  for (const k of GEAR_KEYS) {                       // blank = the server-wide chance, shown as the placeholder
+    const el = document.getElementById("m-" + k);
+    el.value = m.gear[k] ?? ""; el.placeholder = "global: " + m.gear_default[k];
+  }
   renderMonDrops();
   viewers.mon.load(await api("/api/3d/monster/" + id));
   loadMonsters();
@@ -471,6 +478,7 @@ async function previewMonItem(iid, nm) {
   document.getElementById("mon-item-lbl").textContent = `#${iid} ${nm}`;
   viewers.monItem.load(await api("/api/3d/item/" + iid));
 }
+const GEAR_KEYS = ["option_chance", "socket_chance", "both_chance"];
 async function saveMonster() {
   if (!curMon) return;
   const body = {
@@ -484,6 +492,7 @@ async function saveMonster() {
     run: +document.getElementById("m-run").value,
     max_sets: +document.getElementById("m-maxsets").value,
     drops: curMon.drops,
+    gear: Object.fromEntries(GEAR_KEYS.map(k => [k, document.getElementById("m-" + k).value])),
   };
   const r = await api("/api/monster/" + curMon.id, body);
   toast(r.ok ? "Saved monster.csv!" : "Save failed", !r.ok);

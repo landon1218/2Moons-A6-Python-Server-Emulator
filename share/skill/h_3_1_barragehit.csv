@@ -9,8 +9,8 @@ PCClassFlag,SEG
 Target,4
 AvailFlag,1
 IconIndex,924
-IconPosX,2
-IconPosY,1
+IconPosX,1
+IconPosY,2
 IconTabIndex,3
 Description,블러드 윕\ 블러드 윕을 사용해 적을 빠르게 연타한다. \ 스킬레벨에 따라 연타 횟수가 늘어난다.(물리공격)
 ActionType,PREPARE

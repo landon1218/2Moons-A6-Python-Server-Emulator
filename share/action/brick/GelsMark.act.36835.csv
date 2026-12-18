@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36835,,,,,,,,,,,,,
+Skeleton,Monsters\Gelsmark.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\Brick_Gelsmark\Brick\Gelsmark_stand.anim,1,1,1,0,0,0,0,0,0,0,0
+0,CLOSEBRICK,0,Brick\Brick_Gelsmark\Brick\Gelsmark_stand.anim,1,1,1,0,0,0,0,0,0,133,0
+0,DEAD,0,Brick\Brick_Gelsmark\Brick\Gelsmark_die.anim,1,1,2,0,0,0,0,0,0,134,0

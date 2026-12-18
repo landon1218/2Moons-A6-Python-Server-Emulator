@@ -2334,21 +2334,21 @@ would be good. Got that?
 
 code 12000 #dialogue if item is lost (Master)
 {
-Oh, for gods sake. You really are a raw one, aren't
-you?
+Oh, for gods sake. You really are a raw one,
+aren't you?
 
 Listen, I can't say I'm impressed, but I guess I'll
 have to wait a little longer before I see my
 precious bows again. Hopefully, they are safe,
-because if anything happens to them, I'm going to
-take it out of you.
+because if anything happens to them, I'm going
+to take it out of you.
 
 Now get lost.
 
-<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
-written in blue</color> <color=fdb602> in the list of "Quests in
-Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
-to start the quest over. )</color>
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"</color>
+<color=fdb602>written in blue</color> <color=fdb602> in the list of "Quests in Progress"</color> <color=fdb602></color>
+<color=fdb602>Press "Give up" button on the botom</color> <color=fdb602> to start the</color>
+<color=fdb602>quest over. )</color>
 
 }
 
@@ -2657,14 +2657,14 @@ By the great, burning balls of Abaddon, I am
 wroth.
 
 Hey, not a bad speech, eh? Sh*t happens, I
-suppose. I guess we can forget this happened, but
-please be careful not to make this kind of mistake
-ever again.
+suppose. I guess we can forget this happened,
+but please be careful not to make this kind of
+mistake ever again.
 
-<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
-written in blue</color> <color=fdb602> in the list of "Quests in
-Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
-to start the quest over. )</color>
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"</color>
+<color=fdb602>written in blue</color> <color=fdb602> in the list of "Quests in Progress"</color> <color=fdb602></color>
+<color=fdb602>Press "Give up" button on the botom</color> <color=fdb602> to start the</color>
+<color=fdb602>quest over. )</color>
 
 }
 
@@ -2996,15 +2996,15 @@ nothing? Did you try to summon them? No?
 
 I give up. You're obviously less skilled than even I
 thought. No matter. Perhaps there's another
-profession awaiting you. Think about it. And if you
-ever do an errand for me again, be sure you do not
-fail. I have only so much patience, desite years of
-meditation and training.
+profession awaiting you. Think about it. And if
+you ever do an errand for me again, be sure you
+do not fail. I have only so much patience, desite
+years of meditation and training.
 
-<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
-written in blue</color> <color=fdb602> in the list of "Quests in
-Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
-to start the quest over. )</color>
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"</color>
+<color=fdb602>written in blue</color> <color=fdb602> in the list of "Quests in Progress"</color> <color=fdb602></color>
+<color=fdb602>Press "Give up" button on the botom</color> <color=fdb602> to start the</color>
+<color=fdb602>quest over. )</color>
 
 }
 
@@ -3133,17 +3133,16 @@ You think, "Someday I might need this." Well,
 that's what we're here for. If someday comes,
 your crap will be where you left it.
 
-Hey. I'm glad we has this little chat. You seem
-like a decent sort, so I would like to ask for a
-favor.
+Hey. I'm glad we has this little chat. You seem like
+a decent sort, so I would like to ask for a favor.
 
 Ah, and I would also ask a favor. Please listen.
 
 Ah, and I would also ask for your favor. It seems
 like <color=fdb602>Daisy</color>, who is at South from here, is a little
-depressed. I wonder what happened to her. If you
-have time, could you go up to her and ask what
-happened?
+depressed. I wonder what happened to her. If
+you have time, could you go up to her and ask
+what happened?
 
 <color=fdb602>Daisy</color> is selling <color=fdb602>Summoner's weapon</color> on the
 Southern area of outer castle. You'll see her soon
@@ -3315,10 +3314,11 @@ keys. Yes?
 
 code 12000 #dialogue if item is lost (Master)
 {
-You disappoint me, my dear. You have an unfocused
-smell about you. What were you thinking? Really,
-my sweet, you must do better. I cannot have you
-running around losing other people's possessions.
+You disappoint me, my dear. You have an
+unfocused smell about you. What were you
+thinking? Really, my sweet, you must do better. I
+cannot have you running around losing other
+people's possessions.
 
 Well, I will forgive you. Come closer and let's
 make up. What do you say? Ha ha. It's hard to
@@ -3326,10 +3326,10 @@ stay angry with you. You have the cutest frown
 on your face. Let's forget all about it, all right?
 Holde will have to manage his own affairs.
 
-<color=fdb602>( Press the Q key, and click on "Lost Stash Key"
-written in blue</color> <color=fdb602> in the list of "Quests in
-Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
-to start the quest over. )</color>
+<color=fdb602>( Press the Q key, and click on "Lost Stash Key"</color>
+<color=fdb602>written in blue</color> <color=fdb602> in the list of "Quests in Progress"</color> <color=fdb602></color>
+<color=fdb602>Press "Give up" button on the botom</color> <color=fdb602> to start the</color>
+<color=fdb602>quest over. )</color>
 
 }
 
@@ -3760,16 +3760,15 @@ You think, "Someday I might need this." Well,
 that's what we're here for. If someday comes,
 your crap will be where you left it.
 
-Hey. I'm glad we has this little chat. You seem
-like a decent sort, so I would like to ask for a
-favor.
+Hey. I'm glad we has this little chat. You seem like
+a decent sort, so I would like to ask for a favor.
 
 Ah, and I would also ask a favor. Please listen.
 
 Ah, and I would also ask for your favor. It seems
 like <color=fdb602>Tatiana</color>, who is at West from here, is a little
-depressed. I wonder what happened to her. If you
-have time, could you go to her and ask what
+depressed. I wonder what happened to her. If
+you have time, could you go to her and ask what
 happened?
 
 <color=fdb602>Tatiana</color> is selling <color=fdb602>Warrior's weapon</color> on the
@@ -3951,22 +3950,22 @@ Now get cracking.
 
 code 12000 #dialogue if item is lost
 {
-What! You've lost the sword? How could you be so
-reckless with this precious item? You amaze me.
-Is it possible that anyone is so careless?
+What! You've lost the sword? How could you be
+so reckless with this precious item? You amaze
+me. Is it possible that anyone is so careless?
 
 How in Trieste's name do you lose a sword? It's
-not a small trinket. That I could understand, but
-a full battle sword?
+not a small trinket. That I could understand, but a
+full battle sword?
 
 You have some explaining to do. And if I ever
 entrust you with another errand, be sure not to
 fail. I would not want to be you if you did.
 
-<color=fdb602>( Press the Q key, and click on "Broken Sword"
-written in blue</color> <color=fdb602> in the list of "Quests in
-Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
-to start the quest over. )</color>
+<color=fdb602>( Press the Q key, and click on "Broken Sword"</color>
+<color=fdb602>written in blue</color> <color=fdb602> in the list of "Quests in Progress"</color> <color=fdb602></color>
+<color=fdb602>Press "Give up" button on the botom</color> <color=fdb602> to start the</color>
+<color=fdb602>quest over. )</color>
 
 }
 
@@ -3992,8 +3991,8 @@ code 15000 #dialogue in the middle
 {
 Ah! The Skill Master wants me to repair this
 sword? I can do the job. Easy. This is nothing
-compared with fortifying an item. Ah, do you know
-about fortifying weapons and armor?
+compared with fortifying an item. Ah, do you
+know about fortifying weapons and armor?
 
 Once you fortify an item, you are able to
 maximize its abilities. However, fortification is a
@@ -4016,19 +4015,19 @@ You have my attention. Tell me more.
 code 16000 #function description dialogue 1
 {
 Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
-order to upgrade, you need an item called <color=fdb602>Argate</color>.
-Argates contain power that can make items
-stronger, both weapons and armor.
+order to upgrade, you need an item called
+<color=fdb602>Argate</color>. Argates contain power that can make
+items stronger, both weapons and armor.
 
 There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
-<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
-Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
-is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level</color>
+<color=fdb602>3</color>, Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and
+Gold is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
 
 Because the strength stored on each Argate is
 different, you cannot use Silver or Gold Argates
-to upgrade an item that has never been upgraded
-before.
+to upgrade an item that has never been
+upgraded before.
 
 
 }
@@ -4327,19 +4326,19 @@ You have my attention. Tell me more.
 code 16000 #function description dialogue 1
 {
 Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
-order to upgrade, you need an item called <color=fdb602>Argate</color>.
-Argates contain power that can make items
-stronger, both weapons and armor.
+order to upgrade, you need an item called
+<color=fdb602>Argate</color>. Argates contain power that can make
+items stronger, both weapons and armor.
 
 There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
-<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
-Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
-is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level</color>
+<color=fdb602>3</color>, Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and
+Gold is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
 
 Because the strength stored on each Argate is
 different, you cannot use Silver or Gold Argates
-to upgrade an item that has never been upgraded
-before.
+to upgrade an item that has never been
+upgraded before.
 
 
 }
@@ -4400,8 +4399,9 @@ If you want to know about weapons or armor,
 there is someone more suitable for that.
 
 Let's see... since you are a Hunter, visit Audrey
-and talk to her. She should be very knowledgeable
-about Hunter's equipment. Well, good-bye.
+and talk to her. She should be very
+knowledgeable about Hunter's equipment. Well,
+good-bye.
 
 
 }
@@ -4617,10 +4617,10 @@ to start the quest over. )</color>
 
 code 15000 #dialogue in the middle
 {
-Ah! The Skill Master wants me to repair this
-staff? I can do the job. Easy. This is nothing
-compared with fortifying an item. Ah, do you know
-about fortifying weapons and armor?
+Ah! The Skill Master wants me to repair this staff?
+I can do the job. Easy. This is nothing compared
+with fortifying an item. Ah, do you know about
+fortifying weapons and armor?
 
 Once you fortify an item, you are able to
 maximize its abilities. However, fortification is a
@@ -4643,19 +4643,19 @@ You have my attention. Tell me more.
 code 16000 #function description dialogue 1
 {
 Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
-order to upgrade, you need an item called <color=fdb602>Argate</color>.
-Argates contain power that can make items
-stronger, both weapons and armor.
+order to upgrade, you need an item called
+<color=fdb602>Argate</color>. Argates contain power that can make
+items stronger, both weapons and armor.
 
 There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
-<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
-Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
-is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level</color>
+<color=fdb602>3</color>, Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and
+Gold is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
 
 Because the strength stored on each Argate is
 different, you cannot use Silver or Gold Argates
-to upgrade an item that has never been upgraded
-before.
+to upgrade an item that has never been
+upgraded before.
 
 
 }
@@ -4716,8 +4716,9 @@ If you want to know about weapons or armor,
 there is someone more suitable for that.
 
 Let's see... since you are a Magician, visit Katie
-and talk to her. She should be very knowledgeable
-about Magician's equipment. Well, good-bye.
+and talk to her. She should be very
+knowledgeable about Magician's equipment. Well,
+good-bye.
 
 
 }
@@ -4942,8 +4943,8 @@ code 15000 #dialogue in the middle
 {
 Ah! The Skill Master wants me to repair these
 swords? I can do the job. Easy. This is nothing
-compared with fortifying an item. Ah, do you know
-about fortifying weapons and armor?
+compared with fortifying an item. Ah, do you
+know about fortifying weapons and armor?
 
 Once you fortify an item, you are able to
 maximize its abilities. However, fortification is a
@@ -4966,19 +4967,19 @@ You have my attention. Tell me more.
 code 16000 #function description dialogue 1
 {
 Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
-order to upgrade, you need an item called <color=fdb602>Argate</color>.
-Argates contain power that can make items
-stronger, both weapons and armor.
+order to upgrade, you need an item called
+<color=fdb602>Argate</color>. Argates contain power that can make
+items stronger, both weapons and armor.
 
 There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
-<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
-Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
-is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level</color>
+<color=fdb602>3</color>, Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and
+Gold is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
 
 Because the strength stored on each Argate is
 different, you cannot use Silver or Gold Argates
-to upgrade an item that has never been upgraded
-before.
+to upgrade an item that has never been
+upgraded before.
 
 
 }
@@ -5040,8 +5041,8 @@ there is someone more suitable for that.
 
 Let's see... since you are a Summoner, visit
 Isabelle and talk to her. She should be very
-knowledgeable about Summoner's equipment. Well,
-good-bye.
+knowledgeable about Summoner's equipment.
+Well, good-bye.
 
 
 }
@@ -5244,28 +5245,28 @@ close you are to permanent disfiguring. How
 intolerable. Perfectly intolerable.
 
 Ah well. Nobody would dare steal my blood whip.
-They know what would happen if they get caught.
-It is sure to turn up, despite your utter
+They know what would happen if they get
+caught. It is sure to turn up, despite your utter
 carelessness.
 
 I will give you this - you have managed to lose
 something that would seem very difficult to lose.
-Were you beset upon by bandits or hypnotized and
-violated against your will? Is there any story to
-explain your idiocy.
+Were you beset upon by bandits or hypnotized
+and violated against your will? Is there any story
+to explain your idiocy.
 
-Oh... but there's no point in berating you, is there
-my dear? Come closer and let me feel your
+Oh... but there's no point in berating you, is
+there my dear? Come closer and let me feel your
 warmth. It will cure my wrath and sooth my soul.
 
 But listen carefully. If ever entrust you with
 another errand, be sure not to fail. I would not
 want to be you if you did.
 
-<color=fdb602>( Press the Q key, and click on "Broken Sword"
-written in blue</color> <color=fdb602> in the list of "Quests in
-Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
-to start the quest over. )</color>
+<color=fdb602>( Press the Q key, and click on "Broken Sword"</color>
+<color=fdb602>written in blue</color> <color=fdb602> in the list of "Quests in Progress"</color> <color=fdb602></color>
+<color=fdb602>Press "Give up" button on the botom</color> <color=fdb602> to start the</color>
+<color=fdb602>quest over. )</color>
 
 }
 
@@ -5289,10 +5290,10 @@ to start the quest over. )</color>
 
 code 15000 #dialogue in the middle
 {
-Ah! The Skill Master wants me to repair this
-whip? I can do the job. Easy. This is nothing
-compared with fortifying an item. Ah, do you know
-about fortifying weapons and armor?
+Ah! The Skill Master wants me to repair this whip?
+I can do the job. Easy. This is nothing compared
+with fortifying an item. Ah, do you know about
+fortifying weapons and armor?
 
 Once you fortify an item, you are able to
 maximize its abilities. However, fortification is a
@@ -5315,19 +5316,19 @@ You have my attention. Tell me more.
 code 16000 #function description dialogue 1
 {
 Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
-order to upgrade, you need an item called <color=fdb602>Argate</color>.
-Argates contain power that can make items
-stronger, both weapons and armor.
+order to upgrade, you need an item called
+<color=fdb602>Argate</color>. Argates contain power that can make
+items stronger, both weapons and armor.
 
 There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
-<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
-Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
-is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level</color>
+<color=fdb602>3</color>, Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and
+Gold is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
 
 Because the strength stored on each Argate is
 different, you cannot use Silver or Gold Argates
-to upgrade an item that has never been upgraded
-before.
+to upgrade an item that has never been
+upgraded before.
 
 
 }
@@ -5387,9 +5388,10 @@ code 21000 #Final dialogue
 If you want to know about weapons or armor,
 there is someone more suitable for that.
 
-Let's see... since you are a Segnale, visit Anais and
-talk to her. She should be very knowledgeable
-about Segnale's equipment. Well, good-bye.
+Let's see... since you are a Segnale, visit Anais
+and talk to her. She should be very
+knowledgeable about Segnale's equipment. Well,
+good-bye.
 
 
 }
@@ -5568,26 +5570,26 @@ Now bang, bang... you're on your way. Right?.
 
 code 12000 #dialogue if item is lost
 {
-What! You've lost my favorite Kochab? You will die
-a horrible death. No, you have gone too far, and
-there is no excuse. How could you have lost such a
-magnificent weapon. Are you brain damaged? Did
-you fight off 100 lizardmen, only to drop my
-Kochab in the fray? What possible excuse could
-you offer me?
+What! You've lost my favorite Kochab? You will
+die a horrible death. No, you have gone too far,
+and there is no excuse. How could you have lost
+such a magnificent weapon. Are you brain
+damaged? Did you fight off 100 lizardmen, only to
+drop my Kochab in the fray? What possible
+excuse could you offer me?
 
 Nevermind. Everyone knows whose Kochab it is,
-and nobody will dare to steal them. I will get
-them back, despite your bumbling.
+and nobody will dare to steal them. I will get them
+back, despite your bumbling.
 
 You have some explaining to do. And if I ever
 entrust you with another errand, be sure not to
 fail. I would not want to be you if you did.
 
-<color=fdb602>( Press the Q key, and click on "Broken Sword"
-written in blue</color> <color=fdb602> in the list of "Quests in
-Progress"</color> <color=fdb602> Press "Give up" button on the botom</color> <color=fdb602>
-to start the quest over. )</color>
+<color=fdb602>( Press the Q key, and click on "Broken Sword"</color>
+<color=fdb602>written in blue</color> <color=fdb602> in the list of "Quests in Progress"</color> <color=fdb602></color>
+<color=fdb602>Press "Give up" button on the botom</color> <color=fdb602> to start the</color>
+<color=fdb602>quest over. )</color>
 
 }
 
@@ -5613,8 +5615,8 @@ code 15000 #dialogue in the middle
 {
 Ah! The Skill Master wants me to repair this
 Kochab? I can do the job. Easy. This is nothing
-compared with fortifying an item. Ah, do you know
-about fortifying weapons and armor?
+compared with fortifying an item. Ah, do you
+know about fortifying weapons and armor?
 
 Once you fortify an item, you are able to
 maximize its abilities. However, fortification is a
@@ -5637,19 +5639,19 @@ You have my attention. Tell me more.
 code 16000 #function description dialogue 1
 {
 Any equipment can be upgraded to <color=fdb602>9 levels</color>. In
-order to upgrade, you need an item called <color=fdb602>Argate</color>.
-Argates contain power that can make items
-stronger, both weapons and armor.
+order to upgrade, you need an item called
+<color=fdb602>Argate</color>. Argates contain power that can make
+items stronger, both weapons and armor.
 
 There are 3 kinds of Argates: <color=fdb602>Gold</color>, <color=fdb602>Silver</color>, and
-<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level 3</color>,
-Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and Gold
-is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
+<color=fdb602>Copper</color>. Copper is used for <color=fdb602>level 1</color> through <color=fdb602>level</color>
+<color=fdb602>3</color>, Silver is used for <color=fdb602>level 4</color> through <color=fdb602>level 6</color>, and
+Gold is used for <color=fdb602>level 7</color> through <color=fdb602>level 9.</color>
 
 Because the strength stored on each Argate is
 different, you cannot use Silver or Gold Argates
-to upgrade an item that has never been upgraded
-before.
+to upgrade an item that has never been
+upgraded before.
 
 
 }

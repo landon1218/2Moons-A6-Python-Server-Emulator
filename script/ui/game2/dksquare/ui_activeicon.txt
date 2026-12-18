@@ -1,0 +1,113 @@
+<window>
+name activeicon
+enable true
+visible true
+alwaysontop true
+layer 100
+position inverse inverse
+<panel>
+id pan_grade0
+enable true
+visible false
+layer 90
+rect 100 60 30 30
+position left top
+<image>
+key none
+screen DKSquare
+index 64
+</image>
+</panel>
+<panel>
+id pan_grade1
+enable true
+visible false
+layer 90
+rect 100 60 30 30
+position left top
+<image>
+key none
+screen DKSquare
+index 65
+</image>
+</panel>
+<panel>
+id pan_grade2
+enable true
+visible false
+layer 90
+rect 100 60 30 30
+position left top
+<image>
+key none
+screen DKSquare
+index 66
+</image>
+</panel>
+<panel>
+id pan_grade3
+enable true
+visible false
+layer 90
+rect 100 60 30 30
+position left top
+<image>
+key none
+screen DKSquare
+index 67
+</image>
+</panel>
+<panel>
+id pan_grade4
+enable true
+visible false
+layer 90
+rect 100 60 30 30
+position left top
+<image>
+key none
+screen DKSquare
+index 68
+</image>
+</panel>
+<panel>
+id pan_grade5
+enable true
+visible false
+layer 90
+rect 100 60 30 30
+position left top
+<image>
+key none
+screen DKSquare
+index 69
+</image>
+</panel>
+<panel>
+id pan_grade6
+enable true
+visible false
+layer 90
+rect 100 60 30 30
+position left top
+<image>
+key none
+screen DKSquare
+index 70
+</image>
+</panel>
+<button>
+id btn_active
+enable true
+visible true
+layer 100
+rect 100 60 30 30
+position left top
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+</button>
+</window>

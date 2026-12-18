@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36755,,,,,,,,,,,,,
+Skeleton,Brick\fa_draton_01.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\fa_draton_01\fa_draton_01.anim,1,1,4,0,0,0,0,0,0,70,0
+0,CLOSEBRICK,0,Brick\fa_draton_01\fa_draton_01.anim,1,1,5,0,0,0,0,0,0,69,0
+0,DEAD,0,Brick\fa_draton_01\fa_draton_01.anim,1,1,4,0,0,0,0,0,0,70,0

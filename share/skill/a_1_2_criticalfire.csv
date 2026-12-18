@@ -9,9 +9,9 @@ PCClassFlag,ARC
 Target,0
 AvailFlag,0
 IconIndex,221
-IconPosX,3
+IconPosX,1
 IconPosY,0
-IconTabIndex,1
+IconTabIndex,3
 Description,보우 / 크로스 보우\ 원거리 공격에 대한 집중력을 상승시켜 크리티컬 공격 확률을 높여준다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

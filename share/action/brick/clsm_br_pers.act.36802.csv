@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36802,,,,,,,,,,,,,
+Skeleton,Brick\cl_1stadium_brick_03.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\cl_1stadium_brick_03\cl_1stadium_brick_03_stand.anim,1,1,1,0,0,0,0,0,0,0,0
+0,CLOSEBRICK,0,Brick\cl_1stadium_brick_03\cl_1stadium_brick_03_stand.anim,1,1,1,0,0,0,0,0,0,0,0
+0,DEAD,0,Brick\cl_1stadium_brick_03\cl_1stadium_brick_03_die.anim,1,1,3,0,0,0,0,0,0,113,0

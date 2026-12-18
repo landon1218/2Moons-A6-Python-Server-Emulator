@@ -36,6 +36,12 @@ CLASS_NAMES = {
     3: "Vicious Summoner",
     4: "Segnale",
     5: "Bagi Warrior",
+    6: "Aloken",
+    7: "Dragon Knight",
+    9: "Black Wizard",
+    10: "Concerra Summoner",
+    11: "Segeuriper",
+    12: "Half Bagi",
 }
 
 PRESET_WARPS = [
@@ -405,6 +411,22 @@ class ControlPanelAPI:
         log.info("panel: global banner: %s", text)
         return {"ok": True, "message": "Announcement broadcast to all online players."}
 
+    def get_gear(self):
+        """Gear Drops tab: the settings of gearrolls.py and the names of the monsters with their own chances."""
+        from . import gearrolls
+        from .gamedata import data
+        cfg = gearrolls.config()
+        return {"ok": True, "config": cfg, "path": gearrolls.PATH,
+                "names": {m: (data().monsters.get(int(m)) or {}).get("name", "?") for m in cfg["monsters"]}}
+
+    def search_monsters(self, q, limit=25):
+        from .gamedata import data
+        q = (q or "").strip().lower()
+        mons = data().monsters
+        hits = [mons[int(q)]] if q.isdigit() and int(q) in mons else []
+        hits += [m for m in mons.values() if q in m["name"].lower() and m not in hits]
+        return [{"id": m["idx"], "name": m["name"], "level": m["level"]} for m in hits[:limit]]
+
     def search_items(self, q, limit=25):
         q = (q or "").strip().lower()
         tbl = I.table().items
@@ -486,6 +508,9 @@ class ControlPanelAPI:
         if method == "GET" and path == "/api/characters":
             return 200, "application/json", json.dumps(self.get_characters()).encode()
 
+        if method == "GET" and path == "/api/monsters/search":
+            return 200, "application/json", json.dumps(self.search_monsters(qs.get("q", [""])[0])).encode()
+
         if method == "GET" and path == "/api/items/search":
             q = qs.get("q", [""])[0]
             return 200, "application/json", json.dumps(self.search_items(q)).encode()
@@ -527,6 +552,18 @@ class ControlPanelAPI:
             else:
                 ok, msg = False, "Unknown Dead Front action"
             return 200, "application/json", json.dumps({"ok": ok, "message": msg, "status": df.status()}).encode()
+
+        if method == "GET" and path == "/api/gear":
+            return 200, "application/json", json.dumps(self.get_gear()).encode()
+
+        if method == "POST" and path == "/api/gear":
+            from . import gearrolls
+            try:
+                gearrolls.save(gearrolls.DEFAULTS if body.get("reset") else body.get("config", {}))
+            except ValueError as e:
+                return 400, "application/json", json.dumps({"ok": False, "error": str(e)}).encode()
+            log.info("panel: gear_drops.json %s", "reset" if body.get("reset") else "saved")
+            return 200, "application/json", json.dumps(self.get_gear()).encode()
 
         if method == "GET" and path == "/api/formula":
             from . import formula

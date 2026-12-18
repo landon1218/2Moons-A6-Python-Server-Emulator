@@ -10,7 +10,7 @@ Target,1 4
 AvailFlag,1
 IconIndex,206
 IconPosX,0
-IconPosY,3
+IconPosY,2
 IconTabIndex,1
 Description,보우\ 상계와 이계 그리고 트리에스테 대륙을 뜻하는\세 개의 점과 선으로 이어진 삼각형은 공간과 중력을\한 곳에 모아 수십 개의 화살을 한 자리에 모이게 한다.\다수의 적을 한꺼번에 몰살시킬 수 있는 기술. 
 ActionType,PREPARE

@@ -62,7 +62,7 @@
 		enable		true
 		visible		true
 		layer		60
-		rect		50 62 140 40
+		rect		0 62 232 14
 		multiline	true
 		<title>
 			color		FFFFFFFF

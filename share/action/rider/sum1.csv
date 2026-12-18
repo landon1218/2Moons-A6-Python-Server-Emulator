@@ -1,5 +1,5 @@
 Creature,RIDER,,,,,,,,,,,,,
-Index,13,,,,,,,,,,,,,
+Index,103,,,,,,,,,,,,,
 Skeleton,Character\SUM.skel,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime

@@ -9,9 +9,9 @@ PCClassFlag,SUM
 Target,16
 AvailFlag,0
 IconIndex,645
-IconPosX,0
+IconPosX,2
 IconPosY,4
-IconTabIndex,2
+IconTabIndex,4
 Description,모든 무기\ 커즈 속성을 가진 소환수 아나데마를 불러낸다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

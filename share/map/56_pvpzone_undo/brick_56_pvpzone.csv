@@ -1,0 +1,4 @@
+BrickUID,BrickIndex,Revival,RegenCycle,Direction,Location_X,Location_Y,IsCreate
+101,36100,0,0,90,256,256,1
+102,36100,0,0,90,256.347,240.923,1
+103,36100,0,0,90,255.248,271.938,1

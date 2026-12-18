@@ -205,3 +205,741 @@ index,name
 406,Spoiled Divinity
 407,Aqua Circle
 422,Urzer Gain
+1201,Spear Mastery
+1202,Trust
+1203,Destroy Blow
+1204,Fury Blow
+1205,Double Spear
+1206,Blow Storm
+1207,Spin Edge
+1208,Destroy Storm
+1209,Flash Hit
+1210,Redius Hit
+1211,Lavie en Rose
+1212,Cest La Vie
+1213,Les Ailes Dechirees
+1214,Dazzling Weapons
+1221,Vision Blade
+1222,Judgement Step
+1230,Melee Power
+1231,Vitality
+1232,Melee Resistance
+1233,Range Resistance
+1234,Magic Resistance
+1235,Abnormal Resistance
+1236,PvP Resistance
+1237,PvE Resistance
+1241,Fast Running
+1242,Vanquish Shadows
+1243,Divine Cure
+1244,La Defense
+1245,Blow Attack
+1254,Inotra
+1255,Indito
+1256,Destro
+1257,Sinist
+1261,Guardarm Mastery
+1262,Physical Bless
+1263,Self Bless
+1264,Shell Blast
+1265,Regression
+1281,Spell Mastery
+1282,Increase Range
+1283,Range Bless
+1284,Mana Shock
+1285,Amazing Shock
+1286,Blow Attack
+1287,Great Blow
+1288,Rebellion's Sword
+1289,Rebellion's Spear
+1290,Resist
+1291,Tolerance
+1293,Sting Judgment
+1294,Cancimo
+1295,Environschu
+1296,Dellamo
+1297,Sanctuary Envi
+1298,Judgement Sting
+1299,Cancimo
+1300,Dellamo
+1301,Reflection Damage
+1302,Reflection Bless
+1303,Decrease Damage
+1304,Decrease Bless
+1305,Aqua Remover
+1306,Aqua Purge
+1307,Bless of Qune
+1308,Great Bless of Qune
+1321,Blessing of the Hellion
+1322,Will of the Hellion
+1323,Belief of the Hellion
+1324,Authority of the Hellion
+1381,Fishing Mastery
+1382,Transformation
+1383,Ethereal Shock
+1384,Armor Smash
+1385,Ancient Force
+1386,Punish
+1387,Shock Spear
+1390,Hallo
+1391,Snowman
+2201,Force Mastery
+2202,Power Seal
+2203,Spin Force
+2204,Kick
+2205,Heavy Attack
+2206,Brake Run
+2207,Energy Shock
+2208,Forward Twist
+2209,Defense Crash
+2210,Stream Flare
+2211,Whole Strike
+2212,Heavy Crash
+2213,Diffuse Boom
+2214,Retrea
+2215,Charge Diss
+2216,Atolloge
+2221,Egis Mastery
+2222,Critical Egis
+2223,Health Regain
+2224,Defeat Reject
+2225,Aid Rush
+2226,Preventer
+2227,Critical Rise
+2228,Luminous
+2230,Melee Power
+2231,Vitality
+2232,Melee Resistance
+2233,Range Resistance
+2234,Magic Resistance
+2235,Abnormal Resistance
+2236,PvP Resistance
+2237,PvE Resistance
+2241,Fishing
+2242,Blessing of the Hellion
+2243,Will of the Hellion
+2244,Belief of the Hellion
+2245,Authority of the Hellion
+2254,Pront
+2255,Retour
+2256,Droite
+2257,Gauche
+2261,Inat Mastery
+2262,Force Eli 1
+2263,Force Eli 2
+2264,Tunreis 1
+2265,Tunreis 2
+2266,Ariehin 1
+2267,Ariehin 2
+2268,Obortan 1
+2269,Obortan 2
+2270,Rabat Julrin 1
+2271,Rabat Julrin 2
+2272,Aruare 1
+2273,Aruare 2
+2281,Gablang
+2282,Demolition Immob
+2283,Gach Blade
+2284,Jiquve
+2285,Spirit of Harsh
+2286,Meteo Force
+2290,Avatar
+2291,Flareboom
+2292,Dragonroar
+2293,Giraspit
+2294,Chircon
+2295,Chircon II
+2296,Rintsor
+2297,Riracume
+2298,Riracume II
+2299,Bisar
+2300,Cilcarot
+3691,Inotra
+3692,Indito
+3693,Destro
+3694,Sinist
+1801,Energy Shot
+1802,Energy Counter
+1803,Mana Boost
+1804,Menacing Spear
+1805,Mana Recovery
+1806,Magic Mastery
+1807,Mana Barrier
+1808,Decrease Defeat
+1809,Raising Mind
+1810,Great Mana Barrier
+1811,Energy Power
+1812,Menacing Blast
+1813,Fishing Mastery
+1814,Blessing of the hellion
+1815,Will of the hellion
+1816,Belief of the hellion
+1817,Authority of the Hellion
+1830,Magic Power
+1831,Vitality
+1832,Melee Resistance
+1833,Range Resistance
+1834,Magic Resistance
+1835,Abnormal Resistance
+1836,PvP Resistance
+1837,PvE Resistance
+1851,Dark Mastery
+1852,Dark Ball
+1853,Great Disorder
+1854,Dark Strike
+1855,Back-Step G.
+1856,Dark Explosion
+1857,Dark Crystals
+1858,Black Hole's Cannon
+1859,Dark Tornado
+1860,Limiter Rush
+1861,Hell Gate
+1881,Retour
+1882,Droite
+1884,Inotra
+1885,Indito
+1886,Destro
+1887,Sinist
+1892,Gauche
+1893,Darkwide
+1894,Darkdragon
+1895,Disblock
+1896,Bioruji
+1897,Disblock
+1898,Dark Wide
+1899,Dark Dragon
+1900,Bioruji
+1901,Heartache
+1902,Deathlink
+1903,Wide Slow
+1904,Weakness Arms
+1905,Non-Lasting
+1906,Devil's Promise
+1907,Vampire's touch
+1908,Weakness: Mana Recovery
+1909,Devil's Power
+1910,Weakness: Dark Resistance
+1911,Heartache Wide
+1951,Transformation
+1952,Darkness Visible
+1953,Smile of Death
+1954,Devil's Armor
+1982,Dark Soul
+1983,Dark Month
+1990,Avatar
+1991,Avatar II
+1401,Beast Mastery
+1402,Regulus
+1403,Grewpain
+1404,Selaime
+1405,Bregon
+1406,Agares
+1407,Erigol
+1421,Boomerang
+1422,Meteo
+1423,Cross Burst
+1430,Melee Power
+1431,Magic Power
+1432,Vitality
+1433,Melee Resistance
+1434,Range Resistance
+1435,Magic Resistance
+1436,Abnormal Resistance
+1437,PvP Resistance
+1438,PvE Resistance
+1441,Libido Mastery
+1442,Tarantula
+1443,Aldebaran
+1444,Tentator
+1445,Anathema
+1446,Musfel
+1447,Gigantes
+1451,Retour
+1452,Droite
+1454,Inotra
+1455,Indito
+1456,Destro
+1457,Sinist
+1461,Sword Vigor
+1462,Force Wave
+1463,Dust Devil
+1481,Helion's Blessing
+1482,Helion's Will
+1483,Helion's Convictions
+1484,Authority of the Hellion
+1492,Gauche
+1493,Poisonhaze
+1494,Cetorballen
+1495,Arrogans
+1496,Imageryblade
+1497,Imagery Blade
+1498,Poison Haze
+1499,Dani Sacra
+1500,Hallo
+1502,Recall
+1503,Remove Curse
+1504,Resistance Chakra
+1505,Force Chakra
+1506,Power Chakra
+1507,Anti-Resistance Chakra
+1508,Un-Power Chakra
+1521,Blade Mastery
+1522,Evolt Shot
+1523,Blade Strike
+1524,Blood Bats
+1525,Spin Blade
+1526,Blade Rain
+1527,Vicious Mastery
+1528,Vicious Thorn
+1529,Poison Blade
+1530,Summon Ghost
+1531,Flying Blade
+1532,Infected Earth
+1533,Blade Storm
+1534,Venom Light
+1535,Hell Burst
+1536,Cross Hack
+1537,Palpus
+1538,B-Shock
+1539,Increase Poison
+1540,Parting Glass
+1541,Skin of Foreign Realm
+1544,Cane Hawk
+1545,Storm Runner
+1546,Tornado Blade
+1547,Terrible Rain
+1548,Shadow Attack
+1549,Tores
+1550,Ghost Dancing
+1551,Blitz
+1552,Numb Pain
+1561,Breath Adjust
+1562,Weakness Glance
+1563,Summon Shadows
+1564,Out of Sight
+1565,Achilles Burst
+1566,Posion Shock
+1581,Fishing
+1582,Transup
+1583,Fury Explosion
+1584,Soul Link
+1585,Familiar Spirit
+1586,Canine
+1587,Regression Hell
+1590,Avatar
+1591,Avatar II
+1599,Nasconder
+1600,Paranoia
+1601,Healing Mastery
+1602,Self healing
+1603,Healing Moss
+1604,Recover Shield
+1605,Reincarnation
+1606,Recover Routine
+1621,Rising Guard
+1622,Magic Shield
+1623,Increase Attack
+1624,Magic Guard
+1625,Dark Circle
+1626,Remove
+1630,Melee Power
+1631,Magic Power
+1632,Vitality
+1633,Melee Resistance
+1634,Range Resistance
+1635,Magic Resistance
+1636,Abnormal Resistance
+1637,PvP Resistance
+1638,PvE Resistance
+1641,Great Guard
+1642,Divine Shield
+1643,Amazing Attack
+1644,Magic Protector
+1650,Inotra
+1651,Indito
+1652,Destro
+1653,Sinist
+1654,Pront
+1655,Retour
+1656,Droite
+1657,Gauche
+1661,Curse Mastery
+1662,Paralyze
+1663,Sleep
+1664,Curse Fog
+1665,Bloody Mist
+1681,Increase Consumption
+1682,Reduce Curse
+1683,Reduce Condition
+1693,Explode
+1694,Culpierd
+1695,Cursecircle
+1696,Diskalo
+1697,Destiny Explode
+1698,Curse Circle
+1699,Culpierd
+1700,Hallo
+1701,Helion's Blessing
+1702,Helion's Will
+1703,Helion's Convictions
+1704,Authority of the Hellion
+1721,Blood Mastery
+1722,Ruin Sickle
+1723,Double Sickle
+1724,Grim Surge
+1725,Traum
+1726,Curse Field
+1727,Tizen Storm
+1728,Moriai
+1729,Cesta Visored
+1741,Scythe Mastery
+1742,Blood Hit
+1743,Flattener
+1744,Spin Scythe
+1745,Soul Pillage
+1746,Element Pillage
+1747,Aretius Pillage
+1748,Seal Pinia
+1749,Fin Rising
+1750,Elqui Treim
+1751,Eisen Keep
+1780,Fishing
+1781,Transup
+1782,Curse Blizzard
+1783,Soistar
+1784,Silent Cry
+1785,Envoy Thyself
+1786,Envoy Prison
+1790,Avatar
+1791,Avatar II
+2001,Bash
+2002,Great Falchion mastery
+2003,Powerswing
+2021,Leapattack
+2022,Windstrike
+2023,Powerdash
+2024,Cyclonesweep
+2025,Devastatingslash
+2030,Melee Power
+2031,Vitality
+2032,Melee Resistance
+2033,Range Resistance
+2034,Magic Resistance
+2035,Abnormal Resistance
+2036,PvP Resistance
+2037,PvE Resistance
+2041,Wildslash
+2042,Earthdivider
+2043,Furiousbrandish
+2044,Skullcrusher
+2045,Burstslash
+2050,Inotra
+2051,Indito
+2052,Destro
+2053,Sinist
+2054,Pront
+2055,Retour
+2056,Droite
+2057,Gauche
+2061,Chargespin
+2062,Powerspin
+2081,Uppercut
+2082,Katarmastery
+2083,Chargestrike
+2084,Mortalblow
+2085,Sneakattack
+2086,Deadlyblow
+2093,Mednessrage
+2094,Sorberrage
+2095,Toriswheel
+2096,Beristo
+2097,Madness Rage
+2098,Toris Wheel
+2099,Sorber Rage
+2100,Beristo
+2101,Charmingdance
+2102,Vampiredance
+2103,Frenzydance
+2104,Passionatedance
+2121,Furymastery
+2122,Furycontrol
+2123,Clovenhoof
+2124,Selfinjury
+2125,Furyshield
+2126,Blowoffury
+2127,Vitaldrain
+2141,Berserker1
+2142,Berserker2
+2143,Berserker3
+2161,Blessing of the hellion
+2162,Will of the hellion
+2163,Belief of the hellion
+2164,Authority of the Hellion
+2180,Fishing Mastery
+2181,Transup
+2182,Bonecrush
+2183,Lethalcutter
+2184,Furyblast
+2185,Blood Defense
+2186,Anger Hallucination
+2190,Avatar
+2191,Avatar II
+10,Melee Power
+11,Vitality
+12,Melee Resistance
+13,Range Resistance
+14,Magic Resistance
+15,Abnormal Resistance
+16,PvP Resistance
+17,PvE Resistance
+54,Inotra
+55,Indito
+56,Destro
+57,Sinist
+87,Point Target
+88,Helion's Blessing
+89,Helion's Will
+90,Hallo
+91,Snowman
+93,Ferret
+94,Fairy
+95,Dark Fairy
+96,Lunie
+97,Red Rex
+98,Marshmallow
+99,Cookie
+100,Tiger
+125,Offspin
+146,Counter Hit
+147,Health Spirit
+148,Sharpen Spirit
+149,Air Spirit
+150,Taunt Bash
+151,Protection Sanctuary
+152,Sacritection
+165,Guidance
+166,Violent Dash
+167,Fury of Rondow
+168,Charged Shock
+169,Break arms
+182,Transup
+183,Soul Blade
+184,Violence Freak
+185,Judge of Helion
+186,Penetrate
+187,Storm Wave
+215,Catch Blow
+216,Triple Arrow
+217,Flame Blast
+218,Rapid Fire
+219,Cannon Flow
+222,Trembling Shot
+223,Quick Arrest
+224,Chaos Blast
+230,Power Lv200
+231,Vitality
+232,Melee Resistance
+233,Range Resistance
+234,Magic Resistance
+235,Abnormal Resistance
+236,PvP Resistance
+237,PvE Resistance
+254,Inotra
+255,Indito
+256,Destro
+257,Sinist
+293,Ferret
+294,Fairy
+295,Dark Fairy
+296,Lunie
+297,Red Rex
+298,Marshmallow
+299,Cookie
+300,Tiger
+321,Helion's Blessing
+322,Helion's Will
+323,Helion's Convictions
+324,Authority of the Hellion
+382,Transup
+383,Multi Blink
+384,Elastic Force
+385,Divinity Rage
+386,Fire Bullet
+387,Crazy Arrow
+408,Stasis Orb
+409,Shield of Siz
+423,Neon Bless
+424,Mind Bless
+430,Magic Power
+431,Vitality
+432,Melee Resistance
+433,Range Resistance
+434,Magic Resistance
+435,Abnormal Resistance
+436,PvP Resistance
+437,PvE Resistance
+454,Pront
+455,Retour
+456,Droite
+457,Gauche
+469,Flame Gushing
+470,Measure
+481,Helion's Blessing
+482,Helion's Will
+483,Helion's Convictions
+484,Authority of the Hellion
+493,Ferret
+494,Fairy
+495,Dark Fairy
+496,Lunie
+497,Red Rex
+498,Marshmallow
+499,Cookie
+500,Tiger
+509,Frost Nova
+510,Vertext Hault
+549,Transfer Lightning
+550,Deformity
+582,Transup
+583,Gravity Ruin
+584,Elemental Master
+585,Ghost of Time
+586,Shudder Space
+607,Erigol
+623,Cross Burst
+630,Melee Power
+631,Magic Power
+632,Vitality
+633,Melee Resistance
+634,Range Resistance
+635,Magic Resistance
+636,Abnormal Resistance
+637,PvP Resistance
+638,PvE Resistance
+647,Gigantes
+654,Inotra
+655,Indito
+656,Destro
+657,Sinist
+663,Dust Devil
+681,Helion's Blessing
+682,Helion's Will
+683,Helion's Convictions
+684,Authority of the Hellion
+693,Ferret
+694,Fairy
+695,Dark Fairy
+696,Lunie
+697,Red Rex
+698,Marshmallow
+699,Cookie
+700,Tiger
+701,Darkness
+702,Recall
+703,Remove Curse
+704,Resistance Chakra
+705,Force Chakra
+706,Power Chakra
+707,Anti-Resistance Chakra
+708,Un-Power Chakra
+739,Increase Poison
+740,Shadow Revenge
+744,Cane Hawk
+745,Storm Runner
+747,Terrible Rain
+748,Twinbore
+761,Bind Sword
+763,Summon Shadows
+764,Out of Sight
+782,Transup
+783,Fury Explosion
+784,Soul Link
+785,Familiar Spirit
+786,Dragon Canine
+787,Death Penalty
+799,Velochiup
+800,Paranoia
+807,Healing Moss
+808,Recover Shield
+809,Reincarnation
+825,Magic Guard
+826,Remove
+830,Power Lv200
+831,Magic Power
+832,Vitality
+833,Melee Resistance
+834,Range Resistance
+835,Magic Resistance
+836,Abnormal Resistance
+837,PvP Resistance
+838,PvE Resistance
+844,Magic Protector
+845,Remove Wide
+854,Pront
+855,Retour
+856,Droite
+857,Gauche
+886,Sleep
+887,Curse Fog
+888,Blood Mist
+889,Wide Sleep
+893,Fairy
+894,Dark Fairy
+895,Lunie
+896,Red Rex
+897,Marshmallow
+898,Hallo
+899,Menta
+900,Fastesten
+901,Helion's Blessing
+902,Helion's Will
+903,Helion's Convictions
+904,Authority of the Hellion
+931,Bent Whip
+932,Detonate Edge
+982,Transup
+983,Shield Field
+984,Revive
+985,Curse Blizzard
+986,Curse Cry
+987,Cruelty Whip
+988,Fragrant Rain
+1024,Extreme Temperance
+1030,Melee Power
+1031,Vitality
+1032,Melee Resistance
+1033,Range Resistance
+1034,Magic Resistance
+1035,Abnormal Resistance
+1036,PvP Resistance
+1037,PvE Resistance
+1041,Helion's Blessing
+1042,Helion's Will
+1043,Helion's Convictions
+1044,Authority of the Hellion
+1054,Pront
+1055,Retour
+1056,Droite
+1057,Gauche
+1093,Ferret
+1094,Fairy
+1095,Dark Fairy
+1096,Lunie
+1097,Red Rex
+1098,Marshmallow
+1099,Cookie
+1100,Tiger
+1108,Lalopalooza
+1109,Separate
+1125,Vital Drain
+1126,Divide Pain
+1127,Mad Cry
+1128,Divide Force
+1129,Rash Menace
+1130,Imbibe
+1182,Transup
+1183,Tempest Wing
+1184,Iron Flesh
+1185,Blast
+1186,Splinter
+1187,Ugly Shoulder

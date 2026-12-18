@@ -287,13 +287,13 @@ You're not ready for Spiders. Level up some.
 
 code 110
 {
-You're going to have to learn to manage inventory.
-Make room.
+You're going to have to learn to manage
+inventory. Make room.
 }
 
 code 150
 {
-I'm not ready to give you a task this dangerous... 
+I'm not ready to give you a task this dangerous...
 yet.
 
 [Req. Level] <color=fdb602>Level 5</color>
@@ -501,8 +501,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 150
@@ -882,8 +882,8 @@ another test.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -898,8 +898,8 @@ code 201
 
 code 1100
 {
-You need to learn about your inventory. You can't
-get a reward if it's full already.
+You need to learn about your inventory. You
+can't get a reward if it's full already.
 }
 
 code 10000
@@ -2832,8 +2832,8 @@ have more than 20 quests.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -3336,8 +3336,8 @@ have more than 20 quests.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100

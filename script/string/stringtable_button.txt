@@ -69,5 +69,10 @@ code 30
 Find NPC
 }
 
+code 27
+{
+Buy
+}
+
 </cate>
 

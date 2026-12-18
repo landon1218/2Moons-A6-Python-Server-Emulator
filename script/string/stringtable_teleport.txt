@@ -662,6 +662,46 @@ code 100
 <MAPNAME>
 }
 
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
 </cate>
 
 <cate> 114
@@ -767,3 +807,910 @@ code 100
 
 </cate>
 
+<cate> 116
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 130
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 131
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 132
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 133
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 134
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 135
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 136
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 137
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 141
+code 1
+{
+New lands, level 1 - 140.
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 142
+code 1
+{
+New lands, level 140 - 160.
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 143
+code 1
+{
+New lands, level 165 and up.
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 151
+code 1
+{
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 152
+code 1
+{
+New lands, level 1 - 140.
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 144
+code 1
+{
+Distant lands.
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 145
+code 1
+{
+Arenas and trials.
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>
+
+<cate> 146
+code 1
+{
+Back to the castles.
+Where would you like to go?
+}
+
+code 100
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 200
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 300
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 400
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 500
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 600
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 700
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 800
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+code 900
+{
+<MAPNAME> (LV:<LEVEL>+, DIL:<COST>)
+}
+
+</cate>

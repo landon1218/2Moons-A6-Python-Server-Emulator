@@ -42,6 +42,7 @@ LIFE = 30 * 86400
 OCARINA = 60089
 SUMMON_DELAY_MS = 3000
 SUIT_SLOTS = (6, 7, 19, 20)
+NAME_MAX = 16
 
 # egg_id -> (awake_id, asleep_id, servant_idx, default_name, portrait_idx, burst_vfx_state)
 # portrait_idx matches ui_petinvenwnd.txt & com/imagetable.txt: 1=Woody(pet,6), 2=Ariel(pet,7), 3=Wiki(pet,8)
@@ -51,6 +52,19 @@ EGGS = {
     60093: (60094, 60095, 4902, "Wiki",  3, 11),
     60096: (60097, 60098, 4903, "Ariel", 2, 12),
 }
+
+
+def _a11_pets():
+    """data/a11_pets.json (tools/port_pets.py): the pets of the A11 client, same fields as EGGS; portrait 0 = no picture."""
+    import json, os
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "a11_pets.json")
+    if not os.path.exists(p):
+        return {}
+    with open(p, encoding="utf-8") as f:
+        return {int(k): tuple(v) for k, v in json.load(f).items()}
+
+
+EGGS.update(_a11_pets())
 AWAKE = {v[0]: k for k, v in EGGS.items()}
 ASLEEP = {v[1]: k for k, v in EGGS.items()}
 
@@ -141,6 +155,23 @@ def settings(ch):
 def pet_name(it):
     egg = AWAKE.get(it["i"]) or ASLEEP.get(it["i"]) or it["i"]
     return it.get("pn") or EGGS.get(egg, (0, 0, 0, "Pet", 0, 11))[3]
+
+
+def rename(sess, text):
+    """Give the pet the player wears (or carries) a name: it is kept in that medal, so every pet has its own.  -> the name or None"""
+    owned = owned_pet(sess.ch)
+    name = "".join(c for c in text.strip() if 32 <= ord(c) < 127 and c not in "<>")[:NAME_MAX].strip()      # <..> is markup over a head
+    if not owned or not name:
+        return None
+    owned[1][1]["pn"] = name
+    worn = equipped_awake_pet(sess.ch)
+    if pet_of(sess) and worn:                       # everyone sees it come back under its new name
+        despawn(sess)
+        spawn(sess, worn)
+    sess.save()
+    send_pet_ui(sess)
+    log.info("%s named the pet %s", sess.ch["name"], name)
+    return name
 
 
 def pet_portrait(it):
@@ -395,7 +426,7 @@ def on_equipment_changed(sess):
             broadcast_vfx(sess, 11)
     else:
         p = pet_of(sess)
-        if p and p.idx != EGGS[AWAKE[it["i"]]][2]:
+        if p and not _is(p, it):
             despawn(sess)
             spawn(sess, it)
     if getattr(sess, "_pet_ui_opened", False):
@@ -466,9 +497,10 @@ def _servant_cls():
             # 0x5190000 +0 = owner id. The client (FUN_00539920) opens the attack-servant HUD (bottom right:
             # HP bar + attack/follow commands of the Vicious Summoner's servants) when the owner is the local
             # player. Loot pets are not combat servants: send owner 0 so they appear as plain actors, no HUD.
+            # +60: the name this pet was given; the client itself only knows the one of servant.csv (a11ui/pets.cpp).
             pkt = bytearray(super().appear())
             pkt[0:4] = bytes(4)
-            return bytes(pkt)
+            return bytes(pkt) + self.ch["name"].encode("latin-1", "replace")[:NAME_MAX].ljust(24, b"\0")
 
     return Pet
 
@@ -476,6 +508,11 @@ def _servant_cls():
 def pet_of(sess):
     p = getattr(sess, "pet_actor", None)
     return p if p and p.oid in sess.server.servants else None
+
+
+def _is(p, it):
+    """Does the actor show this medal?  Two pets of one kind differ by their names."""
+    return p.idx == EGGS[AWAKE[it["i"]]][2] and p.ch["name"] == pet_name(it)
 
 
 def despawn(sess):
@@ -511,7 +548,7 @@ def tick(sess, now):
         sess._pet_out = False
         return
     want = bool(it) and bool(getattr(sess, "_pet_out", False)) and sess.in_world
-    if p and (not want or p.ch["map"] != ch["map"] or p.idx != EGGS[AWAKE[it["i"]]][2]):
+    if p and (not want or p.ch["map"] != ch["map"] or not _is(p, it)):
         despawn(sess)
         p = None
     # After a map warp while summoned, wait briefly for client map load to settle before re-appearing
@@ -702,28 +739,11 @@ class PetMixin:
         if getattr(self, "_pet_delay", None) is not None:
             self.sys_msg("You cannot set a name while summoning a pet.")
             return
-        owned = owned_pet(self.ch)
-        if not owned:
+        if not owned_pet(self.ch):
             self.sys_msg("You do not own a hatched pet item.")
             return
-        raw = bytes(p[:24]).split(b"\x00", 1)[0].decode("latin-1", "replace").strip()
-        clean = "".join(c for c in raw if 32 <= ord(c) < 127)[:16].strip()
-        if not clean:
-            self.sys_msg("Please enter a valid pet name.")
-            return
-        it = owned[1][1]
-        it["pn"] = clean
-        act = pet_of(self)
-        if act:
-            act.ch["name"] = clean
-            # Refresh name for nearby viewers by re-spawning cleanly
-            eq = equipped_awake_pet(self.ch)
-            if eq:
-                despawn(self)
-                spawn(self, eq)
-        self.save()
-        self.sys_msg("Your pet is now named %s." % clean)
-        send_pet_ui(self)
+        name = rename(self, bytes(p[:24]).split(b"\x00", 1)[0].decode("latin-1", "replace"))
+        self.sys_msg("Your pet is now named %s." % name if name else "Please enter a valid pet name.")
 
     async def on_pet_set_flags(self, p, f8):
         if not self.ch or len(p) < 2:
@@ -866,12 +886,8 @@ def command(sess, a, say):
         pet["radius"] = max(2, min(12, int(a[1])))
         say(sess, "Pet radius: %d" % pet["radius"])
     elif a[0] == "name" and len(a) >= 2 and it:
-        it["pn"] = " ".join(a[1:])[:16]
-        say(sess, "Your pet is now called %s." % it["pn"])
-        if pet_of(sess) and equipped_awake_pet(ch):
-            despawn(sess)
-            spawn(sess, equipped_awake_pet(ch))
-        send_pet_ui(sess)
+        name = rename(sess, " ".join(a[1:]))
+        say(sess, "Your pet is now called %s." % name if name else "Please enter a valid pet name.")
     elif a[0] == "bag":
         return pet_bag_cmd(sess, a[1:], say)
     else:

@@ -10,7 +10,7 @@ Target,1 4
 AvailFlag,1
 IconIndex,203
 IconPosX,1
-IconPosY,2
+IconPosY,1
 IconTabIndex,1
 Description,보우/크로스보우\ 다수의 적에게 화살을 무작위로 발사한다.\낮은 확률의 관통 능력도 가지고 있어 위급상황에 용이하다.
 ActionType,PREPARE

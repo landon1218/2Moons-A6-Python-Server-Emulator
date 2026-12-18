@@ -1039,7 +1039,7 @@ code 1
 <set=180>     sockets. "<color=FFF568>Do you wish to fortify the item?</color>" message
 <set=180>     will pop up.
 
-<set=180>3. Press ¡°<color=FFF568>Accept</color>¡± button to see the fortified item.
+<set=180>3. Press "<color=FFF568>Accept</color>" button to see the fortified item.
 
 
 

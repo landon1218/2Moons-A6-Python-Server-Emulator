@@ -21,7 +21,7 @@ Would you like to exchange with this prize?
 
 code 9
 {
-You do not have Dark Eye.
+You do not have the item to trade in.
 }
 
 code 10
@@ -63,6 +63,116 @@ code 501
 code 502
 {
 [Trade Center] Wings of Ascent (Lv. 45)
+}
+
+code 503
+{
+[Trade Center] Cherubim's Nest
+}
+
+code 504
+{
+[Trade Center] Tower of Spell Rank S
+}
+
+code 505
+{
+[Trade Center] Level 151 Wings
+}
+
+code 506
+{
+[Trade Center] Lv 170 Weapons 1
+}
+
+code 507
+{
+[Trade Center] Lv 170 Weapons 2
+}
+
+code 508
+{
+[Trade Center] Illusion Fragments
+}
+
+code 509
+{
+[Trade Center] Dravice Normal Artifact
+}
+
+code 510
+{
+[Trade Center] Dravice Authentic Artifact
+}
+
+code 511
+{
+[Trade Center] Dragon Bone
+}
+
+code 512
+{
+[Trade Center] Dark Stone Exchange
+}
+
+code 513
+{
+[Trade Center] Mana Crystalline Exchange
+}
+
+code 514
+{
+[Trade Center] Treasure of Crespo 2
+}
+
+code 515
+{
+[Trade Center] Magic Field of Crevice 2
+}
+
+code 516
+{
+[Trade Center] Karon Transport Ship
+}
+
+code 520
+{
+[Trade Center] Keys of Ice Castle [Core]
+}
+
+code 521
+{
+[Trade Center] Keys of Ice Castle [Fear]
+}
+
+code 522
+{
+[Trade Center] Keys of Ice Castle [Baron]
+}
+
+code 523
+{
+[Trade Center] Keys of Ice Castle [Earl]
+}
+
+code 524
+{
+[Trade Center] Keys of Ice Castle [Duke]
+}
+
+code 525
+{
+[Trade Center] Keys of Ice Castle [Arc]
+}
+
+code 526
+{
+[Trade Center] Keys of Ice Castle [Doom]
+}
+
+code 527
+{
+[Trade Center] Keys of Ice Castle [Hell]
 }
 
 </cate>

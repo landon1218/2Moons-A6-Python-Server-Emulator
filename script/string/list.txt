@@ -73,6 +73,12 @@ NORMAL,string/StringTable_Exchange.txt
 #2007
 NORMAL,string/StringTable_Exchangetooltip.txt
 
+# 2009
+NORMAL,string/stringtable_searchstore.txt
+
+# 160
+NORMAL,string/stringtable_dksquare.txt
+
 # 2008
 NORMAL,string/stringtable_partywarUI.txt
 
@@ -107,6 +113,10 @@ QUEST,string/StringTable_request_01.txt
 QUEST,string/StringTable_request_02.txt
 QUEST,string/StringTable_request_03.txt
 QUEST,string/stringtable_quest_custom.txt
+QUEST,string/stringtable_quest_a11.txt
+QUEST,string/stringtable_quest_starters.txt
+QUEST,string/stringtable_shop_a11.txt
+QUEST,string/stringtable_quest_commissions.txt
 
 # 100,101,400,500,600,
 SYSTEM,string/stringtable_system.txt

@@ -9,8 +9,8 @@ PCClassFlag,ARC
 Target,16
 AvailFlag,0
 IconIndex,362
-IconPosX,2
-IconPosY,2
+IconPosX,1
+IconPosY,3
 IconTabIndex,3
 Description,"보우/크로스 보우\ 잠시동안 아주 빠르게 화살을 쏠수 있다. \ 단, 이동속도가 감소 되므로 주의해야 한다."
 ActionType,PREPARE

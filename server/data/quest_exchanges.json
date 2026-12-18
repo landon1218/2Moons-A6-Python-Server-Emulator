@@ -1,40 +1,4120 @@
 {
-  "_readme": [
-    "NPC item exchanges that the client lists as quests ('[Exchange] ...'). They never enter the quest journal.",
-    "Talking opens message 'offer' (or 'low_level' when level < 'level').",
-    "options: picking that dialog message performs the trade: take 'need' {item index: count}, give 'give',",
-    "  then show 'ok' (+ chat notice 'notice'); 'lack' when items are missing, 'full' when the bag has no room.",
-    "  'need_any': one of these items is consumed (e.g. any Equus variant).",
-    "decline: dialog message -> message shown.  Other picks with a menu just open that branch.",
-    "Item indices: python -c \"from dkserver import items as I; print(I.table().find('name'))\" (run in server/)."
-  ],
-  "10201": {"name": "Rainbow Rice Cake (Morte, Braiken)", "offer": 10000,
-            "options": {"10001": {"need": {"3863": 30, "3862": 30, "3864": 30}, "give": {"3865": 1},
-                                  "ok": 10010, "notice": 500, "lack": 11000, "full": 1100}},
-            "decline": {"10002": 10020, "10003": 10020}},
-  "10301": {"name": "Rainbow Rice Cake (Loa)", "offer": 10000,
-            "options": {"10001": {"need": {"3863": 30, "3862": 30, "3864": 30}, "give": {"3865": 1},
-                                  "ok": 10010, "notice": 500, "lack": 11000, "full": 1100}},
-            "decline": {"10002": 10020, "10003": 10020}},
-  "2291": {"name": "Hell Fragment", "offer": 10000,
-           "options": {"10001": {"need": {"6144": 1}, "give": {"6143": 1}, "exp_pct": 25,
-                                 "ok": 12000, "lack": 11000, "full": 1100,
-                                 "_note": "original reward unknown: Quilue's Treasure + 25% of a level"}},
-           "decline": {"10002": 10020}},
-  "15631": {"name": "Mount upgrade (Braiken)", "offer": 10000,
-            "options": {"11101": {"need": {"6138": 1}, "need_any": [62001, 62007, 62010], "give": {"62014": 1},
-                                  "notice": 500, "lack": 15000, "full": 16000},
-                        "12101": {"need": {"6138": 1}, "need_any": [62003, 62008, 62011], "give": {"62015": 1},
-                                  "notice": 500, "lack": 15000, "full": 16000},
-                        "13101": {"need": {"6138": 1}, "need_any": [62005, 62009, 62012], "give": {"62016": 1},
-                                  "notice": 500, "lack": 15000, "full": 16000}}},
-  "15641": {"name": "Mount upgrade (Loa)", "same_as": "15631"},
-  "15651": {"name": "Fiuma's Feathers -> Aquira Latis (Braiken)", "offer": 10000, "level": 35, "low_level": 1000,
-            "options": {"11001": {"need": {"6061": 10}, "give": {"62013": 1}, "notice": 500, "lack": 15000, "full": 16000,
-                                  "_note": "Fiuma's Feather is not in this client's item table; Feather of Eliaden (6061) stands in"}}},
-  "15661": {"name": "Fiuma's Feathers (Loa)", "same_as": "15651"},
-  "15671": {"name": "Lv 60 Exchange Ticket (Braiken)", "offer": 10000, "level": 60, "low_level": 100,
-            "options": {"11001": {"need": {"6150": 1}, "give": {"60099": 1}, "notice": 500, "lack": 15000, "full": 16000,
-                                  "_note": "'Experienced Battle (3 Days)' does not exist here; Experienced Newbie 10 stands in"}}},
-  "15681": {"name": "Lv 60 Exchange Ticket (Loa)", "same_as": "15671"}
+ "_readme": [
+  "NPC item exchanges that the client lists as quests ('[Exchange] ...'). They never enter the quest journal.",
+  "Talking opens message 'offer' (or 'low_level' when level < 'level').",
+  "options: picking that dialog message performs the trade: take 'need' {item index: count}, give 'give',",
+  "  then show 'ok' (+ chat notice 'notice'); 'lack' when items are missing, 'full' when the bag has no room.",
+  "  'need_any': one of these items is consumed (e.g. any Equus variant).",
+  "decline: dialog message -> message shown.  Other picks with a menu just open that branch.",
+  "Item indices: python -c \"from dkserver import items as I; print(I.table().find('name'))\" (run in server/)."
+ ],
+ "10201": {
+  "name": "Rainbow Rice Cake (Morte, Braiken)",
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "3863": 30,
+     "3862": 30,
+     "3864": 30
+    },
+    "give": {
+     "3865": 1
+    },
+    "ok": 10010,
+    "notice": 500,
+    "lack": 11000,
+    "full": 1100
+   }
+  },
+  "decline": {
+   "10002": 10020,
+   "10003": 10020
+  }
+ },
+ "10301": {
+  "name": "Rainbow Rice Cake (Loa)",
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "3863": 30,
+     "3862": 30,
+     "3864": 30
+    },
+    "give": {
+     "3865": 1
+    },
+    "ok": 10010,
+    "notice": 500,
+    "lack": 11000,
+    "full": 1100
+   }
+  },
+  "decline": {
+   "10002": 10020,
+   "10003": 10020
+  }
+ },
+ "2291": {
+  "name": "Hell Fragment",
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6144": 1
+    },
+    "give": {
+     "6143": 1
+    },
+    "exp_pct": 25,
+    "ok": 12000,
+    "lack": 11000,
+    "full": 1100,
+    "_note": "original reward unknown: Quilue's Treasure + 25% of a level"
+   }
+  },
+  "decline": {
+   "10002": 10020
+  }
+ },
+ "15631": {
+  "name": "Mount upgrade (Braiken)",
+  "offer": 10000,
+  "options": {
+   "11101": {
+    "need": {
+     "6138": 1
+    },
+    "need_any": [
+     62001,
+     62007,
+     62010
+    ],
+    "give": {
+     "62014": 1
+    },
+    "notice": 500,
+    "lack": 15000,
+    "full": 16000
+   },
+   "12101": {
+    "need": {
+     "6138": 1
+    },
+    "need_any": [
+     62003,
+     62008,
+     62011
+    ],
+    "give": {
+     "62015": 1
+    },
+    "notice": 500,
+    "lack": 15000,
+    "full": 16000
+   },
+   "13101": {
+    "need": {
+     "6138": 1
+    },
+    "need_any": [
+     62005,
+     62009,
+     62012
+    ],
+    "give": {
+     "62016": 1
+    },
+    "notice": 500,
+    "lack": 15000,
+    "full": 16000
+   }
+  }
+ },
+ "15641": {
+  "name": "Mount upgrade (Loa)",
+  "same_as": "15631"
+ },
+ "15651": {
+  "name": "Fiuma's Feathers -> Aquira Latis (Braiken)",
+  "offer": 10000,
+  "level": 35,
+  "low_level": 1000,
+  "options": {
+   "11001": {
+    "need": {
+     "6061": 10
+    },
+    "give": {
+     "62013": 1
+    },
+    "notice": 500,
+    "lack": 15000,
+    "full": 16000,
+    "_note": "Fiuma's Feather is not in this client's item table; Feather of Eliaden (6061) stands in"
+   }
+  }
+ },
+ "15661": {
+  "name": "Fiuma's Feathers (Loa)",
+  "same_as": "15651"
+ },
+ "15671": {
+  "name": "Lv 60 Exchange Ticket (Braiken)",
+  "offer": 10000,
+  "level": 60,
+  "low_level": 100,
+  "options": {
+   "11001": {
+    "need": {
+     "6150": 1
+    },
+    "give": {
+     "60099": 1
+    },
+    "notice": 500,
+    "lack": 15000,
+    "full": 16000,
+    "_note": "'Experienced Battle (3 Days)' does not exist here; Experienced Newbie 10 stands in"
+   }
+  }
+ },
+ "15681": {
+  "name": "Lv 60 Exchange Ticket (Loa)",
+  "same_as": "15671"
+ },
+ "20101": {
+  "name": "Dragonic Lachryma",
+  "a11": 101,
+  "offer": 10000,
+  "options": {
+   "10101": {
+    "need": {
+     "6710": 50,
+     "6711": 20,
+     "9901": 1,
+     "9903": 1,
+     "9902": 1,
+     "6712": 1
+    },
+    "give": {
+     "7818": 1
+    },
+    "ok": 10500,
+    "lack": 10701
+   }
+  },
+  "decline": {
+   "10001": 10100
+  }
+ },
+ "20111": {
+  "name": "Flightless Wisegon",
+  "a11": 111,
+  "offer": 10000,
+  "options": {
+   "10101": {
+    "need": {
+     "6713": 1,
+     "6715": 1
+    },
+    "give": {
+     "62676": 1
+    },
+    "ok": 10400,
+    "lack": 10300
+   }
+  },
+  "decline": {
+   "10001": 10100
+  }
+ },
+ "116": {
+  "name": "The Mystery of Chokes",
+  "a11": 116,
+  "offer": 10000,
+  "options": {
+   "10101": {
+    "need": {
+     "6714": 20,
+     "6716": 10
+    },
+    "give": {
+     "6713": 1
+    },
+    "ok": 10400,
+    "lack": 10300
+   }
+  },
+  "decline": {
+   "10001": 10100
+  }
+ },
+ "126": {
+  "name": "[Lv. 170] Angelic Soul Exchange",
+  "a11": 126,
+  "offer": 10000,
+  "options": {
+   "20001": {
+    "need": {
+     "59020": 1,
+     "6720": 800,
+     "6721": 25
+    },
+    "give": {
+     "7819": 1
+    },
+    "lack": 21000,
+    "notice": 200
+   }
+  },
+  "decline": {
+   "10001": 20000
+  }
+ },
+ "20131": {
+  "name": "[Lv. 155] Windsor Soul Exchange",
+  "a11": 131,
+  "offer": 10000,
+  "options": {
+   "20001": {
+    "need": {
+     "59010": 1,
+     "6720": 600,
+     "6721": 15
+    },
+    "give": {
+     "7820": 1
+    },
+    "lack": 21000,
+    "notice": 200
+   }
+  },
+  "decline": {
+   "10001": 20000
+  }
+ },
+ "136": {
+  "name": "[Lv. 165] Heavenly Soul Exchange",
+  "a11": 136,
+  "offer": 10000,
+  "options": {
+   "20001": {
+    "need": {
+     "7820": 1,
+     "6720": 45,
+     "6721": 5
+    },
+    "give": {
+     "59020": 1
+    },
+    "need_dil": 500000,
+    "lack": 21000,
+    "notice": 200
+   }
+  },
+  "decline": {
+   "10001": 20000
+  }
+ },
+ "20161": {
+  "name": "Ent's Token",
+  "a11": 161,
+  "offer": 10000,
+  "options": {
+   "10101": {
+    "need": {
+     "6724": 1
+    },
+    "exp": 6000000,
+    "ok": 10500,
+    "lack": 10700
+   }
+  },
+  "decline": {
+   "10001": 10100
+  }
+ },
+ "20166": {
+  "name": "Ent's Trust",
+  "a11": 166,
+  "offer": 10000,
+  "options": {
+   "10101": {
+    "need": {
+     "6725": 1
+    },
+    "exp": 12000000,
+    "ok": 10500,
+    "lack": 10700
+   }
+  },
+  "decline": {
+   "10001": 10100
+  }
+ },
+ "226": {
+  "name": "[Exchange] Dragonoid Signet",
+  "a11": 226,
+  "offer": 10000,
+  "options": {
+   "11001": {
+    "need": {
+     "6721": 1
+    },
+    "give": {
+     "6726": 1
+    },
+    "lack": 20000,
+    "notice": 201
+   },
+   "12001": {
+    "need": {
+     "6721": 5
+    },
+    "give": {
+     "6711": 1
+    },
+    "lack": 20000,
+    "notice": 202
+   }
+  },
+  "decline": {
+   "10001": 11000,
+   "10002": 12000
+  }
+ },
+ "20236": {
+  "name": "[Exchange] Illusion Fragment",
+  "a11": 236,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6720": 60
+    },
+    "give": {
+     "6721": 1
+    },
+    "lack": 10002,
+    "full": 10003
+   }
+  },
+  "decline": {}
+ },
+ "20221": {
+  "name": "Bebero's Farmwork",
+  "a11": 221,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "level": 160,
+    "warp": [
+     159,
+     62,
+     413
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "20251": {
+  "name": "Qualifying Exam",
+  "a11": 251,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     156,
+     271,
+     15
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "20256": {
+  "name": "Return to the Sanctum Entrance.",
+  "a11": 256,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     158,
+     447,
+     24
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "516": {
+  "name": "[Exchange] B Coin",
+  "a11": 516,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6812": 1
+    },
+    "give": {
+     "6804": 1
+    },
+    "lack": 11000
+   },
+   "10002": {
+    "need": {
+     "6812": 10
+    },
+    "give": {
+     "6804": 10
+    },
+    "lack": 11000
+   },
+   "10003": {
+    "need": {
+     "6812": 30
+    },
+    "give": {
+     "6804": 30
+    },
+    "lack": 11000
+   },
+   "10004": {
+    "need": {
+     "6812": 50
+    },
+    "give": {
+     "6804": 50
+    },
+    "lack": 11000
+   }
+  },
+  "decline": {}
+ },
+ "517": {
+  "name": "[Exchange] P Coin",
+  "a11": 517,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6813": 1
+    },
+    "give": {
+     "6805": 1
+    },
+    "lack": 11000
+   },
+   "10002": {
+    "need": {
+     "6813": 10
+    },
+    "give": {
+     "6805": 10
+    },
+    "lack": 11000
+   },
+   "10003": {
+    "need": {
+     "6813": 30
+    },
+    "give": {
+     "6805": 30
+    },
+    "lack": 11000
+   },
+   "10004": {
+    "need": {
+     "6813": 50
+    },
+    "give": {
+     "6805": 50
+    },
+    "lack": 11000
+   }
+  },
+  "decline": {}
+ },
+ "518": {
+  "name": "[Exchange] B/P Coin",
+  "a11": 518,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6814": 1
+    },
+    "give": {
+     "6804": 1,
+     "6805": 1
+    },
+    "lack": 11000
+   },
+   "10002": {
+    "need": {
+     "6814": 10
+    },
+    "give": {
+     "6804": 10,
+     "6805": 10
+    },
+    "lack": 11000
+   },
+   "10003": {
+    "need": {
+     "6814": 30
+    },
+    "give": {
+     "6804": 30,
+     "6805": 30
+    },
+    "lack": 11000
+   },
+   "10004": {
+    "need": {
+     "6814": 50
+    },
+    "give": {
+     "6804": 50,
+     "6805": 50
+    },
+    "lack": 11000
+   }
+  },
+  "decline": {}
+ },
+ "20550": {
+  "name": "What does [Battle Royale] mean?",
+  "a11": 550,
+  "offer": 10000,
+  "options": {},
+  "decline": {
+   "10001": 10100,
+   "10002": 10200,
+   "10003": 10300,
+   "10004": 10400,
+   "9997": 9999
+  }
+ },
+ "1431": {
+  "name": "Infinite Battle Admission Ticket Exchange",
+  "a11": 1431,
+  "offer": 10000,
+  "options": {
+   "20001": {
+    "need": {
+     "49105": 1
+    },
+    "give": {
+     "49108": 1
+    },
+    "notice": 90
+   },
+   "20011": {
+    "need": {
+     "49105": 1
+    },
+    "give": {
+     "49109": 1
+    },
+    "notice": 91
+   },
+   "20021": {
+    "need": {
+     "49105": 1
+    },
+    "give": {
+     "49110": 1
+    },
+    "notice": 92
+   }
+  },
+  "decline": {
+   "10001": 20000,
+   "10002": 20010,
+   "10003": 20020
+  }
+ },
+ "1782": {
+  "name": "Exchange to [Doom] Fortress Map",
+  "a11": 1782,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6120": 1
+    },
+    "give": {
+     "6221": 1
+    },
+    "notice": 3000
+   }
+  },
+  "decline": {},
+  "level": 131
+ },
+ "1783": {
+  "name": "Fortress Voucher [Hell] Exchange",
+  "a11": 1783,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6221": 1
+    },
+    "give": {
+     "6730": 1
+    },
+    "notice": 3000
+   }
+  },
+  "decline": {},
+  "level": 166
+ },
+ "1792": {
+  "name": "[Doom] Fortress Map",
+  "a11": 1792,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6220": 20
+    },
+    "give": {
+     "6221": 1
+    },
+    "need_or": {
+     "6701": 1
+    },
+    "notice": 3000
+   }
+  },
+  "decline": {},
+  "level": 151
+ },
+ "1793": {
+  "name": "[Hell] Fortress Voucher",
+  "a11": 1793,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6730": 20
+    },
+    "give": {
+     "6739": 1
+    },
+    "notice": 3000
+   }
+  },
+  "decline": {},
+  "level": 166
+ },
+ "2246": {
+  "name": "[Lv. 131] Baz's Seal Stone Exchange [Accessory/EXP]",
+  "a11": 2246,
+  "offer": 10000,
+  "options": {
+   "20001": {
+    "need": {
+     "6137": 10
+    },
+    "give": {
+     "64610": 1
+    },
+    "lack": 21000,
+    "notice": 202
+   },
+   "20011": {
+    "need": {
+     "6137": 10
+    },
+    "give": {
+     "64611": 1
+    },
+    "lack": 21000,
+    "notice": 203
+   },
+   "20021": {
+    "need": {
+     "6137": 10
+    },
+    "exp": 1500000,
+    "lack": 21000,
+    "notice": 200
+   }
+  },
+  "decline": {
+   "10001": 20000,
+   "10002": 20010,
+   "10003": 20020
+  },
+  "level": 131
+ },
+ "2321": {
+  "name": "Incar Emblem Exchange",
+  "a11": 2321,
+  "offer": 10000,
+  "options": {
+   "11001": {
+    "need": {
+     "39025": 250
+    },
+    "give": {
+     "3968": 1
+    }
+   },
+   "12001": {
+    "need": {
+     "39025": 750,
+     "3968": 1
+    },
+    "give": {
+     "3969": 1
+    }
+   },
+   "13001": {
+    "need": {
+     "39025": 1500,
+     "3969": 1
+    },
+    "give": {
+     "3970": 1
+    }
+   }
+  },
+  "decline": {
+   "10001": 11000,
+   "10002": 12000,
+   "10003": 13000,
+   "10004": 20000,
+   "11002": 10000,
+   "12002": 10000,
+   "13002": 10000
+  }
+ },
+ "3445": {
+  "name": "[Aquarius] Lottery Ticket Drawing",
+  "a11": 3445,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6252": 1
+    },
+    "lack": 1100,
+    "random": [
+     [
+      60,
+      {
+       "dil": 100000,
+       "ok": 20000
+      }
+     ],
+     [
+      25,
+      {
+       "dil": 300000,
+       "ok": 21000
+      }
+     ],
+     [
+      10,
+      {
+       "dil": 500000,
+       "ok": 22000
+      }
+     ],
+     [
+      4,
+      {
+       "dil": 700000,
+       "ok": 23000
+      }
+     ],
+     [
+      1,
+      {
+       "dil": 1000000,
+       "ok": 24000
+      }
+     ]
+    ]
+   }
+  },
+  "decline": {
+   "10002": 11000
+  }
+ },
+ "3802": {
+  "name": "Move to Mana Crevice [Hamel]",
+  "a11": 3802,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "3891": 1
+    },
+    "lack": 10020,
+    "notice": 200,
+    "warp": [
+     19,
+     217,
+     194
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "3803": {
+  "name": "Move to Mana Crevice [Rad]",
+  "a11": 3803,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "3891": 1
+    },
+    "lack": 10020,
+    "notice": 200,
+    "warp": [
+     19,
+     217,
+     274
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "3804": {
+  "name": "Move to Mana Crevice [Akka]",
+  "a11": 3804,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "3891": 1
+    },
+    "lack": 10020,
+    "notice": 200,
+    "warp": [
+     19,
+     283,
+     303
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "3805": {
+  "name": "Enter the Secret Hallway",
+  "a11": 3805,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "3896": 1
+    },
+    "lack": 10020,
+    "notice": 200,
+    "warp": [
+     19,
+     473,
+     208
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "3806": {
+  "name": "Exit",
+  "a11": 3806,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     19,
+     245,
+     222
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "3807": {
+  "name": "Exit",
+  "a11": 3807,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     19,
+     244,
+     287
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "3808": {
+  "name": "Exit",
+  "a11": 3808,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     19,
+     297,
+     291
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "3809": {
+  "name": "Exit",
+  "a11": 3809,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     19,
+     373,
+     256
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "3931": {
+  "name": "[The Principles of Teleport] Finished",
+  "a11": 3931,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "give": {
+     "3891": 5
+    },
+    "once": 13000,
+    "no_quest": 12000,
+    "quest": 3951
+   }
+  },
+  "decline": {}
+ },
+ "3933": {
+  "name": "[The Art of Teleport] Finished",
+  "a11": 3933,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "give": {
+     "3891": 5
+    },
+    "once": 13000,
+    "no_quest": 12000,
+    "quest": 3871
+   }
+  },
+  "decline": {}
+ },
+ "3935": {
+  "name": "[The Side Effects of Teleport] Finished",
+  "a11": 3935,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "give": {
+     "3891": 5
+    },
+    "once": 13000,
+    "no_quest": 12000,
+    "quest": 3873
+   }
+  },
+  "decline": {}
+ },
+ "3991": {
+  "name": "Use Warp Stone",
+  "a11": 3991,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need_dil": 50000,
+    "lack": 10020,
+    "warp": [
+     19,
+     245,
+     222
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4041": {
+  "name": "[Lv.145] Orb of Engulfing Flames Exchange",
+  "a11": 4041,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "64084": 1
+    },
+    "give": {
+     "59008": 1
+    },
+    "need_dil": 2000000,
+    "ok": 20000,
+    "lack": 12000
+   }
+  },
+  "decline": {},
+  "level": 145,
+  "low_level": 19000
+ },
+ "4042": {
+  "name": "[Lv.145] Baz's Gold Ring Exchange",
+  "a11": 4042,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "64610": 1
+    },
+    "give": {
+     "59000": 1
+    },
+    "need_dil": 2000000,
+    "ok": 20000,
+    "lack": 12000,
+    "no_quest": 18000,
+    "quest": 4001
+   }
+  },
+  "decline": {},
+  "level": 145,
+  "low_level": 19000
+ },
+ "4043": {
+  "name": "[Lv.145] Baz's Indigo Ring Exchange",
+  "a11": 4043,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "64611": 1
+    },
+    "give": {
+     "59001": 1
+    },
+    "need_dil": 2000000,
+    "ok": 20000,
+    "lack": 12000,
+    "no_quest": 18000,
+    "quest": 4006
+   }
+  },
+  "decline": {},
+  "level": 145,
+  "low_level": 19000
+ },
+ "4044": {
+  "name": "[Lv.130] Howllight Ring Exchange",
+  "a11": 4044,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "64612": 1
+    },
+    "give": {
+     "59002": 1
+    },
+    "need_dil": 2000000,
+    "ok": 20000,
+    "lack": 12000,
+    "no_quest": 17000,
+    "quest": 4011
+   }
+  },
+  "decline": {},
+  "level": 130,
+  "low_level": 19000
+ },
+ "4045": {
+  "name": "[Lv.150]Howl Flame Ring Exchange",
+  "a11": 4045,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "59002": 1
+    },
+    "give": {
+     "59014": 1
+    },
+    "need_dil": 3000000,
+    "ok": 20000,
+    "lack": 12000,
+    "no_quest": 17000,
+    "quest": 4016
+   }
+  },
+  "decline": {},
+  "level": 150,
+  "low_level": 19000
+ },
+ "4046": {
+  "name": "[Lv.150] Helion's Seal Exchange",
+  "a11": 4046,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "54562": 1
+    },
+    "give": {
+     "59003": 1,
+     "3893": 1
+    },
+    "need_dil": 5000000,
+    "ok": 20000,
+    "lack": 12000
+   }
+  },
+  "decline": {},
+  "level": 150,
+  "low_level": 19000
+ },
+ "4047": {
+  "name": "[Lv.145] Link of Hallucination Exchange",
+  "a11": 4047,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "64614": 1
+    },
+    "give": {
+     "59004": 1,
+     "3897": 1
+    },
+    "need_dil": 3000000,
+    "ok": 20000,
+    "lack": 12000
+   }
+  },
+  "decline": {},
+  "level": 145,
+  "low_level": 19000
+ },
+ "4048": {
+  "name": "[Lv.160] Dead Protector's Ring Exchange",
+  "a11": 4048,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "59004": 1
+    },
+    "give": {
+     "59015": 1,
+     "3918": 1
+    },
+    "need_dil": 5000000,
+    "ok": 20000,
+    "lack": 12000
+   }
+  },
+  "decline": {},
+  "level": 160,
+  "low_level": 19000
+ },
+ "4051": {
+  "name": "Ring Reset: [Avatar Token]",
+  "a11": 4051,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "59003": 1
+    },
+    "give": {
+     "54562": 1
+    },
+    "ok": 20000,
+    "once": 12000
+   }
+  },
+  "decline": {}
+ },
+ "4056": {
+  "name": "Ring Reset: [Dead Protector's Ring]",
+  "a11": 4056,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "59004": 1
+    },
+    "give": {
+     "64614": 1
+    },
+    "ok": 20000,
+    "once": 12000
+   }
+  },
+  "decline": {}
+ },
+ "4061": {
+  "name": "Ring Reset: [Pledge of Disillusion]",
+  "a11": 4061,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "59015": 1
+    },
+    "give": {
+     "59004": 1
+    },
+    "ok": 20000,
+    "once": 12000
+   }
+  },
+  "decline": {}
+ },
+ "4062": {
+  "name": "Reset to Lower-Leveled Ring",
+  "a11": 4062,
+  "offer": 10000,
+  "options": {
+   "11001": {
+    "need": {
+     "59008": 1
+    },
+    "give": {
+     "64084": 1
+    },
+    "ok": 20000
+   },
+   "12001": {
+    "need": {
+     "59000": 1
+    },
+    "give": {
+     "64610": 1
+    },
+    "ok": 20000
+   },
+   "13001": {
+    "need": {
+     "59001": 1
+    },
+    "give": {
+     "64611": 1
+    },
+    "ok": 20000
+   }
+  },
+  "decline": {
+   "10001": 11000,
+   "10002": 12000,
+   "10003": 13000
+  }
+ },
+ "4063": {
+  "name": "Reset to Lower-Leveled Ring",
+  "a11": 4063,
+  "offer": 10000,
+  "options": {
+   "11001": {
+    "need": {
+     "59014": 1
+    },
+    "give": {
+     "59002": 1
+    },
+    "ok": 20000
+   },
+   "12001": {
+    "need": {
+     "59002": 1
+    },
+    "give": {
+     "64612": 1
+    },
+    "ok": 20000
+   }
+  },
+  "decline": {
+   "10001": 11000,
+   "10002": 12000
+  }
+ },
+ "4078": {
+  "name": "Den of Norak",
+  "a11": 4078,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     2,
+     267,
+     359
+    ]
+   }
+  },
+  "decline": {},
+  "level": 37,
+  "low_level": 11000
+ },
+ "4079": {
+  "name": "Crespo",
+  "a11": 4079,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     12,
+     404,
+     60
+    ]
+   }
+  },
+  "decline": {},
+  "level": 44,
+  "low_level": 11000
+ },
+ "4076": {
+  "name": "Castor Dungeon Eastern Entrance",
+  "a11": 4076,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     10,
+     205,
+     431
+    ]
+   }
+  },
+  "decline": {},
+  "level": 122,
+  "low_level": 11000
+ },
+ "4077": {
+  "name": "Castor Dungeon Southern Entrance",
+  "a11": 4077,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     10,
+     441,
+     262
+    ]
+   }
+  },
+  "decline": {},
+  "level": 122,
+  "low_level": 11000
+ },
+ "4192": {
+  "name": "Enter the Challenger's Chamber",
+  "a11": 4192,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     21,
+     84,
+     459
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4193": {
+  "name": "Exit the Challenger's Chamber",
+  "a11": 4193,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     21,
+     106,
+     461
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4194": {
+  "name": "Enter the Debater's Chamber",
+  "a11": 4194,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     21,
+     135,
+     474
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4195": {
+  "name": "Exit the Debater's Chamber.",
+  "a11": 4195,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     21,
+     134,
+     452
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4196": {
+  "name": "Enter the Secret Study",
+  "a11": 4196,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     21,
+     304,
+     335
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4197": {
+  "name": "Exit the Secret Study",
+  "a11": 4197,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     21,
+     329,
+     326
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4198": {
+  "name": "Enter the Forgotten Study",
+  "a11": 4198,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     21,
+     66,
+     154
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4199": {
+  "name": "Exit the Forgotten Study",
+  "a11": 4199,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     21,
+     17,
+     140
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "4254": {
+  "name": "Unity Stone",
+  "a11": 4254,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "3946": 10,
+     "64600": 1
+    },
+    "give": {
+     "65168": 1
+    },
+    "lack": 21000,
+    "notice": 202
+   },
+   "20011": {
+    "need": {
+     "3946": 10
+    },
+    "exp": 3600000,
+    "lack": 21000,
+    "notice": 200
+   }
+  },
+  "decline": {
+   "10002": 20010
+  },
+  "level": 105
+ },
+ "10015": {
+  "name": "[Event] Ring of the Deceased Exchange",
+  "a11": 10015,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6253": 1
+    },
+    "give": {
+     "54559": 1
+    },
+    "ok": 20000,
+    "lack": 1000
+   }
+  },
+  "decline": {}
+ },
+ "10801": {
+  "name": "Kualrin System",
+  "a11": 10801,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need_dil": 1000,
+    "lack": 3000,
+    "warp": [
+     51,
+     258,
+     344
+    ]
+   }
+  },
+  "decline": {},
+  "level": 60,
+  "low_level": 1000
+ },
+ "10802": {
+  "name": "Requies beach",
+  "a11": 10802,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     17,
+     38,
+     467
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "10901": {
+  "name": "Operating warp equipment.",
+  "a11": 10901,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need_dil": 10000,
+    "lack": 3000,
+    "warp": [
+     50,
+     187,
+     245
+    ]
+   }
+  },
+  "decline": {},
+  "level": 140
+ },
+ "10902": {
+  "name": "Operating warp equipment.",
+  "a11": 10902,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     47,
+     477,
+     36
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "11070": {
+  "name": "Veteran's Talisman Exchange",
+  "a11": 11070,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6225": 1
+    },
+    "give": {
+     "60153": 1
+    },
+    "ok": 20000,
+    "lack": 1000
+   }
+  },
+  "decline": {}
+ },
+ "11075": {
+  "name": "[Event] Veteran's Talisman Exchange Ticket",
+  "a11": 11075,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6225": 1
+    },
+    "give": {
+     "60153": 1
+    },
+    "ok": 20000,
+    "lack": 1000
+   }
+  },
+  "decline": {}
+ },
+ "11080": {
+  "name": "Veteran's Amulet 30 Days",
+  "a11": 11080,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6166": 1
+    },
+    "give": {
+     "60014": 1
+    },
+    "ok": 20000,
+    "lack": 1000
+   }
+  },
+  "decline": {}
+ },
+ "11090": {
+  "name": "Veteran's Amulet 15 Days",
+  "a11": 11090,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {
+     "6226": 1
+    },
+    "give": {
+     "60008": 1
+    },
+    "ok": 20000,
+    "lack": 1000
+   }
+  },
+  "decline": {}
+ },
+ "11701": {
+  "name": "Untie the rope.",
+  "a11": 11701,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     18,
+     83,
+     119
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "11702": {
+  "name": "Untie the rope.",
+  "a11": 11702,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     18,
+     89,
+     148
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "14100": {
+  "name": "What is this place for?",
+  "a11": 14100,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     61,
+     255,
+     279
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "14200": {
+  "name": "Leave Agency.",
+  "a11": 14200,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     0,
+     161,
+     219
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "14300": {
+  "name": "What is this place for?",
+  "a11": 14300,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     62,
+     255,
+     280
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "14400": {
+  "name": "Leave Agency",
+  "a11": 14400,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     7,
+     367,
+     285
+    ]
+   }
+  },
+  "decline": {}
+ },
+ "15700": {
+  "name": "Investigate.",
+  "a11": 15700,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     64,
+     260,
+     237
+    ]
+   }
+  },
+  "decline": {},
+  "level": 150,
+  "low_level": 1000
+ },
+ "15701": {
+  "name": "Control.",
+  "a11": 15701,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "warp": [
+     89,
+     296,
+     215
+    ]
+   }
+  },
+  "decline": {},
+  "level": 150,
+  "low_level": 1000
+ },
+ "10601": {
+  "name": "[Exchange] Guild of Glory Mark Exchange",
+  "a11": 10601,
+  "offer": 10000,
+  "options": {
+   "11001": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60040": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "11002": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60047": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "11003": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "8448": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "11004": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60050": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "11005": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60052": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "12001": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60054": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "12002": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60079": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   }
+  },
+  "decline": {
+   "10001": 11000,
+   "10002": 12000
+  }
+ },
+ "10701": {
+  "name": "[Exchange] Guild of Glory Mark Exchange",
+  "a11": 10701,
+  "offer": 10000,
+  "options": {
+   "11001": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60040": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "11002": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60047": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "11003": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "8448": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "11004": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60050": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "11005": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60052": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "12001": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60054": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   },
+   "12002": {
+    "need": {
+     "6165": 1
+    },
+    "give": {
+     "60079": 1
+    },
+    "lack": 1100,
+    "notice": 200
+   }
+  },
+  "decline": {
+   "10001": 11000,
+   "10002": 12000
+  }
+ },
+ "2351": {
+  "name": "New Power for My Wings!",
+  "a11": 2351,
+  "offer": 10000,
+  "options": {
+   "20001": {
+    "need": {
+     "6234": 1
+    },
+    "give": {
+     "50005": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "20002": {
+    "need": {
+     "6234": 1,
+     "50005": 1
+    },
+    "give": {
+     "50006": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "20003": {
+    "need": {
+     "6234": 1,
+     "50006": 1
+    },
+    "give": {
+     "50007": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "20004": {
+    "need": {
+     "6234": 1,
+     "50007": 1
+    },
+    "give": {
+     "50008": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "21001": {
+    "need": {
+     "6234": 1
+    },
+    "give": {
+     "50805": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "21002": {
+    "need": {
+     "6234": 1,
+     "50805": 1
+    },
+    "give": {
+     "50806": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "21003": {
+    "need": {
+     "6234": 1,
+     "50806": 1
+    },
+    "give": {
+     "50807": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "21004": {
+    "need": {
+     "6234": 1,
+     "50807": 1
+    },
+    "give": {
+     "50808": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "22001": {
+    "need": {
+     "6234": 1
+    },
+    "give": {
+     "51605": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "22002": {
+    "need": {
+     "6234": 1,
+     "51605": 1
+    },
+    "give": {
+     "51606": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "22003": {
+    "need": {
+     "6234": 1,
+     "51606": 1
+    },
+    "give": {
+     "51607": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "22004": {
+    "need": {
+     "6234": 1,
+     "51607": 1
+    },
+    "give": {
+     "51608": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "23001": {
+    "need": {
+     "6234": 1
+    },
+    "give": {
+     "52405": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "23002": {
+    "need": {
+     "6234": 1,
+     "52405": 1
+    },
+    "give": {
+     "52406": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "23003": {
+    "need": {
+     "6234": 1,
+     "52406": 1
+    },
+    "give": {
+     "52407": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "23004": {
+    "need": {
+     "6234": 1,
+     "52407": 1
+    },
+    "give": {
+     "52408": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "24001": {
+    "need": {
+     "6234": 1
+    },
+    "give": {
+     "53205": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "24002": {
+    "need": {
+     "6234": 1,
+     "53205": 1
+    },
+    "give": {
+     "53206": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "24003": {
+    "need": {
+     "6234": 1,
+     "53206": 1
+    },
+    "give": {
+     "53207": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "24004": {
+    "need": {
+     "6234": 1,
+     "53207": 1
+    },
+    "give": {
+     "53208": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "25001": {
+    "need": {
+     "6234": 1
+    },
+    "give": {
+     "54005": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "25002": {
+    "need": {
+     "6234": 1,
+     "54005": 1
+    },
+    "give": {
+     "54006": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "25003": {
+    "need": {
+     "6234": 1,
+     "54006": 1
+    },
+    "give": {
+     "54007": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "25004": {
+    "need": {
+     "6234": 1,
+     "54007": 1
+    },
+    "give": {
+     "54008": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "26001": {
+    "need": {
+     "6234": 1
+    },
+    "give": {
+     "54305": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "26002": {
+    "need": {
+     "6234": 1,
+     "54305": 1
+    },
+    "give": {
+     "54306": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "26003": {
+    "need": {
+     "6234": 1,
+     "54306": 1
+    },
+    "give": {
+     "54307": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   },
+   "26004": {
+    "need": {
+     "6234": 1,
+     "54307": 1
+    },
+    "give": {
+     "54308": 1
+    },
+    "ok": 30000,
+    "lack": 5000
+   }
+  },
+  "decline": {},
+  "level": 151,
+  "low_level": 1000,
+  "by_class": {
+   "offer": {
+    "0": [
+     [
+      0,
+      20000
+     ]
+    ],
+    "1": [
+     [
+      0,
+      21000
+     ]
+    ],
+    "2": [
+     [
+      0,
+      22000
+     ]
+    ],
+    "3": [
+     [
+      0,
+      23000
+     ]
+    ],
+    "4": [
+     [
+      0,
+      24000
+     ]
+    ],
+    "5": [
+     [
+      0,
+      25000
+     ]
+    ],
+    "6": [
+     [
+      0,
+      26000
+     ]
+    ]
+   }
+  }
+ },
+ "2316": {
+  "name": "Accessory Exchange",
+  "a11": 2316,
+  "offer": 10000,
+  "options": {
+   "10011": {
+    "need": {
+     "64616": 1,
+     "6229": 1
+    },
+    "give": {
+     "59006": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10012": {
+    "need": {
+     "59006": 1,
+     "6229": 1
+    },
+    "give": {
+     "59017": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10013": {
+    "need": {
+     "6229": 1
+    },
+    "give": {
+     "59005": 1
+    },
+    "need_any": [
+     64615,
+     54563
+    ],
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10014": {
+    "need": {
+     "59005": 1,
+     "6229": 1
+    },
+    "give": {
+     "59016": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10015": {
+    "need": {
+     "64617": 1,
+     "6229": 1
+    },
+    "give": {
+     "59007": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10016": {
+    "need": {
+     "59007": 1,
+     "6229": 1
+    },
+    "give": {
+     "59018": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10021": {
+    "need": {
+     "64085": 1,
+     "6229": 1
+    },
+    "give": {
+     "59009": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10022": {
+    "need": {
+     "59009": 1,
+     "6229": 1
+    },
+    "give": {
+     "59019": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10023": {
+    "need": {
+     "64086": 1,
+     "6229": 1
+    },
+    "give": {
+     "59010": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10024": {
+    "need": {
+     "59010": 1,
+     "6229": 1
+    },
+    "give": {
+     "59020": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10031": {
+    "need": {
+     "6229": 1
+    },
+    "give": {
+     "59011": 1
+    },
+    "need_any": [
+     65160,
+     54561
+    ],
+    "need_dil": 1000000,
+    "lack": 110
+   },
+   "10032": {
+    "need": {
+     "59011": 1,
+     "6229": 1
+    },
+    "give": {
+     "59021": 1
+    },
+    "need_dil": 1000000,
+    "lack": 110
+   }
+  },
+  "decline": {
+   "10001": 10010,
+   "10002": 10020,
+   "10003": 10030
+  }
+ },
+ "3246": {
+  "name": "Exchange the Incar's Sign",
+  "a11": 3246,
+  "offer": 10000,
+  "options": {
+   "10011": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "148": 1
+    },
+    "lack": 20000
+   },
+   "10012": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "99": 1
+    },
+    "lack": 20000
+   },
+   "10013": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "200": 1
+    },
+    "lack": 20000
+   },
+   "10021": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "147": 1
+    },
+    "lack": 20000
+   },
+   "10022": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "98": 1
+    },
+    "lack": 20000
+   },
+   "10023": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "199": 1
+    },
+    "lack": 20000
+   },
+   "10031": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "398": 1
+    },
+    "lack": 20000
+   },
+   "10032": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "349": 1
+    },
+    "lack": 20000
+   },
+   "10033": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "450": 1
+    },
+    "lack": 20000
+   },
+   "10041": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "397": 1
+    },
+    "lack": 20000
+   },
+   "10042": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "348": 1
+    },
+    "lack": 20000
+   },
+   "10043": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "449": 1
+    },
+    "lack": 20000
+   },
+   "10051": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "648": 1
+    },
+    "lack": 20000
+   },
+   "10052": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "599": 1
+    },
+    "lack": 20000
+   },
+   "10053": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "700": 1
+    },
+    "lack": 20000
+   },
+   "10061": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "647": 1
+    },
+    "lack": 20000
+   },
+   "10062": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "598": 1
+    },
+    "lack": 20000
+   },
+   "10063": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "699": 1
+    },
+    "lack": 20000
+   },
+   "10071": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "898": 1
+    },
+    "lack": 20000
+   },
+   "10072": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "849": 1
+    },
+    "lack": 20000
+   },
+   "10073": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "950": 1
+    },
+    "lack": 20000
+   },
+   "10081": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "897": 1
+    },
+    "lack": 20000
+   },
+   "10082": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "848": 1
+    },
+    "lack": 20000
+   },
+   "10083": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "949": 1
+    },
+    "lack": 20000
+   },
+   "10091": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "1148": 1
+    },
+    "lack": 20000
+   },
+   "10092": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "1099": 1
+    },
+    "lack": 20000
+   },
+   "10093": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "1200": 1
+    },
+    "lack": 20000
+   },
+   "10101": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "1147": 1
+    },
+    "lack": 20000
+   },
+   "10102": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "1098": 1
+    },
+    "lack": 20000
+   },
+   "10103": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "1199": 1
+    },
+    "lack": 20000
+   },
+   "10201": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "1398": 1
+    },
+    "lack": 20000
+   },
+   "10202": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "1349": 1
+    },
+    "lack": 20000
+   },
+   "10203": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "1450": 1
+    },
+    "lack": 20000
+   },
+   "10301": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "1397": 1
+    },
+    "lack": 20000
+   },
+   "10302": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "1348": 1
+    },
+    "lack": 20000
+   },
+   "10303": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "1449": 1
+    },
+    "lack": 20000
+   },
+   "10401": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "6311": 1
+    },
+    "lack": 20000
+   },
+   "10402": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "6307": 1
+    },
+    "lack": 20000
+   },
+   "10403": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "6309": 1
+    },
+    "lack": 20000
+   },
+   "10501": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "3805": 20
+    },
+    "lack": 20000
+   },
+   "10502": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "3806": 20
+    },
+    "lack": 20000
+   },
+   "10601": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "33923": 1
+    },
+    "lack": 20000
+   },
+   "10602": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "33873": 1
+    },
+    "lack": 20000
+   },
+   "10603": {
+    "need": {
+     "6191": 4
+    },
+    "give": {
+     "43003": 1
+    },
+    "lack": 20000
+   },
+   "10701": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "33933": 1
+    },
+    "lack": 20000
+   },
+   "10702": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "33883": 1
+    },
+    "lack": 20000
+   },
+   "10703": {
+    "need": {
+     "6191": 6
+    },
+    "give": {
+     "43004": 1
+    },
+    "lack": 20000
+   }
+  },
+  "decline": {
+   "10002": 10400,
+   "10003": 10500,
+   "10004": 20000,
+   "10005": 10000
+  },
+  "by_class": {
+   "10001": {
+    "0": [
+     [
+      38,
+      10010
+     ],
+     [
+      50,
+      10020
+     ]
+    ],
+    "1": [
+     [
+      38,
+      10030
+     ],
+     [
+      50,
+      10040
+     ]
+    ],
+    "2": [
+     [
+      38,
+      10050
+     ],
+     [
+      50,
+      10060
+     ]
+    ],
+    "3": [
+     [
+      38,
+      10070
+     ],
+     [
+      50,
+      10080
+     ]
+    ],
+    "4": [
+     [
+      38,
+      10090
+     ],
+     [
+      50,
+      10100
+     ]
+    ],
+    "5": [
+     [
+      38,
+      10200
+     ],
+     [
+      50,
+      10300
+     ]
+    ],
+    "6": [
+     [
+      38,
+      10600
+     ],
+     [
+      50,
+      10700
+     ]
+    ]
+   }
+  }
+ },
+ "3247": {
+  "name": "Exchange the Incar's Sign",
+  "a11": 3247,
+  "offer": 10000,
+  "options": {
+   "10011": {
+    "need": {
+     "6191": 10
+    },
+    "give": {
+     "146": 1
+    },
+    "lack": 20000
+   },
+   "10012": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "97": 1
+    },
+    "lack": 20000
+   },
+   "10013": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "198": 1
+    },
+    "lack": 20000
+   },
+   "10021": {
+    "need": {
+     "6191": 10
+    },
+    "give": {
+     "396": 1
+    },
+    "lack": 20000
+   },
+   "10022": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "347": 1
+    },
+    "lack": 20000
+   },
+   "10023": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "448": 1
+    },
+    "lack": 20000
+   },
+   "10031": {
+    "need": {
+     "6191": 10
+    },
+    "give": {
+     "646": 1
+    },
+    "lack": 20000
+   },
+   "10032": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "597": 1
+    },
+    "lack": 20000
+   },
+   "10033": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "698": 1
+    },
+    "lack": 20000
+   },
+   "10041": {
+    "need": {
+     "6191": 10
+    },
+    "give": {
+     "896": 1
+    },
+    "lack": 20000
+   },
+   "10042": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "847": 1
+    },
+    "lack": 20000
+   },
+   "10043": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "948": 1
+    },
+    "lack": 20000
+   },
+   "10051": {
+    "need": {
+     "6191": 10
+    },
+    "give": {
+     "1146": 1
+    },
+    "lack": 20000
+   },
+   "10052": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "1097": 1
+    },
+    "lack": 20000
+   },
+   "10053": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "1198": 1
+    },
+    "lack": 20000
+   },
+   "10061": {
+    "need": {
+     "6191": 10
+    },
+    "give": {
+     "1396": 1
+    },
+    "lack": 20000
+   },
+   "10062": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "1347": 1
+    },
+    "lack": 20000
+   },
+   "10063": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "1448": 1
+    },
+    "lack": 20000
+   },
+   "10071": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "64529": 1
+    },
+    "lack": 20000
+   },
+   "10072": {
+    "need": {
+     "6191": 2
+    },
+    "give": {
+     "64536": 1
+    },
+    "lack": 20000
+   },
+   "10073": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "64530": 1
+    },
+    "lack": 20000
+   },
+   "10074": {
+    "need": {
+     "6191": 2
+    },
+    "give": {
+     "64537": 1
+    },
+    "lack": 20000
+   },
+   "10081": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "3807": 20
+    },
+    "lack": 20000
+   },
+   "10082": {
+    "need": {
+     "6191": 1
+    },
+    "give": {
+     "3808": 20
+    },
+    "lack": 20000
+   },
+   "10091": {
+    "need": {
+     "6191": 10
+    },
+    "give": {
+     "33934": 1
+    },
+    "lack": 20000
+   },
+   "10092": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "33893": 1
+    },
+    "lack": 20000
+   },
+   "10093": {
+    "need": {
+     "6191": 8
+    },
+    "give": {
+     "43005": 1
+    },
+    "lack": 20000
+   }
+  },
+  "decline": {
+   "10002": 10070,
+   "10003": 10080,
+   "10004": 20000,
+   "10005": 10000
+  },
+  "by_class": {
+   "10001": {
+    "0": [
+     [
+      63,
+      10010
+     ]
+    ],
+    "1": [
+     [
+      63,
+      10020
+     ]
+    ],
+    "2": [
+     [
+      63,
+      10030
+     ]
+    ],
+    "3": [
+     [
+      63,
+      10040
+     ]
+    ],
+    "4": [
+     [
+      63,
+      10050
+     ]
+    ],
+    "5": [
+     [
+      63,
+      10060
+     ]
+    ],
+    "6": [
+     [
+      63,
+      10090
+     ]
+    ]
+   }
+  }
+ },
+ "3291": {
+  "name": "Exchange Incar's Medal",
+  "a11": 3291,
+  "offer": 10000,
+  "options": {
+   "10011": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2433": 1
+    },
+    "lack": 20000
+   },
+   "10012": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2683": 1
+    },
+    "lack": 20000
+   },
+   "10013": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2583": 1
+    },
+    "lack": 20000
+   },
+   "10014": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2480": 1
+    },
+    "lack": 20000
+   },
+   "10015": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2730": 1
+    },
+    "lack": 20000
+   },
+   "10021": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2413": 1
+    },
+    "lack": 20000
+   },
+   "10022": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2883": 1
+    },
+    "lack": 20000
+   },
+   "10023": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2933": 1
+    },
+    "lack": 20000
+   },
+   "10031": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2983": 1
+    },
+    "lack": 20000
+   },
+   "10032": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "3033": 1
+    },
+    "lack": 20000
+   },
+   "10041": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "2533": 1
+    },
+    "lack": 20000
+   },
+   "10042": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "3033": 1
+    },
+    "lack": 20000
+   },
+   "10051": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "3133": 1
+    },
+    "lack": 20000
+   },
+   "10061": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "3213": 1
+    },
+    "lack": 20000
+   },
+   "10071": {
+    "need": {
+     "6217": 14
+    },
+    "give": {
+     "33320": 1
+    },
+    "lack": 20000
+   },
+   "10101": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2434": 1
+    },
+    "lack": 20000
+   },
+   "10102": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2684": 1
+    },
+    "lack": 20000
+   },
+   "10103": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2584": 1
+    },
+    "lack": 20000
+   },
+   "10104": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2481": 1
+    },
+    "lack": 20000
+   },
+   "10105": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2731": 1
+    },
+    "lack": 20000
+   },
+   "10201": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2414": 1
+    },
+    "lack": 20000
+   },
+   "10202": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2884": 1
+    },
+    "lack": 20000
+   },
+   "10203": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2934": 1
+    },
+    "lack": 20000
+   },
+   "10301": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2984": 1
+    },
+    "lack": 20000
+   },
+   "10302": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "3034": 1
+    },
+    "lack": 20000
+   },
+   "10401": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "2534": 1
+    },
+    "lack": 20000
+   },
+   "10402": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "3034": 1
+    },
+    "lack": 20000
+   },
+   "10501": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "3134": 1
+    },
+    "lack": 20000
+   },
+   "10601": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "3214": 1
+    },
+    "lack": 20000
+   },
+   "10701": {
+    "need": {
+     "6217": 4
+    },
+    "give": {
+     "6307": 1
+    },
+    "lack": 20000
+   },
+   "10702": {
+    "need": {
+     "6217": 4
+    },
+    "give": {
+     "6309": 1
+    },
+    "lack": 20000
+   },
+   "10703": {
+    "need": {
+     "6217": 25
+    },
+    "give": {
+     "6311": 1
+    },
+    "lack": 20000
+   },
+   "10801": {
+    "need": {
+     "6217": 8
+    },
+    "give": {
+     "3963": 1
+    },
+    "lack": 20000
+   },
+   "10901": {
+    "need": {
+     "6217": 1
+    },
+    "give": {
+     "3807": 20
+    },
+    "lack": 20000
+   },
+   "10902": {
+    "need": {
+     "6217": 1
+    },
+    "give": {
+     "3808": 20
+    },
+    "lack": 20000
+   },
+   "11001": {
+    "need": {
+     "6217": 20
+    },
+    "give": {
+     "33330": 1
+    },
+    "lack": 20000
+   }
+  },
+  "decline": {
+   "10003": 10700,
+   "10004": 10800,
+   "10005": 10900,
+   "10006": 20000,
+   "10007": 10000
+  },
+  "by_class": {
+   "10001": {
+    "0": [
+     [
+      72,
+      10010
+     ]
+    ],
+    "1": [
+     [
+      72,
+      10020
+     ]
+    ],
+    "2": [
+     [
+      72,
+      10030
+     ]
+    ],
+    "3": [
+     [
+      72,
+      10040
+     ]
+    ],
+    "4": [
+     [
+      72,
+      10050
+     ]
+    ],
+    "5": [
+     [
+      72,
+      10060
+     ]
+    ],
+    "6": [
+     [
+      72,
+      10070
+     ]
+    ]
+   },
+   "10002": {
+    "0": [
+     [
+      78,
+      10100
+     ]
+    ],
+    "1": [
+     [
+      78,
+      10200
+     ]
+    ],
+    "2": [
+     [
+      78,
+      10300
+     ]
+    ],
+    "3": [
+     [
+      78,
+      10400
+     ]
+    ],
+    "4": [
+     [
+      78,
+      10500
+     ]
+    ],
+    "5": [
+     [
+      78,
+      10600
+     ]
+    ],
+    "6": [
+     [
+      78,
+      11000
+     ]
+    ]
+   }
+  }
+ },
+ "3296": {
+  "name": "Exchange Incar's Badge",
+  "a11": 3296,
+  "offer": 10000,
+  "options": {
+   "10011": {
+    "need": {
+     "6218": 8
+    },
+    "give": {
+     "3964": 1
+    },
+    "lack": 20000
+   },
+   "10021": {
+    "need": {
+     "6218": 6
+    },
+    "give": {
+     "6307": 1
+    },
+    "lack": 20000
+   },
+   "10022": {
+    "need": {
+     "6218": 6
+    },
+    "give": {
+     "6309": 1
+    },
+    "lack": 20000
+   },
+   "10023": {
+    "need": {
+     "6218": 12
+    },
+    "give": {
+     "6311": 1
+    },
+    "lack": 20000
+   },
+   "10031": {
+    "need": {
+     "6218": 1
+    },
+    "give": {
+     "3813": 20
+    },
+    "lack": 20000
+   },
+   "10032": {
+    "need": {
+     "6218": 1
+    },
+    "give": {
+     "3810": 20
+    },
+    "lack": 20000
+   }
+  },
+  "decline": {
+   "10001": 10010,
+   "10002": 10020,
+   "10003": 10030,
+   "10004": 20000,
+   "10005": 10000
+  },
+  "by_class": {}
+ },
+ "3297": {
+  "name": "Exchange Incar's Seal",
+  "a11": 3297,
+  "offer": 10000,
+  "options": {
+   "10011": {
+    "need": {
+     "6219": 8
+    },
+    "give": {
+     "3965": 1
+    },
+    "lack": 20000
+   },
+   "10012": {
+    "need": {
+     "6219": 60
+    },
+    "give": {
+     "3966": 1
+    },
+    "lack": 20000
+   },
+   "10013": {
+    "need": {
+     "6219": 60
+    },
+    "give": {
+     "3967": 1
+    },
+    "lack": 20000
+   },
+   "10021": {
+    "need": {
+     "6219": 4
+    },
+    "give": {
+     "6314": 1
+    },
+    "lack": 20000
+   },
+   "10022": {
+    "need": {
+     "6219": 8
+    },
+    "give": {
+     "6311": 1
+    },
+    "lack": 20000
+   },
+   "10031": {
+    "need": {
+     "6219": 1
+    },
+    "give": {
+     "3813": 20
+    },
+    "lack": 20000
+   },
+   "10032": {
+    "need": {
+     "6219": 1
+    },
+    "give": {
+     "3810": 20
+    },
+    "lack": 20000
+   }
+  },
+  "decline": {
+   "10001": 10010,
+   "10002": 10020,
+   "10003": 10030,
+   "10004": 20000,
+   "10005": 10000
+  },
+  "by_class": {}
+ },
+ "3581": {
+  "name": "Using Warp Stone",
+  "a11": 3581,
+  "offer": 10000,
+  "decline": {},
+  "options": {
+   "10001": {
+    "need": {
+     "6294": 1
+    },
+    "warp_by_npc": {
+     "1214": [
+      72,
+      350,
+      492
+     ],
+     "1215": [
+      72,
+      17,
+      32
+     ],
+     "1218": [
+      73,
+      350,
+      492
+     ],
+     "1219": [
+      73,
+      17,
+      32
+     ],
+     "1221": [
+      74,
+      350,
+      492
+     ],
+     "1222": [
+      74,
+      17,
+      32
+     ],
+     "1223": [
+      75,
+      350,
+      492
+     ],
+     "1224": [
+      75,
+      17,
+      32
+     ]
+    }
+   }
+  }
+ },
+ "3466": {
+  "name": "I want to purchase a skill book.",
+  "a11": 3466,
+  "level": 131,
+  "offer": 10000,
+  "options": {
+   "10001": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "48614": 1
+    }
+   },
+   "10002": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "48617": 1
+    }
+   },
+   "11001": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "4351": 1
+    }
+   },
+   "11002": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "4354": 1
+    }
+   },
+   "12001": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "4656": 1
+    }
+   },
+   "12002": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "4658": 1
+    }
+   },
+   "13001": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "4963": 1
+    }
+   },
+   "13002": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "4964": 1
+    }
+   },
+   "14001": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "5254": 1
+    }
+   },
+   "14002": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "5257": 1
+    }
+   },
+   "15001": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "5549": 1
+    }
+   },
+   "15002": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "5552": 1
+    }
+   },
+   "16001": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "5628": 1
+    }
+   },
+   "16002": {
+    "need": {},
+    "need_dil": 570000,
+    "give": {
+     "5631": 1
+    }
+   }
+  },
+  "decline": {},
+  "by_class": {
+   "offer": {
+    "0": [
+     [
+      0,
+      10000
+     ]
+    ],
+    "1": [
+     [
+      0,
+      11000
+     ]
+    ],
+    "2": [
+     [
+      0,
+      12000
+     ]
+    ],
+    "3": [
+     [
+      0,
+      13000
+     ]
+    ],
+    "4": [
+     [
+      0,
+      14000
+     ]
+    ],
+    "5": [
+     [
+      0,
+      15000
+     ]
+    ],
+    "6": [
+     [
+      0,
+      16000
+     ]
+    ]
+   }
+  }
+ }
 }

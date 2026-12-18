@@ -1,0 +1,12 @@
+Creature,SERVANT,,,,,,,,,,,,,
+Index,4925,,,,,,,,,,,,,
+Skeleton,Monster\darkzombie.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,STAND,0,Monster\darkzombie\darkzombie_stand.anim,4,1,2.66,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\darkzombie\darkzombie_cstand.anim,4,1,1.9,0,0,0,0,0,0,0,0
+0,SM_STAND,0,Monster\darkzombie\darkzombie_stand.anim,4,1,2.66,0,0,0,0,0,0,0,0
+0,SM_STAND,1,Monster\darkzombie\darkzombie_cstand.anim,4,1,1.9,0,0,0,0,0,0,0,0
+0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\darkzombie\darkzombie_walk.anim,4,1,1,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\darkzombie\darkzombie_cwalk.anim,4,1,1,0,0,0,0,0,0,0,0

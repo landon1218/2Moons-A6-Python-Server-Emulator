@@ -11,7 +11,7 @@ AvailFlag,1
 IconIndex,730
 IconPosX,1
 IconPosY,4
-IconTabIndex,4
+IconTabIndex,1
 Description,스태프\ 이계의 혼령들을 소환해 타겟 주변의 적들을 공격한다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,5877 @@
+<window>
+name storesearch
+enable true
+visible true
+layer 100
+rect 200 150 917 637
+titlerect 28 2 687 16
+<panel>
+id pan_store
+enable true
+visible true
+layer 1
+rect 0 0 717 487
+<image>
+key none
+screen StorePurchase
+index 1
+</image>
+</panel>
+<label>
+id lbl_title
+enable true
+visible true
+align center
+layer 60
+rect 28 2 687 16
+<title>
+color ffffffff
+fontIndex 4
+text2 2009 5
+</title>
+</label>
+<label>
+id lbl_treetitle
+enable true
+visible true
+align center
+layer 60
+rect 6 26 269 16
+<title>
+color ffffffff
+fontIndex 4
+text2 2009 6
+</title>
+</label>
+<label>
+id lbl_Boardtitle
+enable true
+visible true
+align center
+layer 60
+rect 288 26 422 16
+<title>
+color ffffffff
+fontIndex 4
+text2 2009 7
+</title>
+</label>
+<button>
+id btn_exit
+enable true
+visible true
+layer 100
+rect 701 3 13 13
+<image>
+key none
+screen etc_01
+index 3
+</image>
+<image>
+key over
+screen etc_01
+index 4
+</image>
+<image>
+key down
+screen etc_01
+index 5
+</image>
+</button>
+<panel>
+id multi_tree
+enable true
+visible true
+layer 100
+rect 6 48 269 396
+<button>
+id trp00
+enable true
+visible false
+layer 101
+rect 0 3 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm00
+enable true
+visible false
+layer 101
+rect 0 3 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh00
+enable true
+visible false
+layer 100
+rect 12 0 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs00
+enable true
+visible false
+layer 100
+rect 12 0 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp01
+enable true
+visible false
+layer 101
+rect 0 21 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm01
+enable true
+visible false
+layer 101
+rect 0 21 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh01
+enable true
+visible false
+layer 100
+rect 12 18 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs01
+enable true
+visible false
+layer 100
+rect 12 18 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp02
+enable true
+visible false
+layer 101
+rect 0 39 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm02
+enable true
+visible false
+layer 101
+rect 0 39 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh02
+enable true
+visible false
+layer 100
+rect 12 36 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs02
+enable true
+visible false
+layer 100
+rect 12 36 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp03
+enable true
+visible false
+layer 101
+rect 0 57 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm03
+enable true
+visible false
+layer 101
+rect 0 57 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh03
+enable true
+visible false
+layer 100
+rect 12 54 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs03
+enable true
+visible false
+layer 100
+rect 12 54 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp04
+enable true
+visible false
+layer 101
+rect 0 75 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm04
+enable true
+visible false
+layer 101
+rect 0 75 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh04
+enable true
+visible false
+layer 100
+rect 12 72 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs04
+enable true
+visible false
+layer 100
+rect 12 72 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp05
+enable true
+visible false
+layer 101
+rect 0 93 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm05
+enable true
+visible false
+layer 101
+rect 0 93 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh05
+enable true
+visible false
+layer 100
+rect 12 90 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs05
+enable true
+visible false
+layer 100
+rect 12 90 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp06
+enable true
+visible false
+layer 101
+rect 0 111 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm06
+enable true
+visible false
+layer 101
+rect 0 111 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh06
+enable true
+visible false
+layer 100
+rect 12 108 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs06
+enable true
+visible false
+layer 100
+rect 12 108 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp07
+enable true
+visible false
+layer 101
+rect 0 129 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm07
+enable true
+visible false
+layer 101
+rect 0 129 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh07
+enable true
+visible false
+layer 100
+rect 12 126 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs07
+enable true
+visible false
+layer 100
+rect 12 126 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp08
+enable true
+visible false
+layer 101
+rect 0 147 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm08
+enable true
+visible false
+layer 101
+rect 0 147 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh08
+enable true
+visible false
+layer 100
+rect 12 144 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs08
+enable true
+visible false
+layer 100
+rect 12 144 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp09
+enable true
+visible false
+layer 101
+rect 0 165 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm09
+enable true
+visible false
+layer 101
+rect 0 165 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh09
+enable true
+visible false
+layer 100
+rect 12 162 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs09
+enable true
+visible false
+layer 100
+rect 12 162 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp10
+enable true
+visible false
+layer 101
+rect 0 183 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm10
+enable true
+visible false
+layer 101
+rect 0 183 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh10
+enable true
+visible false
+layer 100
+rect 12 180 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs10
+enable true
+visible false
+layer 100
+rect 12 180 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp11
+enable true
+visible false
+layer 101
+rect 0 201 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm11
+enable true
+visible false
+layer 101
+rect 0 201 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh11
+enable true
+visible false
+layer 100
+rect 12 198 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs11
+enable true
+visible false
+layer 100
+rect 12 198 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp12
+enable true
+visible false
+layer 101
+rect 0 219 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm12
+enable true
+visible false
+layer 101
+rect 0 219 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh12
+enable true
+visible false
+layer 100
+rect 12 216 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs12
+enable true
+visible false
+layer 100
+rect 12 216 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp13
+enable true
+visible false
+layer 101
+rect 0 237 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm13
+enable true
+visible false
+layer 101
+rect 0 237 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh13
+enable true
+visible false
+layer 100
+rect 12 234 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs13
+enable true
+visible false
+layer 100
+rect 12 234 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp14
+enable true
+visible false
+layer 101
+rect 0 255 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm14
+enable true
+visible false
+layer 101
+rect 0 255 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh14
+enable true
+visible false
+layer 100
+rect 12 252 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs14
+enable true
+visible false
+layer 100
+rect 12 252 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp15
+enable true
+visible false
+layer 101
+rect 0 273 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm15
+enable true
+visible false
+layer 101
+rect 0 273 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh15
+enable true
+visible false
+layer 100
+rect 12 270 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs15
+enable true
+visible false
+layer 100
+rect 12 270 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp16
+enable true
+visible false
+layer 101
+rect 0 291 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm16
+enable true
+visible false
+layer 101
+rect 0 291 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh16
+enable true
+visible false
+layer 100
+rect 12 288 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs16
+enable true
+visible false
+layer 100
+rect 12 288 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp17
+enable true
+visible false
+layer 101
+rect 0 309 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm17
+enable true
+visible false
+layer 101
+rect 0 309 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh17
+enable true
+visible false
+layer 100
+rect 12 306 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs17
+enable true
+visible false
+layer 100
+rect 12 306 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp18
+enable true
+visible false
+layer 101
+rect 0 327 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm18
+enable true
+visible false
+layer 101
+rect 0 327 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh18
+enable true
+visible false
+layer 100
+rect 12 324 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs18
+enable true
+visible false
+layer 100
+rect 12 324 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp19
+enable true
+visible false
+layer 101
+rect 0 345 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm19
+enable true
+visible false
+layer 101
+rect 0 345 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh19
+enable true
+visible false
+layer 100
+rect 12 342 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs19
+enable true
+visible false
+layer 100
+rect 12 342 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp20
+enable true
+visible false
+layer 101
+rect 0 363 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm20
+enable true
+visible false
+layer 101
+rect 0 363 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh20
+enable true
+visible false
+layer 100
+rect 12 360 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs20
+enable true
+visible false
+layer 100
+rect 12 360 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trp21
+enable true
+visible false
+layer 101
+rect 0 381 12 12
+<image>
+key none
+screen etc_01
+index 7
+</image>
+</button>
+<button>
+id trm21
+enable true
+visible false
+layer 101
+rect 0 381 12 12
+<image>
+key none
+screen etc_01
+index 11
+</image>
+</button>
+<button>
+id trh21
+enable true
+visible false
+layer 100
+rect 12 378 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ff74AEE4
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id trs21
+enable true
+visible false
+layer 100
+rect 12 378 245 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key check
+screen questwin
+index 91
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<vscroll>
+id multi_tree_scroll
+enable true
+visible true
+layer 1
+rect 258 0 12 396
+maxvalue 0
+buttontick 1
+<button>
+id multi_tree_scroll_upbtn
+enable true
+visible true
+layer 100
+rect 0 0 12 12
+type 1
+<image>
+key 0
+screen etc_01
+index 19
+</image>
+<image>
+key over
+screen etc_01
+index 20
+</image>
+<image>
+key down
+screen etc_01
+index 21
+</image>
+<image>
+key disable
+screen etc_01
+index 18
+</image>
+</button>
+<button>
+id multi_tree_scroll_downbtn
+enable true
+visible true
+layer 100
+rect 0 384 12 12
+type 1
+<image>
+key 0
+screen etc_01
+index 15
+</image>
+<image>
+key over
+screen etc_01
+index 16
+</image>
+<image>
+key down
+screen etc_01
+index 17
+</image>
+<image>
+key disable
+screen etc_01
+index 14
+</image>
+</button>
+<panel>
+id multi_tree_scroll_bar
+enable true
+visible true
+layer 100
+rect 0 0 12 19
+moveable true
+noneimage true
+<image>
+key none
+screen etc_01
+index 24
+</image>
+<image>
+key over
+screen etc_01
+index 25
+</image>
+</panel>
+</vscroll>
+</panel>
+<panel>
+id freeboard
+enable true
+visible true
+layer 100
+rect 288 48 423 396
+<button>
+id fbt0
+enable true
+visible true
+layer 100
+rect 0 0 50 20
+align center
+tooltip 2009 23
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 2009 1
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id fbu0
+enable true
+visible false
+layer 110
+rect 37 4 12 12
+<image>
+key none
+screen etc_01
+index 20
+</image>
+</button>
+<button>
+id fbd0
+enable true
+visible false
+layer 110
+rect 37 4 12 12
+<image>
+key none
+screen etc_01
+index 16
+</image>
+</button>
+<label>
+id fbn00
+enable true
+visible false
+layer 100
+rect 2 20 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn01
+enable true
+visible false
+layer 100
+rect 2 38 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn02
+enable true
+visible false
+layer 100
+rect 2 56 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn03
+enable true
+visible false
+layer 100
+rect 2 74 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn04
+enable true
+visible false
+layer 100
+rect 2 92 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn05
+enable true
+visible false
+layer 100
+rect 2 110 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn06
+enable true
+visible false
+layer 100
+rect 2 128 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn07
+enable true
+visible false
+layer 100
+rect 2 146 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn08
+enable true
+visible false
+layer 100
+rect 2 164 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn09
+enable true
+visible false
+layer 100
+rect 2 182 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn10
+enable true
+visible false
+layer 100
+rect 2 200 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn11
+enable true
+visible false
+layer 100
+rect 2 218 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn12
+enable true
+visible false
+layer 100
+rect 2 236 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn13
+enable true
+visible false
+layer 100
+rect 2 254 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn14
+enable true
+visible false
+layer 100
+rect 2 272 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn15
+enable true
+visible false
+layer 100
+rect 2 290 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn16
+enable true
+visible false
+layer 100
+rect 2 308 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn17
+enable true
+visible false
+layer 100
+rect 2 326 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn18
+enable true
+visible false
+layer 100
+rect 2 344 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbn19
+enable true
+visible false
+layer 100
+rect 2 362 46 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id fbt1
+enable true
+visible true
+layer 100
+rect 50 0 220 20
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 2009 2
+</title>
+</button>
+<panel>
+id fbv1
+enable true
+visible true
+layer 120
+rect 49 2 2 16
+<image>
+key none
+screen StorePurchase
+index 3
+</image>
+</panel>
+<button>
+id fbi00
+enable true
+visible false
+layer 100
+rect 52 20 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi01
+enable true
+visible false
+layer 100
+rect 52 38 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi02
+enable true
+visible false
+layer 100
+rect 52 56 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi03
+enable true
+visible false
+layer 100
+rect 52 74 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi04
+enable true
+visible false
+layer 100
+rect 52 92 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi05
+enable true
+visible false
+layer 100
+rect 52 110 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi06
+enable true
+visible false
+layer 100
+rect 52 128 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi07
+enable true
+visible false
+layer 100
+rect 52 146 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi08
+enable true
+visible false
+layer 100
+rect 52 164 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi09
+enable true
+visible false
+layer 100
+rect 52 182 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi10
+enable true
+visible false
+layer 100
+rect 52 200 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi11
+enable true
+visible false
+layer 100
+rect 52 218 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi12
+enable true
+visible false
+layer 100
+rect 52 236 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi13
+enable true
+visible false
+layer 100
+rect 52 254 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi14
+enable true
+visible false
+layer 100
+rect 52 272 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi15
+enable true
+visible false
+layer 100
+rect 52 290 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi16
+enable true
+visible false
+layer 100
+rect 52 308 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi17
+enable true
+visible false
+layer 100
+rect 52 326 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi18
+enable true
+visible false
+layer 100
+rect 52 344 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbi19
+enable true
+visible false
+layer 100
+rect 52 362 216 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<image>
+key over
+screen StorePurchase
+index 11
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+<title>
+state down
+color ffFFFFFF
+fontIndex 4
+position 3 3
+</title>
+</button>
+<button>
+id fbt2
+enable true
+visible true
+layer 100
+rect 270 0 100 20
+align center
+tooltip 2009 24
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 2009 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id fbu2
+enable true
+visible false
+layer 110
+rect 357 4 12 12
+<image>
+key none
+screen etc_01
+index 20
+</image>
+</button>
+<button>
+id fbd2
+enable true
+visible false
+layer 110
+rect 357 4 12 12
+<image>
+key none
+screen etc_01
+index 16
+</image>
+</button>
+<panel>
+id fbv2
+enable true
+visible true
+layer 120
+rect 269 2 2 16
+<image>
+key none
+screen StorePurchase
+index 3
+</image>
+</panel>
+<label>
+id fbp00
+enable true
+visible false
+layer 100
+rect 272 20 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp01
+enable true
+visible false
+layer 100
+rect 272 38 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp02
+enable true
+visible false
+layer 100
+rect 272 56 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp03
+enable true
+visible false
+layer 100
+rect 272 74 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp04
+enable true
+visible false
+layer 100
+rect 272 92 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp05
+enable true
+visible false
+layer 100
+rect 272 110 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp06
+enable true
+visible false
+layer 100
+rect 272 128 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp07
+enable true
+visible false
+layer 100
+rect 272 146 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp08
+enable true
+visible false
+layer 100
+rect 272 164 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp09
+enable true
+visible false
+layer 100
+rect 272 182 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp10
+enable true
+visible false
+layer 100
+rect 272 200 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp11
+enable true
+visible false
+layer 100
+rect 272 218 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp12
+enable true
+visible false
+layer 100
+rect 272 236 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp13
+enable true
+visible false
+layer 100
+rect 272 254 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp14
+enable true
+visible false
+layer 100
+rect 272 272 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp15
+enable true
+visible false
+layer 100
+rect 272 290 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp16
+enable true
+visible false
+layer 100
+rect 272 308 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp17
+enable true
+visible false
+layer 100
+rect 272 326 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp18
+enable true
+visible false
+layer 100
+rect 272 344 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id fbp19
+enable true
+visible false
+layer 100
+rect 272 362 90 18
+align right
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id fbt3
+enable true
+visible true
+layer 100
+rect 370 0 53 20
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 2009 4
+</title>
+</button>
+<panel>
+id fbv3
+enable true
+visible true
+layer 120
+rect 369 2 2 16
+<image>
+key none
+screen StorePurchase
+index 3
+</image>
+</panel>
+<button>
+id fbs00
+enable true
+visible false
+layer 110
+rect 373 21 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby00
+enable true
+visible false
+layer 110
+rect 397 21 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs01
+enable true
+visible false
+layer 110
+rect 373 39 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby01
+enable true
+visible false
+layer 110
+rect 397 39 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs02
+enable true
+visible false
+layer 110
+rect 373 57 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby02
+enable true
+visible false
+layer 110
+rect 397 57 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs03
+enable true
+visible false
+layer 110
+rect 373 75 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby03
+enable true
+visible false
+layer 110
+rect 397 75 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs04
+enable true
+visible false
+layer 110
+rect 373 93 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby04
+enable true
+visible false
+layer 110
+rect 397 93 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs05
+enable true
+visible false
+layer 110
+rect 373 111 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby05
+enable true
+visible false
+layer 110
+rect 397 111 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs06
+enable true
+visible false
+layer 110
+rect 373 129 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby06
+enable true
+visible false
+layer 110
+rect 397 129 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs07
+enable true
+visible false
+layer 110
+rect 373 147 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby07
+enable true
+visible false
+layer 110
+rect 397 147 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs08
+enable true
+visible false
+layer 110
+rect 373 165 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby08
+enable true
+visible false
+layer 110
+rect 397 165 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs09
+enable true
+visible false
+layer 110
+rect 373 183 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby09
+enable true
+visible false
+layer 110
+rect 397 183 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs10
+enable true
+visible false
+layer 110
+rect 373 201 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby10
+enable true
+visible false
+layer 110
+rect 397 201 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs11
+enable true
+visible false
+layer 110
+rect 373 219 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby11
+enable true
+visible false
+layer 110
+rect 397 219 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs12
+enable true
+visible false
+layer 110
+rect 373 237 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby12
+enable true
+visible false
+layer 110
+rect 397 237 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs13
+enable true
+visible false
+layer 110
+rect 373 255 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby13
+enable true
+visible false
+layer 110
+rect 397 255 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs14
+enable true
+visible false
+layer 110
+rect 373 273 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby14
+enable true
+visible false
+layer 110
+rect 397 273 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs15
+enable true
+visible false
+layer 110
+rect 373 291 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby15
+enable true
+visible false
+layer 110
+rect 397 291 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs16
+enable true
+visible false
+layer 110
+rect 373 309 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby16
+enable true
+visible false
+layer 110
+rect 397 309 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs17
+enable true
+visible false
+layer 110
+rect 373 327 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby17
+enable true
+visible false
+layer 110
+rect 397 327 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs18
+enable true
+visible false
+layer 110
+rect 373 345 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby18
+enable true
+visible false
+layer 110
+rect 397 345 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<button>
+id fbs19
+enable true
+visible false
+layer 110
+rect 373 363 22 15
+<image>
+key none
+screen StorePurchase
+index 5
+</image>
+<image>
+key over
+screen StorePurchase
+index 6
+</image>
+<image>
+key down
+screen StorePurchase
+index 6
+</image>
+<image>
+key disable
+screen StorePurchase
+index 4
+</image>
+</button>
+<button>
+id fby19
+enable true
+visible false
+layer 110
+rect 397 363 22 15
+<image>
+key none
+screen StorePurchase
+index 8
+</image>
+<image>
+key over
+screen StorePurchase
+index 8
+</image>
+<image>
+key down
+screen StorePurchase
+index 9
+</image>
+<image>
+key disable
+screen StorePurchase
+index 7
+</image>
+</button>
+<panel>
+id fbl00
+enable true
+visible false
+layer 90
+rect 0 37 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl01
+enable true
+visible false
+layer 90
+rect 0 55 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl02
+enable true
+visible false
+layer 90
+rect 0 73 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl03
+enable true
+visible false
+layer 90
+rect 0 91 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl04
+enable true
+visible false
+layer 90
+rect 0 109 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl05
+enable true
+visible false
+layer 90
+rect 0 127 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl06
+enable true
+visible false
+layer 90
+rect 0 145 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl07
+enable true
+visible false
+layer 90
+rect 0 163 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl08
+enable true
+visible false
+layer 90
+rect 0 181 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl09
+enable true
+visible false
+layer 90
+rect 0 199 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl10
+enable true
+visible false
+layer 90
+rect 0 217 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl11
+enable true
+visible false
+layer 90
+rect 0 235 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl12
+enable true
+visible false
+layer 90
+rect 0 253 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl13
+enable true
+visible false
+layer 90
+rect 0 271 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl14
+enable true
+visible false
+layer 90
+rect 0 289 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl15
+enable true
+visible false
+layer 90
+rect 0 307 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl16
+enable true
+visible false
+layer 90
+rect 0 325 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl17
+enable true
+visible false
+layer 90
+rect 0 343 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl18
+enable true
+visible false
+layer 90
+rect 0 361 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id fbl19
+enable true
+visible false
+layer 90
+rect 0 379 423 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<button>
+id pgp
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg0
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg1
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg2
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg3
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg4
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg5
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg6
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg7
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg8
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pg9
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+<button>
+id pgn
+enable true
+visible false
+layer 110
+rect 0 380 20 16
+align center
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffFFCA40
+fontIndex 4
+position 0 2
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state check
+color ffFFFFFF
+fontIndex 4
+position 0 2
+</title>
+<title>
+state disable
+color ff929292
+fontIndex 4
+position 0 2
+</title>
+</button>
+</panel>
+<button>
+id btn_search
+enable true
+visible true
+layer 100
+rect 104 455 57 19
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 7 3
+text2 2009 8
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 7 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 8 4
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 4
+position 7 3
+</title>
+</button>
+<button>
+id btn_cancel
+enable true
+visible true
+layer 100
+rect 653 455 57 19
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 12 3
+text2 2009 9
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 12 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 13 4
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 4
+position 12 3
+</title>
+</button>
+<label>
+id lbl_Moneytitle
+enable true
+visible true
+layer 100
+align right
+rect 392 456 88 14
+<title>
+color FFFFFFFF
+fontindex 4
+text2 2009 10
+</title>
+</label>
+<label>
+id lbl_Money
+enable true
+visible true
+layer 100
+align right
+rect 484 456 143 16
+<title>
+color FFFFFFFF
+fontindex 4
+position 0 3
+</title>
+</label>
+</window>

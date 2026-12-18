@@ -9,8 +9,8 @@ PCClassFlag,SOR
 Target,1 4
 AvailFlag,1
 IconIndex,404
-IconPosX,2
-IconPosY,4
+IconPosX,1
+IconPosY,1
 IconTabIndex,1
 Description,모든 무기\ 에너지로 거대한 헤머를 만들어 특정지역에 3회 피해를 준다. (물리공격)
 ActionType,PREPARE

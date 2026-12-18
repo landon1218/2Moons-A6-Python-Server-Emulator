@@ -2,6 +2,12 @@
 
 A Python (asyncio + SQLite) login/game server emulator for the 2Moons (Dekaron A6, "ACCLAIM-BMR") client, set up to run locally on 127.0.0.1.
 
+It serves the A6 client with the Dekaron A11 content ported in: 12 classes (Aloken, Dragon Knight, Black Wizard,
+Concerra Summoner, Segeuriper, Half Bagi beside the six A6 classes), A11 maps, quests, dungeons, items and sets,
+Trans-Up, Crespo Abyss, DK Square, castle siege, parties, grades, auction house, commissions, sealing, options and
+shields.  The client side of that (A11 windows in `a11ui.dll`, the patched `Dekaron.exe`, the client data) is in the
+full game package, not in this repository.
+
 ## Layout
 
 ```
@@ -15,8 +21,28 @@ server/
   run_server.py          entry point
   config.json            ports, rates, GM accounts
   dkserver/              server code (includes the web control panel)
-  data/                  quest tables (the SQLite database is created here on first run)
+  gear_drops.json        option / socket / variant chances of dropped gear (the editor changes them too)
+  data/                  quest, grade, pet, status and shop tables (the SQLite database is created here on first run)
 ```
+
+### Full game package (zip)
+
+The zip holds the game and the server in one folder:
+
+```
+2Moons/
+  launch.exe             starts the game (bin\Dekaron.exe sel0)
+  bin/                   the patched Dekaron.exe, a11ui.dll (A11 windows), sound DLLs, settings
+  data/                  the client's data; its share/ and script/ are the tables the server reads too
+  server/, editor/       as above
+  Start Server.bat, Item and Mob Editor.bat, start_server.sh
+```
+
+1. Install Python 3.8 or newer (https://www.python.org/downloads/, tick "Add python.exe to PATH").
+2. Double-click `Start Server.bat` and leave its window open.
+3. Start `launch.exe` (Windows asks for administrator rights: the game needs them; if nothing happens, right-click
+   `launch.exe` -> Run as administrator).
+4. Log in with any name and password: the account is created on first login.
 
 `share` and `script` must sit in the root folder (beside `server`). If they are missing, the server
 stops at startup and says where to put them. `data\share` + `data\script` (the client's own layout) is
@@ -63,7 +89,7 @@ No account has GM rights by default. To grant them, list account names in `serve
 
 Roles, highest first: `dev`, `gm`, `opr`, `vgm`. GM commands are typed in chat starting with `.` (for example `.god`, `.spawn`, `.tp`).
 
-The game client itself is not included.
+The game client is not in this repository (see "Full game package" above).
 
 ## Web control panel
 
@@ -75,10 +101,11 @@ announcements, events, item grants and formula.ini.
 Double-click `Item and Mob Editor.bat`; it opens http://127.0.0.1:8765 in your browser. It edits
 monster stats and drop slots (`share/creature/monster.csv`), itemsets (`share/item/itemset.csv`) and item
 stats (`share/item/item*.csv`). A backup (`*.before_drop_editor.bak`) is written before a table is first
-changed. Restart the server to load edits. Copy edited tables that the client also reads into the
-client's `data/share` as well.
+changed. Restart the server to load edits. In the full game package the editor works on the client's
+`data/share` directly, so client and server stay the same; with a separate server copy, copy edited tables that the
+client also reads into the client's `data/share` as well.
 
-3D model previews need the game client's model files. Set `client_data_path` in `server/config.json`
+3D model previews need the game client's model files (found by themselves in the full game package). Otherwise set `client_data_path` in `server/config.json`
 to the client's data folder, for example `"C:\\Games\\2Moons\\data"`. Textures need Pillow, which the
 .bat installs on first run. Without them the editor still edits every table.
 

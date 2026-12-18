@@ -10,7 +10,7 @@ Target,16
 AvailFlag,0
 IconIndex,824
 IconPosX,3
-IconPosY,2
+IconPosY,5
 IconTabIndex,1
 Description,모든 무기\ 일정시간 동안 저주속성 공격력이 증가된다.
 ActionType,PREPARE

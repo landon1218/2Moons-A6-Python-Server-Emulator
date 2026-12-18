@@ -24,11 +24,19 @@ from .proto import cstr
 from . import pcdata
 from .gamedata import data, monster_action_s
 from . import items as I
+from . import moreitems
 from .inventory import InventoryMixin
 from . import skilleffects as SE
+from . import transup as TU
+from . import conditions as CO
+from . import party as PA
+from . import grades as GRD
+from . import shield as SH
 from . import quests as QM
 from . import questdata as QD
 from . import upgrade as UP
+from . import options as OP
+from . import seal as SL
 from . import socketing as SK
 from . import dshop as DS
 from . import market as MK
@@ -42,61 +50,40 @@ from . import deadfront as DF
 from . import dungeons as DG
 from . import messenger as MSN
 from . import fishing as FS
-from . import rebirth as RB
+from . import gates
+from . import rebirth as RB, auction as AH, square as SQ, specialshop as SP, siege as SG
+from . import variants as VR
+from . import gearrolls as GR
+from .variants import VARIANTS
 
 # ---------- animation style learned from the client ----------
-# The client picks a character's animation Style (MoveInfo +0x0a, look_record +0x30) from its weapons itself and
-# reports it in every MOVE.  The server needs it for pc_appear before that player has moved (login, warp), so it
-# remembers what clients reported per (class, main-hand code, off-hand code) here and per character in ch["style"].
-import json as _json, os as _os
-STYLE_LEARNED_PATH = _os.path.join(_os.path.dirname(__file__), "..", "data", "style_learned.json")
-_style_learned = None
+# The client picks a character's animation Style (MoveInfo +0x0a, look_record +0x30) from its weapons itself and reports it in every
+# MOVE.  The server needs it for pc_appear before that player has moved (login, warp) and after a change of weapons.  These are the
+# answers of the client's own GetStyle (0x61afa0) for every weapon code, printed by tools/style_table.py; 1 = bare hands.
+STYLE_LONE = {0: 2, 1: 3, 2: 4, 3: 4, 4: 5, 5: 6, 6: 12, 7: 19, 8: 13, 9: 20, 10: 7, 11: 8, 12: 9, 13: 11, 14: 14, 17: 21, 18: 22, 19: 23,
+              20: 24, 21: 26, 22: 25, 23: 29, 24: 30, 25: 31, 26: 32, 27: 33, 28: 34}
+STYLE_PAIR = {(0, 14): 15, (1, 14): 16, (6, 14): 17, (8, 14): 18, (21, 22): 27, (0, 21): 28,
+              **{(a, b): 10 for a in (1, 6, 8) for b in (1, 6, 8)}}
 
 
-def style_learned():
-    global _style_learned
-    if _style_learned is None:
-        try:
-            _style_learned = _json.load(open(STYLE_LEARNED_PATH, encoding="utf-8"))
-        except (OSError, ValueError):
-            _style_learned = {}
-    return _style_learned
-
-
-def learn_style(key, style):
-    m = style_learned()
-    if m.get(key) != style:
-        m[key] = style
-        try:
-            with open(STYLE_LEARNED_PATH, "w", encoding="utf-8") as f:
-                _json.dump(m, f, indent=1, sort_keys=True)
-        except OSError:
-            log.exception("saving %s", STYLE_LEARNED_PATH)
+def weapon_style(codes):
+    """Style of the weapon codes (itemweapon Code) in the hands; arrows and bolts do not count."""
+    codes = sorted(c for c in codes if c not in (15, 16))
+    return STYLE_PAIR.get(tuple(codes), 1) if len(codes) == 2 else STYLE_LONE.get(codes[0], 1) if codes else 1
 
 log = logging.getLogger("world")
 
 ST_STAND, ST_MOVE, ST_ATTACK, ST_DEFEAT, ST_DEAD, ST_REVIVE = 1, 2, 6, 7, 8, 11
+CHARGED = 1212           # C'est La Vie: not again for 40 seconds (SKILL_USE_CHARGE_SKILL)
 ST_SKILL = 10           # Skill@State@Action (factory 0x5f6xxx registers id 10)
 VIEW = 32.0          # tiles: monsters/NPCs within this distance are sent to the client
 MON_STYLE = 0        # MoveInfo +0x0a animation style for monsters (see moveinfo)
-MON_BASE = 0x10000   # object ids for monsters (player ids are db ids, far below)
+MON_BASE = 0x10000   # object ids for monsters (player ids are db ids, from db.CHAR_BASE)
 NPC_BASE = 0x8000000
 
-# Mob variants: id (1..8 -> client badge), visual scale, stat multipliers, guaranteed drops (Argates + Mavrics)
-VARIANTS = {
-    "gold":   {"id": 1, "scale": 1.15, "hp": 2.0,  "atk": 1.5,  "exp": 2.5,  "drops": [9902, 9906], "speed": 1.05},  # Gold Argate + Gold Mavric
-    "silver": {"id": 2, "scale": 1.10, "hp": 1.5,  "atk": 1.25, "exp": 1.75, "drops": [9903, 9905], "speed": 1.02},  # Silver Argate + Silver Mavric
-    "copper": {"id": 3, "scale": 1.05, "hp": 1.25, "atk": 1.1,  "exp": 1.35, "drops": [9901, 9904], "speed": 1.0},   # Copper Argate + Copper Mavric
-    "flame":  {"id": 4, "scale": 1.15, "hp": 1.3,  "atk": 1.65, "exp": 1.5,  "drops": [],           "speed": 1.1},
-    "toxic":  {"id": 5, "scale": 1.10, "hp": 1.6,  "atk": 1.25, "exp": 1.5,  "drops": [],           "speed": 0.95},
-    "giant":  {"id": 6, "scale": 1.80, "hp": 3.0,  "atk": 2.0,  "exp": 2.25, "drops": [],           "speed": 0.65},
-    "small":  {"id": 7, "scale": 0.55, "hp": 0.5,  "atk": 0.75, "exp": 0.85, "drops": [],           "speed": 1.5},
-    "exp":    {"id": 8, "scale": 1.20, "hp": 1.25, "atk": 1.1,  "exp": 5.0,  "drops": [],           "speed": 1.0},
-}
 SHADOW_VARIANT_ID = 9
 SHADOW_AKRIS_IDX = 3990
 SHADOW_AKRIS_SCALE = 2.1
-VARIANT_CHANCE = 0.06   # 6% of spawns are variants
 
 
 def moveinfo(x, y, st, d=0, ahead=60, speed=0.0, run=0, action_ms=None, style=1, combo=0):
@@ -196,15 +183,21 @@ def dir_byte(dx, dy):
 DCOIN_KILL_MAX_BELOW = 8          # 1 D-coin per kill unless the mob is 9+ levels below (green name)
 
 
+HP_TOP = 2_000_000_000            # HP and MP travel as i32
+
+
 class Monster:
+    APPEAR = 0x5040000
+    brick = False                  # doors and walls of dungeons (instances.Brick)
+    guard = False                  # guards of Genoa Castle (siege.py)
     __slots__ = ("oid", "idx", "st", "variant", "variant_id", "scale", "map", "x", "y", "sx", "sy", "hp", "dead",
                  "respawn_s", "respawn_at", "target", "next_atk", "last_move_sent", "dir", "moving", "known",
                  "last_hit", "dest", "next_wander", "variant_drops", "exp_mult", "last_mi", "corpse_at",
-                 "dest_speed", "returning", "move_dir", "statuses", "dot_owner")
+                 "dest_speed", "returning", "move_dir", "statuses", "dot_owner", "team", "_next_dot", "slept", "stacks")
 
     def __init__(self, oid, idx, map_id, x, y, respawn_s, variant=None):
         self.oid, self.idx, self.map = oid, idx, map_id
-        base = data().monsters[idx]
+        base = data().monsters.get(idx) or data().sentries[idx]
         self.variant = variant
         self.variant_id = 0
         self.scale = 1.0
@@ -217,9 +210,11 @@ class Monster:
             self.variant_drops = list(v.get("drops", []))
             self.exp_mult = v["exp"]
             st = dict(base)
-            st["hp"] = max(1, int(base["hp"] * v["hp"]))
+            st["hp"] = min(HP_TOP, max(1, int(base["hp"] * v["hp"])))
             st["atk_min"] = max(1, int(base["atk_min"] * v["atk"]))
             st["atk_max"] = max(st["atk_min"], int(base["atk_max"] * v["atk"]))
+            st["def_min"] = int(base["def_min"] * v.get("def", 1.0))
+            st["def_max"] = int(base["def_max"] * v.get("def", 1.0))
             st["run"] = base["run"] * v.get("speed", 1.0)
             st["walk"] = base["walk"] * v.get("speed", 1.0)
             self.st = st
@@ -242,15 +237,19 @@ class Monster:
         self.dest_speed = 0.0        # speed of the current wander / walk-home errand
         self.returning = False       # leashed: walking back to the spawn point, ignores players
         self.move_dir = None         # heading of the MOVE currently playing on the client
-        self.statuses = {}           # debuffs from skills (skilleffects.monster_add_status)
+        self.statuses = {}           # debuffs from skills (conditions.put_monster)
         self.dot_owner = None
+        self.stacks = None
+        self._next_dot = 0.0         # next poison / bleed tick
+        self.slept = {}              # status -> when it put the monster to sleep (conditions.slept)
+        self.team = 0                # guard stones of the DK Square: the army they belong to (square.py); they never act
 
     def appear(self):
         # payload +0x06 (u16): variant_id (1..9); +0x0c (f32): engine field (must stay 0.0);
-        # +0x10..+0x28: MoveInfo (25B, padded to 28B); +0x2c (f32): visual scale; +0x30..+0x37: 8 status aura bytes
+        # +0x10..+0x28: MoveInfo (25B, padded to 28B); +0x2c (f32): visual scale; +0x30..+0x37: 8 body effects (variants.aura)
         return struct.pack("<IHHif", self.oid, self.idx, self.variant_id & 0xFFFF, self.hp, 0.0) + \
             moveinfo(self.x, self.y, ST_STAND, self.dir, ahead=0, style=MON_STYLE)[:12] + \
-            bytes(16) + struct.pack("<f", float(self.scale)) + bytes(8)
+            bytes(16) + struct.pack("<f", float(self.scale)) + VR.aura(self.variant)
 
     def resume_move(self):
         """0x50d0000 payload that continues a walk / chase / leash run for a client that only now got the spawn
@@ -274,9 +273,7 @@ class MapState:
         self.portals = {}         # oid -> dict(oid, owner_id, owner_name, map, x, y, dir, dest_map, dest_x, dest_y, town_map, created_ms, expires_at)
         self.spawn_points = data().spawns(map_id)
         for i, (idx, rs, x, y) in enumerate(self.spawn_points):
-            variant = None
-            if random.random() < VARIANT_CHANCE:
-                variant = random.choice(list(VARIANTS))
+            variant = VR.roll(idx)
             m = Monster(world.new_oid(), idx, map_id, x, y, rs, variant)
             self.monsters[m.oid] = m
             if variant:
@@ -304,6 +301,7 @@ def attack_max_range(reach, target=None):
 
 
 class World(SV.ServantWorldMixin):
+    shield_all = True                    # monsters hit the shield too (config "shield_vs_monsters", shield.py)
     def __init__(self, cfg):
         from .db import DB
         self.cfg = cfg
@@ -320,6 +318,7 @@ class World(SV.ServantWorldMixin):
         self.drop_rate = float(rates.get("drop", 1.0))
         self.dil_rate = float(rates.get("dil", 1.0))
         self.dmg_rate = float(cfg.get("monster_damage_rate", 1.0))
+        self.shield_all = bool(cfg.get("shield_vs_monsters", True))      # monsters hit the shield too, not only players (shield.py)
         # The advertisement EXP bonus is a client feature (formula.ini wAdvertiseExpRatio); the server adds none.
         self.advertising_active = False
         self.shadow_akris = None          # dict(map_id, monster, spawn_at) or None
@@ -327,6 +326,8 @@ class World(SV.ServantWorldMixin):
         self.events = EV.EventManager(self)
         self.deadfront = DF.DeadFrontManager(self)
         self.dungeons = DG.DungeonManager(self)
+        self.square = SQ.Square(self)
+        self.siege = SG.Siege(self)
         data()
         log.info("rates exp=%s drop=%s dil=%s monster damage=%s, events on: %s",
                  self.exp_rate, self.drop_rate, self.dil_rate, self.dmg_rate, sorted(self.events.active) or "none")
@@ -361,6 +362,8 @@ class World(SV.ServantWorldMixin):
             ev = getattr(self, "events", None)
             if ev:
                 ev.on_map_load(mp)
+            if map_id == SG.MAP:
+                self.siege.furnish(mp)
         return self.maps[map_id]
 
     def players_on(self, map_id):
@@ -551,11 +554,15 @@ class World(SV.ServantWorldMixin):
         dg = getattr(self, "dungeons", None)
         if dg:
             dg.tick(now)
+        self.square.tick(now)
+        self.siege.tick(now)
         self.expire_portals(now)
         for p in list(self.players.values()):
             if p.ch and p.in_world:
                 p.tick(now)
+        PA.tick(self, now)
         self.servant_tick(now, dt)
+        if self.__dict__.get("totems"): CO.totem_tick(self, now)
         for mp in self.maps.values():
             if not self.players_on(mp.id):
                 continue
@@ -572,10 +579,15 @@ class World(SV.ServantWorldMixin):
                         self.respawn(mp, m)
                     continue
                 SE.monster_status_tick(self, mp, m, now)
-                if m.dead:
+                if m.dead or m.team or m.brick:
                     continue
+                if m.statuses and CO.held(m) and CO.unarmed(m):
+                    continue                              # stunned / asleep: no move, no attack
                 if m.target:
                     self.monster_ai(mp, m, now, dt)
+                    continue
+                if m.guard:
+                    self.siege.prey(mp, m, now)            # castle guards stay at their post
                     continue
                 if m.hp < m.st["hp"] and now - m.last_hit > 8:
                     m.hp = m.st["hp"]
@@ -646,7 +658,7 @@ class World(SV.ServantWorldMixin):
                 if idx:
                     t = I.table().get(idx)
                     cnt = random.randint(t["stack_min"], max(t["stack_min"], t["stack_max"])) if t["stack"] else None
-                    self.drop_item(mp.id, m.x, m.y, I.new_item(idx, cnt), owner=None)   # free-for-all loot
+                    self.drop_item(mp.id, m.x, m.y, GR.roll(idx, cnt, m.idx, m.variant), owner=None)   # free-for-all loot
                     n += 1
 
     # ---------- monsters ----------
@@ -654,8 +666,7 @@ class World(SV.ServantWorldMixin):
         """A respawn is a new object id at the spawn point (the corpse was despawned with 0x50d0005)."""
         del mp.monsters[m.oid]
         self.despawn(mp.id, [m.oid])
-        variant = m.variant if random.random() < 0.3 else (random.choice(list(VARIANTS)) if random.random() < VARIANT_CHANCE else None)
-        n = Monster(self.new_oid(), m.idx, mp.id, m.sx, m.sy, m.respawn_s, variant)
+        n = Monster(self.new_oid(), m.idx, mp.id, m.sx, m.sy, m.respawn_s, VR.roll(m.idx))
         mp.monsters[n.oid] = n
 
     def monster_ai(self, mp, m, now, dt):
@@ -677,7 +688,11 @@ class World(SV.ServantWorldMixin):
         # ranged-only monsters (archers, bishops) keep their distance instead of walking into melee
         reach = far_reach if far_k and not melee_k else melee_reach
         if d > reach:
-            step = min(d - reach * 0.7, m.st["run"] * dt)
+            pace = CO.pace(m) if m.statuses and not CO.held(m) else 0.0 if m.statuses else 1.0      # slowed, frozen to the spot
+            if not pace:
+                if m.moving: m.moving = False; self.monster_move(mp, m, m.x, m.y, ST_STAND)
+                return
+            step = min(d - reach * 0.7, m.st["run"] * pace * dt)
             m.x += dx / d * step; m.y += dy / d * step
             m.dir = dir_byte(dx, dy)
             # Re-steer only when the heading drifted (> ~8 deg): every MOVE restarts the walk cycle.
@@ -686,17 +701,17 @@ class World(SV.ServantWorldMixin):
                 m.moving = True
                 m.dest = (px, py)
                 m.last_move_sent = now
-                self.monster_move(mp, m, m.x, m.y, ST_MOVE, speed=m.st["run"], run=1)
+                self.monster_move(mp, m, m.x, m.y, ST_MOVE, speed=m.st["run"] * pace, run=1)
             return
         m.dest = None
-        attack_now = now >= m.next_atk
+        attack_now = now >= m.next_atk and not (m.statuses and CO.unarmed(m))
         if m.moving:
             m.moving = False
             if not attack_now:                    # the swing itself stops the walk
                 self.monster_move(mp, m, m.x, m.y, ST_STAND)
         if attack_now:
             k = self.mob_pick_attack(m, d, melee_reach, far_reach, melee_k, far_k)
-            m.next_atk = now + (k["delay"] if k else m.st["atk_delay"]) / 1000.0
+            m.next_atk = now + (k["delay"] if k else m.st["atk_delay"]) / 1000.0 * (CO.haste(m) if m.statuses else 1)
             m.dir = dir_byte(dx, dy)
             # Damage carries the VICTIM's hit reaction. The attacker needs its own action (ATTACK index = kind).
             self.monster_move(mp, m, m.x, m.y, ST_ATTACK, combo=k["kind"] if k else 0)
@@ -705,6 +720,7 @@ class World(SV.ServantWorldMixin):
                 return
             lo, hi = (k["min"], k["max"]) if k else (m.st["atk_min"], m.st["atk_max"])
             mult = VARIANTS.get(m.variant, {}).get("atk", 1.0) if (m.variant and k) else 1.0
+            if m.statuses: mult *= CO.force(m, bool(k and self.mob_projectile(k)))
             raw = int(random.randint(lo, max(lo, hi)) * mult)
             if k and self.mob_projectile(k):
                 self.mob_shoot(mp, m, p, k, raw)
@@ -733,8 +749,9 @@ class World(SV.ServantWorldMixin):
         w = [6 if k["kind"] in (0, 3) else 3 if k["kind"] in (1, 4) else 2 for k in usable]
         return random.choices(usable, weights=w)[0]
 
-    def mob_damage(self, p, raw):
-        dmg = 0 if p.god else max(1, int(raw * 100 / (100 + p.defense()) * self.dmg_rate))
+    def mob_damage(self, p, raw, k=None):
+        safe = p.god or time.monotonic() < getattr(p, "shelter", 0)      # Recall: 3 seconds out of harm's way
+        dmg = 0 if safe else CO.taken(p, max(1, int(raw * 100 / (100 + p.defense()) * self.dmg_rate)), bool(k and self.mob_projectile(k)))
         if dmg and random.random() < p.evade_chance():
             dmg = 0                                   # DEX dodge: shows as a 0 / miss
         return dmg
@@ -743,12 +760,21 @@ class World(SV.ServantWorldMixin):
         if m.dead or p.dead or not p.in_world or p.ch["map"] != mp.id:
             return
         # debuff riders (ResultValue_4 chance %, _5 status.csv index, _6 ms), e.g. Fistrom's poison 6013
-        if k and k["args"][4] and not p.god and random.randint(1, 100) <= max(1, k["args"][3]):
-            p.add_status(k["args"][4], k["args"][5] or 3000)
+        if k and k["args"][4] and hasattr(p, "mod"):
+            CO.put(self, m, p, k["args"][4], k["args"][5] or 3000, k["args"][3])
         px, py = p.pos
-        dmg = self.mob_damage(p, raw)
-        p.ch["hp"] = max(0, p.ch["hp"] - dmg)
+        dmg = self.mob_damage(p, raw, k)
+        el = VR.element(m.variant)
+        if el:                                            # flame / toxic / frost ...: an elemental hit
+            dmg = VR.elemental_damage(el, p, dmg)
+        through = p.shield_hit(dmg) if self.shield_all and hasattr(p, "shield_hit") else dmg
+        p.ch["hp"] = max(0, p.ch["hp"] - through)
         p.last_combat = now or time.monotonic()
+        if dmg and p.ch["hp"] > 0:
+            SE.spell_on_hurt(self, p)                     # Aloken defence spells (Decrease Damage, ...)
+            CO.struck(self, m, p, dmg)                    # wakes sleepers, reflects
+            if el:
+                VR.leave_status(el, p, dmg)
         style = getattr(p, "style", 1)
         if p.ch["hp"] <= 0:
             if style == 1:
@@ -853,15 +879,16 @@ class World(SV.ServantWorldMixin):
         0x6000100 (with_mi=True, handler 0x535b40) adds the target's MoveInfo at +0x32, and applying ANY MoveInfo
         clears the actor's whole action list first (0x52a710), so every hit cut the victim's swing and
         restarted it: monsters and players alike "replayed" attacks halfway (user reports 2026-12-08)."""
+        shield = getattr(self.players.get(target), "shield", 0)
         if not with_mi:
             pl = struct.pack("<IIIiIiiBBHI", 0, attacker, target, dmg, 0, hp_left, mp_left,
-                             hit_fx & 0xFF, dmg_kind & 0xFF, 0, 0)
+                             hit_fx & 0xFF, dmg_kind & 0xFF, 0, shield)
             self.combat_broadcast(map_id, attacker, target, 0x6000007, pl, x, y)
             return
         mi = (mi or moveinfo(x, y, st, d))[:20]
         if mi[11] not in DAMAGE_MI_SAFE:
             raise ValueError("state %d does not fit the 20-byte damage MoveInfo" % mi[11])
-        pl = struct.pack("<IIIiiiI4xBB", result, attacker, target, dmg, hp_left, mp_left, 0, 0, 0) + mi
+        pl = struct.pack("<IIIiiiI4xBB", result, attacker, target, dmg, hp_left, mp_left, shield, 0, 0) + mi
         self.combat_broadcast(map_id, attacker, target, 0x6000100, pl, x, y)
 
     def send_kill(self, map_id, killer, victim, dmg, x, y, window=0, style=1, dmg_kind=0):
@@ -915,7 +942,10 @@ class World(SV.ServantWorldMixin):
             return
         if check_range and not force and p.dist(tp.pos[0], tp.pos[1]) > attack_max_range(reach, tp):
             return
-        if not data().maps.get(p.ch["map"], {}).get("pvp") and not force:
+        if not force and not p.arena and PA.same(p, tp):
+            return                                # party members do not hurt each other
+        foe = SQ.foes(p, tp)                      # DK Square: the other army, nobody else; None = the map's own rule
+        if foe is False or foe is None and not data().maps.get(p.ch["map"], {}).get("pvp") and not force:
             return                                # towns / peace zones: no PVP (any level may fight elsewhere)
         if auto and self.player_basic_remote(p, target_oid, tp, force, mult, reach, add):
             return
@@ -923,22 +953,36 @@ class World(SV.ServantWorldMixin):
 
     def _attack_monster(self, p, mp, m, force, mult, reach, add=0, fixed=None, attacker_id=None, aggro_id=None):
         """add = a skill's flat bonus damage (combo-table Arg3), fixed = exact damage (poison ticks)."""
+        if m.team and not p.may_hit_guard(m):
+            return
+        if (m.guard or m.brick and mp.id == SG.MAP) and not self.siege.may_hit(p, m):
+            return                                # Genoa Castle: gates, pendants and guards
+        if m.brick and not force:                 # doors and walls: an open one is not there, most cannot be broken
+            if not m.shut() or m.st["resist"] >= 100:
+                return
+            mult *= (100 - m.st["resist"]) / 100
         now = time.monotonic()
         ch = p.ch
         mdef = random.randint(m.st["def_min"], max(m.st["def_min"], m.st["def_max"]))
-        mdef = max(0, mdef * (1 + SE.monster_mod(m, "DEFENSE_MUL") / 100.0))
+        mdef = max(0, (mdef + SE.monster_mod(m, "DEFENSE_MIN_ADD")) * (1 + SE.monster_mod(m, "DEFENSE_MUL") / 100.0))
         dmg = (p.attack() + add) * random.uniform(0.95, 1.05) * 100 / (100 + mdef) * 2 * mult
         crit = False
         if fixed is None and random.random() < p.crit_chance():
-            dmg *= 1.5
+            dmg *= p.crit_power()
             crit = True
-        dmg = max(1, int(dmg if fixed is None else fixed))
+        dmg = max(1, int(dmg + p.elemental_attack(m) if fixed is None else fixed))
+        if fixed is None and m.statuses: dmg = CO.taken(m, dmg)
+        if fixed is None: CO.reveal(p) if CO.hidden(p) else None
         dmg_kind = 3 if fixed is not None else (1 if crit else 0)
         if force:
             dmg = m.hp
         m.hp = max(0, m.hp - dmg)
         m.last_hit = now
         p.last_combat = now
+        if m.brick and mp.id == SG.MAP: self.siege.hit(m, p, dmg)
+        if fixed is None and not force and attacker_id is None:
+            SE.spell_on_hit(self, p, mp, m)               # Aloken attack spells (Increase Range, ...)
+            if m.statuses: CO.struck(self, p, m, dmg)
         if m.hp <= 0:
             m.dead = True
             m.target = None
@@ -947,8 +991,15 @@ class World(SV.ServantWorldMixin):
             m.respawn_at = now + m.respawn_s
             m.corpse_at = now + 6.0
             self.send_kill(mp.id, attacker_id or ch["id"], m.oid, dmg, m.x, m.y, style=MON_STYLE, dmg_kind=dmg_kind)
-            exp = int(m.st["exp"] * self.effective_exp_rate() * self.advertising_exp() * m.exp_mult * p.exp_bonus())
-            p.gain_exp(exp)
+            if m.team:
+                return p.arena.guard_down(m)
+            if m.guard:
+                return self.siege.guard_down(m)
+            if m.brick and mp.id == SG.MAP:
+                return self.siege.down(m, p)
+            if m.brick:
+                return self.dungeons.on_brick_killed(mp, m, p)
+            PA.share_exp(self, p, m, lambda q: int(m.st["exp"] * self.effective_exp_rate() * self.advertising_exp() * m.exp_mult * q.exp_bonus()))
             try:
                 self.monster_drops(mp, m, p.ch["id"])
                 ev = getattr(self, "events", None)
@@ -973,14 +1024,17 @@ class World(SV.ServantWorldMixin):
                 for drop_idx in m.variant_drops:
                     self.drop_item(mp.id, m.x + random.uniform(-0.8, 0.8), m.y + random.uniform(-0.8, 0.8),
                                    I.new_item(drop_idx), owner=None)
-                log.info("%s killed variant %s %s, dropped %s", ch["name"], m.variant, m.st["name"], m.variant_drops)
+                gear = VR.roll_gear(m.variant, m.st["level"], self.effective_drop_rate())     # +1 / +2 pieces
+                for drop_idx in gear:
+                    self.drop_item(mp.id, m.x, m.y, GR.roll(drop_idx, None, m.idx, m.variant), owner=None)
+                log.info("%s killed variant %s %s, dropped %s", ch["name"], m.variant, m.st["name"], m.variant_drops + gear)
             # Shadow Akris defeated
             if self.shadow_akris and self.shadow_akris["monster"].oid == m.oid:
                 self.announce("The Shadow Akris has been defeated by %s!" % ch["name"])
                 ch["dcoin"] = ch.get("dcoin", 0) + 500
                 self.shadow_akris = None
                 self._shadow_next = now + random.uniform(600, 1800)
-            p.on_monster_killed(m)
+            for q in PA.hunters(self, p, m): q.on_monster_killed(m)       # quest hunts: the party members nearby as well
             # D-shop coin: 1 coin silently for mobs around player level or higher (white/red name, not green).
             # The client turns a mob name green at 9+ levels below the player (checked live: -8 white, -9 green).
             if m.st["level"] >= ch["level"] - DCOIN_KILL_MAX_BELOW:
@@ -999,18 +1053,33 @@ class World(SV.ServantWorldMixin):
 
     def _attack_player(self, p, tp, force, mult, add=0):
         now = time.monotonic()
-        dmg = (p.attack() + add) * random.uniform(0.95, 1.05) * 100 / (100 + tp.defense()) * mult
+        # PC_DAMAGE_..: attack and defence against players only
+        armor = (tp.defense() + tp.mod("PC_DAMAGE_ARMOR_ADD")) * max(0, 1 + tp.mod("PC_DAMAGE_ARMOR_MUL") / 100.0)
+        atk = (p.attack() + add + p.mod("PC_DAMAGE_DAMAGE_ADD")) * max(0, 1 + p.mod("PC_DAMAGE_DAMAGE_MUL") / 100.0)
+        dmg = atk * random.uniform(0.95, 1.05) * 100 / (100 + armor) * mult
+        if p.PRIMARY.get(p.ch["cls"]) == "magic":
+            dmg *= 1 - tp.magic_resist()
         crit = False
-        if random.random() < p.crit_chance():
-            dmg *= 1.5
+        if random.random() < p.crit_chance() - tp.mod("RATING_CRITICAL_SUB") / 100.0:
+            dmg *= p.crit_power()
             crit = True
         dmg_kind = 1 if crit else 0
-        dmg = max(1, int(dmg))
+        dmg = max(1, int(dmg + p.elemental_attack(tp)))
+        if random.random() < tp.guard_chance() - p.mod("BALANCE_MARK_ADD") / 5800.0:
+            dmg, dmg_kind = 0, 0                              # guarded; the attacker's Hit works against it
         if force:
             dmg = tp.ch["hp"]
-        tp.ch["hp"] = max(0, tp.ch["hp"] - dmg)
+        if not force:
+            if dmg:
+                dmg = CO.taken(tp, max(1, int(dmg * (1 - min(90, getattr(tp, "pk_resist", 0)) / 100.0))), p.PRIMARY.get(p.ch["cls"]) != "melee", pvp=True)    # A11: PK / PvP tolerance
+            if tp.god or time.monotonic() < getattr(tp, "shelter", 0): dmg = 0
+        through = dmg if force else tp.shield_hit(dmg)
+        tp.ch["hp"] = max(0, tp.ch["hp"] - through)
         tp.last_combat = now
         p.last_combat = now
+        tp.__dict__.setdefault("_fought", {})[p.ch["id"]] = now; p.__dict__.setdefault("_fought", {})[tp.ch["id"]] = now
+        if CO.hidden(p): CO.reveal(p)
+        if tp.ch["hp"] > 0: CO.struck(self, p, tp, dmg)
         tx, ty = tp.pos
         self.send_damage(tp.ch["map"], p.ch["id"], tp.ch["id"], dmg, tp.ch["hp"], tx, ty, mp_left=tp.ch["mp"],
                          mi=continue_mi(tp.last_mi, tx, ty, tp.ch.get("dir", 0), extrapolate=True),
@@ -1019,12 +1088,41 @@ class World(SV.ServantWorldMixin):
             tp.die()
             self.send_kill(tp.ch["map"], p.ch["id"], tp.ch["id"], dmg, tx, ty, window=0, dmg_kind=dmg_kind)
             log.info("%s killed player %s (PVP)", p.ch["name"], tp.ch["name"])
+            if p.arena and not p.arena.killed(p, tp):
+                return                                    # the same victim again within a minute
             # D-shop coin: 100 coins for a PVP kill
             p.ch["dcoin"] = p.ch.get("dcoin", 0) + 100
 
 
-class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, CI.CashItemMixin, SE.StatusMixin, QM.QuestMixin, UP.UpgradeMixin, SK.SocketMixin, DS.DShopMixin, MK.MarketMixin, VH.VehicleMixin, PT.PetMixin, GL.GuildMixin, DF.DeadFrontMixin, DG.DungeonMixin, InventoryMixin, Session):
+# The chat box breaks a line at 306 pixels, also inside a word, and counts the width of colour tags: behind the [Sys]
+# prefix only 72 are left.  Tahoma 11 widths of the characters 32..126, one hex digit each.
+CHAT_FONT = "34486b72446844446666666666448885a7677667745658786876677a666444866665664662352866664546686655458"
+CHAT_FIRST, CHAT_LINE = 70, 300
+
+
+def chat_wrap(text):
+    """The text in pieces that end between words and fit one chat line each."""
+    px = lambda t: sum(int(CHAT_FONT[ord(c) - 32], 16) if 32 <= ord(c) < 127 else 6 for c in t)
+    out = [""]
+    for word in text.split():
+        cand = (out[-1] + " " + word).strip()
+        if out[-1] and px(cand) > (CHAT_FIRST if len(out) == 1 else CHAT_LINE):
+            out.append(word)
+        else:
+            out[-1] = cand
+    return [l for l in out if l]
+
+
+# A11's own spelling
+A11_RESIST = {"RESIST_FIRE_ADD": "POSITIVE_FIRERESIST_ADD", "RESIST_ICE_ADD": "POSITIVE_ICERESIST_ADD",
+              "RESIST_LIGHTNING_ADD": "POSITIVE_LIGHTNINHRESIST_ADD", "RESIST_POISON_ADD": "POSITIVE_POISONRESIST_ADD",
+              "RESIST_CURSE_ADD": "POSITIVE_CURSERESIST_ADD", "RESIST_DARK_ADD": "POSITIVE_DARKRESIST_ADD"}
+PC_RESIST = {"FIRE": "FIRE", "ICE": "ICE", "LIGHTNING": "LIGHTING", "POISON": "POSION", "CURSE": "CURSE"}
+
+
+class GameSession(SH.ShieldMixin, PA.PartyMixin, FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, CI.CashItemMixin, SE.StatusMixin, QM.QuestMixin, UP.UpgradeMixin, OP.OptionMixin, SL.SealMixin, SK.SocketMixin, DS.DShopMixin, MK.MarketMixin, AH.AuctionMixin, VH.VehicleMixin, PT.PetMixin, GL.GuildMixin, SQ.SquareMixin, SG.SiegeMixin, DF.DeadFrontMixin, DG.DungeonMixin, InventoryMixin, Session):
     server_name = "game"
+    entered_at = siege_seen = 0.0  # when the last map was entered, and for which of them siege.py has told the pendants' owners
     HANDLERS = {0x4000000: "on_lock", 0x4000006: "on_unlock", 0x9020000: "on_enter_ready", 0x50d0000: "on_move",
                 0x6000000: "on_attack", 0x600000c: "on_servant_hit", 0x5060007: "on_respawn_req", 0x50d0003: "on_chat", 0x5060000: "on_whisper",
                 0x5060011: "on_stat_apply", 0x5060002: "on_stat_up", 0x6040000: "on_skill",
@@ -1032,11 +1130,11 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
                 0x5150002: "on_skill_levelup", 0x5150004: "on_skill_slot_set", 0x5150006: "on_skill_slot_clear",
                 0x5050005: "on_npc_quest", 0x5050001: "on_npc_talk", 0x5050003: "on_npc_job", 0x515000f: "on_skill_reset", 0x506000d: "on_stat_reset", 0x5160000: "on_warp_trigger", 0x5170001: "on_teleport_pick", 0x52c0001: "on_exchange_req", 0x52c0005: "on_exchange_req", 0x52c0003: "on_exchange_close",
                 0x5050007: "on_talk_close", 0x5280008: "on_dialog_close_528", 0x5300015: "on_dialog_close_530",
-                0x5280001: "on_dialog_528_act", 0x5280003: "on_dialog_528_warp",
+                
                 0x5300002: "on_dialog_530_act", 0x5300005: "on_dialog_530_warp",
                 0xf020007: "on_dialog_close_f02_7", 0xf02000a: "on_dialog_close_f02_a",
                 0xf02000d: "on_dialog_close_f02_d", 0xf020010: "on_dialog_close_f02_10",
-                0x50d0001: "on_click", 0x50d0004: "on_click", 0x5330000: "on_ping",
+                0x50d0001: "on_click", 0x50d0004: "on_click", 0x5330000: "on_ping", 0x5180004: "on_status_frame",
                 0x50a0001: "on_shop_buy_req", 0x50a0003: "on_shop_sell_req", 0x50a0005: "on_shop_close_req",
                 0x10000001: "on_shop_special_buy",
                 0x0c000000: "on_mail_list", 0x0c000003: "on_mail_count",
@@ -1046,8 +1144,6 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
                 0x50a0007: "on_shop_bulk_buy", 0x6020001: "on_action_target", 0x5120003: "on_remote_delete",
                 0x6020002: "on_remote_contact", 0x509000a: "on_stat_req",
                 0x509000b: "on_stat_resp", 0x5010000: "on_inven_req", 0x5010002: "on_inven_action",
-                0x5100001: "on_map_req", 0x5100003: "on_map_warp", 0x5100005: "on_map_item",
-                0x5100006: "on_map_action", 0x5100009: "on_map_req2", 0x510000c: "on_map_req3",
                 0x50e0002: "on_button_a", 0x50e0005: "on_trade_cancel", 0x50e0006: "on_trade_item",
                 0x50e0008: "on_trade_money", 0x50e000c: "on_trade_lock", 0x50e000f: "on_button_f",
                 0x51b0000: "on_agency_51b_0", 0x51b0002: "on_agency_51b_2", 0x51b0004: "on_agency_51b_4",
@@ -1067,13 +1163,14 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
              0x50a0001: "SHOP_BUY", 0x50a0003: "SHOP_SELL", 0x50a0005: "SHOP_0005",
              0x50a0007: "SHOP_BULK_BUY", 0x50a0000: "SHOP_OPEN", 0x50a0002: "SHOP_BUY_ACK", 0x50a0004: "SHOP_SELL_ACK", 0x5050003: "NPC_JOB", 0x6020001: "ACTION_TARGET", 0x5120003: "REMOTE_DELETE", 0x6020002: "REMOTE_CONTACT", 0x509000a: "STAT_REQ",
              0x509000b: "STAT_RESP", 0x5010000: "INVEN_REQ", 0x5010002: "INVEN_ACTION",
-             0x5100001: "MAP_REQ", 0x5100003: "MAP_WARP", 0x5100005: "MAP_ITEM",
-             0x5100006: "MAP_ACTION", 0x5100009: "MAP_REQ2", 0x510000c: "MAP_REQ3",
+             0x5100001: "PARTY_CREATE", 0x5100003: "PARTY_INVITE", 0x5100005: "PARTY_REFUSE",
+             0x5100006: "PARTY_ACCEPT", 0x5100009: "PARTY_LEAVE", 0x510000c: "PARTY_RULE",
              0x50e0002: "BTN_A", 0x50e0005: "BTN_B", 0x50e0006: "BTN_C",
              0x50e0008: "BTN_D", 0x50e000c: "BTN_E", 0x50e000f: "BTN_F"}
 
     ch = None
     in_world = False
+    left = False                                             # went back to the character select or logged out
     dead = False
     pos = (0.0, 0.0)
     last_combat = 0.0
@@ -1088,7 +1185,26 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
     last_mi = None          # last MoveInfo the client reported for this player (25 bytes, client clock)
 
     def god_hidden(self):
-        return False
+        """Monsters do not notice them, strangers do not see them (Invisible Shadow, spectators)."""
+        return CO.hidden(self) or bool(SG.watching(self))
+
+    def revive_seen(self):
+        """others see the body get up"""
+        mi = moveinfo(self.pos[0], self.pos[1], ST_REVIVE, self.ch.get("dir", 0)); self.last_mi = None
+        for q in self.server.players_on(self.ch["map"]):
+            if q is not self and self.ch["id"] in q.known_pc: q.send(0x50d0000, struct.pack("<I", self.ch["id"]) + bytes(mi).ljust(44, b"\0"))
+
+    def offer_revive(self, by, sk):
+        """Recover, Revive: a healer lifts a fallen player where they lie (A9 Revive@Single@Heal: 30 % of HP, MP and shield)."""
+        if not self.dead or self.ch["map"] != by.ch["map"]:
+            return
+        if self.arena and not PA.same(self, by): return by.sys_msg("You cannot revive an enemy.")
+        self.dead = False; ch = self.ch
+        ch["hp"], ch["mp"] = max(1, self.max_hp() * 3 // 10), self.max_mp() * 3 // 10
+        self.shield = max(self.shield, self.shield_max() * 3 // 10)
+        ch["x"], ch["y"] = int(self.pos[0]), int(self.pos[1])
+        self.send_revive(ST_REVIVE); self.send_points(); self.revive_seen()
+        self.sys_msg("%s brought you back." % by.ch["name"]); log.info("%s revived %s", by.ch["name"], ch["name"])
 
     def dist(self, x, y):
         return math.hypot(self.pos[0] - x, self.pos[1] - y)
@@ -1104,16 +1220,44 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
     def weapon(self):
         """The equipped weapon's itemweapon.csv row (suit position 4, or 5 if slot 4 holds ammo/shield),
         or None if the character cannot use it (level / STR / DEX / SPR requirement not met)."""
-        from . import items as I
-        by_pos = {pos: it for pos, it in self.ch.get("suit", [])}
+        fit = dict(self.fit_gear())
         for pos in (pcdata.POS_WEAPON, pcdata.POS_SHIELD):
-            it = by_pos.get(pos)
-            if it is None:
-                continue
-            w = data().weapons.get(I.norm(it)["i"])
-            if w and self.ch["level"] >= w["reqlv"] and all(self.ch[k] >= v for k, v in w["req"].items()):
+            w = data().weapons.get(fit[pos]["i"]) if pos in fit else None
+            if w:
                 return w
         return None
+
+    NO_STATS = "You do not have the stats for this."
+
+    def unfit_weapon(self):
+        """The weapon in hand the character lacks the stats (or the level) for, since the gear that raised them came off or a
+        buff ended: nobody attacks with it."""
+        from . import items as I
+        fit = dict(self.fit_gear())
+        for pos, it in self.ch.get("suit") or ():
+            w = data().weapons.get(I.norm(it)["i"]) if pos in (pcdata.POS_WEAPON, pcdata.POS_SHIELD) and pos not in fit else None
+            if w and w["code"] != 14:                                        # a shield only stops protecting
+                return w
+        return None
+
+    def send_strikes(self):
+        """S->C 0x50f0021 {u16 n, n x u16 skill}: the class's skills that are attacks; the client casts none of them with a weapon
+        its wearer lacks the stats for (a11ui/stats.cpp)."""
+        from .skills import skills
+        ids = sorted(i for i, sk in skills().by_idx.items() if sk.cls == self.ch["cls"] and SE.strikes(sk))[:500]
+        self.send(0x50f0021, struct.pack("<H", len(ids)) + b"".join(struct.pack("<H", i) for i in ids))
+
+    def may_strike(self, quiet=False):
+        """Refuses an attack with such a weapon and says why (the client's own attacks stop before they start: a11ui/stats.cpp)."""
+        if self.statuses and CO.unarmed(self):
+            return False
+        if not self.unfit_weapon():
+            return True
+        now = time.monotonic()
+        if not quiet and now - getattr(self, "_no_stats_at", -9) > 2:
+            self._no_stats_at = now
+            self.sys_msg(self.NO_STATS)
+        return False
 
     def attack(self):
         """One swing's raw attack: the Stats window's Atk/Mag Atk range = stat part + weapon min..max
@@ -1125,17 +1269,22 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             base += random.randint(lo, max(lo, hi))
         magic = self.PRIMARY.get(self.ch["cls"]) == "magic"
         base += self.mod("DAMAGE_MINMAGICAL_ADD" if magic else "DAMAGE_MINPHYSICAL_ADD")
-        return base * (1 + self.mod("DAMAGE_MAGICAL_MUL" if magic else "DAMAGE_PHYSICAL_MUL") / 100.0)
+        base += random.uniform(0, max(0, self.mod("DAMAGE_MAXMAGICAL_ADD" if magic else "DAMAGE_MAXPHYSICAL_ADD")))
+        mul = self.mod("DAMAGE_MAGICAL_MUL" if magic else "DAMAGE_PHYSICAL_MUL")
+        if self.PRIMARY.get(self.ch["cls"]) == "range":
+            mul += self.mod("RANGE_DAMAGE_RANGECAL_MUL")                # A11: bow / crossbow damage
+            base += self.mod("RANGE_DAMAGE_MINRANGECAL_ADD")
+        return base * (1 + mul / 100.0)
 
     def attack_base(self):
         c, ch = self.cls(), self.ch
         kind = self.PRIMARY.get(ch["cls"], "melee")
         if kind == "range":
-            base = ch["dex"] * c["DEX_RANGEDAMAGE_RATIO"] + ch["level"] * c["LEVEL_RANGEDAMAGE_RATIO"]
+            base = self.stat("dex") * c["DEX_RANGEDAMAGE_RATIO"] + ch["level"] * c["LEVEL_RANGEDAMAGE_RATIO"]
         elif kind == "magic":
-            base = ch["spr"] * c["SPR_MAGICDAMAGE_RATIO"] + ch["level"] * c["LEVEL_MAGICDAMAGE_RATIO"]
+            base = self.stat("spr") * c["SPR_MAGICDAMAGE_RATIO"] + ch["level"] * c["LEVEL_MAGICDAMAGE_RATIO"]
         else:
-            base = ch["str"] * c["STR_MELEEDAMAGE_RATIO"] + ch["level"] * c["LEVEL_MELEEDAMAGE_RATIO"]
+            base = self.stat("str") * c["STR_MELEEDAMAGE_RATIO"] + ch["level"] * c["LEVEL_MELEEDAMAGE_RATIO"]
         # Same formula the client's Stats window shows (verified live: STR 6 Lv3 -> Atk 30, STR 9 -> 39,
         # Mag Atk SPR 2 Lv3 -> 10), so what the player reads is what the server uses.
         return max(1.0, base)
@@ -1144,26 +1293,79 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         c, ch = self.cls(), self.ch
         # DEFENSE_MIN_ADD / DEFENSE_MAX_ADD (Shield Mastery) raise the low / high end of the defence range: the
         # server uses one value, the middle of that range
-        base = ch["con"] * c["CON_DEFENSE_RATIO"] + ch["level"] * c["LEVEL_DEFENSE_RATIO"] + self.mod("DEFENSE_MIN_ADD")             + self.mod("DEFENSE_MAX_ADD") / 2.0
+        base = self.stat("con") * c["CON_DEFENSE_RATIO"] + ch["level"] * c["LEVEL_DEFENSE_RATIO"] + self.mod("DEFENSE_MIN_ADD")             + self.mod("DEFENSE_MAX_ADD") / 2.0
         return max(0, base * (1 + self.mod("DEFENSE_MUL") / 100.0))
+
+    def resist(self, code):
+        """Elemental resistance in %: RESIST_<element>_ADD + RESIST_ALL_ADD from buffs, passives and worn gear, and A11's
+        POSITIVE_<element>RESIST_ADD, which counts in points (35 = 1%, the scale of its potions, see itembuffs)."""
+        a11 = A11_RESIST.get(code)
+        return self.mod(code) + self.mod("RESIST_ALL_ADD") + ((self.mod(a11) + self.mod("POSITIVE_ALLRESIST_ADD")) / 35.0 if a11 else 0)
+
+    def stat(self, k):
+        """str / dex / con / spr with what worn gear and its socket stones add."""
+        return self.ch[k] + self.mod("STAT_%s_ADD" % k.upper())
+
+    def rate(self, code):
+        """RATING_CRITICAL_ADD / RATING_BLOCKING_ADD as a chance: skills count tenths of a percent, items whole ones
+        (item tooltip "+ 1% Critical Rate")."""
+        gear = self.gear_opts().get(code, 0)
+        return (self.mod(code) - gear) / 1000.0 + gear / 100.0
+
+    ELEMENTS = {"FIRE": "res_fire", "ICE": "res_ice", "LIGHTNING": "res_light", "POISON": "res_poison",
+                "CURSE": "res_curse", "DARK": "res_dark"}
+
+    def elemental_attack(self, m):
+        """Extra elemental damage of a weapon hit on `m`: DAMAGEADD_<element>_ADD, raised by DAMAGERATE_<element>_ADD and cut
+        by the monster's resistance (monster.csv; none of them has one against darkness) or the player's, whose DK Square
+        resistance points work like defence."""
+        total = 0.0
+        for el, res in self.ELEMENTS.items():
+            add = self.mod("DAMAGEADD_%s_ADD" % el)
+            if add:
+                total += add * (1 + self.mod("DAMAGERATE_%s_ADD" % el) / 100.0) * (
+                    (100 - min(100, m.st.get(res, 0))) / 100 if hasattr(m, "st") else m.resisted(el))
+        return total
+
+    def resisted(self, el):
+        """Part of elemental damage from a player that gets through."""
+        pts = self.mod("PC_DAMAGE_ALLMAGICRESIST_ADD") + (self.mod("PC_DAMAGE_%sRESIST_ADD" % PC_RESIST[el]) if el in PC_RESIST else 0)
+        return (100 - min(80, self.resist("RESIST_%s_ADD" % el))) / 100 * 100 / (100 + max(0, pts))
+
+    def guard_chance(self):
+        """A11's Block and Guard points (BALANCE_..) as a chance, on the scale of BALANCE_DEATHBLOW_ADD (58 = 1%)."""
+        return min(0.5, max(0, (self.mod("BALANCE_BLOCKING_ADD") + self.mod("BALANCE_GUARD_ADD")) / 5800.0))
 
     def crit_chance(self):
         """DEX -> critical hits (x1.5): 3% + DEX * BLOCKDEX_FACTOR-scaled, capped at 30%."""
         # RATING_CRITICAL_ADD (Attack Acceleration 32, Critical Fire 1..) in tenths of a percent
-        return min(0.50, 0.03 + self.ch["dex"] * 0.004 + self.mod("RATING_CRITICAL_ADD") / 1000.0)
+        return min(0.50, 0.03 + self.stat("dex") * 0.004 + self.rate("RATING_CRITICAL_ADD")
+                   + self.mod("BALANCE_DEATHBLOW_ADD") / 5800.0)     # A11 code; its tooltips call 175 "3%"
+
+    def crit_power(self):
+        """Damage factor of a critical hit: x1.5, DAMAGERATE_CRITICAL_ADD in %, and A11's Vitality (BALANCE_VITALITY_ADD: the
+        Invigorating Powder, the level 200 Vitality passives), whose one tooltip with a number calls -125 "7%"."""
+        return (1.5 + self.mod("DAMAGERATE_CRITICAL_ADD") / 100.0) * max(0.5, 1 + self.mod("BALANCE_VITALITY_ADD") / 1786.0)
+
+    def magic_resist(self):
+        """BALANCE_MAGIC_REGIST_ADD as a part of 1, on the scale of BALANCE_DEATHBLOW_ADD (58 = 1%)."""
+        return min(0.5, max(-0.5, self.mod("BALANCE_MAGIC_REGIST_ADD") / 5800.0))
 
     def evade_chance(self):
         """DEX -> chance to dodge a monster hit, capped by pcclass.csv BLOCKRATE_MAX (%)."""
         c = self.cls()
         # + RATING_BLOCKING_ADD (Nimbleness 1..15, tenths of a percent like RATING_CRITICAL_ADD), on top of the cap
-        return min(c["BLOCKRATE_MAX"] / 100.0, self.ch["dex"] * c["BLOCKDEX_FACTOR"] * 0.5 + 0.02)             + self.mod("RATING_BLOCKING_ADD") / 1000.0
+        return max(0, min(c["BLOCKRATE_MAX"] / 100.0, self.stat("dex") * c["BLOCKDEX_FACTOR"] * 0.5 + 0.02)
+                   + self.rate("RATING_BLOCKING_ADD") + self.mod("RATING_GUARD_ADD") / 100.0          # guard rate: whole percents
+                   + self.guard_chance())
 
     def max_hp(self):
-        hp = pcdata.max_hp(self.ch["cls"], self.ch["level"], self.ch["con"]) + self.mod("HP_MAX_ADD")
-        return int(hp * (1 + self.mod("HP_MAX_MUL") / 100.0))
+        hp = pcdata.max_hp(self.ch["cls"], self.ch["level"], self.stat("con")) * (1 + self.mod("HP_MAX_MUL") / 100.0)
+        return min(HP_TOP, max(1, int(hp + self.mod("HP_MAX_ADD"))))          # percent first, then the flat points: client 0x64f170
 
     def max_mp(self):
-        return int(pcdata.max_mp(self.ch["cls"], self.ch["level"], self.ch["spr"]) * (1 + self.mod("MP_MAX_MUL") / 100.0))
+        mp = pcdata.max_mp(self.ch["cls"], self.ch["level"], self.stat("spr")) * (1 + self.mod("MP_MAX_MUL") / 100.0)
+        return min(HP_TOP, max(0, int(mp + self.mod("MP_MAX_ADD"))))
 
     # ---------- per-tick ----------
     def tick(self, now):
@@ -1178,7 +1380,8 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         for m in mp.monsters.values():
             if m.oid not in self.known and not m.dead and self.dist(m.x, m.y) <= VIEW:
                 self.known.add(m.oid)
-                self.send(0x5040000, m.appear())
+                self.send(m.APPEAR, m.appear()); CO.show_all(self.server, m, self)
+                if m.brick: self.send(0x5270002, m.sync())
                 resume = m.resume_move()
                 if resume:
                     self.send(0x50d0000, resume)
@@ -1198,7 +1401,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
                 self.known.add(oid)
                 self.send(0x5050000, struct.pack("<IHHHBB", oid, n["idx"], int(n["x"] * 128) & 0xFFFF,
                                                  int(n["y"] * 128) & 0xFFFF, int(n["dir"] / 360 * 256) & 0xFF, 0) +
-                          bytes(4))
+                          bytes([n.get("juto", 0), 0, 0, 0]))       # +0xc: the state of Juto (siege.py)
         for oid, prt in mp.portals.items():
             if oid not in self.known and self.dist(prt["x"], prt["y"]) <= VIEW + 10:
                 self.known.add(oid)
@@ -1208,15 +1411,19 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         pets.tick(self, now)
         self.auto_potion_tick(now)
         self.status_tick(now)
+        self.shield_tick(now)
+        GRD.tick(self, now)
         if not self.dead and now >= self.next_regen:
             self.next_regen = now + 3
             hp, mpp = self.ch["hp"], self.ch["mp"]
             if now - self.last_combat > 5:
-                self.ch["hp"] = min(self.max_hp(), self.ch["hp"] + max(1, self.max_hp() // 20))
-                self.ch["mp"] = min(self.max_mp(), self.ch["mp"] + max(1, self.max_mp() // 20))
+                more = CO.healing(self)                                              # "+ n% HP/MP Recovery"
+                self.ch["hp"] = min(self.max_hp(), self.ch["hp"] + int(max(1, self.max_hp() / 20) * more))
+                if not self.mod("MP_RECOVERY_IMPOSSIBLE"):
+                    self.ch["mp"] = min(self.max_mp(), self.ch["mp"] + max(1, int(self.max_mp() / 20 * more * max(0, 1 + self.mod("MP_RECOVERYRATE_MUL") / 100.0))))
             # MP_RECOVERY_ADD (Healing Mastery "raises mana regeneration", 50..250): /10 MP every 3 s, in combat too
-            extra = int(self.mod("MP_RECOVERY_ADD") / 10)
-            if extra > 0:
+            extra = int(sum(v for c, v in self.passive_opts() if c == "MP_RECOVERY_ADD") / 10)
+            if extra > 0 and not self.mod("MP_RECOVERY_IMPOSSIBLE"):
                 self.ch["mp"] = min(self.max_mp(), self.ch["mp"] + extra)
             if (hp, mpp) != (self.ch["hp"], self.ch["mp"]):
                 self.send_points()
@@ -1226,10 +1433,13 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
 
     def send_ground(self, g):
         """0x5020000 item / 0x5030002 money appear: +0 u32 id, +4 u16 x*128, +6 u16 y*128, +8 u8, +0xa u16 item index,
-        +0xc u32 amount (money). Header field8 = client clock."""
+        +0xc u32 amount (money), or for an item +0xe u8 sockets, +0xf u8 options: the stock client ignores those two,
+        re/patches/ground_item_rank.py colours the name with them. Header field8 = client clock."""
         xy = struct.pack("<HHBB", int(g["x"] * 128) & 0xFFFF, int(g["y"] * 128) & 0xFFFF, 0, 0)
         if g["kind"] == "item":
-            self.send(0x5020000, struct.pack("<I", g["oid"]) + xy + struct.pack("<H", g["item"]["i"]) + bytes(18),
+            it = I.norm(g["item"])
+            self.send(0x5020000, struct.pack("<I", g["oid"]) + xy +
+                      struct.pack("<HHBB", it["i"], 0, min(4, len(it["s"])), min(4, len(it["o"]))) + bytes(14),
                       field8=now_ms())
         else:
             self.send(0x5030002, struct.pack("<I", g["oid"]) + xy + struct.pack("<HI", 0, g["amount"]) + bytes(16),
@@ -1241,8 +1451,8 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             self.quest_kill(m)
 
     def send_points(self):
-        """0x5090003 ChangePoint (FUN_00537400): +0x10 id, +0x14 HP, +0x18 MP, +0x1c ?, +0x22 u8."""
-        self.send(0x5090003, struct.pack("<IiiI", self.ch["id"], self.ch["hp"], self.ch["mp"], 0) + bytes(4))
+        """0x5090003 ChangePoint (FUN_00537400): +0x10 id, +0x14 HP, +0x18 MP, +0x1c shield, +0x22 u8."""
+        self.send(0x5090003, struct.pack("<IiiI", self.ch["id"], self.ch["hp"], self.ch["mp"], self.shield) + bytes(4))
 
     def gain_exp(self, n):
         if n <= 0:
@@ -1287,6 +1497,8 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             self.auto_unlock_skills(ch)
             self.notify_guild_update()
             self.broadcast_look()
+            self.refresh_npc_quest_icons()
+            self.send_quest_notice()
 
     # re/patches/level_reload.py: 0x5090004 {u32 0, u32 RELOAD_MAGIC} makes the client run its "Choose
     # Character" action, i.e. a full reload of the character from the server's records.
@@ -1309,7 +1521,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         target = max(1, min(int(target), max(ex) if ex else 250, max_level()))   # formula.ini wMaxLevel
         ch["level"], ch["exp"] = target, 0
         base = pcdata.base_stats(ch["cls"])
-        earned = (target - 1) * pcdata.stat_per_level() + ch.get("bonus_statpoint", 0)
+        earned = (target - 1) * pcdata.stat_per_level() + ch.get("bonus_statpoint", 0) + pcdata.grade_points(ch)[0]
         if sum(ch[k] - v for k, v in base.items()) > earned:      # over budget after a decrease: refund all
             ch.update(base)
         pcdata.ensure_char(ch)
@@ -1385,26 +1597,35 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
 
     def die(self):
         self.dead = True
+        self.fell_at = time.monotonic()
         PT.cancel_delay(self)
         PT.despawn(self)
         self._pet_out = False
         log.info("%s died", self.ch["name"])
         # the revive window is opened by the 0x6000005 kill packet (send_kill); its button sends 0x5060007
 
-    def warp(self, map_id, x, y):
-        """0x5280004: +0 u8, +4 u32 exp, +8 HP, +0xc MP, +0x10 u32, +0x14 u16, +0x16 u16 map, +0x18 x, +0x1a y."""
+    def warp(self, map_id, x, y, reply=None):
+        """0x5280004: +0 u8, +4 u32 exp, +8 HP, +0xc MP, +0x10 u32 shield, +0x14 u16, +0x16 u16 map, +0x18 x, +0x1a y.
+        reply = (message, payload) of another packet that makes the client change its map"""
         ch = self.ch
         old_map = ch["map"]
+        if map_id >= SQ.INSTANCE and not (self.arena and self.arena.map == map_id) and not self.server.dungeons.may_be(self, map_id):
+            map_id, x, y = self.town()                    # a portal back into a battle that is over
+        if map_id == SG.MAP and self.server.siege.closed_for(self):
+            map_id, x, y = self.town(); reply = None      # nobody else enters the castle during its siege
+        self.server.square.moved(self, map_id)
         PT.cancel_delay(self)
         self.fishing_cancel()
+        self.shut_shop_search()
         ch["map"], ch["x"], ch["y"] = map_id, int(x), int(y)
+        if map_id != old_map: CO.left_map(self)
         self.pos = (float(x), float(y))
         self.last_mi = None
         self.known = set()
         self.known_pc = set()
         self.forget_me_for_viewers()
         self.hold_until = time.monotonic() + 3.0   # map reload on the client
-        self.send(0x5280004, struct.pack("<B3xIiiIHHHH", 0, ch["exp"], ch["hp"], ch["mp"], 0, 0, map_id, int(x), int(y)))
+        self.send(*(reply or (0x5280004, struct.pack("<B3xIiiIHHHH", 0, ch["exp"], ch["hp"], ch["mp"], self.shield, 0, SQ.client_map(map_id), int(x), int(y)))))
         df = getattr(getattr(self, "server", None), "deadfront", None)
         if df:
             df.on_player_leave_map(self, old_map, map_id)
@@ -1476,45 +1697,33 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
     # 20 -> 10, costume 18 -> 11.  Parts 0/1 are the left/right hand.  Accessories (0-3), the second weapon set
     # (13/14) and potion slots (15-17) are not part of the look.
     LOOK_POS = {8: 2, 9: 3, 10: 4, 11: 5, 12: 6, 6: 7, 7: 8, 19: 9, 20: 10, 18: 11}
-    LEFT_HAND_CODES = (10, 11, 14)      # bow, crossbow, shield (Hunter: bow = part 0, arrows = part 1)
-    RIGHT_HAND_CODES = (15, 16)         # arrows, bolts
+    # The hands follow the client's own rule (Frida on 0x5272b0, 2026-12-17): bow, shield and bolts go left, arrows and crossbow right;
+    # two other weapons lie slot 4 left / slot 5 right, a single one is always right, whichever slot it is in.  The client draws the
+    # second half of twin swords, gauntlets, dual blades, orbs and katars from the RIGHT part only.
+    LEFT_HAND_CODES = (10, 14, 16)      # bow, shield, bolts
 
     def look_parts(self):
         """{look part index: item index} for the PC look record other clients build our model from."""
-        out = {}
-        for pos, it in self.ch.get("suit", []):
+        out, hands = {}, []
+        for pos, it in sorted(((p, i) for p, i in self.ch.get("suit", [])), key=lambda e: e[0]):
             idx = it.get("i", 0) if isinstance(it, dict) else 0
             if not idx:
                 continue
             if pos in GameSession.LOOK_POS:
                 out[GameSession.LOOK_POS[pos]] = idx
             elif pos in (4, 5):
-                code = (I.table().get(idx) or {}).get("code")
-                if code in GameSession.LEFT_HAND_CODES:
-                    hand = 0
-                elif code in GameSession.RIGHT_HAND_CODES:
-                    hand = 1
+                if (I.table().get(idx) or {}).get("code") in GameSession.LEFT_HAND_CODES:
+                    out[0] = idx
                 else:
-                    hand = 1 if pos == 4 else 0         # main weapon right, second one-hander / off-hand left
-                out.setdefault(hand, idx)
+                    hands.append(idx)
+        if hands:
+            out[1] = hands[-1]
+        if len(hands) == 2:
+            out[0] = hands[0]
+        body = TU.body(self)
+        if body:
+            out[TU.COSTUME] = body                           # the Trans-Up's body covers armour and costume
         return out
-
-    def style_keys(self):
-        """(class/weapon-code key for style_learned.json, exact weapon key for ch["style_key"])."""
-        suit = {pos: it.get("i", 0) for pos, it in self.ch.get("suit", []) if isinstance(it, dict)}
-        m_id, o_id = suit.get(4, 0), suit.get(5, 0)
-        m_code = (I.table().get(m_id) or {}).get("code", -1) if m_id else -1
-        o_code = (I.table().get(o_id) or {}).get("code", -1) if o_id else -1
-        return "%d:%d:%d" % (int(self.ch.get("cls", 0)), m_code, o_code), "%d:%d" % (m_id, o_id)
-
-    def note_client_style(self, style):
-        """Remember the Style the client itself chose (MOVE +0x0a) for these weapons. 0 = monster/none and
-        23 = fishing pose (only while a rod is held, see expected_style) are not weapon styles."""
-        if not self.ch or style in (0, 23):
-            return
-        key, wkey = self.style_keys()
-        self.ch["style"], self.ch["style_key"] = style, wkey
-        learn_style(key, style)
 
     def expected_style(self):
         """Return the valid animation Style byte (+0x30 in look_record / +0x0a in MoveInfo) for this character.
@@ -1525,44 +1734,8 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             st = self.last_mi[10]
             if st != 23 and st != 0:
                 return st
-        # What this client reported last time with the same weapons, then what any client reported for this
-        # class + weapon codes (style_learned.json); the table below is only the fallback for unseen combos.
-        key, wkey = self.style_keys()
-        if self.ch.get("style_key") == wkey and self.ch.get("style") not in (None, 0, 23):
-            return self.ch["style"]
-        if style_learned().get(key) not in (None, 0, 23):
-            return style_learned()[key]
-        cls = int(self.ch.get("cls", 0))
-        suit = {pos: it.get("i", 0) for pos, it in self.ch.get("suit", []) if isinstance(it, dict)}
-        m_id, o_id = suit.get(4, 0), suit.get(5, 0)
-        m_code = (I.table().get(m_id) or {}).get("code") if m_id else None
-        o_code = (I.table().get(o_id) or {}).get("code") if o_id else None
-        if not m_code and not o_code:
-            return 1
-        if cls == 0:  # Azure Knight
-            if m_code in (2, 7, 9): return 4        # 2H sword/mace/axe
-            if m_code in (4, 5): return 5           # spear / polearm
-            if o_code and o_code != 14: return 10   # dual wield
-            if m_code == 6: return 12               # 1H mace
-            return 2
-        if cls == 1:  # Segita Hunter
-            if m_code == 10 or o_code == 10: return 7   # bow
-            if m_code == 11 or o_code == 11: return 8   # crossbow
-            return 2
-        if cls == 2:  # Incar Magician
-            if m_code == 12: return 9               # staff
-            return 2
-        if cls == 3:  # Vicious Summoner
-            if m_code == 12: return 9               # staff
-            if m_code == 17: return 10              # twin blades
-            return 2
-        if cls == 4:  # Segnale
-            if m_code == 18: return 22              # blood whip
-            return 2
-        if cls == 5:  # Bagi Warrior
-            if m_code == 19: return 24              # gauntlet
-            return 2
-        return 1
+        worn = [I.table().get(it.get("i", 0)) for pos, it in self.ch.get("suit", []) if pos in (4, 5) and isinstance(it, dict)]
+        return weapon_style(t.get("code", -1) for t in worn if t and t.get("type") == 4)
 
     def broadcast_look(self, include_self=False):
         """Send S->C 0x5080001 look_record() to viewers (and optionally self for mount/guild changes).
@@ -1589,13 +1762,14 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if self.dead and not self.in_world:
             return
         for q in self.server.players_on(mp.id):
-            if (q is self or q.ch["id"] in self.known_pc or q.god_hidden() or self.dist(*q.pos) > VIEW
+            if (q is self or q.ch["id"] in self.known_pc or not CO.sees(self, q) or self.dist(*q.pos) > VIEW
                     or time.monotonic() < q.hold_until):          # still loading a warp: shown once it's there
                 continue
             self.known_pc.add(q.ch["id"])
             self.known.add(q.ch["id"])
             for msg, pl in q.pc_appear():
                 self.send(msg, pl)
+            CO.show_all(self.server, q, self)
             if getattr(q, "riding", False):
                 self.send(0x52a0008, struct.pack("<IB", q.ch["id"], 1) + bytes(11))
 
@@ -1611,7 +1785,6 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             self.ch["x"], self.ch["y"], self.ch["dir"] = x // 128, y // 128, d
             self.pos = (nx, ny)
             self.last_mi = bytes(p[4:29])
-            self.note_client_style(self.last_mi[10])
             for q in self.server.players_on(self.ch["map"]):
                 if q is not self and self.ch["id"] in getattr(q, "known_pc", ()):
                     q.send(0x50d0000, bytes(p))
@@ -1633,6 +1806,9 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             return
         if gm.muted_for(self):
             return self.sys_msg("You are muted for %d more minute(s)." % (gm.muted_for(self) // 60 + 1))
+        from . import a11items
+        if a11items.megaphone(self, text):
+            return
         t = text.encode("latin-1", "replace")
         self.server.broadcast(self.ch["map"], 0x50d0003, struct.pack("<IHH", self.ch["id"], len(t) + 1, kind) + t + b"\0")
 
@@ -1663,7 +1839,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
     async def on_attack(self, p, f8):
         """0x6000000 (size 0x20): +0 attacker, +4 target, +8 u16 motion, +0xa u8, +0xb u8 counter."""
         att, tgt = struct.unpack_from("<II", p, 0)
-        if self.ch and not self.dead and att == self.ch["id"]:
+        if self.ch and not self.dead and att == self.ch["id"] and self.may_strike():
             self.server.player_attack(self, tgt, auto=True)
 
     STAT_KEYS = ("str", "dex", "con", "spr")
@@ -1859,7 +2035,12 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if not sk or idx not in known:
             return
         lvl = known[idx]
-        if sk.passive:
+        if sk.passive or SE.strikes(sk) and not self.may_strike():
+            return
+        if TU.refuses(self, sk):
+            if combo <= 1: self.sys_msg(TU.TEXT)
+            return
+        if self.statuses and (CO.speechless(self) or self.mod("SKILL_USE_CHARGE_SKILL") and idx == CHARGED):
             return
         now = time.monotonic()
         cd = self.__dict__.setdefault("cooldowns", {})
@@ -1871,10 +2052,14 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             if now < cd.get(idx, 0) - 0.3:
                 return
             cost = lv.get("mp", 0)
+            if cost:                                  # Scroll of Wisdom 25%; Anima's Secret Remedy 100% = "only 1 MP"
+                cost = max(1, cost * (100 - min(100, self.mod("MP_DECREASE_SPENDRESOURCE"))) // 100)
             if ch["mp"] < cost:
                 return
             cd[idx] = now + lv.get("cool", 0) / 1000.0
             self.casting = (idx, now)
+            if SE.strikes(sk) and CO.hidden(self): CO.reveal(self)
+            if not any(r and r[0] == 6100001 for r in (sk.row(lvl, 1), sk.row(lvl, 2))): self.last_cast = idx
             ch["mp"] -= cost
             self.send_points()
         x, y = struct.unpack_from("<HH", p, 0xc)
@@ -1890,6 +2075,11 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
                 heading = dir_byte(lx - cx, ly - cy)
             cx, cy = lx, ly
         SE.apply(self.server, self, sk, lvl, combo, tgt, cx, cy, heading=heading)
+
+    def skill_ready(self, idx):
+        """Forget the cooldown of a skill, here and on the client's quick bar (0x50f0023, a11ui/transup.cpp)."""
+        if idx and self.__dict__.setdefault("cooldowns", {}).pop(idx, 0) > time.monotonic():
+            self.send(0x50f0023, struct.pack("<H", idx) + bytes(14))
 
     def leap_landing(self, sk, idx, tgt, x, y, heading):
         """Where a leap skill lands.  The cast packet is sent when the key is pressed, from where the caster
@@ -1917,12 +2107,20 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if not ch or not self.dead:
             return                                    # a second click on Accept while the map loads
         self.dead = False
-        ch["hp"], ch["mp"] = self.max_hp(), self.max_mp()
+        ch["hp"], ch["mp"] = self.max_hp(), self.max_mp(); self.shield = self.shield_max()
         rmap, rx, ry = ch.get("rmap", 0), ch.get("rx", 232), ch.get("ry", 158)
         # Inside an Instant Dungeon, revive safely at the dungeon entrance so the active run continues
-        if ch["map"] in DG.DUNGEON_DEFS:
-            rmap = ch["map"]
-            rx, ry = DG.DUNGEON_DEFS[rmap]["entry_pos"]
+        if self.server.dungeons.floor_of(self):
+            rmap, rx, ry = self.server.dungeons.revive_point(self)
+        if self.arena:                                # DK Square: get up at the own army's camp
+            rmap, rx, ry = self.server.square.revive_point(self)
+        if ch["map"] == SG.MAP and self.server.siege.on and self.server.siege.side(self):
+            rmap, rx, ry = self.server.siege.revive(self)
+        bead = None if self.arena else moreitems.life_bead(self)
+        if bead:                                      # A11 Life Bead: get up where one fell
+            rmap, rx, ry = ch["map"], self.pos[0], self.pos[1]
+            ch["hp"], ch["mp"] = max(1, self.max_hp() * bead // 100), self.max_mp() * bead // 100
+            self.shield = self.shield_max() * bead // 100
         # 0x5060006 revive (FUN_00537180 -> event 0x50030005 "UserPC Revive Message" -> DeathWnd HideUI):
         # +0x10 id, +0x14 HP, +0x18 MP, +0x1c u32, +0x20 MoveInfo (20 bytes). The MoveInfo is applied to the
         # actor like a move (it also places it), and state REVIVE (0x544c50) plays the getting-up motion.
@@ -1940,7 +2138,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
 
     def send_revive(self, st):
         ch = self.ch
-        self.send(0x5060006, struct.pack("<IiiI", ch["id"], ch["hp"], ch["mp"], 0)
+        self.send(0x5060006, struct.pack("<IiiI", ch["id"], ch["hp"], ch["mp"], self.shield)
                   + moveinfo(ch["x"], ch["y"], st, ch.get("dir", 0))[:20])
 
     async def on_lock(self, p, f8):
@@ -1962,6 +2160,8 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             # 0x4000002 with result != 0: client shows error 500/-result and aborts
             self.send(0x4000002, struct.pack("<i", -1) + b"\0" * 12)
             return
+        SQ.bring_home(ch)                             # saved in the middle of a DK Square battle
+        self.server.siege.bring_home(ch)
         self.ch, self.account_id = ch, acc
         self.gm = self.server.db.get_role(acc) if acc else ""   # staff role (roles.py), "" = player
         if ch.get("cursor"):
@@ -1970,6 +2170,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
                 log.warning("%s: cursor item %s lost (bag full)", ch["name"], I.name(ch["cursor"]))
             ch["cursor"] = None
         ch["hp"] = min(max(1, ch["hp"]), self.max_hp()); ch["mp"] = min(ch["mp"], self.max_mp())
+        self.shield_login()
         self.pos = (float(ch["x"]), float(ch["y"]))
         self.known = set()
         self.known_pc = set()
@@ -2008,7 +2209,16 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if self.ch:
             self.save()
             log.info("unlock char %s (id=%d) -> 0x4000007", self.ch["name"], self.ch["id"])
+            PA.gone(self)
         self.send(0x4000007, bytes(16))
+        self.left = True
+
+    def send(self, msg_id, *a, **k):
+        """Nothing more about the world once the character has left it: the client has thrown its world away by then, and a
+        buff that ran out in that second (0x5180001) made it read a null pointer (0x744c47)."""
+        if self.left and msg_id >> 16 != 2:
+            return
+        super().send(msg_id, *a, **k)
 
     async def on_enter_ready(self, p, f8):
         log.info("char %s ready to enter map %s at (%s,%s)", self.ch and self.ch["name"],
@@ -2020,13 +2230,21 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             self.entered_at = time.monotonic()
             if not getattr(self, "_quests_sent", False):
                 self._quests_sent = True
+                from . import itembuffs
+                itembuffs.restore(self)               # powders whose time stopped at the logout
                 self.send_quest_state()
+                self.send_strikes()
                 self.send_guild_login()
                 self.server.events.on_player_enter(self)
                 self.server.deadfront.on_player_enter(self)
+                self.server.square.welcome(self)
+                self.server.siege.welcome(self)
                 dg = getattr(self.server, "dungeons", None)
                 if dg:
                     dg.on_player_enter(self)
+            TU.entered(self)
+            GRD.check(self)
+            GRD.show(self)
 
     async def on_npc_talk(self, p, f8):
         """0x5050001 C->S (0x4f12xx, clicking an NPC): +0 u32 npc id. Reply 0x5050002 (handler 0x76d080):
@@ -2066,15 +2284,18 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             return
         target = struct.unpack_from("<I", p, 0)[0]
         log.info("click target=%08x", target)
-        self.last_click = target                # player targets: Event of Celebration - Welcome uses it
         mp = self.server.map(self.ch["map"])
         # If it's an NPC in range, acknowledge with quest icon
         n = mp.npcs.get(target)
         if n:
             self.send(0x5050006, struct.pack("<II", target, 1 if n.get("quest") else 0) + bytes(12))
         # Route monster clicks through the normal range/death checks and combat pipeline.
-        if target in mp.monsters:
+        if target in mp.monsters and self.may_strike(quiet=True):
             self.server.player_attack(self, target)
+
+    async def on_status_frame(self, p, f8):
+        """0x5180004 C->S (0x7456e0, no payload), every frame: one of my statuses is past the end given in 0x5180000."""
+        if self.ch: self.drop_over()
 
     async def on_ping(self, p, f8):
         """0x5330000 C->S: empty payload ping/keepalive; acknowledge."""
@@ -2123,6 +2344,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
     # reply clears it.  An unanswered close therefore left that window AND every later NPC window stuck open.
     def release_dialog(self):
         """S->C 0x5050008 (0x76d9b8): clear the lock, close the NPC dialog window, back to Play State."""
+        self.quest_shown = (0, 0)
         self.send(0x5050008, bytes(16))
 
     async def on_talk_close(self, p, f8):
@@ -2134,14 +2356,6 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
     async def on_dialog_close_528(self, p, f8):
         """C->S 0x5280008 (0x793b90): close of the 0x528 dialog -> S->C 0x5280009 (0x769d1a) closes it."""
         self.send(0x5280009, bytes(16))
-
-    async def on_dialog_528_act(self, p, f8):
-        """C->S 0x5280001 (0x793e50, lock 3) -> S->C 0x5280002 (0x76a3b0: frees lock 3, +6 u8 result)."""
-        self.send(0x5280002, bytes(6) + bytes([1]) + bytes(9))
-
-    async def on_dialog_528_warp(self, p, f8):
-        """C->S 0x5280003 (0x710da0, lock 5) -> S->C 0x5280004 (0x70db60: frees lock 5, +0 u8 result)."""
-        self.send(0x5280004, bytes([1]) + bytes(15))
 
     async def on_dialog_close_530(self, p, f8):
         """C->S 0x5300015 (0x793220): close of the 0x530 dialog -> S->C 0x530001a {u32 0} (0x766248) closes it."""
@@ -2186,15 +2400,18 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if not t:
             return self.send_special_buy(self.SPECIAL_FAIL)
         it = I.new_item(ent["i"], max(1, ent["stack"]) * max(1, cnt))
-        cost = I.buy_price(it, sh["tabs"][tab]["buy_ratio"])
-        if self.ch.get("money", 0) < cost:
+        deal = SP.Deal(self, sid, tab, it, sh["tabs"][tab]["buy_ratio"])
+        if deal.why:
+            return self.send_special_buy(self.SPECIAL_FAIL)
+        if deal.short():
             return self.send_special_buy(self.SPECIAL_NO_MONEY)
         if not self.place_item(it):
             return self.send_special_buy(self.SPECIAL_FULL)
-        self.ch["money"] -= cost
+        deal.pay()
         self.save()
-        log.info("%s bought %s (%d) for %d DIL", self.ch["name"], t.get("name"), ent["i"], cost)
+        log.info("%s bought %s (%d) for %d DIL %s", self.ch["name"], t.get("name"), ent["i"], deal.dil, deal.coins)
         self.send_special_buy(self.SPECIAL_OK, it)
+        deal.tell()
 
     def send_special_buy(self, result, it=None):
         self.send(0x10000002, (I.raw(it) if it else bytes(0x24)) + bytes(12)
@@ -2256,14 +2473,22 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         jt, ji = jobs[k]
         log.info("npc job %08x #%d type=%d index=%d", oid, k, jt, ji)
         self.talk_npc = n
-        if jt == 0:
+        if jt in (0, SG.JOB_GUARDS):             # 33 = the guards for Genoa Castle
             self.shop = (oid, ji)
             self.send(0x50a0000, struct.pack("<IHB", oid, ji, 0) + bytes(9))
+        elif jt == QM.commissions.JOB:
+            QM.commissions.open_board(self, oid, ji)
+        elif jt in SP.JOBS:
+            SP.open_shop(self, oid, jt, ji)      # [Contribution Shop 51, Coin Shop 83 / 84] (specialshop.py)
         elif jt == 35:
             # Trade Center: 0x52c0000 (0x708140) +0 u32 npc id, +4 u16 exchange.csv column; the client lists it
             self.exchange_npc = (oid, ji)
             self.send(0x52c0000, struct.pack("<IH", oid, ji) + bytes(10))
-        elif jt == 2:
+        elif jt == gates.JOB or jt in gates.OBJECTS and self.ch["map"] < DG.IN.FIRST:
+            self.release_dialog(); to = gates.target(self.ch["map"], n["idx"], self.pos)
+            if to: self.warp(*to); self.save()
+            else: self.sys_msg("Nothing happens.")
+        elif jt in gates.TRAVEL:                  # 47-49, 86, 87: the new lands (tools/port_world.py TRAVEL, tools/port_links.py)
             # teleporter: 0x5170000 (0x76b320 'Teleport SN_Open') +0 u16 npc index, +2 u16 fly index = arrange/
             # teleport.csv row, +4 u8; the client lists that row's destinations itself.
             self.teleport_npc = (oid, ji)
@@ -2283,7 +2508,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             # [Skill Reset]: close ui_dialog first, then 0x515000e (0x752ae0) opens confirm dialog:
             # +4 u32 DIL it costs (free here), +8 u8 resets left. Its OK sends 0x515000f.
             self.release_dialog()
-            self.send(0x515000e, struct.pack("<IIB", 0, 0, 99) + bytes(7))
+            self.send(0x515000e, struct.pack("<IIB", 0, 0, self.skill_resets_left()) + bytes(7))
         elif jt == 13:
             # [Stat Reset]: close ui_dialog first, then 0x506000c (0x746440) opens confirm dialog: +4 u32 DIL,
             # +8 u8 must be 0 (0x674fb0 says "Cannot be reset anymore" for >= 1). OK sends 0x506000d.
@@ -2292,6 +2517,10 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         elif jt == 15:
             # [Mail]: 0x51f0000 (0x767450 'Mail SN_Open') +0 u32 npc index; client opens letterbox (state 10)
             self.send(0x51f0000, struct.pack("<I", n["idx"]) + bytes(12))
+        elif jt == 42:
+            # [Move] Teleport to Space of Pilgrimage: JobIndex = arrange/location.csv row
+            self.release_dialog(); loc = pcdata.tables().locations.get(ji)
+            if loc: self.warp(loc["map"], loc["x"], loc["y"]); self.save()
         elif jt == 16:
             # [Portal] Return Portal: back to where the Portal Scroll was read (inventory._use_effect)
             self.release_dialog()
@@ -2312,21 +2541,35 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             self.open_socket(oid)                # [Socket Fortify] insert socket stones (socketing.py)
         elif jt == 41:
             self.open_stone_removal(oid)         # [Socket Stone Removal]
+        elif jt == 44:
+            self.open_options(oid)               # [Option Creation/Removal] (options.py)
+        elif jt == SL.JOB:
+            self.open_seal(oid)                  # [Seal Item] (seal.py)
         elif jt in GL.GUILD_NPC_JOBS:
             self.open_guild_job(jt)              # [Create/Disband/Emblem/DelEffect/LevelUp Guild] (guild.py)
         elif jt in DF.DF_NPC_JOBS:
             self.open_deadfront_job(jt, ji)      # [Dead Front Register 37 / Enter 38] (deadfront.py)
+        elif jt in (SQ.JOB_ENTER, SQ.JOB_STONE, SQ.JOB_LEAVE) or jt == SQ.JOB_WARP and n["idx"] in SQ.WARP_STONES:
+            self.open_square_job(n, jt)          # [DK Square 60-62, warp stones of the battlefield] (square.py)
+        elif jt in SG.JOBS:
+            self.open_siege_job(n, jt)           # [Siege 21-30, 32, observers 36 / 40] (siege.py)
         elif jt in DG.DUNGEON_NPC_JOBS:
             self.open_dungeon_job(n, jt, ji)     # [Instant Dungeons Entry 19/34 & Objects 31/39] (dungeons.py)
+        elif jt == AH.NPC_JOB:
+            self.open_shop_search()              # [Search Shop 59] (auction.py)
         elif jt in RB.REBIRTH_NPC_JOBS:
             RB.open_rebirth_job(self, jt, ji)    # [Rebirth 45 / Rebirth Info 46] (rebirth.py)
         else:
-            # not built yet: fortify 11 / socket 14, 41 (upgrading, socketing), guild 8-10, 17, 20, siege 21-40,
-            # commission 18, mission 19, dungeon objects 31, 34 ... say so instead of leaving the click dead
+            # unknown to this server ... say so instead of leaving the click dead
             from .gm import _say
             _say(self, "This service is not available yet.")
             self.release_dialog()           # free the client's request lock or every later NPC click is dead
             log.warning("npc job type %d (index %d) not implemented", jt, ji)
+
+    def skill_resets_left(self):
+        """config skill_reset_limit (1 as in the original game, 0 = no limit); a Master's Mistake takes one used reset back"""
+        limit = int(self.server.cfg.get("skill_reset_limit", 1))
+        return min(99, max(0, limit - self.ch.get("skill_clear", 0))) if limit else 99
 
     async def on_skill_reset(self, p, f8):
         """0x515000f C->S (skill reset confirmed). Every skill goes back to level 1 and the SP are refunded.
@@ -2337,6 +2580,9 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             return
         if not ch.get("skill_spent") and all(l <= 1 for _, l in ch.get("skills", [])):
             return self.send(0x5150010, struct.pack("<IB", ch.get("money", 0), 2) + bytes(11))
+        if not self.skill_resets_left():
+            self.sys_msg("Your skills were already reset. A Master's Mistake gives you another chance.")
+            return self.send(0x5150010, struct.pack("<IB", ch.get("money", 0), 1) + bytes(11))
         self.reset_skills()
         log.info("%s skill reset -> %d SP", ch["name"], ch["skillpoint"])
         # 0x5150010 +0 u32 = DIL after the reset (the dialog's "Required DIL"; resets are free here). The client
@@ -2350,7 +2596,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         self.sys_msg("Skills reset: %d skill points available (shown after re-login)." % ch["skillpoint"])
 
     def reset_skills(self):
-        """every skill back to level 1, SP refunded (NPC reset job 7 and the Master's Mistake cash item)"""
+        """every skill back to level 1, SP refunded (NPC reset job 7)"""
         ch = self.ch
         from .skills import skills
         sk = skills().by_idx
@@ -2400,10 +2646,9 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         """A green "[Sys] ..." line in this player's chat box only (0x7000002 with a line type, no banner, no
         speaker name or speech bubble; re/patches/sys_chat.py)."""
         for line in str(text).split("\n"):
-            if line.strip():
-                # the line is raw markup: neutralise tag brackets in the text itself
-                line = line.replace("<", "(").replace(">", ")")
-                self.send(0x7000002, EV.pack_banner(self.SYS_PREFIX + line, self.SYS_LINE_TYPE))
+            # the line is raw markup: neutralise tag brackets in the text itself
+            for k, part in enumerate(chat_wrap(line.replace("<", "(").replace(">", ")"))):
+                self.send(0x7000002, EV.pack_banner((self.SYS_PREFIX if not k else "") + part, self.SYS_LINE_TYPE))
 
     async def on_warp_trigger(self, p, f8):
         """0x5160000 C->S (client 0x53bd50 when walking into an arrange/warp.csv trigger): +0 u16 WarpIndex.
@@ -2418,6 +2663,12 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         locs = pcdata.tables().locations
         from_loc = w and locs.get(w["from_loc"])
         to_loc = w and locs.get(w["to_loc"])
+        if w and to_loc and from_loc and self.ch["map"] >= SQ.INSTANCE and from_loc["map"] == SQ.client_map(self.ch["map"]):
+            f = self.server.dungeons.floor_of(self); to = to_loc["map"]      # a copy of a map: its portals lead to the same copy, or to another floor of this dungeon
+            self.send(0x5160001, struct.pack("<IHHH6x", 2, 0, 0, 0))
+            if f and to in f.dungeon.info["maps"]: f.dungeon.floor(to).bring(self, to_loc["x"], to_loc["y"])
+            else: self.warp(self.ch["map"] if to == from_loc["map"] else to, to_loc["x"], to_loc["y"])
+            self.save(); return
         if not w or not to_loc or (from_loc and from_loc["map"] != self.ch["map"]):
             log.info("%s warp trigger %d refused (map=%s from=%s to=%s)",
                      self.ch["name"], warp_id, self.ch["map"], from_loc and from_loc["map"], to_loc)
@@ -2434,6 +2685,21 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         log.info("%s warp trigger %d -> map %d (%d,%d) %s",
                  ch["name"], warp_id, to_loc["map"], int(to_loc["x"]), int(to_loc["y"]), to_loc.get("name", ""))
         self.send(0x5160001, struct.pack("<IHHH6x", 0, to_loc["map"], int(to_loc["x"]), int(to_loc["y"])))
+
+    def quest_monster(self, idx, x, y):
+        """A creature a quest calls up, once per map."""
+        mp = self.server.map(self.ch["map"])
+        if idx in data().monsters and not any(m.idx == idx and not m.dead for m in mp.monsters.values()):
+            m = Monster(self.server.new_oid(), idx, mp.id, x + 0.5, y + 0.5, 1e9, VR.roll(idx)); mp.monsters[m.oid] = m
+
+    def pass_gate(self, m, x, y):
+        """Through a gate or ferry of a quest script.  In a copy of a map (a dungeon) it leads to the same copy, or to another floor."""
+        here = self.ch["map"]
+        if here >= SQ.INSTANCE:
+            f = self.server.dungeons.floor_of(self)
+            if f and m in f.dungeon.info["maps"] and m != SQ.client_map(here): f.dungeon.floor(m).bring(self, x, y); return self.save()
+            if m == SQ.client_map(here): m = here
+        self.warp(m, x, y); self.save()
 
     async def on_teleport_pick(self, p, f8):
         """0x5170001 C->S (0x793fd0, acquires wait lock 3): +0 u16 npc index, +2 u16 fly index, +4 u8 UnitIndex.
@@ -2453,7 +2719,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
             self.teleport_npc = None
             fail(3)
             return
-        if self.ch["level"] < u["level"]:
+        if self.ch["level"] < u["level"] and self.ch.get("camo_until", 0) < time.time():
             self.teleport_npc = None
             self.sys_msg("You must be level %d to go there." % u["level"])
             fail(1)
@@ -2481,7 +2747,10 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         """0x52c0005 / 0x52c0001 C->S (0x708240): +0 u32 npc id, +4 u16 exchange index, +6 u16 entry. Reply 0x52c0002
         (0x708420): +0 raw item given, +0x24 u16 price item index, +0x26 u16 price count, +0x28 u8 result (0 ok).
         On 0 the client removes the price items itself (0x8298c0) and places the item into a free bag spot first,
-        merging into a stack only when that fails (0x826f40) -- mirrored here."""
+        merging into a stack only when that fails (0x826f40) -- mirrored here.
+        An entry with a TakeItemIndex also costs that item: the client looks it up in the bag and asks with 0x52c0005, +8 pos3
+        of it.  Reply 0x52c0006 (0x708710): the same, +0x28 pos3, +0x2b u8 result (6 = not there, 7 = not enough, 2 = no room);
+        the client deletes the item at pos3 and puts the new one in its place (0x826fe0, 0x826fa0)."""
         if not self.ch:
             return
         oid, xi, k = struct.unpack_from("<IHH", p, 0)
@@ -2492,6 +2761,17 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if not e or not I.table().get(e["give"]):
             return fail()
         bag = self.bag()
+        if e["take"]:
+            spot = bytes(p[8:11]).ljust(3, b"\0"); cell = bag.pos_join(*spot); mine = bag.at(cell)
+            fail = lambda why=1: self.send(0x52c0006, bytes(0x24) + struct.pack("<HH", 0, 0) + spot + bytes([why]))
+            if not mine or mine[1]["i"] != e["take"]:
+                return fail(6)
+            if bag.count(ex["price_item"]) < e["price"]:
+                return fail(7)
+            it = I.new_item(e["give"], e["count"])
+            mine[1] = dict(it); bag.take(ex["price_item"], e["price"])
+            self.save()
+            return self.send(0x52c0006, I.raw(it) + struct.pack("<HH", ex["price_item"], e["price"]) + spot + b"\0")
         if bag.count(ex["price_item"]) < e["price"]:
             self.sys_msg("You need %d %s." % (e["price"], (I.table().get(ex["price_item"]) or {}).get("name", "tokens")))
             return fail()
@@ -2531,14 +2811,17 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if not t:
             return self.send_shop_buy(self.SHOP_FAIL)
         it = I.new_item(ent["i"], max(1, ent["stack"]) * max(1, cnt))
-        cost = I.buy_price(it, sh["tabs"][tab]["buy_ratio"])
-        if self.ch.get("money", 0) < cost:
+        deal = SP.Deal(self, sid, tab, it, sh["tabs"][tab]["buy_ratio"])
+        if deal.why:
+            return self.send_shop_buy(self.SHOP_FAIL)
+        if deal.short():
             return self.send_shop_buy(self.SHOP_NO_MONEY)
         if not self.place_item(it):
             return self.send_shop_buy(self.SHOP_FULL)
-        self.ch["money"] -= cost
+        before = self.ch.get("money", 0); deal.pay(); self.server.siege.tax(before - self.ch.get("money", 0))
         self.save()
         self.send_shop_buy(self.SHOP_OK, it)
+        deal.tell()
 
     def send_shop_buy(self, result, it=None):
         self.send(0x50a0002, struct.pack("<IBB", self.ch.get("money", 0), result, 1) + bytes(2)
@@ -2594,8 +2877,10 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if not ent or not I.table().get(ent["i"]) or cnt < 1:
             return res(3)
         it = I.new_item(ent["i"], max(1, ent["stack"]))
-        cost = I.buy_price(it, sh["tabs"][tab]["buy_ratio"]) * cnt
-        if self.ch.get("money", 0) < cost:
+        deal = SP.Deal(self, sid, tab, it, sh["tabs"][tab]["buy_ratio"], cnt)
+        if deal.why:
+            return res(3)
+        if deal.short():
             return res(2)
         import copy
         snap = copy.deepcopy((self.ch.get("bag"), self.ch.get("suit")))
@@ -2604,9 +2889,10 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
                 self.ch["bag"], self.ch["suit"] = snap
                 self.save()
                 return res(1)
-        self.ch["money"] -= cost
+        before = self.ch.get("money", 0); deal.pay(); self.server.siege.tax(before - self.ch.get("money", 0))
         self.save()
         res(0, it, cnt)
+        deal.tell()
 
     async def on_suit_change(self, p, f8):
         """0x50c0000 C->S: suit/equipment change."""
@@ -2629,7 +2915,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         if not self.ch or self.dead or len(p) < 13:
             return
         att, kind, tgt = struct.unpack_from("<III", p, 0)
-        if att == self.ch["id"]:
+        if att == self.ch["id"] and self.may_strike():
             # Bows/crossbows have Wear : Range = 14 in itemweapon.csv; player_attack adds
             # the client's target radius (monster.csv Width + 1.0) and draw wind-up slack.
             w = self.weapon() if hasattr(self, "weapon") else None
@@ -2691,42 +2977,6 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         log.info("inven action")
         self.send(0x5010003, struct.pack("<I", 2) + bytes(12))
 
-    async def on_map_req(self, p, f8):
-        """0x5100001 C->S: map/warp request."""
-        if not self.ch:
-            return
-        log.info("map req")
-
-    async def on_map_warp(self, p, f8):
-        """0x5100003 C->S: map warp request."""
-        if not self.ch:
-            return
-        log.info("map warp")
-
-    async def on_map_item(self, p, f8):
-        """0x5100005 C->S: map item request."""
-        if not self.ch:
-            return
-        log.info("map item")
-
-    async def on_map_action(self, p, f8):
-        """0x5100006 C->S: map action."""
-        if not self.ch:
-            return
-        log.info("map action")
-
-    async def on_map_req2(self, p, f8):
-        """0x5100009 C->S: map request 2."""
-        if not self.ch:
-            return
-        log.info("map req2")
-
-    async def on_map_req3(self, p, f8):
-        """0x510000c C->S: map request 3."""
-        if not self.ch:
-            return
-        log.info("map req3")
-
     async def on_button_a(self, p, f8):
         """0x50e0002 C->S: button action (mount/pet/bag)."""
         if not self.ch:
@@ -2762,6 +3012,7 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
         log.info("button F")
 
     async def on_close(self):
+        PA.gone(self)
         self.fishing_cancel()
         PT.despawn(self)
         self.notify_guild_logout()
@@ -2774,6 +3025,11 @@ class GameSession(FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, C
                 self.market_close(notify=False)
             except Exception:
                 log.exception("market close on logout")
+        if self.ch and getattr(self.server, "square", None):
+            try:
+                self.server.square.gone(self)
+            except Exception:
+                log.exception("square logout cleanup")
         dg = getattr(getattr(self, "server", None), "dungeons", None)
         if dg and self.ch:
             try:

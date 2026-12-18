@@ -1,5 +1,5 @@
 Creature,RIDER,,,,,,,,,,,,,
-Index,30,,,,,,,,,,,,,
+Index,300,,,,,,,,,,,,,
 Skeleton,Character\SWD.skel,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime

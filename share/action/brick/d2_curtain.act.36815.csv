@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36815,,,,,,,,,,,,,
+Skeleton,Brick\Brick_dp2_wolfhead_altar_ice_01.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,,1,1,0,0,0,0,0,0,0,0,0
+0,CLOSEBRICK,0,Brick\dp2_wolfhead_altar_ice_01\Brick_dp2_wolfhead_altar_ice_01.anim,1,1,5,0,0,0,0,0,0,122,0
+0,DEAD,0,Brick\dp2_wolfhead_altar_ice_01\Brick_dp2_wolfhead_altar_ice_01.anim,1,1,5,0,0,0,0,0,0,123,0

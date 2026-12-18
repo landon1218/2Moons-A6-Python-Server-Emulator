@@ -15,12 +15,14 @@ Definitions come from the client's data (questdata.py).  Packets (client handler
 Character state: ch["quests"] = {
     "active": {str(quest): {"n": primary_count, "counts": {"1": c1, ...}, "npc": offer_npc}},
     "done": [quest, ...],
+    "daily": {str(quest): "YYYY-MM-DD"},          # quests that can be done once a day: the last day
     "choices": {str(quest): chosen_msg},
 }
 """
-import logging, struct
+import logging, random, struct, time
 
-from . import questdata as QD
+from . import commissions, dailies, questdata as QD, specialshop, square
+from . import queststeps as QT
 
 log = logging.getLogger("quests")
 
@@ -61,6 +63,15 @@ def qstate(ch):
     if not isinstance(st, dict) or "active" not in st:
         st = ch["quests"] = {"active": {}, "done": []}
     return st
+
+
+def today():
+    return time.strftime("%Y-%m-%d")
+
+
+def was_done(st, idx):
+    """Finished at least once (daily quests never enter "done")."""
+    return idx in st["done"] or str(idx) in st.get("daily", ())
 
 
 def _prereq(q, cls=None):
@@ -127,10 +138,28 @@ def _set_obj_count(a, obj, val):
         a["n"] = int(val)
 
 
+NOTICE = 100                                             # lines in the Quest Notice Window
+
+
 class QuestMixin:
-    MOD_HANDLERS = {0x50f0008: "on_quest_dialog", 0x50f0000: "on_quest_giveup"}
+    MOD_HANDLERS = {0x50f0008: "on_quest_dialog", 0x50f0000: "on_quest_giveup", 0x5250001: "on_commission_pick", 0x5250003: "on_commission_close"}
+
+    async def on_commission_pick(self, p, f8):
+        if self.ch: commissions.picked(self, *struct.unpack_from("<IH", p, 0))
+
+    async def on_commission_close(self, p, f8):
+        self.send(0x5250004, bytes(16)); self.release_dialog()
 
     # ---------- rules ----------
+    def quest_store(self): return qstate(self.ch)
+    def quest_day(self): return today()
+
+    def quest_not_today(self, q):
+        self.release_dialog()
+        if QD.TODAY in q.dialog:
+            return self.send(0x50f0006, struct.pack("<HH", q.idx, QD.TODAY) + bytes(12))
+        return self.sys_msg("You already performed this quest today. Please come back tomorrow.")
+
     def _class_ok(self, q):
         if q.cls is None:
             return True
@@ -161,20 +190,24 @@ class QuestMixin:
 
     def quest_status(self, q):
         st = qstate(self.ch)
-        if q.idx in st["done"]:
+        if q.idx in st["done"] and not q.daily:
             return "done"
         if str(q.idx) in st["active"]:
             return "active"
+        if q.daily and st.get("daily", {}).get(str(q.idx)) == today():
+            return "today"
         if not self._class_ok(q) or self._branch_blocked(q):
             return "locked"
         pre = _prereq(q, self.ch.get("cls", 0))
-        if pre and pre.idx not in st["done"]:
+        if pre and not was_done(st, pre.idx):
+            return "locked"
+        if QT.has(q) and not QT.is_open(self, q):
             return "locked"
         return "available"
 
     def _objectives_met(self, q, a):
         """True iff EVERY objective of quest q is 100% satisfied."""
-        if not q.objectives:
+        if not q.objectives or QT.told(self, q):
             return True
         bag = None
         for obj in q.objectives:
@@ -200,6 +233,8 @@ class QuestMixin:
             return False
         if not self._turnin_ok(q, npc_idx):
             return False
+        if QT.has(q):
+            return QT.ready(self, q, npc_idx)
         return self._objectives_met(q, a)
 
     def quest_visible(self, q, npc_idx):
@@ -227,7 +262,7 @@ class QuestMixin:
             # Never show a quest before its prerequisite is completed!
             # Only fallback if the prerequisite's turn-in NPC does not list `pre` in its own npc.csv jobs (e.g. q=207->208 on Agatha).
             return bool(pre and npc_idx not in pre.givers and self.quest_status(pre) == "active" and self.quest_ready(pre, npc_idx))
-        if s != "available":
+        if s not in ("available", "today"):           # done today: the NPC says so when asked
             return False
         if npc_idx not in q.offer_npcs:
             return False
@@ -309,6 +344,7 @@ class QuestMixin:
         0x50f0006 {u16 quest, u16 message} (0x76bc10) only prints the text as a green chat notice."""
         if msg is None:
             return
+        self.quest_shown = (q.idx, msg)
         oid = getattr(self, "quest_npc_oid", 0)
         if oid:
             self.send(0x50f0007, struct.pack("<IHH", oid, q.idx, msg) + bytes(8))
@@ -329,10 +365,17 @@ class QuestMixin:
         if ex:
             self.quest_npc = ni
             low = self.ch["level"] < ex.get("level", 0)
-            return self.quest_say(q, ex.get("low_level") if low else ex.get("offer", QD.OFFER))
+            if low and not ex.get("low_level"):
+                self.release_dialog()
+                return self.sys_msg("[%s] is for level %d and up." % (q.title, ex["level"]))
+            return self.quest_say(q, ex.get("low_level") if low else self._exchange_page(ex, "offer", ex.get("offer", QD.OFFER)))
+        told = QT.says(self, q, ni) if QT.has(q) else None
+        if QT.has(q) and ni >= 0 and not told and (q.is_info or QT.free(q)):      # the script has no word for this character (prison: still points to sit out; wings: never had any)
+            QT.do(self, q, QT.row(self, q, ni, 0) or (), skip=("warp",)); self.release_dialog()
+            return self.sys_msg("[%s] is not for you at the moment." % q.title)
         if q.is_info:
             self.quest_npc = ni
-            return self.quest_say(q, q.msg(QD.OFFER, QD.PROGRESS, QD.PROGRESS2))
+            return self.quest_say(*(told or (q, q.msg(QD.OFFER, QD.PROGRESS, QD.PROGRESS2))))
         s = self.quest_status(q)
         pre = _prereq(q, self.ch.get("cls", 0))
         if s == "locked" and pre and self.quest_status(pre) == "active" and self.quest_ready(pre, ni):
@@ -342,6 +385,8 @@ class QuestMixin:
             a = st["active"].get(str(q.idx))
             if a and any(o.kind == "item" for o in q.objectives):
                 self._send_quest_counters(q, a)
+        if s == "today":
+            return self.quest_not_today(q)
         if s == "done":
             msg = q.msg(QD.DONE, QD.PROGRESS)
         elif s == "active":
@@ -356,6 +401,15 @@ class QuestMixin:
             msg = q.msg(QD.PROGRESS2, QD.PROGRESS)
         else:
             msg = q.msg(QD.OFFER)
+        if told and (s == "active" or s == "available" and msg == QD.OFFER):
+            self.quest_npc = ni                          # what the original script lets this person say at this point
+            log.info("%s quest %d (%s) at npc %s: %s -> %d:%d (script)", self.ch["name"], q.idx, q.title, ni, s, told[0].idx, told[1])
+            if s == "active":
+                QT.do(self, q, QT.row(self, q, ni, 0), skip=("say", "warp"))
+            return self.quest_say(*told)
+        if dailies.game(qidx) and s in ("active", "available") and self.ch["level"] >= q.level:
+            self.quest_npc = ni
+            return dailies.game(qidx).open(self, q)
         log.info("%s quest %d (%s) at npc %s: %s -> msg %s", self.ch["name"], q.idx, q.title, ni, s, msg)
         self.quest_npc = ni
         if npc and npc.get("oid"):
@@ -426,8 +480,21 @@ class QuestMixin:
         log.info("%s quest %d dialog pick %d", self.ch["name"], qidx, msg)
         if qidx in exchanges():
             return self.exchange_pick(q, exchanges()[qidx], msg)
+        if qidx in square.COMMANDERS:
+            return square.commander(self, q, msg)
+        if QT.has(q):
+            if not QT.may_answer(self, q, msg):           # an answer to a page that is not open (any more)
+                return self.quest_open({"idx": ni}, qidx) if ni >= 0 else self.release_dialog()
+            if self.quest_step(q, ni, msg):
+                return
         if q.is_info:
             return self._handle_info_dialog(q, msg)
+        if q.commission:
+            return commissions.answered(self, q, msg)
+        if dailies.game(qidx):
+            if self.quest_status(q) in ("active", "available", "today") and self.ch["level"] >= q.level and (ni < 0 or ni in q.givers):
+                return dailies.game(qidx).pick(self, q, msg)
+            return self.release_dialog()
         st = qstate(self.ch)
         if msg == QD.ACCEPT:
             if (self.quest_status(q) != "available"
@@ -453,8 +520,12 @@ class QuestMixin:
                 self.release_dialog()
         elif (msg == QD.CLAIM
               or (q.idx == 121 and msg == 20002)
-              or (QD.TURNIN in q.dialog and msg in q.dialog[QD.TURNIN][1])):
+              or (QD.TURNIN in q.dialog and msg in q.dialog[QD.TURNIN][1])
+              or msg in (self.quest_choice(q) or (0, ()))[1]):
             if self.quest_status(q) == "active" and self.quest_ready(q, ni):
+                pick = self.quest_choice(q)
+                if pick and msg not in pick[1]:
+                    return self.quest_say(q, pick[0])   # "Please select one of the following items:"
                 if q.idx == 121:
                     st.setdefault("choices", {})["121"] = msg
                 self.quest_finish(q, choice_msg=msg)
@@ -466,6 +537,16 @@ class QuestMixin:
         elif hasattr(self, "release_dialog"):
             self.release_dialog()
 
+    def _exchange_page(self, ex, key, default=None):
+        """by_class: {"offer" or a picked message: {class: [[level, message], ..]}} = which menu this character sees
+        (the last one whose level it has)."""
+        pages = ex.get("by_class", {}).get(key)
+        if pages is None:
+            return default
+        mine = pages.get(str(self.ch.get("cls", 0)), [])
+        fit = [m for lv, m in mine if self.ch["level"] >= lv] or [m for _lv, m in mine[:1]]
+        return fit[-1] if fit else None
+
     def exchange_pick(self, q, ex, msg):
         """A menu pick inside an '[Exchange]' dialog: trade, decline, or open the picked branch."""
         from . import items as I
@@ -473,6 +554,12 @@ class QuestMixin:
             return self.quest_say(q, ex.get("low_level"))
         opt = ex.get("options", {}).get(str(msg))
         if opt is None:
+            if str(msg) in ex.get("by_class", {}):
+                page = self._exchange_page(ex, str(msg))
+                if page is None:
+                    self.release_dialog()
+                    return self.sys_msg("[%s] There is nothing for your class here." % q.title)
+                return self.quest_say(q, page)
             dec = ex.get("decline", {}).get(str(msg))
             if dec:
                 return self.quest_say(q, dec)
@@ -487,11 +574,30 @@ class QuestMixin:
             return
         bag = self.bag()
         need = {int(k): v for k, v in opt.get("need", {}).items()}
+        if any(bag.count(i) < n for i, n in need.items()) and opt.get("need_or"):      # another price that also does
+            need = {int(k): v for k, v in opt["need_or"].items()}
         anyof = [i for i in opt.get("need_any", []) if bag.count(i)]
-        if any(bag.count(i) < n for i, n in need.items()) or (opt.get("need_any") and not anyof):
+        used = qstate(self.ch).setdefault("once", [])
+        if (any(bag.count(i) < n for i, n in need.items()) or (opt.get("need_any") and not anyof)
+                or self.ch.get("money", 0) < opt.get("need_dil", 0) or opt.get("level", 0) > self.ch["level"]):
+            if not opt.get("lack"):
+                self.sys_msg("You do not have what this needs: %s." % ", ".join(
+                    ["%d %s" % (n, I.table().get(i)["name"]) for i, n in need.items()]
+                    + (["%s DIL" % format(opt["need_dil"], ",")] if opt.get("need_dil") else [])
+                    + (["level %d" % opt["level"]] if opt.get("level") else [])))
+                return self.release_dialog()
             return self.quest_say(q, opt.get("lack"))
-        give = [I.norm({"i": int(k), "c": v if I.max_stack({"i": int(k)}) > 1 else None})
-                for k, v in opt.get("give", {}).items()]
+        if opt.get("quest") and opt["quest"] not in qstate(self.ch)["done"]:
+            if opt.get("no_quest"):
+                return self.quest_say(q, opt["no_quest"])
+            self.sys_msg("Finish the quest '%s' first." % (QD.quests().get(opt["quest"]) or q).title)
+            return self.release_dialog()
+        if opt.get("once") and "%d:%d" % (q.idx, msg) in used:
+            return self.quest_say(q, opt["once"])
+        if opt.get("random"):                        # [[weight, {fields that replace / add to this option's}], ..]
+            import random
+            opt = dict(opt, **random.choices([o for _w, o in opt["random"]], [w for w, _o in opt["random"]])[0])
+        give = [I.norm({"i": int(k), "c": n}) for k, v in opt.get("give", {}).items() for n in I.stacks(int(k), v)]
         import copy
         snapshot = copy.deepcopy(self.ch["bag"])
         for i, n in need.items():
@@ -508,6 +614,18 @@ class QuestMixin:
             self.send(0x5000005, struct.pack("<HHI", anyof[0], 0, 1) + bytes(8))
         for it in give:
             self.give_item(it)
+        if opt.get("need_dil") or opt.get("dil"):
+            self.ch["money"] = self.ch.get("money", 0) - opt.get("need_dil", 0)
+            if opt.get("need_dil"):
+                self.sync_money()
+            if opt.get("dil"):
+                from .pcdata import money_room
+                got = money_room(self.ch, opt["dil"]); self.ch["money"] += got
+                self.send(0x5030004, struct.pack("<IB", got, 0) + bytes(11))
+        if opt.get("exp"):
+            self.gain_exp(int(opt["exp"]))
+        if opt.get("once"):
+            used.append("%d:%d" % (q.idx, msg))
         if opt.get("exp_pct"):
             from .gamedata import data
             self.gain_exp(int(data().exp_next.get(self.ch["level"], 0) * opt["exp_pct"] / 100))
@@ -516,10 +634,57 @@ class QuestMixin:
                  need, [g["i"] for g in give])
         if opt.get("notice"):
             self.send(0x50f0006, struct.pack("<HH", q.idx, opt["notice"]) + bytes(12))   # green chat line
+        to = opt.get("warp") or opt.get("warp_by_npc", {}).get(str(getattr(self, "quest_npc", -1)))
+        if to:
+            self.release_dialog()
+            return self.warp(*to)
         if opt.get("ok"):
             self.quest_say(q, opt["ok"])
         else:
             self.release_dialog()
+
+    def quest_step(self, q, npc, msg):
+        """An answer in a quest whose original script we have (queststeps.py).  False: let the general rules decide."""
+        cmds = QT.row(self, q, npc, msg)
+        if cmds is None or not QT.may_answer(self, q, msg):
+            return False
+        self.quest_shown = (q.idx, 0)                    # an answer counts once
+        names = {c[0] for c in cmds}; st = qstate(self.ch); s = self.quest_status(q)
+        if "accept" in names or QT.takes(q, npc, msg):
+            if s == "active":                            # asked again what the quest is about
+                if not QT.do(self, q, [c for c in cmds if c[0] in ("say", "notice")]): self.release_dialog()
+                return True
+            if s != "available" or self.ch["level"] < q.level:
+                self.quest_open({"idx": npc}, q.idx); return True
+            if "accept" in names:
+                a = st["active"][str(q.idx)] = {"n": 0, "counts": {str(o.slot): 0 for o in q.objectives}, "npc": npc, "s": [QT.TAKEN if q.objectives or QT.waits(q) else QT.DONE, 0, 0, 0]}
+                self.send(0x50f0002, struct.pack("<H", q.idx) + bytes(14))
+                self._send_quest_counters(q, a)
+                log.info("%s accepted quest %d %s", self.ch["name"], q.idx, q.title)
+            over = QT.do(self, q, cmds)
+            self.save(); self.send_quest_targets()
+            if not over: self.release_dialog()
+            return True
+        if QT.ends(q, npc, msg):
+            if s != "active" or not QT.ready(self, q, npc):
+                self.quest_open({"idx": npc}, q.idx); return True
+            if "finish" not in names:                    # no room for what one gets
+                if not QT.do(self, q, cmds): self.release_dialog()
+                return True
+            pick = self.quest_choice(q)
+            if pick and msg not in pick[1]:
+                self.quest_say(q, pick[0]); return True
+            self.quest_finish(q, choice_msg=msg)
+            if str(q.idx) in st["active"]: return True                                  # no room
+            mine = {o.item_id for o in q.objectives if o.kind == "item"}                # quest_finish took these
+            if not QT.do(self, q, [c for c in cmds if not (c[0] == "take" and c[1] in mine)], skip=("set_state", "add_state", "sub_state", "give")): self.release_dialog()
+            return True
+        if QT.free(q) and (s != "available" or self.ch["level"] < q.level):
+            self.quest_open({"idx": npc}, q.idx); return True
+        if not q.is_info and not QT.free(q) and s != "active" and names - {"say", "notice"}:
+            return False
+        if not QT.do(self, q, cmds): self.release_dialog()
+        return True
 
     async def on_quest_giveup(self, p, f8):
         if not self.ch:
@@ -533,16 +698,18 @@ class QuestMixin:
 
     # ---------- progress ----------
     def quest_kill(self, m):
+        dailies.killed(self, m.idx)
+        QT.killed(self, m.idx)
         st = qstate(self.ch)
         Q = QD.quests()
-        dirty = False
+        dirty = False; full = []
         for k, a in st["active"].items():
             q = Q.get(int(k))
             if not q or not q.objectives:
                 continue
             updated = []
             for obj in q.objectives:
-                if obj.kind == "kill" and m.idx in obj.mobs:
+                if obj.kind == "kill" and m.idx in obj.mobs and (obj.chance >= 1 or random.random() < obj.chance):
                     cur = _obj_count(a, obj)
                     if cur < obj.count:
                         cur += 1
@@ -557,9 +724,13 @@ class QuestMixin:
                     log.info("%s quest %d objective complete", self.ch["name"], q.idx)
                 for obj, cur in updated:
                     self._notify_objective(q, obj, cur, all_done=all_done)
+                    if cur == obj.count and QT.has(q):
+                        full.append((q, obj.slot))
         if dirty:
             self.save()
             self.send_quest_targets()
+        for q, slot in full:
+            QT.filled(self, q, slot)
 
     def quest_rewards(self, q, choice_msg=None):
         from .gamedata import data
@@ -577,7 +748,14 @@ class QuestMixin:
             for iid in choices[choice_msg]:
                 if iid not in items:
                     items.append(iid)
+        pick = self.quest_choice(q)
+        if pick and choice_msg in pick[1]:
+            items.append(pick[1][choice_msg][0])
         return exp, dil, items
+
+    def quest_choice(self, q):
+        """(message that asks, {menu: (item, how many)}) when this character picks one of several rewards."""
+        return q.choose.get(self.ch.get("cls", 0)) or q.choose.get("*")
 
     def refresh_npc_quest_icons(self):
         """Push fresh S->C 0x5050006 quest-icon flags for nearby NPCs so newly unlocked quests appear immediately."""
@@ -594,6 +772,13 @@ class QuestMixin:
 
     def quest_finish(self, q, choice_msg=None):
         exp, dil, items = self.quest_rewards(q, choice_msg=choice_msg)
+        counts = dict(getattr(q, "reward_counts", {}))
+        pick = self.quest_choice(q)
+        if pick and choice_msg in pick[1]:
+            counts[pick[1][choice_msg][0]] = pick[1][choice_msg][1]
+        if q.random_rewards:                                     # [[weight, item, how many], ..]: one of them
+            _w, i, n = random.choices(q.random_rewards, [r[0] for r in q.random_rewards])[0]
+            items = items + [i]; counts[i] = n
         from . import items as I
         if items and not all(self.has_room_for(I.norm({"i": i})) for i in items):
             return self.quest_say(q, q.msg(QD.BAG_FULL, 1))
@@ -611,7 +796,9 @@ class QuestMixin:
                     self.ch["money"] = max(0, self.ch.get("money", 0) - obj.dil)
         st = qstate(self.ch)
         st["active"].pop(str(q.idx), None)
-        if q.idx not in st["done"]:
+        if q.daily:
+            st.setdefault("daily", {})[str(q.idx)] = today()
+        elif q.idx not in st["done"]:
             st["done"].append(q.idx)
         self.send(0x50f0005, struct.pack("<H", q.idx) + bytes(14))
         ch = self.ch
@@ -620,19 +807,39 @@ class QuestMixin:
         ch["money"] = ch.get("money", 0) + dil
         ch["dcoin"] = ch.get("dcoin", 0) + int(getattr(q, "reward_dcoin", 25))  # server-configured D-coins (default 25)
         for i in items:
-            self.give_item({"i": i})
+            for n in I.stacks(i, counts.get(i, 1)):
+                self.give_item({"i": i, "c": n} if n else {"i": i})
         # SA_Pick_Money (0x5030004 {u32 amount, u8 0}): the client adds the DIL and prints the notice
         self.send(0x5030004, struct.pack("<IB", dil, 0) + bytes(11))
         self.gain_exp(exp)
+        if q.reward_points:
+            specialshop.earn(self, q.reward_points)
         self.save()
         self.refresh_npc_quest_icons()
         self.send_quest_targets()
         log.info("%s finished quest %d %s (choice=%s): +%d exp +%d dil items %s",
                  ch["name"], q.idx, q.title, choice_msg, exp, dil, items)
-        if 21000 in q.dialog:
+        if 21000 in q.dialog and not q.choose:
             self.quest_say(q, 21000)
         elif hasattr(self, "release_dialog"):
             self.release_dialog()
+
+    def open_quests(self):
+        """Quests this character can take right now, the highest level first (exchanges, commissions and mere talk are none)."""
+        ex = exchanges(); lv = self.ch["level"]
+        out = [q for q in QD.quests().values() if not q.is_info and not q.commission and q.idx not in ex and q.idx not in square.COMMANDERS and lv >= q.level and q.offer_npcs
+               and self.quest_status(q) == "available" and any(self.quest_visible(q, n) for n in q.offer_npcs)]
+        return sorted(out, key=lambda q: (-q.level, q.idx))
+
+    def send_quest_notice(self, force=False):
+        """S->C 0x50f0020 {u16 n, n x u16 quest}: the lines of the Quest Notice Window, the green "!" (a11ui/notice.cpp)."""
+        if not self.ch:
+            return
+        ids = [q.idx for q in self.open_quests()[:NOTICE]]
+        if not force and ids == getattr(self, "_last_notice", None):
+            return
+        self._last_notice = ids
+        self.send(0x50f0020, struct.pack("<H", len(ids)) + b"".join(struct.pack("<H", i) for i in ids))
 
     def has_room_for(self, it):
         try:
@@ -649,6 +856,7 @@ class QuestMixin:
         for k in [k for k in st["active"] if int(k) in exchanges() or (int(k) in Q and Q[int(k)].is_info)]:
             st["active"].pop(k)
         self.send_quest_targets(force=True)
+        self.send_quest_notice(force=True)
 
     def active_quest_target_mobs(self):
         """Sorted list of unique monster indices still needed by this player's incomplete quests."""
@@ -656,7 +864,7 @@ class QuestMixin:
             return []
         st = qstate(self.ch)
         Q = QD.quests()
-        mobs = set()
+        mobs = set(dailies.prey(st["active"]))
         bag = None
         for k, a in st["active"].items():
             q = Q.get(int(k))
@@ -680,6 +888,7 @@ class QuestMixin:
         Uses tagged 0x5090004: +0 u32 0, +4 u32 'QSTM', +8 u8 count, +9 u8 0, +10 count x u16 mon_idx."""
         if not self.ch:
             return
+        self.send_quest_notice()                         # whatever changes the targets may open or close quests
         mobs = self.active_quest_target_mobs()
         if not force and mobs == getattr(self, "_last_quest_targets", None):
             return
@@ -693,7 +902,9 @@ class QuestMixin:
     def npc_has_quest(self, npc_idx):
         from .gamedata import data
         for jt, ji in data().npc_jobs(npc_idx)["jobs"]:
+            if jt == commissions.JOB and commissions.waiting(self, ji):
+                return True
             q = QD.quests().get(ji) if jt == 1 else None
-            if q and self.quest_visible(q, npc_idx):
+            if q and self.quest_visible(q, npc_idx) and (q.is_info or self.quest_status(q) != "today"):
                 return True
         return False

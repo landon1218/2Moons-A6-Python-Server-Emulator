@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,16
 AvailFlag,0
 IconIndex,102
-IconPosX,2
+IconPosX,3
 IconPosY,1
-IconTabIndex,2
+IconTabIndex,4
 Description,모든 무기\ 바람의 힘을 통해 자신의 이동속도를\일정시간 동안 늘려준다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

@@ -74,8 +74,8 @@ good to remember that all gifts are not a great benefit.
 
 code 100
 {
-Cannot receive the quest because your level is too
-low.
+Cannot receive the quest because your level is
+too low.
 }
 
 code 99
@@ -433,8 +433,8 @@ code 99
 
 code 110
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 200
@@ -694,8 +694,8 @@ code 99
 
 code 110
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 201

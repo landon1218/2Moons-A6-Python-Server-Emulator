@@ -11,12 +11,14 @@ Features:
   - Safe backups (*.before_drop_editor.bak) before writing any CSV.
 
 Usage:
-  python editor/drop_editor.py [--port 8765] [--no-browser] [--client-data <client>/data]
+  python server/tools/drop_editor.py [--port 8765] [--no-browser] [--client-data <client>/data]
+  (release copy: python editor/drop_editor.py ...)
 
-Paths are found relative to this file: share/ and script/ in the server's root folder (or root/data/).
-The 3D previews also need the game client's model files (mesh, anim, skel, texture, texturepack): pass
---client-data, set "client_data_path" in server/config.json, or set DEKARON_CLIENT_DATA. Without them
-the editor still edits every table, it just shows no models.
+Paths are found relative to this file, so the same file runs from server/tools/ (dev) and from editor/ beside
+server/ (release): share/ and script/ in the root folder or root/data/.  The 3D previews need the game client's
+model files (mesh, anim, skel, texture, texturepack): found in root/data/ when the client is there, else pass
+--client-data, set "client_data_path" in server/config.json, or set DEKARON_CLIENT_DATA.  Without them the
+editor still edits every table, it just shows no models.
 """
 import argparse, base64, csv, io, json, math, os, re, shutil, sys, threading, webbrowser
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
@@ -27,15 +29,23 @@ except ImportError:
     Image = None
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.abspath(os.path.join(HERE, ".."))          # server root: share/, script/, server/, editor/
-SERVER_DIR = os.path.join(ROOT, "server")
-sys.path.insert(0, HERE)
+# dev: <root>/server/tools/drop_editor.py; release: <root>/editor/drop_editor.py beside <root>/server/
+SERVER_DIR = next((d for d in (os.path.join(HERE, ".."), os.path.join(HERE, "..", "server"))
+                   if os.path.exists(os.path.join(d, "run_server.py"))), os.path.join(HERE, ".."))
+SERVER_DIR = os.path.abspath(SERVER_DIR)
+ROOT = os.path.dirname(SERVER_DIR)
+sys.path.insert(0, HERE)                                    # release: dkformats.py beside this file
+sys.path.insert(0, os.path.join(HERE, "io_scene_dekaron"))  # dev
+
+sys.path.insert(0, SERVER_DIR)
 
 import dkformats as DKF
+from dkserver import gearrolls as GR
+
 
 
 def _find_data_root():
-    """Folder holding share/ + script/: the server root, else root/data/ (client layout)."""
+    """Folder holding share/ + script/: DEKARON_DATA, the root folder, else root/data/ (client layout)."""
     for d in (os.environ.get("DEKARON_DATA"), ROOT, os.path.join(ROOT, "data")):
         if d and os.path.isdir(os.path.join(d, "share")) and os.path.isdir(os.path.join(d, "script")):
             return os.path.abspath(d)
@@ -57,7 +67,7 @@ def _find_asset_root(explicit=None):
     return None
 
 
-DATA = _find_data_root() or ROOT
+DATA = _find_data_root() or os.path.join(ROOT, "data")
 MON_CSV = os.path.join(DATA, "share", "creature", "monster.csv")
 MON_SHAPE_CSV = os.path.join(DATA, "script", "creature", "monster_shape.csv")
 ITEMSET_CSV = os.path.join(DATA, "share", "item", "itemset.csv")
@@ -398,7 +408,6 @@ class EditorStore:
 
     def __init__(self, data_root=DATA, asset_root=None):
         self.data_root = data_root
-        self.asset_root = asset_root      # client data folder for 3D models (None = previews off)
         self.mon_csv = os.path.join(data_root, "share", "creature", "monster.csv")
         self.mon_shape_csv = os.path.join(data_root, "script", "creature", "monster_shape.csv")
         self.itemset_csv = os.path.join(data_root, "share", "item", "itemset.csv")
@@ -408,6 +417,11 @@ class EditorStore:
             k: os.path.join(data_root, "share", "item", os.path.basename(v))
             for k, v in ITEM_CSVS.items()
         }
+        # client data folder for 3D models: given, else the edited data folder when it has the models (dev), else none
+        self.asset_root = asset_root or (data_root if os.path.isdir(os.path.join(data_root, "mesh")) else None)
+        # option / socket chances: the server's live file, or one beside a copied data folder
+        self.gear_json = GR.PATH if os.path.abspath(data_root) == os.path.abspath(DATA) else \
+            os.path.join(data_root, "gear_drops.json")
         self._lock = threading.Lock()
         self.reload()
 
@@ -524,13 +538,37 @@ class EditorStore:
             "max_sets": int(self._mget(r, "MaxItemSet") or 0),
             "shape": self._mget(r, "ShapeInfo", ""),
             "drops": drops,
+            "gear": self._gear().get("monsters", {}).get(str(mid), {}),
+            "gear_default": {k: self._gear()[k] for k in GR.CHANCES},
         }
+
+    def _gear(self):
+        try:
+            with open(self.gear_json, encoding="utf-8") as f:
+                return GR.clean(json.load(f))
+        except (OSError, ValueError):
+            return GR.clean({})
+
+    def _save_gear(self, mid, chances):
+        """The monster's own option / socket chances (blank = the global ones) in gear_drops.json."""
+        cfg = self._gear()
+        cfg["monsters"][str(mid)] = chances
+        cfg = GR.clean(cfg)
+        tmp = self.gear_json + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(cfg, f, indent=1)
+        os.replace(tmp, self.gear_json)
 
     def save_monster(self, mid, payload):
         with self._lock:
             ri = self.mon_by_id.get(mid)
             if ri is None:
                 return False
+            if "gear" in payload:
+                try:
+                    self._save_gear(mid, payload["gear"])     # first: a bad chance must not leave half a save
+                except ValueError:
+                    return False
             r = self.mon_rows[ri]
             if "name" in payload: r[1] = str(payload["name"])
             for k, col in [("level", "Level"), ("hp", "MaxHP"), ("exp", "Exp"),
@@ -815,7 +853,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--no-browser", action="store_true")
-    ap.add_argument("--data", default=DATA, help="folder holding share/ and script/ (default: found automatically)")
+    ap.add_argument("--data", default=DATA, help="folder holding share/ and script/ (default: found automatically; tests use a copy)")
     ap.add_argument("--client-data", default=None, help="game client's data folder, for 3D model previews")
     args = ap.parse_args()
     if not (os.path.isdir(os.path.join(args.data, "share")) and os.path.isdir(os.path.join(args.data, "script"))):
@@ -825,14 +863,14 @@ def main():
         sys.exit(2)
     assets = _find_asset_root(args.client_data)
     store = EditorStore(data_root=os.path.abspath(args.data), asset_root=assets)
-    srv = ThreadingHTTPServer(("127.0.0.1", args.port), make_handler(store))
-    url = f"http://127.0.0.1:{args.port}/"
-    print(f"2Moons 3D Mob Drop & Itemset Editor running at {url}")
-    print(f"Loaded {len(store.mon_by_id)} monsters, {len(store.is_by_id)} itemsets, {len(store.item_index)} items.")
     print(f"3D previews: {assets}" if assets else
           "3D previews off: set client_data_path in server/config.json to the client's data folder.")
     if assets and Image is None:
         print("3D preview textures off: Pillow is not installed (pip install pillow).")
+    srv = ThreadingHTTPServer(("127.0.0.1", args.port), make_handler(store))
+    url = f"http://127.0.0.1:{args.port}/"
+    print(f"2Moons 3D Mob Drop & Itemset Editor running at {url}")
+    print(f"Loaded {len(store.mon_by_id)} monsters, {len(store.is_by_id)} itemsets, {len(store.item_index)} items.")
     if not args.no_browser:
         threading.Timer(0.6, lambda: webbrowser.open(url)).start()
     try:

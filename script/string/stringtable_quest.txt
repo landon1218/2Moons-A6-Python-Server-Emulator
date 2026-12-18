@@ -843,8 +843,8 @@ Bullsh*t. Spill it, Goofy.
 <cate> 43
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -969,8 +969,8 @@ Goofy stole that box from Sonia.
 <cate> 44
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -1133,8 +1133,8 @@ and stock up on supplies before I leave.
 <cate> 51
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -1300,8 +1300,8 @@ What?
 <cate> 52
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -1442,8 +1442,8 @@ What do I have to do now?
 <cate> 53
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -1635,8 +1635,8 @@ him to do it.
 <cate> 61
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -1788,8 +1788,8 @@ If that's what you want.
 <cate> 62
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -1891,8 +1891,8 @@ Something else?
 <cate> 63
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -2123,8 +2123,8 @@ May be he is worried and cannot work.
 <cate> 71
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full
+Cannot receive the item(s) because your
+inventory is full
 }
 
 code 5
@@ -2317,8 +2317,8 @@ brooch to Bebero... what's the deal?
 <cate> 81
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -2503,8 +2503,8 @@ Morte thinks Yuki went to Loa.
 <cate> 91
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -2648,8 +2648,8 @@ Are you asking for money?
 <cate> 92
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 2
@@ -2828,8 +2828,8 @@ Denebe.
 <cate> 101
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -2907,9 +2907,9 @@ Hurry. This isn't nap time.
 
 code 2000
 {
-Are you talking to me? I'm very busy, so If you 
-don't have anything of significance to say, please 
-get the hell out of my face. 
+Are you talking to me? I'm very busy, so If you
+don't have anything of significance to say, please
+get the hell out of my face.
 
 I'm busy, I told you.
 }
@@ -2982,8 +2982,8 @@ Here you go.
 <cate> 102
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -3183,8 +3183,8 @@ Noire so he can cure his wife.
 <cate> 111
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -3351,8 +3351,8 @@ Yeah, yeah, get on with it.
 <cate> 112
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -3477,8 +3477,8 @@ Life is tough. Rewards are good.
 <cate> 113
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -3650,8 +3650,8 @@ disciple of Norak deserves to live at all.
 <cate> 121
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -3883,8 +3883,8 @@ One way or another, someone has to pay.
 <cate> 141
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -4014,8 +4014,8 @@ What the hell is your problem?
 <cate> 142
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -4205,8 +4205,8 @@ I'm bringing the Marrowtar to Aaron.
 <cate> 151
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -4423,8 +4423,8 @@ Merielle better cough up some money.
 <cate> 161
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -4574,8 +4574,8 @@ What is that?
 <cate> 162
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -4699,8 +4699,8 @@ Who is it? Where does this path lead me?
 <cate> 163
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -4831,8 +4831,8 @@ You're all creepy and threatening. Cool it.
 <cate> 164
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -4960,8 +4960,8 @@ It's all yours.
 <cate> 165
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -5306,8 +5306,8 @@ What makes you think Othelia stole the ring?
 <cate> 172
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -5411,8 +5411,8 @@ Then why do people think Othelia stole it?
 <cate> 173
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -5494,14 +5494,14 @@ you!
 Ok. Ok.... I told that little girl Yuki that I'd give
 her ring to that miserable singer she loves so
 much. I don't know why I even said it, but I'd
-forgotten all about it by the next day, you know. I
-find this ring, all pretty like, in my pocket and,
+forgotten all about it by the next day, you know.
+I find this ring, all pretty like, in my pocket and,
 well, I just give it to Ophelia, who is more than a
 little girl... if you follow my meaning.
 
 Honest, stranger. I didn't mean to hurt the little
-girl. It's not my fault. Its the demon in the drink.
-I mean, that's what you get for trusting a drunk
+girl. It's not my fault. Its the demon in the drink. I
+mean, that's what you get for trusting a drunk
 like me, eh.
 
 
@@ -5590,8 +5590,8 @@ Cheer up kid. We'll think of something.
 <cate> 174
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -5778,8 +5778,8 @@ How can Fidelio not know this stuff?
 <cate> 181
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -5956,8 +5956,8 @@ Um. Ok. Sure.
 <cate> 182
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -6095,8 +6095,8 @@ for myself while I help him out.
 <cate> 191
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -6271,8 +6271,8 @@ I've got to go north and kill some miriers.
 <cate> 201
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -6439,8 +6439,8 @@ It all sounds pretty creepy. What do you need?
 <cate> 202
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -6563,8 +6563,8 @@ Nasty business.
 <cate> 203
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -6687,8 +6687,8 @@ Hey, stop kissing my ass. What is it?
 <cate> 204
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -6878,8 +6878,8 @@ It never hurts to have friends in high places.
 <cate> 211
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -6940,8 +6940,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -7135,8 +7135,8 @@ too low.
 
 code 110
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 1000
@@ -7289,8 +7289,8 @@ code 99
 
 code 110
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 200
@@ -7427,8 +7427,8 @@ code 99
 
 code 110
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 10000
@@ -7535,8 +7535,8 @@ teeth.
 <cate> 231
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -7942,8 +7942,8 @@ You don't have enough experience yet.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -8159,8 +8159,8 @@ for this one.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -8328,8 +8328,8 @@ You're not ready yet.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -8692,8 +8692,8 @@ You need more training. Come back later.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -8915,8 +8915,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -9085,8 +9085,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -9200,8 +9200,8 @@ fight for the future of The Immortal Land.
 <cate> 261
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -9442,8 +9442,8 @@ fight for the future of The Immortal Land.
 <cate> 271
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -9695,8 +9695,8 @@ to fight for the future of The Immortal Land.
 <cate> 281
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -9953,8 +9953,8 @@ to fight for the future of The Immortal Land.
 <cate> 291
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -10229,8 +10229,8 @@ to fight for the future of The Immortal Land.
 <cate> 301
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -10497,8 +10497,8 @@ to fight for the future of The Immortal Land.
 <cate> 311
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -11015,8 +11015,8 @@ Gain more experience and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -11236,8 +11236,8 @@ you're prepared.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -11403,8 +11403,8 @@ Gain more experience and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -11767,8 +11767,8 @@ Gain more experience and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -11987,8 +11987,8 @@ Gain more experience and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -12169,8 +12169,8 @@ Gain more experience and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -12555,8 +12555,8 @@ Gain more experience and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -12779,8 +12779,8 @@ Gain more experience and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -12946,8 +12946,8 @@ Gain more experience and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -13310,8 +13310,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -13545,8 +13545,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -13712,8 +13712,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -14077,8 +14077,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 150
@@ -14314,8 +14314,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -14483,8 +14483,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -14833,8 +14833,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 150
@@ -15067,8 +15067,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -15223,8 +15223,8 @@ Train some more and come back.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -18227,8 +18227,8 @@ guard.
 <cate> 441
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -18422,8 +18422,8 @@ Heiharp to discern more of the prophecy.
 <cate> 451
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5
@@ -18625,8 +18625,8 @@ Lobo lost his spear and needs a new one.
 <cate> 461
 code 1
 {
-Cannot receive the item(s) because your inventory
-is full.
+Cannot receive the item(s) because your
+inventory is full.
 }
 
 code 5

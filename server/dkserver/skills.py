@@ -7,12 +7,14 @@ Sections used:
 
 Skill keys on the wire pack index and level into one u16: (index << 4) | (level & 0xf)  (see 0x492660 / 0x763842).
 """
-import csv, glob, logging, os
+import csv, glob, logging, os, re
 
 log = logging.getLogger("skills")
 from .paths import SHARE as _SHARE, ci
 DIR = os.path.join(_SHARE, "skill")
-CLASS_FLAG = {"SWD": 0, "ARC": 1, "SOR": 2, "SUM": 3, "SEG": 4, "WAR": 5}
+CLASS_FLAG = {"SWD": 0, "ARC": 1, "SOR": 2, "SUM": 3, "SEG": 4, "WAR": 5,
+              # A11 classes (tools/port_class.py; client side: re/patches/new_classes.py SKILL_FLAG)
+              "ALO": 6, "DRG": 7, "BWZ": 9, "CON": 10, "RIP": 11, "HWA": 12}
 
 
 def _i(v, d=0):
@@ -103,8 +105,9 @@ def _load(path):
 class SkillData:
     def __init__(self):
         self.by_idx = {}
+        self._tree = None
         for p in glob.glob(os.path.join(DIR, "*.csv")):
-            if not os.path.basename(p)[1:2] == "_":
+            if not re.match(r"[a-z]\d?_", os.path.basename(p).lower()):     # k_.. and the A11 classes' k2_..
                 continue
             try:
                 s = _load(p)
@@ -112,6 +115,11 @@ class SkillData:
                 log.exception("skill file %s", p)
                 continue
             if s and s.idx > 0:
+                old = self.by_idx.get(s.idx)
+                # two files with one Index (A11 ships old copies, e.g. l_2_1_ and l_3_1_spellmastery): keep the
+                # one the skill window lists
+                if old and old.file.lower() in self.tree_files() and s.file.lower() not in self.tree_files():
+                    continue
                 self.by_idx[s.idx] = s
         # English names (data/share/string/skillname.csv: index,name), used in server messages
         names = os.path.join(DIR, "..", "string", "skillname.csv")
@@ -143,6 +151,11 @@ def skills():
     return SKILLS
 
 
+def percent(code, v):
+    """A11 counts resistances in points, 35 = 1 % (its tooltips: -175 = "5%", -250 = "7%"), A6 in percent."""
+    return round(v / 35.0) if code.startswith("RESIST_") and abs(v) >= 100 else v
+
+
 class StatusData:
     """data/share/skill/status.csv: Index, Description, IconIndex, OptionCount, Option0..2 code/value, SendToOthers.
     A status is what a buff/debuff puts on an actor; its options are the stat changes while it lasts."""
@@ -152,8 +165,20 @@ class StatusData:
         for r in csv.reader(open(p, encoding="cp949", errors="replace")):
             if not r or not r[0].isdigit():
                 continue
-            opts = [(r[k].strip(), _i(r[k + 1])) for k in (4, 6, 8) if len(r) > k + 1 and r[k].strip() not in ("", "NONE")]
+            opts = [(r[k].strip(), percent(r[k].strip(), _i(r[k + 1]))) for k in (4, 6, 8) if len(r) > k + 1 and r[k].strip() not in ("", "NONE")]
             self.by_idx[int(r[0])] = dict(icon=_i(r[2]), opts=opts, others=_i(r[10]) if len(r) > 10 else 0)
+        # statuses ported from A11 (tools/port_class.py merge_statuses): the client row holds at most three codes
+        # the A6 exe knows; the full option list (stuns, damage-taken cuts, ...) is in server/data/a11_status.json
+        side = os.path.join(os.path.dirname(__file__), "..", "data", "a11_status.json")
+        if os.path.exists(side):
+            import json
+            for sid, d in json.load(open(side, encoding="utf-8")).items():
+                st = self.by_idx.get(int(sid))
+                if st is not None and d.get("client"):           # shows the client what did not fit in the main status
+                    st["opts"] = []
+                elif st is not None:
+                    have = {c for c, v in st["opts"]}
+                    st["opts"] = st["opts"] + [(c, percent(c, v)) for c, v in d["opts"] if c not in have]
 
 
 _status = None

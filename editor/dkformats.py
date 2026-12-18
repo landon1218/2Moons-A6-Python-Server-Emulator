@@ -11,7 +11,8 @@ All layouts below were verified by parsing every file in the client's data/ fold
       u32 subset_count, per subset: u32 material, u32 ?, u32 min_index, u32 vertex_span, u32 index_count,
                                     u16[index_count] TRIANGLE STRIP (degenerate tris join strips)
           ("material" is NOT the material: it is the most bone influences of the subset's vertices,
-           0 unweighted / 1 rigid / 2 blended, in every stock monster and item mesh; ? = 1)
+           0 unweighted / 1 rigid / 2 blended, in every stock monster and item mesh bar 34 triangles of
+           jabber_stand; ? = 1, 0 in jabber_stand)
       u32 vertex_count, vertices:
           2003: 56 bytes  pos3 nrm3 uv0(2) uv1(2) bone_idx(2 floats) weight(2)
           2006: 72 bytes  pos3 nrm3 tangent3 sign1 uv0(2) uv1(2) bone_idx(2 floats) weight(2)

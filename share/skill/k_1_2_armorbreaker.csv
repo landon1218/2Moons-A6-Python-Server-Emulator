@@ -11,7 +11,7 @@ AvailFlag,1
 IconIndex,22
 IconPosX,1
 IconPosY,2
-IconTabIndex,1
+IconTabIndex,2
 Description,메이스계열\ 메이스의 무게를 이용해 적을 강타하여\일시적으로 방어력을 저하시킨다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

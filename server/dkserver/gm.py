@@ -33,7 +33,7 @@ from .gamedata import data
 from . import pcdata, roles
 
 # Every command name handle() knows (role gating: roles.cmd_level).
-ALL_CMDS = {"pet", "event", "events", "df", "deadfront", "help", "where", "tp", "go", "npc", "strip", "equipall",
+ALL_CMDS = {"pet", "event", "events", "df", "deadfront", "dks", "siege", "help", "where", "tp", "go", "npc", "strip", "equipall",
             "maps", "mob", "spawn", "kill", "level", "exp", "heal", "hurt", "resync", "die", "god", "rate", "item",
             "items", "money", "dcoin", "dcoins", "drop", "dg", "dungeon", "rebirth", "shadowakris", "variant", "save",
             "learnall", "helpall", "who", "kick", "mute", "unmute", "goto", "summon", "ban", "unban", "notice", "role"}
@@ -239,6 +239,14 @@ def handle(sess, text, admin=False):
         from . import deadfront
         deadfront.command(sess, a, _say)
         return True
+    if cmd == "siege":
+        from . import siege
+        _say(sess, siege.command(sess, a))
+        return True
+    if cmd == "dks":
+        from . import square
+        _say(sess, square.command(sess, a))
+        return True
     try:
         if _staff(sess, cmd, a):
             return True
@@ -393,8 +401,7 @@ def handle(sess, text, admin=False):
                 _say(sess, "dungeons module not loaded"); return True
             sub = a[0].lower() if a else "status"
             if sub == "list":
-                from .dungeons import DUNGEON_DEFS
-                parts = [f"{mid}:{c['name']}({c['rec_lv']})" for mid, c in sorted(DUNGEON_DEFS.items())]
+                parts = [f"{c['map_id']}:{c['name']}({c['rec_lv']})" for c in dg.status()["catalog"]]
                 for i in range(0, len(parts), 4):
                     _say(sess, " | ".join(parts[i:i+4]))
             elif sub == "enter" and len(a) >= 2:
@@ -406,15 +413,15 @@ def handle(sess, text, admin=False):
                     _say(sess, "not in a dungeon")
             elif sub == "next":
                 _say(sess, dg.advance_stage(sess))
-            elif sub == "boss":
-                _say(sess, dg.summon_boss(sess))
+            elif sub == "kill":
+                _say(sess, dg.kill_all(sess))
             elif sub == "reset" and len(a) >= 2:
                 ok = dg.reset_dungeon(int(a[1]))
                 _say(sess, "dungeon reset" if ok else "no active run on that map")
             else:
                 st = dg.status()
                 if not st["active_runs"]:
-                    _say(sess, f"dungeons: 0 active / {st['total_dungeons']} available (clears: {st['total_clears']}). Use !dg list | enter <id> | next | boss | exit")
+                    _say(sess, f"dungeons: 0 active / {st['total_dungeons']} available (clears: {st['total_clears']}). Use !dg list | enter <id> | next | kill | exit")
                 else:
                     for r in st["active_runs"]:
                         _say(sess, f"#{r['map_id']} {r['name']} stg={r['stage']} mobs={r['alive_wave_mobs']} obj={r['objectives_done']}/{r['objectives_total']} rem={r['remaining_s']}s")

@@ -10,7 +10,7 @@ Target,4
 AvailFlag,1
 IconIndex,402
 IconPosX,1
-IconPosY,1
+IconPosY,0
 IconTabIndex,1
 Description,모든 무기\ 가장 기초적인 마법으로 원거리에 있는\적에게 에너지를 날려 공격한다. 
 ActionType,PREPARE

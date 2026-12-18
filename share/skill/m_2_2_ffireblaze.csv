@@ -9,7 +9,7 @@ PCClassFlag,SOR
 Target,1 4
 AvailFlag,1
 IconIndex,465
-IconPosX,1
+IconPosX,2
 IconPosY,3
 IconTabIndex,2
 Description,모든 무기\ 사제를 중심으로 불기둥을 높이 일으켜 공격한다.

@@ -10,7 +10,7 @@ Target,16 2
 AvailFlag,0
 IconIndex,804
 IconPosX,0
-IconPosY,3
+IconPosY,2
 IconTabIndex,1
 Description,모든 무기\ 자신주변 일정범위 안에 있는 파티원들의 HP를 회복 시킨다.
 ActionType,PREPARE

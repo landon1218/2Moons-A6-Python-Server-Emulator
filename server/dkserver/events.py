@@ -35,7 +35,9 @@ import struct
 import time
 
 from .gamedata import data
+from . import gearrolls as GR
 from . import items as I
+from . import variants as VR
 
 log = logging.getLogger("events")
 
@@ -359,7 +361,7 @@ class EventManager:
                     sy = by + random.uniform(-2.0, 2.0)
                 else:
                     sx, sy = 250.0 + i * 3.0, 250.0
-                m = Monster(self.world.new_oid(), mon_idx, map_id, sx, sy, 180)
+                m = Monster(self.world.new_oid(), mon_idx, map_id, sx, sy, 180, VR.roll(mon_idx))
                 mp.monsters[m.oid] = m
                 self._mob_oids.setdefault(key, []).append((map_id, m.oid))
             log.info("event %s spawned %d x monster %d on map %d", key, count, mon_idx, map_id)
@@ -396,7 +398,7 @@ class EventManager:
                 t = itbl.get(idx)
                 if t:
                     cnt = 1 if t["stack"] else None
-                    self.world.drop_item(mp.id, m.x, m.y, I.new_item(idx, cnt), owner=None)
+                    self.world.drop_item(mp.id, m.x, m.y, GR.roll(idx, cnt, m.idx, m.variant), owner=None)
 
     def on_player_enter(self, sess):
         """Inform joining players of active seasonal / promo events."""

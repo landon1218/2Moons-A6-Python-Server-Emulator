@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36756,,,,,,,,,,,,,
+Skeleton,Brick\fa_waterdragonstone_big.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\fa_waterdragonstone_big\fa_waterdragonstone_big.anim,1,1,4,0,0,0,0,0,0,72,0
+0,CLOSEBRICK,0,Brick\fa_waterdragonstone_big\fa_waterdragonstone_big.anim,1,1,2,0,0,0,0,0,0,71,0
+0,DEAD,0,Brick\fa_waterdragonstone_big\fa_waterdragonstone_big.anim,1,1,4,0,0,0,0,0,0,72,0

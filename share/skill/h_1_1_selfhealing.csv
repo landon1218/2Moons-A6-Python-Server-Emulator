@@ -10,7 +10,7 @@ Target,16
 AvailFlag,0
 IconIndex,806
 IconPosX,1
-IconPosY,1
+IconPosY,0
 IconTabIndex,1
 Description,모든 무기\ 자신의 HP를 회복시켜주는 기술
 ActionType,PREPARE

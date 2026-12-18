@@ -10,7 +10,7 @@ Target,4
 AvailFlag,1
 IconIndex,208
 IconPosX,2
-IconPosY,3
+IconPosY,2
 IconTabIndex,1
 Description,크로스보우\ 상급 세지타 헌터만이 사용 할 수 있는 기술.\달아난 적을 추격하는 볼트를 발사하여 공격할 수 있다.
 ActionType,PREPARE

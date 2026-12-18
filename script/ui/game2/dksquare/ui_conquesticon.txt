@@ -1,0 +1,66 @@
+<window>
+name tcampconquest_icon
+enable true
+visible true
+alwaysontop true
+layer 100
+position inverse inverse
+<panel>
+id pan_conquest
+enable true
+visible true
+layer 100
+rect 137 53 83 42
+position left top
+<panel>
+id pan_ally
+enable true
+visible true
+layer 90
+rect 0 0 83 42
+<image>
+key none
+screen DKSquare
+index 62
+</image>
+</panel>
+<panel>
+id pan_foe
+enable true
+visible false
+layer 91
+rect 0 0 83 42
+<image>
+key none
+screen DKSquare
+index 63
+</image>
+</panel>
+<button>
+id btn_conquest
+enable true
+visible true
+layer 100
+rect 0 0 83 42
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+</button>
+<label>
+id lbl_conquest
+enable true
+visible true
+layer 110
+rect 32 12 44 18
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+</label>
+</panel>
+</window>

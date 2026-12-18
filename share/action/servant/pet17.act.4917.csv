@@ -1,0 +1,12 @@
+Creature,SERVANT,,,,,,,,,,,,,
+Index,4917,,,,,,,,,,,,,
+Skeleton,Monster\Pet14_dino.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,STAND,0,Monster\Pet14_dino\Pet14_dino_stand.anim,4,1,10,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\Pet14_dino\Pet14_dino_stand.anim,4,1,10,0,0,0,0,0,0,0,0
+0,SM_STAND,0,Monster\Pet14_dino\Pet14_dino_stand.anim,4,1,10,0,0,0,0,0,0,0,0
+0,SM_STAND,1,Monster\Pet14_dino\Pet14_dino_stand.anim,4,1,10,0,0,0,0,0,0,0,0
+0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\Pet14_dino\Pet14_dino_run.anim,4,1,0.666,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\Pet14_dino\Pet14_dino_run.anim,4,1,0.666,0,0,0,0,0,0,0,0

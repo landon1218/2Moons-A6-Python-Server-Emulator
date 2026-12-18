@@ -132,6 +132,21 @@ code 125
 <color=bebbff>Axe + Axe</color> 
 }
 
+code 127
+{
+Purchase Points: <PPOINT>
+}
+
+code 132
+{
+Exchange :
+}
+
+code 133
+{
+<VALUE> [<ITEMNAME>]
+}
+
 </cate>
 
 <cate> 100
@@ -310,7 +325,7 @@ code 29 # RESIST_RESERVED_5
 
 code 30 # RESIST_RESERVED_6
 {
-RESIST_RESERVED_6 <VALUE>
++ <VALUE>% Magic Resistance
 }
 
 code 31 # RESIST_RESERVED_7
@@ -350,12 +365,12 @@ code 37 # DAMAGE_MAGICAL_MUL
 
 code 38 # DAMAGE_RESERVED_6
 {
-DAMAGE_RESERVED_6 <VALUE>
++ <VALUE> Decrease MP by a certain amount
 }
 
 code 39 # DAMAGE_RESERVED_7
 {
-DAMAGE_RESERVED_7 <VALUE>
++ <VALUE> Share damage with your summon creature
 }
 
 code 40 # SPEED_ATTACK_MUL
@@ -430,7 +445,7 @@ code 53 # RATING_RESERVED_5
 
 code 54 # RATING_RESERVED_6
 {
-RATING_RESERVED_6 <VALUE>
++ <VALUE>% Critical Resistance
 }
 
 code 55 # RATING_RESERVED_7
@@ -470,7 +485,7 @@ code 61 # DAMAGERATE_CRITICAL_ADD
 
 code 62 # DAMAGERATE_RESERVED_6
 {
-DAMAGERATE_RESERVED_6 <VALUE>
++ <VALUE>% Physical Attack Power
 }
 
 code 63 # RESIST_ALL_ADD
@@ -666,6 +681,236 @@ code 151 # LIBIDO_RESIST_MAGIC_ADD
 code 169 # KNIGHT_SPECIAL_PC_TOLERANCE
 {
 + <VALUE>% PK/PVP Damage Resistance
+}
+
+code 93
+{
++ <VALUE> Dark Damage
+}
+
+code 152
+{
++ <VALUE> Block the use of skills
+}
+
+code 168
+{
++ <VALUE>% Monster damage tolerance
+}
+
+code 170
+{
++ <VALUE> Impact
+}
+
+code 171
+{
++ <VALUE> Critical Attack
+}
+
+code 176
+{
++ <VALUE>% Melee damage tolerance
+}
+
+code 177
+{
++ <VALUE>% Long-ranged damage tolerance
+}
+
+code 187
+{
++ <VALUE> Spell Add Rate
+}
+
+code 193
+{
++ <VALUE> DK Attack Power
+}
+
+code 194
+{
++ <VALUE>% DK Attack Power
+}
+
+code 195
+{
++ <VALUE> DK Defense 
+}
+
+code 196
+{
++ <VALUE>% DK Defense 
+}
+
+code 197
+{
++ <VALUE> DK Fire Resistance 
+}
+
+code 198
+{
++ <VALUE>% DK Fire Resistance 
+}
+
+code 199
+{
++ <VALUE> DK Ice Resistance
+}
+
+code 200
+{
++ <VALUE>% DK Ice Resistance
+}
+
+code 201
+{
++ <VALUE> DK Curse Resistance
+}
+
+code 202
+{
++ <VALUE>% DK Curse Resistance
+}
+
+code 203
+{
++ <VALUE> DK Poison Resistance
+}
+
+code 204
+{
++ <VALUE>% DK Poison Resistance
+}
+
+code 205
+{
++ <VALUE> DK Lightning Resistance
+}
+
+code 206
+{
++ <VALUE>% DK Lightning Resistance
+}
+
+code 207
+{
++ <VALUE> All elemental resistances in DK 
+}
+
+code 208
+{
++ <VALUE>% All elemental resistances in DK 
+}
+
+code 209
+{
++ <VALUE> DK Physical Resistance
+}
+
+code 210
+{
++ <VALUE>% DK Physical Resistance
+}
+
+code 225
+{
++ <VALUE>% Long-Ranged Attack Strength 
+}
+
+code 226
+{
++ <VALUE> Long-Ranged Attack Strength 
+}
+
+code 227
+{
++ <VALUE> Maximum Long-Ranged Attack Strength 
+}
+
+code 232
+{
++ <VALUE> Hit 
+}
+
+code 233
+{
++ <VALUE> Critical 
+}
+
+code 234
+{
++ <VALUE> Block
+}
+
+code 235
+{
++ <VALUE> Guard
+}
+
+code 236
+{
++ <VALUE> Vitality
+}
+
+code 237
+{
++ <VALUE> Magic Resistance
+}
+
+code 239
+{
++ <VALUE> Fire Resistance 
+}
+
+code 240
+{
++ <VALUE> Ice Resistance
+}
+
+code 241
+{
++ <VALUE> Lightning Resistance
+}
+
+code 242
+{
++ <VALUE> Poison Resistance
+}
+
+code 243
+{
++ <VALUE> Curse Resistance 
+}
+
+code 244
+{
++ <VALUE> All Resistances 
+}
+
+code 256
+{
++ <VALUE> HP/MP Recovery
+}
+
+code 257
+{
++ <VALUE>% HP/MP Recovery
+}
+
+code 258
+{
+- <VALUE> HP/MP Recovery
+}
+
+code 259
+{
+- <VALUE>% HP/MP Recovery
+}
+
+code 327
+{
++ <VALUE> Dark Resistance
 }
 
 </cate>

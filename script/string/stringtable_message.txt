@@ -325,7 +325,7 @@ Unknown
 
 code 27
 {
-Seige
+Siege
 }
 
 code 28
@@ -612,7 +612,7 @@ code 102
 
 code 103
 {
-   Honor
+   Mastery
 }
 
 code 104
@@ -667,7 +667,7 @@ code 304
 
 code 400
 {
-    Pets
+    Support
 }
 
 code 401
@@ -677,12 +677,12 @@ code 401
 
 code 402
 {
-  Support
+  Staff
 }
 
 code 403
 {
-    Staff
+    Pets
 }
 
 code 404
@@ -712,17 +712,122 @@ code 503
 
 code 600
 {
-Martial Arts
+Spirit
 }
 
 code 601
 {
-   Spirit
+   Martial Arts
 }
 
 code 602
 {
    TransUp
+}
+
+code 700
+{
+Spear
+}
+
+code 701
+{
+Guardarm
+}
+
+code 702
+{
+Spell
+}
+
+code 703
+{
+<center>Trans-Up 
+}
+
+code 1000
+{
+<center>Energy
+}
+
+code 1001 
+{
+<center>Destruction
+}
+
+code 1002
+{
+<center>Pain
+}
+
+code 1003
+{
+<center>Trans Up
+}
+
+code 1100
+{
+<center>Rule
+}
+
+code 1101
+{
+<center>Shadow Krie
+}
+
+code 1102
+{
+<center>Transformation
+}
+
+code 1103
+{
+<center>Summon
+}
+
+code 1104
+{
+<center>Trans Up
+}
+
+code 1200
+{
+<center>Heal
+}
+
+code 1201
+{
+<center>Curse
+}
+
+code 1202
+{
+<center>Scythe
+}
+
+code 1203
+{
+<center>Trans Up
+}
+
+code 1300
+{
+<center>Falchion
+}
+
+code 1301
+{
+<center>Katar
+}
+
+code 1302
+{
+<center>Fury
+}
+
+code 1303
+{
+<center>Trans Up
 }
 
 </cate>
@@ -785,7 +890,7 @@ code 11
 
 code 12
 {
-Inviting %'s to the party.
+Inviting %s to the party.
 }
 
 code 13
@@ -855,7 +960,7 @@ Cannot pick up the DIL.
 
 code 26
 {
-Would you like the quit current party?
+Would you like to quit the party?
 }
 
 code 27
@@ -865,7 +970,7 @@ Party name
 
 code 28
 {
-Select the party member to entrust the leadership.
+Select the member who shall lead the party.
 }
 
 code 29
@@ -2004,7 +2109,7 @@ Master's Mistake
 
 code 189
 {
-Regrowth of Strength
+Regrowth of Health
 }
 
 code 190
@@ -2039,17 +2144,17 @@ After usage <NAME> stats:    <POWER>\\Remaining stats after usage:   <VALUE>
 
 code 196
 {
-Since remaining stats reset count is 0\\Master's Mistake item has no effect\\therefore cannot be used.
+Your skills were not reset yet, so\\the Master's Mistake has no effect\\and cannot be used.
 }
 
 code 197
 {
-Stats reset count will be decreased as following.
+Your skill master can reset your skills once more.
 }
 
 code 198
 {
-Current remaining stats reset count: <CUR_NUM>\\Remaining stats reset count after usage: <POST_NUM>
+Skill resets used: <CUR_NUM>\\Skill resets used after usage: <POST_NUM>
 }
 
 code 199
@@ -2074,12 +2179,12 @@ Dividing the Forbidden
 
 code 210
 {
-Socket stones will be extracted from the selected item.
+Takes all socket stones\\out of the chosen item.
 }
 
 code 211
 {
-Warning : After extraction, selected item will be destroyed and be deleted.
+Warning: the chosen item\\itself is destroyed.
 }
 
 code 212
@@ -2189,7 +2294,7 @@ Strength
 
 code 263
 {
-Heart
+Health
 }
 
 code 264
@@ -2693,7 +2798,7 @@ code 42 #Sky Map Teleport
 
 code 44 # Making options
 {
-[Making Option] I want to make an option.
+[Option] Create or remove an option.
 }
 
 code 45 # Rebirth
@@ -2704,6 +2809,81 @@ code 45 # Rebirth
 code 46 # Rebirth Info
 {
 [Rebirth Info] Check rebirth status.
+}
+
+code 47
+{
+[Teleport] New lands, level 1 - 140
+}
+
+code 48
+{
+[Teleport] New lands, level 140 - 160
+}
+
+code 49
+{
+[Teleport] New lands, level 165 and up
+}
+
+code 59
+{
+[Search Shop] I would like to search for an item.
+}
+
+code 60
+{
+[DK Square] Take part in a battle.
+}
+
+code 61
+{
+[DK Square] Communicate with the stone.
+}
+
+code 62
+{
+[DK Square] Leave the battlefield.
+}
+
+code 51
+{
+[Purchase Combat Supply]
+}
+
+code 85
+{
+[Purchase Combat Supply] Armor
+}
+
+code 83
+{
+[Coin Shop] Supplies, books, weapons
+}
+
+code 84
+{
+[Coin Shop] Armor
+}
+
+code 79
+{
+[Seal] Seal an accessory.
+}
+
+code 86
+{
+[Teleport] Distant lands
+}
+
+code 87
+{
+[Teleport] Arenas and trials
+}
+
+code 96
+{
+[Gate] Go through.
 }
 
 </cate>
@@ -3229,87 +3409,317 @@ code 53 #[refine] when user attempts to refine an item that is being equipped
 
 code 60 #[Option] Success
 {
-[message] Congratulations. You have succeeded in making an option.
+[Message] Congratulations, the option was successfully created.
 }
 
 code 61 #[Option] The item you wish to make doesn't exist
 {
-[message] You should choose a weapon or a defensive tool first.
+[Message] Please select a weapon or armor first.
 }
 
 code 63 #[Option] The item can't be eliminated because there are no other options
 {
-[message] This is the item that can't be eliminated because there are no other options.
+[Message] The target item has no option to remove.
 }
 
 code 64 #[Option] The item can't be eliminated because there are no other options
 {
-[message] This is the item that can't be eliminated because there are no other options.
+[Message] The target item cannot have new options.
 }
 
 code 65 #[Option] Insufficient funds
 {
-[message] Your funds (DIL) are insufficient.
+[Message] You do not have enough dil.
 }
 
 code 66 #[Option] You used the cash item, but if it doesn't match the region you are in,
 {
-[message]then you can't use it.
+[Message] This item cannot be used.
 }
 
 code 67 #[Option] You used the seat item, but if it doesn't match the region you are in,
 {
-[message]then you can't use it. 
+[Message] This item cannot be used.
 }
 
 code 68 #[Option] The option stone doesn't match the item's level
 {
-[message] This is an option enhancing stone, but it can't be used for the this item.
+[Message] This Option Stone's level is not appropriate for the target item.
 }
 
 code 69 #[Option]  Failure that PENALTY_0 is applied 	( Option -0 )
 {
-[message]Even though you failed to make an option, the grade of option doesn't decrease.
+[Message] You failed to create the option, but the option's level has not been decreased.
 }
 
 code 70 #[Option]  Failure that PENALTY_1 is applied 	( Option -1 )
 {
-[message]You failed to make an option, and the grade of option decreases by one step.
+[Message] You failed to create the option, and the option's level has been decreased by 1.
 }
 
 code 71 #[Option] Failure that PENALTY_2 is applied	( Option -2 )
 {
-[message] You failed to make an option, and the grade of option decrease by two steps.
+[Message] You failed to create the option, and the option's level has been decreased by 2.
 }
 
 code 72 #[Option]You can't make an option with this item
 {
-[message]You can't make an option with this item
+[Message] You cannot create or remove options for this item.
 }
 
 code 73 #[Option] Item priority list for making options
 {
-[message]Choose a weapon and a defensive tool first.
+[Message] Please select a weapon or armor first.
 }
 
 code 74 #[Option] Level of option making stone doesn't fit
 {
-[message] This option enhancing stone can't be used for the corresponding item.
+[Message] This Option Stone's level is not appropriate for the target item.
 }
 
 code 75 #[Option] Item priority list for option making stone
 {
-[message]You have to choose an option enhancing stone which fits the grade of the item.
+[Message] Please select an appropriate Option Stone for the level of the item option.
 }
 
 code 76 #[Option] Equipped item option message
 {
-[message] The equipped tool can't make an option.
+[Message] You cannot create an option for equipped items.
 }
 
 code 77 #[Option] Invalid item
 {
-[message]You can use only a weapon, a defensive tool and an option stone.
+[Message] Only weapons, armor, and Option Stones can be used.
+}
+
+code 78
+{
+[Message] This item cannot be used at its current stage.
+}
+
+code 79
+{
+[Message] You successfully removed the option.
+}
+
+code 80
+{
+[Message] This item has no option to remove.
+}
+
+code 81
+{
+[Message] You have selected Option Creation.
+}
+
+code 82
+{
+[Message] You have selected to create options for a DK/Colosseum item.
+}
+
+code 83
+{
+[Message] You have selected Option Removal.
+}
+
+code 84
+{
+[Message] Normal items have no option to protect; this item cannot be used.
+}
+
+code 85
+{
+[Message] This item cannot be used to reinforce accessories.
+}
+
+code 86
+{
+[Message] This item cannot be used to reinforce accessories.
+}
+
+code 87
+{
+[Message] This item cannot be used to reinforce weapons or armor.
+}
+
+code 88
+{
+Reinforcement Results
+}
+
+code 89
+{
+Success Chance
+}
+
+code 90
+{
+Refine
+}
+
+code 91
+{
+Refining Fee
+}
+
+code 92
+{
+Remove Option
+}
+
+code 93
+{
+Create DK Option
+}
+
+code 94
+{
+Create Option
+}
+
+code 95
+{
+Create
+}
+
+code 96
+{
+Remove
+}
+
+code 97
+{
+Fee
+}
+
+code 98
+{
+Chance
+}
+
+code 99
+{
+x2
+}
+
+code 100
+{
+Necessary Materials per Item Grade
+}
+
+code 101
+{
+Magic
+}
+
+code 102
+{
+Noble
+}
+
+code 103
+{
+Divine
+}
+
+code 104
+{
+DK
+}
+
+code 105
+{
+Necessary Materials for Option Removal
+}
+
+code 106
+{
+All Grades
+}
+
+code 107
+{
+Success Chance
+}
+
+code 108
+{
+Removal Fee
+}
+
+code 109
+{
+Item
+}
+
+code 110
+{
+Materials
+}
+
+code 111
+{
+Protect
+}
+
+code 112
+{
+Reinforce
+}
+
+code 113
+{
+Reinforcement Fee
+}
+
+code 114
+{
+Necessary Materials per Item Level
+}
+
+code 115
+{
++1 ~ +3
+}
+
+code 116
+{
++4 ~ +6
+}
+
+code 117
+{
++7 ~ +9
+}
+
+code 118
+{
+The item cannot be found.
+}
+
+code 119
+{
+Would you like to reinforce this item?
+}
+
+code 120
+{
+You cannot open the Pet Inventory while removing/refining sockets, reinforcing items, or creating options.
+}
+
+code 121
+{
+Colosseum
+}
+
+code 122
+{
+Create / Remove Options
+}
+
+code 123
+{
+Removal Material
 }
 
 </cate>
@@ -3749,4 +4159,60 @@ code 100
 
 </cate>
 
-ê
+<cate> 350
+code 1
+{
+[Message] The item has been sealed.
+}
+
+code 2
+{
+Target item not in the bag.
+}
+
+code 3
+{
+[Message] The item does not exist.
+}
+
+code 4
+{
+[Message] The item does not exist.
+}
+
+code 5
+{
+[Message] You do not have enough Sealing Powders.
+}
+
+code 6
+{
+[Message] Your Inventory is full; you cannot seal the item.
+}
+
+code 7
+{
+Seal
+}
+
+code 8
+{
+[Message] Equipped items cannot be sealed.
+}
+
+code 9
+{
+[Message] Please select an item first.
+}
+
+code 10
+{
+[Message] You do not have enough Sealing Powders.
+}
+
+code 11
+{
+Seal Item
+}
+
+</cate>

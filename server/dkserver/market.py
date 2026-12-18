@@ -1,7 +1,7 @@
 """Player shops ("Market"; client UI = auction/ui_auctionwnd.txt, PCStoreWnd).  Packet family 0x51a.
 
 Owner
-  C->S 0x51a0008 {pos3 store slot, u32 price}  item on the CURSOR goes into the shop slot
+  C->S 0x51a0008 {pos3 store slot, u8 pad, u32 price}  item on the CURSOR goes into the shop slot
        S->C 0x51a0009 {u8 result}  0 ok (client moves cursor item into the slot), 1 not item, 2 quest item,
             3 cannot put, 4/5 count over, 6 price > 100,000,000, 7/9 fail          (handler 0x78bfb0)
        S->C 0x51a000b {u8 result}  remove item result (0 ok, 1 not item, 2 cannot put, 3 fail)
@@ -20,7 +20,7 @@ Visitor
   C->S 0x51a0002 leave -> S->C 0x51a0003
 pos3 = {page, column, row}: linear = page*50 + row*10 + column (LoadStoreItem splits the byte that way).
 """
-import logging, struct
+import logging, struct, time
 
 from . import items as I
 
@@ -70,7 +70,7 @@ class MarketMixin:
         if not ch:
             return
         n = lin(p[0:3])
-        price = struct.unpack_from("<I", p, 3)[0]
+        price = struct.unpack_from("<I", p, 4)[0]
         mk = self.market()
         it = ch.get("cursor")
         res = 0
@@ -81,7 +81,7 @@ class MarketMixin:
         elif str(n) in mk["items"] or n >= 50 * 4:
             res = 3
         if not res:
-            mk["items"][str(n)] = {"item": it, "price": price}
+            mk["items"][str(n)] = {"item": it, "price": price, "t": time.time()}
             ch["cursor"] = None
             self.save()
         log.info("%s market put %s at %d for %d -> %d", ch["name"], it and I.name(it), n, price, res)
@@ -197,14 +197,20 @@ class MarketMixin:
         elif not self.place_item(e["item"]):
             res = BAG_FULL
         if not res:
-            del o.market()["items"][n]
             ch["money"] -= price
-            o.market()["income"] = o.market().get("income", 0) + price
-            self.save(); o.save()
-            o.send(0x51a000d, struct.pack("<I", price) + p3 + bytes([0, 0]) + bytes(7))
+            self.save()
             log.info("%s bought %s from %s for %d", ch["name"], I.name(e["item"]), o.ch["name"], price)
         self.send(0x51a000d, struct.pack("<I", price if not res else 0) + p3 + bytes([res, flag]) + bytes(7))
         if not res:
             self.resync_items()       # the item is in the server bag; make the client's bag match
-            if not o.market()["items"]:
-                o.market_close()
+            o.market_sold(int(n))
+
+    def market_sold(self, cell):
+        """Owner: the item of a cell is sold; the money waits in the shop's income, an empty shop closes."""
+        mk = self.market()
+        e = mk["items"].pop(str(cell))
+        mk["income"] = mk.get("income", 0) + e["price"]
+        self.save()
+        self.send(0x51a000d, struct.pack("<I", e["price"]) + pos3(cell) + bytes([0, 0]) + bytes(7))
+        if not mk["items"]:
+            self.market_close()

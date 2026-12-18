@@ -1,48 +1,58 @@
 Quest_Index,LVFrom,LVTo,Subject,NPC Index,Price,Reward
-5111,1,170,Test of the Commissioner (B),150,1,Undecided
-5121,1,170,Test of the Commissioner (L),746,1,Undecided
-5011,1,170,Gross Langramas,746,1,Undecided
-5021,1,170,Stephan the Coward,150,1,Undecided
-5031,1,170,Revenge of the Hunter,746,1,Undecided
-5041,1,170,Invasion of Lizardmen,150,1,Undecided
-5051,1,170,Invasion of Insects 1,746,1,Undecided
-5061,1,170,Invasion of Insects 2,150,1,Undecided
-5071,1,170,Kunda's Blood,150,1,Undecided
-5081,1,170,Delkador's Request,746,1,Undecided
-5091,1,170,Revenge of the Young Days,150,1,Undecided
-5101,1,170,Grudge of Gypsies,746,1,Undecided
-5131,30,170,Bravery of Wolves,626,13000,Adventure Pts\  23 Distributed\1 random reward from \  11050 DIL\  17940 DIL\  54600 DIL\  187200 DIL\  distributed
-5141,130,170,Quilue's Treasure,3406,1200000,Adventure Pts\  7506 \Exp\  3002500 \1 random reward from \  1501250 DIL\  2402000 DIL\  6005000 DIL\  Link of Hallucination
-5151,130,170,Hell Fragment,3406,630000,Adventure Pts\  3994 \Exp\  1597500 \1 random reward from\  798750 DIL\  1278000 DIL\  3195000 DIL\  Medial\ 
-7251,1,170,Danger of the Shrine (1),626,1,Undecided
-7261,38,170,Rock Pressures in Shrine,626,24000,Adventure Pts\  20 Distributed\1 random reward from \  20400 DIL\  33120 DIL\  100800 DIL\ 345600 DIL\  distributed
-7301,1,170,Mercenary Recruitment in Frozen Valley,626,1,Undecided
-7291,43,170,Antidotes of the Venomoths,626,1,Undecided
-7351,45,170,Kidnapper in the Cave,626,55000,Adventure Pts\  127 Distributed\1 random reward from \  46750 DIL\  63250 DIL\  132000 DIL\  550000 DIL\  distributed
-7271,1,170,Danger of the Shrine (3),626,1,Undecided
-7281,50,170,Carcer of the Shrine,626,37000,Adventure Pts\ 46 Distributed\1 random reward from \  31450 DIL\  42550 DIL\  +35 Pyramid\  +18 Medial\  distributed
-7361,1,170,Succubus in the Cave,626,1,Undecided
-7311,55,170,Tusk of Kolaigers,626,80000,Adventure Pts\  276 Distributed\1 random reward from \  68000 DIL\  92000 DIL\  192000 DIL\  800000 DIL\ distributed
-7321,58,170,Horn of Clays,626,90000,Adventure Pts\  356 Distributed\1 random reward from \  76500 DIL\  103500 DIL\  +48 Rhombus\  Copper Argate\  distributed
-7331,65,170,Reptile of the Desert,1312,120000,Adventure Pts\  75 Distributed\1 random reward from \  25500 Exp\  34500 Exp\  90000 Exp\  270000 Exp\  distributed
-7341,70,170,Killing the Gomeisas,1312,120000,Adventure Pts\  482 Distributed\1 random reward from \  102000 DIL\  138000 DIL\  288000 DIL\  1200000 DIL\  distributed
-9121,1,170,Mysterious Leaves,1312,1,Undecided
-9211,75,170,Ingredient of Potion,1312,160000,Adventure Pts\  266 Distributed\1 random reward from \  136000 DIL\  184000 DIL\  + 18 Medial\  Silver Argate\  distributed
-9301,1,170,Threatening Lakers,1312,1,Undecided
-9311,80,170,Shock of the Torture,1312,400000,Adventure Pts\  132 Distributed\1 random reward from \  85000 Exp\  115000 Exp\  300000 Exp\  900000 Exp\  distributed
-9101,1,170,Pieces of Wing,1312,1,Undecided
-9201,1,170,Revenge of Sailors,1312,1,Undecided
-9111,1,170,Ingredient for Food,1312,1,Undecided
-9161,1,170,Request from the Blacksmith,1312,1,Undecided
-9141,1,170,Ruthless Monster,1312,1,Undecided
-9131,1,170,Unsafe Nights,1312,1,Undecided
-9221,85,170,Angelica the Traitor,1312,480000,Adventure Pts\  199 Distributed\1 random reward from \  102000 Exp\  138000 Exp\  360000 Exp\  1080000 Exp\  distributed
-9231,1,170,Contaminated Soul,1312,1,Undecided
-9241,95,170,Fake Azure Knight,2009,600000,Adventure Pts\  219 Distributed\1 random reward from \  127500 Exp\  172500 Exp\  450000 Exp\  1350000 Exp\  distributed
-9021,90,170,Instructor of Segitas,1312,200000,Adventure Pts\  335 Distributed\1 random reward from \  170000 DlL\  230000 DlL\   +21 Medial\  + 25 Medial\  distributed
-9151,1,170,Pieces of arrow,1312,1,Undecided
-9321,105,170,Hunting Seetooth Fighters,2103,240000,Adventure Pts\  399 Distributed\1 random reward from \  204000 DIL\  276000DIL\  +1% All Def\  +1% Guard Bijou\  distributed
-9331,110,170,Getting Rid of the Threat,2103,270000,Adventure Pts\  450 Distributed\1 random reward from \  229500 DIL\  310500DIL\  +1% Blocking Bijou\  +1% Critical Bijou\  distributed
-9341,102,170,Revenge of the Tomb of Black Dragon,2009,230000,Adventure Pts\  391 Distributed\1 random reward from \  195500 DIL\  264500DIL\ + 44 Nymph Gold Ring\ +32 Mystic Gold Necklace\  distributed
-9351,115,170,Providing a Safe Route,1708,810000,Adventure Pts\  678 Distributed\1 random reward from \  142425 Exp\  203465 Exp\  406930 Exp\  1017325 Exp
-9999,1,170,Test,2103,1,Adventure Pts\  450 Distributed\1 random reward from \  229500 DIL\  310500DIL\  +1% Blocking Bijou\  +1% Critical Bijou\  distributed
+5131,30,200,Bravery of Wolves,626,13000,One of:\11050 DIL\17940 DIL\54600 DIL\187200 DIL
+5141,130,200,Quilue's Treasure,3406,1200000,3002500 EXP\One of:\1501250 DIL\2402000 DIL\6005000 DIL\Link of Hallucination
+5151,130,200,Hell Fragments,3406,630000,1597500 EXP\One of:\798750 DIL\1278000 DIL\3195000 DIL\Medial
+5201,20,200,Penril's Skin,506,3000,15160 EXP\Incar's Sign
+5211,39,200,Abductors in the Cave,207,5000,58080 EXP\Incar's Sign
+5216,27,200,Praus in the Shrine,626,3500,48000 EXP\Incar's Sign
+5226,45,200,Hurdle Clay Horn,1246,2000,117800 EXP
+5231,54,200,Reptile in the Desert,1312,8500,260640 EXP\Incar's Medal\Redemption Seed
+5236,56,200,Gomeisa Subjugation,1314,11000,339560 EXP\Incar's Medal\Redemption Seed
+5241,56,200,Ingredient for Healing Potion,1315,11000,352620 EXP\Incar's Medal\Redemption Seed
+5246,61,200,Laker Hunting,1708,17000,475440 EXP\Incar's Medal\Redemption Seed
+5251,80,200,Punishment,1914,60000,1332660 EXP\Incar's Medal\Redemption Seed
+5256,85,200,Killing the Traitor,1914,65000,1592280 EXP\Incar's Medal\Redemption Seed
+5261,90,200,Segita Instructor,1914,70000,1360530 EXP\Incar's Medal\Redemption Seed
+5266,95,200,Rest Unto Them...,2009,80000,1800980 EXP\Incar's Badge\Redemption Seed
+5271,100,200,Rest Unto Them...2,2009,85000,1908160 EXP\Incar's Badge\Redemption Seed
+5276,102,200,Before it's too late.....,2009,90000,1913400 EXP\Incar's Badge\Redemption Seed
+5281,105,200,Atonement,2103,120000,1998900 EXP\Incar's Seal\Redemption Seed
+5286,24,200,The Intruder at the Shrine,626,3500,39170 EXP\Incar's Sign
+5291,110,200,Getting Rid of the Threat (2),2103,125000,2037690 EXP\Incar's Seal\Redemption Seed
+5296,65,200,Mammothbee Hunting Tournament,1808,25000,746900 EXP\Incar's Medal\Redemption Seed
+5301,40,200,Forgotten Warriors,211,5000,58080 EXP\Incar's Sign\Redemption Seed
+5306,59,200,The Hunters of the Tribe,626,6500,314870 EXP\65000 DIL
+5311,40,200,The Avaricious Priests,206,5500,61800 EXP\Incar's Sign\Redemption Seed
+5316,40,200,The Lava-Born Golem,206,5500,82400 EXP\Incar's Sign\Redemption Seed
+5321,54,200,The Predators of the Golden Des,1312,8500,260640 EXP\Incar's Medal\Redemption Seed
+5326,61,200,How to Save the Guards from the,1708,17000,509400 EXP\Incar's Medal\Redemption Seed
+5331,68,200,Treguard Hunting,1809,25000,778360 EXP\Incar's Medal\Redemption Seed
+5336,69,200,Flow Hunting,1809,27500,835200 EXP\Incar's Medal\Redemption Seed
+5341,71,200,Desayer Hunting,1808,30000,864780 EXP\Incar's Medal\Redemption Seed
+5346,71,200,Aeries Subjugation,1808,30000,894650 EXP\Incar's Medal\Redemption Seed
+5351,150,200,Fate Destroyer,3918,0,8006270 EXP\50 Fortress Voucher [Doom]\Redemption Seed
+5356,150,200,Army of Destruction,3918,0,3567150 EXP\10 Fortress Voucher [Doom]\Redemption Seed
+5361,69,200,Gielogun Lord Hunt,1809,27500,778360 EXP\Incar's Medal\Redemption Seed
+5366,130,200,Spirit Garden,3406,600000,3812760 EXP\One of:\587000 DIL\718000 DIL\Broken Slate
+7261,38,200,Rock Pressures at the Shrine,626,24000,One of:\20400 DIL\33120 DIL\100800 DIL\345600 DIL
+7281,50,200,Carcer at the Shrine,626,37000,One of:\31450 DIL\42550 DIL\Pyramid\Medial
+7311,55,200,Tusks of Kolaigers,626,80000,One of:\68000 DIL\92000 DIL\192000 DIL\800000 DIL
+7321,58,200,Horns of Clays,626,90000,One of:\76500 DIL\103500 DIL\Rhombus\Copper Argate
+7331,65,200,Reptile of the Desert,1312,120000,One of:\25500 EXP\34500 EXP\90000 EXP\270000 EXP
+7341,70,200,Killing the Gomeisas,1312,120000,One of:\102000 DIL\138000 DIL\288000 DIL\1200000 DIL
+7351,45,200,Kidnappers at the Caves,626,55000,One of:\46750 DIL\63250 DIL\132000 DIL\550000 DIL
+7401,60,200,Supply of medicines,3658,0,358980 EXP\One of:\37056 DIL\Boldness Bordeaux\Boldness Quartz\Boldness Spinel\Boldness Lazuli
+7411,81,200,Medicines have been supplied,3708,0,630278 EXP\One of:\58826 DIL\Turncoat Bordeaux\Turncoat Quartz\Turncoat Spinel\Turncoat Lazuli
+7421,102,200,Supply herb,3758,0,926550 EXP\One of:\76680 DIL\Est Bordeaux\Est Quartz\Est Spinel\Est Lazuli
+7431,121,200,Medicines have been supplied,3808,0,1209246 EXP\One of:\105152 DIL\Ruffian Bordeaux\Ruffian Quartz\Ruffian Spinel\Ruffian Lazuli
+7441,140,200,The stone of Aquirai tribe,3555,0,3026000 EXP\One of:\213030 DIL\Rowdy Bordeaux\Rowdy Quartz\Rowdy Spinel\Rowdy Lazuli
+9021,90,200,Instructor of Segitas,1312,200000,One of:\170000 DIL\230000 DIL\Medial\Medial
+9211,75,200,Ingredients for Potion,1312,160000,One of:\136000 DIL\184000 DIL\Medial\Silver Argate
+9221,85,200,Angelica the Traitor,1312,480000,One of:\102000 EXP\138000 EXP\360000 EXP\1080000 EXP
+9241,95,200,Fake Azure Knight,2009,600000,One of:\127500 EXP\172500 EXP\450000 EXP\1350000 EXP
+9311,80,200,Shock from the Torture,1312,400000,One of:\85000 EXP\115000 EXP\300000 EXP\900000 EXP
+9321,105,200,Hunting Seetooth Fighters,2103,240000,One of:\204000 DIL\276000 DIL\All Defense\Guard Bijou
+9331,110,200,Getting Rid of the Threat,2103,270000,One of:\229500 DIL\310500 DIL\Blocking Bijou\Critical Bijou
+9341,102,200,Revenge at Tomb of Black Dragon,2009,230000,One of:\195500 DIL\264500 DIL\Nymph Gold Ring\Mystic Gold Necklace
+9351,115,200,Providing a Safe Course,1708,810000,One of:\142425 EXP\203465 EXP\406930 EXP\1017325 EXP
+9361,115,200,Lost Homeland,3210,0,1390000 EXP\Aquarius Special Meal\Aquarius Lottery

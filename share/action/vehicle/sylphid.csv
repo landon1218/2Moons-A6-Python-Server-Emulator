@@ -1,5 +1,5 @@
 Creature,VEHICLE,,,,,,,,,,,,,
-Index,10,,,,,,,,,,,,,
+Index,100,,,,,,,,,,,,,
 Skeleton,vehicle\Sylphid.skel,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime

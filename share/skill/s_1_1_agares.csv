@@ -11,7 +11,7 @@ AvailFlag,0
 IconIndex,606
 IconPosX,0
 IconPosY,5
-IconTabIndex,1
+IconTabIndex,4
 Description,모든 무기\ 
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

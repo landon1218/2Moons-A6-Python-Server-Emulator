@@ -43,3 +43,50 @@ Class,weaponType,비공격왼쪽,비공격오른쪽,공격왼쪽,공격오른쪽,Desc
 5,1043,weaponS1,weaponS1,weaponR01,weaponR,FISHING_ROD
 5,1044,weaponL,weaponR,weaponL,weaponR,GAUNTLET
 5,100,weaponL01,weaponR,weaponL01,weaponR,GAUNTLET스페셜
+6,1024,weaponB1,weaponB1,weaponL,weaponR,SHORT_SWORD
+6,1046,weaponB2,weaponB2,weaponR01,weaponR01,ALOKEN_SPEAR
+6,1045,weaponG,weaponG,weaponG,weaponG,GUARDARM
+6,1043,weaponB1,weaponB1,weaponR,weaponR,FISHING_ROD
+6,1054,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_ETC
+6,1055,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_CASH
+6,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+6,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+7,1052,weaponB1,weaponB1,weaponL,weaponR,SEALFORCE
+7,1024,weaponL,weaponR,weaponL,weaponR,SHORT_SWORD
+7,1043,weaponB2,weaponB2,weaponR01,weaponR,FISHING_ROD
+7,1054,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_ETC
+7,1055,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_CASH
+7,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+7,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+9,1024,weaponL,weaponR,weaponL,weaponR,SHORT_SWORD
+9,1039,weaponL,weaponR,weaponL,weaponR,ARROW
+9,1040,weaponL,weaponR,weaponL,weaponR,BOLT
+9,1043,weaponB2,weaponB2,weaponR01,weaponR,FISHING_ROD
+9,1049,BAL_L,BAL_R,BAL_L,BAL_R,ORB
+9,1054,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_ETC
+9,1055,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_CASH
+10,1024,weaponS2,weaponS2,weaponL,weaponR,SHORT_SWORD
+10,1036,weaponS2,weaponS2,weaponL,weaponR,STAFF
+10,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+10,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+10,1041,weaponS1,weaponB2,weaponL,weaponR01,TWIN_SWORD
+10,1043,weaponB2,weaponB2,weaponR01,weaponR,FISHING_ROD
+10,1054,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_ETC
+10,1055,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_CASH
+10,1047,weaponS1,weaponB2,weaponR05,weaponR04,DUALBLADE
+11,1024,weaponR,weaponR,weaponR,weaponR01,SHORT_SWORD
+11,1039,weaponB2,weaponB2,weaponB2,weaponB2,ARROW
+11,1040,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,Bip01 L Thigh,BOLT
+11,1042,weaponS2,weaponS2,weaponL,weaponR01,BLOODWHIP
+11,1043,weaponR,weaponR,weaponR,weaponR,FISHING_ROD
+11,1054,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_ETC
+11,1055,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_CASH
+11,1048,weaponS2,weaponS2,weaponR,weaponR,SCYTHE
+12,1024,weapon,weaponR,weapon,weaponR,SHORT_SWORD
+12,1039,weapon,weaponR,weapon,weaponR,ARROW
+12,1040,weapon,weaponR,weapon,weaponR,BOLT
+12,1043,weaponB2,weaponB2,weaponR01,weaponR,FISHING_ROD
+12,1050,weaponB2,weaponB2,weaponR,weaponR,GREAT_FALCHION
+12,1051,weaponL,weaponR,weaponL,weaponR,KATAR
+12,1054,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_ETC
+12,1055,weaponB2,weaponB2,weaponR01,weaponR,AUTOFISHINGROD_CASH

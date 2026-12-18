@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36690,,,,,,,,,,,,,
+Skeleton,Brick\hidden_brick.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\hidden_brick\hidden_brick.anim,1,1,0.5,0,0,0,0,0,0,36,0
+0,CLOSEBRICK,0,Brick\hidden_brick\hidden_brick.anim,1,1,0.5,0,0,0,0,0,0,36,0
+0,DEAD,0,Brick\hidden_brick\\hidden_brick_die.anim,1,1,0.6,0,0,0,0,0,0,0,0

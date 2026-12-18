@@ -1,0 +1,8091 @@
+<cate> 7400
+code 1
+{
+[Lv. 60] Supply of medicines
+}
+
+code 2
+{
+[Lv. 60] Supply of medicines
+}
+</cate>
+
+<cate> 7401
+code 11
+{
+NPC Commissioner: Dr. Baccarat
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.60] Supply of medicines
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the expedition is
+full of wounded people. Our medicine is running out! I
+need more of it, and fast. Bring me a <color=fdb602>Lower Grade Raw</color>
+<color=fdb602>Mazoram</color> and I will pay you generously. We have enough
+money and jewels, but they do not heal anybody.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Lower Grade Raw Mazoram
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>358,980 Exp</color>
+One of the following at random:
+<color=00ff00>37,056 DIL</color>
+<color=00ff00>Boldness Bordeaux</color>
+<color=00ff00>Boldness Quartz</color>
+<color=00ff00>Boldness Spinel</color>
+<color=00ff00>Boldness Lazuli</color>
+}
+
+code 99
+{
+[message]The maximum number of quests has been reached.
+}
+
+code 100
+{
+[message]Insufficient DIL.
+}
+
+code 110
+{
+[message]Insufficient inventory space.
+}
+
+code 200
+{
+[message]You have found: Lower Grade Raw Mazoram.
+}
+
+code 201
+{
+[message]You have defeated enough Lower Grade Raw Mazoram.
+}
+
+code 300
+{
+[message]You still need: Lower Grade Raw Mazoram.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 5000
+{
+[message]You have already accepted this quest.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.60] Supply of medicines
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the
+expedition is full of wounded people. Our
+medicine is running out! I need more of it, and
+fast. Bring me a <color=fdb602>Lower Grade Raw Mazoram</color> and
+I will pay you generously. We have enough
+money and jewels, but they do not heal
+anybody.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>358,980 Exp</color>
+One of the following at random:
+<color=00ff00>37,056 DIL</color>
+<color=00ff00>Boldness Bordeaux</color>
+<color=00ff00>Boldness Quartz</color>
+<color=00ff00>Boldness Spinel</color>
+<color=00ff00>Boldness Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You declined the commission.
+}
+
+code 11000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.60] Supply of medicines
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the
+expedition is full of wounded people. Our
+medicine is running out! I need more of it, and
+fast. Bring me a <color=fdb602>Lower Grade Raw Mazoram</color> and
+I will pay you generously. We have enough
+money and jewels, but they do not heal
+anybody.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>35,898 Exp</color>
+One of the following at random:
+<color=00ff00>37,056 DIL</color>
+<color=00ff00>Boldness Bordeaux</color>
+<color=00ff00>Boldness Quartz</color>
+<color=00ff00>Boldness Spinel</color>
+<color=00ff00>Boldness Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 11001
+{
+Receive the reward
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.60] Supply of medicines
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>358,980 Exp</color>
+One of the following at random:
+<color=00ff00>37,056 DIL</color>
+<color=00ff00>Boldness Bordeaux</color>
+<color=00ff00>Boldness Quartz</color>
+<color=00ff00>Boldness Spinel</color>
+<color=00ff00>Boldness Lazuli</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.60] Supply of medicines
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>35,898 Exp</color>
+One of the following at random:
+<color=00ff00>37,056 DIL</color>
+<color=00ff00>Boldness Bordeaux</color>
+<color=00ff00>Boldness Quartz</color>
+<color=00ff00>Boldness Spinel</color>
+<color=00ff00>Boldness Lazuli</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30001
+{
+Exp <color=00ff00>358,980 Exp</color>
+Random reward: <color=00ff00>37,056 DIL</color>
+}
+
+code 30002
+{
+Exp <color=00ff00>358,980 Exp</color>
+Random reward: <color=00ff00>Boldness Bordeaux</color>
+}
+
+code 30003
+{
+Exp <color=00ff00>358,980 Exp</color>
+Random reward: <color=00ff00>Boldness Quartz</color>
+}
+
+code 30004
+{
+Exp <color=00ff00>358,980 Exp</color>
+Random reward: <color=00ff00>Boldness Spinel</color>
+}
+
+code 30005
+{
+Exp <color=00ff00>358,980 Exp</color>
+Random reward: <color=00ff00>Boldness Lazuli</color>
+}
+</cate>
+
+<cate> 7410
+code 1
+{
+[Lv. 81] Medicines have been supplied
+}
+
+code 2
+{
+[Lv. 81] Medicines have been supplied
+}
+</cate>
+
+<cate> 7411
+code 11
+{
+NPC Commissioner: Dr. Baccarat
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.81] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the expedition is
+full of wounded people. Our medicine is running out! I
+need more of it, and fast. Bring me a <color=fdb602>Intermediate Grade</color>
+<color=fdb602>Raw Mazoram</color> and I will pay you generously. We have
+enough money and jewels, but they do not heal
+anybody.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Intermediate Grade Raw Mazoram
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>630,278 Exp</color>
+One of the following at random:
+<color=00ff00>58,826 DIL</color>
+<color=00ff00>Turncoat Bordeaux</color>
+<color=00ff00>Turncoat Quartz</color>
+<color=00ff00>Turncoat Spinel</color>
+<color=00ff00>Turncoat Lazuli</color>
+}
+
+code 99
+{
+[message]The maximum number of quests has been reached.
+}
+
+code 100
+{
+[message]Insufficient DIL.
+}
+
+code 110
+{
+[message]Insufficient inventory space.
+}
+
+code 200
+{
+[message]You have found: Intermediate Grade Raw Mazoram.
+}
+
+code 201
+{
+[message]You have defeated enough Intermediate Grade Raw Mazoram.
+}
+
+code 300
+{
+[message]You still need: Intermediate Grade Raw Mazoram.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 5000
+{
+[message]You have already accepted this quest.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.81] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the
+expedition is full of wounded people. Our
+medicine is running out! I need more of it, and
+fast. Bring me a <color=fdb602>Intermediate Grade Raw</color>
+<color=fdb602>Mazoram</color> and I will pay you generously. We
+have enough money and jewels, but they do not
+heal anybody.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>630,278 Exp</color>
+One of the following at random:
+<color=00ff00>58,826 DIL</color>
+<color=00ff00>Turncoat Bordeaux</color>
+<color=00ff00>Turncoat Quartz</color>
+<color=00ff00>Turncoat Spinel</color>
+<color=00ff00>Turncoat Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You declined the commission.
+}
+
+code 11000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.81] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the
+expedition is full of wounded people. Our
+medicine is running out! I need more of it, and
+fast. Bring me a <color=fdb602>Intermediate Grade Raw</color>
+<color=fdb602>Mazoram</color> and I will pay you generously. We
+have enough money and jewels, but they do not
+heal anybody.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>63,027 Exp</color>
+One of the following at random:
+<color=00ff00>58,826 DIL</color>
+<color=00ff00>Turncoat Bordeaux</color>
+<color=00ff00>Turncoat Quartz</color>
+<color=00ff00>Turncoat Spinel</color>
+<color=00ff00>Turncoat Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 11001
+{
+Receive the reward
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.81] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>630,278 Exp</color>
+One of the following at random:
+<color=00ff00>58,826 DIL</color>
+<color=00ff00>Turncoat Bordeaux</color>
+<color=00ff00>Turncoat Quartz</color>
+<color=00ff00>Turncoat Spinel</color>
+<color=00ff00>Turncoat Lazuli</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.81] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>63,027 Exp</color>
+One of the following at random:
+<color=00ff00>58,826 DIL</color>
+<color=00ff00>Turncoat Bordeaux</color>
+<color=00ff00>Turncoat Quartz</color>
+<color=00ff00>Turncoat Spinel</color>
+<color=00ff00>Turncoat Lazuli</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30001
+{
+Exp <color=00ff00>630,278 Exp</color>
+Random reward: <color=00ff00>58,826 DIL</color>
+}
+
+code 30002
+{
+Exp <color=00ff00>630,278 Exp</color>
+Random reward: <color=00ff00>Turncoat Bordeaux</color>
+}
+
+code 30003
+{
+Exp <color=00ff00>630,278 Exp</color>
+Random reward: <color=00ff00>Turncoat Quartz</color>
+}
+
+code 30004
+{
+Exp <color=00ff00>630,278 Exp</color>
+Random reward: <color=00ff00>Turncoat Spinel</color>
+}
+
+code 30005
+{
+Exp <color=00ff00>630,278 Exp</color>
+Random reward: <color=00ff00>Turncoat Lazuli</color>
+}
+</cate>
+
+<cate> 7420
+code 1
+{
+[Lv. 102] Supply herb
+}
+
+code 2
+{
+[Lv. 102] Supply herb
+}
+</cate>
+
+<cate> 7421
+code 11
+{
+NPC Commissioner: Dr. Baccarat
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Supply herb
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the expedition is
+full of wounded people. Our medicine is running out! I
+need more of it, and fast. Bring me a <color=fdb602>High Grade Raw</color>
+<color=fdb602>Mazoram</color> and I will pay you generously. We have enough
+money and jewels, but they do not heal anybody.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 High Grade Raw Mazoram
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>926,550 Exp</color>
+One of the following at random:
+<color=00ff00>76,680 DIL</color>
+<color=00ff00>Est Bordeaux</color>
+<color=00ff00>Est Quartz</color>
+<color=00ff00>Est Spinel</color>
+<color=00ff00>Est Lazuli</color>
+}
+
+code 99
+{
+[message]The maximum number of quests has been reached.
+}
+
+code 100
+{
+[message]Insufficient DIL.
+}
+
+code 110
+{
+[message]Insufficient inventory space.
+}
+
+code 200
+{
+[message]You have found: High Grade Raw Mazoram.
+}
+
+code 201
+{
+[message]You have defeated enough High Grade Raw Mazoram.
+}
+
+code 300
+{
+[message]You still need: High Grade Raw Mazoram.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 5000
+{
+[message]You have already accepted this quest.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Supply herb
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the
+expedition is full of wounded people. Our
+medicine is running out! I need more of it, and
+fast. Bring me a <color=fdb602>High Grade Raw Mazoram</color> and I
+will pay you generously. We have enough
+money and jewels, but they do not heal
+anybody.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>926,550 Exp</color>
+One of the following at random:
+<color=00ff00>76,680 DIL</color>
+<color=00ff00>Est Bordeaux</color>
+<color=00ff00>Est Quartz</color>
+<color=00ff00>Est Spinel</color>
+<color=00ff00>Est Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You declined the commission.
+}
+
+code 11000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Supply herb
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the
+expedition is full of wounded people. Our
+medicine is running out! I need more of it, and
+fast. Bring me a <color=fdb602>High Grade Raw Mazoram</color> and I
+will pay you generously. We have enough
+money and jewels, but they do not heal
+anybody.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>92,655 Exp</color>
+One of the following at random:
+<color=00ff00>76,680 DIL</color>
+<color=00ff00>Est Bordeaux</color>
+<color=00ff00>Est Quartz</color>
+<color=00ff00>Est Spinel</color>
+<color=00ff00>Est Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 11001
+{
+Receive the reward
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Supply herb
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>926,550 Exp</color>
+One of the following at random:
+<color=00ff00>76,680 DIL</color>
+<color=00ff00>Est Bordeaux</color>
+<color=00ff00>Est Quartz</color>
+<color=00ff00>Est Spinel</color>
+<color=00ff00>Est Lazuli</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Supply herb
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>92,655 Exp</color>
+One of the following at random:
+<color=00ff00>76,680 DIL</color>
+<color=00ff00>Est Bordeaux</color>
+<color=00ff00>Est Quartz</color>
+<color=00ff00>Est Spinel</color>
+<color=00ff00>Est Lazuli</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30001
+{
+Exp <color=00ff00>926,550 Exp</color>
+Random reward: <color=00ff00>76,680 DIL</color>
+}
+
+code 30002
+{
+Exp <color=00ff00>926,550 Exp</color>
+Random reward: <color=00ff00>Est Bordeaux</color>
+}
+
+code 30003
+{
+Exp <color=00ff00>926,550 Exp</color>
+Random reward: <color=00ff00>Est Quartz</color>
+}
+
+code 30004
+{
+Exp <color=00ff00>926,550 Exp</color>
+Random reward: <color=00ff00>Est Spinel</color>
+}
+
+code 30005
+{
+Exp <color=00ff00>926,550 Exp</color>
+Random reward: <color=00ff00>Est Lazuli</color>
+}
+</cate>
+
+<cate> 7430
+code 1
+{
+[Lv. 121] Medicines have been supplied
+}
+
+code 2
+{
+[Lv. 121] Medicines have been supplied
+}
+</cate>
+
+<cate> 7431
+code 11
+{
+NPC Commissioner: Dr. Baccarat
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.121] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the expedition is
+full of wounded people. Our medicine is running out! I
+need more of it, and fast. Bring me a <color=fdb602>Highest Grade Raw</color>
+<color=fdb602>Mazoram</color> and I will pay you generously. We have enough
+money and jewels, but they do not heal anybody.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Highest Grade Raw Mazoram
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>1,209,246 Exp</color>
+One of the following at random:
+<color=00ff00>105,152 DIL</color>
+<color=00ff00>Ruffian Bordeaux</color>
+<color=00ff00>Ruffian Quartz</color>
+<color=00ff00>Ruffian Spinel</color>
+<color=00ff00>Ruffian Lazuli</color>
+}
+
+code 99
+{
+[message]The maximum number of quests has been reached.
+}
+
+code 100
+{
+[message]Insufficient DIL.
+}
+
+code 110
+{
+[message]Insufficient inventory space.
+}
+
+code 200
+{
+[message]You have found: Highest Grade Raw Mazoram.
+}
+
+code 201
+{
+[message]You have defeated enough Highest Grade Raw Mazoram.
+}
+
+code 300
+{
+[message]You still need: Highest Grade Raw Mazoram.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 5000
+{
+[message]You have already accepted this quest.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.121] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the
+expedition is full of wounded people. Our
+medicine is running out! I need more of it, and
+fast. Bring me a <color=fdb602>Highest Grade Raw Mazoram</color>
+and I will pay you generously. We have enough
+money and jewels, but they do not heal
+anybody.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>1,209,246 Exp</color>
+One of the following at random:
+<color=00ff00>105,152 DIL</color>
+<color=00ff00>Ruffian Bordeaux</color>
+<color=00ff00>Ruffian Quartz</color>
+<color=00ff00>Ruffian Spinel</color>
+<color=00ff00>Ruffian Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You declined the commission.
+}
+
+code 11000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.121] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Details</color></font>
+We are under attack day after day, and the
+expedition is full of wounded people. Our
+medicine is running out! I need more of it, and
+fast. Bring me a <color=fdb602>Highest Grade Raw Mazoram</color>
+and I will pay you generously. We have enough
+money and jewels, but they do not heal
+anybody.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>120,924 Exp</color>
+One of the following at random:
+<color=00ff00>105,152 DIL</color>
+<color=00ff00>Ruffian Bordeaux</color>
+<color=00ff00>Ruffian Quartz</color>
+<color=00ff00>Ruffian Spinel</color>
+<color=00ff00>Ruffian Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 11001
+{
+Receive the reward
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.121] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>1,209,246 Exp</color>
+One of the following at random:
+<color=00ff00>105,152 DIL</color>
+<color=00ff00>Ruffian Bordeaux</color>
+<color=00ff00>Ruffian Quartz</color>
+<color=00ff00>Ruffian Spinel</color>
+<color=00ff00>Ruffian Lazuli</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.121] Medicines have been supplied
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Dr. Baccarat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>120,924 Exp</color>
+One of the following at random:
+<color=00ff00>105,152 DIL</color>
+<color=00ff00>Ruffian Bordeaux</color>
+<color=00ff00>Ruffian Quartz</color>
+<color=00ff00>Ruffian Spinel</color>
+<color=00ff00>Ruffian Lazuli</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30001
+{
+Exp <color=00ff00>1,209,246 Exp</color>
+Random reward: <color=00ff00>105,152 DIL</color>
+}
+
+code 30002
+{
+Exp <color=00ff00>1,209,246 Exp</color>
+Random reward: <color=00ff00>Ruffian Bordeaux</color>
+}
+
+code 30003
+{
+Exp <color=00ff00>1,209,246 Exp</color>
+Random reward: <color=00ff00>Ruffian Quartz</color>
+}
+
+code 30004
+{
+Exp <color=00ff00>1,209,246 Exp</color>
+Random reward: <color=00ff00>Ruffian Spinel</color>
+}
+
+code 30005
+{
+Exp <color=00ff00>1,209,246 Exp</color>
+Random reward: <color=00ff00>Ruffian Lazuli</color>
+}
+</cate>
+
+<cate> 7440
+code 1
+{
+[Lv. 140] The stone of Aquirai tribe
+}
+
+code 2
+{
+[Lv. 140] The stone of Aquirai tribe
+}
+</cate>
+
+<cate> 7441
+code 11
+{
+NPC Commissioner: A wise man Alhir
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.140] The stone of Aquirai tribe
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+A wise man Alhir
+
+<color=c1c1ff><font=4>Details</color></font>
+When the Aquirai still flourished, a stone tablet given to
+us by the gods stood in our home town. It bore the
+sacred words that kept our people strong, in the
+language of the gods and in our own. Then the tainted
+spirits took our homeland, and the tablet was shattered
+and scattered all over Trieste. We need its power to bring
+the glory of the Aquirai back. Will you bring us a <color=fdb602>Broken</color>
+<color=fdb602>Slate</color>?
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Broken Slate
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>3,026,000 Exp</color>
+One of the following at random:
+<color=00ff00>213,030 DIL</color>
+<color=00ff00>Rowdy Bordeaux</color>
+<color=00ff00>Rowdy Quartz</color>
+<color=00ff00>Rowdy Spinel</color>
+<color=00ff00>Rowdy Lazuli</color>
+}
+
+code 99
+{
+[message]The maximum number of quests has been reached.
+}
+
+code 100
+{
+[message]Insufficient DIL.
+}
+
+code 110
+{
+[message]Insufficient inventory space.
+}
+
+code 200
+{
+[message]You have found: Broken Slate.
+}
+
+code 201
+{
+[message]You have defeated enough Broken Slate.
+}
+
+code 300
+{
+[message]You still need: Broken Slate.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 5000
+{
+[message]You have already accepted this quest.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.140] The stone of Aquirai tribe
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+A wise man Alhir
+
+<color=c1c1ff><font=4>Details</color></font>
+When the Aquirai still flourished, a stone tablet
+given to us by the gods stood in our home town.
+It bore the sacred words that kept our people
+strong, in the language of the gods and in our
+own. Then the tainted spirits took our homeland,
+and the tablet was shattered and scattered all
+over Trieste. We need its power to bring the
+glory of the Aquirai back. Will you bring us a
+<color=fdb602>Broken Slate</color>?
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>3,026,000 Exp</color>
+One of the following at random:
+<color=00ff00>213,030 DIL</color>
+<color=00ff00>Rowdy Bordeaux</color>
+<color=00ff00>Rowdy Quartz</color>
+<color=00ff00>Rowdy Spinel</color>
+<color=00ff00>Rowdy Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You declined the commission.
+}
+
+code 11000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.140] The stone of Aquirai tribe
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+A wise man Alhir
+
+<color=c1c1ff><font=4>Details</color></font>
+When the Aquirai still flourished, a stone tablet
+given to us by the gods stood in our home town.
+It bore the sacred words that kept our people
+strong, in the language of the gods and in our
+own. Then the tainted spirits took our homeland,
+and the tablet was shattered and scattered all
+over Trieste. We need its power to bring the
+glory of the Aquirai back. Will you bring us a
+<color=fdb602>Broken Slate</color>?
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>302,600 Exp</color>
+One of the following at random:
+<color=00ff00>213,030 DIL</color>
+<color=00ff00>Rowdy Bordeaux</color>
+<color=00ff00>Rowdy Quartz</color>
+<color=00ff00>Rowdy Spinel</color>
+<color=00ff00>Rowdy Lazuli</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 11001
+{
+Receive the reward
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.140] The stone of Aquirai tribe
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+A wise man Alhir
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>3,026,000 Exp</color>
+One of the following at random:
+<color=00ff00>213,030 DIL</color>
+<color=00ff00>Rowdy Bordeaux</color>
+<color=00ff00>Rowdy Quartz</color>
+<color=00ff00>Rowdy Spinel</color>
+<color=00ff00>Rowdy Lazuli</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.140] The stone of Aquirai tribe
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+A wise man Alhir
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>302,600 Exp</color>
+One of the following at random:
+<color=00ff00>213,030 DIL</color>
+<color=00ff00>Rowdy Bordeaux</color>
+<color=00ff00>Rowdy Quartz</color>
+<color=00ff00>Rowdy Spinel</color>
+<color=00ff00>Rowdy Lazuli</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30001
+{
+Exp <color=00ff00>3,026,000 Exp</color>
+Random reward: <color=00ff00>213,030 DIL</color>
+}
+
+code 30002
+{
+Exp <color=00ff00>3,026,000 Exp</color>
+Random reward: <color=00ff00>Rowdy Bordeaux</color>
+}
+
+code 30003
+{
+Exp <color=00ff00>3,026,000 Exp</color>
+Random reward: <color=00ff00>Rowdy Quartz</color>
+}
+
+code 30004
+{
+Exp <color=00ff00>3,026,000 Exp</color>
+Random reward: <color=00ff00>Rowdy Spinel</color>
+}
+
+code 30005
+{
+Exp <color=00ff00>3,026,000 Exp</color>
+Random reward: <color=00ff00>Rowdy Lazuli</color>
+}
+</cate>
+
+<cate> 5200
+code 1
+{
+[Lv. 20] Penril's Skin
+}
+
+code 2
+{
+[Lv. 20] Penril's Skin
+}
+</cate>
+
+<cate> 5201
+code 11
+{
+Requester NPC: Penril's Skin Collectors
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 20] Penril's Skin
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Penril's Skin Collectors
+
+<color=c1c1ff><font=4>Price</color></font>
+3,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+As you know, Heihaff is a famous producer of
+Penril's Skin. Because of this severely cold
+weather, Penril's Skin is in high demand,
+especially in the big cities.
+We never seem to have enough Penril's Skin to
+meet demand.
+Will you help us in collecting Penril's Skin?
+Please hunt the Penrils in Heihaff and bring back
+<color=fdb602>40 Penril's Skins</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Penril's Skin
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00>15,160 EXP (~Level 39)</color>
+<color=00ff00> 1,516 EXP (Level 40~)</color>
+
+Additional Reward
+<color=0080c0>Incar's Sign</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+Cannot continue the quest because your
+inventory is full.
+}
+
+code 200
+{
+[message]You've hunted <COUNT1>/40 Penril's skin.
+}
+
+code 201
+{
+[message]You've finished hunting for Penril's skin.
+}
+
+code 300
+{
+
+}
+
+code 1100
+{
+"Not enough space on inventory. Make room
+and come back."
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+As you know, Heihaff is a famous producer of
+Penril's Skin. Because of this severely cold
+weather, Penril's Skin is in high demand,
+especially in the big cities.
+We never seem to have enough Penril's Skin to
+meet demand.
+Will you help us in collecting Penril's Skin?
+Please hunt the Penrils in Heihaff and bring back
+<color=fdb602>40 Penril's Skins</color>.
+
+798
+EXP
+<color=00ff00><font=4>    </font>15,160 EXP (~Level 39)</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Sign</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+As you know, Heihaff is a famous producer of
+Penril's Skin. Because of this severely cold
+weather, Penril's Skin is in high demand,
+especially in the big cities.
+We never seem to have enough Penril's Skin to
+meet demand.
+Will you help us in collecting Penril's Skin?
+Please hunt the Penrils in Heihaff and bring back
+<color=fdb602>40 Penril's Skins</color>.
+
+<color=c1c1ff><font=4>Reward</color></font>
+798
+EXP
+<color=00ff00><font=4>    </font>1,516 EXP (~Level 40)</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Sign</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.20] Penril's Skin
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>15,160 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.20] Penril's Skin
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>1,516 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 15160
+Others received: <color=0080c0>Incar's Sign</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 1516
+Others received: <color=0080c0>Incar's Sign</color>
+}
+</cate>
+
+<cate> 5285
+code 1
+{
+[Lv. 24] The Intruder at the Shrine
+}
+
+code 2
+{
+[Lv. 24] The Intruder at the Shrine
+}
+</cate>
+
+<cate> 5286
+code 11
+{
+NPC Commissioner: Kata
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.24] The Intruder at the Shrine
+
+<color=c1c1ff><font=4>NPC Commissioner</font> </color>
+Kata
+
+<color=c1c1ff><font=4>Price</color></font>
+3,500 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+The number of monsters has been rapidly
+increasing through the dark hole in the shrine.
+We have been creating barriers to defend
+ourselves, but the barriers will soon be no use if
+we can't get the number of the monsters down.
+Please kill <color=fdb602>40</color> <color=fdb602>Parasites</color> and <color=fdb602>Rock Pressures</color> and
+protect the shrine.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Parasite
+<COUNT2>/40 Rock Pressure
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00>39,170 EXP (~Level 43)</color>
+<color=00ff00> 3,917 EXP (Level 44~)</color>
+
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+Cannot continue the quest because your
+inventory is full.
+}
+
+code 200
+{
+[message]You've killed <COUNT1>/40 Parasites.
+}
+
+code 201
+{
+[message]You've finished killing Parasites
+}
+
+code 202
+{
+[message]You've killed <COUNT2>/40 Rock Pressures.
+}
+
+code 203
+{
+[message]You've finished killing Rock Pressures.
+}
+
+code 204
+{
+[message]You've killed <COUNT1>/40 Parasite Decays.
+}
+
+code 205
+{
+[message]You've finished killing Parasite Decays.
+}
+
+code 206
+{
+[message]You've finished hunting for all the monsters.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+The number of monsters has been rapidly
+increasing through the dark hole in the shrine.
+We have been creating barriers to defend
+ourselves, but the barriers will soon be no use if
+we can't get the number of the monsters down.
+Please kill <color=fdb602>40</color> <color=fdb602>Parasites</color> and <color=fdb602>Rock Pressures</color> and
+protect the shrine.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>39,170 Exp</color>
+
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Sign</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward right</color> <color=fdb602>away from the NPC Commissioner.</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+The number of monsters has been rapidly
+increasing through the dark hole in the shrine.
+We have been creating barriers to defend
+ourselves, but the barriers will soon be no use if
+we can't get the number of the monsters down.
+Please kill <color=fdb602>40</color> <color=fdb602>Parasites</color> and <color=fdb602>Rock Pressures</color> and
+protect the shrine.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>3,917 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Sign</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward right</color> <color=fdb602>away from the NPC Commissioner.</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.24] The Intruder at the Shrine
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>39,170 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Sign</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.24] The Intruder at the Shrine
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>3,917 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Sign</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 39170
+Others received: <color=0080c0>Incar's Sign</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 3917
+Others received: <color=0080c0>Incar's Sign</color>
+}
+</cate>
+
+<cate> 5210
+code 1
+{
+[Lv. 39] Abductors in the Cave
+}
+
+code 2
+{
+[Lv. 39] Abductors in the Cave
+}
+</cate>
+
+<cate> 5211
+code 11
+{
+Requester NPC: Morkan
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 39] Abductors in the Cave
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Morkan
+
+<color=c1c1ff><font=4>Price</color></font>
+5,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+Recently, adventurers and tourists that are
+traveling to the Draco Desert through
+the Norak and Castor Dungeon have been getting
+abducted.
+Our garrison suspects the Valkyries are
+responsible, even though we have no evidence.
+Brave warriors, please subjugate <color=fdb602>40 Valkyries</color>
+and stop them from abducting more people.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Valkyrie
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00>58,080 EXP (~Level 58)</color>
+<color=00ff00> 5,808 EXP (Level 59~)</color>
+
+Additional Reward
+<color=0080c0>1 Incar's Sign</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've hunted <COUNT1>/ 40 Valkyries.
+}
+
+code 201
+{
+[message]You've finished hunting for Valkyries.
+}
+
+code 202
+{
+[message]You've hunted <COUNT1>/ 100 Lasputin Knights.
+}
+
+code 203
+{
+[message]You've finished hunting for Lasputin Knights.
+}
+
+code 204
+{
+[message]You've finished hunting for all the monsters.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+Recently, there have been few incidents where
+adventurers or tourists that go through Norak
+Cave and Castor Dungeon to get to Draco
+Desert have been kidnapped.
+There isn't any physical proof, but we guards
+have no doubt that these were done by non
+other than the Valkyries.
+Anyone who is willing, please kill <color=fdb602>40 Valkyries</color> to
+stop any possible innocent death
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>58,080 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you</color> <color=fdb602>can</color>
+<color=fdb602>get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+Recently, there have been few incidents where
+adventurers or tourists that go through Norak
+Cave and Castor Dungeon to get to Draco
+Desert have been kidnapped.
+There isn't any physical proof, but we guards
+have no doubt that these were done by non
+other than the Valkyries. Anyone who is willing,
+please kill <color=fdb602>40 Valkyries</color> to stop any possible
+innocent death.
+
+<color=c1c1ff>Rewards</color>
+Exp
+<color=00ff00>5,808 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+
+<color=fdb602>[The quest will be commissioned right</color>
+<color=fdb602>away when you purchase it, and you</color> <color=fdb602>can</color>
+<color=fdb602>get the reward later on the message</color>
+<color=fdb602>board of commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.39] Kidnapper in the Cave
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>58,080 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.39] Kidnapper in the Cave
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 5,808 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 58,080
+Others received: <color=0080c0>Incar's Sign</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 5,808
+Others received: <color=0080c0>Incar's Sign</color>
+}
+</cate>
+
+<cate> 5300
+code 1
+{
+[Lv. 40] Forgotten Warriors
+}
+
+code 2
+{
+[Lv. 40] Forgotten Warriors
+}
+</cate>
+
+<cate> 5301
+code 11
+{
+Requester NPC: Duncan
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 40] Forgotten Warriors
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Duncan
+
+<color=c1c1ff><font=4>Price</color></font>
+5,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+The glory of the Lasputin Knights might be
+long-forgotten, but they used to be great
+warriors before they fell and became demons like
+the other Lasputins.
+The Lasputins are all demons that were once
+Humans like us.
+I don't care what their reason was for joining the
+Devil's army...
+We can't let them kill innocent adventurers and
+tourists.
+
+Please subjugate <color=fdb602>40 Lasputin Knights</color>
+in Den of Norak.
+I'll reward you accordingly.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Lasputin Knight
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>58,080 EXP (~Level 59)</color>
+<color=00ff00> 5,808 EXP (Level 60~)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Sign</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[Message] You have subjugated Lasputin Knight
+(<COUNT1>/40).
+}
+
+code 201
+{
+[message] Congratulations, you have defeated all of the Lasputin Knights.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+You already accepted this quest; you cannot
+receive it again.
+}
+
+code 10000
+{
+The glory of the Lasputin Knights might be
+long-forgotten, but they used to be great
+warriors before they fell and became demons
+like the other Lasputins.
+The Lasputins are all demons that were once
+Humans like us.
+I don't care what their reason was for joining
+the Devil's army...
+We can't let them kill innocent adventurers and
+tourists.
+Please subjugate <color=fdb602>40 Lasputin Knights</color>.
+I'll reward you accordingly.
+
+<color=c1c1ff><font=4>Reward</color></font>
+1,322
+EXP
+<color=00ff00><font=4>    </font>58,080 EXP</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Sign</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color>
+you can claim your reward at the
+<color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+The glory of the Lasputin Knights might be
+long-forgotten, but they used to be great
+warriors before they fell and became demons
+like the other Lasputins.
+The Lasputins are all demons that were once
+Humans like us.
+I don't care what their reason was for joining
+the Devil's army...
+We can't let them kill innocent adventurers and
+tourists.
+Please subjugate <color=fdb602>40 Lasputin Knights</color>.
+I'll reward you accordingly.
+
+<color=c1c1ff><font=4>Reward</color></font>
+1,322
+EXP
+<color=00ff00><font=4>    </font>5,808 EXP</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Sign</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your
+reward at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.40] The Forgotten Warriors
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>58,080</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.40] The Forgotten Warriors
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>5,808</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+58,080 EXP, <color=0080c0>1 Incar's Sign, and 1 Redemption</color>
+<color=0080c0>Seed</color>.
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+5,808 EXP, <color=0080c0>1 Incar's Sign, and 1 Redemption</color>
+<color=0080c0>Seed</color>.
+}
+</cate>
+
+<cate> 5310
+code 1
+{
+[Lv. 40] The Avaricious Priests
+}
+
+code 2
+{
+[Lv. 40] The Avaricious Priests
+}
+</cate>
+
+<cate> 5311
+code 11
+{
+Requester NPC: ??
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.40] The Avaricious Priests
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+??
+
+<color=c1c1ff><font=4>Price</color></font>
+5,500 DIL
+
+<color=c1c1ff><font=4>Details of Request</color></font>
+Lasputin Sorcerers used to be
+high priests of the Incar Order. They failed to
+resist the temptation of avarice, joined the Devil
+Karon from the Otherworld, and betrayed the
+Holy Order. The Order didn't let them go without
+a fight during which my father, a faithful guardian
+of the Order, was sacrificed.
+I'll never forgive those damned demons.
+Someone please avenge my father by defeating
+the <color=fdb602>Lasputin Sorcerers</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/30 Lasputin Sorcerer
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>61,800 (Level 59 and lower)</color>
+<color=00ff00> 6,180 (Level 60 and higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[message] You have defeated <COUNT1>/30 Lasputin Sorcerers.
+}
+
+code 201
+{
+[message] Congratulations, you have defeated all of the Lasputin Sorcerers.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+Lasputin Sorcerers used to be
+high priests of the Incar Order. They failed to
+resist the temptation of avarice, joined the Devil
+Karon from the Otherworld, and betrayed the
+Holy Order. The Order didn't let them go without
+a fight during which my father, a faithful
+guardian of the Order, was sacrificed.
+I'll never forgive those damned demons.
+Someone please avenge my father by defeating
+the <color=fdb602>Lasputin Sorcerers</color>.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>61,800</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+Lasputin Sorcerers used to be
+high priests of the Incar Order. They failed to
+resist the temptation of avarice, joined the Devil
+Karon from the Otherworld, and betrayed the
+Holy Order. The Order didn't let them go without
+a fight during which my father, a faithful
+guardian of the Order, was sacrificed.
+I'll never forgive those damned demons.
+Someone please avenge my father by defeating
+the <color=fdb602>Lasputin Sorcerers</color>.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>6,180</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your</color>
+<color=fdb602>reward.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.40] The Avaricious Priests
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>61,800</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.40] The Avaricious Priests
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>6,180</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=0080c0>Incar's Sign</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=0080c0>Incar's Sign</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5315
+code 1
+{
+[Lv. 40] The Lava-Born Golem
+}
+
+code 2
+{
+[Lv. 40] The Lava-Born Golem
+}
+</cate>
+
+<cate> 5316
+code 11
+{
+Requester NPC: Woody
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.40] The Lava-Born Golem
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Woody
+
+<color=c1c1ff><font=4>Price</color></font>
+5,500 DIL
+
+<color=c1c1ff><font=4>Details of Request</color></font>
+I'm Woody, a guard of the Den of Norak. Being a
+guard is challenging both physically and mentally,
+but I'm willing and ready to fight for the peace of
+Trieste. We Guards of the Den of Norak, however,
+must admit that a mysterious creature, <color=fdb602>Algol</color>,
+is too much for us to handle. There's no way we
+can stand up to size, strength, and stamina.
+Warriors, we need your help to subjugate this
+monster that was born from lava.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have defeated <COUNT1>/40 Algols.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>82,400 (Level 59 and lower)</color>
+<color=00ff00> 8,240 (Level 60 and higher)</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[message] You have defeated <COUNT1>/40 Algols.
+}
+
+code 201
+{
+[message] Congratulations, you have eliminated all of the Algols.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+I'm Woody,
+a guard of the Den of Norak. Being a guard is
+challenging both physically and mentally, but
+I'm willing and ready to fight for the peace of
+Trieste.
+We Guards of the Den of Norak, however, must
+admit that a mysterious creature, <color=fdb602>Algol</color>, is too
+much for us to handle. There's no way we can
+stand up to size, strength, and stamina.
+Warriors, we need your help to subjugate this
+monster that was born from lava.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>82,400</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+I'm Woody,
+a guard of the Den of Norak. Being a guard is
+challenging both physically and mentally, but I'm
+willing and ready to fight for the peace of
+Trieste. We Guards of the Den of Norak,
+however, must admit that a mysterious
+creature,  <color=fdb602>Algol</color>, is too much for us to handle.
+There's no  way we can stand up to size,
+strength, and stamina. Warriors, we need your
+help to subjugate this monster that was born
+from lava.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>8,240</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.40] The Lava-Born Golem
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>82,400</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.40] The Lava-Born Golem
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>8,240</color>
+
+Additional Reward
+<color=ffcc00> </color><color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=0080c0>Incar's Sign </color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5215
+code 1
+{
+[Lv. 27] Praus in the Shrine
+}
+
+code 2
+{
+[Lv. 27] Praus in the Shrine
+}
+</cate>
+
+<cate> 5216
+code 11
+{
+NPC Commissioner: Kata
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.27] Praus in the Shrine
+
+<color=c1c1ff><font=4>NPC Commissioner</font> </color>
+Kata
+
+<color=c1c1ff><font=4>Price</font> </color>
+3,500 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+There has been an incident where the priest in
+charge of killing Prauses has been killed.
+The Prauses are more violent and stronger
+than we thought. Now, the shrine is calling for all
+warriors that visit here to kill those Prauses.
+Whoever does that deed will be praised for his
+bravery.<font=4> </font>
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/80 Praus
+
+<color=c1c1ff><font=4>Reward</color></font>
+Avd. Points<font=4> </font>
+<color=00ff00><font=4>    </font>1,150 Points</color>
+
+EXP
+<color=00ff00>48,000 EXP (46 Level or lower)</color>
+<color=00ff00> 48,00 EXP (47 Level or higher)</color>
+
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've hunted <COUNT1>/80 Prauses.
+}
+
+code 201
+{
+[message]You've finished hunting for Prauses.
+}
+
+code 202
+{
+[message]You've hunted <COUNT1>/80 Praus Rudes.
+}
+
+code 203
+{
+[message]You've finished hunting for Praus Rudes.
+}
+
+code 204
+{
+[message]You've finished hunting for all the monsters.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+Recently one of our shrine priests has been
+brutally murdered
+by Pruauses.
+Brave warriors, we need your help to
+expel the heinous Prauses.
+We'll appreciate your bravery and friendship.
+
+<color=c1c1ff><font=4>Reward</color></font>
+1,150
+EXP
+<color=00ff00><font=4>    </font>48,000 EXP (~Level 46)</color>
+<color=00ff00>4,800 EXP (Level 47~)</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Sign</color>
+
+<color=fdb602>[This quest immediately activates upon</color>
+<color=fdb602>purchase.</color> <color=fdb602>When it is completed,</color> <color=fdb602>you can claim</color>
+<color=fdb602>your reward </color> <color=fdb602>from the Commission Center NPC.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+One of our shrine priests was
+brutally murdered by Prauses recently.
+Brave warriors, we need your help to
+expel these heinous Prauses and avenge one of
+our brethren.
+We appreciate your bravery and hope that
+you can help our brother rest in peace.
+
+<color=c1c1ff><font=4>Reward</color></font>
+1,150
+EXP
+<color=00ff00><font=4>    </font>48,000 EXP (~Level 46)</color>
+<color=00ff00>    4,800 EXP (Level 47~)</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Sign</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Praus in the Shrine
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>48,000 Exp (~Level 46)</color>
+Other Rewards
+<color=0080c0>Incar's Sign</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+Praus in the Shrine
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<font=4>Exp</font>
+<color=00ff00><font=4>4,800 EXP (Level 47~)</color></font>
+<font=4>Other Rewards</font>
+<color=0080c0><font=4>Incar's Sign</color></font>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 48000
+Others received: <color=0080c0>Incar's Sign</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 4800
+Others received: <color=0080c0>Incar's Sign</color>
+}
+</cate>
+
+<cate> 5230
+code 1
+{
+[Lv. 54] Reptile in the Desert
+}
+
+code 2
+{
+[Lv. 54] Reptile in the Desert
+}
+</cate>
+
+<cate> 5231
+code 11
+{
+NPC Commissioner: Winfred Sharper
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.54] Reptile in the Desert
+
+<color=c1c1ff><font=4>NPC Commissioner</font> </color>
+Winfred Sharper
+
+<color=c1c1ff><font=4>Price</color></font>
+8,500 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+Recently, the number of Atars in Draco
+Desert has multiplied to a great number where we
+no longer could sit and watch them. Whoever can
+put these monsters under control will be greatly
+rewarded by our knight clan.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Atar
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>
+<color=00ff00>260,640 Exp(73 level or lower)</color>
+<color=00ff00> 26,064 Exp(74 Level or higher)</color>
+
+Other Rewards <color=00ff00> </color>
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've hunted <COUNT1>/40 Atars.
+}
+
+code 201
+{
+[message]You've finished hunting for Atars.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+Recently, the number of Atars in Draco Desert
+has multiplied to a great number where we no
+longer could sit and watch them.
+Whoever can put these monsters under control
+will be greatly rewarded by our knight clan.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+
+Exp
+<color=00ff00><font=4> </font>260,640 Exp</color>
+
+Other Rewards <color=00ff00> </color>
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+Recently, the number of Atars in Draco Desert
+has multiplied to a great number where we no
+longer could sit and watch them.
+Whoever can put these monsters under control
+will be greatly rewarded by our knight clan.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>26,064 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.54] Reptile in the Desert
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00><font=4> </font>260,640 Exp</color>
+
+Other Rewards <color=00ff00> </color>
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.54] Reptile in the Desert
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>26,064 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 260,640
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 26,064
+Others received: <color=0080c0>Incar's Medal</color>
+}
+</cate>
+
+<cate> 5320
+code 1
+{
+[Lv. 54] The Predators of the Golden Desert
+}
+
+code 2
+{
+[Lv. 54] The Predators of the Golden Desert
+}
+</cate>
+
+<cate> 5321
+code 11
+{
+Requester NPC: Hamon
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.54] The Predators of the Golden Desert
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Hamon
+
+<color=c1c1ff><font=4>Price</color></font>
+8,500 DIL
+
+<color=c1c1ff><font=4>Details of Request</color></font>
+Situated near an oasis in the Draco Desert, our
+village flourished with the blessing of  Earth
+Goddess Seize. Well, that was before those
+predators, <color=fdb602>Tootsies</color>, appeared. Since those damn
+insects have arrived, countless young men lost
+their lives, and our village became completely
+devastated. I can no longer just sit and watch
+this. Please someone exterminate the evil <color=fdb602>Tootsies</color>.
+I will repay you generously for your work.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have defeated <COUNT1>/40 Tootsies.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>260,640 (Level 73 and lower)</color>
+<color=00ff00> 26,064 (Level 74 and higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[message] You have defeated <COUNT1>/40 Tootsies.
+}
+
+code 201
+{
+[message] Congratulations, you have eliminated all of the Tootsies.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+Situated near an oasis in the Draco Desert,
+our village flourished with the blessing of  Earth
+Goddess Seize. Well, that was before those
+predators, <color=fdb602>Tootsies</color>, appeared.
+Since those damn insects have arrived,
+countless young men lost their lives,
+and our village became completely devastated.
+I can no longer just sit and watch this.
+Please someone exterminate the evil <color=fdb602>Tootsies</color>.
+I will repay you generously for your work.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>260,640</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+Situated near an oasis in the Draco Desert,
+our village flourished with the blessing of  Earth
+Goddess Seize.
+Well, that was before those predators,
+<color=fdb602>Tootsies</color>, appeared.
+Since those damn insects have arrived,
+countless young men lost their lives, and our
+village became completely devastated.
+I can no longer just sit and watch this.
+Please someone exterminate the evil <color=fdb602>Tootsies</color>.
+I will repay you generously for your work.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>26,064</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.67] The Predators of the Golden Desert
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>260,064</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.67] The Predators of the Golden Desert
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>26,064</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5235
+code 1
+{
+[Lv. 56] Gomeisa Subjugation
+}
+
+code 2
+{
+[Lv. 56] Gomeisa Subjugation
+}
+</cate>
+
+<cate> 5236
+code 11
+{
+NPC Commissioner: Homonaim
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.56] Gomeisa Subjugation
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Horonaim
+
+<color=c1c1ff><font=4>Price</color></font>
+11,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+A group of travelers was massacred
+in Draco Desert, and we suspect Gomeisas
+are responsible for their deaths. Please defeat
+the Gomeisas to keep them from killing any more
+travelers in the desert.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Gomeisa
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00>339,560 EXP (~ 75 Level)</color>
+<color=00ff00> 33,956 EXP (Level 76 ~)</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[message]Cannot possess any more DIL.
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've hunted <COUNT1>/40 Gomeisas.
+}
+
+code 201
+{
+[message]You've finished hunting the Gomeisas.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+A group of travelers was massacred
+in Draco Desert, and we suspect Gomeisas
+are responsible for their deaths. Please defeat
+the Gomeisas to keep them from killing any more
+travelers in the desert.
+
+<color=c1c1ff><font=4>Reward</color></font>
+1,782
+EXP
+<color=00ff00> 339,560 EXP</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+A group of travelers was massacred
+in Draco Desert, and we suspect Gomeisas
+are responsible for their deaths. Please defeat
+the Gomeisas to keep them from killing any more
+travelers in the desert.
+
+<color=c1c1ff><font=4>Reward</color></font>
+1,782
+EXP
+<color=00ff00><font=4>    </font>33,956 EXP</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.70] Killing the Gomeisas
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>339,560 Exp</color>
+
+Other Rewards
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.56] Killing the Gomeisas
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00><font=4> </font>33,956 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+339,560 EXP, <color=0080c0>1 Incar's Medal, and 1 Redemption</color>
+<color=0080c0></color> <color=0080c0>Seed</color>.
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+33,956 EXP, <color=0080c0>1 Incar's Medal, and 1 Redemption </color>
+<color=0080c0>Seed</color>.
+}
+</cate>
+
+<cate> 5240
+code 1
+{
+[Lv. 56] Ingredient for Healing Potion
+}
+
+code 2
+{
+[Lv. 56] Ingredient for Healing Potion
+}
+</cate>
+
+<cate> 5241
+code 11
+{
+NPC Commissioner: Guila
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.56] Ingredient for Healing Potion
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Guila
+
+<color=c1c1ff><font=4>Price</color></font>
+11,000 DIL
+
+<color=c1c1ff>Details</color>
+There are many people that have been
+wounded by monsters at Draco Desert recently.
+We are doing the best to cure these people, but
+we do not have the antidote. We have to watch
+these people slowly die in pain.
+According to Smaraim, Syph's Eyes can be an
+important ingredient. Please collect them for me.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/20 Syph's Eye
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,932 Avd. Points</color>
+
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>352,620 EXP (75 Level or lower)</color>
+<color=00ff00> 35,262 EXP (76 Level or higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've collected <COUNT1>/20 Syph's Eyes.
+}
+
+code 201
+{
+[message]You've finished collecting Syph's Eyes.
+}
+
+code 300
+{
+[message]You do not have enough Syph's Eyes.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+" There are many people that have been
+wounded by monsters at Draco Desert recently.
+We are doing the best to cure these people, but
+we do not have the antidote. We have to watch
+these people slowly die in pain.
+According to Smaraim, Syph's Eyes can be an
+important ingredient. Please collect them for me.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>352,620 Exp</color>
+
+Other Rewards <color=00ff00> </color>
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+" There are many people that have been
+wounded by monsters at Draco Desert recently.
+We are doing the best to cure these people, but
+we do not have the antidote. We have to watch
+these people slowly die in pain.
+According to Smaraim, Syph's Eyes can be an
+important ingredient. Please collect them for me.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>35,262 Exp</color> Other Rewards
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.56] Ingredient for Healing Potion
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>352,620 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.56] Ingredient for Healing Potion
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>35,262 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 352,620
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 35,262
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5225
+code 1
+{
+[Lv. 45] Hurdle Clay Horn
+}
+
+code 2
+{
+[Lv. 45] Hurdle Clay Horn
+}
+</cate>
+
+<cate> 5226
+code 11
+{
+Requester NPC: Unknown
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 45] Hurdle Clay Horn
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Unknown
+
+<color=c1c1ff><font=4>Price</color></font>
+2,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+<color=00ff00>*Urgent: Hurdle Clay Horns*</color>
+
+I have a reason for collecting
+<color=00ff00>20 Hurdle Clay Horns</color>.
+Anyone that brings me.
+the amount of Hurdle Clays
+will be rewarded greatly. Don't worry,
+these horns won't be used for any illegal activity.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/20 Clay's Horn
+
+<color=c1c1ff><font=4>Reward</color></font>
+<font=4>EXP</font>
+<color=00ff00><font=4>    </font>117,800 EXP (~Level 64)</color>
+<color=00ff00>    117,80 EXP (Level 65~)</color>
+}
+
+code 50
+{
+[message]Cannot possess any more DIL.
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message] Collected Hurdle Clay Horns (<COUNT1>/20).
+}
+
+code 201
+{
+[Message] Congratulations, you have collected all
+the Hurdle Clay Horns.
+}
+
+code 300
+{
+[Message] You do not have enough Hurdle Clay
+Horns.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=00ff00>*Urgent: Hurdle Clay Horns*</color>
+
+I have a reason for collecting
+<color=00ff00>20 Hurdle Clay Horns</color>.
+Anyone that brings me.
+the amount of Hurdle Clays
+will be rewarded greatly. Don't worry,
+these horns won't be used for any illegal
+activity.
+
+<color=c1c1ff><font=4>Reward</color></font>
+1,435
+EXP
+<color=00ff00><font=4>    </font>117,800 EXP</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed, </color>you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+<color=00ff00>*Urgent: Hurdle Clay Horns*</color>
+
+I have a reason for collecting
+<color=00ff00>20 Hurdle Clay Horns</color>.
+Anyone that brings me.
+the amount of Hurdle Clays
+will be rewarded greatly. Don't worry,
+these horns won't be used for any illegal
+activity.
+
+<color=c1c1ff><font=4>Reward</color></font>
+1,435
+EXP
+<color=00ff00><font=4>    </font>11,780 EXP</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 45] Hurdle Clay Horn
+
+<color=c1c1ff><font=4>Reward</color></font>
+117,800<font=4></font>
+EXP
+<color=00ff00><font=4>    </font>117,800 EXP</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 45] Hurdle Clay Horn
+
+<color=c1c1ff><font=4>Reward</color></font>
+11,780<font=4></font>
+EXP
+<color=00ff00><font=4>    </font>11,780 EXP</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 117,800
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 11,780
+}
+</cate>
+
+<cate> 5305
+code 1
+{
+[Lv. 59] The Hunters of the Tribe
+}
+
+code 2
+{
+[Lv. 59] The Hunters of the Tribe
+}
+</cate>
+
+<cate> 5306
+code 11
+{
+Requester NPC: Chase
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.59] The Hunters of the Tribe
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Alvin
+
+<color=c1c1ff><font=4>Price</color></font>
+6,500 DIL
+
+<color=c1c1ff><font=4>Details of Request</color></font>
+The Lasputins hide out in the 2nd Level of Castor
+Cave, threatening the safety of adventurers.
+Adventurers aren't the only ones harassed by
+the demons:
+Ms. Barthol's shop was heavily damaged by them
+just a while ago. Someone please take care of
+<color=fdb602>80 Lasputin Hunters</color> and stop them from inflicting
+further damage.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have defeated <COUNT1>/80 Lasputin </color>
+<color=fdb602>Hunters.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>314,870 (Level 79 and lower)</color>
+<color=00ff00> 31,487 (Level 80 and higher)</color>
+
+Additional Reward
+<color=00ff00> </color><color=ffff00>65,000 DIL</color>
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[message] You have defeated <COUNT1>/80 Lasputin Hunters.
+}
+
+code 201
+{
+[message] Congratulations, you have defeated all of the Lasputin Hunters.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+The Lasputins hide out in the 2nd Level of
+Castor Cave, threatening the safety of
+adventurers. Adventurers aren't the only ones
+harassed by the demons:
+Ms. Barthol's shop was heavily damaged by
+them just a while ago. Someone please take
+care of <color=fdb602>80 Lasputin Hunters</color>
+and stop them from inflicting further damage.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>314,870</color>
+
+Additional Reward
+<color=00ff00> </color><color=ffff00>65,000 DIL</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+The Lasputins hide out in the 2nd Level of
+Castor Cave, threatening the safety of
+adventurers. Adventurers aren't the only ones
+harassed by the demons:
+Ms. Barthol's shop was heavily damaged by
+them just a while ago. Someone please take
+care of <color=fdb602>80 Lasputin Hunters</color>
+and stop them from inflicting further damage.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>31,487</color>
+
+Additional Reward
+<color=00ff00> </color><color=ffff00>65,000 DIL</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.59] The Hunters of the Tribe
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>314,870</color>
+
+Additional Reward
+<color=00ff00> </color><color=ffff00>65,000 DIL</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.59] The Hunters of the Tribe
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>31,487</color>
+
+Additional Reward
+<color=00ff00> </color><color=ffff00>65,000 DIL</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=ffcc00>65,000 DIL</color> have been received.
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=ffcc00>65,000 DIL</color> have been received.
+}
+</cate>
+
+<cate> 5245
+code 1
+{
+[Lv. 61] Laker Hunting
+}
+
+code 2
+{
+[Lv. 61] Laker Hunting
+}
+</cate>
+
+<cate> 5246
+code 11
+{
+NPC Commissioner: Coerth
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 61] Laker Hunting
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Koerth
+
+<color=c1c1ff><font=4>Price</color></font>
+17,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+Loa Castle is holding a hunting tournament to
+motivate the castle soldiers and train new
+warriors. The winners of this tournament will be
+rewarded with a large sum of money.
+We encourage everyone to participate.
+If you'd like to join the tournament,
+hunt Lakers and Leader Lakers,
+and then bring <color=fdb602>Laker's Whole Fangs</color>
+as proof of their defeat.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/30 Laker's Whole Fang
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00>475,440 EXP (~Level 80)</color>
+<color=00ff00> 47,544 EXP (Level 81~)</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've collected <COUNT1>/30 Laker's whole fangs.
+}
+
+code 201
+{
+[messageYou've finished collecting Laker's whole
+fangs.
+}
+
+code 300
+{
+[message]You do not have enough of Laker's whole fangs.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+This month in Loa Castle, we have decided to
+open a hunting contest to encourage the
+soldiers and discover the hidden warriors that
+wish to participate in Dekaron. A large amount
+of prize money awaits the winner.
+The contest will be this: participant has to hunt
+Lakers and bring <color=fdb602>Laker's whole fang</color> as a proof.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>475,440 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll participate.
+}
+
+code 10002
+{
+I won't participate.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+You're in this contest too?
+Well I guess it's better to have more
+competitors! Let's give our best shot!
+}
+
+code 11001
+{
+Sure.
+}
+
+code 15000
+{
+This month in Loa Castle, we have decided to
+open a hunting contest to encourage the
+soldiers and discover the hidden warriors that
+wish to participate in Dekaron. A large amount
+of prize money awaits the winner.
+The contest will be this: participant has to hunt
+Lakers and bring <color=fdb602>Laker's whole fang</color> as a proof.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>47,544 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.61] Lakers Hunting
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>475,440 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 61] Laker Hunting
+
+<color=c1c1ff><font=4>Reward</color></font>
+47,544<font=4></font>
+EXP
+<color=00ff00><font=4>    </font>47,544 EXP</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+475,440 EXP, <color=0080c0>1 Incar's Medal and 1 Redemption </color>
+<color=0080c0>Seed</color>.
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+47,544 EXP, <color=0080c0>1 Incar's Medal and 1 Redemption </color>
+<color=0080c0>Seed</color>.
+}
+</cate>
+
+<cate> 5325
+code 1
+{
+[Lv. 61] How to Save the Guards from the Insects
+}
+
+code 2
+{
+[Lv. 61] How to Save the Guards from the Insects
+}
+</cate>
+
+<cate> 5326
+code 11
+{
+Requester NPC: Lorca
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.61] How to Save the Guards from the Insects
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Lorca
+
+<color=c1c1ff><font=4>Price</color></font>
+17,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+Do you know the insects called Giant Bees?
+They were mutated by the otherworldly
+contamination that befell Trieste. I know they're
+not the only monsters we have to deal with,
+but I'm always surrounded by them!
+Did you know  their poison can even kill elephants?
+I've been lucky not to get stung by them yet,
+but I'm not going to wait until they finally get me.
+Please get rid of the <color=fdb602>Giant Bees and Queen Giant </color>
+<color=fdb602>Bees</color> from this land so that I can sleep more
+peacefully at night.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Giant Bee 2 Types
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4>    </font>509,400 EXP (~Level 80)</color>
+<color=00ff00>50,940 EXP (Level 81~)</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[Message] Subjugated Giant Bee/Queen Giant
+Bees (<COUNT1>/40).
+}
+
+code 201
+{
+[Message] Congratulations, you subjugated all
+the Giant Bees and Queen Giant Bees.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+Do you know the insects called Giant Bees?
+They were mutated by the otherworldly
+contamination that befell Trieste. I know they're
+not the only monsters we have to deal with,
+but I'm always surrounded by them!
+Did you know  their poison can even kill
+elephants? I've been lucky not to get stung by
+them yet, but I'm not going to wait until they
+finally get me. Please get rid of the <color=fdb602>Giant Bees</color>
+<color=fdb602>and Queen Giant </color> <color=fdb602>Bees</color> from this land so that I
+can sleep more peacefully at night.
+
+<color=c1c1ff><font=4>Reward</color></font>
+2,384
+EXP
+<color=00ff00><font=4>    </font>509,400 EXP</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+Do you know the insects called Giant Bees?
+They were mutated by the otherworldly
+contamination that befell Trieste. I know they're
+not the only monsters we have to deal with,
+but I'm always surrounded by them!
+Did you know  their poison can even kill
+elephants? I've been lucky not to get stung by
+them yet, but I'm not going to wait until they
+finally get me. Please get rid of the <color=fdb602>Giant Bees</color>
+<color=fdb602>and Queen Giant </color> <color=fdb602>Bees</color> from this land so that I
+can sleep more peacefully at night.
+
+<color=c1c1ff><font=4>Reward</color></font>
+2,384
+EXP
+<color=00ff00><font=4>    </font>50,940 EXP</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.61] Saving the Guard from the Insects
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>509,400</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.61] Saving the Guard from the Insects
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>50,940</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5295
+code 1
+{
+[Lv. 65] Mammothbee Hunting Tournament
+}
+
+code 2
+{
+[Lv. 65] Mammothbee Hunting Tournament
+}
+</cate>
+
+<cate> 5296
+code 11
+{
+NPC Commissioner: Berks
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 65] Mammothbee Hunting Tournament
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Berks
+
+<color=c1c1ff><font=4>Price</color></font>
+25,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+As you know, Loa Castle held a Laker hunting
+tournament a little while ago. We here in Braiken
+Castle have worked together with Loa Castle to
+resist against the Otherworld for half a century,
+and so we see them as staunch allies and friendly
+rivals.
+Since Loa Castle set such a good example, we also
+want to hold our hunting tournament to train our
+soldiers.
+We're offering greater rewards than the Loa
+Castle tournament, and everyone is encouraged
+to participate. If you'd like to join the tournament,
+hunt Mammothbees in Avalon Island and bring
+back <color=fdb602>Mammothbee's Wing Pieces</color> as proof of their
+defeat.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/50 Mammothbee's Wing Pieces
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4>    </font>746,900 EXP (~Level 84)</color>
+<color=00ff00> 74,690 EXP (Level 85~)</color>
+
+Additional Reward
+<color=00ff00>     </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[message]Cannot possess any more DIL.
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've collected <COUNT1>/50 Mammothbee's wing pieces.
+}
+
+code 201
+{
+[message]You've finished collecting Mammothbee's wing pieces.
+}
+
+code 300
+{
+[message]You do not have enough of Mammothbee's wing pieces.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+You should all know that There was a Lakers
+hunting contest at Loa Castle not too long ago.
+We Braiken Castle, which has been the final
+defense line against the Hades for about a half
+of century, cannot lose to Loa! We will also have
+a hunting contest. We will have prizes bigger
+than Loa, so everyone is welcome to participate.
+We are going to hunt the Mammothbees at
+Avalon Island. After hunting Mammothbees,
+bring back <color=fdb602>Mammothbee's wing pieces</color> as a proof
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>746,900 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll participate.
+}
+
+code 10002
+{
+I won't participate.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+You're in this contest too?
+Well I guess it's better to have more
+competitors! Let's give our best shot!
+}
+
+code 11001
+{
+Alright.
+}
+
+code 15000
+{
+You should all know that There was a Lakers
+hunting contest at Loa Castle not too long ago.
+We Braiken Castle, which has been the final
+defense line against the Hades for about a half
+of century, cannot lose to Loa! We will also have
+a hunting contest.
+We will have prizes bigger than Loa, so
+everyone is welcome to participate. We are
+going to hunt the Mammothbees at Avalon
+Island. After hunting Mammothbees, bring back
+<color=fdb602>Mammothbee's wing pieces</color> as a proof.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>74,690 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.65] Mammothbee Hunting Contest
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>746,900 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.65] Mammothbee Hunting Contest
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>74,690 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 746,900
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 74,690
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5330
+code 1
+{
+[Lv. 68] Treguard Hunting
+}
+
+code 2
+{
+[Lv. 68] Treguard Hunting
+}
+</cate>
+
+<cate> 5331
+code 11
+{
+Requester NPC: Judene
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.68] Treguard Hunting
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Judene
+
+<color=c1c1ff><font=4>Price</color></font>
+25,000 DIL
+
+<color=c1c1ff><font=4>Details of Request</color></font>
+A group of our guards went missing while
+gathering natural resources on Avalon Island.
+It turns out that they were killed by Treguards
+that shoot deadly poison.
+They were once humans, but they've mutated
+into monsters because of the otherworldly
+contamination.
+Please eliminate the <color=fdb602>Treguards</color> from the Avalon
+Island.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have defeated<COUNT1>/40 Treguards.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>778,360 (Level 87 and lower)</color>
+<color=00ff00> 77,836 (Level 88 and higher)</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[message] You have defeated <COUNT1>/40 Treguards.
+}
+
+code 201
+{
+[message] Congratulations, you have eliminated all of the Treguards.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+A group of our guards went missing while
+gathering natural resources on Avalon Island.
+It turns out that they were killed by Treguards
+that shoot deadly poison.
+They were once humans, but they've mutated
+into monsters because of the otherworldly
+contamination.
+Please eliminate the <color=fdb602>Treguards</color> from the Avalon
+Island.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>778,360</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon</color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it,</color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your</color>
+<color=fdb602>reward.]</color>
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+A group of our guards went missing while
+gathering natural resources on Avalon Island.
+It turns out that they were killed by Treguards
+that shoot deadly poison.
+They were once humans, but they've mutated
+ into monsters because of the otherworldly
+contamination.
+Please eliminate the <color=fdb602>Treguards</color> from the Avalon
+Island.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>77,836</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your</color>
+<color=fdb602> reward.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.68] Treguard Hunting
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>778,360</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.68] Treguard Hunting
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>77,836</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5360
+code 1
+{
+[Lv. 69] Gielogun Lord Hunt
+}
+
+code 2
+{
+[Lv. 69] Gielogun Lord Hunt
+}
+</cate>
+
+<cate> 5361
+code 11
+{
+Requester NPC: Gielogun Force
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 69] Gielogun Lord Hunt
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Gielogun Force
+
+<color=c1c1ff><font=4>Price</color></font>
+27,500 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+We haven't heard from our quartermaster unit
+that was procuring supplies at Avalon Island.
+According to our investigation, they were
+eliminated by Gielogun Lords and all of our supplies
+have been robbed. Please avenge our comrades
+and defeat those <color=fdb602>Gielogun Lords</color> for us.
+You can keep our supplies for yourself as long as
+you take care of the enemy.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/40 Gielogun Lord
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00>778,360 EXP (~ Level 88)</color>
+<color=00ff00> 77,836 EXP (Level 89 ~)</color>
+
+Additional Reward
+<color=00ff00>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[Message] You can only accept up to 15 quests
+from Commission Centers.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] You have subjugated Gielogun Lord
+(<COUNT1>/40).
+}
+
+code 201
+{
+[Message] Congratulations, you subjugated all
+the Gielogun Lords.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make some room first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[Message] You already accepted this quest; you
+cannot accept it again.
+}
+
+code 10000
+{
+We haven't heard from our quartermaster unit
+that was procuring supplies at Avalon Island.
+According to our investigation, they were
+eliminated by Gielogun Lords and all of our
+supplies have been robbed. Please avenge our
+comrades and defeat those <color=fdb602>Gielogun Lords</color> for
+us.
+
+<color=c1c1ff><font=4>Reward</color></font>
+3,060
+EXP
+<color=00ff00><font=4>    </font>778,360 EXP</color>
+
+Additional Reward
+<color=00ff00>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[Message] You have declined the quest.
+}
+
+code 11000
+{
+We haven't heard from our quartermaster unit
+that was procuring supplies at Avalon Island.
+According to our investigation, they were
+eliminated by Gielogun Lords and all of our
+supplies have been robbed. Please avenge our
+comrades and defeat those <color=fdb602>Gielogun Lords</color> for
+us.
+
+<color=c1c1ff><font=4>Reward</color></font>
+3,060
+EXP
+<color=00ff00><font=4>    </font>77,836 EXP</color>
+
+Additional Reward
+<color=00ff00>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 69] Gielogun Lord Hunt
+
+<color=c1c1ff><font=4>Reward</color></font>
+778,360<font=4></font>
+EXP
+<color=00ff00><font=4>    </font>778,360 EXP</color>
+
+Additional Reward
+<color=00ff00>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 69] Gielogun Lord Hunt
+
+<color=c1c1ff><font=4>Reward</color></font>
+77,836<font=4></font>
+EXP
+<color=00ff00><font=4>    </font>77,836 EXP</color>
+
+Additional Reward
+<color=00ff00>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+778,360 EXP, <color=0080ff>1 Incar's Medal, and 1 Redemption</color>
+<color=0080ff></color> <color=0080ff>Seed</color>.
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+77,836 EXP, <color=0080ff>1 Incar's Medal, and 1 Redemption </color>
+<color=0080ff>Seed</color>..
+}
+</cate>
+
+<cate> 5335
+code 1
+{
+[Lv. 69] Flow Hunting
+}
+
+code 2
+{
+[Lv. 69] Flow Hunting
+}
+</cate>
+
+<cate> 5336
+code 11
+{
+Requester NPC: Judene
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.69] Flow Hunting
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Judene
+
+<color=c1c1ff><font=4>Price</color></font>
+27,500 DIL
+
+<color=c1c1ff><font=4>Details of Request</color></font>
+The number of monsters on Avalon Island has
+been rapidly multiplying.
+Among them, a monster called <color=fdb602>Flow</color> is the most
+troublesome:
+they've ambushed fishermen and hunters,
+resulting in countless complaints from the citizens.
+Please enter Avalon Island and subjugate <color=fdb602>40 Flows</color>.
+I shall reward you accordingly.
+<font=4> </font>
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have defeated <COUNT1>/40 Flows.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00>835,200 (Level 88 and lower)</color>
+<color=00ff00> 83,520 (Level 89 and higher)</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[message] You have defeated <COUNT1>/40 Flows.
+}
+
+code 201
+{
+[message] Congratulations, you have eliminated all of the Flows.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+The number of monsters on
+Avalon Island has been rapidly multiplying.
+Among them, a monster called <color=fdb602>Flow</color> is the most
+troublesome:
+they've ambushed fishermen and hunters,
+resulting in countless complaints from the
+citizens. Please enter Avalon Island and
+subjugate <color=fdb602>80 Flows</color>. I shall reward you
+accordingly.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>835,200</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+The number of monsters on
+Avalon Island has been rapidly multiplying.
+Among them, a monster called <color=fdb602>Flow</color> is the most
+troublesome:
+they've ambushed fishermen and hunters,
+resulting in countless complaints from the
+citizens. Please enter Avalon Island and
+subjugate <color=fdb602>80 Flows</color>. I shall reward you
+accordingly.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>83,520</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.69] Flow Hunting
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>835,200</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.69] Flow Hunting
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>83,520</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5340
+code 1
+{
+[Lv. 71] Desayer Hunting
+}
+
+code 2
+{
+[Lv. 71] Desayer Hunting
+}
+</cate>
+
+<cate> 5341
+code 11
+{
+Requester NPC: Judene
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.71] Desayer Hunting
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Judene
+
+<color=c1c1ff><font=4>Price</color></font>
+30,000 DIL
+
+<color=c1c1ff><font=4>Details of Request</color></font>
+Otherworldly monsters have recently appeared
+on  Avalon Island, wrecking the ships heading to
+Requies Beach.
+Those monsters, strangely enough,
+resemble pirates.
+Please eliminate <color=fdb602>Desayers </color>on Avalon Island.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have defeated <COUNT1>/40 Desayers.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>864,780 (Level 90 and lower)</color>
+<color=00ff00> 86,478 (Level 91 and higher)</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[message] You have defeated<COUNT1>/40 Desayers.
+}
+
+code 201
+{
+[message] Congratulations, you have defeated all of the Desayers.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+Otherworldly monsters have recently appeared
+on  Avalon Island, wrecking the ships heading to
+Requies Beach.
+Those monsters, strangely enough,
+resemble pirates.
+Please eliminate <color=fdb602>Desayers </color>on Avalon Island.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=ffcc00> 864,780 </color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+Otherworldly monsters have recently appeared
+on  Avalon Island, wrecking the ships heading to
+Requies Beach.
+Those monsters, strangely enough,
+resemble pirates.
+Please eliminate <color=fdb602>Desayers </color>on Avalon Island.
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=ffcc00> 86,478 </color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.71] Desayer Hunting
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=ffcc00> 864,780 </color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.71] Desayer Hunting
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=ffcc00> 86,478 </color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5345
+code 1
+{
+[Lv. 71] Aeries Subjugation
+}
+
+code 2
+{
+[Lv. 71] Aeries Subjugation
+}
+</cate>
+
+<cate> 5346
+code 11
+{
+Requester NPC: Judene
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.71] Aeries Subjugation
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Judene
+
+<color=c1c1ff><font=4>Price</color></font>
+30,000 DIL
+
+<color=c1c1ff><font=4>Details of Request</color></font>
+With your help, I thought we successfully erased
+the monster threat on Avalon Island, but I was
+wrong:
+a monster called <color=fdb602>Aeries</color> has just arrived to back
+up its comrades. Using its gigantic size and iron
+skin, Aerieses have inflicted severe injuries
+to many of our guards.
+Would you eliminate this monster for the peace
+of the island?
+
+<color=c1c1ff><font=4>Progress</color></font>
+<color=fdb602>You have defeated <COUNT1>/40 Aerieses.</color>
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4> </font>894,650 (Level 90 and lower)</color>
+<color=00ff00> 89,465 (Level 91 and higher)</color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 50
+{
+[Message] You do not have enough dil.
+}
+
+code 99
+{
+[message] You can receive a total of 15 Agency quests at a time.
+}
+
+code 110
+{
+[message] Your Inventory is full; you cannot proceed with the quest.
+}
+
+code 200
+{
+[message] You have defeated <COUNT1>/40 Aerieses.
+}
+
+code 201
+{
+[message] Congratulations, you have eliminated all of the Aerieses.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[message] You already accepted this quest; you cannot receive it again.
+}
+
+code 10000
+{
+With your help, I thought we successfully
+erased the monster threat on Avalon Island, but
+I was wrong:
+a monster called <color=fdb602>Aeries</color> has just arrived to back
+up its comrades. Using its gigantic size and iron
+skin, Aerieses have inflicted severe injuries
+to many of our guards.
+Would you eliminate this monster for the peace
+of the island?
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=ffcc00> 894,650 </color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[message] You have declined the quest.
+}
+
+code 11000
+{
+With your help, I thought we successfully
+erased the monster threat on Avalon Island, but
+I was wrong:
+a monster called <color=fdb602>Aeries</color> has just arrived to back
+up its comrades. Using its gigantic size and iron
+skin, Aerieses have inflicted severe injuries
+to many of our guards.
+Would you eliminate this monster for the peace
+of the island?
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=ffcc00> 89,465 </color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[This quest is immediately activated upon </color>
+<color=fdb602>purchase.</color> <color=fdb602>When you complete it, </color>please come
+back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your </color>
+<color=fdb602>reward.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.71] Aeries Subjugation
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=ffcc00> 894,650 </color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Agency Quest Title</color></font>
+[Lv.71] Aeries Subjugation
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=ffcc00> 89,465 </color>
+
+Additional Reward
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive Reward
+}
+
+code 30000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+Extra: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5250
+code 1
+{
+[Lv. 80] Punishment
+}
+
+code 2
+{
+[Lv. 80] Punishment
+}
+</cate>
+
+<cate> 5251
+code 11
+{
+NPC Commissioner: Unknown
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.80] Punishment
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Unknown
+
+<color=c1c1ff><font=4>Price</color></font>
+60,000 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+<color=ff0000>*WANTED*</color> <color=8000ff>Carbon</color> These devil's minions by the
+name of Carbon have been killing many innocent
+people. We have called for help from the Order,
+but there hasn't been any action taken. Will give
+reward to those who kill.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/80 Carbon
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>1,332,660 Exp (99 level or lower)</color>
+<color=00ff00>  133,266 Exp (100 Level or higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've hunted <COUNT1>/80 Carbons.
+}
+
+code 201
+{
+[message]You've finished hunting Carbon.
+}
+
+code 300
+{
+[message]You do not have enough Syph's Eyes.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+<color=ff0000>*WANTED*</color> <color=8000ff>Carbon</color> These devil's
+minions by the name of Carbon have been killing
+many innocent people. We have called for help
+from the Order, but there hasn't been any
+action taken. Will give reward to those who kill.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>1,332,660 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+"<color=ff0000>*WANTED*</color> <color=8000ff>Carbon</color> These devil's minions by the
+name of Carbon have been killing many innocent
+people. We have called for help from the Order,
+but there hasn't been any action taken.
+Will give reward to those who kill.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>133,266 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.80] Punishment
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>1,332,660 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.80] Punishment
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>133,266 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 1,332,660
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 133,266
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5255
+code 1
+{
+[Lv. 85] Killing the Traitor
+}
+
+code 2
+{
+[Lv. 85] Killing the Traitor
+}
+</cate>
+
+<cate> 5256
+code 11
+{
+NPC Commissioner: Bruna
+}
+
+code 12
+{
+"<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.85] Killing the Traitor
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Bruna
+
+<color=c1c1ff><font=4>Price</color></font>
+65,000 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+Maxia and Angelica, Python Castle's guards,
+used to be a member of the blue knight clan and
+amazon from Segita. They were lured by the evil
+forces, fled to Python, and became their guard.
+Please help us to kill these traitors.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/30 Angelica
+<COUNT2>/50 Maxia
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>1,592,280 Exp(104 level or lower)</color>
+<color=00ff00>  159,228 Exp(105 Level and higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've hunted <COUNT1>/30 Angelicas.
+}
+
+code 201
+{
+[message]You've finished hunting Angelicas.
+}
+
+code 202
+{
+[message]You've hunted <COUNT2>/50 Maxias.
+}
+
+code 203
+{
+[message]You've finished huting Maxias.
+}
+
+code 204
+{
+[message]You've finished hunting Maxia and Angelica.
+}
+
+code 300
+{
+[message]You do not have enough Laker's whole fangs.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+"Maxia and Angelica, Python Castle's guards,
+used to be a member of the blue knight clan and
+amazon from Segita. They were lured by the evil
+forces, fled to Python, and became their guard.
+Please help us to kill these traitors.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>1,592,280 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+"Maxia and Angelica, Python Castle's guards,
+used to be a member of the blue knight clan and
+amazon from Segita. They were lured by the evil
+forces, fled to Python, and became their guard.
+Please help us to kill these traitors.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>159,228 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.85] Killing the Traitor
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>1,592,280 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.85] Killing the Traitor
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00><font=4> </font>159,228 Exp</color>
+Other Rewards <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 1,592,280
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 159,228
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5260
+code 1
+{
+[Lv. 90] Segita Instructor
+}
+
+code 2
+{
+[Lv. 90] Segita Instructor
+}
+</cate>
+
+<cate> 5261
+code 11
+{
+NPC Commissioner: Bruna
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 90] Segita Instructor
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Bruna
+
+<color=c1c1ff><font=4>Price</color></font>
+70,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+I have a friend called Hera who used to be an
+instructor of the Segitas, like me. When she went
+missing, I searched for her all over the continent.
+I finally found her recently at Python Castle,
+but she's no longer the friend that I knew...
+Hera was killed and turned into a zombie.
+Whoever did this to her created hundreds of
+clones of her, and is commanding them all to kill
+people.
+I wish I could go back to not knowing if she were
+dead or alive.
+Please help her rest in peace.
+I just can't bring myself to kill an old friend with
+my own hands.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/60 Hera
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00><font=4>    </font>1,360,530 EXP (~Level 109)</color>
+<color=00ff00>136,053 EXP (Level 110~)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=00ff00>     </color><color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've killed <COUNT1>/60 Heras.
+}
+
+code 201
+{
+[message]You've finished killing Heras.
+}
+
+code 300
+{
+[message]You do not have enough of Laker's whole fangs.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+My friend Hera was the instructor for Segitas like
+I am. Then one day, she disappeared from sight.
+I went all over the earth looking for her. Then I
+found out that she's living in Python Castle. But
+she was no longer the Hera I knew before. She
+was killed by someone, and raised as a zombie.
+Not only that, there were hundres of Heras
+attacking people.
+I think it was better when I thought she might
+have been dead. Please, put rest to her soul for
+me. I just... can't do it myself...
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+My friend Hera was the instructor for Segitas like
+I am. Then one day, she disappeared from sight.
+I went all over the earth looking for her. Then I
+found out that she's living in Python Castle. But
+she was no longer the Hera I knew before. She
+was killed by someone, and raised as a zombie.
+Not only that, there were hundres of Heras
+attacking people.
+I think it was better when I thought she might
+have been dead. Please, put rest to her soul for
+me. I just... can't do it myself...
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.90] Segita's Instructor
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>1,360,530 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.90] Segita's Instructor
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>136,053 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 1,360,530
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 136,053
+Others received: <color=0080c0>Incar's Medal</color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5265
+code 1
+{
+[Lv. 95] Rest Unto Them...
+}
+
+code 2
+{
+[Lv. 95] Rest Unto Them...
+}
+</cate>
+
+<cate> 5266
+code 11
+{
+NPC Commissioner: Judiana
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.95] Rest Unto Them...
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Judiana
+
+<color=c1c1ff><font=4>Price</color></font>
+80,000 DIL
+
+<color=c1c1ff><font=4>Details</font> </color>
+In the past battle at Python, many
+knights from the blue knight clan have died.
+Then, their souls now have fallen, and they have
+become devils who only seeks after innocent
+people's blood.
+Please save these poor souls from the curse.
+Help them rest in peace...
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/80 Looper
+
+<color=c1c1ff><font=4>Rewards</color></font>
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>1,800,980 Exp(114 level or lower)</color>
+<color=00ff00>  180,098 Exp(115 Level or higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've killed <COUNT1>/80 Loopers.
+}
+
+code 201
+{
+[message]You've finished killing the Loopers.
+}
+
+code 300
+{
+[message]You don't have enough of Laker's whole fangs.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+In the past battle at Python, many knights from
+the blue knight clan have died. Then, their souls
+now have fallen, and they have become devils
+who only seeks after innocent people's blood.
+Please save these poor souls from the curse.
+Help them rest in peace...
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00> 1,800,980 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+In the past battle at Python, many knights from
+the blue knight clan have died. Then, their souls
+now have fallen, and they have become devils
+who only seeks after innocent people's blood.
+Please save these poor souls from the curse.
+Help them rest in peace...
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 180,098 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.95] Rest Unto Them...
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 1,800,980 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.95] Rest Unto Them...
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 180,098 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 1,800,980
+Others received: <color=0080c0>Incar's Badge </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 180,098
+Others received: <color=0080c0>Incar's Badge </color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5270
+code 1
+{
+[Lv. 100] Rest Unto Them...2
+}
+
+code 2
+{
+[Lv. 100] Rest Unto Them...2
+}
+</cate>
+
+<cate> 5271
+code 11
+{
+NPC Commissioner: Judiana
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.100] Rest Unto Them...2
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Judiana
+
+<color=c1c1ff><font=4>Price</color></font>
+85,000 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+In the past battle at Python, many knights from
+the blue knight clan have died. Then, their soul
+ now have fallen, and they have become devils
+who only seeks after innocent people's blood.
+Please save these poor souls from the curse.
+Help them rest in peace...
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/80 Adonion
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00>1,908,160 Exp (119 Level or lower)</color>
+<color=00ff00>  190,816 Exp (120 Level or higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Badge </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've hunted <COUNT1>/80 Adonions.
+}
+
+code 201
+{
+[message]You've finished hunting Adonions.
+}
+
+code 300
+{
+[message]You do not have enough of Laker's whole fangs.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+ In the past battle at Python, many knights from
+the blue knight clan have died. Then, their souls
+now have fallen, and they have become devils
+who only seeks after innocent people's blood.
+Please save these poor souls from the curse.
+Help them rest in peace...
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp
+<color=00ff00> 1,908,160 Exp</color>
+Other Rewards
+<color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+ In the past battle at Python, many knights from
+the blue knight clan have died. Then, their souls
+now have fallen, and they have become devils
+who only seeks after innocent people's blood.
+Please save these poor souls from the curse.
+Help them rest in peace...
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 190,816 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.100] Rest Unto Them...2
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 1,908,160 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.100] Rest Unto Them...2
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 190,816 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 1,908,160
+Others received: <color=0080c0>Incar's Badge </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 190,816
+Others received: <color=0080c0>Incar's Badge </color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5275
+code 1
+{
+[Lv. 102] Before it's too late.....
+}
+
+code 2
+{
+[Lv. 102] Before it's too late.....
+}
+</cate>
+
+<cate> 5276
+code 11
+{
+NPC Commissioner: Mystra
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Before it's too late.....
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Mystra
+
+<color=c1c1ff><font=4>Price</color></font>
+90,000 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+In the Tomb of Black Dragon, the devil from
+Hades, Alderamin, is being summoned by Deux
+Marble and his followers. We do not know where
+they are being summoned from, but these evil
+creatures will cause a great trouble in Trieste if
+we left them alone. Please kill them before they
+grow too big.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/80 Alderamin
+
+<color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00><font=4>    </font>3,982 Points</color>
+
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>1,913,400 EXP (121 Level or lower)</color>
+<color=00ff00>  191,340 EXP (122 Level or higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've killed <COUNT1>/80 Alderamins.
+}
+
+code 201
+{
+[message]You've finished hunting Alderamins.
+}
+
+code 300
+{
+[message]You do not have enough of Laker's whole fangs.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+In the Tomb of Black Dragon, the devil from
+Hades, Alderamin, is being summoned by Deux
+Marble and his followers. We do not know where
+they are being summoned from, but these evil
+creatures will cause a great trouble in Trieste if
+we left them alone. Please kill them before they
+grow too big.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 1,913,400 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+In the Tomb of Black Dragon, the devil from
+Hades, Alderamin, is being summoned by Deux
+Marble and his followers. We do not know where
+they are being summoned from, but these evil
+creatures will cause a great trouble in Trieste if
+we left them alone. Please kill them before they
+grow too big.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 191,340 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Before it's too late.....
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 1,913,400 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.102] Before it's too late.....
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 191,340 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Badge</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 1,913,400
+Others received: <color=0080c0>Incar's Badge </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 191,340
+Others received: <color=0080c0>Incar's Badge </color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5280
+code 1
+{
+[Lv. 105] Atonement
+}
+
+code 2
+{
+[Lv. 105] Atonement
+}
+</cate>
+
+<cate> 5281
+code 11
+{
+NPC Commissioner: Yauze
+}
+
+code 12
+{
+"<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.105] Atonement
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Yauze
+
+<color=c1c1ff><font=4>Price</color></font>
+120,000 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+Many Bagi boys in the past have been sacrificed
+in cruel experiments, due to an evil trade by
+Deux Marble and Knutshine. Unfortunately, the
+boys that died from the experiments have
+revived, threatening the peace of Trieste.
+Everything has been caused by Deux Marble,
+but Hellicita cant be completely free from this
+guilt. Please set their souls free. This will be the
+best atonement we can have for our wrongdoing.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/80 Seetooth Fighter
+
+<color=c1c1ff><font=4>Reward</color></font>
+Avd. Points<font=4> </font>
+<color=00ff00><font=4>    </font>4,218 Points</color>
+
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>1,998,900 EXP (124 Level or lower)</color>
+<color=00ff00>  199,890 EXP (125 Level or higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've killed <COUNT1>/80 Seetooth Fighters.
+}
+
+code 201
+{
+[message]You've finished hunting Seetooth Fighters.
+}
+
+code 202
+{
+[message]You've killed <COUNT1>/90 Seetooth Warriors.
+}
+
+code 203
+{
+[message]You've finished hunting Seetooth Warriors.
+}
+
+code 204
+{
+[message]You've finished hunting for all the monsters.
+}
+
+code 300
+{
+[message]You do not have enough of Laker's whole fangs
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+Many Bagi boys in the past have been sacrificed
+in cruel experiments, due to an evil trade by
+Deux Marble and Knutshine.
+Unfortunately, the boys that died from the
+experiments have revived, threatening the
+peace of Trieste. Everything has been caused
+by Deux Marble, but Hellicita cant be completely
+free from this guilt. Please set their souls free.
+This will be the best atonement we can have for
+our wrongdoing.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 1,998,900 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+Many Bagi boys in the past have been sacrificed
+in cruel experiments, due to an evil trade by
+Deux Marble and Knutshine.
+Unfortunately, the boys that died from the
+experiments have revived, threatening the
+peace of Trieste. Everything has been caused
+by Deux Marble, but Hellicita cant be completely
+free from this guilt. Please set their souls free.
+This will be the best atonement we can have for
+our wrongdoing.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 199,890 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.105] Atonement
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 1,998,900 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.105] Getting Rid of the Threat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 199,890 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 1,998,900
+Others received: <color=0080c0>Incar's Seal </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 199,890
+Others received: <color=0080c0>Incar's Seal </color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 5290
+code 1
+{
+[Lv. 110] Getting Rid of the Threat (2)
+}
+
+code 2
+{
+[Lv. 110] Getting Rid of the Threat (2)
+}
+</cate>
+
+<cate> 5291
+code 11
+{
+NPC Commissioner: Mystra
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.110] Getting Rid of the Threat
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Mystra
+
+<color=c1c1ff><font=4>Price</color></font>
+125,000 DIL
+
+<color=c1c1ff><font=4>Details</color></font>
+In the Doomed Maze, monsters called Seetooth,
+which are mutants of Bagi Warriors, are being
+created right now. From the reports, they were
+created by taking dead Bagi corpses and
+resurrecting them with the dark magic,
+strenghthening their physical characteristics.
+We have heard that out of all the Seetooth
+monsters, Seetooth Hunters are the most
+dangerous ones. We surely cannot leave this
+threat alone.
+The order will present our utmost gratitude for
+anyone who gets rid of the Seetooth Hunters.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/60 Seetooth Hunter
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Avd. Point<font=4> </font>
+<color=00ff00><font=4>    </font>4,810 Points</color>
+
+<color=c1c1ff><font=4>EXP</color></font>
+<color=00ff00>2,037,690 Exp(129 Lv or Lower)</color>
+<color=00ff00>  203,769 Exp(130 Lv or Higher)</color>
+
+<color=c1c1ff><font=4>Other Rewards</color></font>
+<color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 99
+{
+[message]The maximum number of Commissioned quests are 15.
+}
+
+code 110
+{
+[message]Cannot continue the quest because your inventory is full.
+}
+
+code 200
+{
+[message]You've killed <COUNT1>/60 Seetooth Hunters.
+}
+
+code 201
+{
+[message]You've finished killing 60 Seetooth Hunters.
+}
+
+code 300
+{
+[message]You do not have enough of Laker's whole fangs
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 1101
+{
+Confirm
+}
+
+code 5000
+{
+[message]You cannot receive the same quest again.
+}
+
+code 10000
+{
+In the Doomed Maze, monsters called Seetooth,
+which are mutants of Bagi Warriors, are being
+created right now.
+From the reports, they were created by taking
+dead Bagi corpses and resurrecting them with
+the dark magic, strenghthening their physical
+characteristics.
+We have heard that out of all the Seetooth
+monsters, Seetooth Hunters are the most
+dangerous ones. We surely cannot leave this
+threat alone.
+The order will present our utmost gratitude for
+anyone who gets rid of the Seetooth Hunters.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 2,037,690 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message] You've declined the quest.
+}
+
+code 11000
+{
+In the Doomed Maze, monsters called Seetooth,
+which are mutants of Bagi Warriors, are being
+created right now.
+From the reports, they were created by taking
+dead Bagi corpses and resurrecting them with
+the dark magic, strenghthening their physical
+characteristics.
+We have heard that out of all the Seetooth
+monsters, Seetooth Hunters are the most
+dangerous ones. We surely cannot leave this
+threat alone.
+The order will present our utmost gratitude for
+anyone who gets rid of the Seetooth Hunters.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 203,769 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away</color>
+<color=fdb602>when</color> <color=fdb602>you purchase it, and you</color> <color=fdb602>can get the</color>
+<color=fdb602>reward later</color> <color=fdb602>on the message</color> <color=fdb602>board of</color>
+<color=fdb602>commission center.]</color>
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.110] Getting Rid of Threat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 2,037,690 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.110] Getting Rid of Threat
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00> 203,769 Exp</color>
+Other Rewards <color=00ff00> </color><color=0080c0>Incar's Seal</color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+
+code 30000
+{
+Exp: 2,037,690
+Others received: <color=0080c0>Incar's Seal </color>
+<color=0080c0>Redemption Seed</color>
+}
+
+code 30001
+{
+Confirm
+}
+
+code 31000
+{
+Exp: 203,769
+Others received: <color=0080c0>Incar's Seal </color>
+<color=0080c0>Redemption Seed</color>
+}
+</cate>
+
+<cate> 9360
+code 1
+{
+[Lv. 115] Lost Homeland
+}
+
+code 2
+{
+[Lv. 115] Lost Homeland
+}
+</cate>
+
+<cate> 9361
+code 11
+{
+NPC Commissioner: Aquarius Commission Center
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.115] Lost Homeland
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Aquarius Commission Center
+
+<color=c1c1ff><font=4>Details</color></font>
+Aquarius was the home of the Aquirai until the tainted
+spirits came up from the deep. Those who stayed behind
+lost their minds and now attack everybody, even their
+own kin. Nobody can heal them any more. Please put <color=fdb602>100</color>
+<color=fdb602>Deranged Brethren</color> to rest: Undin, Noes and Shurani.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/100 Deranged Brethren
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>1,390,000 Exp</color>
+<color=00ff00>Aquarius Special Meal</color>
+<color=00ff00>Aquarius Lottery</color>
+}
+
+code 99
+{
+[message]The maximum number of quests has been reached.
+}
+
+code 100
+{
+[message]Insufficient DIL.
+}
+
+code 110
+{
+[message]Insufficient inventory space.
+}
+
+code 200
+{
+Deranged Brethren: <COUNT1>/100
+}
+
+code 201
+{
+[message]You have defeated enough Deranged Brethren.
+}
+
+code 300
+{
+[message]You still need: Deranged Brethren.
+}
+
+code 1100
+{
+Your inventory is full.
+Please come back after making some room.
+}
+
+code 5000
+{
+[message]You have already accepted this quest.
+}
+
+code 10000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.115] Lost Homeland
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Aquarius Commission Center
+
+<color=c1c1ff><font=4>Details</color></font>
+Aquarius was the home of the Aquirai until the
+tainted spirits came up from the deep. Those
+who stayed behind lost their minds and now
+attack everybody, even their own kin. Nobody
+can heal them any more. Please put <color=fdb602>100</color>
+<color=fdb602>Deranged Brethren</color> to rest: Undin, Noes and
+Shurani.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>1,390,000 Exp</color>
+<color=00ff00>Aquarius Special Meal</color>
+<color=00ff00>Aquarius Lottery</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 10001
+{
+I'll take the commission.
+}
+
+code 10002
+{
+I won't take the commission.
+}
+
+code 10020
+{
+[message]You declined the commission.
+}
+
+code 11000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.115] Lost Homeland
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Aquarius Commission Center
+
+<color=c1c1ff><font=4>Details</color></font>
+Aquarius was the home of the Aquirai until the
+tainted spirits came up from the deep. Those
+who stayed behind lost their minds and now
+attack everybody, even their own kin. Nobody
+can heal them any more. Please put <color=fdb602>100</color>
+<color=fdb602>Deranged Brethren</color> to rest: Undin, Noes and
+Shurani.
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>139,000 Exp</color>
+<color=00ff00>Aquarius Special Meal</color>
+<color=00ff00>Aquarius Lottery</color>
+
+<color=fdb602>You can collect the reward at the Commission</color>
+<color=fdb602>Center.</color>
+}
+
+code 11001
+{
+Receive the reward
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.115] Lost Homeland
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Aquarius Commission Center
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>1,390,000 Exp</color>
+<color=00ff00>Aquarius Special Meal</color>
+<color=00ff00>Aquarius Lottery</color>
+}
+
+code 20001
+{
+Receive the reward
+}
+
+code 21000
+{
+<color=c1c1ff><font=4>Commissioned Quest Title</color></font>
+[Lv.115] Lost Homeland
+
+<color=c1c1ff><font=4>NPC Commissioner</color></font>
+Aquarius Commission Center
+
+<color=c1c1ff><font=4>Rewards</color></font>
+Exp <color=00ff00>139,000 Exp</color>
+<color=00ff00>Aquarius Special Meal</color>
+<color=00ff00>Aquarius Lottery</color>
+}
+
+code 21001
+{
+Receive the reward
+}
+</cate>
+
+<cate> 5365
+code 1
+{
+[Lv. 130] Spirit Garden
+}
+
+code 2
+{
+[Lv. 130] Spirit Garden
+}
+</cate>
+
+<cate> 5366
+code 11
+{
+Requester NPC: Shadow Pilgrims
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.130] Spirit Garden
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Shadow Pilgrims
+
+<color=c1c1ff><font=4>Price</color></font>
+600,000 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+A group of our members went missing while on a
+pilgrimage in the Spirit Garden.
+Our investigation revealed that their souls were
+destroyed by the Soul soldiers of Karon.
+Please defeat their <color=fdb602>Soul Leader </color>and stop him from
+destroying any more innocent souls.
+He's in the Spirit Garden, but he will only appear if
+you defeat <color=fdb602>40 Soul Avengers, Pursuers, and </color>
+<color=fdb602>Berserkers</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Soul Leader
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00>3,812,760 EXP</color>
+
+Random Reward
+<color=ffff00>587,000 dil</color>
+<color=ffff00>718,000 dil</color>
+<color=00ff00>or 1 Broken Slate</color>
+}
+
+code 50
+{
+[Message] You cannot carry any more dil.
+}
+
+code 99
+{
+[Message] You can only accept up to 15 quests
+from Commission Centers.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] Defeated Soul Leaders (<COUNT1>/8).
+}
+
+code 201
+{
+[Message] Congratulations, you defeated all the
+Soul Leaders.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make some room first.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[Message] You already accepted this quest; you
+cannot accept it again.
+}
+
+code 10000
+{
+A group of our members went missing while on a
+pilgrimage in the Spirit Garden.
+Our investigation revealed that their souls were
+destroyed by the Soul soldiers of Karon.
+Please defeat their <color=fdb602>Soul Leader </color>and stop him
+from destroying any more innocent souls.
+He's in the Spirit Garden, but he will only appear
+if you defeat <color=fdb602>40 Soul Avengers, Pursuers, and </color>
+<color=fdb602>Berserkers</color>.
+
+<color=c1c1ff><font=4>Reward</color></font>
+4,900
+EXP
+<color=00ff00><font=4>    </font>3,812,760 EXP</color>
+
+Random Reward
+<color=ffff00>587,000 dil</color>
+<color=ffff00>718,000 dil</color>
+<color=00ff00>or 1 Broken Slate</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[Message] You declined the request.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 130] Spirit Garden
+
+<color=c1c1ff><font=4>Reward</color></font>
+3,812,760<font=4></font>
+EXP
+<color=00ff00><font=4>    </font>3,812,760 EXP</color>
+
+Random Reward
+<color=ffff00>587,000 dil</color>
+<color=ffff00>718,000 dil</color>
+<color=00ff00>or 1 Broken Slate</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+
+code 30000
+{
+3,812,760 EXP, and 587,000 dil<color=0080c0> </color>.
+}
+
+code 30001
+{
+OK
+}
+
+code 31000
+{
+3,812,760 EXP, and 718,000 dil.
+}
+
+code 31001
+{
+OK
+}
+
+code 32000
+{
+3,812,760 EXP, and 1 <color=0080ff>Broken Slate</color><color=0080c0></color>.
+}
+
+code 32001
+{
+OK
+}
+</cate>
+
+<cate> 5350
+code 1
+{
+[Lv. 150] Fate Destroyer
+}
+
+code 2
+{
+[Lv. 150] Fate Destroyer
+}
+</cate>
+
+<cate> 5351
+code 11
+{
+Requester NPC: Sadron
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 150] Fate Destroyer
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Sadron
+
+<color=c1c1ff><font=4>Price</color></font>
+0 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+We're at war with the Army of Destruction, but
+the endless waves of enemies far outnumber our
+forces. We need to resort to desperate measures
+if we're going to win. Please defeat <color=fdb602>Destroyer </color>
+<color=fdb602>Umbar</color>, the commander of the enemy to help
+improve our chances!
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Destroyer Umbar
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4>    </font>8,006,270 EXP</color>
+
+Item
+<color=00ff00>     </color><color=ffff00>50 Supply Depots [Doom]</color>
+<color=00ff00>Redemption Seed</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Fate Destroyer</color></font>
+
+Sadron wants you to eliminate Umbar,
+the commander of the Army of Destruction
+that invaded the Deadlands.
+}
+
+code 99
+{
+[Message] You can only accept up to 15 quests
+from Commission Centers.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] You successfully eliminated Destroyer
+Umbar.
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[Message] You already accepted this quest; you
+cannot accept it again.
+}
+
+code 10000
+{
+We're at war with the Army of Destruction, but
+the endless waves of enemies far outnumber
+our forces. We need to resort to desperate
+measures if we're going to win. Please defeat
+the enemy commander to help improve our
+chances!
+
+<color=c1c1ff><font=4>Reward</color></font>
+7,400
+EXP
+<color=00ff00><font=4>    </font>8,006,270 EXP</color>
+
+Item
+<color=00ff00>     </color><color=ffff00>50 Supply Depots [Doom]</color>
+<color=00ff00>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[Message] You declined the quest.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv. 150] Fate Destroyer
+
+<color=c1c1ff><font=4>Reward</color></font>
+8,006,270<font=4></font>
+EXP
+<color=00ff00><font=4>    </font>8,006,270 EXP</color>
+
+Item
+<color=00ff00>     </color><color=ffff00>50 Supply Depots [Doom]</color>
+<color=00ff00>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+</cate>
+
+<cate> 5355
+code 1
+{
+[Lv. 150] Army of Destruction
+}
+
+code 2
+{
+[Lv. 150] Army of Destruction
+}
+</cate>
+
+<cate> 5356
+code 11
+{
+Requester NPC: Sadron
+}
+
+code 12
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.150] Army of Destruction
+
+<color=c1c1ff><font=4>Requester NPC</color></font>
+Sadron
+
+<color=c1c1ff><font=4>Price</color></font>
+0 dil
+
+<color=c1c1ff><font=4>Request Details</color></font>
+We've been able to hold off the Army of
+Destruction so far, but our forces are dwindling
+since we're not getting any reinforcements.
+Brave warrior, help us get through this war!
+
+Please defeat <color=fdb602>30 soldiers of the Army of </color>
+<color=fdb602>Destruction</color>.
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/30 Army of Destruction
+
+<color=c1c1ff><font=4>Reward</color></font>
+EXP
+<color=00ff00><font=4>    </font>3,567,150 EXP</color>
+
+Item
+<color=00ff00>     </color><color=ffff00>10 Supply Depots [Doom]</color>
+<color=00ff00>Redemption Seed</color>
+}
+
+code 13
+{
+<color=c1c1ff><font=4>Army of Destruction</color></font>
+
+Sadron is looking for brave warriors that can help
+drive away the Army of Destruction from the
+Deadlands.
+}
+
+code 99
+{
+[Message] You can only accept up to 15 quests
+from Commission Centers.
+}
+
+code 110
+{
+[Message] Your Inventory is full; you cannot
+proceed with this quest.
+}
+
+code 200
+{
+[Message] You successfully eliminated 30 soldiers
+of the Army of Destruction.
+}
+
+code 210
+{
+[Message] Defeated Army of Destruction Soldiers
+(<COUNT1>/30).
+}
+
+code 1100
+{
+Your Inventory is full.
+Please make more space available.
+}
+
+code 1101
+{
+OK
+}
+
+code 5000
+{
+[Message] You already accepted this quest; you
+cannot accept it again.
+}
+
+code 10000
+{
+We've been able to hold off the Army of
+Destruction so far, but our forces are dwindling
+since we're not getting any reinforcements.
+Brave warrior, help us get through this war!
+
+<color=c1c1ff><font=4>Reward</color></font>
+7,100
+EXP
+<color=00ff00><font=4>    </font>3,567,150 EXP</color>
+
+Item
+<color=00ff00>     </color><color=ffff00>10 Supply Depots [Doom]</color>
+<color=00ff00>Redemption Seed</color>
+
+<color=fdb602>This quest immediately activates upon purchase.</color>
+<color=fdb602>When it is completed,</color> you can claim your reward
+at the <color=fdb602>Commission Center Bulletin Board</color>.
+}
+
+code 10001
+{
+I accept the request.
+}
+
+code 10002
+{
+I decline the request.
+}
+
+code 10020
+{
+[Message] You declined the request.
+}
+
+code 20000
+{
+<color=c1c1ff><font=4>Quest Title</color></font>
+[Lv.150] Army of Destruction
+
+<color=c1c1ff><font=4>Reward</color></font>
+3,567,150<font=4></font>
+EXP
+<color=00ff00><font=4>    </font>3,567,150 EXP</color>
+
+Item
+<color=00ff00>     </color><color=ffff00>10 Supply Depots [Doom]</color>
+<color=00ff00>Redemption Seed</color>
+}
+
+code 20001
+{
+Receive Reward
+}
+</cate>

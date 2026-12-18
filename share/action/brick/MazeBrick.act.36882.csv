@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36882,,,,,,,,,,,,,
+Skeleton,Brick\ze_prison_door_01.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\ze_prison_door_01\ze_prison_door_01_die.anim,1,1,1,0,0,0,0,0,0,0,0
+0,CLOSEBRICK,0,Brick\ze_prison_door_01\ze_prison_door_01_stand.anim,1,1,1,0,0,0,0,0,0,156,0
+0,DEAD,0,Brick\ze_prison_door_01\ze_prison_door_01_die.anim,1,1,1,0,0,0,0,0,0,0,0

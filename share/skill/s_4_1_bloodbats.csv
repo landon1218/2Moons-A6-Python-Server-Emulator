@@ -9,9 +9,9 @@ PCClassFlag,SUM
 Target,1 4
 AvailFlag,1
 IconIndex,724
-IconPosX,2
-IconPosY,3
-IconTabIndex,4
+IconPosX,1
+IconPosY,1
+IconTabIndex,3
 Description,트윈 소드/스태프\ 이계에 오염된 박쥐들을 소환해 적에게 치명타를 입힌다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

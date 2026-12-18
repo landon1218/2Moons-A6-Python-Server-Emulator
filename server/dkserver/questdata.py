@@ -25,6 +25,7 @@ OFFER, ACCEPT, DECLINE, ACCEPTED, DECLINED = 10000, 10001, 10002, 10010, 10020
 PROGRESS, PROGRESS2, TURNIN, CLAIM = 1000, 11000, 20000, 20001
 TOO_MANY, LOW_LEVEL, LOW_LEVEL2, BAG_FULL, DONE = 99, 100, 150, 110, 5
 MAX_ACTIVE = 20
+TODAY = 210                                            # "You already performed this quest today"
 
 _TAG = re.compile(r"<[^>]*>")
 _NON_COUNT_TAG = re.compile(r"<(?!COUNT\d+>)[^>]*>")
@@ -290,10 +291,10 @@ def plain(text):
 
 
 def _strings():
-    """{quest: {code: text}} from every stringtable_quest*.txt."""
+    """{quest: {code: text}} from every stringtable_quest*.txt and stringtable_request*.txt (the first commissions)."""
     out = defaultdict(dict)
     for fn in sorted(os.listdir(STRINGS)):
-        if not (fn.startswith("stringtable_quest") and fn.endswith(".txt")):
+        if not (fn.startswith(("stringtable_quest", "stringtable_request")) and fn.endswith(".txt")):
             continue
         cate = code = None
         buf = None
@@ -301,21 +302,21 @@ def _strings():
             for raw in f:
                 line = raw.rstrip("\r\n")
                 if buf is not None:
-                    if line == "}":
+                    if line.strip() == "}":
                         out[cate][code] = "\n".join(buf).strip("\n")
                         buf = None
                     else:
                         buf.append(line)
                     continue
-                m = re.match(r"<cate>\s*(\d+)", line)
+                m = re.match(r"\s*<cate>\s*(\d+)", line)
                 if m:
                     cate = int(m.group(1))
                     continue
-                m = re.match(r"code\s+(\d+)", line)
+                m = re.match(r"\s*code\s*(\d+)", line)
                 if m:
                     code = int(m.group(1))
                     continue
-                if line == "{" and cate is not None and code is not None:
+                if line.strip() == "{" and cate is not None and code is not None:
                     buf = []
     return out
 
@@ -331,7 +332,7 @@ def _dialog(path):
 
 class Objective:
     __slots__ = ("slot", "count", "kind", "name", "mobs", "item_id", "dil",
-                 "progress_code", "done_code")
+                 "progress_code", "done_code", "chance")
 
     def __init__(self, slot, count, kind, name="", mobs=None, item_id=0, dil=0,
                  progress_code=None, done_code=None):
@@ -342,6 +343,7 @@ class Objective:
         self.mobs = set(mobs or ())
         self.item_id = item_id
         self.dil = dil
+        self.chance = 1.0          # kill objectives: how likely a kill counts ("collect 5 of what they carry")
         self.progress_code = progress_code  # 0x50f0006 MessageIndex (e.g. 200 "<COUNT1>/10 Spiders")
         self.done_code = done_code          # 0x50f0006 MessageIndex (e.g. 201 "[message]Congratulations...")
 
@@ -356,8 +358,8 @@ class Quest:
                  "offer_npcs", "turnin_npcs", "cls", "is_info",
                  "objectives", "kill_count", "kill_name", "mobs",
                  "reward_exp", "reward_dil", "reward_dcoin",
-                 "reward_items", "class_rewards", "choice_rewards", "decline_turnin",
-                 "prev", "next", "extra_prereq", "class_prereq", "complete_code")
+                 "reward_items", "reward_counts", "random_rewards", "class_rewards", "choice_rewards", "choose", "reward_points", "decline_turnin",
+                 "prev", "next", "extra_prereq", "class_prereq", "complete_code", "daily", "commission")
 
     def __init__(self, idx):
         self.idx, self.parent, self.title, self.level = idx, idx, "", 1
@@ -371,12 +373,18 @@ class Quest:
         self.reward_dil = None     # Optional explicit DIL override from server/data/quests.json
         self.reward_dcoin = 25     # D-shop coins granted on completion (default 25)
         self.reward_items = []
+        self.reward_counts = {}    # {item_id: how many} where it is more than one
+        self.random_rewards = []   # [[weight, item_id, how many], ..]: one of them on top
         self.class_rewards = {}    # {cls_int: [item_id, ...]}
         self.choice_rewards = {}   # {turnin_menu_msg: [item_id, ...]}
+        self.reward_points = 0     # rank and purchase points (DK Square)
+        self.choose = {}           # {cls_int or "*": (message that asks, {menu_msg: (item_id, how many)})}: asked after the turn-in
         self.decline_turnin = frozenset()
         self.prev, self.next = None, None
         self.extra_prereq = None
         self.class_prereq = {}     # {cls_int: prereq_qid}
+        self.commission = None     # {"price", "boards", "random", "high"}: from a Commission Center (commissions.py)
+        self.daily = False         # can be done again the next day (A11 quest type 4)
         self.complete_code = None  # optional 0x50f0006 MessageIndex when all multi-objectives complete
 
     def msg(self, *wanted):
@@ -670,6 +678,8 @@ def load_from_json(path=QUESTS_JSON):
         q.level = int(v.get("level", 1))
         q.cls = frozenset(int(c) for c in v["classes"]) if v.get("classes") is not None else None
         q.is_info = bool(v.get("is_info", False))
+        q.daily = bool(v.get("daily", False))
+        q.commission = v.get("commission")
         q.prev = int(v["prev"]) if v.get("prev") is not None else None
         q.next = int(v["next"]) if v.get("next") is not None else None
         q.extra_prereq = int(v["extra_prereq"]) if v.get("extra_prereq") is not None else None
@@ -691,6 +701,7 @@ def load_from_json(path=QUESTS_JSON):
             )
             obj.progress_code = int(od["progress_code"]) if od.get("progress_code") is not None else None
             obj.done_code = int(od["done_code"]) if od.get("done_code") is not None else None
+            obj.chance = float(od.get("chance", 1.0))
             q.objectives.append(obj)
         kill_objs = [o for o in q.objectives if o.kind == "kill"]
         if kill_objs:
@@ -701,9 +712,17 @@ def load_from_json(path=QUESTS_JSON):
         q.reward_exp = int(rew["exp"]) if rew.get("exp") is not None else None
         q.reward_dil = int(rew["dil"]) if rew.get("dil") is not None else None
         q.reward_dcoin = int(rew.get("dcoin", 25)) if rew.get("dcoin") is not None else 25
-        q.reward_items = [int(i) for i in (rew.get("items") or [])]
+        for i in rew.get("items") or []:                         # item id, or [item id, how many]
+            i, n = i if isinstance(i, list) else (i, 1)
+            q.reward_items.append(int(i))
+            if int(n) > 1:
+                q.reward_counts[int(i)] = int(n)
+        q.reward_points = int(rew.get("points", 0))
+        q.random_rewards = [[float(w), int(i), int(n)] for w, i, n in rew.get("random") or []]
         q.class_rewards = {int(ck): [int(i) for i in cv] for ck, cv in (rew.get("class_items") or {}).items()}
         q.choice_rewards = {int(ck): [int(i) for i in cv] for ck, cv in (rew.get("choice_items") or {}).items()}
+        q.choose = {ck if ck == "*" else int(ck): (int(ask), {int(m): (int(i), int(n)) for m, i, n in menus})
+                    for ck, (ask, menus) in (rew.get("choose") or {}).items()}
         q.dialog = {int(dk): (int(dv[0]), [int(m) for m in dv[1]]) for dk, dv in (v.get("dialog") or {}).items()}
         quests[qid] = q
     return quests

@@ -45,8 +45,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -178,16 +178,12 @@ The Priestess Kata has commissioned you to kill <color=fdb602>15 Rock </color>
 You've killed <COUNT1>/15 Rock Pressures.
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    20 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    20,400 DIL</color>
 <color=00fe00>    33,120 DIL</color>
 <color=00ff00>    100,800 DIL</color>
 <color=00fe00>    345,600 DIL</color>
-
 }
 
 code 99
@@ -197,8 +193,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -243,9 +239,6 @@ Kata
 [Lv.38] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    20 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    20,400 DIL</color>
@@ -254,7 +247,7 @@ Random Rewards
 <color=00fe00>    345,600 DIL</color>
 
 <color=c1c1ff><font=4>Details</color></font>
-Rock Pressures are destroying the 
+Rock Pressures are destroying the
 structural integrity of the temple.
 Kill <color=fdb602>15 Rock Pressures</color>.
 
@@ -263,8 +256,6 @@ Kill <color=fdb602>15 Rock Pressures</color>.
 <color=fdb602>can get the reward later from the NPC</color>
 <color=fdb602>at Commission Center after you finish</color>
 <color=fdb602>the quest.]</color>
-
-
 }
 
 code 10001
@@ -288,20 +279,12 @@ code 20000
 [Lv.38] Rock Pressures at the Shrine
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    20 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    20,400 DIL</color>
 <color=00fe00>    33,120 DIL</color>
 <color=00ff00>    100,800 DIL</color>
 <color=00fe00>    345,600 DIL</color>
-
-
-
-
-
 }
 
 code 20001
@@ -311,25 +294,21 @@ Receive Rewards
 
 code 30001
 {
-Adventure Pts: 20
 DIL: 20,400 DIL
 }
 
 code 30002
 {
-Adventure Pts: 20
 DIL: 33,120 DIL
 }
 
 code 30003
 {
-Adventure Pts: 20
 DIL: 100,800 DIL
 }
 
 code 30004
 {
-Adventure Pts: 20
 DIL: 345,600 DIL
 }
 
@@ -388,8 +367,8 @@ You've killed <COUNT1>/50 Prauses.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -502,17 +481,14 @@ Kata
 [Lv.50] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-The Pitborn demon mages, Carcers, have begun casting 
-spells to break free of their prison. Kill them before they 
-succeed.  
+The Pitborn demon mages, Carcers, have begun casting
+spells to break free of their prison. Kill them before they
+succeed.
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Carcers.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    46 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    31,450 DIL</color>
@@ -528,8 +504,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -574,9 +550,6 @@ Kata
 [Lv.50] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    46 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    31,450 DIL</color>
@@ -585,11 +558,11 @@ Random Rewards
 <color=00fe00>    Medial (Defense +18)</color>
 
 <color=c1c1ff><font=4>Details</color></font>
-The demon mage Carcers are attempting 
-to break free from their magical 
+The demon mage Carcers are attempting
+to break free from their magical
 boundaries. If all of them were to cast
 their spells together, they might succeed.
- Kill <color=fdb602>15 Carcers </color>and reduce their numbers to 
+ Kill <color=fdb602>15 Carcers </color>and reduce their numbers to
 prevent a catastrophe.
 
 <color=fdb602>[The quest will be commissioned right</color>
@@ -597,9 +570,6 @@ prevent a catastrophe.
 <color=fdb602>can get the reward later from the NPC</color>
 <color=fdb602>at Commission Center after you finish</color>
 <color=fdb602>the quest.]</color>
-
-
-
 }
 
 code 10001
@@ -623,18 +593,12 @@ code 20000
 [Lv.50] Carcer at the Shrine
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    46 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    31,450 DIL</color>
 <color=00fe00>    42,550 DIL</color>
 <color=00ff00>    Pyramid (Magic Attack +36)</color>
 <color=00fe00>    Medial (Defense +18)</color>
-
-
-
 }
 
 code 20001
@@ -644,26 +608,22 @@ Receive Rewards
 
 code 30001
 {
-Adventure Pts: 46
 DIL: 31,450 DIL
 }
 
 code 30002
 {
-Adventure Pts: 46
 DIL: 42,550 DIL
 }
 
 code 30003
 {
-Adventure Pts: 46
 Item: Received Pyramid
  (Magic Attack +36)
 }
 
 code 30004
 {
-Adventure Pts: 46
 Item: Received Medial (Defense +18)
 }
 
@@ -719,8 +679,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -768,8 +728,8 @@ Manthalena
 
 <color=c1c1ff><font=4>Details</color></font>
 The spiders called Venemoths on the 2nd floor of
-The Den of Norak have been poisoning people with
-their bites and poisoned spittle.
+The Den of Norak have been poisoning people
+with their bites and poisoned spittle.
 
 I can make an antidote, but I need their venom to
 do it.
@@ -777,10 +737,10 @@ do it.
 Get me the <color=ffb602>50 venom samples </color>from the
 <color=fdb602>Vehemoths</color>.
 
-<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away when
-you purchase it, and you</color> <color=fdb602>can get the reward later
-from the NPC</color> <color=fdb602>at Commission Center after you
-finish</color> <color=fdb602>the quest.]</color>
+<color=fdb602>[The quest will be commissioned right</color> <color=fdb602>away when</color>
+<color=fdb602>you purchase it, and you</color> <color=fdb602>can get the reward later</color>
+<color=fdb602>from the NPC</color> <color=fdb602>at Commission Center after you</color>
+<color=fdb602>finish</color> <color=fdb602>the quest.]</color>
 
 
 
@@ -865,8 +825,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -984,26 +944,20 @@ Gorraine
 [Lv.55] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-Mayor Gorraine thinks he can renew the economy of 
-Crespo by sculpting ivory. You can get it from Kolaiger tusks.  
-Could you <color=fdb602>kill Kolaigers</color> and get <color=fdb602>25 tusks</color>?
+Mayor Gorraine thinks he can renew the economy of
+Crespo by sculpting ivory. You can get it from Kolaiger
+tusks. Could you <color=fdb602>kill Kolaigers</color> and get <color=fdb602>25 tusks</color>?
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've obtained <COUNT1>/25 tusks of Kolaigers.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    276 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    68,000 DIL</color>
 <color=00ff00>    92,000 DIL</color>
 <color=00ff00>    192,000 DIL</color>
 <color=00ff00>    800,000 DIL</color>
-
-
-
 }
 
 code 99
@@ -1013,13 +967,13 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
 {
-Not enough space in your inventory. Make 
+Not enough space in your inventory. Make
 room and come back.
 }
 
@@ -1058,9 +1012,6 @@ Gorraine
 [Lv.55] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    276 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    68,000 DIL</color>
@@ -1069,14 +1020,14 @@ Random Rewards
 <color=00ff00>    800,000 DIL</color>
 
 <color=c1c1ff><font=4>Details</color></font>
-Our economy is in shambles here in 
-Crespo. We have no goods to bargain 
-with when traders come through. That's 
+Our economy is in shambles here in
+Crespo. We have no goods to bargain
+with when traders come through. That's
 why I've decided to start harvesting ivory
-and sculpting it into pieces of art worth a 
+and sculpting it into pieces of art worth a
 fortune.
-<color=fdb602>I need 25 tusks of Kolaiger </color>to start this 
-enterprise.  
+<color=fdb602>I need 25 tusks of Kolaiger </color>to start this
+enterprise.
 
 <color=fdb602>[The quest will be commissioned right</color>
 <color=fdb602>away when you purchase it, and you can </color>
@@ -1105,19 +1056,12 @@ code 20000
 [Lv.55] Tusks of Kolaigers
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    276 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    68,000 DIL</color>
 <color=00ff00>    92,000 DIL</color>
 <color=00ff00>    192,000 DIL</color>
 <color=00ff00>    800,000 DIL</color>
-
-
-
-
 }
 
 code 20001
@@ -1127,25 +1071,21 @@ Receive Rewards
 
 code 30001
 {
-Adventure Pts: 276
 DIL: 68,000 DIL
 }
 
 code 30002
 {
-Adventure Pts: 276
 DIL: 92,000 DIL
 }
 
 code 30003
 {
-Adventure Pts: 276
 DIL: 92,000 DIL
 }
 
 code 30004
 {
-Adventure Pts: 276
 DIL: 800,000 DIL
 }
 
@@ -1180,26 +1120,21 @@ Cooper
 [Lv.58] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-Cooper's been selling items made from unicorn horns. In 
+Cooper's been selling items made from unicorn horns. In
 actuality, they're horns from Clays.
-Could you get <color=fdb602>25 horns of Clays</color> and hand them to Cooper?
+Could you get <color=fdb602>25 horns of Clays</color> and hand them to
+Cooper?
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/25 horns of Clays.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    356 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    76,500 DIL</color>
 <color=00ff00>    103,500 DIL</color>
 <color=00ff00>    +48 Rhombus</color>
 <color=00ff00>    Copper Argate</color>
-
-
-
 }
 
 code 99
@@ -1209,8 +1144,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -1260,9 +1195,6 @@ Cooper
 [Lv.58] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    356 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    76,500 DIL</color>
@@ -1271,13 +1203,13 @@ Random Rewards
 <color=00ff00>    Copper Argate</color>
 
 <color=c1c1ff><font=4>Details</color></font>
-There might be some truth to the story 
-that I've been selling Clay horns and 
+There might be some truth to the story
+that I've been selling Clay horns and
 saying they're unicorn horns. But hey, I'm
 just giving people what they want, right?
 As long as they believe it's a unicorn horn,
-it is. Far as I'm concerned, anyhow.  
-If you can get me <color=fdb602>25 Clay horns</color>, I will 
+it is. Far as I'm concerned, anyhow.
+If you can get me <color=fdb602>25 Clay horns</color>, I will
 reward you generously.
 
 <color=fdb602>[The quest will be commissioned right</color>
@@ -1307,18 +1239,12 @@ code 20000
 [Lv.58] Horns of Clays
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    356 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    76,500 DIL</color>
 <color=00ff00>    103,500 DIL</color>
 <color=00ff00>    +48 Rhombus</color>
 <color=00ff00>    Copper Argate</color>
-
-
-
 }
 
 code 20001
@@ -1328,25 +1254,21 @@ Receive Rewards
 
 code 30001
 {
-Adventure Pts: 356
 DIL:76,500 DIL
 }
 
 code 30002
 {
-Adventure Pts: 276
 DIL:103,500 DIL
 }
 
 code 30003
 {
-Adventure Pts: 276
 Item: Received +48 Rhombus
 }
 
 code 30004
 {
-Adventure Pts: 276
 Item:Copper Argate
 }
 
@@ -1381,16 +1303,13 @@ code 12
 [Lv.65] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-The Atars begun to invade the village, so Guila has 
+The Atars begun to invade the village, so Guila has
 commissioned to <color=fdb602>kill 10 Atars</color>.
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Atars.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-    <color=00ff00>75 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    25,500 Exp.</color>
@@ -1406,13 +1325,13 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
 {
-Not enough space in your inventory. Make 
+Not enough space in your inventory. Make
 room and come back.
 }
 
@@ -1446,9 +1365,6 @@ Guila
 [Lv.65] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-    <color=00ff00>75 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    25,500 Exp.</color>
@@ -1458,8 +1374,8 @@ Random Rewards
 
 <color=c1c1ff><font=4>Details</color></font>
 I hate lizards. Moreover, I f8cking hate
-them when they start coming into my 
-village and killing people.  
+them when they start coming into my
+village and killing people.
 Kill <color=fdb602>10 Atars</color> should be good enough.
 
 <color=fdb602>[The quest will be commissioned right</color>
@@ -1489,18 +1405,12 @@ code 20000
 [Lv.65] Reptile of the Desert
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-   <color=00ff00>75 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    25,500 Exp.</color>
 <color=00ff00>    34,500 Exp.</color>
 <color=00ff00>    90,000 Exp.</color>
 <color=00ff00>    270,000 Exp.</color>
-
-
-
 }
 
 code 20001
@@ -1510,25 +1420,21 @@ Receive Rewards
 
 code 30001
 {
-Adventure Pts: 75
 Exp.: 25,500
 }
 
 code 30002
 {
-Adventure Pts: 75
 Exp.: 34,500
 }
 
 code 30003
 {
-Adventure Pts: 75
 Exp.: 90,000
 }
 
 code 30004
 {
-Adventure Pts: 75
 Exp.: 270,000
 }
 
@@ -1569,14 +1475,11 @@ Homonaim has commissioned to kill <color=fdb602>50 Gomeisas</color>.
 <color=fdb602>You've killed <COUNT1>/50 Gomeisas.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-    <color=00ff00>482 Given</color>
-
 Random Rewards
 1 of following randomly given:
-<color=00ff00>    102,000 DIL</color> 
-<color=00ff00>    138,000 DIL</color> 
-<color=00ff00>    288,000 DIL</color> 
+<color=00ff00>    102,000 DIL</color>
+<color=00ff00>    138,000 DIL</color>
+<color=00ff00>    288,000 DIL</color>
 <color=00ff00>    1,200,000 DIL</color>
 }
 
@@ -1587,13 +1490,13 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
 {
-Not enough space in your inventory. Make 
+Not enough space in your inventory. Make
 room and come back.
 }
 
@@ -1627,9 +1530,6 @@ Homonaim
 [Lv.70] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-   <color=00ff00> 482 Given</color>
-
 Random Rewards
     <color=00ff00>102,000 DIL</color>
     <color=00ff00>138,000 DIL</color>
@@ -1638,10 +1538,10 @@ Random Rewards
 
 <color=c1c1ff><font=4>Details</color></font>
 It seems that there is no safe passage
-through the Draco. Just last week a 
+through the Draco. Just last week a
 caravan of merchants was massacred
 by Gomeisas. We can't let them get away
-with it. The blood of my people must be 
+with it. The blood of my people must be
 avenged!
 Kill <color=fdb602>50 Gomeisas</color>.
 
@@ -1672,17 +1572,11 @@ code 20000
 [Lv.70] Killing the Gomeisas
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-    <color=00ff00>482 Given</color>
-
 Random Rewards
     <color=00ff00>102,000 DIL</color>
     <color=00ff00>138,000 DIL</color>
     <color=00ff00>288,000 DIL</color>
     <color=00ff00>1,200,000 DIL</color>
-
-
-
 }
 
 code 20001
@@ -1692,25 +1586,21 @@ Receive Rewards
 
 code 30001
 {
-Adventure Pts: 482
 DIL: 102,000DIL
 }
 
 code 30002
 {
-Adventure Pts: 482
 DIL: 138,000DIL
 }
 
 code 30003
 {
-Adventure Pts: 482
 DIL: 288,000DIL
 }
 
 code 30004
 {
-Adventure Pts: 482
 DIL: 1,200,000DIL
 }
 
@@ -1745,26 +1635,21 @@ Chase
 [Lv.45] or higher
 
 <color=c1c1ff><font=4>Details</color></font>
-In both Castor and the Den of Norak, young men are 
-disappearing. Chase has an idea that it's those horny-ass 
-Valkryries. Horny or not, they've got to be stopped.  
+In both Castor and the Den of Norak, young men are
+disappearing. Chase has an idea that it's those horny-ass
+Valkryries. Horny or not, they've got to be stopped.
 Chase has commissioned you to kill <color=fdb602>50 Valkyries</color>.
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Valkyries.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    127 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    46,750 DIL</color>
 <color=00ff00>    63,250 DIL</color>
 <color=00ff00>    132,000 DIL</color>
 <color=00ff00>    550,000 DIL</color>
-
-
 }
 
 code 99
@@ -1774,13 +1659,13 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
 {
-Not enough space in your inventory. Make 
+Not enough space in your inventory. Make
 room and come back.
 }
 
@@ -1814,9 +1699,6 @@ Chase
 [Lv.45] or higher
 
 <color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    127 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    46,750 DIL</color>
@@ -1825,14 +1707,14 @@ Random Rewards
 <color=00ff00>    550,000 DIL</color>
 
 <color=c1c1ff><font=4>Details</color></font>
-Three out of every five men that tries to 
-come through here disappears, never to 
+Three out of every five men that tries to
+come through here disappears, never to
 be seen again. I found one the other day,
-screwed to death by a pack of horny 
-Valkyries. They used to be virgins before 
-they were turned, you know. As good 
-a way to go as it might be, we have to 
-put a stop to it.  
+screwed to death by a pack of horny
+Valkyries. They used to be virgins before
+they were turned, you know. As good
+a way to go as it might be, we have to
+put a stop to it.
 Kill<color=fdb602> 50 Valkyries</color>.
 
 <color=fdb602>[The quest will be commissioned right</color>
@@ -1862,18 +1744,12 @@ code 20000
 [Lv.45] Kidnappers at the Caves
 
 <font=4><color=c1c1ff>Rewards</font></color>
-Adventure Pts
-<color=00ff00>    127 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    46,750 DIL</color>
 <color=00ff00>    63,250 DIL</color>
 <color=00ff00>    132,000 DIL</color>
 <color=00ff00>    550,000 DIL</color>
-
-
-
 }
 
 code 20001
@@ -1883,29 +1759,22 @@ Receive Rewards
 
 code 30001
 {
-Adventure Pts: 127
 DIL: 46,750 DIL
 }
 
 code 30002
 {
-Adventure Pts: 127
 DIL: 63,250 DIL
-
 }
 
 code 30003
 {
-Adventure Pts: 127
 DIL: 132,000 DIL
-
 }
 
 code 30004
 {
-Adventure Pts: 127
 DIL: 550,000 DIL
-
 }
 
 </cate>
@@ -1959,8 +1828,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100

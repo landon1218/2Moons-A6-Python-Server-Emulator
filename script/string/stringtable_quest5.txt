@@ -104,8 +104,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -419,8 +419,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -557,8 +557,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1146,8 +1146,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -1424,8 +1424,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -1730,8 +1730,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -1887,8 +1887,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2260,8 +2260,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2440,8 +2440,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2659,8 +2659,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -2843,8 +2843,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -3011,8 +3011,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -3174,8 +3174,8 @@ code 201
 
 code 300
 {
-You cannot continue the quest because you do not
-have the item.
+You cannot continue the quest because you do
+not have the item.
 }
 
 code 1000
@@ -3333,8 +3333,8 @@ code 201
 
 code 300
 {
-You cannot continue the quest because you do not
-have the item.
+You cannot continue the quest because you do
+not have the item.
 }
 
 code 1100
@@ -3477,8 +3477,8 @@ inventory is full.
 
 code 300
 {
-You cannot continue the quest because you do not
-have the item.
+You cannot continue the quest because you do
+not have the item.
 }
 
 code 1100
@@ -3647,8 +3647,8 @@ code 201
 
 code 300
 {
-You cannot continue the quest because you do not
-have the item.
+You cannot continue the quest because you do
+not have the item.
 }
 
 code 1100
@@ -4057,14 +4057,14 @@ low.
 
 code 101
 {
-You cannot enter the training center because your
-level is too high.
+You cannot enter the training center because
+your level is too high.
 }
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -4351,8 +4351,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 201
@@ -4514,8 +4514,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -4659,8 +4659,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -4800,12 +4800,11 @@ by 20 points.
 
 code 10130
 {
-Items that look like gems are called <color=fdb603>socket</color>
-<color=fdb603>items</color>, and these items are inserted in the socket
-holes.
-If you insert a socket item in the item with
-socket holes, the attribute of that socket item
-will be applied to the <color=fdb603>weapon</color> and/or <color=fdb603>armor</color>.
+Items that look like gems are called <color=fdb603>socket</color> <color=fdb603>items</color>,
+and these items are inserted in the socket holes.
+If you insert a socket item in the item with socket
+holes, the attribute of that socket item will be
+applied to the <color=fdb603>weapon</color> and/or <color=fdb603>armor</color>.
 
 The socket items have various attributes of
 attack and defense. You can only insert the
@@ -4818,12 +4817,13 @@ into a weapon, that weapon's attack power will
 increase by 20.
 
 Necklaces and rings can be equipped and
-unequipped whenever, but socket items cannot be
-taken out once inserted into weapons or armor.
+unequipped whenever, but socket items cannot
+be taken out once inserted into weapons or
+armor.
 
 And once the socket holes of a certain item are all
-filled up with socket items, that item will begin
-to glow. Besides the increased attributes, it will
+filled up with socket items, that item will begin to
+glow. Besides the increased attributes, it will
 show itself to be a mightier weapon or armor by
 appearance alone.
 
@@ -4921,8 +4921,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 201
@@ -5062,8 +5062,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -5187,8 +5187,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -5454,8 +5454,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 201
@@ -5569,8 +5569,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 10000
@@ -5693,14 +5693,14 @@ your level is too low.
 
 code 101
 {
-You cannot enter the training center because your
-level is too high.
+You cannot enter the training center because
+your level is too high.
 }
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -5986,8 +5986,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 201
@@ -6146,8 +6146,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -6284,8 +6284,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -6427,12 +6427,11 @@ by 20 points.
 
 code 10130
 {
-Items that look like gems are called <color=fdb603>socket</color>
-<color=fdb603>items</color>, and these items are inserted in the socket
-holes.
-If you insert a socket item in the item with
-socket holes, the attribute of that socket item
-will be applied to the <color=fdb603>weapon</color> and/or <color=fdb603>armor</color>.
+Items that look like gems are called <color=fdb603>socket</color> <color=fdb603>items</color>,
+and these items are inserted in the socket holes.
+If you insert a socket item in the item with socket
+holes, the attribute of that socket item will be
+applied to the <color=fdb603>weapon</color> and/or <color=fdb603>armor</color>.
 
 The socket items have various attributes of
 attack and defense. You can only insert the
@@ -6445,12 +6444,13 @@ into a weapon, that weapon's attack power will
 increase by 20.
 
 Necklaces and rings can be equipped and
-unequipped whenever, but socket items cannot be
-taken out once inserted into weapons or armor.
+unequipped whenever, but socket items cannot
+be taken out once inserted into weapons or
+armor.
 
 And once the socket holes of a certain item are all
-filled up with socket items, that item will begin
-to glow. Besides the increased attributes, it will
+filled up with socket items, that item will begin to
+glow. Besides the increased attributes, it will
 show itself to be a mightier weapon or armor by
 appearance alone.
 
@@ -6537,8 +6537,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 201
@@ -6665,8 +6665,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -6791,8 +6791,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -7054,8 +7054,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 201
@@ -7163,8 +7163,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 10000

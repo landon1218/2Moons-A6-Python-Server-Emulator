@@ -11,7 +11,7 @@ AvailFlag,0
 IconIndex,605
 IconPosX,0
 IconPosY,4
-IconTabIndex,1
+IconTabIndex,4
 Description,모든 무기\ 파이어의 힘을 소환수 불라곤을 불러낸다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

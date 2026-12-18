@@ -44,8 +44,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -184,8 +184,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -330,8 +330,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -473,8 +473,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -611,8 +611,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -755,8 +755,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -897,8 +897,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1042,8 +1042,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1187,8 +1187,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1330,8 +1330,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1620,8 +1620,8 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
@@ -1732,34 +1732,30 @@ code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
 [Lv.30] Bravery of Wolves
-	
+
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Rauf
-	
+
 <color=c1c1ff><font=4>Price</color></font>
 13,000 DIL
-	
+
 <color=c1c1ff><font=4>Requirements</color></font>
 [Lv.30] or higher
-	
+
 <color=c1c1ff><font=4>Details</color></font>
-Rauf, a guard at Heiharp, has requested you <color=fdb602>kill 20 Frizkhans</color> in
-Heiharp.
+Rauf, a guard at Heiharp, has requested you <color=fdb602>kill 20</color>
+<color=fdb602>Frizkhans</color> in Heiharp.
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Frizkhans.</color>
-	
-<color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    23 Given</color>
 
+<color=c1c1ff><font=4>Rewards</color></font>
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    11,050 DIL</color>
 <color=00ff00>    17,940 DIL</color>
 <color=00ff00>    54,600 DIL</color>
 <color=00ff00>    187,200 DIL</color>
-
 }
 
 code 99
@@ -1769,17 +1765,17 @@ code 99
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1100
 {
-Not enough space in your inventory. Make 
+Not enough space in your inventory. Make
 room and come back.
 
 Make space, and re-select "Receive
-Reward." Reward will be given randomly 
+Reward." Reward will be given randomly
 again.
 
 (i.e. the reward could be changed)
@@ -1807,35 +1803,28 @@ code 10000
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Rauf
-	
+
 <color=c1c1ff><font=4>Price</color></font>
 13,000 DIL
-	
+
 <color=c1c1ff><font=4>Requirements</color></font>
 [Lv.30] or higher
-	
-<color=c1c1ff><font=4>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    23 Given</color>
 
+<color=c1c1ff><font=4>Rewards</color></font>
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    11,050 DIL</color>
 <color=00ff00>    17,940 DIL</color>
 <color=00ff00>    54,600 DIL</color>
 <color=00ff00>    187,200 DIL</color>
-	
+
 <color=c1c1ff><font=4>Details</color></font>
-They say the Frizkhan were once white 
+They say the Frizkhan were once white
 wolves until Abaddon's evil corrupted and
 changed them. Whether it's true or not, I
-need you to thin them out.  
+need you to thin them out.
 <color=fdb602>Kill 20 Frizkhans</color> and give me a little peace
 of mind.
-
-
-
-
 }
 
 code 10001
@@ -1856,22 +1845,15 @@ code 10020
 code 20000
 {
 <font=4><color=c1c1ff>Commissioned Quest Title</color></font>
-[Lv.30] Bravery of Wolves	
+[Lv.30] Bravery of Wolves
 
 <font=4><color=c1c1ff>Rewards</color></font>
-Adventure Pts
-<color=00ff00>    23 Given</color>
-
 Random Rewards
 1 of following randomly given:
 <color=00ff00>    11,050 DIL</color>
 <color=00ff00>    17,940 DIL</color>
 <color=00ff00>    54,600 DIL</color>
 <color=00ff00>    187,200 DIL</color>
-
-
-
-
 }
 
 code 20001
@@ -1881,25 +1863,21 @@ Receive Rewards
 
 code 30001
 {
-Adventure Pts: 23
 DIL: 11,050 DIL
 }
 
 code 30002
 {
-Adventure Pts: 23
 DIL: 17,940 DIL
 }
 
 code 30003
 {
-Adventure Pts: 23
 DIL: 54,600 DIL
 }
 
 code 30004
 {
-Adventure Pts: 23
 DIL: 187,200 DIL
 }
 
@@ -1931,15 +1909,18 @@ Undo Mazokie
 1,200,000 DIL
 
 <color=c1c1ff><font=4>Details</color></font>
-<color=ffffff>Quilue Rhianna, known as the queen of the Abyss, has been </color>
-<color=ffffff>entering the Space of Pilgrimage and wreaking havoc there.</color>
+<color=ffffff>Quilue Rhianna, known as the queen of the Abyss, has</color>
+<color=ffffff>been </color> <color=ffffff>entering the Space of Pilgrimage and wreaking</color>
+<color=ffffff>havoc there.</color>
 
 <color=ffffff>Please kill Quilue Rhianna and get</color> <color=ffb602>Quilue's Treasure.</color>
-You will have to kill her and escape the barrier to succeed.
+You will have to kill her and escape the barrier to
+succeed.
 
 <font=4>  </font>
-Adventure Pts.
-<color=00ff00>    7,506 distributed</color>
+
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Quilue Rhianna
 
 Exp Pts.
 <color=00ff00>     3,002,500 distributed</color>
@@ -1949,11 +1930,8 @@ Random Rewards
 <color=00ff00>    1,501,250 DIL</color>
 <color=00ff00>    2,402,000 DIL</color>
 <color=00ff00>    6,005,000 DIL</color>
-<color=00ff00>    Ring of Hallucination</color> (resist against PK/PVP damage +7%, 
-    all magic resistance +5%, Def +3%)
-
-
-
+<color=00ff00>    Ring of Hallucination</color> (resist against PK/PVP damage
++7%, all magic resistance +5%, Def +3%)
 }
 
 code 99
@@ -2004,9 +1982,6 @@ code 10000
 <font=6>1,200,000 DIL</font>
 
 <color=c1c1ff><font=1>Reward</color></font>
-<font=6>Adventure Pts.</font>
-<color=00ff00><font=6>    7,506 distributed</color></font>
-
 <font=6>Exp Pts.</font>
 <color=00ff00><font=6>     3,002,500 distributed</color></font>
 
@@ -2018,8 +1993,6 @@ code 10000
 <color=00ff00><font=6>    Ring of Hallucination</color> (resist against PK/PVP</font>
 <font=6>    damage +7%, all magic resistance +5%, </font>
 <font=6>    Def +3%)</font>
-
-
 
 <color=c1c1ff><font=1>Details</color></font>
 <color=ffffff><font=6>Quilue Rhianna is known as the Queen of the</color></font>
@@ -2039,7 +2012,6 @@ code 10000
 <color=fdb602><font=6>when you purchase it, and you can get the</color></font>
 <color=fdb602><font=6>reward later from the NPC at Commission</color></font>
 <color=fdb602><font=6>Center after you finish the quest.]</color></font>
-
 }
 
 code 10001
@@ -2062,9 +2034,6 @@ code 20000
 <color=c1c1ff><font=1>Commission Quest Title</color></font>
 <font=6>Quilue's Treasure</font>
 
-<font=6>Adventure Pts.</font>
-<color=00ff00><font=6>    7,506 distributed</color></font>
-
 <font=6>Exp Pts.</font>
 <color=00ff00><font=6>     3,002,500 distributed</color></font>
 
@@ -2076,10 +2045,6 @@ code 20000
 <color=00ff00><font=6>    Ring of Hallucination</color> (resist against PK/PVP</font>
 <font=6>    damage +7%, all magic resistance +5%, </font>
 <font=6>    Def +3%)</font>
-
-
-
-
 }
 
 code 20001
@@ -2089,29 +2054,24 @@ Receive Rewards
 
 code 30001 #Reward 1
 {
-<color=00ff00>Adventure Pts.:</color> <color=fdb602>7,506</color>
 <color=00ff00>Exp Pts.:</color> <color=fdb602>3,002,500</color>
 <color=00ff00>DIL Reward:</color> <color=fdb602>1,501,250 DIL</color>
-
 }
 
 code 30002 #Reward 2
 {
-<color=00ff00>Adventure Pts.:</color> <color=fdb602>7,506</color>
 <color=00ff00>Exp Pts.:</color> <color=fdb602>3,002,500</color>
 <color=00ff00>DIL Reward:</color> <color=fdb602>2,402,000 DIL</color>
 }
 
 code 30003 #Reward 3
 {
-<color=00ff00>Adventure Pts.:</color> <color=fdb602>7,506</color>
 <color=00ff00>Exp Pts.:</color> <color=fdb602>3,002,500</color>
 <color=00ff00>DIL Reward:</color> <color=fdb602>6,005,000 DIL</color>
 }
 
 code 30004 #Reward 4
 {
-<color=00ff00>Adventure Pts.:</color> <color=fdb602>7,506</color>
 <color=00ff00>Exp Pts.:</color> <color=fdb602>3,002,500</color>
 <color=00ff40>Item: </color><color=fdb602>Ring of Hallucination</color>
 }
@@ -2135,7 +2095,7 @@ NPC Commissioner: Undo Mazokie
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-Hell Fragments 
+Hell Fragments
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Undo Mazokie
@@ -2144,16 +2104,16 @@ Undo Mazokie
 630,000 DIL
 
 <color=c1c1ff><font=4>Details</color></font>
-Yosh'ma Diamechi is a very powerful summoner,  who is threatening
-the sanctity of the Space of Pilgrimage. He must be stopped. 
+Yosh'ma Diamechi is a very powerful summoner,  who is
+threatening the sanctity of the Space of Pilgrimage. He
+must be stopped.
 
 Kill Yosh'ma Diamechi and bring back the <color=ffb602>Hell Fragments</color>.
 
+<color=c1c1ff><font=4>Progress</color></font>
+<COUNT1>/1 Yosh'ma Diamechi
 
 <color=c1c1ff><font=4>Reward</color></font>
-Adventure Pts.
-<color=00ff00>    3,994 distributed</color>
-
 Exp Pts.
 <color=00ff00>     1,597,500 distributed</color>
 
@@ -2163,9 +2123,6 @@ Random Rewards
 <color=00ff00>    1,278,000 DIL</color>
 <color=00ff00>    3,195,000 DIL   </color>
 <color=00ff00>    Medial </color>(Def +33)
-
-
-
 }
 
 code 99
@@ -2216,9 +2173,6 @@ code 10000
 <font=6>630,000 DIL</font>
 
 <color=c1c1ff><font=1>Reward</color></font>
-<font=6>Adventure Pts.</font>
-<color=00ff00><font=6>    3,994 distributed</color></font>
-
 <font=6>Exp Pts.</font>
 <color=00ff00><font=6>     1,597,500 distributed</color></font>
 
@@ -2228,8 +2182,6 @@ code 10000
 <color=00ff00><font=6>    1,278,000 DIL</color></font>
 <color=00ff00><font=6>    3,195,000 DIL   </color></font>
 <color=00ff00><font=6>    Medial </color>(Def +33)</font>
-
-
 
 <color=c1c1ff><font=1>Details</color></font>
 <font=6>Yosh'ma Diamechi is a very powerful</font>
@@ -2262,9 +2214,6 @@ code 10000
 <color=fdb602><font=6>when you purchase it, and you can get the</color></font>
 <color=fdb602><font=6>reward later from the NPC at Commission</color></font>
 <color=fdb602><font=6>Center after you finish the quest.]</color></font>
-
-
-
 }
 
 code 10001
@@ -2288,9 +2237,6 @@ code 20000
 Hell Fragments
 
 <color=c1c1ff><font=4>Reward</color></font>
-Adventure Pts.
-<color=00ff00>    3,994 distributed</color>
-
 Exp Pts.
 <color=00ff00>     1,597,500 distributed</color>
 
@@ -2300,10 +2246,6 @@ Random Rewards
 <color=00ff00>    1,278,000 DIL</color>
 <color=00ff00>    3,195,000 DIL   </color>
 <color=00ff00>    Medial </color>(Def +33)
-
-
-
-
 }
 
 code 20001
@@ -2313,29 +2255,24 @@ Receive Rewards
 
 code 30001 #Reward 1
 {
-<color=00ff00>Adventure Pts.:</color> <color=fdb602>3,994</color>
 <color=00ff00>Exp Pts.:</color> <color=fdb602>1,597,500</color>
 <color=00ff00>DIL Reward:</color> <color=fdb602>798,750 DIL</color>
-
 }
 
 code 30002 #Reward 2
 {
-<color=00ff00>Adventure Pts.:</color> <color=fdb602>3,994</color>
 <color=00ff00>Exp Pts.:</color> <color=fdb602>1,597,500</color>
 <color=00ff00>DIL Reward:</color> <color=fdb602>1,278,000 DIL</color>
 }
 
 code 30003 #Reward 3
 {
-<color=00ff00>Adventure Pts.:</color> <color=fdb602>3,994</color>
 <color=00ff00>Exp Pts.:</color> <color=fdb602>1,597,500</color>
 <color=00ff00>DIL Reward:</color> <color=fdb602>3,195,000 DIL</color>
 }
 
 code 30004 #Reward 4
 {
-<color=00ff00>Adventure Pts.:</color> <color=fdb602>3,994</color>
 <color=00ff00>Exp Pts.:</color> <color=fdb602>1,597,500</color>
 <color=00ff40>Item: </color><color=fdb602>Medial(Def+33) </color>
 }

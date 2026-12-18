@@ -18,6 +18,7 @@ penalty on failure (BACK_TO_ZERO or ALLITEM_DESTRUCT).  Each +N is its own item 
 import csv, logging, os, random, struct
 
 from . import items as I
+from .socketing import socket_category
 
 log = logging.getLogger("upgrade")
 
@@ -32,21 +33,16 @@ def table():
     if _table is None:
         _table = {}
         p = os.path.join(I.SHARE, "item", "itemupgrade.csv")
-        cats = []
         rows = list(csv.reader(open(p, newline="", encoding="latin-1")))
         for r in rows[1:]:
             if len(r) < 6 or not r[0].strip() or not r[1].strip().isdigit():
                 continue
-            if r[0] not in cats:
-                cats.append(r[0])
             _table[(r[0], int(r[1]))] = dict(stone=int(r[2]), cost=int(r[3]), rate=int(r[4]), penalty=r[5].strip())
-        armor = cats.index("HELMET")
-        _table["_weapon"], _table["_armor"] = cats[:armor], cats[armor:]
     return _table
 
 
 def category(it):
-    t = table()
+    """itemupgrade.csv category of an item (weapons and armor have the same names there as in itemsocket.csv)."""
     if it["kind"] == "etc":
         tc = (it.get("type"), it.get("code"))
         if tc == (2, 0):
@@ -56,10 +52,7 @@ def category(it):
         if tc == (6, 1):
             return "WING"
         return None
-    names = t["_weapon"] if it["kind"] == "weapon" else t["_armor"] if it["kind"] == "armor" else []
-    if not names:
-        return None
-    return names[it["code"]] if it["code"] < len(names) else names[1]     # newer weapon codes: SWORD rows
+    return socket_category(it)
 
 
 def rule(it):
@@ -95,17 +88,30 @@ class UpgradeMixin:
             return self._upgrade_reply(FAILED, e_it[1]["i"] if e_it else 0)
         if ch.get("money", 0) < r["cost"]:
             return self._upgrade_reply(NO_DIL, e_it[1]["i"])
+        # second slot of the window: a Blacksmith's Talisman (itemcash class 0x101)
+        from . import moreitems
+        xp = self.bag_pos(p[10:13]) if len(p) > 13 and p[13] else None
+        e_x = bag.at(xp) if xp is not None else None
+        tx = e_x and T.get(e_x[1]["i"])
+        bonus = moreitems.percent(tx["name"], 18) if tx and (tx["kind"], tx["type"], tx["code"]) == ("cash", 1, 1) else 0
+        if it["kind"] == "etc" and ch.get("accessory_bonus"):
+            bonus += ch.pop("accessory_bonus")                  # Craftsman's Talisman
         ch["money"] -= r["cost"]
-        # the stone is used whatever happens
+        # the stone (and the talisman) is used whatever happens
+        if bonus and e_x and tx:
+            if e_x[1].get("c", 1) > 1:
+                e_x[1]["c"] -= 1
+            else:
+                bag.remove(e_x)
         if e_st[1].get("c", 1) > 1:
             e_st[1]["c"] -= 1
         else:
             bag.remove(e_st)
-        rate = r["rate"] * float(getattr(getattr(self, "server", None), "upgrade_rate", 1.0))
+        rate = bonus + r["rate"] * float(getattr(getattr(self, "server", None), "upgrade_rate", 1.0))
         if random.uniform(0, 100) < rate:
             e_it[1]["i"] = it["next"]
             result, idx = OK, it["next"]
-        elif r["penalty"] == "ALLITEM_DESTRUCT":
+        elif r["penalty"] == "ALLITEM_DESTRUCT" and not ch.pop("fortify_safe", None):
             bag.remove(e_it)
             result, idx = DESTROYED, 0
         else:
@@ -117,6 +123,6 @@ class UpgradeMixin:
             e_it[1]["i"] = base["idx"]
             result, idx = TO_ZERO, base["idx"]
         log.info("%s fortify %s (+%d, %d%%) -> result %d item %s", ch["name"], it["name"], it.get("ulv", 0),
-                 r["rate"], result, T[idx]["name"] if idx else "-")
+                 rate, result, T[idx]["name"] if idx else "-")
         self.save()
         self._upgrade_reply(result, idx)

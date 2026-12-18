@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,4
 AvailFlag,1
 IconIndex,44
-IconPosX,2
+IconPosX,1
 IconPosY,3
-IconTabIndex,1
+IconTabIndex,2
 Description,엑스 계열\ 적의 손목을 베어 공격 속도를 감소시킨다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

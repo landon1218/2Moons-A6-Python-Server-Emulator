@@ -1,0 +1,13 @@
+Creature,NPC,,,,,,,,,,,,,
+Index,5308,,,,,,,,,,,,,
+Skeleton,NPC\NPC_Tempus.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,,
+0,STAND,0,NPC\NPC_Tempus.anim,1,1,6,0,0,0,0,0,0,,
+0,STAND,1,NPC\NPC_Tempus.anim,1,1,6,0,0,0,0,0,0,,
+0,REVIVE,0,NPC\NPC_Tempus.anim,1,1,6,0,0,0,0,0,0,,
+0,MOVE,0,,0,1,1,0,0,0,0,0,0,,
+0,MOVE,1,,0,1,1,0,0,0,0,0,0,,
+0,ATTACK,0,,0,1,0,0,0,0,0,1,0,,
+0,DEFEAT,0,,0,1,0,0,0,0,0,0,0,,
+0,DEAD,0,,0,1,0,0,0,0,0,0,0,,

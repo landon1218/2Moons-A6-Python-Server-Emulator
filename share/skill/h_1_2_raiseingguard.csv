@@ -9,8 +9,8 @@ PCClassFlag,SEG
 Target,2
 AvailFlag,0
 IconIndex,821
-IconPosX,1
-IconPosY,2
+IconPosX,2
+IconPosY,1
 IconTabIndex,1
 Description,모든 무기\ 일정시간 동안 대상의 가드 확률을 높여 준다.
 ActionType,PREPARE

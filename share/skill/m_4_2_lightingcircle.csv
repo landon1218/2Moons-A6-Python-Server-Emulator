@@ -9,7 +9,7 @@ PCClassFlag,SOR
 Target,1 4
 AvailFlag,1
 IconIndex,544
-IconPosX,2
+IconPosX,1
 IconPosY,4
 IconTabIndex,4
 Description,모든 무기\ 특정 지역에 다수의 번개를 떨어뜨려 공격한다.

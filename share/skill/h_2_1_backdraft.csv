@@ -9,8 +9,8 @@ PCClassFlag,SEG
 Target,4
 AvailFlag,1
 IconIndex,862
-IconPosX,1
-IconPosY,2
+IconPosX,2
+IconPosY,1
 IconTabIndex,3
 Description,블러드 윕\ 적의 피를 역류시켜 피해를 입힌다. (저주공격)
 ActionType,PREPARE

@@ -1,86 +1,589 @@
 LV,Subject,NPC,Location,Qindex
-1,Beginning of the War,Robert Waldo,Braiken Castle,1800 1805 1810 1815 1820 1825 1830
-1,Beginning of the War,Valencia Pluto Simba,Loa Castle,1900 1905 1910 1915 1920 1925 1930
-1,Defending Ares,Skill Master,Braiken Castle,1840 1845 1850 1855 1860 1865
-1,Defending Morte,Skill Master,Loa Castle,1870 1875 1880 1885 1890 1895
-5,Lost Stash Key,Skill Master,Braiken Castle,1940 1945 1950 1955 1960 1965
-5,Broken Sword,Skill Master,Loa Castle,1970 1975 1980 1985 1990 1995
-5,Merchants of Braiken,Holde,Braiken Castle,2120 2125 2130 2135 2140 2145
-5,Merchants of Loa,Pablos,Loa Castle,2150 2155 2160 2165 2170 2175
-5,Efforts for Abundant Land,Carmen,Braiken Castle,2090
-5,For a Reliable Storage,Gerrard,Loa Castle,2095
-6,Bebero's Favor,Bebero,Braiken Castle,2050
-6,Pablos' Favor,Pablos,Loa Castle,2060
-7,Way to Become a Fisher,Rodbal Birado,Braiken Castle,2180
-7,Master of Fishing,Rodbal Birado,Braiken Castle,2185
-7,Zombie from Ares,Adrian,North Ares,2000
-7,Cerberus from Morte,Julian,North Morte,2010
-12 20,Maze of Newbies,Adrian Julian,North Ares,2190 2195
-15,A Bet with Jericho,Jericho,Deneve,525
-15,Road to Deneve (B),Holde,Braiken Castle,2020
-15,Road to Deneve (L),Gerrard,Loa Castle,2030
-17,Hunters' Preparation for a Festival,Noire,Deneve,205
-20,Nightmare,Orpheus,Braiken Castle,1035
-20,A Secret Letter to the Militia,Delkador,Loa Castle,2070
-20,Blood from the Foreign Realm,Aaron,Norak Cave,120
-25,Manthalena's Will,Manthalena,Norak Cave,485
-25,Hero of All Eras,Barthol,Castor Cave,495
-27,Agatha's Letter,Agatha,Deneve,2040
-28,Jerico's Bluff,Jericho,Deneve,1200
-28 45,Faith's Favor,Jericho,Deneve,2080
-30,The Road to Asceticism,Geofferey,Deneve,470
-35,Love Story of Karl and El,Noire,Deneve,110
-35,A Witness,Assam,Parca Temple,500
-53,Tormented,Barthol,Castor Cave,510
-45,Ominous Rumor,Katar,Parca Temple,530
-50,Innocent Virgins,Delkador,Loa Castle,540
-55,Pain of the Malady,Aaron,Norak Cave,550
-55,Obstacle for,Aaron,Norak Cave,560
-60,Sylvester's Truth,Sylvester,Castor Cave,570
-60,Secret Letter from Zodiac,Delkador,Loa Castle,580 1510
-60,Secret Letter from Zodiac,Berks,Braiken Castle,590 1500
-42,Merchant of the Froven Valley,Oscar,Frozen Valley of Vengeance,680
-42,The Insider,Andrew,Frozen Valley of Vengeance,690
-42,The Outsider,Jackson,Frozen Valley of Vengeance,700
-40,Auditory Hallucination,Buravo Lander,Frozen Valley of Vengeance,710
-50,Chamber of Goddess: 4~6,Katar,Parca Temple,740
-38 47,Chamber of Goddess: 1~3,Katar,Parca Temple,780
-70,Meaning of Golden Sand,Guilla,Draco Desert,800
-69,Village Chief Hamon's Wishes,Hamon,Draco Desert,810
-67,Merchant of the Desert,Smaraim,Draco Desert,820
-40,Intruder of the Shrine,Ralph,Heiharp,830
-41,A Bet with a Hunter,Burbachi,Heiharp,840
-54,Revelation from Goddess,Maurice,Parca Temple,870
-55,Ricardo's Commission,Ricardo,Parca Temple,880
-74,To Desert,Hamon,Draco Desert,860
-35,Order from Zodiac,Zarzamus,Braiken Castle,210
-40,Legend of Wandering,Maurice,Parca Temple,900
-73,Crespo's Circumstances,Gorraine,Crespo,910
-55,A Volunteer that Sacrificed Her Youth,Guinness,Crespo,920
-65,Forces of Anti-Incar,Cooper,Crespo,930
-78,Forces of Anti-Incar 2,Cooper,Crespo,960
-63,A Separated Family,Tinto,Parca Temple,970
-75,Gengrea's Revenge,Gengrea,Draco Desert,980
-76,Expansion of Business,Britten,Braiken Castle,990
-80,Testing of Technology,Hamon,Draco Desert,1000
-78,Expansion of Business 2,Boses,Draco Desert,1010
-32,Assassination,Valerie,Loa Castle,1020
-85,Requiem of Requies,Hamon,Draco Desert,1060
-85,Python's Tragedy,Hamon,Draco Desert,1150
-30,A Wine Made from Blood,Agatha,Deneve,1210
-32,Fear-struck Lucas,Lucas,Requies Coast,1220
-36,Bingo's Troubles,Bingo,Requies Coast,1230
-100,Master of Avalon,Molokai,Avalon Island,1240
-85,Movement of the White Knight Clan,Baron,Frozen Valley of Vengeance,1300
-30,Conrad in Trouble,Conrad,Parca Temple,1310
-55,Gorraine and Leopold's Alliance,Leopold,Crespo,1320
-57,Gorraine and Leopold's Alliance 2,Gorraine,Crespo,1330
-102,God's Object,Hosea,Parca Temple,1340
-97,Karon's Contract,Ithis,Tomb of Black Dragon,1350
-85,Way to Avalon,Lucas,Requies Coast,1360
-87,Another Mission from White Knight Clan,Bingo,Requies Coast,1370
-46,Castor Dungeon in Danger,Alvin,Loa Castle,1400
-34,A Norak Believer that Turned into a Monster,Makaio,Braiken Castle,1410
-40,Travelers' Troubles,Manthalena,Norak Cave,1420
-85,Achercia,Molokai,Avalon Island,1380
-131,Whereabouts of Acquirai Investigator,Coerth,North Morte,2200
+200,Wings of Transcendence,Rebirth Master,Braiken Castle / Loa Castle,9502
+180,What They Made of Us,Reezena,Sacred Claw,26014
+178,The Traitor,Sofos,Dravice Village,26004
+177,The Sap Must Not Flow,Reezena,Sacred Claw,26013
+176,The Healers behind the Lines,Sofos,Dravice Village,26003
+175,Breaking the Chains,Reezena,Sacred Claw,26012
+174,The Leggio Vanguard,Sotzius,Dravice Village,26002
+172,Beasts of the Valley,Sotzius,Dravice Village,26001
+172,Taken Away,Mater,Dravice Village,26011
+160,First Step for the Ceremony..,Elonohm Guide Zurupas,Ellonom,194
+160,Second Step for the Ceremo..,Elonohm Guide Zurupas,Ellonom,195
+160,Third Step for the Ceremony..,Elonohm Guide Zurupas,Ellonom,196
+160,Final Test for the Ceremony,Elonohm Guide Zurupas,Ellonom,197
+160,The Fall of the Priestess and..,Elonohm Guide Zurupas / Haze,Ellonom / Ellonom Sanctum,198
+160,The Guardians of Dragon's H..,Haze,Ellonom Sanctum,199
+160,Blue Blood,Sallon,The Deadlands,4031
+160,Devillipit Heart,Undo Masochie,Space of Pilgrimage,4036
+160,Infected Animals,Dauto,Land of Illusion,20141
+160,Meeting the Research Acade..,Logi,Crack of Valley,20190
+160,Spider's Fangs,Haze,Ellonom Sanctum,20231
+159,The Terrible Knights,Justin,Crack of Valley,106
+159,Entering Elonohm,Elonohm Guide Zurupas / Haze,Ellonom / Ellonom Sanctum,193
+159,Shadow Knight Kamat,Polon,Cursed Maze,4231
+158,The Three Protectors,Ednak,Land of Illusion,156
+157,Garrison Captain Erupt,Ednak,Land of Illusion,20151
+157,The Four Knights of the Sanc..,Ednak / Haze,Land of Illusion / Ellonom Sanctum,20192
+155,The Fallen Sacred Creature,Dauto,Land of Illusion,146
+155,Eliminating Munzats,Burzum,The Deadlands,3441
+155,Eliminating Mirdeoes,Burzum,The Deadlands,3442
+155,Eliminating Devernoes,Burzum,The Deadlands,3443
+155,Leaf Leaf Leaf!!,Sneak,Crack of Valley,20121
+155,Monsters over Flowers,Justin,Crack of Valley,20191
+154,Finding the Map,Morhant,The Deadlands,3431
+153,Warm Heart,Lauren,The Deadlands,3421
+151,New Wings?!,Hosea / Genta,Parca Temple / The Deadlands,2341
+151,God's Ore,Genta,The Deadlands,2342
+151,Army of Destruction,Genta,The Deadlands,2343
+151,Last Material,Genta,The Deadlands,2344
+151,Creating Ancient Artifact,Genta,The Deadlands,2346
+150,Eliminating Sebiants,Sadron,The Deadlands,3401
+150,Eliminating Zeradus,Sadron,The Deadlands,3402
+150,Eliminating Evil Walkers,Sadron,The Deadlands,3403
+150,Gathering Weapon Materials,Genta,The Deadlands,3411
+150,Munzat's Sword,Sallon,The Deadlands,4016
+150,Deverno's Red Eye,Sallon,The Deadlands,4021
+150,Missing Leonic,Luster / Leonic,Worshipper's Shelter / Tower of Spell 2F,4271
+150,Captain Explorer Bakale's Bet,Captain Explorer Bakale,Worshipper's Shelter,4281
+150,Captain Explorer Bakale's Be..,Captain Explorer Bakale,Worshipper's Shelter,4286
+145,Illusion of Magic,Solon,Acquirai Ruins,4026
+142,Vaira's Lightning,Solon,Acquirai Ruins,4006
+140,Gev's Core,Solon,Acquirai Ruins,4001
+134,Origin of the Contamination,Helmut,Crespo,4806
+134,Feathers of Depavity,Cooper,Crespo,4816
+134,Enlightening Corrupt Spirits,Guiness,Crespo,4821
+134,Liberating the Spirit,Guiness,Crespo,4822
+134,Guiness's Judgment,Guiness,Crespo,4826
+134,The Devil's Agent,Guiness,Crespo,4831
+131,Damaged Inquiry Journal,Koerth,North Morte / Ardeca,2201
+131,Special Ingredient,Esteban,Loa Castle / Ardeca,2202
+131,Delivering the Recovered In..,Esteban,Loa Castle / Ardeca,2203
+131,Encountering the Grand Sorc..,Koerth,North Morte / Ardeca,2211
+131,Magical Stone of Soul,Mystra,North Morte / Ardeca,2212
+131,Finding the Ingredients for M..,Carmen,Braiken Castle / Ardeca,2213
+131,Delivering the Magical Stone..,Carmen,Braiken Castle / Ardeca,2214
+131,Getting the Blood of Evil Dra..,Mystra,North Morte / Ardeca,2221
+131,Killing Tyrant Rudene,Mystra,North Morte / Ardeca,2231
+131,Magical Stone of Spirit,Giselle,Acquirai Ruins,2256
+131,Calling of the Great Mage,Incarnation of Helion,Space of Pilgrimage,3451
+131,The Test of Bravery,Incarnation of Helion,Space of Pilgrimage,3452
+131,Returning to Mystra,Incarnation of Helion,Space of Pilgrimage,3453
+131,The Elder of Estelle,Mystra,North Morte / Ardeca,3454
+131,Searching for Magic Stone,Bainadar,Ardeca,3455
+131,Awakening,Bainadar,Ardeca,3456
+131,Honor of the Tribe,Darua,An Abyss of Crespo -I / An Abyss of Crespo -II,3561
+131,Increasing His Soldiers,Joshua,An Abyss of Crespo -I / An Abyss of Crespo -II,3566
+131,Hellish Queen Spider,Lucia,An Abyss of Crespo -I / An Abyss of Crespo -II,3571
+131,The Broken Warp Stones,Darua,An Abyss of Crespo -I / An Abyss of Crespo -II,3576
+131,Retrieving His Watch,Parak,Crespo,4451
+131,Investigating the Aurora,Parak,Crespo,4461
+131,1st Sample Collection,Parak,Crespo,4466
+131,Bravery Test,Varula,Crespo,4471
+131,2nd Sample Collection,Varula,Crespo,4476
+131,Harvey's War Trophy,Cooper,Crespo,4486
+131,Baz's Seal Stone,Giselle,Acquirai Ruins,22241
+131,Magical Stone of Spirit Excha..,Giselle,Acquirai Ruins,22261
+130,Ekatl Energy,Solon,Acquirai Ruins,4011
+130,City of Spirits,Undo Masochie,Space of Pilgrimage,4211
+130,Trial of the Ascendant Wings,Rebirth Master,Braiken Castle / Loa Castle,9501
+128,The Lake Remnants,Parak,Crespo,4456
+121,Karon's Transport Ship (4),Kashu,The Qualines,2371
+116,Hidden Liquor,Ranto,Cursed Maze,4146
+116,Liquor Delivery,Ranto / Beggar,Cursed Maze,4147
+115,A New Entrance,Lassaron,Draco Desert,1701
+115,The Broken Sword,Ishtar,Braiken Castle / Ardeca,1702
+115,Blade of the Ancient,Ishtar,Braiken Castle / Ardeca,1703
+115,Restoration,Ishtar,Braiken Castle / Ardeca,1704
+115,Fire Is Hot!,Axion,Braiken Castle / Ardeca,1705
+115,Sword of Earth,Axion,Braiken Castle / Ardeca,1706
+115,The Tragedy of Fratricidal War,God of Chef,Aquarius,3396
+115,Accursed Eye,Gaius,Cursed Maze,4131
+112,Endless Debate,Nasal,Cursed Maze,4171
+111,East Maze Map,Challenger,Cursed Maze,4125
+111,Nasal's Magnifier,Nasal,Cursed Maze,4176
+111,Book of Darkness,Nasal / Book of Darkness 1 / Book of Darkness 2,Cursed Maze / Shadow Shield,4241
+110,Eliminating Seetooth Axemen,Monkana,Cursed Maze,4121
+110,Eliminating Seetooth Barbari..,Monkana,Cursed Maze,4122
+110,Eliminating Seetooth Berserk..,Monkana,Cursed Maze,4123
+110,First Challenge,Polon,Cursed Maze,4153
+110,Second Challenge,Polon,Cursed Maze,4155
+110,Third Challenge,Polon,Cursed Maze,4157
+108,Unidentified Bone Fragment,Gaius,Cursed Maze,4111
+107,Strange Box,Challenger,Cursed Maze,4116
+107,Illusion of the Dragon,Polon,Cursed Maze,4261
+106,West Maze Map,Challenger,Cursed Maze,4113
+106,Mystic Ancient Book,Garpa,Cursed Maze,4161
+105,Crude Book,Garpa,Cursed Maze,4101
+105,Fighter Bead,Marlon,Cursed Maze,4105
+105,Warrior Gloves,Marlon,Cursed Maze,4106
+105,Axeman Axe,Marlon,Cursed Maze,4107
+105,Hunter Arrowhead,Marlon,Cursed Maze,4108
+105,Berserker Sword Blade,Marlon,Cursed Maze,4109
+105,Beer Drinking Game,Ranto,Cursed Maze,4141
+105,Denevean Wine Drinking Game,Ranto,Cursed Maze,4143
+105,Got Change?,Beggar,Cursed Maze,4151
+105,Draco Rum Drinking Game,Ranto,Cursed Maze,4181
+105,Selling Empty Bottles,Beggar,Cursed Maze,4186
+105,Illipia's Tears,Gaius,Cursed Maze,4221
+105,Tear Collection,Gaius,Cursed Maze,4226
+105,Dark Page,Garpa / Book of Darkness 1 / Book of Darkness 2,Cursed Maze / Shadow Shield,4246
+105,Dragon Scale,Marlon,Cursed Maze,4251
+102,The Dispatched Priest,Hosea,Parca Temple,1341
+102,Redistribution of Wings,Hosea,Parca Temple,1541
+102,Karon's Transport Ship (3),Kashu,The Qualines,2366
+100,Ancient Archive,Molokai,Avalon Island / Avalon Islands,1241
+100,Guardians,Molokai,Avalon Island / Avalon Islands,1242
+100,Thuban,Molokai,Avalon Island / Avalon Islands,1243
+100,Servant of Azazel,Molokai,Avalon Island / Avalon Islands,1244
+100,Collecting the Ingredient,Ithis,Tomb of the Black Dragon,3366
+100,Collecting Additional Ingredie..,Ithis,Tomb of the Black Dragon,3371
+100,Conversation with Thuban,Molokai / Thuban,Avalon Island / Avalon Islands,21245
+97,Fire Pot of Hell,Ithis,Tomb of the Black Dragon,1351
+97,Echoes of a Sorceress,Ithis,Tomb of the Black Dragon,1352
+95,Another Name,One Who Lost His Name,Python Castle,3911
+95,Kallus,One Who Lost His Name,Python Castle,3912
+94,Hallway Master's Heart,Hallway Master,Python Castle,3881
+94,Fighting Alfeus,Alfeus,Python Castle,3884
+93,Another Survivor,One Who Lost Everything / Tenkar / Kentar,Python Castle,3851
+93,Request from Man that Lost E..,One Who Lost Everything,Python Castle,3853
+93,Hidden Key,Hallway Master,Python Castle,3856
+93,Taming King Horace,Hallway Master,Python Castle,3882
+93,Memory of Youth,One Who Lost His Memory,Python Castle,3921
+93,Memory of Love,One Who Lost His Memory,Python Castle,3922
+93,Memory of Sins,One Who Lost His Memory,Python Castle,3923
+93,Defeating Time Prisoner Akka,Katz,Python Castle,3967
+93,Hunting King Horace,One Who Lost Everything,Python Castle,3969
+92,Painful Skull,Katz / Tenkar / Painful Skull,Python Castle,3843
+92,Blood of Revenge,Painful Skull,Python Castle,3845
+92,Unfinished Revenge,Painful Skull,Python Castle,3965
+91,Try Party Ranking Tournament,Lawrence,Colosseum Lobby,506
+90,Easter Piece Collection - First,Yotz,Python Castle,3941
+90,Easter Piece Collection - Second,Yotz,Python Castle,3942
+90,Easter Piece Collection - Third,Yotz,Python Castle,3943
+89,Lost Men,Katz / One Who Lost His Name / One Who Lost His Memory,Python Castle,3861
+89,Man that Lost His Name,One Who Lost His Name,Python Castle,3863
+89,Man that Lost His Memory,One Who Lost His Memory,Python Castle,3865
+89,Time Prisoner Hamel,Yotz,Python Castle,3961
+89,Defeating Time Prisoner Rad,Yacha,Python Castle,3963
+87,To Draco Desert,Bingo,Requies Beach,1371
+87,Journals of Styxes,Lassaron,Draco Desert,1372
+87,Fortress in Revenge,Lassaron,Draco Desert,1373
+86,Styx Mask,Katz,Python Castle,3836
+86,Inedible Food,Yotz,Python Castle,3848
+86,The Art of Teleport,Talking Trastone,Python Castle,3871
+86,The Side Effects of Teleport,Talking Trastone,Python Castle,3873
+86,The Principles of Teleport,Talking Trastone,Python Castle,3951
+85,Prelude to Chaos Act 1,Hamon,Draco Desert,1061
+85,Prelude to Chaos Act 2,Hamon,Draco Desert,1062
+85,Key to the Altar,Hamon,Draco Desert,1063
+85,Terra's Perpetrator,Varula,Crespo,1064
+85,Across the Desert,Hamon,Draco Desert,1151
+85,Key to Python Castle,Carlyle,Draco Desert,1152
+85,Statues of The Six,Carlyle,Draco Desert,1153
+85,Prince of Chaos,Python Gate / Hell Gate,Python Castle,1154
+85,Goblet of Blood,Baron,Frozen Valley of Vegeance,1301
+85,The Traitor,Bingo,Requies Beach,1302
+85,Letter from Baron,Bingo,Requies Beach,1303
+85,Letter of Introduction,Lorca,Requies Beach,1361
+85,Lucas' Demand,Lorca,Requies Beach,1362
+85,To Gregory,Lorca,Requies Beach,1363
+85,The Augur's Seal,Gregory,Requies Beach,1364
+85,Amnesiac Molokai,Molokai,Avalon Island / Avalon Islands,1381
+85,Augur's Good Deeds,Gregory,Requies Beach,1382
+85,Molokai's Memories,Gregory,Requies Beach,1383
+85,Re-entering Terra's Altar,Verdi / Altar of Terra / Altar of Terra Exit,Requies Beach,3361
+85,Python Castle Construction C..,Talking Trastone,Python Castle,3816
+85,Useful Knowledge,Yacha,Python Castle,3841
+81,Karon's Transport Ship (2),Kashu,The Qualines,2361
+81,His Missing Friend,Ryder Quartermain,Requies Beach,3511
+81,His Missing Friend 2,Ryder Quartermain,Requies Beach,3512
+81,Gielogun Warrior Hunting,Kellan,Requies Beach,3516
+81,Gielogun Archer Hunting,Zulu,Requies Beach,3521
+81,Environmental Researcher Jac..,Ryder Quartermain / Jack,Requies Beach,3526
+80,Hamon's Questions,Hamon,Draco Desert,1001
+79,Giant Bee Hunting,Kellan,Requies Beach,3501
+79,Queen Giant Bee Hunting,Zulu,Requies Beach,3506
+78,Cooper's Call,Cooper,Crespo,961
+78,Here We Go Again,Cooper,Crespo,962
+78,Fangs a Lot,Alley,Braiken Castle,963
+78,A Bottle Filled with Darkness,Cooper,Crespo,964
+78,Boses' Opposition,Boses,Draco Desert,1011
+78,Decision of the Chief,Hamon,Draco Desert,1012
+77,Laker Hunting,Kellan,Requies Beach,3481
+77,Leader Laker Hunting,Ryder Quartermain / Zulu,Requies Beach,3486
+77,Iron Skin Garoshi,Ryder Quartermain,Requies Beach,3491
+77,Leader Laker Hunting (2),Ryder Quartermain / Zulu,Requies Beach,3496
+76,Britten's Ambitions,Britten,Braiken Castle / Ardeca,991
+76,Hamon's Proposal,Hamon,Draco Desert,992
+75,Hate in the Desert,Gengrea,Draco Desert,981
+74,Kill 'Em Good,Hamon,Draco Desert,861
+74,King of the Mages (3),Iyad,Crespo,2336
+73,Power of the Ellipse,Gorraine,Crespo,911
+70,Guila's Revenge,Guila,Draco Desert,801
+69,Supply Lines,Hamon,Draco Desert,811
+69,Seeds of Hope,Hamon,Draco Desert,812
+69,An Unexpected Call,Winfred Sharper,Draco Desert,3266
+69,A Secret Request,Mystra,North Morte / Ardeca,3267
+67,Zemaraim's Request,Zemaraim,Draco Desert,821
+65,Cooper's Request,Cooper,Crespo,931
+65,The Dark Blessing,Cooper,Crespo,932
+65,Abaddon's Servants,Germo,Braiken Castle,1041
+63,Escape and Separation,Tinto,Parca Temple,971
+63,Dead or Alive,Gorraine,Crespo,972
+63,A Proud Hero,Tinto,Parca Temple,973
+61,Collecting Another Sample,Lorca,Requies Beach,4776
+60,Neverending Shift,Silvester,Castor Cave 2nd Fl.,571
+60,The Consul's Answer,Silvester,Castor Cave 2nd Fl.,572
+60,No Luck,Delkador,Loa Castle / Ardeca,573
+60,A Bold Undertaking,Delkador,Loa Castle / Ardeca,581
+60,A Bold Undertaking,Delkador,Loa Castle / Ardeca,582
+60,A Bold Undertaking,Delkador,Loa Castle / Ardeca,583
+60,A Bold Undertaking,Delkador,Loa Castle / Ardeca,584
+60,A Bold Undertaking,Delkador,Loa Castle / Ardeca,585
+60,A Bold Undertaking,Berks,Braiken Castle / Ardeca,591
+60,A Bold Undertaking,Berks,Braiken Castle / Ardeca,592
+60,A Bold Undertaking,Berks,Braiken Castle / Ardeca,593
+60,A Bold Undertaking,Berks,Braiken Castle / Ardeca,594
+60,A Bold Undertaking,Berks,Braiken Castle / Ardeca,595
+60,The Truth Revealed,Berks,Braiken Castle / Ardeca,1501
+60,The Truth Revealed,Delkador,Loa Castle / Ardeca,1511
+60,King of the Mages,Iyad,Crespo,2326
+60,King of the Mages (2),Iyad,Crespo,2331
+60,Karon's Transport Ship,Kashu,The Qualines,2356
+60,To Requies,Zemaraim / Lorca,Draco Desert / Requies Beach,4081
+60,King of the Mages (4),Iyad,Crespo,4496
+57,Chaos in Crespo,Gorraine,Crespo,1331
+55,Gloomy Screams,Aaron,Den of Norak,551
+55,Gloomy Screams,Aaron,Den of Norak,561
+55,Before The Temple,Ricardo,Parca Temple,881
+55,Guinness's Test,Guiness,Crespo,921
+55,Guinness's Request,Guiness,Crespo,922
+55,The Return,Assam,Parca Temple,923
+55,The Balance,Leopold,Crespo,1321
+54,Request of The White Lady,Maurice,Parca Temple,871
+53,Barthol's Fear,Barthol,Castor Cave,511
+53,Burbarchi's Face,Barthol,Castor Cave,512
+53,A Deal with Burbarchi,Burbachi,Heiharp,513
+52,Mystra's Summon,Hamon,Draco Desert,20501
+52,To Battle Royale,Capelia,Ardeca,20502
+52,Trying Battle Royale,Leonard,Colosseum Lobby,20503
+50,Delkador's Plan,Delkador,Loa Castle / Ardeca,541
+50,Spirits of Virgins,Delkador,Loa Castle / Ardeca,542
+50,Fistrom,Kata,Parca Temple / First Topia A,721
+50,Tider,Kata,Parca Temple / First Topia A,731
+50,Esimed,Kata,Parca Temple / First Topia A,741
+50,Helmut's Wish,Helmut,Crespo,4801
+50,Helmut's Return,Gorraine / Helmut,Crespo,4802
+48,Spreading the Ritual,Guiness / Hamon,Crespo / Draco Desert,4823
+47,Succubus Queen,Kata,Parca Temple / First Topia A,781
+47,To Guiness!!,Gorraine / Guiness,Crespo,4811
+46,Barthol's Request,Alvin,Loa Castle,1401
+46,Death of the Predators,Iyad,Crespo,4481
+46,Encouraging Message,Gorraine / Helmut,Crespo,4491
+45,Weakening Barriers,Kata,Parca Temple / First Topia A,531
+45,Varula's Request,Varula / Cooper,Crespo,4472
+45,Troubled Guiness,Guiness / Cooper,Crespo,4473
+45,Truth Discoverer,Elona,Norak Cave 2nd Fl.,4656
+44,Express Delivery,Varula / Parak,Crespo,4467
+44,Burning Algol,Dorain,Norak Cave 2nd Fl.,4631
+44,Defeating Horace,Dorain / Black Alchemist Queire,Norak Cave 2nd Fl.,4632
+44,Defeating Ksak,Black Alchemist Queire,Norak Cave 2nd Fl.,4633
+44,Priest of Greed,Dorain,Norak Cave 2nd Fl.,4641
+44,Flame Scroll,Elona,Norak Cave 2nd Fl.,4646
+44,Fire Book,Elona,Norak Cave 2nd Fl.,4647
+43,Troubled Alchemist,Black Alchemist Queire,Norak Cave 2nd Fl.,4636
+43,Defeating Numak,Black Alchemist Queire,Norak Cave 2nd Fl.,4637
+43,Laena's Mistake,Laena,Norak Cave 2nd Fl.,4651
+43,Defeating Grate,Dorain,Norak Cave 2nd Fl.,4652
+43,Magic Warrior of Darkness,Laena,Norak Cave 2nd Fl.,4661
+43,Magic Warrior Menaks,Laena,Norak Cave 2nd Fl.,4662
+42,Middle Finger from the White..,Oscar,Frozen Valley of Vegeance,681
+42,Andrew the Guard's Request,Andrew,Frozen Valley of Vegeance,691
+42,Secret Letter,Luxy,Braiken Castle,692
+42,Freezing Balls(1),Jackson,Frozen Valley of Vegeance,701
+42,Freezing Balls(2),Asray,Denebe,702
+42,Giant Horace,Kata,Parca Temple / First Topia A,771
+42,Ancient Magician,Black Alchemist Queire,Norak Cave 2nd Fl.,4621
+42,Hunters Returned from Death,Black Alchemist Queire,Norak Cave 2nd Fl.,4622
+42,Monarch of the Dead,Black Alchemist Queire,Norak Cave 2nd Fl.,4623
+42,Cursed Gold Coin,Laena,Norak Cave 2nd Fl.,4626
+41,Sh*t Job,Burbachi,Heiharp,841
+41,Unique Material,Black Alchemist Queire,Norak Cave 2nd Fl.,4616
+41,Kiana's Hair,Black Alchemist Queire,Norak Cave 2nd Fl.,4617
+40,Voice of The Saint,Buravo Lander,Frozen Valley of Vegeance,711
+40,Baron's Task,Baron,Frozen Valley of Vegeance,712
+40,Enemy of My Enemy,Baron,Frozen Valley of Vegeance,713
+40,Rauf's Past,Rauf,Heiharp,831
+40,Adventure of Klovis,Maurice,Parca Temple,901
+40,Spines of Racoons,Manthalena,Den of Norak,1421
+40,Venomoth Eye,Manthalena,Den of Norak,4601
+40,Pure Poison,Manthalena,Den of Norak,4602
+40,Valkyrie Tears,Maffeo,Norak Cave 2nd Fl.,4606
+40,Valkyrie Toenail,Maffeo,Norak Cave 2nd Fl.,4607
+40,Exile Record,Kelvin / Maffeo,Norak Cave 2nd Fl.,4611
+40,Exile Munak,Kelvin,Norak Cave 2nd Fl.,4612
+40,Heretic Communications,Manthalena / Aaron,Den of Norak,4666
+40,The Innocent Noraks,Aaron,Den of Norak,4671
+40,The Truth,Aaron / Laena,Den of Norak / Norak Cave 2nd Fl.,4672
+40,Succubus Nail,Black Alchemist Queire,Norak Cave 2nd Fl.,4676
+40,Material Delivery,Laena / Black Alchemist Queire,Norak Cave 2nd Fl.,4677
+38,Frizkhan Lord,Kata,Parca Temple / First Topia A,761
+36,Allergies,Bingo,Requies Beach,1231
+36,Test,Terren / Gellos,Frozen Valley of Vegeance,4746
+36,Baron's Trust,Baron / Gellos,Frozen Valley of Vegeance,4747
+36,Song for My Comrade,Oscar,Frozen Valley of Vegeance,4751
+36,Counterattack for Victory,Buravo Lander,Frozen Valley of Vegeance,4756
+36,Prelude to Victory,Buravo Lander,Frozen Valley of Vegeance,4757
+36,Supply Request,Manthalena / Buravo Lander,Den of Norak / Frozen Valley of Vegeance,4761
+35,Worries of the Village Chief,Noire,Denebe,111
+35,Doomed Lovers,Kata,Parca Temple / First Topia A,112
+35,The Village Chief's Delight,Kata,Parca Temple / First Topia A,113
+35,Zodiac's Secret Agent,Zarzamus,Braiken Castle,211
+35,Assam's Trust,Assam,Parca Temple,501
+35,Information about Kalibus,Assam,Parca Temple,502
+35,The Art of Camouflage,Reina / Joshua / Neil,Frozen Valley of Vegeance,4726
+35,Disarming Snow Bombs,Neil,Frozen Valley of Vegeance,4731
+35,Weakness of the Ishumas,Jansen / Gellos,Frozen Valley of Vegeance,4736
+35,Fightback,Buravo Lander / Gellos,Frozen Valley of Vegeance,4741
+34,Manthalena's Request,Makaio,Braiken Castle / First Topia A,1411
+34,Retrieving Strategy Map,Lennon,Frozen Valley of Vegeance,4711
+34,Securing the Supply Route,Lennon / Terren,Frozen Valley of Vegeance,4712
+34,Tunnel Discovered,Joshua,Frozen Valley of Vegeance,4716
+34,Tunnel Overseer,Joshua,Frozen Valley of Vegeance,4717
+34,Cenkarof Subjugation,Jansen,Frozen Valley of Vegeance,4721
+33,Finding the Frozen Camp,Wilde / Alo,Frozen Valley of Vegeance,4701
+33,Perilous Road,Wilde,Frozen Valley of Vegeance,4702
+33,Ice Armor Karan,Wilde,Frozen Valley of Vegeance,4703
+33,Catastroph Subjugation,Wilde / Bartis,Frozen Valley of Vegeance,4706
+33,Report,Wilde / Lennon / Bartis,Frozen Valley of Vegeance,4707
+32,Axe to Grind,Valerie,Loa Castle / Ardeca,1021
+32,Nihilis,Lorca,Requies Beach,1221
+30,Way Of The Augur,Geoffery,Denebe,471
+30,Road of Suffering,Conrad,Parca Temple,472
+30,Purgation,Conrad,Parca Temple,473
+30,Sylvan's Blood,Agatha,Denebe,1211
+30,Winter Wolves,Conrad,Parca Temple,1311
+30,Attack from Wolves,Conrad,Parca Temple,1312
+30,Secret of Parca Temple,Kata / Irene,Parca Temple / First Topia A,4351
+30,Inside Parca Temple,Maurice / Irene,Parca Temple,4354
+30,Defending the Western Shield,Maurice,Parca Temple,4361
+30,Defeating Parasite Decay,Maurice,Parca Temple,4362
+30,Good Friends,Maurice / Ricardo,Parca Temple,4366
+30,Defending the Eastern Shield,Ricardo,Parca Temple,4371
+30,Defeating Praus Rude,Ricardo,Parca Temple,4372
+30,Chamber of Seals,Irene / Camila,Parca Temple,4376
+30,Reporting to Kata,Kata / Camila,Parca Temple / First Topia A,4381
+30,To the Crevasse of Revenge,Kata / Alo,Parca Temple / First Topia A,4386
+30,Passionate Researcher I,Tinto,Parca Temple,4391
+30,Passionate Researcher II,Tinto,Parca Temple,4396
+28,Liver Brews Best,Jericho,Denebe,1201
+28,Delivering the Supply Goods,Jericho,Denebe,2081
+28,Getting Rid of the Threat,Dupre,Chain of Fire / First Topia A,2082
+27,Enemy,Jerome,Braiken Castle / First Topia A,1051
+25,Evil of the Foreign Realm,Manthalena,Den of Norak,486
+25,Hidden Intentions,Manthalena,Den of Norak,487
+25,Disappearance of Amor Judius,Barthol,Castor Cave,496
+21,Eliminating Threat,Dupre,Chain of Fire / First Topia A,4836
+20,The Bonereaver's Lament,Aaron,Den of Norak,121
+20,Marrowtar,Sonia,Loa Castle,141
+20,Sonia's Secret,Aaron,Den of Norak,142
+20,Marrowtar,Sonia,Loa Castle,151
+20,Orpheus's Dream Interpretati..,Orpheus,Braiken Castle / Ardeca,1036
+20,Getting Rid of the Threat,Manthalena,Den of Norak,1037
+20,Delivering the Secret Letter,Delkador,Loa Castle / Ardeca,2071
+20,Barthol's Request,Barthol,Castor Cave,2072
+20,Defeating Penril Knight,Dunan / Penril Collector Nathan,Heiharp,4311
+20,Collector's Favorite,Dunan / Penril Collector Nathan,Heiharp,4316
+20,To Ethan,Penril Collector Nathan / Penril Collector Ethan,Heiharp,4321
+20,Rauf's Side Job I,Rauf / Penril Collector Ethan,Heiharp,4326
+20,Purifying Eastern Heihaff,Burbachi,Heiharp,4331
+20,Purifying Western Heihaff,Burbachi,Heiharp,4332
+20,Rauf's Side Job II,Burbachi,Heiharp,4336
+20,Scouting Frozen Yetarians,Rauf,Heiharp,4341
+20,Defeating Sasquatch Yeti King,Rauf,Heiharp,4342
+20,Reporting to Theodore,Rauf,Heiharp,4343
+20,Purifying Puff Lake,Burbachi,Heiharp,4346
+17,Village Chief Noire's Request,Noire,Denebe,206
+17,Whereabouts of Special Seas..,Asray,Denebe,207
+17,Winning Agatha's Favor,Agatha,Denebe,208
+17,Delivering the Special Sauce,Agatha,Denebe,209
+17,Supply Delivery,Dupre,Chain of Fire / First Topia A,4426
+17,Story of my Heroics,Hemming,Denebe,4446
+17,Endless Circle of Corruption,Manthalena,Den of Norak,24561
+17,Endless Circle of Corruption,Kana,Castor Cave,25561
+16,Collecting Large Amount of M..,Pounds,Denebe,4421
+16,Spider Meat,Pounds,Denebe,4436
+16,Spider Attack,Hemming,Denebe,4441
+16,Spider Queen's Spawning Sea..,Hemming,Denebe,4442
+16,Honoring a Brave Comrade,Aaron,Den of Norak,24552
+16,Corrupt Arrowhead,Aaron,Den of Norak,24941
+16,Honoring a Brave Comrade,Barthol,Castor Cave,25552
+16,Corrupt Arrowhead,Barthol,Castor Cave,25941
+15,A Strange Sort of a Farmer,Jericho,Denebe,526
+15,Holde's Request,Holde,Braiken Castle / Ardeca,2021
+15,Gerrard's Worries,Gerrard,Loa Castle / First Topia A,2031
+15,The Fallen Watch Post,Aaron,Den of Norak,24551
+15,The Fallen Watch Post,Barthol,Castor Cave,25551
+13,Shrieking Mantises,Jericho,Denebe,4401
+13,Jewel of Deneb,Agatha,Denebe,4406
+13,Suspicious Lizardmen,Mustafa,Denebe,4411
+13,Lizardman Weapon Research,Noire,Denebe,4416
+13,Collecting Small Amount of Ma..,Noire,Denebe,4417
+13,Request for Additional Supplies,Noire / Pounds,Denebe,4418
+13,Revealed Invasion Plan,Mustafa,Denebe,4431
+13,Busting Enemy Camp,Mustafa,Denebe,4432
+12,Training for Battle,Adrian,North Ares,2191
+12,Training for Battle,Julian,North Morte,2196
+12,Liberating Wandering Spirits,Adrian,North Ares,24541
+12,Liberating Wandering Spirits,Julian,North Morte,25541
+11,Lost Soul Knights,Siegfried,Ardeca,4551
+11,Honoring His Brave Comrade,Siegfried / Mustafa,Ardeca / Denebe,4552
+11,Endless Circle of Corruption,Cayenne,Ardeca,4561
+9,Shadow Summon Ritual,Adrian,North Ares,24931
+9,Shadow Summon Ritual,Julian,North Morte,25931
+8,Liberating Wandering Spirits,Roger / Siegfried,Ardeca,4541
+8,Corrupt Arrowhead,Siegfried,Ardeca,4941
+8,Corrupt Darkness,Adrian,North Ares,24921
+8,Corrupt Darkness,Julian,North Morte,25921
+7,Killing the Zombies,Adrian,North Ares,2001
+7,Killing the Cerberuses,Julian,North Morte,2011
+7,Agatha's Letter,Agatha,Denebe,2041
+7,Exam Questions,Rodbal / Bilardo,Braiken Castle / Ardeca,2181
+7,Grey Mullet,Rodbal / Bilardo,Braiken Castle / Ardeca,2186
+7,Dark Avenger,Roger,Ardeca,4531
+7,Corrupt Darkness,Fredric / Roger,Ardeca,4921
+7,Shadow Summon Ritual,Roger,Ardeca,4931
+7,Servants of Darkness,Adrian,North Ares,24531
+7,Servants of Darkness,Julian,North Morte,25531
+6,Bebero's Request,Bebero,Braiken Castle,2051
+6,Pablos' Request,Pablos,Loa Castle / Ardeca,2061
+6,Legend of the Blue Knights,Fionelle / Fredric,Ardeca,4521
+6,Exterminating Great Moths,Fredric,Ardeca,4522
+6,Legend of the Blue Knights,Avid,Braiken Castle / Ardeca,24521
+6,Exterminating Dark Zombies,Adrian,North Ares,24522
+6,Legend of the Blue Knights,Mighty,Loa Castle,25521
+6,Exterminating Cerberuses,Julian,North Morte,25522
+5,First Gate,Julian,North Morte,1611
+5,Second Gate,Julian,North Morte,1612
+5,Last Gate,Julian,North Morte,1613
+5,Holde's Keys,Duncan,Braiken Castle,1941
+5,Holde's Keys,Tanesia,Braiken Castle / First Topia A,1946
+5,Holde's Keys,Yauze,Braiken Castle / First Topia A,1951
+5,Holde's Keys,Ingrim,Braiken Castle / First Topia A,1956
+5,Holde's Keys,Amie,Braiken Castle / First Topia A,1961
+5,Holde's Keys,Virakocha,Braiken Castle / First Topia A,1966
+5,Repair Request,Judene,Loa Castle / Ardeca,1971
+5,Repair Request,Bruna,Loa Castle / Ardeca,1976
+5,Repair Request,Eloi,Loa Castle / Ardeca,1981
+5,Repair Request,Giovanni,Loa Castle / Ardeca,1986
+5,Repair Request,Valerie,Loa Castle / Ardeca,1991
+5,Repair Request,Natos,Loa Castle / Ardeca,1996
+5,Reports on the Research,Carmen,Braiken Castle / Ardeca,2091
+5,Demanding Request,Gerrard,Loa Castle / First Topia A,2096
+5,Asking for Help,Holde,Braiken Castle / Ardeca,2121
+5,What Troubled Alice,Alice,Braiken Castle,2122
+5,Axion the Blacksmith,Luxy,Braiken Castle,2123
+5,Carmen the Alchemist,Axion,Braiken Castle / Ardeca,2124
+5,Asking for Help,Holde,Braiken Castle / Ardeca,2126
+5,What Troubled Bella,Bella,Braiken Castle,2127
+5,Axion the Blacksmith,Alley,Braiken Castle,2128
+5,Carmen the Alchemist,Axion,Braiken Castle / Ardeca,2129
+5,Asking for Help,Holde,Braiken Castle / Ardeca,2131
+5,What Troubled Celestine,Celestene,Braiken Castle,2132
+5,Axion the Blacksmith,Dorothy,Braiken Castle,2133
+5,Carmen the Alchemist,Axion,Braiken Castle / Ardeca,2134
+5,Asking for Help,Holde,Braiken Castle / Ardeca,2136
+5,What Troubled Daisy,Daisy,Braiken Castle,2137
+5,Axion the Blacksmith,Nicole,Braiken Castle,2138
+5,Carmen the Alchemist,Axion,Braiken Castle / Ardeca,2139
+5,Asking for Help,Holde,Braiken Castle / Ardeca,2141
+5,What Troubled Savinne,Sabine,Braiken Castle,2142
+5,Axion the Blacksmith,Beatrix,Braiken Castle,2143
+5,Carmen the Alchemist,Axion,Braiken Castle / Ardeca,2144
+5,Asking for Help,Holde,Braiken Castle / Ardeca,2146
+5,What Troubled Tatiana,Tatiana,Braiken Castle,2147
+5,Axion the Blacksmith,Naste,Braiken Castle,2148
+5,Carmen the Alchemist,Axion,Braiken Castle / Ardeca,2149
+5,Simple Errand,Pablos,Loa Castle / Ardeca,2151
+5,What Troubled Sonia,Sonia,Loa Castle,2152
+5,Isadora the Alchemist,Hestia,Loa Castle,2153
+5,Gerrard the Stash Holder,Isadora,Loa Castle,2154
+5,Simple Errand,Pablos,Loa Castle / Ardeca,2156
+5,What Troubled Audrey,Audrey,Loa Castle,2157
+5,Isadora the Alchemist,Emily,Loa Castle,2158
+5,Gerrard the Stash Holder,Isadora,Loa Castle,2159
+5,Simple Errand,Pablos,Loa Castle / Ardeca,2161
+5,What Troubled Katie,Katie,Loa Castle,2162
+5,Isadora the Alchemist,Florence,Loa Castle,2163
+5,Gerrard the Stash Holder,Isadora,Loa Castle,2164
+5,Simple Errand,Pablos,Loa Castle / Ardeca,2166
+5,What Troubled Isabelle,Isabelle,Loa Castle,2167
+5,Isadora the Alchemist,Gemma,Loa Castle,2168
+5,Gerrard the Stash Holder,Isadora,Loa Castle,2169
+5,Simple Errand,Pablos,Loa Castle / Ardeca,2171
+5,What Troubled Anais,Anais,Loa Castle,2172
+5,Isadora the Alchemist,Damien,Loa Castle,2173
+5,Gerrard the Stash Holder,Isadora,Loa Castle,2174
+5,Simple Errand,Pablos,Loa Castle / Ardeca,2176
+5,What Troubled Kilu,Kilu,Loa Castle,2177
+5,Isadora the Alchemist,Poia,Loa Castle,2178
+5,Gerrard the Stash Holder,Isadora,Loa Castle,2179
+4,Who's the Arsonist?,Fionelle,Ardeca,4511
+4,Feeble's Crest,Fionelle,Ardeca,4911
+4,Who Raids the Stores?,Avid,Braiken Castle / Ardeca,24511
+4,Soul Silk,Avid,Braiken Castle / Ardeca,24911
+4,Who Raids the Stores?,Mighty,Loa Castle,25511
+4,Mollusk Shell,Mighty,Loa Castle,25911
+2,Moth Wing Powder,Fionelle,Ardeca,4901
+2,Spider Venom,Avid,Braiken Castle / Ardeca,24901
+2,Mofa Powder,Mighty,Loa Castle,25901
+1,Cry of the Echidna,Lorca,Requies Beach,1222
+1,First Assignment,Robert,Braiken Castle,1801
+1,First Assignment,Waldo,Braiken Castle,1806
+1,First Assignment,Mondrey,Braiken Castle,1811
+1,First Assignment,Dean,Braiken Castle,1816
+1,First Assignment,Tanzawa,Braiken Castle,1821
+1,First Assignment,Germo,Braiken Castle,1826
+1,First Assignment,Bilt,Braiken Castle,1831
+1,Qualification Test,Duncan,Braiken Castle,1841
+1,Spider Hunt,Duncan,Braiken Castle,1842
+1,Qualification Test,Tanesia,Braiken Castle / First Topia A,1846
+1,Spider Hunt,Tanesia,Braiken Castle / First Topia A,1847
+1,Qualification Test,Yauze,Braiken Castle / First Topia A,1851
+1,Spider Hunt,Yauze,Braiken Castle / First Topia A,1852
+1,Qualification Test,Ingrim,Braiken Castle / First Topia A,1856
+1,Spider Hunt,Ingrim,Braiken Castle / First Topia A,1857
+1,Qualification Test,Amie,Braiken Castle / First Topia A,1861
+1,Spider Hunt,Amie,Braiken Castle / First Topia A,1862
+1,Qualification Test,Virakocha,Braiken Castle / First Topia A,1866
+1,Spider Hunt,Virakocha,Braiken Castle / First Topia A,1867
+1,Qualification Test,Judene,Loa Castle / Ardeca,1871
+1,Mofa Hunt,Judene,Loa Castle / Ardeca,1872
+1,Qualification Test,Bruna,Loa Castle / Ardeca,1876
+1,Mofa Hunt,Bruna,Loa Castle / Ardeca,1877
+1,Qualification Test,Eloi,Loa Castle / Ardeca,1881
+1,Mofa Hunt,Eloi,Loa Castle / Ardeca,1882
+1,Qualification Test,Giovanni,Loa Castle / Ardeca,1886
+1,Mofa Hunt,Giovanni,Loa Castle / Ardeca,1887
+1,Qualification Test,Valerie,Loa Castle / Ardeca,1891
+1,Mofa Hunt,Valerie,Loa Castle / Ardeca,1892
+1,Qualification Test,Natos,Loa Castle / Ardeca,1896
+1,Mofa Hunt,Natos,Loa Castle / Ardeca,1897
+1,First Assignment,Valencia,Loa Castle,1901
+1,First Assignment,Pluto,Loa Castle,1906
+1,First Assignment,Simba,Loa Castle,1911
+1,First Assignment,Rika,Loa Castle,1916
+1,First Assignment,Gino,Loa Castle,1921
+1,First Assignment,Fidelio,Loa Castle,1926
+1,First Assignment,Gilbert,Loa Castle,1931
+1,Signing for Dekaron Clean Cam..,Orpheus / Esteban,Braiken Castle / Ardeca,3531
+1,Ardeca and Marblai Craftsmen,Karin / Maximus,Ardeca,4501
+1,Purifying Deneb River,Maximus,Ardeca,4502
+1,Exterminating Moths,Fionelle,Ardeca,4503
+1,The Purification of Braiken,Carmen,Braiken Castle / Ardeca,24501
+1,Equipment for a Volunteer,Axion,Braiken Castle / Ardeca,24502
+1,Exterminating Spiders,Avid,Braiken Castle / Ardeca,24503
+1,The Purification of Loa,Isadora,Loa Castle,25501
+1,Equipment for a Volunteer,Pablos,Loa Castle / Ardeca,25502
+1,Exterminating Mofas,Mighty,Loa Castle,25503

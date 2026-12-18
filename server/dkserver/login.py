@@ -69,7 +69,7 @@ class LoginSession(Session):
         chars = self.server.db.chars(acc)
         err = 0
         if not acc: err = -1
-        elif cls > 5: err = -1
+        elif cls not in pcdata.tables().classes: err = -1      # the columns of pc/pcclass.csv
         elif len(chars) >= self.server.cfg.get("max_chars", 5): err = -3
         elif not (2 <= len(name) <= 16) or not all(c.isalnum() for c in name): err = -2
         else:

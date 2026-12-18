@@ -1,0 +1,713 @@
+<cate> 25000
+code 1
+{
+Coin Shop
+}
+
+code 2
+{
+B / P Coin shop
+}
+
+code 10
+{
+You do not have enough coins.
+}
+
+code 11
+{
+[Exchange Shop] Show me items.
+}
+
+code 12
+{
+Coin Shop
+}
+
+code 13
+{
+Coin Shop
+}
+
+code 100
+{
+Accessories
+}
+
+code 101
+{
+Supplies
+}
+
+code 102
+{
+Skill books
+}
+
+code 103
+{
+Pants
+}
+
+code 104
+{
+Boots
+}
+
+code 105
+{
+Gloves
+}
+
+code 106
+{
+Armor
+}
+
+code 107
+{
+Helmets
+}
+
+code 108
+{
+Twisted Fate weapons
+}
+
+code 9000
+{
+Next page
+}
+
+code 9001
+{
+Back
+}
+
+code 9002
+{
+Good bye.
+}
+
+code 10000
+{
+Coins of the Colosseum, coins of glory!
+What would you like to see?
+}
+
+code 10001
+{
+Coins of the Colosseum, coins of glory!
+What would you like to see?
+}
+
+code 11000
+{
+Accessories
+}
+
+code 11001
+{
+Mira Green Ring +6 [563 P]
+}
+
+code 11002
+{
+Mira Green Ring +8 [1795 P + 1795 B]
+}
+
+code 11003
+{
+Mira Purple Ring +2 [3975 P + 3975 B]
+}
+
+code 11004
+{
+Arcana Gold Ring +8 [2425 B]
+}
+
+code 11010
+{
+Accessories
+}
+
+code 11011
+{
+Arcana Gold Ring +9 [4223 P + 4222 B]
+}
+
+code 11012
+{
+Arcana Indigo Ring +9 [2513 P + 2513 B]
+}
+
+code 12000
+{
+Supplies
+}
+
+code 12001
+{
+Colosseum Argate [48 B]
+}
+
+code 12002
+{
+Colosseum Mavric [56 P]
+}
+
+code 12003
+{
+Lesser Gladiator Supply Box [97 B]
+}
+
+code 12004
+{
+Intermediate Gladiator Supply Box [141 P + 140 B]
+}
+
+code 12010
+{
+Supplies
+}
+
+code 12011
+{
+High Gladiator Supply Box [359 P + 359 B]
+}
+
+code 12012
+{
+Elite Gladiator Supply Box [655 P + 654 B]
+}
+
+code 12013
+{
+Holy Nova Box [13095 P + 13095 B]
+}
+
+code 12014
+{
+Blacksmith's Mini-Talisman (+8%) [550 B]
+}
+
+code 13000
+{
+Skill books
+}
+
+code 13001
+{
+Dewrex [500 P + 250 B]
+}
+
+code 13002
+{
+Army [500 P + 250 B]
+}
+
+code 13003
+{
+Heavy Rain [500 P + 250 B]
+}
+
+code 13004
+{
+Pericing Magnum [500 P + 250 B]
+}
+
+code 13010
+{
+Skill books
+}
+
+code 13011
+{
+Firemass [500 P + 250 B]
+}
+
+code 13012
+{
+Gleam Boom [500 P + 250 B]
+}
+
+code 13013
+{
+Synthetic Bore [500 P + 250 B]
+}
+
+code 13014
+{
+Poison Mist [500 P + 250 B]
+}
+
+code 13020
+{
+Skill books
+}
+
+code 13021
+{
+Crimson Whip [500 P + 250 B]
+}
+
+code 13022
+{
+Excranose [500 P + 250 B]
+}
+
+code 13023
+{
+Iron Reach [500 P + 250 B]
+}
+
+code 13024
+{
+Fistxen [500 P + 250 B]
+}
+
+code 13030
+{
+Skill books
+}
+
+code 13031
+{
+Sanctuary Envi [500 P + 250 B]
+}
+
+code 13032
+{
+Judgement Sting [500 P + 250 B]
+}
+
+code 13033
+{
+Imagery Blade [500 P + 250 B]
+}
+
+code 13034
+{
+Poison Haze [500 P + 250 B]
+}
+
+code 13040
+{
+Skill books
+}
+
+code 13041
+{
+Destiny Explode [500 P + 250 B]
+}
+
+code 13042
+{
+Curse Circle [500 P + 250 B]
+}
+
+code 13043
+{
+Disblock [500 P + 250 B]
+}
+
+code 13044
+{
+Dark Wide [500 P + 250 B]
+}
+
+code 13050
+{
+Skill books
+}
+
+code 13051
+{
+Madness rage [500 P + 250 B]
+}
+
+code 13052
+{
+Toris Wheel [500 P + 250 B]
+}
+
+code 13053
+{
+Gira Spit [180 P + 180 B]
+}
+
+code 13054
+{
+Rintsor [180 P + 180 B]
+}
+
+code 14000
+{
+Pants
+}
+
+code 14001
+{
+(AK) Atrocious Pants [1310 P + 1310 B]
+}
+
+code 14002
+{
+(SH) Arges Pants [1310 P + 1310 B]
+}
+
+code 14003
+{
+(IM) Meriel Pants [1310 P + 1310 B]
+}
+
+code 14004
+{
+(VS) Covetous Pants [1310 P + 1310 B]
+}
+
+code 14010
+{
+Pants
+}
+
+code 14011
+{
+(SG) Obtund Pants [1310 P + 1310 B]
+}
+
+code 14012
+{
+(BW) Harshest Pants [1310 P + 1310 B]
+}
+
+code 14013
+{
+Zinna Talli Pants [AL] [1310 P + 1310 B]
+}
+
+code 15000
+{
+Boots
+}
+
+code 15001
+{
+(AK) Atrocious Boots [1746 P + 1746 B]
+}
+
+code 15002
+{
+(SH) Arges Boots [1746 P + 1746 B]
+}
+
+code 15003
+{
+(IM) Meriel Boots [1746 P + 1746 B]
+}
+
+code 15004
+{
+(VS) Covetous Boots [1746 P + 1746 B]
+}
+
+code 15010
+{
+Boots
+}
+
+code 15011
+{
+(SG) Obtund Boots [1746 P + 1746 B]
+}
+
+code 15012
+{
+(BW) Harshest Boots [1746 P + 1746 B]
+}
+
+code 15013
+{
+Zinna Talli Boots [AL] [1746 P + 1746 B]
+}
+
+code 16000
+{
+Gloves
+}
+
+code 16001
+{
+(AK) Atrocious Gloves [2183 P + 2183 B]
+}
+
+code 16002
+{
+(SH) Arges Gloves [2183 P + 2183 B]
+}
+
+code 16003
+{
+(IM) Meriel Gloves [2183 P + 2183 B]
+}
+
+code 16004
+{
+(VS) Covetous Gloves [2183 P + 2183 B]
+}
+
+code 16010
+{
+Gloves
+}
+
+code 16011
+{
+(SG) Obtund Gloves [2183 P + 2183 B]
+}
+
+code 16012
+{
+(BW) Harshest Gloves [2183 P + 2183 B]
+}
+
+code 16013
+{
+Zinna Talli Gloves [AL] [2183 P + 2183 B]
+}
+
+code 17000
+{
+Armor
+}
+
+code 17001
+{
+(AK) Atrocious Armor [2619 P + 2619 B]
+}
+
+code 17002
+{
+(SH) Arges Armor [2619 P + 2619 B]
+}
+
+code 17003
+{
+(IM) Meriel Armor [2619 P + 2619 B]
+}
+
+code 17004
+{
+(VS) Covetous Armor [2619 P + 2619 B]
+}
+
+code 17010
+{
+Armor
+}
+
+code 17011
+{
+(SG) Obtund Armor [2619 P + 2619 B]
+}
+
+code 17012
+{
+(BW) Harshest Armor [2619 P + 2619 B]
+}
+
+code 17013
+{
+Zinna Talli Armor [AL] [2619 P + 2619 B]
+}
+
+code 18000
+{
+Helmets
+}
+
+code 18001
+{
+(AK) Atrocious Helmet [3056 P + 3056 B]
+}
+
+code 18002
+{
+(SH) Arges Helmet [3056 P + 3056 B]
+}
+
+code 18003
+{
+(IM) Meriel Helmet [3056 P + 3056 B]
+}
+
+code 18004
+{
+(VS) Covetous Helmet [3056 P + 3056 B]
+}
+
+code 18010
+{
+Helmets
+}
+
+code 18011
+{
+(SG) Obtund Helmet [3056 P + 3056 B]
+}
+
+code 18012
+{
+(BW) Harshest Helmet [3056 P + 3056 B]
+}
+
+code 18013
+{
+Zinna Talli Helmet [AL] [3056 P + 3056 B]
+}
+
+code 19000
+{
+Twisted Fate weapons
+}
+
+code 19001
+{
+(AK) Twisted Fate Sword [600 B + 2000 P]
+}
+
+code 19002
+{
+(AK) Twisted Fate Great Sword [600 B + 2000 P]
+}
+
+code 19003
+{
+(AK) Twisted Fate Axe [600 B + 2000 P]
+}
+
+code 19004
+{
+(AK) Twisted Fate Great Axe [600 B + 2000 P]
+}
+
+code 19010
+{
+Twisted Fate weapons
+}
+
+code 19011
+{
+(AK) Twisted Fate Mace [600 B + 2000 P]
+}
+
+code 19012
+{
+(AK) Twisted Fate Great Mace [600 B + 2000 P]
+}
+
+code 19013
+{
+(AK) Twisted Fate Shield [600 B + 2000 P]
+}
+
+code 19014
+{
+(SH) Twisted Fate Dagger [600 B + 2000 P]
+}
+
+code 19020
+{
+Twisted Fate weapons
+}
+
+code 19021
+{
+(SH) Twisted Fate Bow [600 B + 2000 P]
+}
+
+code 19022
+{
+(SH) Twisted Fate Crossbow [600 B + 2000 P]
+}
+
+code 19023
+{
+(IM/VS/CS) Twisted Fate Staff [600 B + 2000 P]
+}
+
+code 19024
+{
+(IM) Twisted Fate Wand [600 B + 2000 P]
+}
+
+code 19030
+{
+Twisted Fate weapons
+}
+
+code 19031
+{
+(VS) Twisted Fate Twin Sword [600 B + 2000 P]
+}
+
+code 19032
+{
+Twisted Fate Dual Blade [CS] [600 B + 2000 P]
+}
+
+code 19033
+{
+(SG) Twisted Fate Blood Whip [600 B + 2000 P]
+}
+
+code 19034
+{
+Twisted Fate Scythe [SR] [600 B + 2000 P]
+}
+
+code 19040
+{
+Twisted Fate weapons
+}
+
+code 19041
+{
+Twisted Fate Falchion [HB] [600 B + 2000 P]
+}
+
+code 19042
+{
+Twisted Fate Katar [HB] [600 B + 2000 P]
+}
+
+code 19043
+{
+(BW) Twisted Fate Gauntlet [600 B + 2000 P]
+}
+
+code 19044
+{
+Twisted Fate Spear [AL] [600 B + 2000 P]
+}
+
+code 19050
+{
+Twisted Fate weapons
+}
+
+code 19051
+{
+Twisted Fate Guardarm [AL] [600 B + 2000 P]
+}
+
+code 19052
+{
+Twisted Fate Orb [B_WZ] [600 B + 2000 P]
+}
+
+code 19053
+{
+Dark Hammer [DK] [600 B + 2000 P]
+}
+</cate>

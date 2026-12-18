@@ -34,27 +34,27 @@ Index(wValue),StatusIndex,ShowEffect,EffectID,SceneID,NotifyMessage,LifeTime,Hp,
 127,0,Y,0,0,HP and MP has been increased.,10000,1313,1313,0,0,Recovers HP/MP by 1313.
 128,0,Y,0,0,HP has been increased.,10000,2842,0,0,0,Recovers HP by  2842.
 129,6406,N,0,0,HP will be increased for 10 seconds.,10000,0,0,0,0,Recovers HP by 3000 in 10 seconds.
-200,6407,Y,0,0,Attack will be increased by 5% for 10 minutes.,600000,0,0,0,0,Increase attack by 5% in 10 seconds\ Can be used until March 29
-201,6408,Y,0,0,Defense will be increased by 5% in 10 minutes,600000,0,0,0,0,Increase defense by 5% in 10 seconds\ Can be used until March 29
-202,6409,Y,0,0,Attack will be increased by 10% for 10 minutes.,600000,0,0,0,0,Increase attack by 10% in 10 seconds\ Can be used until March 29
-203,6410,Y,0,0,Defense will be increased by 10% for 10 minutes.,600000,0,0,0,0,Increase defense by 10% in 10 seconds\ Can be used until March 29
-204,6411,Y,0,0,Defense will be increased by 5% for 10 minutes.,600000,0,0,0,0,Increase defense by 5% in 10 seconds\ Can be used until May 31
-205,6412,Y,0,0,Defense will be increased by 10% for 10 minutes.,600000,0,0,0,0,Increase defense by 10% in 10 seconds\ Can be used until May 31
-206,6413,Y,0,0,Attack will be increased by 5% for 10 minutes.,600000,0,0,0,0,Increase attack by 5% in 10 seconds\ Can be used until May 31
-207,6414,Y,0,0,Attack will be increased by 10% for 10 minutes.,600000,0,0,0,0,Increase attack by 10% in 10 seconds\ Can be used until May 31
-208,6415,Y,0,0,Magic resistance will be increased by 4% for 10 minutes.,600000,0,0,0,0,Increase magic resistance by 4% in 10 seconds\ Can be used until May 31
-209,6416,Y,0,0,Magic resistance will be increased by 8% for 10 minutes.,600000,0,0,0,0,Increase magic resistance by 8% in 10 seconds\ Can be used until May 31
+200,6407,Y,0,0,Attack will be increased by 5% for 10 minutes.,600000,0,0,0,0,Increase attack by 5% for 10 minutes
+201,6408,Y,0,0,Defense will be increased by 5% in 10 minutes,600000,0,0,0,0,Increase defense by 5% for 10 minutes
+202,6409,Y,0,0,Attack will be increased by 10% for 10 minutes.,600000,0,0,0,0,Increase attack by 10% for 10 minutes
+203,6410,Y,0,0,Defense will be increased by 10% for 10 minutes.,600000,0,0,0,0,Increase defense by 10% for 10 minutes
+204,6411,Y,0,0,Defense will be increased by 5% for 10 minutes.,600000,0,0,0,0,Increase defense by 5% for 10 minutes
+205,6412,Y,0,0,Defense will be increased by 10% for 10 minutes.,600000,0,0,0,0,Increase defense by 10% for 10 minutes
+206,6413,Y,0,0,Attack will be increased by 5% for 10 minutes.,600000,0,0,0,0,Increase attack by 5% for 10 minutes
+207,6414,Y,0,0,Attack will be increased by 10% for 10 minutes.,600000,0,0,0,0,Increase attack by 10% for 10 minutes
+208,6415,Y,0,0,Magic resistance will be increased by 4% for 10 minutes.,600000,0,0,0,0,Increase magic resistance by 4% for 10 minutes
+209,6416,Y,0,0,Magic resistance will be increased by 8% for 10 minutes.,600000,0,0,0,0,Increase magic resistance by 8% for 10 minutes
 210,6409,Y,0,0,Attack will be increased by 10% for 5 minutes.,300000,0,0,0,0,Increase attack by 10% in 5 minutes
 211,6410,Y,0,0,Defense will be increased by 10% for 5 minutes.,300000,0,0,0,0,Increase defense by 10% in 5 minutes
 212,6501,N,0,0,Physical attack will be increased by 5% for 5 minutes.,300000,0,0,0,0,Increase physical attack by 5% in 5 minutes
 213,6502,N,0,0,Magic attack will be increased by 5% for 5 minutes.,300000,0,0,0,0,Increase magic attack by 5% in 5 minutes
 214,6503,N,0,0,Physical defense will be increased by 5% for 5 minutes.,300000,0,0,0,0,Increase physical defense by 5% in 5 minutes
 215,6504,N,0,0,All resistance will be increased by 5% for 5 minutes.,300000,0,0,0,0,Increase all elemental resistance by 5% in 5 minutes
-216,6505,N,0,0,Poison and curse resistance will be increased by 10% for 5 minutes.,600000,0,0,0,0,Increase poison/curse resistance by 5% in 5 minutes
+216,6505,N,0,0,Poison and curse resistance will be increased by 10% for 5 minutes.,600000,0,0,0,0,Increase poison/curse resistance by 5% for 10 minutes
 217,6506,N,0,0,Max HP will be increased for 10 minutes.,600000,0,0,0,0,Max HP will be increased by 7% for 10 minutes
-218,6507,N,0,0,Movement speed will be increased for 15 seconds¸but Max HP will be decreased.,15000,0,0,0,0,Movement speed will be increased by 100% for 15 seconds\Max HP decreased to 90%
+218,6507,N,0,0,Movement speed will be increased for 15 seconds¸but Max HP will be decreased.,15000,0,0,0,0,Movement speed will be increased by 100% for 15 seconds\Max HP will be decreased by 90%
 219,6508,N,0,0,Physical attack will be increased for 5 minutes¸but magical resistance will be decreased.,300000,0,0,0,0,Physical attack power will be increased by 7% for 5 minutes\Magical resistance will be decreased by 5%
-220,6509,N,0,0,Magic attack will be increased for 5 minutes¸but physical defense will be decreased.,300000,0,0,0,0,Magical attack power will be increased for 6 minutes \Physical defense will be decreased by 5%
+220,6509,N,0,0,Magic attack will be increased for 5 minutes¸but physical defense will be decreased.,300000,0,0,0,0,Magical attack power will be increased by 7% for 5 minutes\Physical defense will be decreased by 5%
 221,6510,N,0,0,Critical Rate will be increased by 3% for 5 minutes.,300000,0,0,0,0,Critical Rate is increased by 3% for 5 minutes
 222,7000,Y,0,0,Defense will be increased by 5% for 5 minutes.,300000,0,0,0,0,Defense will be increased by 5% for 5 minutes
 223,7001,Y,0,0,Attack will be increaed by 5% for 5 minutes.,300000,0,0,0,0,Attack power is increased by 5% for 5 minutes
@@ -68,17 +68,162 @@ Index(wValue),StatusIndex,ShowEffect,EffectID,SceneID,NotifyMessage,LifeTime,Hp,
 301,7001,Y,0,0,Attack will be increased by 5% for 5 minutes.,300000,0,0,0,0,Increase attack by 5% in 5 minutes
 302,6511,N,0,0,You will successfully taunt 2 monsters for 10 minutes.,600000,0,0,0,0,Taunt effect for 10 minutes (Max 2 monsters)\Warning : Effect is removed when the user changes maps
 303,6512,N,0,0,Max MP will be increased for 10 minutes¸but physical attack and magical attack will be decreased.,600000,0,0,0,0,Max HP increased by 7 percent for 10 minutes\Physical/Magical attack power decreased by 5%
-304,6513,N,0,0,Movement speed will be increased for 15 seconds¸but Max HP will be decreased.,15000,0,0,0,0,Movement speed is increased by 75% for 15 seconds\Max HP decreased to 90%
+304,6513,N,0,0,Movement speed will be increased for 15 seconds¸but Max HP will be decreased.,15000,0,0,0,0,Movement speed is increased by 75% for 15 seconds\Max HP is decreased by 90%
 305,6514,N,0,0,Physical Attack will be increased for 5 minutes¸but Magic Resistance will be decreased.,300000,0,0,0,0,Physical attack power is increased by 5% for 5 minutes\Magical resistance is decreased by 7%
 306,6515,N,0,0,Magic attack power will be increased for 5 minutes¸but physical defense will be decreased.,300000,0,0,0,0,Magic attack increased by 5% for 5 minutes\Physical defense is decreased by 7%
 307,6516,N,0,0,Critical Rate will be increased for 5 minutes¸but Critical Attack Power will be decreased.,300000,0,0,0,0,Critical Rate is increased by 3% for 5 minutes\Critical attack power is decreased by 7%
 308,6517,N,0,0,You will successfully taunt 6 monsters for 10 minutes.,600000,0,0,0,0,Taunt effect for 10 minutes (Max 6 monsters)\Warning: Effect is removed when the user changes maps
 309,6518,N,0,0,Max HP and recovery rate will increase for 10 minutes.,600000,0,0,0,0,Max HP is increased by 7% for 10 minutes\HP recovery is increased
-310,6519,N,0,0,Movement Speed will be increased for 15 seconds¸but Max HP will be decreased.,15000,0,0,0,0,Movement speed is increased by 100% for 15 seconds\Max HP is decreased to 75%
+310,6519,N,0,0,Movement Speed will be increased for 15 seconds¸but Max HP will be decreased.,15000,0,0,0,0,Movement speed is increased by 100% for 15 seconds\Max HP is decreased by 75%
 311,6520,N,0,0,Physical Attack Power will be increased for 5 minutes¸but Magic Resistance will be decreased.,300000,0,0,0,0,Physical attack power is increased by 7% for 5 minutes\Magic resistance is decreased by 3%
 312,6521,N,0,0,Magic Attack Power will be increased for 5 minutes¸but Physical Defense will be decreased.,300000,0,0,0,0,Magical attack power is increased by 7% for 5 minutes\Physical defense is decreased by 3%
 313,6522,N,0,0,Critical Rate will be increased for 5 minutes.,300000,0,0,0,0,Critical Rate is increased by 5% for 5 minutes
-314,6423,Y,0,0,Max HP and MP will be increased for 5 minutes.,300000,0,0,0,0,Max HP increased\Max MP increased\\Can be used until the \<color=ff0000>October 31 maintanance date</color>
-315,6424,Y,0,0,Physical/Magic Attack Power will increase for 5 minutes.,300000,0,0,0,0,Physical attack increased\Magic attack increased \\Can used until the \<color=ff0000>October 31 maintanance date</color>
-316,6425,Y,0,0,Magical/Physical resistance will increase for 5 minutes.,300000,0,0,0,0,Magic resistance is increased\Physical resistance is increased \\Can be used until the \<color=ff0000>October 31 maintanance date</color>
-317,6426,Y,0,0,Max Shield/Shield Recovery Rate/Critical Rate will be increased for 5 minutes.,300000,0,0,0,0,Max shield increased\Shield recovery increased\Critical Rate increased \\Can be used until the \<color=ff0000>October 31 maintanance date</color>
+314,6423,Y,0,0,Max HP and MP will be increased for 5 minutes.,300000,0,0,0,0,Max HP and MP increased by 10% for 5 minutes
+315,6424,Y,0,0,Physical/Magic Attack Power will increase for 5 minutes.,300000,0,0,0,0,Physical and magic attack increased by 10% for 5 minutes
+316,6425,Y,0,0,Magical/Physical resistance will increase for 5 minutes.,300000,0,0,0,0,Magic resistance increased by 9% and defense by 20% for 5 minutes
+317,6426,Y,0,0,Max Shield/Shield Recovery Rate/Critical Rate will be increased for 5 minutes.,300000,0,0,0,0,Shield worth 10% of max HP that refills itself\Critical Rate increased\for 5 minutes
+130,6432,Y,0,0,Your HP has been restored immediately. Your Defense has been increased temporarily.,3000,1835,0,0,0,Your HP has been restored immediately. Your Defense has been increased temporarily for 3 seconds
+131,6433,Y,0,0,Your HP has been restored immediately. Your all elemental resistances have been increased temporarily.,3000,1835,0,0,0,Your HP has been restored immediately. Your all elemental resistances have been increased temporarily for 3 seconds
+132,6432,Y,0,0,Your HP has been restored immediately. Your Defense has been increased temporarily.,3000,1835,0,0,0,Your HP has been restored immediately. Your Defense has been increased temporarily for 3 seconds
+133,6433,Y,0,0,Your HP has been restored immediately. Your all elemental resistances have been increased temporarily.,3000,1835,0,0,0,Your HP has been restored immediately. Your all elemental resistances have been increased temporarily for 3 seconds
+318,6427,Y,0,0,All resistance will be increased.,300000,0,0,0,0,All resistance will be increased for 5 minutes
+319,6428,Y,0,0,Defense will be increased.,300000,0,0,0,0,Defense will be increased for 5 minutes
+320,6429,Y,0,0,When you use a skill/MP won't be consumed for 1 minute.,60000,0,0,0,0,When you use a skill/MP won't be consumed for 1 minute for 60 seconds
+321,6523,Y,0,0,Max Shield will be increased.,300000,0,0,0,0,Shield worth 5% of max HP for 5 minutes
+322,6524,Y,0,0,Defense will be increased.,300000,0,0,0,0,Defense will be increased for 5 minutes
+323,7002,Y,0,0,Strength/Dexterity/Spirit will be increased.,300000,0,0,0,0,Strength/Dexterity/Spirit will be increased for 5 minutes
+324,7003,Y,0,0,Max HP/Max Shield will be increased.,300000,0,0,0,0,Max HP +15% and a shield worth 25% of max HP for 5 minutes
+325,7004,Y,0,0,When you use a skill/MP consumption will be decreased by 2.,300000,0,0,0,0,Skills use 25% less MP for 5 minutes
+326,6427,Y,0,0,All resistance will be increased.,300000,0,0,0,0,All resistance will be increased for 5 minutes
+327,6428,Y,0,0,Defense will be increased.,300000,0,0,0,0,Defense will be increased for 5 minutes
+328,6429,Y,0,0,When you use a skill/MP won't be consumed.,60000,0,0,0,0,When you use a skill/MP won't be consumed for 60 seconds
+329,6437,Y,0,0,Max HP and MP will be increased.,300000,0,0,0,0,Max HP and MP will be increased for 5 minutes
+330,6438,Y,0,0,Attack will be increased.,300000,0,0,0,0,Attack will be increased for 5 minutes
+331,6439,Y,0,0,All resistance will be increased.,300000,0,0,0,0,All resistance will be increased for 5 minutes
+332,6407,Y,0,0,Attack will be increased.,300000,0,0,0,0,Attack will be increased for 5 minutes
+333,6408,Y,0,0,Defense will be increased.,300000,0,0,0,0,Defense will be increased for 5 minutes
+334,6429,Y,0,0,Only 1 MP consumed when skill used for 1 min,60000,0,0,0,0,Only 1 MP consumed when skill used for 1 min for 60 seconds
+335,6440,Y,0,0,Defense will be increased.,300000,0,0,0,0,Defense will be increased for 5 minutes
+336,6441,Y,0,0,Your Attack Strength and HP Recovery have been increased.,600000,0,0,0,0,Your Attack Strength and HP Recovery have been increased for 10 minutes
+337,6442,Y,0,0,Bone-piercing chill surrounds the entire body,1800000,0,0,0,0,Bone-piercing chill surrounds the entire body for 30 minutes
+338,7005,Y,0,0,Atttack and Defense will be increased.,1200000,0,0,0,0,Atttack and Defense will be increased for 20 minutes
+339,6448,Y,0,0,Max HP and MP will be increased.,300000,0,0,0,0,Max HP and MP will be increased for 5 minutes
+340,6449,Y,0,0,Physical and magic Attack will be increased.,300000,0,0,0,0,Physical and magic Attack will be increased for 5 minutes
+341,7006,Y,0,0,Increase  Attack Power.,3600000,0,0,0,0,Increase  Attack Power for 60 minutes
+342,7007,Y,0,0,Increase Defense.,3600000,0,0,0,0,Increase Defense for 60 minutes
+343,7008,Y,0,0,Increase  Attack Power /  Defense.,3600000,0,0,0,0,Increase  Attack Power /  Defense for 60 minutes
+344,7009,Y,0,0,Increase Vitality.,3600000,0,0,0,0,Increase Vitality for 60 minutes
+345,7006,Y,0,0,Increase Attack Power.,86400000,0,0,0,0,Increase Attack Power for 1440 minutes
+346,7007,Y,0,0,Increase Defense.,86400000,0,0,0,0,Increase Defense for 1440 minutes
+347,7008,Y,0,0,Increase  Attack Power /  Defense.,86400000,0,0,0,0,Increase  Attack Power /  Defense for 1440 minutes
+348,7009,Y,0,0,Increase Vitality.,86400000,0,0,0,0,Increase Vitality for 1440 minutes
+349,7006,Y,0,0,Increase  Attack Power.,604800000,0,0,0,0,Increase  Attack Power for 10080 minutes
+350,7007,Y,0,0,Increase Defense.,604800000,0,0,0,0,Increase Defense for 10080 minutes
+351,7008,Y,0,0,Increase  Attack Power /  Defense.,604800000,0,0,0,0,Increase  Attack Power /  Defense for 10080 minutes
+352,7009,Y,0,0,Increase Vitality.,604800000,0,0,0,0,Increase Vitality for 10080 minutes
+353,7006,Y,0,0,Increase  Attack Power.,600000,0,0,0,0,Increase  Attack Power for 10 minutes
+354,7007,Y,0,0,Increase Defense.,600000,0,0,0,0,Increase Defense for 10 minutes
+355,7008,Y,0,0,Increase  Attack Power /  Defense.,600000,0,0,0,0,Increase  Attack Power /  Defense for 10 minutes
+356,7009,Y,0,0,Increase Vitality.,600000,0,0,0,0,Increase Vitality for 10 minutes
+400,6700,Y,0,0,Max HP and MP will be increased.,300000,0,0,0,0,Max HP and MP will be increased for 5 minutes
+401,6701,Y,0,0,Your Anti-Personnel Defense has been increased.,600000,0,0,0,0,Max HP +6% for 10 minutes
+402,6702,Y,0,0,Your Anti-Personnel Defense has been increased.,600000,0,0,0,0,Max HP +7% for 10 minutes
+403,6703,Y,0,0,Your Anti-Personnel Defense has been increased.,600000,0,0,0,0,Max HP +8% for 10 minutes
+404,6704,Y,0,0,Increase in Max shield.,300000,0,0,0,0,Shield worth 5% of max HP for 5 minutes
+405,6705,Y,0,0,Increase in Max shield.,600000,0,0,0,0,Shield worth 10% of max HP for 10 minutes
+406,6706,Y,0,0,Increase in Max shield.,600000,0,0,0,0,Shield worth 10% of max HP for 10 minutes
+407,6707,Y,0,0,Increase in Max shield.,600000,0,0,0,0,Shield worth 10% of max HP for 10 minutes
+500,6423,Y,0,0,Max HP and MP will be increased.,600000,0,0,0,0,Max HP and MP +10% for 10 minutes
+501,6424,Y,0,0,Physical and magic Attack will be increased.,600000,0,0,0,0,Physical and magic attack +10% for 10 minutes
+502,6427,Y,0,0,Increase in Magic resistance.,600000,0,0,0,0,All resistances +10% for 10 minutes
+503,6410,Y,0,0,Defense will be increased.,600000,0,0,0,0,Defense +10% for 10 minutes
+504,6501,Y,0,0,Physical Attack will be increased.,600000,0,0,0,0,Physical attack +5% for 10 minutes
+505,6502,Y,0,0,Magic attack will be increased.,600000,0,0,0,0,Magic attack +5% for 10 minutes
+506,6427,Y,0,0,Increase in Magic resistance.,300000,0,0,0,0,Increase in Magic resistance for 5 minutes
+507,6428,Y,0,0,Defense will be increased.,300000,0,0,0,0,Defense will be increased for 5 minutes
+508,6429,Y,0,0,When you use a skill/MP won't be consumed.,60000,0,0,0,0,When you use a skill/MP won't be consumed for 60 seconds
+509,6443,Y,0,0,Defense/Physical Damage and Max HP increase,600000,0,0,0,0,Defense/Physical Damage and Max HP increase for 10 minutes
+510,6444,Y,0,0,Defense/Physical Damage and Max HP increase,600000,0,0,0,0,Defense/Physical Damage and Max HP increase for 10 minutes
+511,6445,Y,0,0,Defense/Physical Damage and Max HP increase,600000,0,0,0,0,Defense/Physical Damage and Max HP increase for 10 minutes
+512,6446,Y,0,0,Defense/Physical Damage and Max HP increase,600000,0,0,0,0,Defense/Physical Damage and Max HP increase for 10 minutes
+513,6447,Y,0,0,Increase in Critical Rate/Max HP/MP Recovery rate,600000,0,0,0,0,Increase in Critical Rate/Max HP/HP Recovery rate for 10 minutes
+514,6450,Y,0,0,Max HP/HP Recovery and Defense have been increased.,300000,0,0,20,20,Max HP/HP Recovery and Defense have been increased for 5 minutes
+515,6451,Y,0,0,Defense will be increased.,600000,0,0,0,0,Defense will be increased for 10 minutes
+516,6452,Y,0,0,Your Accuracy and Critical Attack Chance have been increased.,300000,0,0,0,0,Your Accuracy and Critical Attack Chance have been increased for 5 minutes
+517,6453,Y,0,0,Attack will be increased.,600000,0,0,0,0,Attack will be increased for 10 minutes
+518,6456,Y,0,0,Increase Max Shield/HP.,600000,0,0,0,0,Shield worth 10% of max HP and Health +30 for 10 minutes
+519,6457,Y,0,0,Increase Defense/Vitality.,600000,0,0,0,0,Increase Defense/Vitality for 10 minutes
+520,6458,Y,0,0,Spend only 1 MP for use of all skills.,300000,0,0,0,0,Spend only 1 MP for use of all skills for 5 minutes
+521,6459,Y,0,0,Increase monster damage tolerance/healing effectiveness.,300000,0,0,0,0,Increase monster damage tolerance/healing effectiveness for 5 minutes
+522,6460,Y,0,0,Increase Critical damage tolerance/HP.,300000,0,0,0,0,Increase Critical damage tolerance/HP for 5 minutes
+523,6461,Y,0,0,Increase Max HP HP Recovery Defense.,300000,0,0,0,0,Increase Max HP HP Recovery Defense for 5 minutes
+524,6462,Y,0,0,Increase all Attack Powers.,300000,0,0,0,0,Increase all Attack Powers for 5 minutes
+525,6463,Y,0,0,Increase Defense.,300000,0,0,0,0,Increase Defense for 5 minutes
+526,6464,Y,0,0,Increase Hit Rate.,300000,0,0,0,0,Increase Hit Rate for 5 minutes
+527,6465,Y,0,0,Increase Vitality.,300000,0,0,0,0,Increase Vitality for 5 minutes
+528,6466,Y,0,0,Increase Max HP.,300000,0,0,0,0,Increase Max HP for 5 minutes
+529,6467,Y,0,0,Increase Max MP.,300000,0,0,0,0,Increase Max MP for 5 minutes
+530,6470,Y,0,0,Increase Max HP.,600000,0,0,0,0,Increase Max HP for 10 minutes
+1000,6800,Y,0,0,Guard rate increased.,60000,0,0,0,0,Guard rate +5% for 60 seconds
+1001,6801,Y,0,0,Max HP increased.,60000,0,0,0,0,Max HP +5% for 60 seconds
+1002,6802,Y,0,0,Max MP increased.,60000,0,0,0,0,Max MP +5% for 60 seconds
+1003,6803,Y,0,0,Shield raised.,60000,0,0,0,0,Shield worth 5% of max HP for 60 seconds
+1004,6804,Y,0,0,Defense increased.,60000,0,0,0,0,Defense +5% for 60 seconds
+1005,6805,Y,0,0,Defense/Shield/Max HP/Max MP/Guard rate increased.,300000,0,0,0,0,Defense/Max HP/Max MP/Guard rate +5% and a shield worth 5% of max HP for 5 minutes
+1006,6806,Y,0,0,Increase Physical/Magic Attack Power.,300000,0,0,0,0,Increase Physical/Magic Attack Power for 5 minutes
+1007,6807,Y,0,0,Increase Magic and Physical Resistances.,300000,0,0,0,0,Increase Magic and Physical Resistances for 5 minutes
+1008,6808,Y,0,0,Increase Max Shield/HP/MP.,300000,0,0,0,0,Max HP and MP +10% and a shield worth 10% of max HP for 5 minutes
+1009,6809,Y,0,0,Increase Defense/Critical Attack Chance/Critical damage.,300000,0,0,0,0,Increase Defense/Critical Attack Chance/Critical damage for 5 minutes
+1100,7108,Y,0,0,Slightly increase Shield Recovery.,3000,0,0,0,0,Slightly increase Shield Recovery for 3 seconds
+1101,7109,Y,0,0,Increase Shield Recovery.,3000,0,0,0,0,Increase Shield Recovery for 3 seconds
+1102,7110,Y,0,0,Considerably increase Shield Recovery.,3000,0,0,0,0,Considerably increase Shield Recovery for 3 seconds
+1103,7111,Y,0,0,Significantly increase Shield Recovery.,3000,0,0,0,0,Significantly increase Shield Recovery for 3 seconds
+134,0,Y,0,0,Recovers all HP.,10000,0,0,100,0,Recovers all HP
+135,0,Y,0,0,Recovers all MP.,10000,0,0,0,100,Recovers all MP
+357,41016,Y,0,0,Max HP +10% for 30 minutes.,1800000,0,0,0,0,Max HP +10% for 30 minutes
+358,41017,Y,0,0,Max MP +10% for 30 minutes.,1800000,0,0,0,0,Max MP +10% for 30 minutes
+359,41018,Y,0,0,Max HP and MP +10% for 30 minutes.,1800000,0,0,0,0,Max HP and MP +10% for 30 minutes
+360,41010,Y,0,0,Strength +30 for 10 minutes.,600000,0,0,0,0,Strength +30 for 10 minutes
+361,41011,Y,0,0,"Strength +60, Dexterity -20 for 10 minutes.",600000,0,0,0,0,"Strength +60, Dexterity -20 for 10 minutes"
+362,41012,Y,0,0,Dexterity +30 for 10 minutes.,600000,0,0,0,0,Dexterity +30 for 10 minutes
+363,41013,Y,0,0,"Dexterity +60, Strength -20 for 10 minutes.",600000,0,0,0,0,"Dexterity +60, Strength -20 for 10 minutes"
+364,41014,Y,0,0,Max MP +500 for 10 minutes.,600000,0,0,0,0,Max MP +500 for 10 minutes
+365,41015,Y,0,0,"Max MP +1000, max HP -300 for 10 minutes.",600000,0,0,0,0,"Max MP +1000, max HP -300 for 10 minutes"
+531,0,Y,0,0,Recovers 30% of HP and MP.,10000,0,0,30,30,Recovers 30% of HP and MP
+532,0,Y,0,0,Recovers 50% of HP.,10000,0,0,50,0,Recovers 50% of HP
+533,0,Y,0,0,Recovers 50% of HP and MP.,10000,0,0,50,50,Recovers 50% of HP and MP
+540,41000,Y,0,0,Spirit +25 for 20 minutes.,1200000,0,0,0,0,Spirit +25 for 20 minutes
+541,41001,Y,0,0,Strength +25 for 20 minutes.,1200000,0,0,0,0,Strength +25 for 20 minutes
+542,41002,Y,0,0,Dexterity +25 for 20 minutes.,1200000,0,0,0,0,Dexterity +25 for 20 minutes
+543,41003,Y,0,0,Health +15 for 20 minutes.,1200000,0,0,0,0,Health +15 for 20 minutes
+975,41020,Y,0,0,Fire resistance +50 for 10 minutes.,600000,0,0,0,0,Fire resistance +50 for 10 minutes
+976,41021,Y,0,0,Ice resistance +50 for 10 minutes.,600000,0,0,0,0,Ice resistance +50 for 10 minutes
+977,41022,Y,0,0,Lightning resistance +50 for 10 minutes.,600000,0,0,0,0,Lightning resistance +50 for 10 minutes
+978,41023,Y,0,0,Poison resistance +50 for 10 minutes.,600000,0,0,0,0,Poison resistance +50 for 10 minutes
+979,41024,Y,0,0,Curse resistance +50 for 10 minutes.,600000,0,0,0,0,Curse resistance +50 for 10 minutes
+980,41025,Y,0,0,Fire resistance +75 for 10 minutes.,600000,0,0,0,0,Fire resistance +75 for 10 minutes
+981,41026,Y,0,0,Ice resistance +75 for 10 minutes.,600000,0,0,0,0,Ice resistance +75 for 10 minutes
+982,41027,Y,0,0,Lightning resistance +75 for 10 minutes.,600000,0,0,0,0,Lightning resistance +75 for 10 minutes
+983,41028,Y,0,0,Poison resistance +75 for 10 minutes.,600000,0,0,0,0,Poison resistance +75 for 10 minutes
+984,41029,Y,0,0,Curse resistance +75 for 10 minutes.,600000,0,0,0,0,Curse resistance +75 for 10 minutes
+985,41030,Y,0,0,Fire resistance +100 for 10 minutes.,600000,0,0,0,0,Fire resistance +100 for 10 minutes
+986,41031,Y,0,0,Ice resistance +100 for 10 minutes.,600000,0,0,0,0,Ice resistance +100 for 10 minutes
+987,41032,Y,0,0,Lightning resistance +100 for 10 minutes.,600000,0,0,0,0,Lightning resistance +100 for 10 minutes
+988,41033,Y,0,0,Poison resistance +100 for 10 minutes.,600000,0,0,0,0,Poison resistance +100 for 10 minutes
+989,41034,Y,0,0,Curse resistance +100 for 10 minutes.,600000,0,0,0,0,Curse resistance +100 for 10 minutes
+990,41035,Y,0,0,Fire resistance +125 for 10 minutes.,600000,0,0,0,0,Fire resistance +125 for 10 minutes
+991,41036,Y,0,0,Ice resistance +125 for 10 minutes.,600000,0,0,0,0,Ice resistance +125 for 10 minutes
+992,41037,Y,0,0,Lightning resistance +125 for 10 minutes.,600000,0,0,0,0,Lightning resistance +125 for 10 minutes
+993,41038,Y,0,0,Poison resistance +125 for 10 minutes.,600000,0,0,0,0,Poison resistance +125 for 10 minutes
+994,41039,Y,0,0,Curse resistance +125 for 10 minutes.,600000,0,0,0,0,Curse resistance +125 for 10 minutes
+995,41040,Y,0,0,Fire resistance +150 for 10 minutes.,600000,0,0,0,0,Fire resistance +150 for 10 minutes
+996,41041,Y,0,0,Ice resistance +150 for 10 minutes.,600000,0,0,0,0,Ice resistance +150 for 10 minutes
+997,41042,Y,0,0,Lightning resistance +150 for 10 minutes.,600000,0,0,0,0,Lightning resistance +150 for 10 minutes
+998,41043,Y,0,0,Poison resistance +150 for 10 minutes.,600000,0,0,0,0,Poison resistance +150 for 10 minutes
+999,41044,Y,0,0,Curse resistance +150 for 10 minutes.,600000,0,0,0,0,Curse resistance +150 for 10 minutes
+1104,41045,Y,0,0,Fire resistance +175 for 10 minutes.,600000,0,0,0,0,Fire resistance +175 for 10 minutes
+1105,41046,Y,0,0,Ice resistance +175 for 10 minutes.,600000,0,0,0,0,Ice resistance +175 for 10 minutes
+1106,41047,Y,0,0,Lightning resistance +175 for 10 minutes.,600000,0,0,0,0,Lightning resistance +175 for 10 minutes
+1107,41048,Y,0,0,Poison resistance +175 for 10 minutes.,600000,0,0,0,0,Poison resistance +175 for 10 minutes
+1108,41049,Y,0,0,Curse resistance +175 for 10 minutes.,600000,0,0,0,0,Curse resistance +175 for 10 minutes
+6,41019,Y,0,0,Fishing: much better catch rate for 24 hours.,86400000,0,0,0,0,Fishing: much better catch rate for 24 hours

@@ -9,8 +9,8 @@ PCClassFlag,SEG
 Target,4
 AvailFlag,1
 IconIndex,923
-IconPosX,1
-IconPosY,4
+IconPosX,2
+IconPosY,3
 IconTabIndex,3
 Description,블러드 윕\ 이계의 창을 소환하여 적을 찌른다.(물리공격)\ 공격받은 적의 피는 블러드 윕과 융화되어 폭발한다.(저주공격)
 ActionType,PREPARE

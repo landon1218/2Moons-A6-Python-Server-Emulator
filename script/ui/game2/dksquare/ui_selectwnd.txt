@@ -1,0 +1,1883 @@
+<window>
+name Selectwnd
+enable true
+visible true
+layer 100
+rect -217 -170 218 171
+position center center
+titlerect 28 2 405 16
+<panel>
+id pan_select
+enable true
+visible true
+layer 100
+rect 0 0 435 341
+<image>
+key none
+screen DKSquare
+index 14
+</image>
+<label>
+id lbl_title
+enable true
+visible true
+layer 10
+rect 28 2 377 14
+position 0 1
+align center
+<title>
+color ffffffff
+fontIndex 4
+text2 160 13
+</title>
+</label>
+<button>
+id btn_exit
+enable true
+visible true
+layer 100
+rect 419 3 13 13
+<image>
+key none
+screen etc_01
+index 3
+</image>
+<image>
+key over
+screen etc_01
+index 4
+</image>
+<image>
+key down
+screen etc_01
+index 5
+</image>
+</button>
+<label>
+id lbl_select
+enable true
+visible true
+layer 10
+rect 34 32 140 15
+align left
+<title>
+color ffffffff
+fontIndex 2
+text2 160 19
+</title>
+</label>
+<button>
+id btn_newcamp
+enable true
+visible true
+layer 100
+rect 210 30 83 18
+align center
+sound 0
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 20
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id btn_refresh
+enable true
+visible true
+layer 100
+rect 401 27 26 26
+<image>
+key none
+screen DKSquare
+index 13
+</image>
+<image>
+key over
+screen DKSquare
+index 13
+</image>
+<image>
+key down
+screen DKSquare
+index 12
+</image>
+<image>
+key disable
+screen DKSquare
+index 11
+</image>
+</button>
+<panel>
+id pan_selectwndctrl
+enable true
+visible true
+layer 100
+rect 6 61 422 236
+align center
+<vscroll>
+id selectwnd_scroll
+enable true
+visible true
+layer 100
+rect 410 0 12 236
+maxvalue 0
+buttontick 1
+<button>
+id selectwnd_scroll_upbtn
+enable true
+visible true
+layer 100
+rect 0 0 12 12
+type 1
+<image>
+key 0
+screen etc_01
+index 19
+</image>
+<image>
+key over
+screen etc_01
+index 20
+</image>
+<image>
+key down
+screen etc_01
+index 21
+</image>
+<image>
+key disable
+screen etc_01
+index 18
+</image>
+</button>
+<button>
+id selectwnd_scroll_downbtn
+enable true
+visible true
+layer 100
+rect 0 224 12 12
+type 1
+<image>
+key 0
+screen etc_01
+index 15
+</image>
+<image>
+key over
+screen etc_01
+index 16
+</image>
+<image>
+key down
+screen etc_01
+index 17
+</image>
+<image>
+key disable
+screen etc_01
+index 14
+</image>
+</button>
+<panel>
+id selectwnd_scroll_bar
+enable true
+visible true
+layer 100
+rect 0 0 12 19
+moveable true
+noneimage true
+<image>
+key none
+screen etc_01
+index 24
+</image>
+<image>
+key over
+screen etc_01
+index 25
+</image>
+</panel>
+</vscroll>
+</panel>
+</panel>
+<panel>
+id freeboard
+enable true
+visible true
+layer 100
+rect 6 61 410 254
+<label>
+id hd12_0
+enable true
+visible true
+layer 110
+rect 0 0 20 18
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 14
+</title>
+</label>
+<label>
+id sqn00
+enable true
+visible false
+layer 110
+rect 0 18 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn01
+enable true
+visible false
+layer 110
+rect 0 36 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn02
+enable true
+visible false
+layer 110
+rect 0 54 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn03
+enable true
+visible false
+layer 110
+rect 0 72 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn04
+enable true
+visible false
+layer 110
+rect 0 90 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn05
+enable true
+visible false
+layer 110
+rect 0 108 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn06
+enable true
+visible false
+layer 110
+rect 0 126 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn07
+enable true
+visible false
+layer 110
+rect 0 144 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn08
+enable true
+visible false
+layer 110
+rect 0 162 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn09
+enable true
+visible false
+layer 110
+rect 0 180 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn10
+enable true
+visible false
+layer 110
+rect 0 198 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqn11
+enable true
+visible false
+layer 110
+rect 0 216 20 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd12_1
+enable true
+visible true
+layer 110
+rect 20 0 190 18
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 15
+</title>
+</label>
+<button>
+id sqc00
+enable true
+visible false
+layer 110
+rect 24 18 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc01
+enable true
+visible false
+layer 110
+rect 24 36 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc02
+enable true
+visible false
+layer 110
+rect 24 54 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc03
+enable true
+visible false
+layer 110
+rect 24 72 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc04
+enable true
+visible false
+layer 110
+rect 24 90 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc05
+enable true
+visible false
+layer 110
+rect 24 108 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc06
+enable true
+visible false
+layer 110
+rect 24 126 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc07
+enable true
+visible false
+layer 110
+rect 24 144 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc08
+enable true
+visible false
+layer 110
+rect 24 162 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc09
+enable true
+visible false
+layer 110
+rect 24 180 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc10
+enable true
+visible false
+layer 110
+rect 24 198 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<button>
+id sqc11
+enable true
+visible false
+layer 110
+rect 24 216 182 18
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+<title>
+state none
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+<title>
+state over
+color ffFFFFFF
+fontIndex 4
+position 0 3
+</title>
+</button>
+<label>
+id hd12_2
+enable true
+visible true
+layer 110
+rect 204 0 72 18
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 16
+</title>
+</label>
+<label>
+id sqp00
+enable true
+visible false
+layer 110
+rect 210 18 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp01
+enable true
+visible false
+layer 110
+rect 210 36 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp02
+enable true
+visible false
+layer 110
+rect 210 54 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp03
+enable true
+visible false
+layer 110
+rect 210 72 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp04
+enable true
+visible false
+layer 110
+rect 210 90 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp05
+enable true
+visible false
+layer 110
+rect 210 108 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp06
+enable true
+visible false
+layer 110
+rect 210 126 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp07
+enable true
+visible false
+layer 110
+rect 210 144 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp08
+enable true
+visible false
+layer 110
+rect 210 162 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp09
+enable true
+visible false
+layer 110
+rect 210 180 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp10
+enable true
+visible false
+layer 110
+rect 210 198 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id sqp11
+enable true
+visible false
+layer 110
+rect 210 216 60 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd12_3
+enable true
+visible true
+layer 110
+rect 270 0 80 18
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 17
+</title>
+</label>
+<panel>
+id sqw00
+enable true
+visible false
+layer 110
+rect 278 20 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf00
+enable true
+visible false
+layer 110
+rect 278 20 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs00
+enable true
+visible false
+layer 110
+rect 302 18 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw01
+enable true
+visible false
+layer 110
+rect 278 38 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf01
+enable true
+visible false
+layer 110
+rect 278 38 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs01
+enable true
+visible false
+layer 110
+rect 302 36 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw02
+enable true
+visible false
+layer 110
+rect 278 56 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf02
+enable true
+visible false
+layer 110
+rect 278 56 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs02
+enable true
+visible false
+layer 110
+rect 302 54 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw03
+enable true
+visible false
+layer 110
+rect 278 74 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf03
+enable true
+visible false
+layer 110
+rect 278 74 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs03
+enable true
+visible false
+layer 110
+rect 302 72 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw04
+enable true
+visible false
+layer 110
+rect 278 92 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf04
+enable true
+visible false
+layer 110
+rect 278 92 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs04
+enable true
+visible false
+layer 110
+rect 302 90 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw05
+enable true
+visible false
+layer 110
+rect 278 110 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf05
+enable true
+visible false
+layer 110
+rect 278 110 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs05
+enable true
+visible false
+layer 110
+rect 302 108 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw06
+enable true
+visible false
+layer 110
+rect 278 128 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf06
+enable true
+visible false
+layer 110
+rect 278 128 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs06
+enable true
+visible false
+layer 110
+rect 302 126 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw07
+enable true
+visible false
+layer 110
+rect 278 146 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf07
+enable true
+visible false
+layer 110
+rect 278 146 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs07
+enable true
+visible false
+layer 110
+rect 302 144 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw08
+enable true
+visible false
+layer 110
+rect 278 164 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf08
+enable true
+visible false
+layer 110
+rect 278 164 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs08
+enable true
+visible false
+layer 110
+rect 302 162 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw09
+enable true
+visible false
+layer 110
+rect 278 182 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf09
+enable true
+visible false
+layer 110
+rect 278 182 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs09
+enable true
+visible false
+layer 110
+rect 302 180 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw10
+enable true
+visible false
+layer 110
+rect 278 200 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf10
+enable true
+visible false
+layer 110
+rect 278 200 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs10
+enable true
+visible false
+layer 110
+rect 302 198 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id sqw11
+enable true
+visible false
+layer 110
+rect 278 218 22 15
+<image>
+key none
+screen DKSquare
+index 15
+</image>
+</panel>
+<panel>
+id sqf11
+enable true
+visible false
+layer 110
+rect 278 218 22 15
+<image>
+key none
+screen DKSquare
+index 16
+</image>
+</panel>
+<label>
+id sqs11
+enable true
+visible false
+layer 110
+rect 302 216 48 18
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd12_4
+enable true
+visible true
+layer 110
+rect 350 0 60 18
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 18
+</title>
+</label>
+<button>
+id sqb00
+enable true
+visible false
+layer 110
+rect 352 19 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb01
+enable true
+visible false
+layer 110
+rect 352 37 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb02
+enable true
+visible false
+layer 110
+rect 352 55 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb03
+enable true
+visible false
+layer 110
+rect 352 73 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb04
+enable true
+visible false
+layer 110
+rect 352 91 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb05
+enable true
+visible false
+layer 110
+rect 352 109 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb06
+enable true
+visible false
+layer 110
+rect 352 127 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb07
+enable true
+visible false
+layer 110
+rect 352 145 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb08
+enable true
+visible false
+layer 110
+rect 352 163 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb09
+enable true
+visible false
+layer 110
+rect 352 181 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb10
+enable true
+visible false
+layer 110
+rect 352 199 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id sqb11
+enable true
+visible false
+layer 110
+rect 352 217 56 16
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 23
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<panel>
+id sql00
+enable true
+visible false
+layer 90
+rect 0 35 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql01
+enable true
+visible false
+layer 90
+rect 0 53 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql02
+enable true
+visible false
+layer 90
+rect 0 71 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql03
+enable true
+visible false
+layer 90
+rect 0 89 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql04
+enable true
+visible false
+layer 90
+rect 0 107 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql05
+enable true
+visible false
+layer 90
+rect 0 125 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql06
+enable true
+visible false
+layer 90
+rect 0 143 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql07
+enable true
+visible false
+layer 90
+rect 0 161 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql08
+enable true
+visible false
+layer 90
+rect 0 179 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql09
+enable true
+visible false
+layer 90
+rect 0 197 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql10
+enable true
+visible false
+layer 90
+rect 0 215 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+<panel>
+id sql11
+enable true
+visible false
+layer 90
+rect 0 233 410 2
+<image>
+key none
+screen StorePurchase
+index 2
+</image>
+</panel>
+</panel>
+</window>

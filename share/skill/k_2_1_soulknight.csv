@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,1 4
 AvailFlag,1
 IconIndex,85
-IconPosX,0
-IconPosY,4
-IconTabIndex,2
+IconPosX,1
+IconPosY,3
+IconTabIndex,4
 Description,소울 나이트
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

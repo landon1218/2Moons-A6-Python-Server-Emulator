@@ -10,8 +10,8 @@ Target,4
 AvailFlag,1
 IconIndex,23
 IconPosX,1
-IconPosY,1
-IconTabIndex,1
+IconPosY,0
+IconTabIndex,2
 Description,메이스 계열\적의 상체를 향해 메이스를 강하게휘둘러\큰 피해를 입힌다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

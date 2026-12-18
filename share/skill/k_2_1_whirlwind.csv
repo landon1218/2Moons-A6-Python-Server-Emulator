@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,1 4
 AvailFlag,1
 IconIndex,84
-IconPosX,0
-IconPosY,3
-IconTabIndex,2
+IconPosX,1
+IconPosY,2
+IconTabIndex,4
 Description,모든 무기\ 원심력을 이용해 빠르게 회전하여 다수의 적을\베어버리는 강력한 기술. 
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

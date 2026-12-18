@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,1 4
 AvailFlag,1
 IconIndex,24
-IconPosX,1
+IconPosX,2
 IconPosY,3
-IconTabIndex,1
+IconTabIndex,2
 Description,메이스 계열\ 메이스를 땅에 내려쳐 대지에 진동을 일으킨다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

@@ -120,11 +120,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -527,11 +528,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -937,11 +939,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -1218,15 +1221,15 @@ your own wits to decide where to stick it. Eh?
 
 code 21000 #ask to go to other master
 {
-Presto! You will have divined by now that I am a 
-Magician Skill Master. 
-My advice to you is that you conjure up your own 
-skill master. 
+Presto! You will have divined by now that I am a
+Magician Skill Master.
+My advice to you is that you conjure up your own
+skill master.
 
-What? You don't know where to find your skill 
-master? There is a map that may prove 
-serviceable, if you cannot use even the most 
-paltry location magic. 
+What? You don't know where to find your skill
+master? There is a map that may prove
+serviceable, if you cannot use even the most
+paltry location magic.
 
 }
 
@@ -1346,11 +1349,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -1695,8 +1699,8 @@ At your level? Hmm. Maybe you could go hack
 apart a few small monsters in North Ares. Leave
 Braiken Castle and move through the teleport to
 enter North Ares. Because it is on the way to
-Denebe, a lot of low, but mean monsters gather in
-that area. Go see what you can do.
+Denebe, a lot of low, but mean monsters gather
+in that area. Go see what you can do.
 
 Oh, don't worry too much. These monsters are
 even weaker than you. If you could easily kill the
@@ -1755,11 +1759,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -2098,8 +2103,8 @@ At your level? Hmm. Maybe you could go hack
 apart a few small monsters in North Ares. Leave
 Braiken Castle and move through the teleport to
 enter North Ares. Because it is on the way to
-Denebe, a lot of low, but mean monsters gather in
-that area. Go see what you can do.
+Denebe, a lot of low, but mean monsters gather
+in that area. Go see what you can do.
 
 Oh, don't worry too much. These monsters are
 even weaker than you. If you could easily kill the
@@ -2158,11 +2163,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -2512,8 +2518,8 @@ At your level? Hmm. Maybe you could go hack
 apart a few small monsters in North Morte. Leave
 Loa Castle and move through the teleport to
 enter North Morte. Because it is on the way to
-Denebe, a lot of low, but mean monsters gather in
-that area. Go see what you can do.
+Denebe, a lot of low, but mean monsters gather
+in that area. Go see what you can do.
 
 Oh, don't worry too much. These monsters are
 even weaker than you. If you could easily kill the
@@ -2572,11 +2578,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -2675,9 +2682,9 @@ I would like to hear about some other things.
 code 14000 #Quest info (Morte Journey)
 {
 I heard Fidelio, the east gate guard, is looking for
-someone to help him. If you have time, you should
-go see what he needs. You can find Fidelio next to
-the outer castle's east gate.
+someone to help him. If you have time, you
+should go see what he needs. You can find Fidelio
+next to the outer castle's east gate.
 
 And don't forget, helping people in need is as
 important as fighting the monsters.
@@ -2851,13 +2858,13 @@ code 21000 #ask to go to other master
 {
 Your powers of observation are obviously poor. I
 am a Knight Skill Master, and as such, I cannot
-advise one such as you. Why don't you hone your
-keen discernment skills and find a Skill Master
+advise one such as you. Why don't you hone
+your keen discernment skills and find a Skill Master
 who cares about your sort?
 
 Don't tell me you don't know where your Skill
-Master is? Try looking on the map then. Now move
-along.
+Master is? Try looking on the map then. Now
+move along.
 
 }
 
@@ -2916,8 +2923,8 @@ At your level? Hmm. Maybe you could go hack
 apart a few small monsters in North Morte. Leave
 Loa Castle and move through the teleport to
 enter North Morte. Because it is on the way to
-Denebe, a lot of low, but mean monsters gather in
-that area. Go see what you can do.
+Denebe, a lot of low, but mean monsters gather
+in that area. Go see what you can do.
 
 Oh, don't worry too much. These monsters are
 even weaker than you. If you could easily kill the
@@ -2976,11 +2983,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -3079,9 +3087,9 @@ I would like to hear about some other things.
 code 14000 #Quest info (Morte Journey)
 {
 I heard Fidelio, the east gate guard, is looking for
-someone to help him. If you have time, you should
-go see what he needs. You can find Fidelio next to
-the outer castle's east gate.
+someone to help him. If you have time, you
+should go see what he needs. You can find Fidelio
+next to the outer castle's east gate.
 
 And don't forget, helping people in need is as
 important as fighting the monsters.
@@ -3261,7 +3269,8 @@ class?
 
 As we say, the arrow flies straight, only the
 archer misses the mark. Perhaps you need to
-check the map and refine your aim. Haha. Go now.
+check the map and refine your aim. Haha. Go
+now.
 
 }
 
@@ -3320,8 +3329,8 @@ At your level? Hmm. Maybe you could go hack
 apart a few small monsters in North Morte. Leave
 Loa Castle and move through the teleport to
 enter North Morte. Because it is on the way to
-Denebe, a lot of low, but mean monsters gather in
-that area. Go see what you can do.
+Denebe, a lot of low, but mean monsters gather
+in that area. Go see what you can do.
 
 Oh, don't worry too much. These monsters are
 even weaker than you. If you could easily kill the
@@ -3380,11 +3389,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -3483,9 +3493,9 @@ I would like to hear about some other things.
 code 14000 #Quest info (Morte Journey)
 {
 I heard Fidelio, the east gate guard, is looking for
-someone to help him. If you have time, you should
-go see what he needs. You can find Fidelio next to
-the outer castle's east gate.
+someone to help him. If you have time, you
+should go see what he needs. You can find Fidelio
+next to the outer castle's east gate.
 
 And don't forget, helping people in need is as
 important as fighting the monsters.
@@ -3723,8 +3733,8 @@ At your level? Hmm. Maybe you could go hack
 apart a few small monsters in North Morte. Leave
 Loa Castle and move through the teleport to
 enter North Morte. Because it is on the way to
-Denebe, a lot of low, but mean monsters gather in
-that area. Go see what you can do.
+Denebe, a lot of low, but mean monsters gather
+in that area. Go see what you can do.
 
 Oh, don't worry too much. These monsters are
 even weaker than you. If you could easily kill the
@@ -3783,11 +3793,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -3886,9 +3897,9 @@ I would like to hear about some other things.
 code 14000 #Quest info (Morte Journey)
 {
 I heard Fidelio, the east gate guard, is looking for
-someone to help him. If you have time, you should
-go see what he needs. You can find Fidelio next to
-the outer castle's east gate.
+someone to help him. If you have time, you
+should go see what he needs. You can find Fidelio
+next to the outer castle's east gate.
 
 And don't forget, helping people in need is as
 important as fighting the monsters.
@@ -4127,8 +4138,8 @@ At your level? Hmm. Maybe you could go hack
 apart a few small monsters in North Morte. Leave
 Loa Castle and move through the teleport to
 enter North Morte. Because it is on the way to
-Denebe, a lot of low, but mean monsters gather in
-that area. Go see what you can do.
+Denebe, a lot of low, but mean monsters gather
+in that area. Go see what you can do.
 
 Oh, don't worry too much. These monsters are
 even weaker than you. If you could easily kill the
@@ -4187,11 +4198,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -4290,9 +4302,9 @@ I would like to hear about some other things.
 code 14000 #Quest info (Morte Journey)
 {
 I heard Fidelio, the east gate guard, is looking for
-someone to help him. If you have time, you should
-go see what he needs. You can find Fidelio next to
-the outer castle's east gate.
+someone to help him. If you have time, you
+should go see what he needs. You can find Fidelio
+next to the outer castle's east gate.
 
 And don't forget, helping people in need is as
 important as fighting the monsters.
@@ -4527,8 +4539,8 @@ At your level? Hmm. Maybe you could go hack
 apart a few small monsters in North Morte. Leave
 Loa Castle and move through the teleport to
 enter North Morte. Because it is on the way to
-Denebe, a lot of low, but mean monsters gather in
-that area. Go see what you can do.
+Denebe, a lot of low, but mean monsters gather
+in that area. Go see what you can do.
 
 Oh, don't worry too much. These monsters are
 even weaker than you. If you could easily kill the
@@ -4587,11 +4599,12 @@ Thank you. I will go now.
 
 code 11300 #Level 20 and higher
 {
-Why do you come asking me for help. You can find
-your own way now. Do I look like your mother? 
+Why do you come asking me for help. You can
+find your own way now. Do I look like your
+mother?
 
-I will still be here, but you must make your 
-own choices if you hope to survive. 
+I will still be here, but you must make your own
+choices if you hope to survive.
 
 Good luck.
 
@@ -4690,9 +4703,9 @@ I would like to hear about some other things.
 code 14000 #Quest info (Morte Journey)
 {
 I heard Fidelio, the east gate guard, is looking for
-someone to help him. If you have time, you should
-go see what he needs. You can find Fidelio next to
-the outer castle's east gate.
+someone to help him. If you have time, you
+should go see what he needs. You can find Fidelio
+next to the outer castle's east gate.
 
 And don't forget, helping people in need is as
 important as fighting the monsters.
@@ -5142,8 +5155,8 @@ your inventory.
 
 You should take important items to the stash, or
 sell useless stuff to me and make some space. Up
-to you. In any case, you'll need to empty your bag
-and come back to me. Then I can give you
+to you. In any case, you'll need to empty your
+bag and come back to me. Then I can give you
 something.
 }
 
@@ -5279,14 +5292,15 @@ Well, I had hoped she would have the courage to
 come to me herself, but apparently she hasn't
 learned so much, after all. Sending you to do
 what she should do for herself... I really had
-hoped that she could ask forgiveness face to face.
+hoped that she could ask forgiveness face to
+face.
 
 Still, I won't give up on her yet. We have been
-friends a long time,so I will wait a bit longer. 
+friends a long time,so I will wait a bit longer.
 
 I know that people's personalities don't change
- that fast, especially not hers. But please don't
-tell her what I've said.
+that fast, especially not hers. But please don't tell
+her what I've said.
 
 
 
@@ -5643,8 +5657,8 @@ You should take important items to the stash. You
 could also sell useless stuff to me and make some
 space.
 
-Anyways, empty your bag and come back to me. I
-will give you this gift.
+Anyways, empty your bag and come back to me.
+I will give you this gift.
 }
 
 code 10000 #Issuing dialogue
@@ -5710,8 +5724,8 @@ pride get you killed, eh?
 code 15000 #middle dialogue
 {
 Ah! You talked to Axion, right? And you're curious
-about the socket refinement? Good. Then listen to
-me and listen well. I will explain to you briefly
+about the socket refinement? Good. Then listen
+to me and listen well. I will explain to you briefly
 how socket refinement works.
 
 Think of sockets as special holes in an item that
@@ -6101,8 +6115,8 @@ your inventory.
 
 You should take important items to the stash, or
 sell useless stuff to me and make some space. Up
-to you. In any case, you'll need to empty your bag
-and come back to me. Then I can give you
+to you. In any case, you'll need to empty your
+bag and come back to me. Then I can give you
 something.
 }
 
@@ -6617,8 +6631,8 @@ You should take important items to the stash. You
 could also sell useless stuff to me and make some
 space.
 
-Anyways, empty your bag and come back to me. I
-will give you this gift.
+Anyways, empty your bag and come back to me.
+I will give you this gift.
 }
 
 code 10000 #Issuing dialogue
@@ -6684,8 +6698,8 @@ pride get you killed, eh?
 code 15000 #middle dialogue
 {
 Ah! You talked to Axion, right? And you're curious
-about the socket refinement? Good. Then listen to
-me and listen well. I will explain to you briefly
+about the socket refinement? Good. Then listen
+to me and listen well. I will explain to you briefly
 how socket refinement works.
 
 Think of sockets as special holes in an item that
@@ -7077,8 +7091,8 @@ your inventory.
 
 You should take important items to the stash, or
 sell useless stuff to me and make some space. Up
-to you. In any case, you'll need to empty your bag
-and come back to me. Then I can give you
+to you. In any case, you'll need to empty your
+bag and come back to me. Then I can give you
 something.
 }
 
@@ -7216,14 +7230,15 @@ Well, I had hoped she would have the courage to
 come to me herself, but apparently she hasn't
 learned so much, after all. Sending you to do
 what she should do for herself... I really had
-hoped that she could ask forgiveness face to face.
+hoped that she could ask forgiveness face to
+face.
 
 Still, I won't give up on her yet. We have been
-friends a long time,so I will wait a bit longer. 
+friends a long time,so I will wait a bit longer.
 
 I know that people's personalities don't change
- that fast, especially not hers. But please don't
-tell her what I've said.
+that fast, especially not hers. But please don't tell
+her what I've said.
 
 
 
@@ -7580,8 +7595,8 @@ You should take important items to the stash. You
 could also sell useless stuff to me and make some
 space.
 
-Anyways, empty your bag and come back to me. I
-will give you this gift.
+Anyways, empty your bag and come back to me.
+I will give you this gift.
 }
 
 code 10000 #Issuing dialogue
@@ -7647,8 +7662,8 @@ pride get you killed, eh?
 code 15000 #middle dialogue
 {
 Ah! You talked to Axion, right? And you're curious
-about the socket refinement? Good. Then listen to
-me and listen well. I will explain to you briefly
+about the socket refinement? Good. Then listen
+to me and listen well. I will explain to you briefly
 how socket refinement works.
 
 Think of sockets as special holes in an item that
@@ -8041,8 +8056,8 @@ your inventory.
 
 You should take important items to the stash, or
 sell useless stuff to me and make some space. Up
-to you. In any case, you'll need to empty your bag
-and come back to me. Then I can give you
+to you. In any case, you'll need to empty your
+bag and come back to me. Then I can give you
 something.
 }
 
@@ -8157,18 +8172,18 @@ Then why don't you reconcile? Why stay mad?
 
 code 16000 #Dialogue continued
 {
-No. Time has passed, and I don't hate her or 
+No. Time has passed, and I don't hate her or
 anything like that.
 
-It was Daisy that Bernado chose, not me....
-I need to accept what is true. But... ah... 
-I still cry when I think about it. Sob.... 
+It was Daisy that Bernado chose, not me.... I
+need to accept what is true. But... ah... I still cry
+when I think about it. Sob....
 
-I am sorry. You must think me very immature. 
-But you see, I loved Bernado for a long time...
+I am sorry. You must think me very immature. But
+you see, I loved Bernado for a long time...
 
-But Daisy... Daisy has been my friend even longer,
-and she is still precious to me. 
+But Daisy... Daisy has been my friend even
+longer, and she is still precious to me.
 
 
 }
@@ -8180,27 +8195,26 @@ I don't know what I can do, then.
 
 code 17000 #finishing middle dialogue
 {
-I am sad that our friendship turned sour. 
-We used to be best friends... but I guess Daisy is 
-struggling with it too. 
+I am sad that our friendship turned sour. We
+used to be best friends... but I guess Daisy is
+struggling with it too.
 
-She tried to talk to me many times, you know, 
-but I ignored her.... I guess I wanted her to 
-come to me and apologize, you know, and tell me 
-about the wedding... But at the same time, I 
-didn't want to hear it.
- 
-I guess she must be so happy about the 
-wedding, right? I really should go and 
-congratulate her. I mean, IS my one and only 
-best friend.... Or was.
+She tried to talk to me many times, you know, but
+I ignored her.... I guess I wanted her to come to
+me and apologize, you know, and tell me about
+the wedding... But at the same time, I didn't want
+to hear it.
 
-You know, talking with you has really helped. 
-You have a gift. Maybe you chose the wrong
-calling. You could be a counselor or something.
+I guess she must be so happy about the wedding,
+right? I really should go and congratulate her. I
+mean, IS my one and only best friend.... Or was.
 
-Tell you what. I'm going to surprise her and go
-to the wedding. So please don't tell her, okay? 
+You know, talking with you has really helped. You
+have a gift. Maybe you chose the wrong calling.
+You could be a counselor or something.
+
+Tell you what. I'm going to surprise her and go to
+the wedding. So please don't tell her, okay?
 
 
 
@@ -8558,8 +8572,8 @@ You should take important items to the stash. You
 could also sell useless stuff to me and make some
 space.
 
-Anyways, empty your bag and come back to me. I
-will give you this gift.
+Anyways, empty your bag and come back to me.
+I will give you this gift.
 }
 
 code 10000 #Issuing dialogue
@@ -8625,8 +8639,8 @@ pride get you killed, eh?
 code 15000 #middle dialogue
 {
 Ah! You talked to Axion, right? And you're curious
-about the socket refinement? Good. Then listen to
-me and listen well. I will explain to you briefly
+about the socket refinement? Good. Then listen
+to me and listen well. I will explain to you briefly
 how socket refinement works.
 
 Think of sockets as special holes in an item that
@@ -9021,8 +9035,8 @@ your inventory.
 
 You should take important items to the stash, or
 sell useless stuff to me and make some space. Up
-to you. In any case, you'll need to empty your bag
-and come back to me. Then I can give you
+to you. In any case, you'll need to empty your
+bag and come back to me. Then I can give you
 something.
 }
 
@@ -9120,9 +9134,9 @@ Please.
 code 15000 #middle dialogue
 {
 Shh. Don't say a thing. I saw you talking with
-Savinne. Let me guess what she told you. She said
-to tell me she's sorry. Am I right? Don't look
-surprised. It's not the first time. 
+Savinne. Let me guess what she told you. She
+said to tell me she's sorry. Am I right? Don't look
+surprised. It's not the first time.
 
 
 }
@@ -9159,14 +9173,15 @@ Well, I had hoped she would have the courage to
 come to me herself, but apparently she hasn't
 learned so much, after all. Sending you to do
 what she should do for herself... I really had
-hoped that she could ask forgiveness face to face.
+hoped that she could ask forgiveness face to
+face.
 
 Still, I won't give up on her yet. We have been
-friends a long time,so I will wait a bit longer. 
+friends a long time,so I will wait a bit longer.
 
 I know that people's personalities don't change
- that fast, especially not hers. But please don't
-tell her what I've said.
+that fast, especially not hers. But please don't tell
+her what I've said.
 
 
 
@@ -9523,8 +9538,8 @@ You should take important items to the stash. You
 could also sell useless stuff to me and make some
 space.
 
-Anyways, empty your bag and come back to me. I
-will give you this gift.
+Anyways, empty your bag and come back to me.
+I will give you this gift.
 }
 
 code 10000 #Issuing dialogue
@@ -9590,8 +9605,8 @@ pride get you killed, eh?
 code 15000 #middle dialogue
 {
 Ah! You talked to Axion, right? And you're curious
-about the socket refinement? Good. Then listen to
-me and listen well. I will explain to you briefly
+about the socket refinement? Good. Then listen
+to me and listen well. I will explain to you briefly
 how socket refinement works.
 
 Think of sockets as special holes in an item that
@@ -9984,8 +9999,8 @@ your inventory.
 
 You should take important items to the stash, or
 sell useless stuff to me and make some space. Up
-to you. In any case, you'll need to empty your bag
-and come back to me. Then I can give you
+to you. In any case, you'll need to empty your
+bag and come back to me. Then I can give you
 something.
 }
 
@@ -10503,8 +10518,8 @@ You should take important items to the stash. You
 could also sell useless stuff to me and make some
 space.
 
-Anyways, empty your bag and come back to me. I
-will give you this gift.
+Anyways, empty your bag and come back to me.
+I will give you this gift.
 }
 
 code 10000 #Issuing dialogue
@@ -10570,8 +10585,8 @@ pride get you killed, eh?
 code 15000 #middle dialogue
 {
 Ah! You talked to Axion, right? And you're curious
-about the socket refinement? Good. Then listen to
-me and listen well. I will explain to you briefly
+about the socket refinement? Good. Then listen
+to me and listen well. I will explain to you briefly
 how socket refinement works.
 
 Think of sockets as special holes in an item that
@@ -11100,11 +11115,11 @@ You're being sort of devious.
 
 code 17000 #finishing middle dialogue
 {
-Yes, I suppose you could say so. And in any case,
-didn't really change. She didn't have the courage
-to come to me herself, but instead she sent you. I
-had hoped she would be more honest with her
-feelikngs, but I guess it's a start.
+Yes, I suppose you could say so. And in any
+case, didn't really change. She didn't have the
+courage to come to me herself, but instead she
+sent you. I had hoped she would be more honest
+with her feelikngs, but I guess it's a start.
 
 Anyway, I will continue to watch her and perhaps
 one day she will learn something.
@@ -12057,11 +12072,11 @@ You're being sort of devious.
 
 code 17000 #finishing middle dialogue
 {
-Yes, I suppose you could say so. And in any case,
-didn't really change. She didn't have the courage
-to come to me herself, but instead she sent you. I
-had hoped she would be more honest with her
-feelikngs, but I guess it's a start.
+Yes, I suppose you could say so. And in any
+case, didn't really change. She didn't have the
+courage to come to me herself, but instead she
+sent you. I had hoped she would be more honest
+with her feelikngs, but I guess it's a start.
 
 Anyway, I will continue to watch her and perhaps
 one day she will learn something.
@@ -13013,11 +13028,11 @@ You're being sort of devious.
 
 code 17000 #finishing middle dialogue
 {
-Yes, I suppose you could say so. And in any case,
-didn't really change. She didn't have the courage
-to come to me herself, but instead she sent you. I
-had hoped she would be more honest with her
-feelikngs, but I guess it's a start.
+Yes, I suppose you could say so. And in any
+case, didn't really change. She didn't have the
+courage to come to me herself, but instead she
+sent you. I had hoped she would be more honest
+with her feelikngs, but I guess it's a start.
 
 Anyway, I will continue to watch her and perhaps
 one day she will learn something.
@@ -13972,11 +13987,11 @@ You're being sort of devious.
 
 code 17000 #finishing middle dialogue
 {
-Yes, I suppose you could say so. And in any case,
-didn't really change. She didn't have the courage
-to come to me herself, but instead she sent you. I
-had hoped she would be more honest with her
-feelikngs, but I guess it's a start.
+Yes, I suppose you could say so. And in any
+case, didn't really change. She didn't have the
+courage to come to me herself, but instead she
+sent you. I had hoped she would be more honest
+with her feelikngs, but I guess it's a start.
 
 Anyway, I will continue to watch her and perhaps
 one day she will learn something.
@@ -14928,11 +14943,11 @@ You're being sort of devious.
 
 code 17000 #finishing middle dialogue
 {
-Yes, I suppose you could say so. And in any case,
-didn't really change. She didn't have the courage
-to come to me herself, but instead she sent you. I
-had hoped she would be more honest with her
-feelikngs, but I guess it's a start.
+Yes, I suppose you could say so. And in any
+case, didn't really change. She didn't have the
+courage to come to me herself, but instead she
+sent you. I had hoped she would be more honest
+with her feelikngs, but I guess it's a start.
 
 Anyway, I will continue to watch her and perhaps
 one day she will learn something.
@@ -15883,11 +15898,11 @@ You're being sort of devious.
 
 code 17000 #finishing middle dialogue
 {
-Yes, I suppose you could say so. And in any case,
-didn't really change. She didn't have the courage
-to come to me herself, but instead she sent you. I
-had hoped she would be more honest with her
-feelikngs, but I guess it's a start.
+Yes, I suppose you could say so. And in any
+case, didn't really change. She didn't have the
+courage to come to me herself, but instead she
+sent you. I had hoped she would be more honest
+with her feelikngs, but I guess it's a start.
 
 Anyway, I will continue to watch her and perhaps
 one day she will learn something.
@@ -16506,8 +16521,8 @@ is low.
 
 code 110 #Insufficient Inventory Message
 {
-Cannot continue the quest because your inventory
-is full
+Cannot continue the quest because your
+inventory is full
 }
 
 code 1000 #Insufficient level dialogue
@@ -16767,7 +16782,8 @@ code 15213
 
 code 15220
 {
-What happens when a fish is hooked while casting?
+What happens when a fish is hooked while
+casting?
 
 
 
@@ -17001,7 +17017,8 @@ code 15523
 
 code 15600
 {
-What happens when a fish is hooked while casting?
+What happens when a fish is hooked while
+casting?
 
 
 
@@ -17375,8 +17392,8 @@ is low.
 
 code 110 #Insufficient Inventory Message
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200 #count increase
@@ -17563,8 +17580,8 @@ training?
 code 1100 #Insufficient Inventory dialogue
 {
 Hey, I don't think you can fit this in your
-inventory. Make some space and come back. Well,
-make sure not to throw away the sign of
+inventory. Make some space and come back.
+Well, make sure not to throw away the sign of
 qualification.
 }
 
@@ -17797,8 +17814,8 @@ training?
 code 1100 #Insufficient Inventory dialogue
 {
 Hey, I don't think you can fit this in your
-inventory. Make some space and come back. Well,
-make sure not to throw away the sign of
+inventory. Make some space and come back.
+Well, make sure not to throw away the sign of
 qualification.
 }
 

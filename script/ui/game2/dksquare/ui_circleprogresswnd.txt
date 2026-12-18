@@ -1,0 +1,97 @@
+<window>
+name progresswnd
+enable true
+visible true
+layer 10
+modal false
+rect -251 0 195 66
+position right top
+titlerect 0 0 0 0
+<panel>
+id pan_progress
+enable true
+visible true
+layer 10
+rect 0 0 66 66
+<image>
+key none
+color 00ffffff
+screen common
+index 1
+</image>
+<processbar>
+id pan_HorizenGage
+enable true
+visible true
+layer 10
+rect 14 14 38 38
+maxsize 38
+<image>
+key none
+screen DKSquare
+index 50
+</image>
+</processbar>
+<panel>
+id pan_fullgage
+enable true
+visible true
+layer 20
+rect 0 0 65 65
+<image>
+key none
+screen DKSquare
+index 47
+</image>
+</panel>
+<panel>
+id pan_bluegage
+enable true
+visible false
+layer 30
+rect 0 0 34 66
+<image>
+key none
+screen DKSquare
+index 48
+</image>
+</panel>
+<panel>
+id pan_redgage
+enable true
+visible false
+layer 30
+rect 33 0 33 66
+<image>
+key none
+screen DKSquare
+index 49
+</image>
+</panel>
+<panel>
+id pan_base
+enable true
+visible true
+layer 40
+rect 0 0 66 66
+<image>
+key none
+screen DKSquare
+index 46
+</image>
+</panel>
+</panel>
+<button>
+id btn_progress
+enable true
+visible true
+layer 120
+rect 0 0 66 66
+<image>
+key none
+color 00FFFFFF
+screen common
+index 1
+</image>
+</button>
+</window>

@@ -1,0 +1,683 @@
+<cate> 160
+code 1
+{
+DK Square Waiting Information
+}
+
+code 2
+{
+The battle automatically begins when <color=ff0000>%d</color> or more
+participants join.\Please wait.
+}
+
+code 3
+{
+Lobby No.
+}
+
+code 4
+{
+Battle Mode
+}
+
+code 5
+{
+Maximum Participants
+}
+
+code 6
+{
+Current Participants
+}
+
+code 7
+{
+Playtime
+}
+
+code 8
+{
+Minimum Participants to Start
+}
+
+code 9
+{
+Main Mission
+}
+
+code 10
+{
+Sub Mission
+}
+
+code 11
+{
+Cancel Joining
+}
+
+code 12
+{
+You may cancel joining while waiting for the battle 
+to begin.
+}
+
+code 13
+{
+DK Square Lobby
+}
+
+code 14
+{
+No
+}
+
+code 15
+{
+Lobby Name
+}
+
+code 16
+{
+Participants
+}
+
+code 17
+{
+Waiting
+}
+
+code 18
+{
+Enter
+}
+
+code 19
+{
+Please select a lobby.
+}
+
+code 20
+{
+Open Lobby
+}
+
+code 21
+{
+Waiting
+}
+
+code 22
+{
+In Battle
+}
+
+code 23
+{
+Join
+}
+
+code 24
+{
+A battle is already taking place.
+Would you like to raid?
+}
+
+code 25
+{
+Caution for Entry
+}
+
+code 26
+{
+Failed to load the lobby list.
+}
+
+code 27
+{
+Failed to open the lobby.
+}
+
+code 28
+{
+The lobby is full; you cannot join the lobby.
+}
+
+code 29
+{
+Failed to enter the lobby.
+}
+
+code 30
+{
+Failed to cancel entering the lobby.
+}
+
+code 31
+{
+Failed to raid the lobby.
+}
+
+code 32
+{
+Loading the lobby list...
+}
+
+code 33 #Failed to enter [DK Square] due to the level limit
+{
+Your level is not eligible to enter DK Square.
+}
+
+code 34
+{
+%d Vs. %d
+}
+
+code 35
+{
+%d/%d
+}
+
+code 36
+{
+%d min
+}
+
+code 37
+{
+%d
+}
+
+code 38
+{
+Contribution Level: <color=ffff00>%s</color>
+Received a <color=ffff00>%d</color>%% Team reward.
+Communication with Solar Protection Stone: 
+<color=ff0000>Not Available</color>
+
+<color=00ff00>Personal Score (Battle + Mission)</color>
+Current Score: <color=ffff00>%d points</color>
+
+
+Next Level: <color=ff88bb>%s</color>
+Score Goal: <color=ff88bb>%d points</color>
+}
+
+code 39
+{
+<color=ffff00>A supporter has arrived.
+<color=ffcc00>Supporter: <NAME></color>
+}
+
+code 40
+{
+View Battle Information
+}
+
+code 41
+{
+You are already waiting in the lobby. 
+Please check the Lobby Waiting icon.
+}
+
+code 42
+{
+<color=0094ff>Congratulations!</color>
+
+Contribution Level: <color=ffff00>%s</color>
+Received a <color=ffff00>%d</color>%% Team reward.
+Communication with Solar Protection Stone: 
+<color=ffff00>Available</color>
+
+<color=00ff00>Personal Score (Battle + Mission)</color>
+Current Score: <color=ffff00>%d points</color>
+}
+
+code 43
+{
+Minimize Lobby
+}
+
+code 44 #Lobby UI Tool Tip When Minimized
+{
+Lobby No.: %d
+Current/Minimum Participants to start: <color=00ff00>%d</color> / <color=ff0000>%d</color>
+
+Maximum Participants: %d
+Battle Mode: %s
+}
+
+code 45
+{
+No more lobbies can be opened.
+}
+
+code 46
+{
+OK
+}
+
+code 47
+{
+Cancel
+}
+
+code 48
+{
+A battle has begun.
+Would you like to enter?
+Your entry will be automatically canceled
+in <color=ffffff>(%d)</color> second(s).
+}
+
+code 49
+{
+You have canceled entering the Battlefield.
+}
+
+code 50
+{
+Newbie (1/7)
+}
+
+code 51
+{
+Rookie (2/7)
+}
+
+code 52
+{
+Junior (3/7)
+}
+
+code 53
+{
+Senior (4/7)
+}
+
+code 54
+{
+Pro (5/7)
+}
+
+code 55
+{
+Ace (6/7)
+}
+
+code 56
+{
+Star (7/7)
+}
+
+code 60 # Console Command Error Message 1
+{
+This value is invalid.
+}
+
+code 61 # Console Command Error Message 2
+{
+No such mode exists.
+}
+
+code 62 # Console Command Error Message 3
+{
+Failed to execute the command.
+}
+
+code 70
+{
+The battle has ended. You will be moved out of the lobby in %d second(s).
+}
+
+code 71
+{
+Leave Now
+}
+
+code 72
+{
+You cannot leave right now.
+}
+
+code 73
+{
+<color=ffff00>Communicator</color>
+}
+
+code 74
+{
+Whisper
+}
+
+code 75
+{
+Party
+}
+
+code 76
+{
+You cannot join a battle that is being closed.
+}
+
+code 77
+{
+Failed to load the DK server list.
+}
+
+code 78
+{
+Cannot access the inter server.
+}
+
+code 79
+{
+A battle is already taking place.
+Would you like to raid the lobby?
+Your entry will be automatically canceled
+in <color=ffffff>(%d)</color> second(s).
+}
+
+code 80
+{
+No such lobby exists.
+}
+
+code 81
+{
+Dead characters cannot enter the lobby.
+}
+
+code 82
+{
+Failed.
+}
+
+code 83
+{
+Failed to send your entry request. 
+Please try again.
+}
+
+code 84
+{
+You are in some condition that prohibits you from 
+entering the lobby. Please abort or finish your 
+current activity, and then try again.
+}
+
+code 85
+{
+You cannot join DK Square while in the Battle Berserk status.
+}
+
+code 86
+{
+You cannot open a DK Square lobby while in the Battle Berserk status.
+}
+
+code 87
+{
+The Battle Berserk status has expired. You can now join DK Square.
+}
+
+code 88
+{
+You cannot open a DK Square lobby while in a Colosseum Match.
+}
+
+code 89
+{
+You cannot join DK Square while in a Colosseum Match.
+}
+
+code 100
+{
+Battle Information
+}
+
+code 101 #Team Name 1
+{
+Miseria
+}
+
+code 102 #Team Name 2
+{
+Ricchez
+}
+
+code 103
+{
+Ranking
+}
+
+code 104
+{
+Name
+}
+
+code 105
+{
+Job
+}
+
+code 106
+{
+Server
+}
+
+code 107
+{
+Level
+}
+
+code 108
+{
+Rank
+}
+
+code 109
+{
+Battle
+}
+
+code 110
+{
+Mission
+}
+
+code 111
+{
+Bonus
+}
+
+code 112
+{
+Total
+}
+
+code 113
+{
+My Information
+}
+
+code 114
+{
+DK Square <color=00ff00>Rank E</color> : Lv. %d - Lv. %d
+}
+
+code 115
+{
+DK Square <color=00ff00>Rank D</color> : Lv. %d - Lv. %d
+}
+
+code 116
+{
+DK Square <color=00ff00>Rank C</color> : Lv. %d - Lv. %d
+}
+
+code 117
+{
+DK Square <color=00ff00>Rank B</color> : Lv. %d - Lv. %d
+}
+
+code 118
+{
+DK Square <color=00ff00>Rank A</color> : Lv. %d - Lv. %d
+}
+
+code 119
+{
+DK Square <color=00ff00>Rank S</color>: Lv.%d - Lv.%d
+}
+
+code 120
+{
+Mission Details
+}
+
+code 121 #Personal Score for Rank E
+{
+50
+}
+
+code 122 #Personal Score for  Rank D
+{
+70
+}
+
+code 123 #Personal Score for Rank C
+{
+100
+}
+
+code 124 #Personal Score for Rank B
+{
+300
+}
+
+code 125 #Personal Score for Rank A
+{
+500
+}
+
+code 126 #offset
+{
+1000
+}
+
+code 200 #Communication with Solar Protection Stone Message (to All)
+{
+[Message] <NAME> in the <ALLY> Army is trying to communicate with the Solar Protection Stone!
+}
+
+code 201 #Communication with Solar Protection Stone Failed Message (to All)
+{
+[Message] <NAME> in the <ALLY> Army failed to communicate with the Solar Protection Stone; the <ALLY> Army is blocked from the stone for 30 seconds.
+}
+
+code 202 #Communication with Solar Protection Stone Success Message (to All)
+{
+[Message] <NAME> in the <ALLY> Army conquered Solar Protection Stone!
+}
+
+code 203 #Someone else is communicating with Solar Protection Stone
+{
+[Message] Someone else is communicating with the stone.
+}
+
+code 204 #Solar Protection Stone Downtime
+{
+[Message] You are currently blocked from the stone.
+}
+
+code 205 #Communication with Solar Protection Stone Blocked Message (Individual)
+{
+[Message] Your communication with the Solar Protection Stone was aborted.
+}
+
+code 206 #Communication with Solar Protection Stone Start Message (Individual)
+{
+Your communication with Solar Protection Stone 
+has begun. The stone is radiating...
+}
+
+code 207 #When trying to communicate while in the Non-combat mode
+{
+You cannot communicate with the stone while
+you are not in battle.
+}
+
+code 208 #Not enough points
+{
+You do not have enough Personal Score points to 
+communicate with the stone.
+}
+
+code 300
+{
+Capture the Egutt Desert
+}
+
+code 301
+{
+Capture Solar Protection Stone
+}
+
+code 302
+{
+Destroy the Enemy Protection Stone
+}
+
+code 303
+{
+Eliminate the Enemy
+}
+
+code 304
+{
+[Message] You cannot use this feature while in the Niete (Evil) status.
+}
+
+code 130
+{
+Battle
+Mode
+}
+
+code 131
+{
+Maximum
+People
+}
+
+code 132
+{
+Current
+People
+}
+
+code 133
+{
+People
+to Start
+}
+
+code 134
+{
+Main
+Mission
+}
+
+code 135
+{
+Sub
+Mission
+}
+
+code 136
+{
+<color=F9B600>Communicating with the stone</color> [ %d sec ]
+}
+
+</cate>
+

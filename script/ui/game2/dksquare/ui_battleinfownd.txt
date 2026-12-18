@@ -1,0 +1,2483 @@
+<window>
+name Infownd
+enable true
+visible true
+layer 100
+modal false
+rect -373 -262 374 261
+position center center
+titlerect 28 2 717 16
+<panel>
+id pan_info
+enable true
+visible true
+layer 100
+rect 0 0 747 523
+<image>
+key none
+screen DKSquare
+index 21
+</image>
+<label>
+id lbl_title
+enable true
+visible true
+layer 10
+rect 28 2 689 14
+position 0 1
+align center
+<title>
+color ffffffff
+fontIndex 4
+text2 160 100
+</title>
+</label>
+<button>
+id btn_exit
+enable true
+visible true
+layer 100
+rect 731 3 13 13
+<image>
+key none
+screen etc_01
+index 3
+</image>
+<image>
+key over
+screen etc_01
+index 4
+</image>
+<image>
+key down
+screen etc_01
+index 5
+</image>
+</button>
+<button>
+id btn_team_1
+enable true
+visible true
+layer 100
+align center
+rect 6 154 65 21
+<image>
+key 0
+screen etc_01
+index 55
+</image>
+<image>
+key check
+screen etc_01
+index 54
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 5
+text2 160 101
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 5
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 6
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 5
+</title>
+</button>
+<button>
+id btn_team_2
+enable true
+visible true
+layer 100
+align center
+rect 76 154 65 21
+<image>
+key 0
+screen etc_01
+index 55
+</image>
+<image>
+key check
+screen etc_01
+index 54
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 5
+text2 160 102
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 5
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 6
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 5
+</title>
+</button>
+<panel>
+id pan_battleinfoctrl
+enable true
+visible true
+layer 100
+rect 6 179 734 240
+align center
+<vscroll>
+id battleinfo_scroll
+enable true
+visible true
+layer 100
+rect 722 0 12 236
+maxvalue 0
+buttontick 1
+<button>
+id battleinfo_scroll_upbtn
+enable true
+visible true
+layer 100
+rect 0 0 12 12
+type 1
+<image>
+key 0
+screen etc_01
+index 19
+</image>
+<image>
+key over
+screen etc_01
+index 20
+</image>
+<image>
+key down
+screen etc_01
+index 21
+</image>
+<image>
+key disable
+screen etc_01
+index 18
+</image>
+</button>
+<button>
+id battleinfo_scroll_downbtn
+enable true
+visible true
+layer 100
+rect 0 224 12 12
+type 1
+<image>
+key 0
+screen etc_01
+index 15
+</image>
+<image>
+key over
+screen etc_01
+index 16
+</image>
+<image>
+key down
+screen etc_01
+index 17
+</image>
+<image>
+key disable
+screen etc_01
+index 14
+</image>
+</button>
+<panel>
+id battleinfo_scroll_bar
+enable true
+visible true
+layer 100
+rect 0 0 12 19
+moveable true
+noneimage true
+<image>
+key none
+screen etc_01
+index 24
+</image>
+<image>
+key over
+screen etc_01
+index 25
+</image>
+</panel>
+</vscroll>
+</panel>
+<panel>
+id n1d0
+enable true
+visible false
+layer 110
+rect 33 33 47 55
+<image>
+key none
+screen ImageNumber_02
+index 0
+</image>
+</panel>
+<panel>
+id n1d1
+enable true
+visible false
+layer 110
+rect 63 33 47 55
+<image>
+key none
+screen ImageNumber_02
+index 0
+</image>
+</panel>
+<panel>
+id n1d2
+enable true
+visible false
+layer 110
+rect 93 33 47 55
+<image>
+key none
+screen ImageNumber_02
+index 0
+</image>
+</panel>
+<panel>
+id n1d3
+enable true
+visible false
+layer 110
+rect 123 33 47 55
+<image>
+key none
+screen ImageNumber_02
+index 0
+</image>
+</panel>
+<panel>
+id n1d4
+enable true
+visible false
+layer 110
+rect 153 33 47 55
+<image>
+key none
+screen ImageNumber_02
+index 0
+</image>
+</panel>
+<panel>
+id n2d0
+enable true
+visible false
+layer 110
+rect 588 33 47 55
+<image>
+key none
+screen ImageNumber_03
+index 0
+</image>
+</panel>
+<panel>
+id n2d1
+enable true
+visible false
+layer 110
+rect 618 33 47 55
+<image>
+key none
+screen ImageNumber_03
+index 0
+</image>
+</panel>
+<panel>
+id n2d2
+enable true
+visible false
+layer 110
+rect 648 33 47 55
+<image>
+key none
+screen ImageNumber_03
+index 0
+</image>
+</panel>
+<panel>
+id n2d3
+enable true
+visible false
+layer 110
+rect 678 33 47 55
+<image>
+key none
+screen ImageNumber_03
+index 0
+</image>
+</panel>
+<panel>
+id n2d4
+enable true
+visible false
+layer 110
+rect 708 33 47 55
+<image>
+key none
+screen ImageNumber_03
+index 0
+</image>
+</panel>
+<panel>
+id ntm0
+enable true
+visible false
+layer 110
+rect 300 66 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm1
+enable true
+visible false
+layer 110
+rect 315 66 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm2
+enable true
+visible false
+layer 110
+rect 330 66 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm3
+enable true
+visible false
+layer 110
+rect 345 66 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm4
+enable true
+visible false
+layer 110
+rect 360 66 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm5
+enable true
+visible false
+layer 110
+rect 375 66 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm6
+enable true
+visible false
+layer 110
+rect 390 66 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm7
+enable true
+visible false
+layer 110
+rect 405 66 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id pan_winlose
+enable true
+visible false
+layer 100
+rect 300 66 140 21
+<image>
+key none
+screen DKSquare
+index 42
+</image>
+<image>
+key disable
+screen DKSquare
+index 43
+</image>
+</panel>
+<panel>
+id pan_miseria
+enable true
+visible true
+layer 100
+rect 43 104 105 29
+<image>
+key none
+screen DKSquare
+index 44
+</image>
+</panel>
+<panel>
+id pan_ricchez
+enable true
+visible true
+layer 100
+rect 597 104 105 29
+<image>
+key none
+screen DKSquare
+index 45
+</image>
+</panel>
+<processbar>
+id pro_gage
+enable true
+visible true
+layer 10
+rect 145 117 463 10
+maxsize 463
+<image>
+key 0
+screen DKSquare
+index 39
+</image>
+</processbar>
+<panel>
+id freeboard1
+enable true
+visible true
+layer 100
+rect 6 179 722 240
+<label>
+id hd10_0
+enable true
+visible true
+layer 110
+rect 0 0 30 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 14
+</title>
+</label>
+<label>
+id bin00
+enable true
+visible false
+layer 110
+rect 0 20 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin01
+enable true
+visible false
+layer 110
+rect 0 40 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin02
+enable true
+visible false
+layer 110
+rect 0 60 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin03
+enable true
+visible false
+layer 110
+rect 0 80 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin04
+enable true
+visible false
+layer 110
+rect 0 100 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin05
+enable true
+visible false
+layer 110
+rect 0 120 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin06
+enable true
+visible false
+layer 110
+rect 0 140 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin07
+enable true
+visible false
+layer 110
+rect 0 160 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin08
+enable true
+visible false
+layer 110
+rect 0 180 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bin09
+enable true
+visible false
+layer 110
+rect 0 200 30 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd10_1
+enable true
+visible true
+layer 110
+rect 30 0 220 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 104
+</title>
+</label>
+<label>
+id biu00
+enable true
+visible false
+layer 110
+rect 34 20 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib00
+enable true
+visible false
+layer 110
+rect 220 23 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu01
+enable true
+visible false
+layer 110
+rect 34 40 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib01
+enable true
+visible false
+layer 110
+rect 220 43 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu02
+enable true
+visible false
+layer 110
+rect 34 60 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib02
+enable true
+visible false
+layer 110
+rect 220 63 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu03
+enable true
+visible false
+layer 110
+rect 34 80 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib03
+enable true
+visible false
+layer 110
+rect 220 83 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu04
+enable true
+visible false
+layer 110
+rect 34 100 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib04
+enable true
+visible false
+layer 110
+rect 220 103 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu05
+enable true
+visible false
+layer 110
+rect 34 120 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib05
+enable true
+visible false
+layer 110
+rect 220 123 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu06
+enable true
+visible false
+layer 110
+rect 34 140 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib06
+enable true
+visible false
+layer 110
+rect 220 143 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu07
+enable true
+visible false
+layer 110
+rect 34 160 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib07
+enable true
+visible false
+layer 110
+rect 220 163 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu08
+enable true
+visible false
+layer 110
+rect 34 180 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib08
+enable true
+visible false
+layer 110
+rect 220 183 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id biu09
+enable true
+visible false
+layer 110
+rect 34 200 180 20
+align left
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<button>
+id bib09
+enable true
+visible false
+layer 110
+rect 220 203 22 15
+<image>
+key none
+screen DKSquare
+index 56
+</image>
+<image>
+key over
+screen DKSquare
+index 57
+</image>
+<image>
+key disable
+screen DKSquare
+index 55
+</image>
+</button>
+<label>
+id hd10_2
+enable true
+visible true
+layer 110
+rect 250 0 36 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 105
+</title>
+</label>
+<panel>
+id bic00
+enable true
+visible false
+layer 110
+rect 257 23 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic01
+enable true
+visible false
+layer 110
+rect 257 43 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic02
+enable true
+visible false
+layer 110
+rect 257 63 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic03
+enable true
+visible false
+layer 110
+rect 257 83 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic04
+enable true
+visible false
+layer 110
+rect 257 103 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic05
+enable true
+visible false
+layer 110
+rect 257 123 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic06
+enable true
+visible false
+layer 110
+rect 257 143 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic07
+enable true
+visible false
+layer 110
+rect 257 163 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic08
+enable true
+visible false
+layer 110
+rect 257 183 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<panel>
+id bic09
+enable true
+visible false
+layer 110
+rect 257 203 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<label>
+id hd10_3
+enable true
+visible true
+layer 110
+rect 286 0 100 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 106
+</title>
+</label>
+<label>
+id bis00
+enable true
+visible false
+layer 110
+rect 286 20 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis01
+enable true
+visible false
+layer 110
+rect 286 40 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis02
+enable true
+visible false
+layer 110
+rect 286 60 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis03
+enable true
+visible false
+layer 110
+rect 286 80 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis04
+enable true
+visible false
+layer 110
+rect 286 100 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis05
+enable true
+visible false
+layer 110
+rect 286 120 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis06
+enable true
+visible false
+layer 110
+rect 286 140 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis07
+enable true
+visible false
+layer 110
+rect 286 160 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis08
+enable true
+visible false
+layer 110
+rect 286 180 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bis09
+enable true
+visible false
+layer 110
+rect 286 200 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd10_4
+enable true
+visible true
+layer 110
+rect 386 0 35 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 107
+</title>
+</label>
+<label>
+id bil00
+enable true
+visible false
+layer 110
+rect 386 20 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil01
+enable true
+visible false
+layer 110
+rect 386 40 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil02
+enable true
+visible false
+layer 110
+rect 386 60 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil03
+enable true
+visible false
+layer 110
+rect 386 80 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil04
+enable true
+visible false
+layer 110
+rect 386 100 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil05
+enable true
+visible false
+layer 110
+rect 386 120 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil06
+enable true
+visible false
+layer 110
+rect 386 140 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil07
+enable true
+visible false
+layer 110
+rect 386 160 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil08
+enable true
+visible false
+layer 110
+rect 386 180 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bil09
+enable true
+visible false
+layer 110
+rect 386 200 35 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd10_5
+enable true
+visible true
+layer 110
+rect 421 0 100 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 108
+</title>
+</label>
+<label>
+id big00
+enable true
+visible false
+layer 110
+rect 421 20 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big01
+enable true
+visible false
+layer 110
+rect 421 40 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big02
+enable true
+visible false
+layer 110
+rect 421 60 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big03
+enable true
+visible false
+layer 110
+rect 421 80 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big04
+enable true
+visible false
+layer 110
+rect 421 100 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big05
+enable true
+visible false
+layer 110
+rect 421 120 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big06
+enable true
+visible false
+layer 110
+rect 421 140 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big07
+enable true
+visible false
+layer 110
+rect 421 160 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big08
+enable true
+visible false
+layer 110
+rect 421 180 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id big09
+enable true
+visible false
+layer 110
+rect 421 200 100 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd10_6
+enable true
+visible true
+layer 110
+rect 521 0 50 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 109
+</title>
+</label>
+<label>
+id bik00
+enable true
+visible false
+layer 110
+rect 521 20 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik01
+enable true
+visible false
+layer 110
+rect 521 40 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik02
+enable true
+visible false
+layer 110
+rect 521 60 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik03
+enable true
+visible false
+layer 110
+rect 521 80 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik04
+enable true
+visible false
+layer 110
+rect 521 100 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik05
+enable true
+visible false
+layer 110
+rect 521 120 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik06
+enable true
+visible false
+layer 110
+rect 521 140 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik07
+enable true
+visible false
+layer 110
+rect 521 160 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik08
+enable true
+visible false
+layer 110
+rect 521 180 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bik09
+enable true
+visible false
+layer 110
+rect 521 200 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd10_7
+enable true
+visible true
+layer 110
+rect 571 0 50 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 110
+</title>
+</label>
+<label>
+id bim00
+enable true
+visible false
+layer 110
+rect 571 20 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim01
+enable true
+visible false
+layer 110
+rect 571 40 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim02
+enable true
+visible false
+layer 110
+rect 571 60 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim03
+enable true
+visible false
+layer 110
+rect 571 80 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim04
+enable true
+visible false
+layer 110
+rect 571 100 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim05
+enable true
+visible false
+layer 110
+rect 571 120 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim06
+enable true
+visible false
+layer 110
+rect 571 140 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim07
+enable true
+visible false
+layer 110
+rect 571 160 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim08
+enable true
+visible false
+layer 110
+rect 571 180 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bim09
+enable true
+visible false
+layer 110
+rect 571 200 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd10_8
+enable true
+visible true
+layer 110
+rect 621 0 50 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 111
+</title>
+</label>
+<label>
+id bio00
+enable true
+visible false
+layer 110
+rect 621 20 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio01
+enable true
+visible false
+layer 110
+rect 621 40 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio02
+enable true
+visible false
+layer 110
+rect 621 60 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio03
+enable true
+visible false
+layer 110
+rect 621 80 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio04
+enable true
+visible false
+layer 110
+rect 621 100 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio05
+enable true
+visible false
+layer 110
+rect 621 120 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio06
+enable true
+visible false
+layer 110
+rect 621 140 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio07
+enable true
+visible false
+layer 110
+rect 621 160 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio08
+enable true
+visible false
+layer 110
+rect 621 180 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bio09
+enable true
+visible false
+layer 110
+rect 621 200 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id hd10_9
+enable true
+visible true
+layer 110
+rect 671 0 50 20
+align center
+<title>
+color ffFFCA40
+fontIndex 4
+position 0 3
+text2 160 112
+</title>
+</label>
+<label>
+id bit00
+enable true
+visible false
+layer 110
+rect 671 20 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit01
+enable true
+visible false
+layer 110
+rect 671 40 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit02
+enable true
+visible false
+layer 110
+rect 671 60 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit03
+enable true
+visible false
+layer 110
+rect 671 80 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit04
+enable true
+visible false
+layer 110
+rect 671 100 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit05
+enable true
+visible false
+layer 110
+rect 671 120 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit06
+enable true
+visible false
+layer 110
+rect 671 140 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit07
+enable true
+visible false
+layer 110
+rect 671 160 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit08
+enable true
+visible false
+layer 110
+rect 671 180 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id bit09
+enable true
+visible false
+layer 110
+rect 671 200 50 20
+align center
+<title>
+color ffEFEFEF
+fontIndex 4
+position 0 3
+</title>
+</label>
+<panel>
+id bii00
+enable true
+visible false
+layer 90
+rect 0 39 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii01
+enable true
+visible false
+layer 90
+rect 0 59 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii02
+enable true
+visible false
+layer 90
+rect 0 79 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii03
+enable true
+visible false
+layer 90
+rect 0 99 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii04
+enable true
+visible false
+layer 90
+rect 0 119 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii05
+enable true
+visible false
+layer 90
+rect 0 139 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii06
+enable true
+visible false
+layer 90
+rect 0 159 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii07
+enable true
+visible false
+layer 90
+rect 0 179 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii08
+enable true
+visible false
+layer 90
+rect 0 199 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+<panel>
+id bii09
+enable true
+visible false
+layer 90
+rect 0 219 721 2
+<image>
+key none
+screen DKSquare
+index 22
+</image>
+</panel>
+</panel>
+<label>
+id lbl_myinfo
+enable true
+visible true
+layer 10
+rect 7 422 100 14
+position 0 1
+<title>
+color ffFFB900
+fontIndex 4
+text2 160 113
+</title>
+</label>
+<label>
+id lbl_myindex
+enable true
+visible true
+layer 100
+rect 6 450 30 20
+align center
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_myname
+enable true
+visible true
+layer 100
+rect 36 450 190 20
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<panel>
+id pan_mylotto
+enable true
+visible false
+layer 100
+rect 230 452 22 15
+<image>
+key none
+screen DKSquare
+index 31
+</image>
+</panel>
+<panel>
+id pan_myclass
+enable true
+visible true
+layer 100
+rect 263 452 22 15
+<image>
+key none
+screen DKSquare
+index 32
+</image>
+</panel>
+<label>
+id lbl_myserver
+enable true
+visible true
+layer 100
+rect 292 450 100 20
+align center
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_mylevel
+enable true
+visible true
+layer 100
+rect 392 450 35 20
+align center
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_mygrade
+enable true
+visible true
+layer 100
+rect 427 450 100 20
+align center
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_mykill
+enable true
+visible true
+layer 100
+rect 527 450 50 20
+align center
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_mymission
+enable true
+visible true
+layer 100
+rect 577 450 50 20
+align center
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_mybonus
+enable true
+visible true
+layer 100
+rect 627 450 50 20
+align center
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_mytotal
+enable true
+visible true
+layer 100
+rect 677 450 50 20
+align center
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_endmessage
+enable true
+visible false
+layer 100
+rect 120 495 380 18
+align left
+<title>
+color ffffffff
+fontIndex 3
+</title>
+</label>
+<button>
+id btn_out
+enable true
+visible false
+layer 100
+rect 550 490 100 18
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 160 71
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+</panel>
+<panel>
+id tcampicon
+enable true
+visible true
+layer 120
+rect 353 102 46 44
+<image>
+key none
+screen DKSquare
+index 40
+</image>
+</panel>
+</window>

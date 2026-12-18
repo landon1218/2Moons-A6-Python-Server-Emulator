@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36657,,,,,,,,,,,,,
+Skeleton,Brick\Beares_brick.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\Beares\Beares_brick.anim,1,1,9,0,0,0,0,0,0,22,0
+0,CLOSEBRICK,0,Brick\Beares\Beares_brick.anim,1,1,9,0,0,0,0,0,0,22,0
+0,DEAD,0,,1,1,9,0,0,0,0,0,0,22,0

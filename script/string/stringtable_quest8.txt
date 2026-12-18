@@ -59,8 +59,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 1000
@@ -973,17 +973,17 @@ code 10050
 {
 After a successful casting, the <color=fdb602>fighting window</color>
 will appear. You will see 2 bars.
-<color=fdb602>The top bar refers to the durability of the</color> <color=fdb602>fishing
-line</color>. <color=fdb602>The one below refers to the HP of</color> <color=fdb602>the fish</color>.
+<color=fdb602>The top bar refers to the durability of the</color> <color=fdb602>fishing</color>
+<color=fdb602>line</color>. <color=fdb602>The one below refers to the HP of</color> <color=fdb602>the fish</color>.
 
-If the <color=fdb602>line holds</color> until the <color=fdb602>fish's HP is drained</color> <color=fdb602>all
-the way</color>, youll catch it. In order to do that, you
-need to pull or release the <color=fdb602>tension</color> appropriately.
+If the <color=fdb602>line holds</color> until the <color=fdb602>fish's HP is drained</color> <color=fdb602>all the</color>
+<color=fdb602>way</color>, youll catch it. In order to do that, you need
+to pull or release the <color=fdb602>tension</color> appropriately.
 
-To pull on the rod, <color=fdb602>press and hold the left</color> <color=fdb602>mouse
-button or the Space Bar</color>. To release tension,
-release the key. If you keep on pulling on the rod,
-the fish will <color=fdb602>resist</color>. The HP bar changes to red
+To pull on the rod, <color=fdb602>press and hold the left</color> <color=fdb602>mouse</color>
+<color=fdb602>button or the Space Bar</color>. To release tension,
+release the key. If you keep on pulling on the
+rod, the fish will <color=fdb602>resist</color>. The HP bar changes to red
 when the fish resists, but just before it changes
 color, the fish will begin to shake a little. That's a
 good time to release tension on the rod. If your

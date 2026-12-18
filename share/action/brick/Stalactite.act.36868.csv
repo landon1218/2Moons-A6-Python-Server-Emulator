@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36868,,,,,,,,,,,,,
+Skeleton,Brick\dv_cave_rock_01.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\dv_cave_rock_01\dv_cave_rock_01_die.anim,1,1,3,0,0,0,0,0,0,142,0
+0,CLOSEBRICK,0,Brick\dv_cave_rock_01\dv_cave_rock_01_stand.anim,1,1,3,0,0,0,0,0,0,0,0
+0,DEAD,0,Brick\dv_cave_rock_01\dv_cave_rock_01_die.anim,1,1,3,0,0,0,0,0,0,142,0

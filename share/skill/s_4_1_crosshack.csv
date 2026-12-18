@@ -9,9 +9,9 @@ PCClassFlag,SUM
 Target,4
 AvailFlag,1
 IconIndex,736
-IconPosX,2
+IconPosX,1
 IconPosY,0
-IconTabIndex,4
+IconTabIndex,3
 Description,트윈 소드\ 무기를 허공에 돌려 적을 벤다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

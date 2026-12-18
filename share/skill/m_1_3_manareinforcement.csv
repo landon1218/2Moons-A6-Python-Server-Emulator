@@ -9,8 +9,8 @@ PCClassFlag,SOR
 Target,16
 AvailFlag,0
 IconIndex,441
-IconPosX,2
-IconPosY,1
+IconPosX,3
+IconPosY,2
 IconTabIndex,1
 Description,모든 무기\ 엘리멘탈 원소를 부리는 기초 능력을 다져\사제의 마법 공격력을 상승시킨다.
 ActionType,PREPARE

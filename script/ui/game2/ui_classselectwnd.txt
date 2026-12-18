@@ -161,7 +161,7 @@
 		visible		true
 		layer		130
 		position	right top
-		rect		-222 60 170 200
+		rect		-222 60 170 292
 		<button>
 			id			btn_list_1
 			enable		true
@@ -310,6 +310,174 @@
 			layer		120
 			type		0
 			rect		0 132 170 22
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	5
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	5
+			</title>
+		</button>
+		<button>
+			id			btn_list_7
+			enable		true
+			visible		true
+			layer		120
+			type		0
+			rect		0 154 170 22
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	5
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	5
+			</title>
+		</button>
+		<button>
+			id			btn_list_8
+			enable		true
+			visible		true
+			layer		120
+			type		0
+			rect		0 176 170 22
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	5
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	5
+			</title>
+		</button>
+		<button>
+			id			btn_list_9
+			enable		true
+			visible		true
+			layer		120
+			type		0
+			rect		0 198 170 22
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	5
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	5
+			</title>
+		</button>
+		<button>
+			id			btn_list_10
+			enable		true
+			visible		true
+			layer		120
+			type		0
+			rect		0 220 170 22
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	5
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	5
+			</title>
+		</button>
+		<button>
+			id			btn_list_11
+			enable		true
+			visible		true
+			layer		120
+			type		0
+			rect		0 242 170 22
+			<title>
+				state		none
+				color		ffffffff
+				fontIndex	5
+			</title>
+			<title>
+				state		over
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		down
+				color		ff76f856
+				fontIndex	5
+			</title>
+			<title>
+				state		check
+				color		ff76f856
+				fontIndex	5
+			</title>
+		</button>
+		<button>
+			id			btn_list_12
+			enable		true
+			visible		true
+			layer		120
+			type		0
+			rect		0 264 170 22
 			<title>
 				state		none
 				color		ffffffff

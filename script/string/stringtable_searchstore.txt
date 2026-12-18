@@ -1,0 +1,200 @@
+<cate> 2009
+code 1
+{
+no
+}
+
+code 2
+{
+Item Name
+}
+
+code 3
+{
+Price (DIL)
+}
+
+code 4
+{
+Option
+}
+
+code 5
+{
+Store Search Window
+}
+
+code 6
+{
+Search for items
+}
+
+code 7
+{
+Display search result
+}
+
+code 8
+{
+Refresh
+}
+
+code 9
+{
+End
+}
+
+code 10
+{
+My DIL
+}
+
+code 11
+{
+Seller :
+}
+
+code 12
+{
+Buy it now
+}
+
+code 13
+{
+More info
+}
+
+code 14
+{
+Price
+}
+
+code 15
+{
+Tax
+}
+
+code 16
+{
+Total
+}
+
+code 17
+{
+DIL
+}
+
+code 18
+{
+Buy
+}
+
+code 19
+{
+Cancel
+}
+
+code 20
+{
+Searching...
+}
+
+code 21
+{
+Nothing matches the search criteria.
+}
+
+code 22
+{
+items found.
+}
+
+code 23
+{
+Sort by listed date
+}
+
+code 24
+{
+Sort by price
+}
+
+code 25
+{
+Search has failed.
+}
+
+code 26
+{
+Due to unknown errors, searching has failed.
+}
+
+code 50
+{
+Not enough space in the inventory.
+}
+
+code 51
+{
+Seller does not exist.
+}
+
+code 52
+{
+Seller does not have any items for sale.
+}
+
+code 53
+{
+You do not own Experienced Battle item, 
+or you are not at participating PC Cafe.
+}
+
+code 54
+{
+You are not at participating PC Cafe.
+}
+
+code 55
+{
+Seller has cancelled the sale.
+}
+
+code 56
+{
+You do not have enough DIL.
+}
+
+code 57
+{
+The seller has reached his/her allowed maximum 
+DIL.
+}
+
+code 58
+{
+Due to unknown errors, purchasing has failed.
+}
+
+code 80
+{
+pieces
+}
+
+code 81
+{
+Confirm
+}
+
+code 82
+{
+Confirm Purchase
+}
+
+code 83
+{
+Would you like to purchase it?
+}
+
+</cate>
+

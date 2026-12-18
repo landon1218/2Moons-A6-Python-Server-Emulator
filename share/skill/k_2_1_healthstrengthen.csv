@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,16
 AvailFlag,0
 IconIndex,82
-IconPosX,1
-IconPosY,2
-IconTabIndex,2
+IconPosX,2
+IconPosY,1
+IconTabIndex,4
 Description,모든 무기\ 청기사단의 강한 훈련을 통해 익히게 되는 기술.\대지와 합일하는 기합을 통해 일정시간 동안\자신의 체력 회복속도를 증가 시킨다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

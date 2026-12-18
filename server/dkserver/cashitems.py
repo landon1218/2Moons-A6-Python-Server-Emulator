@@ -8,28 +8,27 @@ bug was the Traveler's Backpack request 0x5000008 going unanswered).  Replies ar
 
   class  item                          request {payload}                 reply (result offset)  dialog
   0x00a  Master's Mistake (skill reset) 0x506000f {pos}                   0x5060010 (+4)         0
-  0x006  Strength Regenerator           0x5060013 {u32 stat, pos}         0x5060014 (+8)         1
+  0x006  Strength Regenerator           0x5060013 {u32 stat, pos}         0x5060014 {pos, pad, u32 stat, u8 result} 1
   0x008  Dexterity Regenerator          (same, stat id)                                          2
   0x007  Health Regenerator             (same)                                                   3
   0x009  Spirit Regenerator             (same)                                                   4
   0x00d  Event of Celebration Blessing  0x502000b {pos}                   0x502000c (+3)         5
-  0x00e  Event of Celebration Welcome   (same)                                                   6
+  0x00e  Event of Celebration Welcome   0x502000e {pos, u32 player} (+4)  0x502000f (+3)         6
+  0x00b  Forbidden Split                0x5020009 {pos item, pos split}   0x502001a (+0x16)      own window
   0x00f  Traveler's Backpack            0x5000008 {pos}                   0x5000009 (+3)         7
   0x010  Guild of Glory (mark effect)   0x900000d {pos}                   0x900000e (u32 +0)     8
   (pos = {u8 bag, u8 x, u8 y}.)  On result 0 every reply handler takes the item out of the bag itself (bag vfn 0x28
   get, vfn 0x20 remove), plays effect 13 and refreshes; the backpack reply also adds a bag page (0x827b40 ->
-  bag vfn 0x74), Master's Mistake resets the skill tree (DAT_00b5cd60 vfn 0x5c), a Regenerator puts that one stat
+  bag vfn 0x74), Master's Mistake sets the count of used skill resets (DAT_00b5cd60 vfn 0x5c), a Regenerator puts that one stat
   back to the class base and returns the points (0x8278e0, stat 0..3 = STR, DEX, CON, SPR as in LoadInfo).
 """
 import asyncio, logging, struct, time
 
+from . import conditions as CO
 from . import items as I
 
 log = logging.getLogger("cash")
 
-BUFF_MS = 5 * 60 * 1000
-ABADDON_STATUS = 6407          # status.csv: physical & magic attack +5%  (Abaddon Powder: attack +5%, 5 min)
-TRIESTE_STATUS = 6408          # status.csv: physical defence +5%         (Trieste Water: defence +5%, 5 min)
 STAT_KEYS = ("str", "dex", "con", "spr")
 MAX_STORAGE_PAGES = 3
 
@@ -56,7 +55,7 @@ class CashItemMixin:
         pos = self.bag_pos(raw)
         e = self.bag().at(pos) if pos is not None else None
         t = e and I.table().get(e[1]["i"])
-        if not t or t["kind"] != "cash" or t["type"] != 0 or (code is not None and t["code"] not in code):
+        if not t or t["kind"] not in ("cash", "etc") or t["type"] != 0 or (code is not None and t["code"] not in code):
             return None, None
         return e, t
 
@@ -85,22 +84,23 @@ class CashItemMixin:
 
     # ---- Master's Mistake ----
     async def on_cash_skill_reset(self, p, f8):
-        """reply 0x5060010 +4 u8 result: 0 ok (client resets its tree, vfn 0x5c), 1/2 messages."""
+        """C->S 0x506000f (0x719190) {bag, x, y}.  The skill master resets a character's skills a limited number of times (config
+        skill_reset_limit); this item takes one of those resets back ("Skill reset count will be decreased by 1").  The client
+        counts too (SKILL_CLEAR_COUNT of LoadInfo) and refuses the item at 0.
+        S->C 0x5060010 (0x716f80): +0 {bag, x, y}, +3 u8 the new count, +4 u8 result (0: the client removes the item)."""
         ch = self.ch
         if not ch:
             return
-        e, t = self._cash_entry(p, (10,))
-        if not e:
-            return self.send(0x5060010, struct.pack("<IB", 0, 3) + bytes(11))
-        if not ch.get("skill_spent") and all(l <= 1 for _, l in ch.get("skills", [])):
-            self.sys_msg("You have no skill points to reset.")
-            return self.send(0x5060010, struct.pack("<IB", 0, 2) + bytes(11))
+        pos = bytes(p[:3]).ljust(3, b"\0"); e, _t = self._cash_entry(p, (10,)); n = ch.get("skill_clear", 0)
+        if not e or n <= 0:
+            if e:
+                self.sys_msg("Your skill master can still reset your skills.")
+            return self.send(0x5060010, pos + bytes([n & 255, 3 if not e else 2]) + bytes(11))
         self._consume(e)
-        self.reset_skills()
-        self.send(0x5060010, struct.pack("<IB", 0, 0) + bytes(11))
-        for idx, lvl in ch["skills"]:
-            self.send(0x5150001, struct.pack("<H", (idx << 4) | lvl) + bytes(14))
-        self.sys_msg("Master's Mistake: skills reset, %d skill points to spend." % ch["skillpoint"])
+        ch["skill_clear"] = n - 1; self.save()
+        self.send(0x5060010, pos + bytes([n - 1, 0]) + bytes(11))
+        log.info("%s used a Master's Mistake: %d skill resets counted", ch["name"], n - 1)
+        self.sys_msg("Your skill master can reset your skills once more.")
 
     # ---- Regenerators (one stat back to the class base) ----
     async def on_cash_regenerator(self, p, f8):
@@ -125,36 +125,45 @@ class CashItemMixin:
                 res = 0
         log.info("%s regenerator %s stat %d -> %d (%d points)", ch["name"], t and t["name"], stat, res,
                  ch.get("statpoint", 0))
-        self.send(0x5060014, bytes(p[:8]) + bytes([res]) + bytes(7))
+        # the reply has the position first and the stat second, the request the other way round (0x7171d0); echoing the request
+        # crashed the client for every stat but Strength
+        self.send(0x5060014, bytes(p[4:7]) + b"\0" + struct.pack("<IB", stat, res) + bytes(7))
         if res == 0:
             self.send_points()
             self.on_equipment_changed()
 
     # ---- Event of Celebration ----
     async def on_cash_celebration(self, p, f8):
-        """Blessing (code 13): +10% EXP for 30 minutes for the user.  Welcome (code 14): the client only allows it
-        with another player selected ("Select a user to use the item first.", stringtable_system) -- the user and
-        that player (last clicked, within 20 tiles) both get the blessing."""
+        """C->S 0x502000b (0x7192a0), Blessing (code 13): +10% EXP for 30 minutes for the user."""
+        if self.ch:
+            self._celebrate(p, 0x502000c, 13, None)
+
+    async def on_cash_target_use(self, p, f8):
+        """C->S 0x502000e (0x7195a0, wait lock 6), Welcome (code 14): +0 {bag, x, y}, +4 u32 id of the selected player (with nobody
+        selected the client says "Select a user to use the item first." and sends nothing).  The user and that player both get the
+        blessing.  S->C 0x502000f (0x717830): frees lock 6, +0 {bag, x, y}, +3 u8 result (0: the client takes the item away)."""
+        if self.ch:
+            self._celebrate(p, 0x502000f, 14, struct.unpack_from("<I", p, 4)[0] if len(p) >= 8 else 0)
+
+    def _celebrate(self, p, reply, code, target):
         ch = self.ch
-        if not ch:
-            return
-        e, t = self._cash_entry(p, (13, 14))
+        e, _t = self._cash_entry(p, (code,))
         who = [self]
-        if e and t["code"] == 14:
-            tgt = self.server.players.get(getattr(self, "last_click", None))
+        if e and target is not None:
+            tgt = self.server.players.get(target)
             if not tgt or tgt is self or not tgt.ch or tgt.ch["map"] != ch["map"] or tgt.dist(*self.pos) > 20:
                 e = None
-                self.sys_msg("Select a player near you to welcome first.")
+                self.sys_msg("Select another player near you to welcome first.")
             else:
                 who.append(tgt)
-        res = 0 if e else 1
-        self.send(0x502000c, bytes(p[:3]) + bytes([res]) + bytes(12))
-        if res:
+        self.send(reply, bytes(p[:3]).ljust(3, b"\0") + bytes([0 if e else 1]) + bytes(12))
+        if not e:
             return
         self._consume(e)
         until = time.time() + 1800
         for q in who:
-            q.ch["exp_bonus_until"] = until
+            if q.ch.get("exp_bonus_until", 0) < until:          # a longer Growth Blessing (a11items) goes on
+                q.ch["exp_bonus_until"], q.ch["exp_bonus"] = until, 0.1
         if len(who) == 2:
             self.sys_msg("You welcomed %s! Both of you get +10%% EXP for 30 minutes." % who[1].ch["name"])
             who[1].sys_msg("%s welcomed you! Both of you get +10%% EXP for 30 minutes." % ch["name"])
@@ -340,16 +349,34 @@ class CashItemMixin:
         self.send(0x5020008, bytes([0]) + bytes(15))
 
     async def on_cash_degrade(self, p, f8):
-        """C->S 0x5020009 (0x71aa00, wait lock 6) -> S->C 0x502001a (0x71a380): frees lock 6, +0x16 u8 result."""
-        if self.ch:
-            log.info("%s degrade request refused (releases lock 6)", self.ch["name"])
-            self.send(0x502001a, bytes(0x16) + bytes([1]) + bytes(9))
-
-    async def on_cash_target_use(self, p, f8):
-        """C->S 0x502000e (0x7195a0, wait lock 6) -> S->C 0x502000f (0x717830): frees lock 6, +3 u8 result."""
-        if self.ch:
-            log.info("%s cash target use refused (releases lock 6)", self.ch["name"])
-            self.send(0x502000f, bytes([0, 0, 0, 1]) + bytes(12))
+        """Forbidden Split (window SeperateStoneWnd, "Dividing the Forbidden"): takes every stone out of an item, the item is lost.
+        C->S 0x5020009 (0x71aa00, wait lock 6): +0 {bag, x, y} of the item, +3 {bag, x, y} of the Forbidden Split.
+        S->C 0x502001a (0x71a380): frees lock 6; +4 u16[4] stone indexes, +0xc u32 how many, +0x10 / +0x13 the two positions,
+        +0x16 u8 result.  On 0 the client removes both items and puts the stones into the bag itself; 1..4 show an error."""
+        ch = self.ch
+        if not ch:
+            return
+        refuse = lambda why: (log.info("%s degrade refused: %s", ch["name"], why), self.send(0x502001a, bytes(0x16) + bytes([1]) + bytes(9)))
+        if len(p) < 6:
+            return refuse("short request")
+        bag = self.bag(); at = lambda raw: (lambda c: bag.at(c) if c is not None else None)(self.bag_pos(raw))
+        e, split = at(p[0:3]), at(p[3:6])
+        t = split and I.table().get(split[1]["i"])
+        if not t or (t["kind"], t["type"], t["code"]) != ("cash", 0, 11):
+            return refuse("no Forbidden Split at that place")
+        stones = [s for s in (e and e[1].get("s") or ()) if s]
+        if not stones:
+            return refuse("nothing in the sockets")
+        before = [[x[0], dict(x[1])] for x in ch["bag"]]
+        bag.remove(e); bag.remove(split)
+        if any(bag.add(I.new_item(s)) is None for s in stones):
+            ch["bag"][:] = before
+            return refuse("no room for the stones")
+        self.save()
+        log.info("%s split %s into %s", ch["name"], I.name(e[1]), stones)
+        self.send(0x502001a, bytes(4) + struct.pack("<4HI", *(stones + [0] * 4)[:4], len(stones)) + bytes(p[:6]) + bytes(10))
+        if hasattr(self, "quest_sync_items"):
+            self.quest_sync_items()
 
     async def on_cash_portal_use(self, p, f8):
         """C->S 0x5230005 (0x7198b0 -> 0x719f00, wait lock 6): +0 u32 portal_oid.
@@ -412,10 +439,8 @@ class CashItemMixin:
             return False
         if code in (1, 2, 17, 18) and it["value"] > 0:        # Health / Mana packs (Super = same, auto-used)
             return self.drink(1 if code in (1, 17) else 2, it["value"])
-        if code == 12:                                         # Abaddon Powder / Trieste Water
-            sid = TRIESTE_STATUS if "trieste" in it["name"].lower() else ABADDON_STATUS
-            self.add_status(sid, BUFF_MS)
-            return True
+        if code == 12:                                         # Abaddon Powder, Trieste Water, Malakite, Ter Blessing
+            return self._use_itemstatus(it)
         if code == 20:                                         # Storage Mastery: +1 warehouse page
             pages = I.storage_pages(ch)
             if pages >= MAX_STORAGE_PAGES:
@@ -434,8 +459,9 @@ class CashItemMixin:
             if t and t.get("exprate"):
                 b += t["exprate"]
         if self.ch.get("exp_bonus_until", 0) > time.time():
-            b += 0.1
-        return b
+            b += self.ch.get("exp_bonus", 0.1)
+        from . import itembuffs
+        return b + itembuffs.booster_bonus(self.ch)
 
     def drink(self, kind, amount):
         ch, now = self.ch, time.monotonic()
@@ -444,7 +470,7 @@ class CashItemMixin:
         if ch[key] >= top or now < getattr(self, "_potion_ready", 0.0):
             return False
         self._potion_ready = now + self.POTION_COOLDOWN
-        ch[key] = min(top, ch[key] + amount)
+        ch[key] = min(top, ch[key] + int(amount * (CO.healing(self) if key == "hp" else 0 if self.mod("MP_RECOVERY_IMPOSSIBLE") else 1 + self.mod("HP_FLUCTUATE_PLUSE_MUL") / 100.0)))
         self.send_points()
         return True
 
@@ -460,7 +486,7 @@ class CashItemMixin:
                 continue
             for e in list(self.bag().entries):
                 t = I.table().get(e[1]["i"])
-                if t and t["kind"] == "cash" and t["type"] == 0 and t["code"] == code and t["value"] > 0:
+                if t and t["kind"] == "cash" and t["type"] == 0 and t["code"] == code and t["value"] > 0 and t["reqlv"] <= ch["level"]:
                     if self.drink(1 if code == 17 else 2, t["value"]):
                         self.take_bag_item(e[1]["i"], 1)     # in-game removal (0x5000005)
                     break

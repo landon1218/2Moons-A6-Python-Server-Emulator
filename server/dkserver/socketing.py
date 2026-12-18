@@ -33,6 +33,7 @@ Full 2Moons socket lifecycle (verified against Dekaron.exe):
 import csv, logging, os, random, struct
 
 from . import items as I
+from .moreitems import percent
 
 log = logging.getLogger("socket")
 
@@ -70,7 +71,8 @@ WEAPON_SOCKET_CAT = {
     4: "SPEAR", 5: "POLEARM", 6: "MACE", 7: "GREAT_MACE",
     8: "AX", 9: "GREAT_AX", 10: "BOW", 11: "CROSS_BOW",
     12: "STAFF", 13: "WAND", 14: "SHIELD",
-    17: "TWIN_SWORD", 18: "BLOODWHIP", 20: "GAUNTLET",
+    17: "TWIN_SWORD", 18: "BLOODWHIP", 20: "GAUNTLET", 21: "GUARDARM", 22: "ALOKEN_SPEAR",
+    23: "DUALBLADE", 24: "SCYTHE", 25: "ORB", 26: "GREAT_FALCHION", 27: "KATAR", 28: "SEALFORCE",
 }
 ARMOR_SOCKET_CAT = {
     0: "HELMET", 1: "COAT", 2: "PANTS", 3: "BOOTS", 4: "GLOVES",
@@ -245,7 +247,7 @@ class SocketMixin:
 
         row = row_for("add", it)
         stone_bonus = int(row.get("SocketStone_Rate", 5)) * len(stones)
-        deka_bonus = int(row.get("Deka_Rate", 18)) if extra else 0
+        deka_bonus = percent(T.get(extra[1]["i"])["name"], int(row.get("Deka_Rate", 18))) if extra else 0
         rate = min(100, base_rate + stone_bonus + deka_bonus)
 
         ch["money"] -= dil
@@ -322,7 +324,7 @@ class SocketMixin:
 
         row = row_for("rem", it)
         mat_bonus = agates * int(row.get("Agate_Rate", 6)) + stones * int(row.get("SocketStone_Rate", 3))
-        deka_bonus = int(row.get("Deka_Rate", 70)) if extra else 0
+        deka_bonus = percent(T.get(extra[1]["i"])["name"], int(row.get("Deka_Rate", 70))) if extra else 0
         rate = min(100, base_rate + mat_bonus + deka_bonus)
 
         ch["money"] -= dil

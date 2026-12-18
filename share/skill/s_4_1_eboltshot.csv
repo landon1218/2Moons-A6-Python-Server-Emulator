@@ -9,9 +9,9 @@ PCClassFlag,SUM
 Target,4
 AvailFlag,1
 IconIndex,722
-IconPosX,2
-IconPosY,1
-IconTabIndex,4
+IconPosX,0
+IconPosY,0
+IconTabIndex,1
 Description,트윈 소드/스태프\ 서머너의 정신 에너지를 순간 발사 하여\적에게 데미지를 입힌다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

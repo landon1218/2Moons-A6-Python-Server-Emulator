@@ -227,6 +227,7 @@ PANEL_HTML = r"""<!DOCTYPE html>
       <button data-tab="events">Events &amp; Dead Front</button>
       <button data-tab="guilds">Guilds <span class="pill" id="pill-guilds">0</span></button>
       <button data-tab="rates">Rates &amp; Broadcast</button>
+      <button data-tab="gear">Gear Drops</button>
       <button data-tab="formula">Formula.ini</button>
     </nav>
     <div class="sidebar-foot">Local Control Panel &middot; Auto-sync</div>
@@ -402,6 +403,47 @@ PANEL_HTML = r"""<!DOCTYPE html>
             </div>
             <button class="btn btn-primary" onclick="sendAnnounce('rb-announce')">Send Banner</button>
           </div>
+        </div>
+      </section>
+
+      <!-- GEAR DROPS -->
+      <section class="tab" id="tab-gear">
+        <div class="card" style="margin-bottom:14px;">
+          <div class="card-hd"><h3>Options and Sockets on Dropped Gear</h3><span class="muted">Saved changes apply to the next drop, no restart</span></div>
+          <div class="form-grid">
+            <div class="field"><label>Options only (%)</label><input class="input" type="number" step="0.1" min="0" max="100" id="gd-option_chance"></div>
+            <div class="field"><label>Sockets only (%)</label><input class="input" type="number" step="0.1" min="0" max="100" id="gd-socket_chance"></div>
+            <div class="field"><label>Options and sockets (%)</label><input class="input" type="number" step="0.1" min="0" max="100" id="gd-both_chance"></div>
+            <div class="field"><label>Monsters that are variants (%)</label><input class="input" type="number" step="0.5" min="0" max="100" id="gd-variant_chance"></div>
+          </div>
+          <p class="muted" style="font-size:12px; margin:4px 0 12px;">Share of dropped weapons and armor. Colors by option count: 1-2 Magic (light blue), 3 Noble (violet), 4 Divine Noble (yellow).</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>How many, by weight</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead>
+            <tbody id="gd-counts"></tbody>
+          </table></div>
+        </div>
+        <div class="card" style="margin-bottom:14px;">
+          <div class="card-hd"><h3>Elite Monsters</h3></div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Elite</th><th>Option / socket chances ×</th><th>Drops +1 / +2 gear (%)</th><th>Of those, +2 (%)</th></tr></thead>
+            <tbody id="gd-elites"></tbody>
+          </table></div>
+        </div>
+        <div class="card">
+          <div class="card-hd"><h3>Chances for Single Monsters</h3><span class="muted">Blank = the value above</span></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+            <input class="input" id="gd-find" placeholder="Add a monster: name or ID..." oninput="findGearMonster(this.value)" style="max-width:320px;">
+          </div>
+          <div id="gd-hits" style="margin-bottom:10px;"></div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>ID</th><th>Monster</th><th>Options only (%)</th><th>Sockets only (%)</th><th>Both (%)</th><th></th></tr></thead>
+            <tbody id="gd-mons"></tbody>
+          </table></div>
+        </div>
+        <div style="display:flex; gap:8px; margin-top:14px;">
+          <button class="btn btn-primary" onclick="saveGear()">Save Gear Drops</button>
+          <button class="btn" onclick="loadGear()">Discard Edits</button>
+          <button class="btn btn-danger" onclick="resetGear()">Reset to Defaults</button>
         </div>
       </section>
 
@@ -594,13 +636,61 @@ function switchTab(tab) {
   const titles = {
     overview: 'Overview', logs: 'Live Server Logs', players: 'Players & Characters',
     accounts: 'Accounts, GM Roles & Bans', events: 'Events & Dead Front',
-    guilds: 'Guilds', rates: 'Rates & Broadcast', formula: 'Formula.ini Editor'
+    guilds: 'Guilds', rates: 'Rates & Broadcast', gear: 'Gear Drops', formula: 'Formula.ini Editor'
   };
   document.getElementById('page-title').textContent = titles[tab] || tab;
   if (tab === 'logs') reloadLogs();
   if (tab === 'events') loadEvents();
   if (tab === 'guilds') loadGuilds();
+  if (tab === 'gear') loadGear();
   if (tab === 'formula') loadFormula();
+}
+
+// ---------- GEAR DROPS ----------
+const GD = ['option_chance', 'socket_chance', 'both_chance'];
+let gear = null, gearNames = {}, gearFindTimer = null;
+async function loadGear() { showGear(await api('GET', '/api/gear')); }
+function showGear(d) {
+  if (!d.ok) { toast(d.error || 'Save failed', 'err'); return false; }
+  gear = d.config; gearNames = d.names; renderGear(); return true;
+}
+function gdInput(v, onch, label) {
+  return `<input class="input" type="number" step="any" min="0" aria-label="${label}" value="${v ?? ''}" style="max-width:110px;" oninput="${onch}">`;
+}
+function renderGear() {
+  GD.concat('variant_chance').forEach(k => {
+    const el = document.getElementById('gd-' + k);
+    el.value = gear[k]; el.oninput = () => { gear[k] = el.value; };
+  });
+  document.getElementById('gd-counts').innerHTML = [['option_count', 'Options'], ['socket_count', 'Sockets']].map(([k, n]) =>
+    `<tr><td>${n}</td>` + gear[k].map((w, i) => `<td>${gdInput(w, `gear.${k}[${i}]=this.value`, n + ' ' + (i + 1))}</td>`).join('') + '</tr>').join('');
+  document.getElementById('gd-elites').innerHTML = ['copper', 'silver', 'gold'].map(e =>
+    `<tr><td style="text-transform:capitalize;">${e}</td>` + ['variants', 'elite_gear', 'elite_plus2'].map(k =>
+      `<td>${gdInput(gear[k][e], `gear.${k}.${e}=this.value`, e + ' ' + k)}</td>`).join('') + '</tr>').join('');
+  const ids = Object.keys(gear.monsters).sort((a, b) => a - b);
+  document.getElementById('gd-mons').innerHTML = ids.length ? ids.map(m => `<tr><td class="mono">${m}</td><td>${esc(gearNames[m] || '')}</td>` +
+    GD.map(k => `<td>${gdInput(gear.monsters[m][k], `gear.monsters['${m}'].${k}=this.value`, k + ' ' + m)}</td>`).join('') +
+    `<td><button class="btn btn-danger" onclick="delete gear.monsters['${m}']; renderGear()">Remove</button></td></tr>`).join('')
+    : '<tr><td colspan="6" class="muted">No monster has its own chances.</td></tr>';
+}
+function findGearMonster(q) {
+  clearTimeout(gearFindTimer);
+  gearFindTimer = setTimeout(async () => {
+    const hits = q.trim() ? await api('GET', '/api/monsters/search?q=' + encodeURIComponent(q.trim())) : [];
+    hits.forEach(h => { gearNames[h.id] = h.name; });
+    document.getElementById('gd-hits').innerHTML = hits.slice(0, 12).map(h =>
+      `<button class="btn" style="margin:0 6px 6px 0;" onclick="addGearMonster(${h.id})">#${h.id} ${esc(h.name)}</button>`).join('');
+  }, 200);
+}
+function addGearMonster(id) {
+  gear.monsters[id] = gear.monsters[id] || {};
+  document.getElementById('gd-find').value = ''; document.getElementById('gd-hits').innerHTML = '';
+  renderGear();
+}
+async function saveGear() { if (showGear(await api('POST', '/api/gear', { config: gear }))) toast('Gear drops saved'); }
+async function resetGear() {
+  if (!confirm('Reset all gear drop settings, including the chances of single monsters?')) return;
+  if (showGear(await api('POST', '/api/gear', { reset: true }))) toast('Gear drops reset to defaults');
 }
 
 // ---------- FORMULA.INI ----------

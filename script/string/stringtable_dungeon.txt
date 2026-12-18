@@ -8,47 +8,47 @@ code 2
 {
 The connected channel has reached the
 maximum number of instant dungeons.
-Please try again later or create in another
-channel.
+Please try again later or create in
+another channel.
 }
 
 code 3
 {
-An error occurred.
-Please inform us of the error through 1:1
-inquiry.
+An error occurred. Please inform us of
+the error through 1:1 inquiry.
 }
 
 code 4
 {
-You need to be in a party to enter this instant
-dungeon.
+You need to be in a party to enter this
+instant dungeon.
 }
 
 code 5
 {
-You have to be not in a party to enter this
-instant dungeon.
+You have to be not in a party to enter
+this instant dungeon.
 }
 
 code 6
 {
-You cannot create any more instant dungeons 
-because you already have one.
-Please try again after closing it.
+You cannot create any more instant
+dungeons because you already have
+one. Please try again after closing it.
 }
 
 code 7
 {
-The party you belong to already has an instant
-dungeon.
-Please try again after closing it.
+The party you belong to already has an
+instant dungeon. Please try again after
+closing it.
 }
 
 code 8
 {
-You cannot enter the instant dungeon because
-you do not meet the requirements.
+You cannot enter the instant dungeon
+because you do not meet the
+requirements.
 }
 
 code 11
@@ -75,14 +75,14 @@ because of insufficient Adventure points.
 
 code 15
 {
-You cannot enter or create the instant dungeon
-because your level is too low.
+You cannot enter or create the instant
+dungeon because your level is too low.
 }
 
 code 16
 {
-You cannot enter or create the instant dungeon
-because your level is too low.
+You cannot enter or create the instant
+dungeon because your level is too high.
 }
 
 code 17
@@ -97,14 +97,14 @@ Only the guild master can create.
 
 code 19
 {
-You cannot enter if there are members of other
-guilds in your party.
+You cannot enter if there are members of
+other guilds in your party.
 }
 
 code 20
 {
-Your guild cannot create instant dungeon for
-now.
+Your guild cannot create instant dungeon
+for now.
 }
 
 code 21
@@ -115,30 +115,28 @@ dungeon.
 
 code 22
 {
-You cannot disband the party in the dungeon.
+You cannot disband the party in the
+dungeon.
 }
 
 code 23
 {
-You cannot enter "Cave of Abyss" dungeon at
-                          this time.
-                       [Entrance Time]
-        Wednesday of week of Siege Battle
-                          from 18:00
+You cannot enter "Cave of Abyss"
+dungeon at this time. [Entrance Time]
+Wednesday of week of Siege Battle from
+18:00
 }
 
 code 24
 {
-Cannot enter "Cave of Abyss".
-You can enter from the server requested for
+Cannot enter "Cave of Abyss". You can
+enter from the server requested for
 Siege Battle.
 }
 
 code 25
 {
-
 You cannot enter while riding a mount.
-
 }
 
 code 31

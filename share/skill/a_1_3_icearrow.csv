@@ -9,9 +9,9 @@ PCClassFlag,ARC
 Target,1 4
 AvailFlag,1
 IconIndex,242
-IconPosX,3
-IconPosY,2
-IconTabIndex,1
+IconPosX,2
+IconPosY,1
+IconTabIndex,3
 Description,보우/크로스보우\ 냉기의 속성을 가진 화살 또는 볼트를 발사해\적을 냉기 상태에 빠뜨린다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

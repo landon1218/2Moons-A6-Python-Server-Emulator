@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36866,,,,,,,,,,,,,
+Skeleton,Brick\dv_fruitwagon_02.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\dv_fruitwagon_02\dv_fruitwagon_02_die.anim,1,1,3,0,0,0,0,0,0,140,0
+0,CLOSEBRICK,0,Brick\dv_fruitwagon_02\dv_fruitwagon_02_stand.anim,1,1,3,0,0,0,0,0,0,0,0
+0,DEAD,0,Brick\dv_fruitwagon_02\dv_fruitwagon_02_die.anim,1,1,3,0,0,0,0,0,0,140,0

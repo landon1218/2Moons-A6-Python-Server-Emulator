@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36876,,,,,,,,,,,,,
+Skeleton,Brick\dv_mainstone_door.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,brick\dv_mainstone_door\dv_mainstone_door_die.anim,1,1,2,0,0,0,0,0,0,157,0
+0,CLOSEBRICK,0,brick\dv_mainstone_door\dv_mainstone_door_stand.anim,1,1,2,0,0,0,0,0,0,146,0
+0,DEAD,0,brick\dv_mainstone_door\dv_mainstone_door_die.anim,1,1,2,0,0,0,0,0,0,157,0

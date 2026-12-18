@@ -1300,8 +1300,8 @@ code 1100 #Insufficient inventory dialogue
 Your inventory is full, so I can't give you the
 reward. Please empty it and come back again.
 
-<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
-in order to put the item inside the bag.]</color>
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
 }
 
 code 10000 #Issue Dialogue
@@ -2118,8 +2118,8 @@ Hmm, isn't your bag heavy?
 You need to clear your inventory to get the
 reward.
 
-<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
-in order to put the item inside the bag.]</color>
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
 }
 
 code 10000 #Issue Dialogue
@@ -2204,8 +2204,8 @@ realized that it took too much courage, and a
 stronger stomach than I have. So, I'm just going
 to help out the heros and stay safe.
 
-So what do you say? Can you get moving and kill <color=fdb602>20
-Dark Zombies</color>. It shouldn't be too difficult.
+So what do you say? Can you get moving and kill
+<color=fdb602>20 Dark Zombies</color>. It shouldn't be too difficult.
 }
 
 code 20000 #Completed dialogue
@@ -2528,7 +2528,8 @@ experience.
 
 code 1100 #Insufficient inventory dialogue
 {
-Empty your inventory if you want to be rewarded.
+Empty your inventory if you want to be
+rewarded.
 
 <color=fdb602>[You need at least 1 space empty in the inventory</color>
 <color=fdb602> in order to put the item inside the bag.]</color>
@@ -2720,8 +2721,8 @@ code 1100 #Insufficient inventory dialogue
 Empty your inventory if you want to get the
 reward.
 
-<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
-in order to put the item inside the bag.]</color>
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
 }
 
 code 10000 #Issue Dialogue
@@ -3122,8 +3123,8 @@ Hmm. Isn't your bag too heavy?
 You need to empty your inventory to get the
 reward.
 
-<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
-in order to put the item inside the bag.]</color>
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
 }
 
 code 2000 #dialogue when item is lost1
@@ -3141,10 +3142,11 @@ resign the quest</color> <color=fdb602>and start over.]</color>
 
 code 3000 #dialogue when item is lost 2
 {
-Did you have something you wanted to say to me?
+Did you have something you wanted to say to
+me?
 
-<color=fdb602>[If you have lost the quest item, you need to
-resign the quest</color> <color=fdb602>and start over.]</color>
+<color=fdb602>[If you have lost the quest item, you need to</color>
+<color=fdb602>resign the quest</color> <color=fdb602>and start over.]</color>
 }
 
 code 10000 #Issue Dialogue
@@ -3370,8 +3372,8 @@ code 1100 #Insufficient inventory dialogue
 Empty your inventory if you want to get the
 reward.
 
-<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
-in order to put the item inside the bag.]</color>
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
 }
 
 code 2000 #dialogue when item is lost (issued NPC)
@@ -3608,8 +3610,8 @@ code 1100 #Insufficient inventory dialogue
 Empty your inventory if you want to get the
 reward.
 
-<color=fdb602>[You need at least 1 space empty in the inventory</color> <color=fdb602>
-in order to put the item inside the bag.]</color>
+<color=fdb602>[You need at least 1 space empty in the inventory</color>
+<color=fdb602> in order to put the item inside the bag.]</color>
 }
 
 code 2000 #dialogue when item is lost(issued NPC)
@@ -3973,7 +3975,8 @@ code 110 #Insufficient Inventory Message
 code 1100 #Insufficient inventory dialogue (Jericho)
 {
 It seems like your inventory is full and cannot
-take this with you. Why don't you lighten up a bit?
+take this with you. Why don't you lighten up a
+bit?
 }
 
 code 1200 #Insufficient inventory dialogue (Dupre)
@@ -4101,10 +4104,10 @@ Dead Front?
 
 code 21000 #Completed dialogue2
 {
-Yes. You need to help us. I can give you a Fortress
-Map [Rabble]. But you can't get into Dead Front
-right now. Whenever you get the chance though,
-do help us out.
+Yes. You need to help us. I can give you a
+Fortress Map [Rabble]. But you can't get into
+Dead Front right now. Whenever you get the
+chance though, do help us out.
 
 }
 
@@ -4228,21 +4231,21 @@ code 10100 #notification dialogue
 {
 You might be among the chosen. We really don't
 know why some get chosen one time and some
-another, but even if you are not chosen one time,
-it does not mean you won't be next time.
+another, but even if you are not chosen one
+time, it does not mean you won't be next time.
 
-If you ask me, it is up to the gods, and if you have
-enough faith, you'll be chosen. But of course, I
-could be wrong.
+If you ask me, it is up to the gods, and if you
+have enough faith, you'll be chosen. But of
+course, I could be wrong.
 
 I'm rooting for you, anyway, so go to it. Go to
-Dead Front, kill Opucus and come back reasonably
-intact. Tell me the story of your adventures if
-you have time. .
+Dead Front, kill Opucus and come back
+reasonably intact. Tell me the story of your
+adventures if you have time. .
 
-If- er... When you succeed, go see Hermes at the
-Chain of Fire and report. He will probably reward
-you lavishly.
+If- er... When you succeed, go see Hermes at
+the Chain of Fire and report. He will probably
+reward you lavishly.
 }
 
 code 11000 #Urge Dialogue

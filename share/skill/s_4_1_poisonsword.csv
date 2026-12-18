@@ -9,9 +9,9 @@ PCClassFlag,SUM
 Target,4
 AvailFlag,1
 IconIndex,731
-IconPosX,3
-IconPosY,5
-IconTabIndex,4
+IconPosX,1
+IconPosY,3
+IconTabIndex,2
 Description,트윈 소드\ 무기에 독의 기운을 담아 적에게 3회 날린다.\ 잠시동안 독 추가 공격력을 얻을 수 있게 된다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

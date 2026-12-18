@@ -33,6 +33,7 @@ S->C
 import logging, struct
 
 from .pcdata import shown_name, strip_tag
+from .square import client_map
 
 log = logging.getLogger("messenger")
 
@@ -109,7 +110,7 @@ class MessengerMixin:
                                    f.get("gm", False), c.get("rebirth", f.get("rebirth", 0)))
         b = bytearray(0x38)
         b[0x1c] = int(cls) & 0xFF
-        struct.pack_into("<H", b, 0x1e, int(mp) & 0xFFFF)
+        struct.pack_into("<H", b, 0x1e, client_map(int(mp)) & 0xFFFF)
         b[0x20] = min(int(lv), 255)
         b[0x21] = 1 if on else 0
         # name[25] would run to +0x3b but the body is 0x38 bytes: +0x22..+0x36 holds up to 20 chars + NUL and
@@ -146,7 +147,7 @@ class MessengerMixin:
                 b = bytearray(0x3c)
                 b[0x1c:0x35] = _enc(me, 25)
                 b[0x35] = int(self.ch.get("cls", 0)) & 0xFF
-                struct.pack_into("<H", b, 0x36, int(self.ch.get("map", 0)) & 0xFFFF)
+                struct.pack_into("<H", b, 0x36, client_map(int(self.ch.get("map", 0))) & 0xFFFF)
                 b[0x38] = min(int(self.ch.get("level", 1)), 255)
                 b[0x39] = 1
                 s.send(0x0a000000, bytes(b))
@@ -164,7 +165,7 @@ class MessengerMixin:
                 b = bytearray(0x38)
                 b[0:25] = _enc(me, 25)
                 b[0x1c] = int(self.ch.get("cls", 0)) & 0xFF
-                struct.pack_into("<H", b, 0x1e, int(self.ch.get("map", 0)) & 0xFFFF)
+                struct.pack_into("<H", b, 0x1e, client_map(int(self.ch.get("map", 0))) & 0xFFFF)
                 b[0x20] = min(int(self.ch.get("level", 1)), 255)
                 s.send(0x0a020002, bytes(b))
 

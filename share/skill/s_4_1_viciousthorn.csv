@@ -9,9 +9,9 @@ PCClassFlag,SUM
 Target,4
 AvailFlag,1
 IconIndex,728
-IconPosX,1
+IconPosX,0
 IconPosY,1
-IconTabIndex,4
+IconTabIndex,1
 Description,스테프\ 이계의 가시를 소환해 적에게 치명상을 입힌다 \공격받은 적은 이동속도가 하락된다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,12 @@
+Creature,SERVANT,,,,,,,,,,,,,
+Index,4912,,,,,,,,,,,,,
+Skeleton,Monster\Pet22_fafnir.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,STAND,0,Monster\Pet22_fafnir\Pet22_fafnir_stand.anim,4,1,15,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\Pet22_fafnir\Pet22_fafnir_stand.anim,4,1,15,0,0,0,0,0,0,0,0
+0,SM_STAND,0,Monster\Pet22_fafnir\Pet22_fafnir_stand.anim,4,1,15,0,0,0,0,0,0,0,0
+0,SM_STAND,1,Monster\Pet22_fafnir\Pet22_fafnir_stand.anim,4,1,15,0,0,0,0,0,0,0,0
+0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\Pet22_fafnir\Pet22_fafnir_crun.anim,4,1,0.9,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\Pet22_fafnir\Pet22_fafnir_crun.anim,4,1,0.9,0,0,0,0,0,0,0,0

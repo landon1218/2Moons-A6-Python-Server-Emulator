@@ -9,9 +9,9 @@ PCClassFlag,SUM
 Target,1 4
 AvailFlag,1
 IconIndex,737
-IconPosX,0
-IconPosY,1
-IconTabIndex,3
+IconPosX,1
+IconPosY,6
+IconTabIndex,1
 Description,스태프\ 대상 혹은 지점을 중심으로 독 폭발을 일으켜 \주변의 모든 적에게 피해를 입히고 중독에 걸리게 한다..
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

@@ -10,7 +10,7 @@ Target,1 4
 AvailFlag,1
 IconIndex,213
 IconPosX,0
-IconPosY,6
+IconPosY,5
 IconTabIndex,1
 Description,보우/크로스보우\ 특정 지점에 화살을 폭발시켜 주변 모든 적에게 피해를 입힌다.
 ActionType,PREPARE

@@ -9,9 +9,9 @@ PCClassFlag,ARC
 Target,4
 AvailFlag,1
 IconIndex,245
-IconPosX,3
-IconPosY,5
-IconTabIndex,1
+IconPosX,2
+IconPosY,4
+IconTabIndex,3
 Description,보우/크로스보우\ 강력하지만 굉장히 느린 화살을 발사한다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

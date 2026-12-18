@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,4
 AvailFlag,1
 IconIndex,65
-IconPosX,3
-IconPosY,4
-IconTabIndex,1
+IconPosX,0
+IconPosY,3
+IconTabIndex,3
 Description,듀얼 무기\ 검기를 이용해 원거리의 적을 베어버린다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

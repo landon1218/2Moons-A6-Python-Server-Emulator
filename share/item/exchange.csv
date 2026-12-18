@@ -1,64 +1,64 @@
-Index,500,501,502
-Description,Treasure of Crespo,Magic Field of Crevice,Wings of Ascent (Lv. 45)
-TotalCount,8,7,6
-PriceItemIndex,6103,6104,9901
-ItemDescription,Half-Cooked Laker Steak (15),Greasy Smoked Carmin (15),(AK) Ascent Wings of Holiness
-GiveItemIndex,56531,56533,40110
-GiveItemCount,15,15,1
-TakeItemIndex,0,0,0
-PriceCount,15,15,15
-ItemDescription,Half-Cooked Laker Steak (30),Greasy Smoked Carmin (30),(SH) Ascent Wings of Wind
-GiveItemIndex,56531,56533,40111
-GiveItemCount,30,30,1
-TakeItemIndex,0,0,0
-PriceCount,25,25,15
-ItemDescription,Clear Mullet Stew (15),Crisp and Pure Water of Avalon (15),(IM) Ascent Wings of Sun
-GiveItemIndex,56532,56534,40112
-GiveItemCount,15,15,1
-TakeItemIndex,0,0,0
-PriceCount,15,10,15
-ItemDescription,Clear Mullet Stew (30),Crisp and Pure Water of Avalon (30),(VS) Ascent Wings of Evil Spirit
-GiveItemIndex,56532,56534,40113
-GiveItemCount,30,30,1
-TakeItemIndex,0,0,0
-PriceCount,25,15,15
-ItemDescription,Argama Pet,Blade of the Ancient,(SG) Ascent Wings of Spirit
-GiveItemIndex,56501,6097,40114
-GiveItemCount,1,1,1
-TakeItemIndex,0,0,0
-PriceCount,50,35,15
-ItemDescription,Duron Fishing Rod,Tuban's Head,(BW) Ascent Wings of Beast
-GiveItemIndex,56537,56502,40115
-GiveItemCount,1,1,1
-TakeItemIndex,0,0,0
-PriceCount,120,90,15
-ItemDescription,Strengthened Dark Eye,Zevach's Ring,0
-GiveItemIndex,56535,56536,0
-GiveItemCount,1,1,0
-TakeItemIndex,64046,0,0
-PriceCount,180,300,0
-ItemDescription,Gibor's Necklace,0,0
-GiveItemIndex,56538,0,0
-GiveItemCount,1,0,0
-TakeItemIndex,0,0,0
-PriceCount,250,0,0
-ItemDescription,0,0,0
-GiveItemIndex,0,0,0
-GiveItemCount,0,0,0
-TakeItemIndex,0,0,0
-PriceCount,0,0,0
-ItemDescription,0,0,0
-GiveItemIndex,0,0,0
-GiveItemCount,0,0,0
-TakeItemIndex,0,0,0
-PriceCount,0,0,0
-ItemDescription,0,0,0
-GiveItemIndex,0,0,0
-GiveItemCount,0,0,0
-TakeItemIndex,0,0,0
-PriceCount,0,0,0
-ItemDescription,0,0,0
-GiveItemIndex,0,0,0
-GiveItemCount,0,0,0
-TakeItemIndex,0,0,0
-PriceCount,0,0,0
+Index,500,501,502,514,515,516,503,504,505,506,507,508,509,510,511,512,513,520,521,522,523,524,525,526,527
+Description,Treasure of Crespo,Magic Field of Crevice,Wings of Ascent (Lv. 45),Treasure of Crespo (Fortified Obsidian),Magic Field of Crevice (Bead of Seal),Transport Ship of Karon,Nest of Cherubim,Tower of Spell Rank S,151 Wings,170 Weps 1,170 Weps 2,D-Exchange1,D-Exchange2,D-Exchange3,D-Exchange4,Darkstone Exchange,Mana Crystalline Exchange,Ice Castle Core,Ice Castle Fear,Ice Castle Baron,Ice Castle Earl,Ice Castle Duke,Ice Castle Arc,Ice Castle Doom,Ice Castle Hell
+TotalCount,8,7,12,12,11,6,7,12,12,12,11,5,2,2,2,5,5,1,2,2,2,2,2,2,2
+PriceItemIndex,6103,6104,9901,6099,6108,6149,6148,3950,6232,54371,54371,6720,54365,54366,54371,6136,3950,7224,6110,6111,6112,6113,6114,6220,6730
+ItemDescription,Half-Cooked Laker Steak (15),Greasy Smoked Carmin (15),(AK) Ascent Wings of Holiness,Half Cooked Laker Steak (15),Greasy Smoked Carmin (15),Urca Kuende,Fried Crunchy Mantis (15),Brave Spirit (Knight),Wings of Protection (Knight),Shield,Wand,Master's Mistake,Great Abaddon Powder (20),Great Holy Ghost Powder (20),Blacksmith's Protector,Avis Irae,Tiesto Arie,Castle Key,Castle Key,Castle Key,Castle Key,Castle Key,Castle Key,Castle Key,Castle Key
+GiveItemIndex,56531,56533,40110,56531,56533,64618,56560,1573,50005,46846,47297,60003,8151,8157,60222,59007,59018,7226,6733,6734,6735,6736,6737,6738,6739
+GiveItemCount,15,15,1,15,15,1,15,1,1,1,1,1,20,20,1,1,1,1,1,1,1,1,1,1,1
+TakeItemIndex,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64617,59007,0,0,0,0,0,0,0,0
+PriceCount,15,15,15,15,15,180,30,3,300,100,100,75,10,25,125,1,1,5,5,5,5,5,5,5,5
+ItemDescription,Half-Cooked Laker Steak (30),Greasy Smoked Carmin (30),(SH) Ascent Wings of Wind,Half Cooked Laker Steak (30),Greasy Smoked Carmin (30),Banya Anar,Fried Crunchy Mantis (30),Wind Whisper (Hunter),Wings of the Sky (Hunter),Guardarm,Staff,Strength Regenerator,Great Trieste Powder (20),Invigorating Powder (20),Awakening Ocarina,Heavenly Soul,Angelic Soul,0,Fortress Map,Fortress Map,Fortress Map,Fortress Map,Fortress Map,Fortress Map,Fortress Map
+GiveItemIndex,56531,56533,40111,56531,56533,64091,56560,1723,50805,33600,47339,60004,8154,8160,60089,59020,7819,0,6116,6117,6118,6119,6120,6221,6731
+GiveItemCount,30,30,1,30,30,1,30,1,1,1,1,1,20,20,1,1,1,0,1,1,1,1,1,1,1
+TakeItemIndex,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64086,59020,0,0,0,0,0,0,0,0
+PriceCount,25,25,15,25,25,180,55,3,300,100,100,50,10,25,100,1,1,0,20,20,20,20,20,20,20
+ItemDescription,Clear Mullet Stew (15),Crisp and Pure Water of Avalon (15),(IM) Ascent Wings of Sun,Clear Mullet Stew (15),Crisp and Pure Water of Avalon (15),Nasar Lana,Clear Parca Holy Water (15),Eternal Truth (Magician),Wings of Luminosity (Mage),Dagger,Whip,Health Regenerator,0,0,0,Dead Protectors Ring,Pledge of Disillusion,0,0,0,0,0,0,0,0
+GiveItemIndex,56532,56534,40112,56532,56534,65161,56561,1873,51605,46877,47381,60005,0,0,0,59004,59015,0,0,0,0,0,0,0,0
+GiveItemCount,15,15,1,15,15,1,15,1,1,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64614,59004,0,0,0,0,0,0,0,0
+PriceCount,15,10,15,15,10,10,30,3,300,100,100,50,0,0,0,1,1,0,0,0,0,0,0,0,0
+ItemDescription,Clear Mullet Stew (30),Crisp and Pure Water of Avalon (30),(VS) Ascent Wings of Evil Spirit,Clear Mullet Stew (30),Crisp and Pure Water of Avalon (30),The Qualines Return Scroll (10),Clear Parca Holy Water (30),Harmonic Breath (Summoner),Wings of Demon God (Summoner),1H Sword,Gauntlet,Dexterity Regenerator,0,0,0,Spell Weaver,Spell Kracion,0,0,0,0,0,0,0,0
+GiveItemIndex,56532,56534,40113,56532,56534,48612,56561,48217,52405,46919,47423,60006,0,0,0,59011,59021,0,0,0,0,0,0,0,0
+GiveItemCount,30,30,1,30,30,10,30,1,1,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65160,59011,0,0,0,0,0,0,0,0
+PriceCount,25,15,15,25,15,10,55,3,300,100,100,50,0,0,0,1,1,0,0,0,0,0,0,0,0
+ItemDescription,Argama Pet,Blade of the Ancient,(SG) Ascent Wings of Spirit,Mithril,Summon Scroll (10),Dice (1000),Mana-Imbued Moonstone,Pledge of Blood (Segnale),Wings of Emptiness (Segnale),2H Sword,Spear,Spirit Regenerator,0,0,0,Signet of Despair,Signet of Chaos,0,0,0,0,0,0,0,0
+GiveItemIndex,56501,6097,40114,6232,6231,3200,6229,48224,53205,46961,33631,60007,0,0,0,59005,59016,0,0,0,0,0,0,0,0
+GiveItemCount,1,1,1,1,10,1000,1,1,1,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64615,59005,0,0,0,0,0,0,0,0
+PriceCount,50,35,15,20,16,25,10,3,300,100,100,50,0,0,0,1,1,0,0,0,0,0,0,0,0
+ItemDescription,Duron Fishing Rod,Tuban's Head,(BW) Ascent Wings of Beast,Argama Pet,Blade of the Ancient,Dice (5000),Noble Soul,Wrath of Destroyer (Warrior),Wings of Destruction (Bagi),1H Mace,Dualblade,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemIndex,56537,56502,40115,56501,56502,3200,64086,2323,54005,47003,36249,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemCount,1,1,1,1,1,5000,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PriceCount,120,90,15,50,90,80,900,3,300,100,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ItemDescription,Strengthened Dark Eye,Zevach's Ring,(AL) Ascent Wings of Charm,Duron Fishing Rod,Ring of Jebaheu,0,Daes Arie,Premonition Dream (Aloken),Wings of Creation (Aloken),2H Mace,Scythe,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemIndex,56535,56536,39090,56537,7779,0,64617,43980,54305,47045,37189,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemCount,1,1,1,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TakeItemIndex,64046,0,0,0,0,0,7779,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PriceCount,180,300,15,120,300,0,1500,3,300,100,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ItemDescription,Gibor's Necklace,0,(DK) Ascent Wings of Dragon,Dark Eye,Demon's Black Eye,0,0,Trace of Shadow (Concerra),Wings of Chaos (Concerra),1H Axe,Orb,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemIndex,56538,0,39100,64046,59022,0,0,36423,50405,47087,35352,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemCount,1,0,1,1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,0,59012,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PriceCount,250,0,15,45,10,0,0,3,300,100,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ItemDescription,0,0,(WZ) Ascent Wings of Shadow,Gibor's Necklace,Demon God's Black Eye,0,0,Charred Heart (Wizard),Lightless Wings (Wizard),Twinblade,Katar,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemIndex,0,0,39110,56538,59024,0,0,35515,52004,47171,38266,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemCount,0,0,1,1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,0,59022,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PriceCount,0,0,15,250,10,0,0,3,300,100,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ItemDescription,0,0,(CS) Ascent Wings of Vengeance,Dead Man's Black Eye,Baal Necklace,0,0,Misunderstood Heart (Half Bagi),Tempest Wings (Half Bagi),Bow,(DK) Dragon Soul,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemIndex,0,0,39120,59012,59025,0,0,38451,52804,47213,34240,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemCount,0,0,1,1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,56535,59023,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PriceCount,0,0,15,10,10,0,0,3,300,100,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ItemDescription,0,0,(SR) Ascent Wings of Light,Leviathan Necklace,Belphegor Necklace,0,0,(DK) Handful of Time,Dragon Wings (Dragon Knight),X-Bow,Great Falchion,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemIndex,0,0,39130,59013,59023,0,0,35106,8951,47255,38085,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemCount,0,0,1,1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,56538,59013,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PriceCount,0,0,15,10,10,0,0,3,300,100,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ItemDescription,0,0,(HB) Ascent Wings of Typhoon,Strengthened Dark Eye,0,0,0,Reaper's Crown (Seguriper),Wings of Transcendence (Seguriper),2H Axe,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemIndex,0,0,39140,56535,0,0,0,37341,51205,47129,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GiveItemCount,0,0,1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TakeItemIndex,0,0,0,64046,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PriceCount,0,0,15,180,0,0,0,3,300,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

@@ -57,8 +57,8 @@ too low.
 
 code 110
 {
-Cannot continue the quest because your inventory
-is full.
+Cannot continue the quest because your
+inventory is full.
 }
 
 code 200
@@ -787,11 +787,11 @@ code 10110
 {
 We all thought that Carbon had run, craven and
 alone, to hide from the wrath of the Incar, but
-perhaps we should have known better. For Carbon
-was not known for cowardice, even if his loyalty
-had surely evaporated. He did not flee to Avalon to
-hide, you see, but for a far more nefarious
-purpose.
+perhaps we should have known better. For
+Carbon was not known for cowardice, even if his
+loyalty had surely evaporated. He did not flee to
+Avalon to hide, you see, but for a far more
+nefarious purpose.
 
 You may not know this, but the dread island of
 Avalon is magical in many ways, and for our
@@ -822,33 +822,33 @@ What was that? Previous page
 
 code 10120
 {
-The Drakes, you see, are the soulcatchers. 
-They can pull a soul from the purgatory they 
-inhabit and bring them back among the living. 
-We believe that is what the traitor was about 
-when he fled to Avalon. 
+The Drakes, you see, are the soulcatchers. They
+can pull a soul from the purgatory they inhabit
+and bring them back among the living. We believe
+that is what the traitor was about when he fled to
+Avalon.
 
-Nobody knows, if the oathbreaker has truly been 
-dispatched, what he intended, but we think he 
-meant to form some alliance with the Drakes to 
-bring back the fallen White Blades as his own 
-private army, to defy the Saint and the living 
-order, and to wage his own private war on all 
-his enemies. Perhaps he actually believed he was 
-doing something useful, arrogant fool that he had 
-become, but it is not for such as he to usurp the 
-position of the Saint. Only the Saint may know 
-the time when the great war may be fought. 
+Nobody knows, if the oathbreaker has truly been
+dispatched, what he intended, but we think he
+meant to form some alliance with the Drakes to
+bring back the fallen White Blades as his own
+private army, to defy the Saint and the living
+order, and to wage his own private war on all his
+enemies. Perhaps he actually believed he was
+doing something useful, arrogant fool that he had
+become, but it is not for such as he to usurp the
+position of the Saint. Only the Saint may know
+the time when the great war may be fought.
 
-If Carbon had succeded, however, nothing could 
-have stopped him, and so the danger was very 
-real. I pray to the Saint that you have succeeded 
-in your mission, and I have yet one more duty for 
-you to perform in the name of the 
-Saint of Blades. If he thought of it, someone 
-else might also scheme along the same lines. 
+If Carbon had succeded, however, nothing could
+have stopped him, and so the danger was very
+real. I pray to the Saint that you have succeeded
+in your mission, and I have yet one more duty for
+you to perform in the name of the Saint of
+Blades. If he thought of it, someone else might
+also scheme along the same lines.
 
-We must take some action. 
+We must take some action.
 
 
 
@@ -896,19 +896,19 @@ code 10140
 {
 Right now, we have determined that the Drakes
 must not be too numerous at any given time, and
-that we must control their numbers for the
-safety of Haran. Realizing the threat they could
-pose, it is but a necessity for a higher purpose.
-You are a killer. That is your skill, and so you will
-not mind, I am certain, if we charge you with the
-duty of killing 100 of the Drakes to preserve the
-future of the White Blades and of Haran itself. If
-we can reduce them by 100, it will disrupt their
-breeding patterns, and from then on we can
-control their populations.
+that we must control their numbers for the safety
+of Haran. Realizing the threat they could pose, it
+is but a necessity for a higher purpose. You are a
+killer. That is your skill, and so you will not mind, I
+am certain, if we charge you with the duty of
+killing 100 of the Drakes to preserve the future of
+the White Blades and of Haran itself. If we can
+reduce them by 100, it will disrupt their breeding
+patterns, and from then on we can control their
+populations.
 
-So, back to Avalon with you, comrade of the blade.
-Bingo will help you on your way.
+So, back to Avalon with you, comrade of the
+blade. Bingo will help you on your way.
 
 
 
@@ -974,23 +974,23 @@ Letter from Baron:
 
 May this letter find you well, oathbound of the
 White Blades. And may it find you freshly blooded
-with the traitor's corpse still warm and
-twitching. Vengeance is life to the White Blades,
-and traitors must pay the ultimate price.
+with the traitor's corpse still warm and twitching.
+Vengeance is life to the White Blades, and traitors
+must pay the ultimate price.
 
 Treachery has a way of reaching out from the
 grave, however, and Carbon's treachery has
-opened up a can of works... or to be more specific,
-a can of drakes, of which you must be made
-aware.
+opened up a can of works... or to be more
+specific, a can of drakes, of which you must be
+made aware.
 
 We all thought that Carbon had run, craven and
 alone, to hide from the wrath of the Incar, but
-perhaps we should have known better. For Carbon
-was not known for cowardice, even if his loyalty
-had surely evaporated. He did not flee to Avalon to
-hide, you see, but for a far more nefarious
-purpose.
+perhaps we should have known better. For
+Carbon was not known for cowardice, even if his
+loyalty had surely evaporated. He did not flee to
+Avalon to hide, you see, but for a far more
+nefarious purpose.
 
 You may not know this, but the dread island of
 Avalon is magical in many ways, and for our
@@ -1016,11 +1016,11 @@ meant to form some alliance with the Drakes to
 bring back the fallen White Blades as his own
 private army, to defy the Saint and the living
 order, and to wage his own private war on all his
-enemies. Perhaps he actually believed he was doing
-something useful, arrogant fool that he had
+enemies. Perhaps he actually believed he was
+doing something useful, arrogant fool that he had
 become, but it is not for such as he to usurp the
-position of the Saint. Only the Saint may know the
-time when the great war may be fought.
+position of the Saint. Only the Saint may know
+the time when the great war may be fought.
 
 If Carbon had succeded, however, nothing could
 have stopped him, and so the danger was very
@@ -1032,31 +1032,31 @@ also scheme along the same lines. We must take
 some action.
 
 You must realize that it is only the Way of the
-White Blade by which Haran can be saved. It is our
-mission that will save humanity and only the White
-Blades can prevail over the enemies of life.
+White Blade by which Haran can be saved. It is
+our mission that will save humanity and only the
+White Blades can prevail over the enemies of life.
 
-Drakes are not intelligent, nor do they scheme and
-plot. They think nothing of their abilities, but use
-them rarely out of curiosity. They would never be
-a threat to us if not prompted from another
-source.
+Drakes are not intelligent, nor do they scheme
+and plot. They think nothing of their abilities, but
+use them rarely out of curiosity. They would
+never be a threat to us if not prompted from
+another source.
 
 Right now, we have determined that the Drakes
 must not be too numerous at any given time, and
-that we must control their numbers for the
-safety of Haran. Realizing the threat they could
-pose, it is but a necessity for a higher purpose.
-You are a killer. That is your skill, and so you will
-not mind, I am certain, if we charge you with the
-duty of killing 100 of the Drakes to preserve the
-future of the White Blades and of Haran itself. If
-we can reduce them by 100, it will disrupt their
-breeding patterns, and from then on we can
-control their populations.
+that we must control their numbers for the safety
+of Haran. Realizing the threat they could pose, it
+is but a necessity for a higher purpose. You are a
+killer. That is your skill, and so you will not mind, I
+am certain, if we charge you with the duty of
+killing 100 of the Drakes to preserve the future of
+the White Blades and of Haran itself. If we can
+reduce them by 100, it will disrupt their breeding
+patterns, and from then on we can control their
+populations.
 
-So, back to Avalon with you, comrade of the blade.
-Bingo will help you on your way.
+So, back to Avalon with you, comrade of the
+blade. Bingo will help you on your way.
 }
 
 code 20000
@@ -1507,8 +1507,8 @@ underpowered still.
 
 code 110
 {
-Clear your inventory. How many times do you need
-to be reminded?
+Clear your inventory. How many times do you
+need to be reminded?
 }
 
 code 200

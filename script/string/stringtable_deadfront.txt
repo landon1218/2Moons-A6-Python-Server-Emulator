@@ -3927,3 +3927,6372 @@ code 10053 #3rd Checkpoint Occupied (Postpone)
 
 </cate>
 
+<cate> 60
+code 1
+{
+Dead Front [Doom]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Waiting to Start :
+}
+
+code 102
+{
+Progress on Fortress :
+}
+
+code 103
+{
+Waiting for PvP :
+}
+
+code 104
+{
+Battle Time :
+}
+
+code 105
+{
+Waiting for Extra Time :
+}
+
+code 106
+{
+Extra Time :
+}
+
+code 107
+{
+Waiting to Close :
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[message]Dead Front will begin in a moment.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[message]Enemy's first barrier has been broken through.
+}
+
+code 1102
+{
+[message]Enemy's second barrier has been broken through.
+}
+
+code 1103
+{
+[message]Enemy's third barrier has been broken through.
+}
+
+code 1104
+{
+[message]Taking over enemy's Supply Depot.
+}
+
+code 1105
+{
+[message]1st Supply Depot has been taken over by (name of occupied team).
+}
+
+code 1106
+{
+[message]2nd Supply Depot has been taken over by (name of occupied team).
+}
+
+code 1107
+{
+[message]3rd Supply Depot has been taken over by (name of occupied team).
+}
+
+code 1108
+{
+[message]Failed to take over the Supply Depot.
+}
+
+code 1201
+{
+[message]A barrier that blocked the entrance from bridge has collapsed.@<sound>1,3001
+}
+
+code 1202
+{
+[message]The barrier located on the way to the fortress has collapsed.
+}
+
+code 1203
+{
+[message]Las Alhage died, and the magical barrier blocking entrance to the fortress has been removed.@<sound>0,3002
+}
+
+code 1204
+{
+[message]The gate that leads to the inner castle has been opened.
+}
+
+code 1205
+{
+[message]Deciphering what's written on the slate.
+}
+
+code 1206
+{
+[message]You've succeeded deciphering the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[message]You've succeeded deciphering the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[message]You've succeeded deciphering the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[message]You've succeeded deciphering the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[message]When the ancient language was changed, a hidden path has been revealed.
+}
+
+code 1211
+{
+You've tried to read the alphabet that were
+glowing, but nothing happened. To find out
+about exact arrangement and pronunciation of
+the alphabet, you must find out the secrets
+about the ancient alphabet.
+}
+
+code 1212
+{
+[message]The huge wall before you is collapsing as you have pushed in an awkward part of the wall.@<sound>1,3002
+}
+
+code 1301
+{
+A "game" is established only when two parties of
+equal conditions meet.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+It is a foolish mistake to go against a being 
+that is almost immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay the price for 
+that stupid mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Even you worthless beings can be bothersome 
+when you gather together.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+You savage lives slaved by the yolk of the time,@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+I will take your worthless lives as you have wished!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+Oh the green flame that burns with in me. 
+That strength, that anger, that passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Wait. Only the strong ones can get what they wish.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Haha. You humans. You are bound to be blinded 
+by your greed and kill yourselves.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[message]The final battle will begin in a moment.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[message]The extra time will begin in a moment.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[message]The Dead Front will end in a moment.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[message]Secured the entrance way to west armory..@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[message]Secured the entrance way to east armory..@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001
+{
+I'll take a look at the lever.
+}
+
+code 10002
+{
+If I put a little more strength,
+may be I could make this lever work.
+}
+
+code 10003
+{
+I'll use the lever.
+}
+
+code 10004
+{
+I won't mess with it.
+}
+
+code 10005
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10006
+{
+I'll take a look at the lever.
+}
+
+code 10007
+{
+If I put a little more strength,
+may be I could make this lever work.
+}
+
+code 10008
+{
+I'll use the lever.
+}
+
+code 10009
+{
+I won't mess with it.
+}
+
+code 10010
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10011
+{
+I'll take a look at the lever.
+}
+
+code 10012
+{
+If I put a little more strength,
+may be I could make this lever work.
+}
+
+code 10013
+{
+I'll use the lever.
+}
+
+code 10014
+{
+I won't mess with it.
+}
+
+code 10015
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10016
+{
+I'll take a look at the lever.
+}
+
+code 10017
+{
+If I put a little more strength,
+may be I could make this lever work.
+}
+
+code 10018
+{
+I'll use the lever.
+}
+
+code 10019
+{
+I won't mess with it.
+}
+
+code 10020
+{
+The lever doesn't seem to be working anymore.
+}
+
+code 10021
+{
+I'll take a look at the slate.
+}
+
+code 10022
+{
+There are many elegant characters written on
+the slate. It seems like there is a pattern with
+what's written here. These characters are
+worth deciphering.
+}
+
+code 10023
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10025
+{
+This slate is made out of rare material.
+}
+
+code 10026
+{
+I'll take a look at the slate.
+}
+
+code 10027
+{
+There are many elegant characters written on
+the slate. It seems like there is a pattern with
+what's written here.
+These characters are worth deciphering.
+}
+
+code 10028
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10030
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10031
+{
+I'll take a look at the slate.
+}
+
+code 10032
+{
+There are many elegant characters written on
+the slate. It seems like there is a pattern with
+what's written here.
+These characters are worth deciphering.
+}
+
+code 10033
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10035
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10036
+{
+I'll take a look at the slate.
+}
+
+code 10037
+{
+There are many elegant characters written on
+the slate. It seems like there is a pattern with
+what's written here.
+These characters are worth deciphering.
+}
+
+code 10038
+{
+I'll try to decipher.<guage,sec 10000,text Slate Deciphering ...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+I don't want to deal with such bothersome work.
+}
+
+code 10040
+{
+It is made out of rare material,
+but I don't think it's of any worth.
+}
+
+code 10041
+{
+I'll carefully flip the pages.
+}
+
+code 10042
+{
+As I flip the pages, I see many characters
+written on both sides of the page. They are
+written in an indistinguishable pattern, so I
+cannot decipher any meaning. Some characters
+are illuminating, however.
+}
+
+code 10043
+{
+I'll read the illuminating characters.
+}
+
+code 10044
+{
+I'm actually not interested in books.
+}
+
+code 10045
+{
+The pages are damaged and I can't see
+what's written.
+}
+
+code 10046
+{
+I'll take a close look at the wall.
+}
+
+code 10047
+{
+I see that one part of the wall is awkwardly put
+together. May be if I push that in hard enough,
+it will go in.
+}
+
+code 10048
+{
+I'll push the awkward part.
+}
+
+code 10049
+{
+May be it's a trap. I'll stop.
+}
+
+code 10050
+{
+I didn't find anything special.
+}
+
+code 10051
+{
+1st Supply Depot Occupied
+}
+
+code 10052
+{
+2nd Supply Depot Occupied
+}
+
+code 10053
+{
+3rd Supply Depot Occupied
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled by shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job! 
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>
+
+<cate> 77
+code 1
+{
+Dead Front [Rabble]
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Status: 
+}
+
+code 103
+{
+Waiting for Match: 
+}
+
+code 104
+{
+Match Time: 
+}
+
+code 105
+{
+Waiting for Overtime: 
+}
+
+code 106
+{
+Overtime: 
+}
+
+code 107
+{
+Waiting for Closure: 
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You have currently occupied the enemy's supply depot.
+}
+
+code 1105
+{
+[Message] (Team Name) has occupied Supply Depot 1.
+}
+
+code 1106
+{
+[Message] (Team Name) has occupied Supply Depot 2.
+}
+
+code 1107
+{
+[Message] (Team Name) has occupied Supply Depot 3.
+}
+
+code 1108
+{
+[Message] You failed to occupy the supply depot.
+}
+
+code 1201
+{
+[Message] The barricade on the bridge has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The barricade on the way to the fortress has been destroyed.
+}
+
+code 1203
+{
+[Message] Las Alhage has been defeated, and his magic shield is down; you can now enter the fortress.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the keep has been opened.
+}
+
+code 1205
+{
+[Message] Decrypt the letters on the slate.
+}
+
+code 1206
+{
+[Message] You have successfully decrypted the letters on the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You have successfully decrypted the letters on the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You have successfully decrypted the letters on the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You have successfully decrypted the letters on the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] Upon speaking the ancient language, a hidden path reveals itself.
+}
+
+code 1211
+{
+You read the shining letters the way they sound,
+but nothing happened.
+
+You must solve the secret of the ancient 
+language in order to read it correctly.
+}
+
+code 1212
+{
+[Message] You push the protruding part, and then the giant wall in front of you collapses.@<sound>1,3002
+}
+
+code 1301
+{
+The game must be played under fair condition.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+Opposing an immortal is a foolish mistake that can 
+cost you your life.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay the price for your folly?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Alone, you are merely insects to be crushed, but
+united, you can be a nuisance.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+Miserable weaklings, all of you are doomed to die 
+after so little time.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+Taking your life now won't change your 
+insignificance!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+The green flames burn within me, making me 
+stronger and angrier...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Be patient. Only the strong can get what they 
+want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha! Humans... Your greed will only bring 
+your ruin.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final match will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] The overtime will begin shortly.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front battle will be ended shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured a path to the western armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You have secured a path to the eastern armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 2350
+{
+<color=0080ff><font=4>Tip. <Character Level 24: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 24. You can
+now learn <color=ff8000>Physical Bless</color> from Skill Master <color=fdb602>Maia</color> in 
+Braiken Castle or Skill Master <color=fdb602>Ainu</color> in Loa Castle.
+}
+
+code 2400
+{
+<color=0080ff><font=4>Tip. <Character Level 25: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 25. You can 
+now learn <color=ff8000>Strengthen Health</color> from Skill Master 
+<color=fdb602>Duncan</color> in Braiken Castle or Skill Master <color=fdb602>Judene</color> in 
+Loa Castle.
+}
+
+code 2401
+{
+<color=0080ff><font=4>Tip. <Character Level 25: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 25. You can 
+now learn <color=ff8000>Spirit Mastery</color> from Skill Master
+<color=fdb602>Virakocha</color> in Braiken Castle or Skill Master <color=fdb602>Natos</color> 
+in Loa Castle.
+}
+
+code 2402
+{
+<color=0080ff><font=4>Tip. <Character Level 25: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 25. You can 
+now learn <color=ff8000>Spell Mastery and Decrease Damage</color> 
+from Skill Master <color=fdb602>Maia</color> in Braiken Castle 
+or Skill Master <color=fdb602>Ainu</color> in Loa Castle.
+}
+
+code 2500
+{
+<color=0080ff><font=4>Tip. <Character Level 26: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 26. You can 
+now learn <color=ff8000>Ice Arrow</color> from Skill Master <color=fdb602>Tanesia</color> in 
+Braiken Castle or Skill Master <color=fdb602>Burna</color> in Loa Castle. 
+}
+
+code 2501
+{
+<color=0080ff><font=4>Tip. <Character Level 26: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 26. You can 
+now learn <color=ff8000>Chain Burst</color> from Skill Master <color=fdb602>Virakocha</color> 
+in Braiken Castle  or Skill Master <color=fdb602>Natos</color> in Loa 
+Castle.
+}
+
+code 2600
+{
+<color=0080ff><font=4>Tip. <Character Level 27: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 27. You can 
+now learn <color=ff8000>Sword Defense, Armor Breaker, </color>
+<color=ff8000>Achilles' Tendon, and Cyclone Slash</color> from Skill 
+Master <color=fdb602>Duncan</color> in Braiken Castle or Skill Master 
+<color=fdb602>Judene </color>in Loa Castle.
+}
+
+code 2601
+{
+<color=0080ff><font=4>Tip. <Character Level 27: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 27. You can 
+now learn <color=ff8000>Multiple Shot</color> from Skill Master <color=fdb602>Tanesia</color> 
+in Braiken Castle or Skill Master <color=fdb602>Burna</color> 
+in Loa Castle. 
+}
+
+code 2602
+{
+<color=0080ff><font=4>Tip. <Character Level 27: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 27. You can 
+now learn <color=ff8000>Fire Blaze, Ice Spike, and Lightning </color>
+<color=ff8000>Chase</color> from Skill Master <color=fdb602>Ause</color> in Braiken Castle 
+or Skill Master <color=fdb602>Eloi</color> in Loa Castle.
+}
+
+code 2603
+{
+<color=0080ff><font=4>Tip. <Character Level 27: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 27. You can 
+now learn <color=ff8000>Magic Shield</color> from Skill Master <color=fdb602>Amie</color> in 
+Braiken Castle or Skill Master <color=fdb602>Valerie</color> in 
+Loa Castle. 
+}
+
+code 2700
+{
+<color=0080ff><font=4>Tip. <Character Level 28: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 28. You can 
+now learn <color=ff8000>Speed</color> from Skill Master <color=fdb602>Tanesia</color> in 
+Braiken Castle or Skill Master <color=fdb602>Burna</color> in Loa Castle. 
+}
+
+code 2701
+{
+<color=0080ff><font=4>Tip. <Character Level 28: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 28. You can 
+now learn <color=ff8000>Diminish</color> from Skill Master <color=fdb602>Amie</color> in 
+Braiken Castle or Skill Master <color=fdb602>Valerie</color> in 
+Loa Castle. 
+}
+
+code 2702
+{
+<color=0080ff><font=4>Tip. <Character Level 28: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 28. You can 
+now learn <color=ff8000>Fast Running</color> from Skill Master <color=fdb602>Maia</color> in 
+Braiken Castle or Skill Master <color=fdb602>Ainu</color> in Loa Castle. 
+}
+
+code 2800
+{
+<color=0080ff><font=4>Tip. <Character Level 29: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 29. You can 
+now learn <color=ff8000>Shield Shove, Triple Attack, and Fatal </color>
+<color=ff8000>Hash</color> from Skill Master <color=fdb602>Duncan</color> in Braiken Castle 
+or Skill Master <color=fdb602>Judene</color> in Loa Castle.
+}
+
+code 2801
+{
+<color=0080ff><font=4>Tip. <Character Level 29: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 29. You can
+now learn <color=ff8000>Hyper Heal</color> from Skill Master <color=fdb602>Amie</color> in 
+Braiken Castle or Skill Master <color=fdb602>Valerie</color> in 
+Loa Castle. 
+}
+
+code 2900
+{
+<color=0080ff><font=4>Tip 1. <Character Level 30: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 30. 
+You can now learn <color=ff8000>Attack Acceleration</color> from 
+Skill Master <color=fdb602>Duncan</color> in Braiken Castle 
+or Skill Master <color=fdb602>Judene</color> in Loa Castle.
+
+<color=0080ff><font=4>Tip 2. <Character Level 30 Reward></color></font>
+
+<color=fdb602>Map of Fortress [Rabble] (3ea)</color>
+<color=fdb602>Cyan Candy (+15 Defense/20ea)</color>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 2901
+{
+<color=0080ff><font=4>Tip 1. <Character Level 30: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 30. You can 
+now learn <color=ff8000>Magic Power</color> from Skill Master <color=fdb602>Ause</color> in 
+Braiken Castle or Skill Master <color=fdb602>Eloi</color> in Loa Castle.
+
+<color=0080ff><font=4>Tip 2. <Character Level 30 Reward></color></font>
+
+<color=fdb602>Map of Fortress [Rabble] (3ea)</color>
+<color=fdb602>Cyan Candy (+15 Defense/20ea)</color>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 2902
+{
+<color=0080ff><font=4>Tip 1. <Character Level 30: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 30. You can 
+now learn <color=ff8000>Skin of Foreign Realm</color> from Skill Master 
+<color=fdb602>Ingrim</color> in Braiken Castle or Skill Master <color=fdb602>Giovanni</color> in 
+Loa Castle. 
+
+<color=0080ff><font=4>Tip 2. <Character Level 30 Reward></color></font>
+
+<color=fdb602>Map of Fortress [Rabble] (3ea)</color>
+<color=fdb602>Cyan Candy (+15 Defense/20ea)</color>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 2903
+{
+<color=0080ff><font=4>Tip 1. <Character Level 30: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 30. You can 
+now learn <color=ff8000>Vampire</color> from Skill Master <color=fdb602>Amie</color> in 
+Braiken Castle or Skill Master <color=fdb602>Valerie</color> in 
+Loa Castle. 
+
+<color=0080ff><font=4>Tip 2. <Character Level 30 Reward></color></font>
+
+<color=fdb602>Map of Fortress [Rabble] (3ea)</color>
+<color=fdb602>Cyan Candy (+15 Defense/20ea)</color>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 2904
+{
+<color=0080ff><font=4>Tip 1. <Character Level 30: Learning New </color></font>
+<color=0080ff><font=4>Skills></color></font>
+
+Congratulations on attaining Level 30. You can 
+now learn <color=ff8000>Instinct Power</color> from Skill Master 
+<color=fdb602>Virakocha</color> in Braiken Castle or Skill Master <color=fdb602>Natos</color> 
+in Loa Castle.
+
+<color=0080ff><font=4>Tip 2. <Character Level 30 Reward></color></font>
+
+<color=fdb602>Map of Fortress [Rabble] (3ea)</color>
+<color=fdb602>Cyan Candy (+15 Defense/20ea)</color>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 2950
+{
+<color=0080ff><font=4>Tip. <Character Level 30 Reward></color></font>
+
+<color=fdb602>Map of Fortress [Rabble] (3ea)</color>
+<color=fdb602>Cyan Candy (+15 Defense/20ea)</color>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 2960
+{
+<color=0080ff><font=4>Tip. <Character Level 34: Nunvice Shrine></color></font>
+
+The <color=ff8040>Nunvice Shrine</color> is an instance dungeon 
+located in the <color=c1c1ff>southern center of the Requies </color>
+<color=c1c1ff>Beach</color>. 
+Only characters at <color=fdb602>level 34 and higher</color> can enter 
+the shrine through the <color=fdb602>Instance Dungeon </color>
+<color=fdb602>Gate</color>. 
+<color=ff8040>(Nunvice Shrine Coordinates: 315, 360)</color>
+
+<color=ff0080><To move to the Requies Beach, use the </color>
+<color=ff0080>northern road in the Deneb map. > </color>
+}
+
+code 3000
+{
+<color=0080ff><font=4>Tip. <Character Level 40 Reward></color></font>
+
+<color=fdb602>Super Noble Health Potion (+820 HP/100ea)</color>
+<color=fdb602>Blue Lollipop (+25 Defense/20ea)</color>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not touch the lever.
+}
+
+code 10005
+{
+The lever cannot be operated anymore.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not touch the lever.
+}
+
+code 10010
+{
+The lever cannot be operated anymore.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not touch the lever.
+}
+
+code 10015
+{
+The lever cannot be operated anymore.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not touch the lever.
+}
+
+code 10020
+{
+The lever cannot be operated anymore.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10023
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+No, it's too much of a hassle. 
+}
+
+code 10025
+{
+This slate has a unique texture.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10028
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+No, it's too much of a hassle. 
+}
+
+code 10030
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10033
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+No, it's too much of a hassle. 
+}
+
+code 10035
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10038
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+No, it's too much of a hassle.
+}
+
+code 10040
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10041
+{
+Turn the pages.
+}
+
+code 10042
+{
+Every page of the book is crammed
+with incredibly dense text.
+You are unable to understand the pattern of the letters,
+but you have noticed that
+certain letters radiate sometimes.
+}
+
+code 10043
+{
+Combine and read the radiating letters.
+}
+
+code 10044
+{
+I'm not interested in trying to read this book.
+}
+
+code 10045
+{
+The book has been so damaged that you cannot 
+read its contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+Upon a closer look, you find that part of the wall
+is sticking out.
+That part will be pushed in
+if you apply some force to it.
+}
+
+code 10048
+{
+Press the protruding part.
+}
+
+code 10049
+{
+This could be a trap. I'm not touching this.
+}
+
+code 10050
+{
+This wall doesnt seem different from any 
+other.
+}
+
+code 10051
+{
+Occupy Supply Depot 1
+}
+
+code 10052
+{
+Occupy Supply Depot 2
+}
+
+code 10053
+{
+Occupy Supply Depot 3
+}
+
+</cate>
+
+<cate> 78
+code 1
+{
+Dead Front [Fear]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Status: 
+}
+
+code 103
+{
+Waiting for Match: 
+}
+
+code 104
+{
+Match Time: 
+}
+
+code 105
+{
+Waiting for Overtime: 
+}
+
+code 106
+{
+Overtime: 
+}
+
+code 107
+{
+Waiting for Closure: 
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You have currently occupied the enemy's supply depot.
+}
+
+code 1105
+{
+[Message] (Team Name) has occupied Supply Depot 1.
+}
+
+code 1106
+{
+[Message] (Team Name) has occupied Supply Depot 2.
+}
+
+code 1107
+{
+[Message] (Team Name) has occupied Supply Depot 3.
+}
+
+code 1108
+{
+[Message] You failed to occupy the supply depot.
+}
+
+code 1201
+{
+[Message] The barricade on the bridge has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The barricade on the way to the fortress has been destroyed.
+}
+
+code 1203
+{
+[Message] Las Alhage has been defeated, and his magic shield is down; you can now enter the fortress.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the keep has been opened.
+}
+
+code 1205
+{
+[Message] Decrypt the letters on the slate.
+}
+
+code 1206
+{
+[Message] You have successfully decrypted the letters on the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You have successfully decrypted the letters on the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You have successfully decrypted the letters on the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You have successfully decrypted the letters on the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] Upon speaking the ancient language, a hidden path reveals itself.
+}
+
+code 1211
+{
+You read the shining letters the way they sound,
+but nothing happened.
+
+You must solve the secret of the ancient 
+language in order to read it correctly.
+}
+
+code 1212
+{
+[Message] You push the protruding part, and then the giant wall in front of you collapses.@<sound>1,3002
+}
+
+code 1301
+{
+The game must be played under fair condition.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+Opposing an immortal is a foolish mistake that can 
+cost you your life.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay the price for your folly?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Alone, you are merely insects to be crushed, 
+but united, you can be a nuisance.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+Miserable weaklings, all of you are doomed to die 
+after so little time.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+Taking your life now won't change your 
+insignificance!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+The green flames burn within me, making me 
+stronger and angrier...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Be patient. Only the strong can get what they 
+want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha! Humans... Your greed will only bring 
+your ruin.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final match will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] The overtime will begin shortly.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front battle will be ended shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured a path to the western armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You have secured a path to the eastern armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 3100
+{
+<color=0080ff><font=4>Tip. <Character Level 50 Reward></color></font>
+
+<color=fdb602>Map of Fortress [Fear] (3ea)</color>
+<color=fdb602>Portal Scroll (10ea)</color>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 3200
+{
+<color=0080ff><font=4>Tip. <Character Level 60 Reward></color></font>
+
+<color=fdb602>Super Divine Health Potion (+1600 HP/100ea)</color>
+<color=fdb602>Red Heart (+50 Attack Strength/20ea)</color>
+<color=fdb602>Blue Heart (+35 Defense/20ea)</color>
+<color=fdb602>Exchange Coupon (Veteran's Amulet)</color>
+
+<Bring the exchange coupon to <color=fdb602>Berks of the </color>
+<color=fdb602>Braiken Castle</color><color=00ff00> and </color><color=fdb602>Delkador of the Loa Castle</color> 
+and exchange it with <color=00ff00>"Veteran's Amulet </color>
+<color=00ff00>(3 Days)."</color>>
+
+<color=ff0080><If your inventory is full, your reward items</color>
+<color=ff0080>might drop on the ground.> </color>
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not touch the lever.
+}
+
+code 10005
+{
+The lever cannot be operated anymore.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not touch the lever.
+}
+
+code 10010
+{
+The lever cannot be operated anymore.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not touch the lever.
+}
+
+code 10015
+{
+The lever cannot be operated anymore.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not touch the lever.
+}
+
+code 10020
+{
+The lever cannot be operated anymore.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10023
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+No, it's too much of a hassle. 
+}
+
+code 10025
+{
+This slate has a unique texture.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10028
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+No, it's too much of a hassle. 
+}
+
+code 10030
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10033
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+No, it's too much of a hassle. 
+}
+
+code 10035
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10038
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+No, it's too much of a hassle.
+}
+
+code 10040
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10041
+{
+Turn the pages.
+}
+
+code 10042
+{
+Every page of the book is crammed
+with incredibly dense text.
+You are unable to understand the pattern of the
+letters, but you have noticed that certain letters
+radiate sometimes.
+}
+
+code 10043
+{
+Combine and read the radiating letters.
+}
+
+code 10044
+{
+I'm not interested in trying to read this book.
+}
+
+code 10045
+{
+The book has been so damaged that you cannot
+read its contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+Upon a closer look, you find that part of the wall
+is sticking out.
+That part will be pushed in
+if you apply some force to it.
+}
+
+code 10048
+{
+Press the protruding part.
+}
+
+code 10049
+{
+This could be a trap. I'm not touching this.
+}
+
+code 10050
+{
+This wall doesnt seem different from any 
+other.
+}
+
+code 10051
+{
+Occupy Supply Depot 1
+}
+
+code 10052
+{
+Occupy Supply Depot 2
+}
+
+code 10053
+{
+Occupy Supply Depot 3
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled by shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job! 
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>
+
+<cate> 79
+code 1
+{
+Dead Front [Baron]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Status: 
+}
+
+code 103
+{
+Waiting for Match: 
+}
+
+code 104
+{
+Match Time: 
+}
+
+code 105
+{
+Waiting for Overtime: 
+}
+
+code 106
+{
+Overtime: 
+}
+
+code 107
+{
+Waiting for Closure: 
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You have currently occupied the enemy's supply depot.
+}
+
+code 1105
+{
+[Message] (Team Name) has occupied Supply Depot 1.
+}
+
+code 1106
+{
+[Message] (Team Name) has occupied Supply Depot 2.
+}
+
+code 1107
+{
+[Message] (Team Name) has occupied Supply Depot 3.
+}
+
+code 1108
+{
+[Message] You failed to occupy the supply depot.
+}
+
+code 1201
+{
+[Message] The barricade on the bridge has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The barricade on the way to the fortress has been destroyed.
+}
+
+code 1203
+{
+[Message] Las Alhage has been defeated, and his magic shield is down; you can now enter the fortress.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the keep has been opened.
+}
+
+code 1205
+{
+[Message] Decrypt the letters on the slate.
+}
+
+code 1206
+{
+[Message] You have successfully decrypted the letters on the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You have successfully decrypted the letters on the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You have successfully decrypted the letters on the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You have successfully decrypted the letters on the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] Upon speaking the ancient language, a hidden path reveals itself.
+}
+
+code 1211
+{
+You read the shining letters the way they sound,
+but nothing happened.
+
+You must solve the secret of the ancient 
+language in order to read it correctly.
+}
+
+code 1212
+{
+[Message] You push the protruding part, and then the giant wall in front of you collapses.@<sound>1,3002
+}
+
+code 1301
+{
+The game must be played under fair condition.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+Opposing an immortal is a foolish mistake that can 
+cost you your life.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay the price for your folly?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Alone, you are merely insects to be crushed, but 
+united, you can be a nuisance.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+Miserable weaklings, all of you are doomed to die 
+after so little time.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+Taking your life now won't change your
+insignificance!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+The green flames burn within me, making me
+stronger and angrier...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Be patient. Only the strong can get what they
+want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha! Humans... Your greed will only bring 
+your ruin.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final match will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] The overtime will begin shortly.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front battle will be ended shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured a path to the western armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You have secured a path to the eastern armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not touch the lever.
+}
+
+code 10005
+{
+The lever cannot be operated anymore.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not touch the lever.
+}
+
+code 10010
+{
+The lever cannot be operated anymore.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not touch the lever.
+}
+
+code 10015
+{
+The lever cannot be operated anymore.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not touch the lever.
+}
+
+code 10020
+{
+The lever cannot be operated anymore.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10023
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+No, it's too much of a hassle. 
+}
+
+code 10025
+{
+This slate has a unique texture.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10028
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+No, it's too much of a hassle. 
+}
+
+code 10030
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10033
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+No, it's too much of a hassle. 
+}
+
+code 10035
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10038
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+No, it's too much of a hassle.
+}
+
+code 10040
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10041
+{
+Turn the pages.
+}
+
+code 10042
+{
+Every page of the book is crammed
+with incredibly dense text.
+You are unable to understand the pattern of the
+letters, but you have noticed that
+certain letters radiate sometimes.
+}
+
+code 10043
+{
+Combine and read the radiating letters.
+}
+
+code 10044
+{
+I'm not interested in trying to read this book.
+}
+
+code 10045
+{
+The book has been so damaged that you cannot 
+read its contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+Upon a closer look, you find that part of the wall
+is sticking out.
+That part will be pushed in
+if you apply some force to it.
+}
+
+code 10048
+{
+Press the protruding part.
+}
+
+code 10049
+{
+This could be a trap. I'm not touching this.
+}
+
+code 10050
+{
+This wall doesnt seem different from any 
+other.
+}
+
+code 10051
+{
+Occupy Supply Depot 1
+}
+
+code 10052
+{
+Occupy Supply Depot 2
+}
+
+code 10053
+{
+Occupy Supply Depot 3
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled by shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job! 
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>
+
+<cate> 80
+code 1
+{
+Dead Front [Earl]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Status: 
+}
+
+code 103
+{
+Waiting for Match: 
+}
+
+code 104
+{
+Match Time: 
+}
+
+code 105
+{
+Waiting for Overtime: 
+}
+
+code 106
+{
+Overtime: 
+}
+
+code 107
+{
+Waiting for Closure: 
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You have currently occupied the enemy's supply depot.
+}
+
+code 1105
+{
+[Message] (Team Name) has occupied Supply Depot 1.
+}
+
+code 1106
+{
+[Message] (Team Name) has occupied Supply Depot 2.
+}
+
+code 1107
+{
+[Message] (Team Name) has occupied Supply Depot 3.
+}
+
+code 1108
+{
+[Message] You failed to occupy the supply depot.
+}
+
+code 1201
+{
+[Message] The barricade on the bridge has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The barricade on the way to the fortress has been destroyed.
+}
+
+code 1203
+{
+[Message] Las Alhage has been defeated, and his magic shield is down; you can now enter the fortress.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the keep has been opened.
+}
+
+code 1205
+{
+[Message] Decrypt the letters on the slate.
+}
+
+code 1206
+{
+[Message] You have successfully decrypted the letters on the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You have successfully decrypted the letters on the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You have successfully decrypted the letters on the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You have successfully decrypted the letters on the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] Upon speaking the ancient language, a hidden path reveals itself.
+}
+
+code 1211
+{
+You read the shining letters the way they sound,
+but nothing happened.
+
+You must solve the secret of the ancient 
+language in order to read it correctly.
+}
+
+code 1212
+{
+[Message] You push the protruding part, and then the giant wall in front of you collapses.@<sound>1,3002
+}
+
+code 1301
+{
+The game must be played under fair condition.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+Opposing an immortal is a foolish mistake that can 
+cost you your life.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay the price for your folly?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Alone, you are merely insects to be crushed, but 
+united, you can be a nuisance.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+Miserable weaklings, all of you are doomed to die 
+after so little time.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+Taking your life now won't change your 
+insignificance!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+The green flames burn within me, making me 
+stronger and angrier...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Be patient. Only the strong can get what they 
+want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha! Humans... Your greed will only bring 
+your ruin.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final match will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] The overtime will begin shortly.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front battle will be ended shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured a path to the western armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You have secured a path to the eastern armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not touch the lever.
+}
+
+code 10005
+{
+The lever cannot be operated anymore.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not touch the lever.
+}
+
+code 10010
+{
+The lever cannot be operated anymore.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not touch the lever.
+}
+
+code 10015
+{
+The lever cannot be operated anymore.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not touch the lever.
+}
+
+code 10020
+{
+The lever cannot be operated anymore.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10023
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+No, it's too much of a hassle. 
+}
+
+code 10025
+{
+This slate has a unique texture.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10028
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+No, it's too much of a hassle. 
+}
+
+code 10030
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10033
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+No, it's too much of a hassle. 
+}
+
+code 10035
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10038
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+No, it's too much of a hassle.
+}
+
+code 10040
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10041
+{
+Turn the pages.
+}
+
+code 10042
+{
+Every page of the book is crammed
+with incredibly dense text.
+You are unable to understand the pattern of the
+letters, but you have noticed that
+certain letters radiate sometimes.
+}
+
+code 10043
+{
+Combine and read the radiating letters.
+}
+
+code 10044
+{
+I'm not interested in trying to read this book.
+}
+
+code 10045
+{
+The book has been so damaged that you cannot
+read its contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+Upon a closer look, you find that part of the wall
+is sticking out.
+That part will be pushed in
+if you apply some force to it.
+}
+
+code 10048
+{
+Press the protruding part.
+}
+
+code 10049
+{
+This could be a trap. I'm not touching this.
+}
+
+code 10050
+{
+This wall doesnt seem different from any 
+other.
+}
+
+code 10051
+{
+Occupy Supply Depot 1
+}
+
+code 10052
+{
+Occupy Supply Depot 2
+}
+
+code 10053
+{
+Occupy Supply Depot 3
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled by shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job! 
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>
+
+<cate> 81
+code 1
+{
+Dead Front [Duke]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Status: 
+}
+
+code 103
+{
+Waiting for Match: 
+}
+
+code 104
+{
+Match Time: 
+}
+
+code 105
+{
+Waiting for Overtime: 
+}
+
+code 106
+{
+Overtime: 
+}
+
+code 107
+{
+Ending Standby: 
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You have currently occupied the enemy's supply depot.
+}
+
+code 1105
+{
+[Message] (Team Name) has occupied Supply Depot 1.
+}
+
+code 1106
+{
+[Message] (Team Name) has occupied Supply Depot 2.
+}
+
+code 1107
+{
+[Message] (Team Name) has occupied Supply Depot 3.
+}
+
+code 1108
+{
+[Message] You failed to occupy the supply depot.
+}
+
+code 1201
+{
+[Message] The barricade on the bridge has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The barricade on the way to the fortress has been destroyed.
+}
+
+code 1203
+{
+[Message] Las Alhage has been defeated, and his magic shield is down; you can now enter the fortress.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the keep has been opened.
+}
+
+code 1205
+{
+[Message] Decrypt the letters on the slate.
+}
+
+code 1206
+{
+[Message] You have successfully decrypted the letters on the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You have successfully decrypted the letters on the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You have successfully decrypted the letters on the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You have successfully decrypted the letters on the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] Upon speaking the ancient language, a hidden path reveals itself.
+}
+
+code 1211
+{
+You read the shining letters the way they sound,
+but nothing happened.
+
+You must solve the secret of the ancient 
+language in order to read it correctly.
+}
+
+code 1212
+{
+[Message] You push the protruding part, and then the giant wall in front of you collapses.@<sound>1,3002
+}
+
+code 1301
+{
+The game must be played under fair condition.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+Opposing an immortal is a foolish mistake that can 
+cost you your life.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay the price for your folly?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Alone, you are merely insects to be crushed, but 
+united, you can be a nuisance.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+Miserable weaklings, all of you are doomed to die 
+after so little time.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+Taking your life now won't change your
+insignificance!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+The green flames burn within me, making me 
+stronger and angrier...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Be patient. Only the strong can get what they 
+want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha! Humans... Your greed will only bring 
+your ruin.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final match will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] The overtime will begin shortly.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front battle will be ended shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured a path to the western armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You have secured a path to the eastern armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not touch the lever.
+}
+
+code 10005
+{
+The lever cannot be operated anymore.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not touch the lever.
+}
+
+code 10010
+{
+The lever cannot be operated anymore.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not touch the lever.
+}
+
+code 10015
+{
+The lever cannot be operated anymore.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not touch the lever.
+}
+
+code 10020
+{
+The lever cannot be operated anymore.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10023
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+No, it's too much of a hassle. 
+}
+
+code 10025
+{
+This slate has a unique texture.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10028
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+No, it's too much of a hassle. 
+}
+
+code 10030
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10033
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+No, it's too much of a hassle. 
+}
+
+code 10035
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10038
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+No, it's too much of a hassle.
+}
+
+code 10040
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10041
+{
+Turn the pages.
+}
+
+code 10042
+{
+Every page of the book is crammed
+with incredibly dense text.
+You are unable to understand the pattern of the
+letters, but you have noticed that
+certain letters radiate sometimes.
+}
+
+code 10043
+{
+Combine and read the radiating letters.
+}
+
+code 10044
+{
+I'm not interested in trying to read this book.
+}
+
+code 10045
+{
+The book has been so damaged that you cannot 
+read its contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+Upon a closer look, you find that part of the wall
+is sticking out.
+That part will be pushed in
+if you apply some force to it.
+}
+
+code 10048
+{
+Press the protruding part.
+}
+
+code 10049
+{
+This could be a trap. I'm not touching this.
+}
+
+code 10050
+{
+This wall doesnt seem different from any 
+other.
+}
+
+code 10051
+{
+Occupy Supply Depot 1
+}
+
+code 10052
+{
+Occupy Supply Depot 2
+}
+
+code 10053
+{
+Occupy Supply Depot 3
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled by shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job! 
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>
+
+<cate> 82
+code 1
+{
+Dead Front [Arc]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Status: 
+}
+
+code 103
+{
+Waiting for Match: 
+}
+
+code 104
+{
+Match Time: 
+}
+
+code 105
+{
+Waiting for Overtime: 
+}
+
+code 106
+{
+Overtime: 
+}
+
+code 107
+{
+Waiting for Closure: 
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You have currently occupied the enemy's supply depot.
+}
+
+code 1105
+{
+[Message] (Team Name) has occupied Supply Depot 1.
+}
+
+code 1106
+{
+[Message] (Team Name) has occupied Supply Depot 2.
+}
+
+code 1107
+{
+[Message] (Team Name) has occupied Supply Depot 3.
+}
+
+code 1108
+{
+[Message] You failed to occupy the supply depot.
+}
+
+code 1201
+{
+[Message] The barricade on the bridge has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The barricade on the way to the fortress has been destroyed.
+}
+
+code 1203
+{
+[Message] Las Alhage has been defeated, and his magic shield is down; you can now enter the fortress.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the keep has been opened.
+}
+
+code 1205
+{
+[Message] Decrypt the letters on the slate.
+}
+
+code 1206
+{
+[Message] You have successfully decrypted the letters on the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You have successfully decrypted the letters on the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You have successfully decrypted the letters on the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You have successfully decrypted the letters on the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] Upon speaking the ancient language, a hidden path reveals itself.
+}
+
+code 1211
+{
+You read the shining letters the way they sound,
+but nothing happened.
+
+You must solve the secret of the ancient 
+language in order to read it correctly.
+}
+
+code 1212
+{
+[Message] You push the protruding part, and then the giant wall in front of you collapses.@<sound>1,3002
+}
+
+code 1301
+{
+The game must be played under fair condition.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+Opposing an immortal is a foolish mistake that can cost you your life.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay the price for your folly?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Alone, you are merely insects to be crushed, 
+but united, you can be a nuisance.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+Miserable weaklings, all of you are doomed to die 
+after so little time.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+Taking your life now won't change your
+insignificance!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+The green flames burn within me, making me 
+stronger and angrier...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Be patient. Only the strong can get what they 
+want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha! Humans... Your greed will only bring 
+your ruin.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final match will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] The overtime will begin shortly.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front battle will be ended shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured a path to the western armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You have secured a path to the eastern armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not touch the lever.
+}
+
+code 10005
+{
+The lever cannot be operated anymore.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not touch the lever.
+}
+
+code 10010
+{
+The lever cannot be operated anymore.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not touch the lever.
+}
+
+code 10015
+{
+The lever cannot be operated anymore.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not touch the lever.
+}
+
+code 10020
+{
+The lever cannot be operated anymore.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10023
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+No, it's too much of a hassle. 
+}
+
+code 10025
+{
+This slate has a unique texture.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10028
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+No, it's too much of a hassle. 
+}
+
+code 10030
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10033
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+No, it's too much of a hassle. 
+}
+
+code 10035
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to decrypt the letters.
+}
+
+code 10038
+{
+Decrypt the letters. <guage,sec 10000,text Decrypting...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+No, it's too much of a hassle.
+}
+
+code 10040
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10041
+{
+Turn the pages.
+}
+
+code 10042
+{
+Every page of the book is crammed
+with incredibly dense text.
+You are unable to understand the pattern of the 
+letters, but you have noticed that
+certain letters radiate sometimes.
+}
+
+code 10043
+{
+Combine and read the radiating letters.
+}
+
+code 10044
+{
+I'm not interested in trying to read this book.
+}
+
+code 10045
+{
+The book has been so damaged that you cannot 
+read its contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+Upon a closer look, you find that part of the wall
+is sticking out.
+That part will be pushed in
+if you apply some force to it.
+}
+
+code 10048
+{
+Press the protruding part.
+}
+
+code 10049
+{
+This could be a trap. I'm not touching this.
+}
+
+code 10050
+{
+This wall doesnt seem different from any 
+other.
+}
+
+code 10051
+{
+Occupy Supply Depot 1
+}
+
+code 10052
+{
+Occupy Supply Depot 2
+}
+
+code 10053
+{
+Occupy Supply Depot 3
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled by shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job! 
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>
+
+<cate> 83
+code 1
+{
+Dead Front [Doom]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Status: 
+}
+
+code 103
+{
+Waiting for Match: 
+}
+
+code 104
+{
+Match Time: 
+}
+
+code 105
+{
+Waiting for Overtime: 
+}
+
+code 106
+{
+Overtime: 
+}
+
+code 107
+{
+Waiting for Closure: 
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You have currently occupied the enemy's supply depot.
+}
+
+code 1105
+{
+[Message] (Team Name) has occupied Supply Depot 1.
+}
+
+code 1106
+{
+[Message] (Team Name) has occupied Supply Depot 2.
+}
+
+code 1107
+{
+[Message] (Team Name) has occupied Supply Depot 3.
+}
+
+code 1108
+{
+[Message] You failed to occupy the supply depot.
+}
+
+code 1201
+{
+[Message] The barricade on the bridge has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The barricade on the way to the fortress has been destroyed.
+}
+
+code 1203
+{
+[Message] Las Alhage has been defeated, and his magic shield is down; you can now enter the fortress.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the keep has been opened.
+}
+
+code 1205
+{
+[Message] Decipher the letters on the slate.
+}
+
+code 1206
+{
+[Message] You have successfully Deciphered the letters on the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You have successfully Deciphered the letters on the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You have successfully Deciphered the letters on the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You have successfully Deciphered the letters on the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] Upon speaking the ancient language, a hidden path reveals itself.
+}
+
+code 1211
+{
+You read the shining letters the way they sound,
+but nothing happened.
+
+You must solve the secret of the ancient
+language in order to read it correctly.
+}
+
+code 1212
+{
+[Message] You push the protruding part, and then the giant wall in front of you collapses.@<sound>1,3002
+}
+
+code 1301
+{
+The game must be played under fair condition.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+Opposing an immortal is a foolish mistake that can 
+cost you your life.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay the price for your folly?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Alone, you are merely insects to be crushed, but 
+united, you can be a nuisance.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+Miserable weaklings, all of you are doomed to die 
+after so little time.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+Taking your life now won't change your
+insignificance!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+The green flames burn within me, making me 
+stronger and angrier...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Be patient. Only the strong can get what they 
+want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha! Humans... Your greed will only bring 
+your ruin.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final match will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] The overtime will begin shortly.@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front battle will be ended shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured a path to the western armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You have secured a path to the eastern armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not touch the lever.
+}
+
+code 10005
+{
+The lever cannot be operated anymore.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not touch the lever.
+}
+
+code 10010
+{
+The lever cannot be operated anymore.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not touch the lever.
+}
+
+code 10015
+{
+The lever cannot be operated anymore.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+You take a close look at the lever.
+It may operate if you use just a bit of force.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not touch the lever.
+}
+
+code 10020
+{
+The lever cannot be operated anymore.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to Decipher the letters.
+}
+
+code 10023
+{
+Decipher the letters. <guage,sec 10000,text Deciphering...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+No, it's too much of a hassle. 
+}
+
+code 10025
+{
+This slate has a unique texture.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to Decipher the letters.
+}
+
+code 10028
+{
+Decipher the letters. <guage,sec 10000,text Deciphering...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+No, it's too much of a hassle. 
+}
+
+code 10030
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to Decipher the letters.
+}
+
+code 10033
+{
+Decipher the letters. <guage,sec 10000,text Deciphering...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+No, it's too much of a hassle. 
+}
+
+code 10035
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+The slate is inscribed with beautiful writing
+that is repeated by following
+a certain set of rules.
+You should try to Decipher the letters.
+}
+
+code 10038
+{
+Decipher the letters. <guage,sec 10000,text Deciphering...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+No, it's too much of a hassle.
+}
+
+code 10040
+{
+Aside from its unique texture,
+this slate doesn't seem very special.
+}
+
+code 10041
+{
+Turn the pages.
+}
+
+code 10042
+{
+Every page of the book is crammed
+with incredibly dense text.
+You are unable to understand the pattern of the
+letters, but you have noticed that
+certain letters radiate sometimes.
+}
+
+code 10043
+{
+Combine and read the radiating letters.
+}
+
+code 10044
+{
+I'm not interested in trying to read this book.
+}
+
+code 10045
+{
+The book has been so damaged that you cannot 
+read its contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+Upon a closer look, you find that part of the wall
+is sticking out.
+That part will be pushed in
+if you apply some force to it.
+}
+
+code 10048
+{
+Press the protruding part.
+}
+
+code 10049
+{
+This could be a trap. I'm not touching this.
+}
+
+code 10050
+{
+This wall doesnt seem different from any 
+other.
+}
+
+code 10051
+{
+Occupy Supply Depot 1
+}
+
+code 10052
+{
+Occupy Supply Depot 2
+}
+
+code 10053
+{
+Occupy Supply Depot 3
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled by shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job! 
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>
+
+<cate> 160
+code 1
+{
+Dead Front [Hell]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Progress: 
+}
+
+code 103
+{
+Showdown Countdown: 
+}
+
+code 104
+{
+PvP Time: 
+}
+
+code 105
+{
+Overtime Countdown: 
+}
+
+code 106
+{
+Overtime Progress: 
+}
+
+code 107
+{
+Ending Countdown: 
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You own one of the enemy's base.
+}
+
+code 1105
+{
+[Message] (Team name) has occupied Base 1.
+}
+
+code 1106
+{
+[Message] (Team name) has occupied Base 2.
+}
+
+code 1107
+{
+[Message] (Team name) has occupied Base 3.
+}
+
+code 1108
+{
+[Message] You have failed to occupy the base.
+}
+
+code 1201
+{
+[Message] The bridge barricade has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The road barricade has been destroyed, opening a clear path to the fortress.
+}
+
+code 1203
+{
+[Message] Las Alhage is dead. The magic shield around the fortress has vanished.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the castle has been opened.
+}
+
+code 1205
+{
+[Message] Translate the message on the slate.
+}
+
+code 1206
+{
+[Message] You succeeded in translating the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You succeeded in translating the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You succeeded in translating the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You succeeded in translating the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] As you recited the ancient language, a secret passage revealed itself.
+}
+
+code 1211
+{
+You tried to read the shining letters as best as you could,
+but nothing happened.
+
+You must find some clues to read and enunciate
+the ancient language
+correctly.
+}
+
+code 1212
+{
+[Message] As you push the protruding brick, the giant wall in front of you has collapsed.@<sound>1,3002
+}
+
+code 1301
+{
+Fair rules make a fair game.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+It's foolish to resist the immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay for your mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Each one of you is weak, but together you can be very annoying.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+You Humans are unimportant and insignificant, being shackled by time.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+I'll put you out of your misery as you wish!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+I'm burning inside with green flames. I can feel their power, rage, and passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Wait. Only the strongest will earn what they want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha... You Humans are so greedy that you'll bring yourself to ruin one day.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final showdown will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] An overtime will begin shortly.
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front will be closed shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured the path to the west armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You secured the path to the east armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+After looking more closely, this lever appears to be usable.
+Try to see what happens when you pull it.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not use the lever.
+}
+
+code 10005
+{
+This lever is no longer usable.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+After looking more closely, this lever appears to be usable.
+Try to see what happens when you pull it.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not use the lever.
+}
+
+code 10010
+{
+This lever is no longer usable.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+After looking more closely, this lever appears to be usable.
+Try to see what happens when you pull it.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not use the lever.
+}
+
+code 10015
+{
+This lever is no longer usable.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+After looking more closely, this lever appears to be usable.
+Try to see what happens when you pull it.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not use the lever.
+}
+
+code 10020
+{
+This lever is no longer usable.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+This slate is engraved with beautiful characters
+that appear to be a message in another langauge.
+It might be worth trying to
+translate the letters.
+}
+
+code 10023
+{
+Translate the letters.<guage,sec 10000,text Translating...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+It's too much of a hassle. 
+}
+
+code 10025
+{
+This slate is made out of a rare type of stone.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+This slate is engraved with beautiful characters
+that appear to be a message in another langauge.
+It might be worth trying to
+translate the letters.
+}
+
+code 10028
+{
+Translate the letters.<guage,sec 10000,text Translating...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+It's too much of a hassle. 
+}
+
+code 10030
+{
+This slate seems to be made of a rare type of stone,
+but nothing else is special about it.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+This slate is engraved with beautiful characters
+that appear to be a message in another langauge.
+It might be worth trying to
+translate the letters.
+}
+
+code 10033
+{
+Translate the letters.<guage,sec 10000,text Translating...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+It's too much of a hassle. 
+}
+
+code 10035
+{
+This slate seems to be made of a rare type of stone,
+but nothing else is special about it.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+This slate is engraved with beautiful characters
+that appear to be a message in another langauge.
+It might be worth trying to
+translate the letters.
+}
+
+code 10038
+{
+Translate the letters.<guage,sec 10000,text Translating...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+It's too much of a hassle.
+}
+
+code 10040
+{
+This slate seems to be made of a rare type of stone,
+but nothing else is special about it.
+}
+
+code 10041
+{
+Open the book carefully.
+}
+
+code 10042
+{
+This book is densely written with
+unfamiliar-looking letters
+in an organized pattern.
+Some of them gleam
+as if they were trying to tell you something.
+}
+
+code 10043
+{
+Read the gleaming letters.
+}
+
+code 10044
+{
+I'm not interested in reading this.
+}
+
+code 10045
+{
+The book is damaged so badly that you cannot read the contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+After looking more closely, one of bricks on the wall
+is protruding like a button.
+Try to push it
+into the wall.
+}
+
+code 10048
+{
+Push the brick into the wall.
+}
+
+code 10049
+{
+No, it can be a trap.
+}
+
+code 10050
+{
+Nothing looks special about this wall.
+}
+
+code 10051
+{
+Checkpoint 1 has been occupied.
+}
+
+code 10052
+{
+Checkpoint 2 has been occupied.
+}
+
+code 10053
+{
+Checkpoint 3 has been occupied.
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled by shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job! 
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>
+
+<cate> 161
+code 1
+{
+Dead Front [Hell]
+}
+
+code 5
+{
+Converse
+}
+
+code 101
+{
+Starting Countdown: 
+}
+
+code 102
+{
+Fortress Progress: 
+}
+
+code 103
+{
+Showdown Countdown: 
+}
+
+code 104
+{
+PvP Time: 
+}
+
+code 105
+{
+Overtime Countdown: 
+}
+
+code 106
+{
+Overtime: 
+}
+
+code 107
+{
+Ending Countdown : 
+}
+
+code 110
+{
+[Message] You do not have enough Inventory space to receive the item.
+}
+
+code 120
+{
+[Message] You already received your reward.
+}
+
+code 1001
+{
+[Message] The Dead Front battle will begin shortly.
+}
+
+code 1002
+{
+@<effectui>2033,1,5000,1
+}
+
+code 1003
+{
+@<sound>0,3001
+}
+
+code 1101
+{
+[Message] You broke through the enemy's first line of defense.
+}
+
+code 1102
+{
+[Message] You broke through the enemy's second line of defense.
+}
+
+code 1103
+{
+[Message] You broke through the enemy's third line of defense.
+}
+
+code 1104
+{
+[Message] You own one of the enemy's bases.
+}
+
+code 1105
+{
+[Message] (Team name) has occupied Base 1.
+}
+
+code 1106
+{
+[Message] (Team name) has occupied Base 2.
+}
+
+code 1107
+{
+[Message] (Team name) has occupied Base 3.
+}
+
+code 1108
+{
+[Message] You failed to occupy the base.
+}
+
+code 1201
+{
+[Message] The bridge barricade has been destroyed.@<sound>1,3001
+}
+
+code 1202
+{
+[Message] The road barricade has been destroyed, opening a clear path to the fortress.
+}
+
+code 1203
+{
+[Message] Las Alhage is dead. The magic shield around the fortress has vanished.@<sound>0,3002
+}
+
+code 1204
+{
+[Message] The gate to the castle has been opened.
+}
+
+code 1205
+{
+[Message] Translate the message on the slate.
+}
+
+code 1206
+{
+[Message] You succeeded in translating the northeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1207
+{
+[Message] You succeeded in translating the northwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1208
+{
+[Message] You succeeded in translating the southeast slate.@<effectsound>22,1001,25,2
+}
+
+code 1209
+{
+[Message] You succeeded in translating the southwest slate.@<effectsound>22,1001,25,2
+}
+
+code 1210
+{
+[Message] As you recited the ancient language, a secret passage revealed itself.
+}
+
+code 1211
+{
+You tried to read the shining letters as best as you could,
+but nothing happened.
+
+You must find some clues
+to correctly read the ancient
+language out loud.
+}
+
+code 1212
+{
+[Message] As you push the protruding brick, the giant wall in front of you collapses.@<sound>1,3002
+}
+
+code 1301
+{
+Fair rules make for a fair game.@<effectui>2047,1,5000,1
+}
+
+code 1302
+{
+It's foolish to resist the immortal.@<effectui>2048,1,6000,1
+}
+
+code 1303
+{
+Are you ready to pay for your mistake?@<effectui>2049,1,5000,1
+}
+
+code 1304
+{
+Each one of you is weak, but together you're very annoying.@<effectui>2050,1,5000,1
+}
+
+code 1305
+{
+You Humans are unimportant and insignificant... It's just a matter of time till you crumble to dust.@<effectui>2051,1,5000,1@<sound>0,3003
+}
+
+code 1306
+{
+I'll put you out of your misery!@<effectui>2052,1,5000,1
+}
+
+code 1307
+{
+I'm burning inside with green flames. I can feel their power, rage, and passion...@<effectui>2053,1,4000,1@<sound>1,3003
+}
+
+code 1308
+{
+Wait. Only the strongest can get what they want.@<effectui>2054,1,5000,1
+}
+
+code 1309
+{
+Ha ha... You Humans are so greedy. It'll be your ruin one day.@<effectui>2055,1,5000,1
+}
+
+code 1401
+{
+[Message] The final showdown will begin shortly.
+}
+
+code 1402
+{
+@<effectui>2037,1,3000,1@<sound>0,3004
+}
+
+code 1403
+{
+@<effectui>2038,1,5000,1@<sound>1,3004
+}
+
+code 1404
+{
+@<effectui>2039,1,3000,1@<sound>1,3004
+}
+
+code 1405
+{
+@<effectui>2040,1,3000,1@<sound>1,3004
+}
+
+code 1406
+{
+[Message] Overtime will begin shortly.
+}
+
+code 1501
+{
+@<effectui>2036,1,5000,1
+}
+
+code 1502
+{
+[Message] Dead Front will be closed shortly.
+}
+
+code 1503
+{
+@<effectui>2031,1,5000,1
+}
+
+code 1504
+{
+@<effectui>2035,1,5000,1
+}
+
+code 1505
+{
+[Message] You secured the path to the west armory.@<effectsound>22,1001,25,2
+}
+
+code 1506
+{
+[Message] You secured the path to the east armory.@<effectsound>22,1001,25,2
+}
+
+code 1601
+{
+@<effectsound>22,1032,25,33
+}
+
+code 1602
+{
+@<effectsound>22,1031,25,33
+}
+
+code 10001
+{
+Examine the lever.
+}
+
+code 10002
+{
+After looking more closely, this lever appears to be usable.
+Try to see what happens when you pull it.
+}
+
+code 10003
+{
+Operate the lever.
+}
+
+code 10004
+{
+Do not use the lever.
+}
+
+code 10005
+{
+This lever is no longer usable.
+}
+
+code 10006
+{
+Examine the lever.
+}
+
+code 10007
+{
+After looking more closely, this lever appears to be usable.
+Try to see what happens when you pull it.
+}
+
+code 10008
+{
+Operate the lever.
+}
+
+code 10009
+{
+Do not use the lever.
+}
+
+code 10010
+{
+This lever is no longer usable.
+}
+
+code 10011
+{
+Examine the lever.
+}
+
+code 10012
+{
+After looking more closely, this lever appears to be usable.
+Try to see what happens when you pull it.
+}
+
+code 10013
+{
+Operate the lever.
+}
+
+code 10014
+{
+Do not use the lever.
+}
+
+code 10015
+{
+This lever is no longer usable.
+}
+
+code 10016
+{
+Examine the lever.
+}
+
+code 10017
+{
+After looking more closely, this lever appears to be usable.
+Try to see what happens when you pull it.
+}
+
+code 10018
+{
+Operate the lever.
+}
+
+code 10019
+{
+Do not use the lever.
+}
+
+code 10020
+{
+This lever is no longer usable.
+}
+
+code 10021
+{
+Examine the slate.
+}
+
+code 10022
+{
+This slate is engraved with beautiful characters
+that appear to be a message in another langauge.
+It might be worth trying to
+translate the letters.
+}
+
+code 10023
+{
+Translate the letters.<guage,sec 10000,text Translating...,snd 22 1028 25 29>
+}
+
+code 10024
+{
+It's too much of a hassle. 
+}
+
+code 10025
+{
+This slate is made from a rare type of stone.
+}
+
+code 10026
+{
+Examine the slate.
+}
+
+code 10027
+{
+This slate is engraved with beautiful characters
+that appear to be a message in another langauge.
+It might be worth trying to
+translate the letters.
+}
+
+code 10028
+{
+Translate the letters.<guage,sec 10000,text Translating...,snd 22 1028 25 29>
+}
+
+code 10029
+{
+It's too much of a hassle. 
+}
+
+code 10030
+{
+This slate seems to be made from a rare type of stone,
+but nothing else is special about it.
+}
+
+code 10031
+{
+Examine the slate.
+}
+
+code 10032
+{
+This slate is engraved with beautiful characters
+that appear to be a message in another langauge.
+It might be worth trying to
+translate the letters.
+}
+
+code 10033
+{
+Translate the letters.<guage,sec 10000,text Translating...,snd 22 1028 25 29>
+}
+
+code 10034
+{
+It's too much of a hassle. 
+}
+
+code 10035
+{
+This slate seems to be made of a rare type of stone,
+but nothing else is special about it.
+}
+
+code 10036
+{
+Examine the slate.
+}
+
+code 10037
+{
+This slate is engraved with beautiful characters
+that appear to be a message in another langauge.
+It might be worth trying to
+translate the letters.
+}
+
+code 10038
+{
+Translate the letters.<guage,sec 10000,text Translating...,snd 22 1028 25 29>
+}
+
+code 10039
+{
+It's too much of a hassle.
+}
+
+code 10040
+{
+This slate seems to be made of a rare type of stone,
+but nothing else is special about it.
+}
+
+code 10041
+{
+Open the book carefully.
+}
+
+code 10042
+{
+This book is densely written with
+unfamiliar-looking letters
+in an organized pattern.
+Some of them gleam
+as if they were trying to tell you something.
+}
+
+code 10043
+{
+Read the gleaming letters.
+}
+
+code 10044
+{
+I'm not interested in reading this.
+}
+
+code 10045
+{
+The book is damaged so badly that you cannot read its contents.
+}
+
+code 10046
+{
+Examine the wall.
+}
+
+code 10047
+{
+After looking more closely, one of bricks on the wall
+is sticking out like a button.
+Try to push it
+into the wall.
+}
+
+code 10048
+{
+Push the brick into the wall.
+}
+
+code 10049
+{
+No, this might be a trap.
+}
+
+code 10050
+{
+Nothing about this wall actually looks special.
+}
+
+code 10051
+{
+Checkpoint 1 has been occupied.
+}
+
+code 10052
+{
+Checkpoint 2 has been occupied.
+}
+
+code 10053
+{
+Checkpoint 3 has been occupied.
+}
+
+code 40000
+{
+When the drum of victory plays,
+the battlefield is filled with shouts of joy and rage.
+Whichever side you're on,
+you deserve a reward for your effort.
+Good job!
+
+
+<color=fdb602>[You will not be rewarded</color>
+<color=fdb602>if your Inventory is full.]</color>
+}
+
+code 40001
+{
+Receive your reward and exit.
+}
+
+</cate>

@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36833,,,,,,,,,,,,,
+Skeleton,Brick\ze_wall_piece.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\ze_wall_piece\ze_wall_piece_stand.anim,1,1,1,0,0,0,0,0,0,131,0
+0,CLOSEBRICK,0,Brick\ze_wall_piece\ze_wall_piece_die.anim,1,1,1,0,0,0,0,0,0,0,0
+0,DEAD,0,Brick\ze_wall_piece\ze_wall_piece_die.anim,1,1,1,0,0,0,0,0,0,131,0

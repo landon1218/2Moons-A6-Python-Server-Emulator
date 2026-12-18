@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,0
 AvailFlag,0
 IconIndex,141
-IconPosX,0
+IconPosX,2
 IconPosY,0
-IconTabIndex,3
+IconTabIndex,1
 Description,쉴드 계열\ 쉴드의 최대 방어력을 한층 강화 시킨다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

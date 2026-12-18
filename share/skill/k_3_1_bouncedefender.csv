@@ -9,9 +9,9 @@ PCClassFlag,SWD
 Target,1 4
 AvailFlag,1
 IconIndex,145
-IconPosX,0
-IconPosY,3
-IconTabIndex,3
+IconPosX,3
+IconPosY,4
+IconTabIndex,1
 Description,쉴드 계열\ 방패로 가격후 적의 시야를 가린 상태에서 적에게 치명적인 상처를 입힌다.
 ActionType,PREPARE
 ReadyActionStyle,0,,,,,,,,,,,,,,,,,,,

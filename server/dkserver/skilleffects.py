@@ -16,11 +16,17 @@ A cast (0x5150008 -> 0x6040000 per combo step) picks one row of the skill's comb
   5 00 000y  summon (servants: see the Pets and Summon AI work)
 
 Statuses come from status.csv (skills.statuses()).  The local PC's buff bar is driven by
-S->C 0x5180000 +0 u16 status (insert, client log "Insert status: <icon>") and 0x5180001 +0 u16 status
-(delete); the client never expires them itself, so the server removes them when they run out.
+S->C 0x5180000 +0 u16 status, +4 u32 length in ms, +8 u32 end on the client's clock (insert) and 0x5180001 +0 u16 status
+(delete).  The client never removes one itself: past its end it reports C->S 0x5180004 every frame (0x746280, list check
+0x6143e0) until the server deletes it.
 """
-import logging, random, struct, time
+import logging, math, random, struct, time
 
+from . import conditions as CO
+from . import items as I
+from . import party as PA
+from . import transup as TU
+from .net import now_ms
 from .skills import skills, statuses
 
 log = logging.getLogger("skills")
@@ -86,67 +92,100 @@ class StatusMixin:
             cache = self.__dict__["_passive_cache"] = (known, out)
         return cache[1]
 
-    def mod(self, code):
-        """Sum of an option over active statuses and learned passive skills."""
+    def gear_opts(self):
+        """Option totals of the worn items that count (cached until the suit, the stats or the level change)."""
+        return self._gear()[1]
+
+    def fit_gear(self):
+        """[(position, item)] of the worn items the character has the level and the stats for."""
+        return self._gear()[2]
+
+    def _gear(self):
+        buffs = {k: self.mod("STAT_%s_ADD" % k.upper(), gear=False) for k in I.STATS}; riding = bool(getattr(self, "riding", False))
+        key = (self.ch.get("level"), [self.ch.get(k) for k in I.STATS], buffs, riding, repr(self.ch.get("suit")))
+        cache = self.__dict__.get("_gear_cache")
+        if not cache or cache[0] != key:
+            cache = self.__dict__["_gear_cache"] = (key, I.worn_options(self.ch, buffs, riding), I.fit_gear(self.ch, buffs, riding)[0])
+        return cache
+
+    def mod(self, code, gear=True):
+        """Sum of an option over active statuses, learned passive skills and worn gear."""
         total = sum(v for c, v in self.passive_opts() if c == code)
+        if gear and (not code.startswith("PC_DAMAGE_") or getattr(self, "arena", None)):       # "takes effect only while in DK Square"
+            total += self.gear_opts().get(code, 0)
         st = statuses().by_idx
+        own = self.__dict__.get("_status_opts", {})
         for sid in self.statuses:
-            total += sum(v for c, v in st.get(sid, {}).get("opts", ()) if c == code)
+            total += sum(v for c, v in (own.get(sid) or st.get(sid, {}).get("opts", ())) if c == code) * CO.stacks(self, sid)
         return total
 
     # ---- buff bar ----
-    def add_status(self, sid, ms):
+    def add_status(self, sid, ms, opts=None):
+        """opts = [(code, value)] to use instead of the status.csv row's (a burn scaled to the hit that caused it).
+        False when it cannot be added: unknown, or piled up to its most already (conditions.make_room)."""
         if sid not in statuses().by_idx:
             log.warning("unknown status %d", sid)
-            return
+            return False
+        n = CO.make_room(self, sid, self._replaced)
+        if not n: return False
+        if sid not in self.statuses: CO.show(getattr(self, "server", None), self, sid, True)
+        self.__dict__.setdefault("_status_opts", {})[sid] = opts
         self.statuses[sid] = time.monotonic() + ms / 1000.0
-        self.send(0x5180000, struct.pack("<HHII", sid, 0, ms, ms) + bytes(16))
+        self.send(0x5180000, struct.pack("<HHII", sid, n, ms, (now_ms() + ms) & 0xFFFFFFFF) + bytes(16))     # +2: a11ui/icons.cpp
         log.info("%s status +%d for %.1fs", self.ch["name"], sid, ms / 1000.0)
         self.send_points()
+        TU.changed(self, sid)
+        o = CO.opts(sid)
+        if o.get("ACTION_SLEEP"): CO.slept(self, sid)
+        if o.get("ACTION_INVISIBLE") and getattr(self, "server", None): CO.vanish(self.server, self)
 
-    def remove_status(self, sid):
+    def remove_status(self, sid, quiet=False):
         if self.statuses.pop(sid, None) is not None:
+            (getattr(self, "stacks", None) or {}).pop(sid, None); CO.show(getattr(self, "server", None), self, sid, False)
             self.send(0x5180001, struct.pack("<HHII", sid, 0, 0, 0) + bytes(16))
             self.ch["hp"] = min(self.ch["hp"], self.max_hp())
             self.ch["mp"] = min(self.ch["mp"], self.max_mp())
             self.send_points()
+            if not quiet: TU.changed(self, sid)
+
+    def _replaced(self, sid):
+        """Another status with the same icon comes: the client takes this one off by itself."""
+        self.statuses.pop(sid, None); (getattr(self, "stacks", None) or {}).pop(sid, None); self.__dict__.get("_status_opts", {}).pop(sid, None)
+        CO.show(getattr(self, "server", None), self, sid, False); TU.changed(self, sid)
+
+    def drop_over(self):
+        """The client says one is over (0x5180004); clocks differ by some ms."""
+        now = time.monotonic() + 0.25
+        for sid in [s for s, t in self.statuses.items() if now >= t]: self.remove_status(sid)
 
     def clear_debuffs(self):
         for sid in list(self.statuses):
-            if any(c == "HP_DECREASE_ADD" or v < 0 for c, v in statuses().by_idx.get(sid, {}).get("opts", ())):
+            if CO.harms(sid):
                 self.remove_status(sid)
 
     def status_tick(self, now):
         """Expire statuses; damage / healing over time every 2 s."""
         # passive HP_RECOVERY_ADD / HP_DECREASE_ADD (learned skills) tick even without an active status
-        if not self.statuses and not any(c in ("HP_RECOVERY_ADD", "HP_DECREASE_ADD") for c, v in self.passive_opts()):
+        dot = ("HP_RECOVERY_ADD", "HP_DECREASE_ADD", "HP_DECREASERATE_MUL", "MP_DECREASE_ADD")
+        if not self.statuses and not any(c in dot for c, v in self.passive_opts()) and                 not any(self.gear_opts().get(c) for c in dot):
             return
         for sid, exp in list(self.statuses.items()):
             if now >= exp:
                 self.remove_status(sid)
         if now >= getattr(self, "_next_dot", 0):
             self._next_dot = now + 2
-            d = self.mod("HP_DECREASE_ADD") - self.mod("HP_RECOVERY_ADD")
-            if d and not self.dead:
-                self.ch["hp"] = max(1, min(self.max_hp(), self.ch["hp"] - d))
-                self.send_points()
+            hp, mp = CO.flow(self)
+            if (hp or mp) and not self.dead:
+                a, b = self.ch["hp"], self.ch["mp"]
+                self.ch["hp"] = max(1, min(self.max_hp(), int(round(a + hp)))); self.ch["mp"] = max(0, min(self.max_mp(), int(round(b + mp))))
+                if (a, b) != (self.ch["hp"], self.ch["mp"]): self.send_points()
+            from . import itembuffs
+            itembuffs.tick(self)
 
 
 # ---------- monsters ----------
 
-def monster_add_status(m, sid, ms):
-    if sid in statuses().by_idx:
-        if not hasattr(m, "statuses"):
-            m.statuses = {}
-        m.statuses[sid] = time.monotonic() + ms / 1000.0
-
-
-def monster_mod(m, code):
-    st = getattr(m, "statuses", None)
-    if not st:
-        return 0
-    tab = statuses().by_idx
-    return sum(v for sid in st for c, v in tab.get(sid, {}).get("opts", ()) if c == code)
+monster_mod = CO.mod
 
 
 def monster_status_tick(world, mp, m, now):
@@ -155,13 +194,15 @@ def monster_status_tick(world, mp, m, now):
     if not st or m.dead:
         return
     for sid, exp in list(st.items()):
-        if now >= exp:
-            del st[sid]
+        if now >= exp: CO.drop_monster(world, m, sid)
     if now >= getattr(m, "_next_dot", 0):
         m._next_dot = now + 2
-        d = monster_mod(m, "HP_DECREASE_ADD")
+        heal = monster_mod(m, "MONSTER_HEAL_HP_MAX_MUL")          # Ellonom's evangelist draws strength from the pattern
+        if heal > 0:
+            m.hp = min(m.st["hp"], m.hp + m.st["hp"] * heal // 100)
+        src = world.players.get(getattr(m, "dot_owner", 0))
+        d = CO.bleed(world, src, m)
         if d > 0:
-            src = world.players.get(getattr(m, "dot_owner", 0))
             if src and src.ch["map"] == mp.id:
                 world._attack_monster(src, mp, m, False, 1.0, 99, fixed=d)
 
@@ -176,7 +217,6 @@ def play_effect(world, p, fx, x, y, heading=0):
     eid, sid, ms = fx
     if not eid or not sid:
         return
-    from .net import now_ms
     t = now_ms()
     pl = struct.pack("<HHIIHHB", eid, sid, t, (t + max(300, ms or 1000)) & 0xFFFFFFFF,
                      int(x * 128) & 0xFFFF, int(y * 128) & 0xFFFF, int(heading) & 0xFF) + bytes(7)
@@ -217,7 +257,6 @@ def launch_remote(world, p, rid, target):
 
 def launch_remote_from(world, map_id, owner, x, y, rid, target):
     """launch_remote for any shooter (monsters too).  target: a monster (x, y, oid) or a player session."""
-    from .net import now_ms
     from .world import dir_byte
     import math
     if hasattr(target, "pos"):
@@ -258,11 +297,39 @@ def _later(delay, fn):
         fn()
 
 
+def enemies(world, p, x, y, r, tgt=0):
+    """Players an area skill of p reaches: the other army in a DK Square battle; elsewhere, where players may fight at all, only
+    the one aimed at and those p is fighting with already."""
+    from . import square as SQ
+    from .gamedata import data
+    out, now = [], time.monotonic()
+    pvp = data().maps.get(p.ch["map"], {}).get("pvp")
+    for q in list(getattr(world, "players", {}).values()):
+        if q is p or not q.ch or q.ch["map"] != p.ch["map"] or not q.in_world or q.dead or getattr(q, "god", False) or not _in_radius(q.pos[0], q.pos[1], x, y, r): continue
+        f = SQ.foes(p, q)
+        if f or f is None and pvp and not PA.same(p, q) and (q.ch["id"] == tgt or now - q.__dict__.get("_fought", {}).get(p.ch["id"], -99) < 30):
+            out.append(q)
+    return out
+
+
 def _in_radius(x, y, cx, cy, r):
     return (x - cx) ** 2 + (y - cy) ** 2 <= r * r
 
 
+# sub code of a 1 000 xxx result -> element (A9: Fire / Ice / Lightning / Poison / Curse @ Single / Area @ Attack)
+ELEMENT_OF_RESULT = {112: "FIRE", 113: "ICE", 114: "LIGHTNING", 115: "POISON", 116: "CURSE", 301: "FIRE", 302: "FIRE", 303: "ICE", 304: "ICE",
+                     305: "LIGHTNING", 306: "LIGHTNING", 307: "POISON", 308: "POISON", 309: "CURSE", 310: "CURSE", 411: "ICE", 412: "POISON",
+                     413: "CURSE", 416: "FIRE", 417: "LIGHTNING", 512: "ICE"}
+KNOCKBACK = (418, 513, 514)
 ELEMENT_OF_TREE = {"m_2": "FIRE", "m_3": "ICE", "m_4": "LIGHTNING", "h_2": "CURSE"}
+
+
+def strikes(sk):
+    """Is this skill an attack: does any of its steps damage or weaken an enemy (apply() below)?"""
+    if sk.passive:
+        return False
+    codes = {r[0] for lv in sk.levels for step in range(8) for r in [sk.row(lv, step)] if r}
+    return any(c // 1000000 in (1, 3) or c // 1000000 == 4 and c % 1000000 in (2, 103, 201) for c in codes) or not sk.rows
 
 
 def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
@@ -279,6 +346,8 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
         return
     rc, a, fx = row
     fam, sub = rc // 1000000, rc % 1000000
+    if sk.idx == 1906 and fam == 4 and step <= 1:                # Devil's Promise: A11's first five levels only list its buff
+        p.skill_ready(getattr(p, "last_cast", 0))
     if fam == 4 and sub == 103 and a[3] == 0 and a[2] > 0:
         # Evil Cry lv2+ step 2 is coded "area debuff" but carries its neighbours' area-damage args
         # (radius 768, 100, bonus 1267.., 0 ms: a debuff that lasts 0 ms is no debuff): it is the cry's second hit
@@ -291,18 +360,25 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
 
     # elemental masteries (Fire / Ice / Lightning Mastery 3..45 %, Curse Mastery 1..8 %) raise the damage of the
     # skills of their tree: the element is the file's class+tab prefix
-    el = ELEMENT_OF_TREE.get(sk.file[:3])
+    el = (ELEMENT_OF_RESULT.get(sub) if fam == 1 else None) or ELEMENT_OF_TREE.get(sk.file[:3])
     emult = 1.0 + (p.mod("DAMAGERATE_%s_ADD" % el) / 100.0 if el else 0.0)
+    shove = fam == 1 and sub in KNOCKBACK
+    tgt_pc = world.players.get(tgt) if tgt and not target else None
 
     def hit(m, add, debuff=None, fx_each=True):
         if m.dead or p.dist(m.x, m.y) > max(reach, 12) + 4:
             return
         if fx_each:
             play_effect(world, p, fx, m.x, m.y, heading=heading)
-        world._attack_monster(p, mp, m, False, emult, reach, add=add)
-        if debuff and not m.dead and debuff[1] and random.randint(1, 100) <= max(1, debuff[0]):
-            monster_add_status(m, debuff[1], debuff[2])
-            m.dot_owner = p.ch["id"]
+        world._attack_monster(p, mp, m, False, emult * CO.weakness(m, el), reach, add=add)
+        if debuff and not m.dead and debuff[1]:
+            CO.put(world, p, m, debuff[1], debuff[2], debuff[0])
+        if shove: CO.knock(world, p, m)
+
+    def hit_pc(q, add, debuff=None):
+        """the same on a player one may fight"""
+        world.player_attack(p, q.ch["id"], mult=emult, reach=99, add=add)
+        if debuff and debuff[1] and not q.dead and q.ch["hp"] > 0: CO.put(world, p, q, debuff[1], debuff[2], debuff[0])
 
     def area(x, y, r, add, debuff=None):
         # an area skill's result effect is one ground effect at the centre (Jumping Crash's crack, Fire Fury)
@@ -318,7 +394,13 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
             if not m.dead and _in_radius(m.x, m.y, x, y, r):
                 hit(m, add, debuff, fx_each=False)
                 n += 1
+        for q in enemies(world, p, x, y, r, tgt):
+            hit_pc(q, add, debuff); n += 1
         return n
+
+    def foe():
+        """the player aimed at, when p may fight them"""
+        return tgt_pc if tgt_pc and tgt_pc is not p and tgt_pc in enemies(world, p, tgt_pc.pos[0], tgt_pc.pos[1], 1, tgt) else None
 
     if fam == 1:
         shape = sub // 100
@@ -326,13 +408,15 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
         if shape in (2, 5):
             n = area(cx, cy, max(1.5, a[0] / TILE), a[2], deb)
         elif shape == 3:
-            x, y = (target.x, target.y) if target else (cx, cy)
+            x, y = (target.x, target.y) if target else tgt_pc.pos if foe() else (cx, cy)
             n = area(x, y, max(1.5, a[0] / TILE), a[2], deb)
         elif target:
             hit(target, a[2], deb)
             n = 1
+        elif foe() and p.dist(*tgt_pc.pos) <= reach:
+            hit_pc(tgt_pc, a[2], deb); n = 1
         else:
-            n = _player_hit(world, p, tgt, a[2], reach)
+            n = 0
         log.info("%s %s lv%d step %d rc %d -> %d hit", p.ch["name"], sk.file, lvl, step, rc, n)
     elif fam == 3:
         # Arg1 projectile (remote.csv), Arg2 area radius round the target (0 = single; Chain Lightning 460),
@@ -342,17 +426,20 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
 
         def land():
             if is_area:
-                x, y = (target.x, target.y) if target else (cx, cy)
+                x, y = (target.x, target.y) if target else tgt_pc.pos if foe() else (cx, cy)
                 n = area(x, y, max(1.5, a[1] / TILE), a[3], deb)
             elif target:
                 hit(target, a[3], deb, fx_each=not flying)
                 n = 1
+            elif foe() and p.dist(*tgt_pc.pos) <= max(reach, 12) + 4:
+                hit_pc(tgt_pc, a[3], deb); n = 1
             else:
-                n = _player_hit(world, p, tgt, a[3], reach)
+                n = 0
             log.info("%s %s lv%d step %d rc %d -> %d hit", p.ch["name"], sk.file, lvl, step, rc, n)
 
         rm = remotes().get(a[0], {})
-        flying = bool(target and rm and rm["eid"])
+        aim = target or foe()
+        flying = bool(aim and rm and rm["eid"])
         if rm.get("hitcycle") and is_area:
             # a standing remote (Fire Fury's pillar: no flight effect, EffectTime 4000, HitCycle 500):
             # the area is hit every HitCycle ms for the remote's life, centred where it was cast
@@ -360,7 +447,7 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
             r = max(1.5, a[1] / TILE)
             play_effect(world, p, fx, x, y)
             if flying:
-                launch_remote(world, p, a[0], target)      # remotes with their own visual (storms, waves)
+                launch_remote(world, p, a[0], aim)      # remotes with their own visual (storms, waves)
             cyc = rm["hitcycle"] / 1000.0
             ticks = max(1, rm["life"] // rm["hitcycle"])
 
@@ -369,64 +456,218 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
                     return
                 n = sum(1 for m in list(mp.monsters.values())
                         if not m.dead and _in_radius(m.x, m.y, x, y, r) and (hit(m, a[3], deb, fx_each=False) or True))
+                n += sum(1 for q in enemies(world, p, x, y, r, tgt) if hit_pc(q, a[3], deb) or True)
                 log.info("%s %s tick %d/%d -> %d hit", p.ch["name"], sk.file, i + 1, ticks, n)
             for i in range(ticks):
                 _later(0.3 + i * cyc, lambda i=i: tick(i))
         elif flying:
-            _later(launch_remote(world, p, a[0], target), land)
+            _later(launch_remote(world, p, a[0], aim), land)
         else:
             land()
     elif fam == 2:
-        if sub == 301:
-            p.clear_debuffs()
-        else:
-            amt = a[1] if sub == 201 else a[0]
-            for s in _allies(world, p, a[0] / TILE if sub == 201 else 0):
-                s.ch["hp"] = min(s.max_hp(), s.ch["hp"] + amt)
-                s.send_points()
-                play_effect(world, p, fx, *s.pos)
+        _heal(world, p, sk, sub, a, fx, tgt_pc)
     elif fam == 4:
-        if sub == 3:
-            if random.randint(1, 100) <= max(1, a[0]):
-                p.add_status(a[1], a[2])
-                play_effect(world, p, fx, *p.pos)
-        elif sub == 101:
-            for s in _allies(world, p, a[0] / TILE):
-                s.add_status(a[2], a[3])
-        elif sub == 2:
-            if target and random.randint(1, 100) <= max(1, a[0]):
-                play_effect(world, p, fx, target.x, target.y)
-                monster_add_status(target, a[1], a[2])
-                target.dot_owner = p.ch["id"]
-        elif sub in (103, 201):
-            x, y = (target.x, target.y) if target else (cx, cy)
-            for m in mp.monsters.values():
-                if not m.dead and _in_radius(m.x, m.y, x, y, max(1.5, a[0] / TILE)) \
-                        and random.randint(1, 100) <= max(1, a[1]):
-                    monster_add_status(m, a[2], a[3])
-                    m.dot_owner = p.ch["id"]
-        elif sub == 5 and target:
-            target.statuses = {}
+        _status(world, p, sk, rc, a, fx, target, tgt_pc, foe(), cx, cy, tgt)
         log.info("%s %s lv%d rc %d args %s", p.ch["name"], sk.file, lvl, rc, a)
+    elif rc == 5000003:                                          # Fury Explosion: the summoned creature blows up
+        sv = world.servant_of(p)
+        if not sv:
+            return p.sys_msg("You have no summoned creature to blow up.") if step <= 1 else None
+        n = area(sv.x, sv.y, max(1.5, a[0] / TILE), a[2], (a[3], a[4], a[5]) if a[4] else None)
+        if sk.row(lvl, step + 1) is None or sk.row(lvl, step + 1)[0] != rc or step >= _steps(sk, lvl): world.servant_remove(sv, died=True)
+        log.info("%s %s lv%d blew up %s -> %d hit", p.ch["name"], sk.file, lvl, sv.st["name"], n)
+    elif rc == 5100001:
+        if not p.__dict__.get("_totem_at") or time.monotonic() - p._totem_at > 1:
+            p._totem_at = time.monotonic(); CO.call_totem(world, p, a[0], *p.pos)
     elif fam == 5:
         world.summon_servant(p, a[0])
+    elif rc == 6100001:                                          # Devil's Promise: the last skill is ready again
+        p.skill_ready(getattr(p, "last_cast", 0)); play_effect(world, p, fx, *p.pos)
+    elif rc == 7000001:
+        p.add_status(a[3], a[5]); play_effect(world, p, fx, *p.pos)
+    elif rc == 7000002:                                          # Shadow Catch
+        play_effect(world, p, fx, *p.pos)
+        for q in world.players_on(p.ch["map"]):
+            if CO.hidden(q) and not PA.same(p, q) and p.dist(*q.pos) <= a[0] / TILE: CO.reveal(q)
+    elif rc in (7000003, 7000004):                               # sleep
+        wide = rc == 7000004
+        x, y = (target.x, target.y) if target else tgt_pc.pos if foe() else (cx, cy)
+        vic = [m for m in list(mp.monsters.values()) if not m.dead and not m.team and _in_radius(m.x, m.y, x, y, a[0] / TILE)] + enemies(world, p, x, y, a[0] / TILE, tgt) \
+            if wide else [v for v in (target, foe()) if v]
+        play_effect(world, p, fx, x, y)
+        n = 0
+        for v in vic:
+            if a[4] and CO.put(world, p, v, a[4], a[5], a[3]): CO.slept(v, a[4]); n += 1
+        log.info("%s %s lv%d rc %d -> %d asleep", p.ch["name"], sk.file, lvl, rc, n)
+    elif rc in CO.CLEANSE:
+        wake, free = CO.CLEANSE[rc]
+        who = PA.near(world, p, p.pos[0], p.pos[1], a[0] / TILE) if rc == 7000008 else [tgt_pc if tgt_pc and not foe() else p]
+        for q in who:
+            play_effect(world, p, fx, *q.pos)
+            if random.randint(1, 100) <= max(1, a[1]): CO.cleanse(world, q, (a[4],), max(1, a[5]), wake, free)
 
 
-def _player_hit(world, p, tgt, add, reach):
-    tp = world.players.get(tgt) if tgt else None
-    if not tp or tp is p:
-        return 0
-    world.player_attack(p, tgt, reach=reach, add=add)
-    return 1
+def _steps(sk, lvl):
+    """the last combo step of a level that has a result"""
+    lv = sk.levels.get(lvl, {}); n = max(1, (lv.get("end") or lv.get("combo", 1)) - lv.get("combo", 1) + 1)
+    return max((s for s in range(1, n + 1) if sk.row(lvl, s)), default=1)
 
 
-def _allies(world, p, radius):
-    """The caster, plus party members on the same map within radius (tiles)."""
-    out = [p]
-    party = getattr(p, "party", None)
-    members = getattr(party, "members", None) or []
-    for s in members:
-        if s is not p and s.ch and s.ch["map"] == p.ch["map"] and radius and \
-                _in_radius(s.pos[0], s.pos[1], p.pos[0], p.pos[1], radius):
-            out.append(s)
-    return out
+def _heal(world, p, sk, sub, a, fx, tgt_pc):
+    """2 000 0xx: (Arg1 or, for the party ones, Arg2) + spirit x the next argument / 100 (A9 HP.cpp, PartyHP.cpp)."""
+    friend = tgt_pc if tgt_pc and not enemies(world, p, tgt_pc.pos[0], tgt_pc.pos[1], 1, tgt_pc.ch["id"]) else None
+    spr = p.stat("spr") if hasattr(p, "stat") else 0
+    if sub == 301:
+        if friend and friend.dead: friend.offer_revive(p, sk)
+        elif friend is None or not friend.dead: p.sys_msg("Choose a fallen player first.")
+        return
+    if sub in (401, 402):
+        who = PA.near(world, p, p.pos[0], p.pos[1], a[0] / TILE) if sub == 402 else [friend or p]
+        amt = (a[1] + spr * a[2] // 100) if sub == 402 else a[0] + spr * a[1] // 100
+        for q in who:
+            q.shield_heal(amt); play_effect(world, p, fx, *q.pos)
+        return
+    if sub == 201: who, amt = PA.near(world, p, p.pos[0], p.pos[1], a[0] / TILE), a[1] + spr * a[2] // 100
+    else: who, amt = [friend if sub == 1 and friend else p], a[0] + spr * a[1] // 100
+    for q in who:
+        if q.dead: continue
+        CO.heal(q, amt); q.send_points(); play_effect(world, p, fx, *q.pos)
+    log.info("%s %s heals %d", p.ch["name"], sk.file, amt)
+
+
+def _status(world, p, sk, rc, a, fx, target, tgt_pc, foe, cx, cy, tgt):
+    sub = rc % 1000000; mp = world.map(p.ch["map"])
+    if sub == 3:
+        if random.randint(1, 100) <= max(1, a[0]):
+            p.add_status(a[1], a[2]); play_effect(world, p, fx, *p.pos)
+    elif sub == 101:
+        play_effect(world, p, fx, *p.pos)
+        for s in PA.near(world, p, p.pos[0], p.pos[1], a[0] / TILE):
+            s.add_status(a[2], a[3])
+    elif sub == 2:
+        # on the one aimed at: harmful ones on enemies, helpful ones on friends (Healing Moss, Revive's recovery) or oneself
+        good = not CO.harms(a[1]); v = (tgt_pc if tgt_pc and not foe else p) if good else target or foe
+        if v is None: return
+        if good:
+            if random.randint(1, 100) <= max(1, a[0]): v.add_status(a[1], a[2]); play_effect(world, p, fx, *v.pos)
+        elif CO.put(world, p, v, a[1], a[2], a[0]): play_effect(world, p, fx, *((v.x, v.y) if v is target else v.pos))
+    elif sub in (103, 201, 202):
+        x, y = (target.x, target.y) if target else tgt_pc.pos if foe else (cx, cy)
+        r = max(1.5, a[0] / TILE)
+        if not a[2] or not a[3]: return                          # Fury of Rondow: a row without a status
+        if not CO.harms(a[2]):
+            for s in PA.near(world, p, p.pos[0], p.pos[1], r): s.add_status(a[2], a[3])
+            return
+        for m in list(mp.monsters.values()):
+            if not m.dead and not m.team and _in_radius(m.x, m.y, x, y, r): CO.put(world, p, m, a[2], a[3], a[1])
+        for q in enemies(world, p, x, y, r, tgt): CO.put(world, p, q, a[2], a[3], a[1])
+    elif sub == 5 and target:
+        for s in list(target.statuses): CO.drop_monster(world, target, s)
+    elif sub == 6:                                               # Trans-Up
+        TU.begin(p, a[1], a[2], a[0]); play_effect(world, p, fx, *p.pos)
+    elif 200001 <= sub <= 200004:
+        cast_spell(world, p, rc, a, fx)
+    elif sub == 500010:                                          # Recall: a party member comes to the caster, safe for 3 seconds
+        q = tgt_pc if tgt_pc and tgt_pc is not p and PA.same(p, tgt_pc) and not tgt_pc.dead else None
+        if not q: return p.sys_msg("Choose a member of your party first.")
+        w = random.uniform(0, 2 * math.pi); CO.place(world, q, p.pos[0] + 1.2 * math.cos(w), p.pos[1] + 1.2 * math.sin(w)); q.shelter = time.monotonic() + 3; play_effect(world, p, fx, *q.pos)
+    elif sub in (500021, 500022):                                # Charged Shock, Out of Sight
+        v = target or foe or (tgt_pc if sub == 500022 and tgt_pc is not p else None)
+        if v and not CO.held(p): CO.dash(world, p, v); play_effect(world, p, fx, *p.pos)
+
+
+# ---------- Aloken spells (A11) ----------
+# A "spell" is a charge buff: 42000yy puts spell.csv row Arg1 on the caster (01 attack spell, 03 defence spell) or on
+# the caster and the party within Arg3 (02 / 04).  Each landed hit (attack spells) or each hit taken (defence spells)
+# then has RATE % to fire it, COUNT times.  What fires is the row's RESULTCODE:
+#   4500001  normal-attack damage to the monsters within DES (1/128 tiles) of the target (Increase Range)
+#   4500002  STATUSINDEX for STATUSTIME ms on the caster (TARGETTYPE 1) or on the target (0) (Rebellion Sword: attack
+#            +11 %, Weaken Resistance: target resistances down)
+#   4500004  STATUSINDEX for STATUSTIME ms on the defender (Decrease Damage: damage taken -15 %)
+_spells = None
+
+
+def spells():
+    """server/data/a11_spell.csv (A11 share/article/spell.csv, copied there by tools/port_class.py)."""
+    global _spells
+    if _spells is None:
+        import csv, os
+        _spells = {}
+        p = os.path.join(os.path.dirname(__file__), "..", "data", "a11_spell.csv")
+        if os.path.exists(p):
+            rows = list(csv.reader(open(p, encoding="cp949", errors="replace")))
+            h = [c.strip().upper() for c in rows[0]]
+            for r in rows[1:]:
+                if not r or not r[0].strip().isdigit():
+                    continue
+                d = {k: int(v) if v.strip().lstrip("-").isdigit() else 0 for k, v in zip(h, r)}
+                _spells[d["INDEX"]] = dict(status=d["STATUSINDEX"], count=max(1, d["COUNT"]), rate=d["RATE"],
+                                           des=d["DES"], rc=d["RESULTCODE"], ms=d["STATUSTIME"],
+                                           target=d["TARGETTYPE"],
+                                           pcfx=(d["PCEFFECTID"], d["PCSCENEID"], d["PCEFFECTTIME"]),
+                                           monfx=(d["MONSTEREFFECTID"], d["MONSTERSCENEID"], d["MONSTEREFFECTTIME"]))
+    return _spells
+
+
+def cast_spell(world, p, rc, a, fx):
+    row = spells().get(a[0])
+    if not row:
+        log.warning("%s: spell row %d missing (server/data/a11_spell.csv)", p.ch["name"], a[0])
+        return
+    sub = rc % 1000000
+    slot = "spell_def" if sub in (200003, 200004) else "spell_off"
+    who = PA.near(world, p, p.pos[0], p.pos[1], a[2] / TILE) if sub in (200002, 200004) else [p]
+    for s in who:
+        s.__dict__[slot] = {"row": row, "left": row["count"], "idx": a[0]}
+        play_effect(world, p, fx, *s.pos)
+    log.info("%s spell %d (%s, %d%% x%d) on %s", p.ch["name"], a[0], slot, row["rate"], row["count"],
+             ", ".join(s.ch["name"] for s in who))
+
+
+def _spell_fire(p, slot):
+    sp = p.__dict__.get(slot)
+    if not sp or random.uniform(0, 100) > sp["row"]["rate"] + (p.mod("SPELL_ADD_RATE") / 10.0 if hasattr(p, "mod") else 0):      # Self Bless +1.1 %
+        return None
+    sp["left"] -= 1
+    if sp["left"] <= 0:
+        p.__dict__.pop(slot, None)
+    return sp["row"]
+
+
+def spell_on_hit(world, p, mp, m):
+    """After a hit of p on monster m lands: an attack spell may fire."""
+    if p.__dict__.get("_in_spell"):
+        return
+    row = _spell_fire(p, "spell_off")
+    if not row:
+        return
+    p.__dict__["_in_spell"] = True
+    try:
+        if row["rc"] == 4500001:
+            r = max(1.5, row["des"] / TILE)
+            n = 0
+            for o in list(mp.monsters.values()):
+                if o is not m and not o.dead and _in_radius(o.x, o.y, m.x, m.y, r):
+                    world._attack_monster(p, mp, o, False, 1.0, 99)
+                    n += 1
+            play_effect(world, p, row["pcfx"], m.x, m.y)
+            log.info("%s spell fired: %d hit round the target", p.ch["name"], n)
+        elif row["rc"] == 4500002 and row["status"]:
+            if row["target"] == 1:
+                p.add_status(row["status"], row["ms"] or 5000)
+                play_effect(world, p, row["pcfx"], *p.pos)
+            elif not m.dead:
+                CO.put(world, p, m, row["status"], row["ms"] or 5000)
+                play_effect(world, p, row["monfx"] if row["monfx"][0] else row["pcfx"], m.x, m.y)
+            log.info("%s spell fired: status %d", p.ch["name"], row["status"])
+    finally:
+        p.__dict__["_in_spell"] = False
+
+
+def spell_on_hurt(world, p):
+    """After p takes a monster hit: a defence spell may fire."""
+    row = _spell_fire(p, "spell_def")
+    if row and row["status"]:
+        p.add_status(row["status"], row["ms"] or 5000)
+        play_effect(world, p, row["pcfx"], *p.pos)
+        log.info("%s defence spell fired: status %d", p.ch["name"], row["status"])

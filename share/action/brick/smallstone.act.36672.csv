@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36672,,,,,,,,,,,,,
+Skeleton,Brick\eg_mainstone_small.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\eg_mainstone_small\eg_mainstone_small.anim,1,1,4,0,0,0,0,0,0,25,0
+0,CLOSEBRICK,0,Brick\eg_mainstone_small\eg_mainstone_small.anim,1,1,4,0,0,0,0,0,0,25,0
+0,DEAD,0,Brick\eg_mainstone_small\eg_mainstone_small_die.anim,1,1,4,0,0,0,0,0,0,26,0

@@ -9,8 +9,8 @@ PCClassFlag,SEG
 Target,1 4
 AvailFlag,1
 IconIndex,864
-IconPosX,2
-IconPosY,5
+IconPosX,1
+IconPosY,4
 IconTabIndex,3
 Description,블러드 윕\ 특정지역을 저주로 오염시켜 10초 동안 매초마다.\지역안에 있는 적에게 피해를 입힌다.(저주공격)
 ActionType,PREPARE

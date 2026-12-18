@@ -9,8 +9,8 @@ PCClassFlag,SWD
 Target,4
 AvailFlag,1
 IconIndex,42
-IconPosX,2
-IconPosY,1
+IconPosX,1
+IconPosY,0
 IconTabIndex,1
 Description,엑스 계열\ 적을 일직선으로 2회 찍어 내리는 잔인한 기술이다.
 ActionType,PREPARE

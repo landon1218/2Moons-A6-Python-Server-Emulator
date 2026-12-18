@@ -795,7 +795,7 @@ more powerful.
 code 1
 {
 To use the Argate system to fortify your equipment, you will need the
-item to fortify plus an Argate and some DIL¡¦ at  minumum.
+item to fortify plus an Argate and some DIL... at  minumum.
 }
 
 code 2

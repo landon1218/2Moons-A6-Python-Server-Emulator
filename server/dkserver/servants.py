@@ -110,7 +110,7 @@ class Servant:
     def evade_chance(self):
         return 0.03
 
-    def add_status(self, sid, ms):
+    def add_status(self, sid, ms, opts=None):
         pass
 
     def die(self):

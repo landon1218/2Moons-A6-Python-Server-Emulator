@@ -1,0 +1,8 @@
+Creature,BRICK,,,,,,,,,,,,,
+Index,36760,,,,,,,,,,,,,
+Skeleton,Brick\brick_80.skel,,,,,,,,,,,,,
+
+Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
+0,OPENBRICK,0,Brick\brick_80.anim,1,1,2,0,0,0,0,0,0,0,0
+0,CLOSEBRICK,0,Brick\brick_80.anim,1,1,2,0,0,0,0,0,0,112,0
+0,DEAD,0,Brick\brick_80.anim,1,1,2,0,0,0,0,0,0,0,0
