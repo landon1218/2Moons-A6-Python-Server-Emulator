@@ -27,9 +27,11 @@ DEFAULTS = {
     "option_count": [70.0, 22.0, 7.0, 1.0],      # weights of 1, 2 (Magic), 3 (Noble), 4 (Divine Noble) options
     "socket_count": [75.0, 18.0, 5.0, 2.0],      # weights of 1..4 sockets (cut to what the item allows)
     "variants": {"copper": 1.5, "silver": 2.0, "gold": 3.0},     # chances x this for elite monsters
-    "variant_chance": 5.0,          # % of monster spawns that are a variant (elite, elemental, giant ...)
+    "variant_chance": 3.5,          # % of monster spawns that are a variant (elite, elemental, giant ...)
     "elite_gear": {"copper": 20.0, "silver": 30.0, "gold": 45.0},    # % per piece of fortified gear an elite drops
     "elite_plus2": {"copper": 10.0, "silver": 25.0, "gold": 50.0},   # % of those pieces that are +2 instead of +1
+    "elite_stones": {"copper": 40.0, "silver": 35.0, "gold": 30.0},  # % per Argate / Mavric on copper/silver/gold elites
+    "variant_gem_chance": 65.0,     # % chance elemental / tiny / giant variants drop a level-scaled socket stone
     "monsters": {},                 # "monster index": {any of the three chances} instead of the values above
 }
 _cache = (None, None)
@@ -51,7 +53,7 @@ def clean(cfg):
             raise ValueError("%s: must be 0..%g" % (what, hi))
         return v
 
-    out = {k: num(cfg.get(k, DEFAULTS[k]), k, 100) for k in CHANCES + ("variant_chance",)}
+    out = {k: num(cfg.get(k, DEFAULTS[k]), k, 100) for k in CHANCES + ("variant_chance", "variant_gem_chance")}
     for k in ("option_count", "socket_count"):
         w = cfg.get(k, DEFAULTS[k])
         if not isinstance(w, (list, tuple)) or len(w) != 4:
@@ -59,7 +61,7 @@ def clean(cfg):
         out[k] = [num(x, k, 1e6) for x in w]
         if sum(out[k]) <= 0:
             raise ValueError("%s: at least one weight must be above 0" % k)
-    for k, hi in (("variants", 1000), ("elite_gear", 100), ("elite_plus2", 100)):
+    for k, hi in (("variants", 1000), ("elite_gear", 100), ("elite_plus2", 100), ("elite_stones", 100)):
         d = cfg.get(k, DEFAULTS[k])
         if not isinstance(d, dict):
             raise ValueError("%s: expected an object" % k)

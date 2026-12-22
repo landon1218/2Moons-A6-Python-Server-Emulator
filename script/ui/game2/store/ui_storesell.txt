@@ -1,0 +1,1475 @@
+<window>
+name storesell
+enable true
+visible true
+layer 110
+rect 210 140 830 580
+titlerect 0 0 600 20
+<panel>
+id pan_bg
+enable true
+visible true
+layer 1
+rect 0 0 620 440
+<image>
+key none
+screen StorePurchase
+index 1
+</image>
+</panel>
+<panel>
+id pan_ground
+enable true
+visible true
+layer 0
+intersect false
+rect 3 20 617 436
+<image>
+key none
+screen common
+index 1
+color E8080A10
+</image>
+</panel>
+<panel>
+id pan_foot
+enable true
+visible true
+layer 2
+intersect false
+rect 6 343 608 90
+<image>
+key none
+screen common
+index 1
+color FF10131C
+</image>
+</panel>
+<label>
+id lbl_title
+enable true
+visible true
+align center
+layer 60
+rect 20 3 580 16
+<title>
+color ffffd700
+fontIndex 4
+text Auction House - Sell / My Listings
+</title>
+</label>
+<button>
+id btn_exit
+enable true
+visible true
+layer 100
+rect 603 3 13 13
+<image>
+key none
+screen etc_01
+index 3
+</image>
+<image>
+key over
+screen etc_01
+index 4
+</image>
+<image>
+key down
+screen etc_01
+index 5
+</image>
+</button>
+<label>
+id lbl_bag_title
+enable true
+visible true
+align left
+layer 60
+rect 16 28 240 16
+<title>
+color ffffff88
+fontIndex 4
+text Your Inventory (Click to select)
+</title>
+</label>
+<label>
+id lbl_my_title
+enable true
+visible true
+align left
+layer 60
+rect 316 28 280 16
+<title>
+color ff88ddff
+fontIndex 4
+text My Active Listings (0/20)
+</title>
+</label>
+<button>
+id bag_00
+enable true
+visible false
+layer 100
+rect 14 50 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_01
+enable true
+visible false
+layer 100
+rect 14 72 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_02
+enable true
+visible false
+layer 100
+rect 14 94 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_03
+enable true
+visible false
+layer 100
+rect 14 116 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_04
+enable true
+visible false
+layer 100
+rect 14 138 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_05
+enable true
+visible false
+layer 100
+rect 14 160 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_06
+enable true
+visible false
+layer 100
+rect 14 182 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_07
+enable true
+visible false
+layer 100
+rect 14 204 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_08
+enable true
+visible false
+layer 100
+rect 14 226 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_09
+enable true
+visible false
+layer 100
+rect 14 248 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_10
+enable true
+visible false
+layer 100
+rect 14 270 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_11
+enable true
+visible false
+layer 100
+rect 14 292 226 20
+sound 1
+<image>
+key none
+screen common
+index 1
+color 99181c26
+</image>
+<image>
+key over
+screen common
+index 1
+color CC2d3748
+</image>
+<image>
+key check
+screen common
+index 1
+color DD4a3c10
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+</title>
+<title>
+state over
+color ffffee88
+fontIndex 2
+position 6 3
+</title>
+<title>
+state check
+color ffffd700
+fontIndex 2
+position 6 3
+</title>
+</button>
+<button>
+id bag_prev
+enable true
+visible true
+layer 100
+rect 14 318 48 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC2a3040
+</image>
+<image>
+key over
+screen common
+index 1
+color EE3b4866
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 4 3
+text < Prev
+</title>
+</button>
+<button>
+id bag_next
+enable true
+visible true
+layer 100
+rect 118 318 48 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC2a3040
+</image>
+<image>
+key over
+screen common
+index 1
+color EE3b4866
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 4 3
+text Next >
+</title>
+</button>
+<button>
+id btn_bag_refresh
+enable true
+visible true
+layer 100
+rect 172 318 66 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC2a3040
+</image>
+<image>
+key over
+screen common
+index 1
+color EE3b4866
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 4 3
+text Refresh
+</title>
+</button>
+<label>
+id lbl_bag_page
+enable true
+visible true
+align center
+layer 60
+rect 64 320 52 16
+<title>
+color ffffffff
+fontIndex 2
+text 1/1
+</title>
+</label>
+<label>
+id my_name_00
+enable true
+visible false
+align left
+layer 60
+rect 254 52 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_00
+enable true
+visible false
+align right
+layer 60
+rect 468 52 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_00
+enable true
+visible false
+layer 100
+rect 554 50 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_01
+enable true
+visible false
+align left
+layer 60
+rect 254 74 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_01
+enable true
+visible false
+align right
+layer 60
+rect 468 74 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_01
+enable true
+visible false
+layer 100
+rect 554 72 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_02
+enable true
+visible false
+align left
+layer 60
+rect 254 96 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_02
+enable true
+visible false
+align right
+layer 60
+rect 468 96 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_02
+enable true
+visible false
+layer 100
+rect 554 94 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_03
+enable true
+visible false
+align left
+layer 60
+rect 254 118 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_03
+enable true
+visible false
+align right
+layer 60
+rect 468 118 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_03
+enable true
+visible false
+layer 100
+rect 554 116 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_04
+enable true
+visible false
+align left
+layer 60
+rect 254 140 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_04
+enable true
+visible false
+align right
+layer 60
+rect 468 140 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_04
+enable true
+visible false
+layer 100
+rect 554 138 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_05
+enable true
+visible false
+align left
+layer 60
+rect 254 162 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_05
+enable true
+visible false
+align right
+layer 60
+rect 468 162 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_05
+enable true
+visible false
+layer 100
+rect 554 160 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_06
+enable true
+visible false
+align left
+layer 60
+rect 254 184 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_06
+enable true
+visible false
+align right
+layer 60
+rect 468 184 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_06
+enable true
+visible false
+layer 100
+rect 554 182 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_07
+enable true
+visible false
+align left
+layer 60
+rect 254 206 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_07
+enable true
+visible false
+align right
+layer 60
+rect 468 206 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_07
+enable true
+visible false
+layer 100
+rect 554 204 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_08
+enable true
+visible false
+align left
+layer 60
+rect 254 228 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_08
+enable true
+visible false
+align right
+layer 60
+rect 468 228 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_08
+enable true
+visible false
+layer 100
+rect 554 226 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_09
+enable true
+visible false
+align left
+layer 60
+rect 254 250 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_09
+enable true
+visible false
+align right
+layer 60
+rect 468 250 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_09
+enable true
+visible false
+layer 100
+rect 554 248 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_10
+enable true
+visible false
+align left
+layer 60
+rect 254 272 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_10
+enable true
+visible false
+align right
+layer 60
+rect 468 272 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_10
+enable true
+visible false
+layer 100
+rect 554 270 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id my_name_11
+enable true
+visible false
+align left
+layer 60
+rect 254 294 212 18
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id my_cost_11
+enable true
+visible false
+align right
+layer 60
+rect 468 294 80 18
+<title>
+color ffffd700
+fontIndex 2
+</title>
+</label>
+<button>
+id my_cancel_11
+enable true
+visible false
+layer 100
+rect 554 292 52 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC552222
+</image>
+<image>
+key over
+screen common
+index 1
+color EE883333
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 2
+position 6 3
+text Cancel
+</title>
+</button>
+<label>
+id lbl_sel_title
+enable true
+visible true
+align left
+layer 60
+rect 16 352 96 16
+<title>
+color ffcccccc
+fontIndex 4
+text Selected Item:
+</title>
+</label>
+<label>
+id lbl_sel_name
+enable true
+visible true
+align left
+layer 60
+rect 116 352 480 16
+<title>
+color ffffd700
+fontIndex 4
+text (None selected)
+</title>
+</label>
+<label>
+id lbl_price_title
+enable true
+visible true
+align left
+layer 60
+rect 16 378 88 18
+<title>
+color ffffffff
+fontIndex 4
+text Price (DIL):
+</title>
+</label>
+<panel>
+id pan_price_bg
+enable true
+visible true
+layer 50
+rect 110 375 170 22
+<image>
+key none
+screen common
+index 1
+color FF2A3244
+</image>
+</panel>
+<edit>
+id edit_price
+enable true
+visible true
+layer 100
+rect 116 379 158 16
+maxlength 10
+font_type 2
+input_type 1
+align 0
+color ffffffff
+multiline false
+</edit>
+<button>
+id btn_list
+enable true
+visible true
+layer 100
+rect 292 375 110 22
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC1f5c2e
+</image>
+<image>
+key over
+screen common
+index 1
+color EE2b7d3f
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 18 4
+text List for Sale
+</title>
+</button>
+<button>
+id btn_close
+enable true
+visible true
+layer 100
+rect 514 375 92 22
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC2a3040
+</image>
+<image>
+key over
+screen common
+index 1
+color EE3b4866
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 26 4
+text Close
+</title>
+</button>
+<label>
+id lbl_sell_status
+enable true
+visible true
+align left
+layer 60
+rect 16 408 588 18
+<title>
+color ff88ff88
+fontIndex 2
+text Select an item from your bag, enter a DIL price, and click List for Sale.
+</title>
+</label>
+</window>

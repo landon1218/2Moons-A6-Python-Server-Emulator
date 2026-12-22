@@ -58,6 +58,12 @@ charity."
 <color=00ff00>Vicious Summoner: Nobleocre Helmet</color>
 <color=00ff00>Segnale: Mustang Helmet</color>
 <color=00ff00>Bagi Warrior: Oxhorn Helmet</color>
+<color=00ff00>Aloken: Canna Helmet</color>
+<color=00ff00>Dragon Knight: Iszen Helmet</color>
+<color=00ff00>Black Wizard: Frentinol Helmet</color>
+<color=00ff00>Concerra: Echos Helmet</color>
+<color=00ff00>Segeuriper: Orichalcum Helmet</color>
+<color=00ff00>Half Bagi: Nasrijel Helmet</color>
 }
 
 code 13
@@ -597,6 +603,12 @@ Go to <color=fdb602>Asray</color> in <color=fdb602>Denebe</color>, and get Jacks
 <color=00ff00>Vicious Summoner: Bianca Helmet</color>
 <color=00ff00>Segnale: Nobles Helmet</color>
 <color=00ff00>Bagi Warrior: Lumen Helmet</color>
+<color=00ff00>Aloken: Chaprin Helmet</color>
+<color=00ff00>Dragon Knight: Iszen Helmet</color>
+<color=00ff00>Black Wizard: Frentinol Helmet</color>
+<color=00ff00>Concerra: Echos Helmet</color>
+<color=00ff00>Segeuriper: Orichalcum Helmet</color>
+<color=00ff00>Half Bagi: Nasrijel Helmet</color>
 }
 
 code 13
@@ -758,6 +770,12 @@ Go to <color=fdb602>Asray</color> in <color=fdb602>Denebe</color>, and get Jacks
 <color=00ff00>Vicious Summoner: Bianca Helmet</color>
 <color=00ff00>Segnale: Nobles Helmet</color>
 <color=00ff00>Bagi Warrior: Lumen Helmet</color>
+<color=00ff00>Aloken: Chaprin Helmet</color>
+<color=00ff00>Dragon Knight: Iszen Helmet</color>
+<color=00ff00>Black Wizard: Frentinol Helmet</color>
+<color=00ff00>Concerra: Echos Helmet</color>
+<color=00ff00>Segeuriper: Orichalcum Helmet</color>
+<color=00ff00>Half Bagi: Nasrijel Helmet</color>
 }
 
 code 13

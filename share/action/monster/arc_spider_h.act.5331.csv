@@ -6,7 +6,7 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,STAND,0,Monster\arc_spider\arc_spider_stand.anim,1,1,2.5,0,0,0,0,0,0,939,0
 0,STAND,1,Monster\arc_spider\arc_spider_cstand.anim,1,1,1,0,0,0,0,0,0,0,0
 0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
-0,MOVE,0,Monster\arc_spider\arc_spider_walk.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\arc_spider\arc_spider_run.anim,1,1,1,0,0,0,0,0,0,0,0
 0,MOVE,1,Monster\arc_spider\arc_spider_run.anim,1,1,1,0,0,0,0,0,0,0,0
 0,ATTACK,10,Monster\arc_spider\arc_spider_att01.anim,4,1,1.3,0,0,0.44,0,1,0,940,0
 0,ATTACK,1,Monster\arc_spider\arc_spider_att02.anim,4,1,1.2,0,0,0.44,0,1,0,941,0

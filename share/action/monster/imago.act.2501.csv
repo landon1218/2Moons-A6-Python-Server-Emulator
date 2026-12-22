@@ -26,3 +26,8 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,SM_DEAD,0,Monster\imago\imago_die.anim,4,1,1.8,0,0,0.1,1,0,0,196,0
 0,GUARDING,0,monster\imago\imago_guard1.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,GUARDING,1,monster\imago\imago_guard2.anim,10,1,0.5,0,0,0,0,0,0,0,0
+0,STAND,0,Monster\imago\imago_stand.anim,1,1,4,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\imago\imago_cstand.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\imago\imago_walk.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\imago\imago_run.anim,1,1,1,0,0,0,0,0,0,0,0
+0,DEAD,0,Monster\imago\imago_die.anim,4,1,1.8,0,0,0.1,1,0,0,196,0

@@ -2,7 +2,8 @@
  "option_chance": 12.0,
  "socket_chance": 6.0,
  "both_chance": 0.8,
- "variant_chance": 5.0,
+ "variant_chance": 3.5,
+ "variant_gem_chance": 65.0,
  "option_count": [
   70.0,
   22.0,
@@ -29,6 +30,11 @@
   "copper": 10.0,
   "silver": 25.0,
   "gold": 50.0
+ },
+ "elite_stones": {
+  "copper": 40.0,
+  "silver": 35.0,
+  "gold": 30.0
  },
  "monsters": {}
 }

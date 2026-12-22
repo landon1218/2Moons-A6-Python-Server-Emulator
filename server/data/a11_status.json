@@ -14610,6 +14610,10 @@
 [
 "DEFENSE_MUL",
 6
+],
+[
+"AI_PROVOKE",
+4
 ]
 ]
 },
@@ -14620,6 +14624,10 @@
 [
 "DEFENSE_MUL",
 8
+],
+[
+"AI_PROVOKE",
+5
 ]
 ]
 },
@@ -14630,6 +14638,10 @@
 [
 "DEFENSE_MUL",
 10
+],
+[
+"AI_PROVOKE",
+6
 ]
 ]
 },
@@ -36443,6 +36455,66 @@
 ]
 ]
 },
+"5650": {
+"desc": "Addiction\\Constant HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_DECREASE_ADD",
+46500
+]
+]
+},
+"5651": {
+"desc": "Addiction\\Constant HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_DECREASE_ADD",
+49000
+]
+]
+},
+"5652": {
+"desc": "Addiction\\Constant HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_DECREASE_ADD",
+51500
+]
+]
+},
+"5653": {
+"desc": "Addiction\\Constant HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_DECREASE_ADD",
+54000
+]
+]
+},
+"5654": {
+"desc": "Addiction\\Constant HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_DECREASE_ADD",
+56500
+]
+]
+},
+"5655": {
+"desc": "Addiction\\Constant HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_DECREASE_ADD",
+59000
+]
+]
+},
 "567": {
 "desc": "Reinforce\\Increase in Accuracy\\Increased Critical Rate\\Increase in Attack",
 "group": 102,
@@ -36469,6 +36541,138 @@
 ]
 ]
 },
+"5670": {
+"desc": "Destruction\\Decrease in Defense\\Movement Interrupt",
+"group": 115,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-100
+],
+[
+"SPEED_ATTACK_MUL",
+-100
+],
+[
+"DEFENSE_MUL",
+-60
+],
+[
+"PC_DAMAGE_ARMOR_MUL",
+-60
+]
+]
+},
+"5671": {
+"desc": "Destruction\\Decrease in Defense\\Movement Interrupt",
+"group": 115,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-100
+],
+[
+"SPEED_ATTACK_MUL",
+-100
+],
+[
+"DEFENSE_MUL",
+-65
+],
+[
+"PC_DAMAGE_ARMOR_MUL",
+-65
+]
+]
+},
+"5672": {
+"desc": "Destruction\\Decrease in Defense\\Movement Interrupt",
+"group": 115,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-100
+],
+[
+"SPEED_ATTACK_MUL",
+-100
+],
+[
+"DEFENSE_MUL",
+-70
+],
+[
+"PC_DAMAGE_ARMOR_MUL",
+-70
+]
+]
+},
+"5673": {
+"desc": "Destruction\\Decrease in Defense\\Movement Interrupt",
+"group": 115,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-100
+],
+[
+"SPEED_ATTACK_MUL",
+-100
+],
+[
+"DEFENSE_MUL",
+-75
+],
+[
+"PC_DAMAGE_ARMOR_MUL",
+-75
+]
+]
+},
+"5674": {
+"desc": "Destruction\\Decrease in Defense\\Movement Interrupt",
+"group": 115,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-100
+],
+[
+"SPEED_ATTACK_MUL",
+-100
+],
+[
+"DEFENSE_MUL",
+-80
+],
+[
+"PC_DAMAGE_ARMOR_MUL",
+-80
+]
+]
+},
+"5675": {
+"desc": "Destruction\\Decrease in Defense\\Movement Interrupt",
+"group": 115,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-100
+],
+[
+"SPEED_ATTACK_MUL",
+-100
+],
+[
+"DEFENSE_MUL",
+-85
+],
+[
+"PC_DAMAGE_ARMOR_MUL",
+-85
+]
+]
+},
 "569": {
 "desc": "Reinforce\\Increase in Accuracy\\Increased Critical Rate\\Increase in Attack",
 "group": 102,
@@ -36492,6 +36696,366 @@
 [
 "RANGE_DAMAGE_RANGECAL_MUL",
 9
+]
+]
+},
+"5701": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-20
+]
+]
+},
+"5702": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-50
+]
+]
+},
+"5703": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-80
+]
+]
+},
+"5704": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-110
+]
+]
+},
+"5705": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-140
+]
+]
+},
+"5706": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-170
+]
+]
+},
+"5707": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-200
+]
+]
+},
+"5708": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-230
+]
+]
+},
+"5709": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-260
+]
+]
+},
+"5710": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-290
+]
+]
+},
+"5711": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-320
+]
+]
+},
+"5712": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-350
+]
+]
+},
+"5713": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-380
+]
+]
+},
+"5714": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-410
+]
+]
+},
+"5715": {
+"desc": "Poison\\Decrease all elemental resistances",
+"group": 113,
+"opts": [
+[
+"RESIST_ALL_ADD",
+-440
+]
+]
+},
+"5721": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-5
+]
+]
+},
+"5722": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-7
+]
+]
+},
+"5723": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-9
+]
+]
+},
+"5724": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-11
+]
+]
+},
+"5725": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-13
+]
+]
+},
+"5726": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5727": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5728": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5729": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5730": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5731": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5732": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5733": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5734": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5735": {
+"desc": "Freeze\\Decrease Ice damage",
+"group": 111,
+"opts": [
+[
+"DAMAGERATE_ICE_ADD",
+-15
+]
+]
+},
+"5741": {
+"desc": "Addiction\\Max HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_MAX_MUL",
+-10
+]
+]
+},
+"5742": {
+"desc": "Addiction\\Max HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_MAX_MUL",
+-10
+]
+]
+},
+"5743": {
+"desc": "Addiction\\Max HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_MAX_MUL",
+-10
+]
+]
+},
+"5744": {
+"desc": "Addiction\\Max HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_MAX_MUL",
+-10
+]
+]
+},
+"5745": {
+"desc": "Addiction\\Max HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_MAX_MUL",
+-10
+]
+]
+},
+"5746": {
+"desc": "Addiction\\Max HP Decrease",
+"group": 113,
+"opts": [
+[
+"HP_MAX_MUL",
+-10
 ]
 ]
 },
@@ -38023,6 +38587,98 @@
 ]
 ]
 },
+"6214": {
+"desc": "Weaken\\Decrease all Attack Powers",
+"group": 109,
+"opts": [
+[
+"DAMAGE_PHYSICAL_MUL",
+-150
+],
+[
+"DAMAGE_MAGICAL_MUL",
+-150
+],
+[
+"RANGE_DAMAGE_RANGECAL_MUL",
+-150
+]
+]
+},
+"6215": {
+"desc": "Weaken\\Decrease Long-ranged Attack Power",
+"group": 109,
+"opts": [
+[
+"RANGE_DAMAGE_RANGECAL_MUL",
+-90
+]
+]
+},
+"6216": {
+"desc": "Weaken\\Decrease Melee Attack Power",
+"group": 109,
+"opts": [
+[
+"DAMAGE_PHYSICAL_MUL",
+-90
+]
+]
+},
+"6217": {
+"desc": "Expel\\Immobilize\\Resist all types of damage",
+"group": 116,
+"opts": [
+[
+"ACTION_FINAL_RESET_STAND",
+1
+],
+[
+"ACTION_DISALLOW_ATTACK",
+1
+],
+[
+"ACTION_DISALLOW_ITEM",
+1
+],
+[
+"DAMAGERATE_DAMAGEHP_MUL",
+100
+],
+[
+"SKILL_USESKILL",
+1
+],
+[
+"ACTION_PURGE",
+1
+],
+[
+"RATING_ANTI_STATUS_ADD",
+100
+]
+]
+},
+"6218": {
+"desc": "Weaken\\Decrease healing effectiveness",
+"group": 109,
+"opts": [
+[
+"HP_FLUCTUATE_REDUCE_MUL",
+10
+]
+]
+},
+"6219": {
+"desc": "Bleed\\Increase skill's MP consumption",
+"group": 108,
+"opts": [
+[
+"MP_DECREASE_SPENDRESOURCE",
+-500
+]
+]
+},
 "6221": {
 "desc": "Strengthen\\Increase the Vitality stat",
 "group": 122,
@@ -38081,6 +38737,16 @@
 ]
 ]
 },
+"6224": {
+"desc": "Strengthen\\Resist Fire status effect",
+"group": 122,
+"opts": [
+[
+"STATUS_REGIST_FLAME",
+100
+]
+]
+},
 "6228": {
 "desc": "Recovery\\Recover HP continuously",
 "group": 121,
@@ -38106,6 +38772,20 @@
 [
 "RANGE_DAMAGE_RANGECAL_MUL",
 -150
+]
+]
+},
+"6230": {
+"desc": "Bleed\\Decrease HP/MP continuously",
+"group": 108,
+"opts": [
+[
+"HP_DECREASERATE_MUL",
+8
+],
+[
+"MP_DECREASERATE_MUL",
+8
 ]
 ]
 },
@@ -38201,6 +38881,46 @@
 [
 "HP_DECREASERATE_MUL",
 8
+]
+]
+},
+"6244": {
+"desc": "Protection\\Increase Physical Resistance",
+"group": 104,
+"opts": [
+[
+"RESIST_MELEE_ADD",
+70
+]
+]
+},
+"6245": {
+"desc": "Protection\\Increase Ice Resistance",
+"group": 104,
+"opts": [
+[
+"RESIST_ICE_ADD",
+70
+]
+]
+},
+"6246": {
+"desc": "Protection\\Increase Lightning Resistance",
+"group": 104,
+"opts": [
+[
+"RESIST_LIGHTNING_ADD",
+70
+]
+]
+},
+"6248": {
+"desc": "Protection\\Increase Curse Resistance",
+"group": 104,
+"opts": [
+[
+"RESIST_CURSE_ADD",
+70
 ]
 ]
 },
@@ -39355,6 +40075,16 @@
 ]
 ]
 },
+"6525": {
+"desc": "",
+"group": 102,
+"opts": [
+[
+"AI_PROVOKE",
+8
+]
+]
+},
 "653": {
 "desc": "Crisis\\Block the use of skills",
 "group": 118,
@@ -40097,6 +40827,41 @@
 ]
 ]
 },
+"7350": {
+"desc": "",
+"group": 102,
+"opts": [
+[
+"AI_PROVOKE",
+4
+]
+]
+},
+"7351": {
+"desc": "",
+"group": 102,
+"opts": [
+[
+"AI_PROVOKE",
+2
+]
+]
+},
+"7352": {
+"desc": "",
+"group": 102,
+"opts": [
+[
+"AI_PROVOKE",
+6
+]
+]
+},
+"7359": {
+"desc": "Fighting Schwyz\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
 "736": {
 "desc": "Shock\\Vitality Decrease",
 "group": 106,
@@ -40106,6 +40871,56 @@
 -200
 ]
 ]
+},
+"7360": {
+"desc": "Fighting Xyclophish Arkt\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7361": {
+"desc": "Fighting Lites K?nigin\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7362": {
+"desc": "Fighting King Big Squirmy\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7363": {
+"desc": "Fighting Gift Nimon\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7364": {
+"desc": "Fighting Drasen Ein\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7365": {
+"desc": "Fighting Drasen Zweii\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7366": {
+"desc": "Fighting Drasen Driete\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7367": {
+"desc": "Fighting Plammer Geist\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7368": {
+"desc": "Fighting Death Tarlos\u00a1\u00a6",
+"group": 125,
+"opts": []
+},
+"7369": {
+"desc": "Fighting Death Harold\u00a1\u00a6",
+"group": 125,
+"opts": []
 },
 "737": {
 "desc": "Shock\\Vitality Decrease",
@@ -40117,6 +40932,11 @@
 ]
 ]
 },
+"7371": {
+"desc": "It's hot...not?",
+"group": 125,
+"opts": []
+},
 "738": {
 "desc": "Shock\\Vitality Decrease",
 "group": 106,
@@ -40126,6 +40946,16 @@
 -240
 ]
 ]
+},
+"7381": {
+"desc": "Aftermath of the explosion",
+"group": 125,
+"opts": []
+},
+"7382": {
+"desc": "Bloody Darkness\\Darkness warps around the whole body.",
+"group": 125,
+"opts": []
 },
 "739": {
 "desc": "Shock\\Vitality Decrease",
@@ -40507,6 +41337,226 @@
 [
 "SKILL_USESKILL",
 1
+]
+]
+},
+"8121": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+8
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+1
+],
+[
+"SPEED_ATTACK_MUL",
+15
+],
+[
+"AI_PROVOKE",
+2
+]
+]
+},
+"8122": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+9
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+2
+],
+[
+"SPEED_ATTACK_MUL",
+16
+],
+[
+"AI_PROVOKE",
+3
+]
+]
+},
+"8123": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+11
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+3
+],
+[
+"SPEED_ATTACK_MUL",
+17
+],
+[
+"AI_PROVOKE",
+4
+]
+]
+},
+"8124": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+14
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+4
+],
+[
+"SPEED_ATTACK_MUL",
+18
+],
+[
+"AI_PROVOKE",
+5
+]
+]
+},
+"8125": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+18
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+5
+],
+[
+"SPEED_ATTACK_MUL",
+20
+],
+[
+"AI_PROVOKE",
+6
+]
+]
+},
+"8126": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+18
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+6
+],
+[
+"SPEED_ATTACK_MUL",
+20
+],
+[
+"AI_PROVOKE",
+6
+]
+]
+},
+"8127": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+18
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+7
+],
+[
+"SPEED_ATTACK_MUL",
+20
+],
+[
+"AI_PROVOKE",
+6
+]
+]
+},
+"8128": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+18
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+8
+],
+[
+"SPEED_ATTACK_MUL",
+20
+],
+[
+"AI_PROVOKE",
+6
+]
+]
+},
+"8129": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+18
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+9
+],
+[
+"SPEED_ATTACK_MUL",
+20
+],
+[
+"AI_PROVOKE",
+6
+]
+]
+},
+"8130": {
+"desc": "Increased Attack Speed / Increased Attack",
+"group": 102,
+"opts": [
+[
+"RATING_CRITICAL_ADD",
+18
+],
+[
+"DAMAGE_PHYSICAL_MUL",
+10
+],
+[
+"SPEED_ATTACK_MUL",
+20
+],
+[
+"AI_PROVOKE",
+6
 ]
 ]
 },
@@ -41263,6 +42313,50 @@
 [
 "KNIGHT_SPECIAL_MONSTER_TOLERANCE",
 13
+],
+[
+"AI_PROVOKE",
+6
+]
+]
+},
+"8422": {
+"desc": "",
+"group": 102,
+"opts": [
+[
+"AI_PROVOKE",
+7
+]
+]
+},
+"8423": {
+"desc": "",
+"group": 102,
+"opts": [
+[
+"AI_PROVOKE",
+8
+]
+]
+},
+"8424": {
+"desc": "",
+"group": 102,
+"opts": [
+[
+"AI_PROVOKE",
+9
+]
+]
+},
+"8425": {
+"desc": "",
+"group": 102,
+"opts": [
+[
+"AI_PROVOKE",
+10
 ]
 ]
 },

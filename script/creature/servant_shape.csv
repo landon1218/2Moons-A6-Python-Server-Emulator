@@ -60,3 +60,13 @@ index,name,mesh,tpack,effect,Lod
 59,pet105,Monster\rudolpooh.mesh,Monster\rudolpooh.tpack,0,FALSE
 60,pet106,Monster\frostwolf.mesh,Monster\frostwolf.tpack,0,FALSE
 61,pet_football_u,Monster\pet_football.mesh,Monster\pet_football.tpack,0,FALSE
+62,Erigol,Servant\ErigoL_1.mesh,Servant\ErigoL_1.tpack,0,FALSE
+63,Erigol2,Servant\Erigol_2.mesh,Servant\Erigol_2.tpack,0,FALSE
+64,Gigantes,Servant\Gigantes.mesh,Servant\Gigantes.tpack,0,FALSE
+65,Gigantes2,Servant\Gigantes_m.mesh,Servant\Gigantes_m.tpack,0,FALSE
+66,Arrogans,Servant\Arrogans_01.mesh,Servant\Arrogans_01.tpack,13,FALSE
+67,Arrogans2,Servant\Arrogans_02.mesh,Servant\Arrogans_02.tpack,14,FALSE
+68,Arrogans3,Servant\Arrogans_03.mesh,Servant\Arrogans_03.tpack,15,FALSE
+69,Paranoia,Servant\Paranoia_01.mesh,Servant\Paranoia_01.tpack,16,FALSE
+70,Paranoia2,Servant\Paranoia_02.mesh,Servant\Paranoia_02.tpack,17,FALSE
+71,Paranoia3,Servant\Paranoia_03.mesh,Servant\Paranoia_03.tpack,18,FALSE

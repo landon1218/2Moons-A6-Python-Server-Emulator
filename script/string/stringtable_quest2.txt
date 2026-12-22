@@ -348,6 +348,8 @@ Castor Cave</color>, and return to <color=fdb602>Delkador</color>.
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helm of the Firmament (Helion Deva)</color>
+<color=00ff00>Aloken: Cosmos Deva Helmet</color>
+<color=00ff00>Dragon Knight: Sizen Helmet</color>
 }
 
 code 13
@@ -869,6 +871,7 @@ Kill <color=fdb602>Mevshuta</color>, the Beast of Lies, in the <color=fdb602>sec
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helm of the Firmament (Sieze Deva)</color>
+<color=00ff00>Black Wizard: Ekun Helmet</color>
 }
 
 code 13
@@ -1130,6 +1133,7 @@ Kill <color=fdb602>Mevshuta</color>, the Beast of Lies, in the <color=fdb602>sec
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helm of the Firmament(Vanzer Deva)</color>
+<color=00ff00>Concerra: Geophile Helmet</color>
 }
 
 code 13
@@ -1388,6 +1392,7 @@ Kill <color=fdb602>Mevshuta</color>, the Beast of Lies, in the <color=fdb602>sec
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helmet of Firmament (Nunvice Deva)</color>
+<color=00ff00>Segeuriper: Anis Helmet</color>
 }
 
 code 13
@@ -1679,6 +1684,8 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helm of the Firmament (Juto Deva)</color>
+<color=00ff00>Aloken: Chaos Deva Helmet</color>
+<color=00ff00>Dragon Knight: Sizen Helmet</color>
 }
 
 code 13
@@ -2202,6 +2209,7 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helm of the Firmament (Parka Deva)</color>
+<color=00ff00>Black Wizard: Ekun Helmet</color>
 }
 
 code 13
@@ -2463,6 +2471,7 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helm of the Firmament (Arc Deva)</color>
+<color=00ff00>Concerra: Geophile Helmet</color>
 }
 
 code 13
@@ -2724,6 +2733,7 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helm of the Firmament (Seraphi Deva)</color>
+<color=00ff00>Segeuriper: Anis Helmet</color>
 }
 
 code 13

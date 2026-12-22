@@ -23,7 +23,7 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,DEFEAT,1,Monster\Raker\Raker_p2.anim,5,1,0.5,0,0,0,0,0,0,,
 0,DEFEAT,2,Monster\Raker\Raker_p3.anim,5,1,0.5,0,0,0,0,0,0,,
 0,DEFEAT,3,Monster\Raker\Raker_p4.anim,5,1,0.5,0,0,0,0,0,0,,
-0,DEAD,0,,4,1,1.7,0,0,0.1,1,0,0,,
+0,DEAD,0,Monster\Raker\Raker_stand.anim,4,1,1.7,0,0,0.1,1,0,0,,
 0,GUARDING,0,monster\Raker\Raker_blocking.anim,10,1,0.5,0,0,0,0,0,0,,
 0,GUARDING,1,monster\Raker\Raker_blocking.anim,10,1,0.5,0,0,0,0,0,0,,
 0,GUARDING,2,monster\Raker\Raker_blocking.anim,10,1,0.5,0,0,0,0,0,0,,

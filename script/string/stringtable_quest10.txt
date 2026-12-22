@@ -55,6 +55,12 @@ these things to Helion.
 <color=01ff00>Vicious Summoner: Wings of Evil Spirit</color>
 <color=00ff00>Segnale : Wings of Spirit</color>
 <color=01ff00>Bagi Warrior: Wings of the Beast</color>
+<color=01ff00>Aloken: Wings of Charm</color>
+<color=01ff00>Dragon Knight: Wings of the Dragon</color>
+<color=01ff00>Black Wizard: Shadow Wings</color>
+<color=01ff00>Concerra: Vengeful Wings</color>
+<color=01ff00>Segeuriper: Halo Wings</color>
+<color=01ff00>Half Bagi: Typhoon Wings</color>
 }
 
 code 13
@@ -2355,6 +2361,16 @@ Go tell Molokai what youve learned.
 <color=00ff00>          Carpella</color>
 <color=00ff00>Segnale: Gorgonia</color>
 <color=00ff00>Bagi Warrior: Velociraptor</color>
+<color=00ff00>Aloken - select one of:</color>
+<color=00ff00>          Death Reaper</color>
+<color=00ff00>          Anion Guard</color>
+<color=00ff00>Dragon Knight: Ruins De</color>
+<color=00ff00>Black Wizard: Gluswicon</color>
+<color=00ff00>Concerra - select one of:</color>
+<color=00ff00>          Lightning Dual Blades</color>
+<color=00ff00>          Capella</color>
+<color=00ff00>Segeuriper: Giant Scythe</color>
+<color=00ff00>Half Bagi: Chyaku</color>
 }
 
 code 13
@@ -2714,6 +2730,124 @@ tell you now. Life is but a dream.
 code 25001
 {
 Velociraptor
+}
+
+code 26000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? 
+Do you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+}
+
+code 26001
+{
+Death Reaper
+}
+
+code 26002
+{
+Anion Guard
+}
+
+code 27000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? 
+Do you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+}
+
+code 27001
+{
+Ruins De
+}
+
+code 29000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? 
+Do you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+}
+
+code 29001
+{
+Gluswicon
+}
+
+code 30000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? 
+Do you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+}
+
+code 30001
+{
+Lightning Dual Blades
+}
+
+code 30002
+{
+Capella
+}
+
+code 31000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? Do 
+you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I tell 
+you now. Life is but a dream. 
+}
+
+code 31001
+{
+Giant Scythe
+}
+
+code 32000
+{
+C-far. C-far. Black and empty and bottomless. 
+I dream. I wake. You are not here... again? Do 
+you speak? Nobody speaks. 
+
+Yessssss. Now I hear. But there are no voices. 
+Yes. I know. It is as you say. But is it not yet 
+another dream? Enslaved? What is that? Ships 
+and no bottom. C-far. C-far. C-far. Life.... I 
+tell you now. Life is but a dream. 
+}
+
+code 32001
+{
+Chyaku
 }
 
 </cate>

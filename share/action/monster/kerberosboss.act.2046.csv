@@ -24,7 +24,7 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,DEFEAT,1,Monster\kerberos_boss\kerberos_boss_p2.anim,10,1,0.5,0,0,0,0,0,0
 0,DEFEAT,2,Monster\kerberos_boss\kerberos_boss_p3.anim,10,1,0.5,0,0,0,0,0,0
 0,DEFEAT,3,Monster\kerberos_boss\kerberos_boss_p4.anim,10,1,0.5,0,0,0,0,0,0
-0,DEAD,0,Monster\kerberos_boss\kerberos_boss_dead.anim,4,1,1.2,0,0,0.1,1,0,0
+0,DEAD,0,Monster\kerberos_boss\kerberos_boss_stand.anim,4,1,1.2,0,0,0.1,1,0,0
 0,GUARDING,0,Monster\kerberos_boss\kerberos_boss_guard1.anim,10,1,1,0,0,0,0,0,0
 0,GUARDING,1,Monster\kerberos_boss\kerberos_boss_guard2.anim,10,1,1,0,0,0,0,0,0
 0,GUARDING,2,Monster\kerberos_boss\kerberos_boss_guard3.anim,10,1,1,0,0,0,0,0,0

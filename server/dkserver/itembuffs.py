@@ -4,8 +4,8 @@ The tables alone are not enough:
   * status.csv values come in several units.  The tooltips give the scale (item -> status value -> tooltip):
       HP/MP_RECOVERY_ADD   Eel 13000 for 10 s = "1300 in 10 seconds"                    1/100 point per second
       RESIST_ALL_ADD       Argama -175 = "5%", -250 = "7%", -100 = "3%"                 35 = 1% (from 100 up; 4, 5, 8 are plain %)
-      BALANCE_VITALITY_ADD Wormy Loam Cheese -125 = "critical attack power 7%"          about 18 = 1%  (world.crit_power)
-      BALANCE_DEATHBLOW_ADD 175 = "critical rate 3%"                                    58 = 1%        (world.crit_chance)
+      BALANCE_VITALITY_ADD Wormy Loam Cheese -125 = "critical attack power 7%"          15 = 1%        (combat.crit_power)
+      BALANCE_DEATHBLOW_ADD 175 = "critical rate 3%"                                    level = 1%     (combat.crit_chance)
   * the packages of the "Great" powders share one 10 minute row, their tooltips say 60 minutes / 1 day / 7 days and
     "duration pauses between logins": those go on after a logout with the time that was left (ch["buffs"]).
   * where the tooltip names a number the table does not have, the tooltip wins (ITEM_OPTS, ROW_OPTS)."""

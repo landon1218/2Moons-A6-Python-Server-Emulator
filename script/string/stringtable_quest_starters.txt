@@ -178,6 +178,11 @@ Speak with Avid.
 <color=00ff00>Segnale: Rose Pants</color>
 <color=00ff00>Bagi Warrior: Spine Pants</color>
 <color=00ff00>Aloken: Meltiria Pants</color>   <font=4> </font>
+<color=00ff00>Dragon Knight: Cortel Pants</color>   <font=4> </font>
+<color=00ff00>Black Wizard: Melton Pants</color>   <font=4> </font>
+<color=00ff00>Concerra: Raison Pants</color>   <font=4> </font>
+<color=00ff00>Segeuriper: Umbra Pants</color>   <font=4> </font>
+<color=00ff00>Half Bagi: Mentiel Pants</color>   <font=4> </font>
 }
 
 code 13
@@ -482,6 +487,11 @@ night. <color=fdb602>Avid</color> asked you to punish 10 <color=fdb602>Argamas</
 <color=00ff00>Segnale: Rose Armor</color>
 <color=00ff00>Bagi Warrior: Spine Armor</color>
 <color=00ff00>Aloken: Meltiria Armor</color>
+<color=00ff00>Dragon Knight: Cortel Armor</color>
+<color=00ff00>Black Wizard: Melton Armor</color>
+<color=00ff00>Concerra: Raison Armor</color>
+<color=00ff00>Segeuriper: Umbra Armor</color>
+<color=00ff00>Half Bagi: Mentiel Armor</color>
 }
 
 code 13
@@ -975,6 +985,11 @@ prepare a dark ritual, and Lizardmen guard them. Defeat
 <color=00ff00><font=4>Segnale - Galbaria (1 Socket)</color></font>
 <color=00ff00><font=4>Bagi Warrior - Cestus (1 Socket)</color></font>
 <color=00ff00><font=4>Aloken - Soliderity (1 Socket)</color></font>
+<color=00ff00><font=4>Dragon Knight - Crusher</color></font>
+<color=00ff00><font=4>Black Wizard - Marmon</color></font>
+<color=00ff00><font=4>Concerra - Dual Blades</color></font>
+<color=00ff00><font=4>Segeuriper - Scythe</color></font>
+<color=00ff00><font=4>Half Bagi - Keltis</color></font>
 }
 
 code 13
@@ -1434,6 +1449,11 @@ Norak. Defeat 10 <color=fdb602>Yetarians</color> there and return.
 <color=00ff00><font=4>Segnale: Kerev +1 (+1 Socket)</color></font>
 <color=00ff00><font=4>Bagi Warrior: Slugger +1 (+1 Socket)</color></font>
 <color=00ff00><font=4>Aloken: Glave +1 (+1 Socket)</color></font>
+<color=00ff00><font=4>Dragon Knight: Judgement Hammer +1</color></font>
+<color=00ff00><font=4>Black Wizard: Kerial +1</color></font>
+<color=00ff00><font=4>Concerra: Steel Wind +1</color></font>
+<color=00ff00><font=4>Segeuriper: Bronze Scythe +1</color></font>
+<color=00ff00><font=4>Half Bagi: Bilrium +1</color></font>
 }
 
 code 13
@@ -1996,6 +2016,11 @@ Ares and bring them to <color=fdb602>Avid</color>.
 <color=00ff00>Segnale - Rose Boots, Rose Gloves</color>
 <color=00ff00>Bagi Warrior - Spine Boots and Spine Gloves</color>
 <color=00ff00>Aloken - Meltiria Boots and Meltiria Gloves</color>
+<color=00ff00>Dragon Knight - Cortel Boots, Cortel Gloves</color>
+<color=00ff00>Black Wizard - Melton Boots, Melton Gloves</color>
+<color=00ff00>Concerra - Raison Boots, Raison Gloves</color>
+<color=00ff00>Segeuriper - Umbra Boots, Umbra Gloves</color>
+<color=00ff00>Half Bagi - Mentiel Boots, Mentiel Gloves</color>
 }
 
 code 13
@@ -2169,6 +2194,11 @@ Ares and bring them to <color=fdb602>Avid</color>.
 <color=00ff00>Segnale - Rose Helmet</color>
 <color=00ff00>Bagi Warrior - Spine Helmet</color>
 <color=00ff00>Aloken - Meltiria Helmet</color>
+<color=00ff00>Dragon Knight - Cortel Helmet</color>
+<color=00ff00>Black Wizard - Melton Helmet</color>
+<color=00ff00>Concerra - Raison Helmet</color>
+<color=00ff00>Segeuriper - Umbra Helmet</color>
+<color=00ff00>Half Bagi - Mentiel Helmet</color>
 }
 
 code 13
@@ -2341,6 +2371,11 @@ return to <color=fdb602>Adrian</color>.
 <color=00ff00>Segnale : Rose Helmet</color>
 <color=00ff00>Bagi : Spine Helmet</color>
 <color=00ff00>Aloken : Meltiria Helmet</color>
+<color=00ff00>Dragon Knight : Cortel Helmet</color>
+<color=00ff00>Black Wizard : Melton Helmet</color>
+<color=00ff00>Concerra : Raison Helmet</color>
+<color=00ff00>Segeuriper : Umbra Helmet</color>
+<color=00ff00>Half Bagi : Mentiel Helmet</color>
 }
 
 code 13
@@ -2990,6 +3025,11 @@ Speak with Mighty.
 <color=00ff00>Segnale: Rose Pants</color>
 <color=00ff00>Bagi Warrior: Spine Pants</color>
 <color=00ff00>Aloken: Meltiria Pants</color>   <font=4> </font>
+<color=00ff00>Dragon Knight: Cortel Pants</color>   <font=4> </font>
+<color=00ff00>Black Wizard: Melton Pants</color>   <font=4> </font>
+<color=00ff00>Concerra: Raison Pants</color>   <font=4> </font>
+<color=00ff00>Segeuriper: Umbra Pants</color>   <font=4> </font>
+<color=00ff00>Half Bagi: Mentiel Pants</color>   <font=4> </font>
 }
 
 code 13
@@ -3293,6 +3333,11 @@ Beasts break into the supply camp of Loa Castle at night.
 <color=00ff00>Segnale: Rose Armor</color>
 <color=00ff00>Bagi Warrior: Spine Armor</color>
 <color=00ff00>Aloken: Meltiria Armor</color>
+<color=00ff00>Dragon Knight: Cortel Armor</color>
+<color=00ff00>Black Wizard: Melton Armor</color>
+<color=00ff00>Concerra: Raison Armor</color>
+<color=00ff00>Segeuriper: Umbra Armor</color>
+<color=00ff00>Half Bagi: Mentiel Armor</color>
 }
 
 code 13
@@ -3786,6 +3831,11 @@ dark ritual, and Lizardmen guard them. Defeat 10
 <color=00ff00><font=4>Segnale - Galbaria (1 Socket)</color></font>
 <color=00ff00><font=4>Bagi Warrior - Cestus (1 Socket)</color></font>
 <color=00ff00><font=4>Aloken - Soliderity (1 Socket)</color></font>
+<color=00ff00><font=4>Dragon Knight - Crusher</color></font>
+<color=00ff00><font=4>Black Wizard - Marmon</color></font>
+<color=00ff00><font=4>Concerra - Dual Blades</color></font>
+<color=00ff00><font=4>Segeuriper - Scythe</color></font>
+<color=00ff00><font=4>Half Bagi - Keltis</color></font>
 }
 
 code 13
@@ -4245,6 +4295,11 @@ Cave. Defeat 10 <color=fdb602>Skeleton Knights</color> there and return.
 <color=00ff00><font=4>Segnale: Kerev +1 (+1 Socket)</color></font>
 <color=00ff00><font=4>Bagi Warrior: Slugger +1 (+1 Socket)</color></font>
 <color=00ff00><font=4>Aloken: Glave +1 (+1 Socket)</color></font>
+<color=00ff00><font=4>Dragon Knight: Judgement Hammer +1</color></font>
+<color=00ff00><font=4>Black Wizard: Kerial +1</color></font>
+<color=00ff00><font=4>Concerra: Steel Wind +1</color></font>
+<color=00ff00><font=4>Segeuriper: Bronze Scythe +1</color></font>
+<color=00ff00><font=4>Half Bagi: Bilrium +1</color></font>
 }
 
 code 13
@@ -4808,6 +4863,11 @@ and bring them to <color=fdb602>Mighty</color>.
 <color=00ff00>Segnale - Rose Boots, Rose Gloves</color>
 <color=00ff00>Bagi Warrior - Spine Boots and Spine Gloves</color>
 <color=00ff00>Aloken - Meltiria Boots and Meltiria Gloves</color>
+<color=00ff00>Dragon Knight - Cortel Boots, Cortel Gloves</color>
+<color=00ff00>Black Wizard - Melton Boots, Melton Gloves</color>
+<color=00ff00>Concerra - Raison Boots, Raison Gloves</color>
+<color=00ff00>Segeuriper - Umbra Boots, Umbra Gloves</color>
+<color=00ff00>Half Bagi - Mentiel Boots, Mentiel Gloves</color>
 }
 
 code 13
@@ -4981,6 +5041,11 @@ North Morte and bring them to <color=fdb602>Mighty</color>.
 <color=00ff00>Segnale - Rose Helmet</color>
 <color=00ff00>Bagi Warrior - Spine Helmet</color>
 <color=00ff00>Aloken - Meltiria Helmet</color>
+<color=00ff00>Dragon Knight - Cortel Helmet</color>
+<color=00ff00>Black Wizard - Melton Helmet</color>
+<color=00ff00>Concerra - Raison Helmet</color>
+<color=00ff00>Segeuriper - Umbra Helmet</color>
+<color=00ff00>Half Bagi - Mentiel Helmet</color>
 }
 
 code 13
@@ -5154,6 +5219,11 @@ return to <color=fdb602>Julian</color>.
 <color=00ff00>Segnale : Rose Helmet</color>
 <color=00ff00>Bagi : Spine Helmet</color>
 <color=00ff00>Aloken : Meltiria Helmet</color>
+<color=00ff00>Dragon Knight : Cortel Helmet</color>
+<color=00ff00>Black Wizard : Melton Helmet</color>
+<color=00ff00>Concerra : Raison Helmet</color>
+<color=00ff00>Segeuriper : Umbra Helmet</color>
+<color=00ff00>Half Bagi : Mentiel Helmet</color>
 }
 
 code 13

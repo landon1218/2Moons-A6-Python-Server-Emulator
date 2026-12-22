@@ -7,7 +7,7 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,STAND,1,Monster\wonder_spider_queen\wonder_spider_queen_cstand.anim,1,1,2,0,0,0,0,0,0
 0,REVIVE,0,,0,1,0,0,0,0,0,0,0
 0,MOVE,0,Monster\wonder_spider_queen\wonder_spider_queen_walk.anim,1,1,1,0,0,0,0,0,0
-0,MOVE,1,Monster\wonder_spider_queen\wonder_spider_queen_cwalk.anim,1,1,1,0,0,0,0,0,0
+0,MOVE,1,Monster\wonder_spider_queen\wonder_spider_queen_walk.anim,1,1,1,0,0,0,0,0,0
 0,ATTACK,0,Monster\wonder_spider_queen\wonder_spider_queen_att01.anim,4,1,1.104225,0,0,0.65,0,1,0
 0,ATTACK,1,Monster\wonder_spider_queen\wonder_spider_queen_att01.anim,4,1,1.104225,0,0,0.7,0,1,0
 0,ATTACK,2,Monster\wonder_spider_queen\wonder_spider_queen_att01.anim,4,1,1.104225,0,0,0.7,0,1,0

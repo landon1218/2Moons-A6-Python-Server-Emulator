@@ -103,8 +103,9 @@ class Party:
         q.party = self; self.members.append(q)
         q.send(0x5100007, struct.pack("<B3xIIB3x", self.free(), self.leader.ch["id"], q.ch["id"], self.rule) + self.name + b"\0")
         new = self.record(q)
-        for m in self.members:
-            q.send(0x510000b, self.record(m))
+        ordered = [self.leader, q] + [m for m in self.members if m is not self.leader and m is not q]
+        for m in ordered:
+            q.send(0x510000b, new if m is q else self.record(m))
             if m is not q: m.send(0x510000b, new)
         log.info("%s joined the party of %s (%d)", q.ch["name"], self.leader.ch["name"], len(self.members))
 

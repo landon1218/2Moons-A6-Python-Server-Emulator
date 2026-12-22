@@ -6,8 +6,8 @@ Style,Action,Index,,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,T
 0,STAND,0,Brick\eg_mainstone_small\eg_mainstone_small.anim,1,1,4,0,0,0,0,0,0,25,0
 0,STAND,1,Brick\eg_mainstone_small\eg_mainstone_small.anim,1,1,4,0,0,0,0,0,0,25,0
 0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
-0,MOVE,0,,1,1,1,0,0,0,0,0,0,0,0
-0,MOVE,1,,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,0,Brick\eg_mainstone_small\eg_mainstone_small.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,1,Brick\eg_mainstone_small\eg_mainstone_small.anim,1,1,1,0,0,0,0,0,0,0,0
 0,ATTACK,4,Brick\eg_mainstone_small\eg_mainstone_small.anim,1,1,4,0,0,0,0,0,0,25,0
 0,BLOCKING,0,,10,1,1,0,0,0,0,0,0,0,0
 0,BLOCKED,0,,10,1,1,0,0,0,0,0,0,0,0

@@ -41,6 +41,12 @@ Incar Magician : <color=fdb602>Yauze</color>
 Vicious Summoner : <color=fdb602>Ingrim</color>
 Segnale : <color=fdb602>Amie</color>
 Bagi Warrior : <color=fdb602>Virakocha</color>
+Aloken : <color=fdb602>Maia</color>
+Dragon Knight : <color=fdb602>Draco</color>
+Black Wizard : <color=fdb602>Luca</color>
+Concerra : <color=fdb602>Kira</color>
+Segeuriper : <color=fdb602>Leslie</color>
+Half Bagi : <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -262,6 +268,95 @@ for some head banging.
 code 25001 #Reward(Warrior)
 {
 Nothing's going to snarf me.
+}
+
+code 26000
+{
+So they sent an Aloken recruit to me? Good.
+The spear and guardarm demand poise and
+precision, not reckless swinging.
+
+Take this small stipend and report back once
+you are ready to begin your real training.
+}
+
+code 26001
+{
+My spear is ready. Let us begin.
+}
+
+code 27000
+{
+A Dragon Knight! You carry the blood of the
+ancients, yet raw power means nothing without
+discipline.
+
+Take these coins to prepare yourself. Soon we
+will see if your flame burns true.
+}
+
+code 27001
+{
+I won't disappoint you.
+}
+
+code 28000
+{
+Another student of the dark arcane arts?
+Interesting. Power drawn from shadow bites
+back if you lack focus.
+
+Take this small stipend and prepare yourself
+for the battles ahead.
+}
+
+code 28001
+{
+Shadow obeys me. Thanks.
+}
+
+code 29000
+{
+Welcome, young Concerra. The spirits answer
+only those with a steady will and a sharp
+mind.
+
+Take this small reward and get yourself ready
+for what waits outside the walls.
+}
+
+code 29001
+{
+Thank you. I'm ready.
+}
+
+code 30000
+{
+Ah, a new Segeuriper. Do not let that scythe
+weigh you down - balance grace with fury,
+and the Pitborn will fall before you.
+
+Take this stipend and prepare for battle.
+}
+
+code 30001
+{
+I'll put this scythe to work.
+}
+
+code 31000
+{
+A Half Bagi joining the line? Good! We need
+fighters who aren't afraid to get close and
+break a few skulls.
+
+Take these coins and get ready to prove your
+strength.
+}
+
+code 31001
+{
+Count on it!
 }
 
 </cate>
@@ -309,6 +404,12 @@ Incar Magician : <color=fdb602>Yauze</color>
 Vicious Summoner : <color=fdb602>Ingrim</color>
 Segnale : <color=fdb602>Amie</color>
 Bagi Warrior : <color=fdb602>Virakocha</color>
+Aloken : <color=fdb602>Maia</color>
+Dragon Knight : <color=fdb602>Draco</color>
+Black Wizard : <color=fdb602>Luca</color>
+Concerra : <color=fdb602>Kira</color>
+Segeuriper : <color=fdb602>Leslie</color>
+Half Bagi : <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -530,6 +631,95 @@ for some head banging.
 code 25001 #Reward(Warrior)
 {
 Nothing's going to snarf me.
+}
+
+code 26000
+{
+So they sent an Aloken recruit to me? Good.
+The spear and guardarm demand poise and
+precision, not reckless swinging.
+
+Take this small stipend and report back once
+you are ready to begin your real training.
+}
+
+code 26001
+{
+My spear is ready. Let us begin.
+}
+
+code 27000
+{
+A Dragon Knight! You carry the blood of the
+ancients, yet raw power means nothing without
+discipline.
+
+Take these coins to prepare yourself. Soon we
+will see if your flame burns true.
+}
+
+code 27001
+{
+I won't disappoint you.
+}
+
+code 28000
+{
+Another student of the dark arcane arts?
+Interesting. Power drawn from shadow bites
+back if you lack focus.
+
+Take this small stipend and prepare yourself
+for the battles ahead.
+}
+
+code 28001
+{
+Shadow obeys me. Thanks.
+}
+
+code 29000
+{
+Welcome, young Concerra. The spirits answer
+only those with a steady will and a sharp
+mind.
+
+Take this small reward and get yourself ready
+for what waits outside the walls.
+}
+
+code 29001
+{
+Thank you. I'm ready.
+}
+
+code 30000
+{
+Ah, a new Segeuriper. Do not let that scythe
+weigh you down - balance grace with fury,
+and the Pitborn will fall before you.
+
+Take this stipend and prepare for battle.
+}
+
+code 30001
+{
+I'll put this scythe to work.
+}
+
+code 31000
+{
+A Half Bagi joining the line? Good! We need
+fighters who aren't afraid to get close and
+break a few skulls.
+
+Take these coins and get ready to prove your
+strength.
+}
+
+code 31001
+{
+Count on it!
 }
 
 </cate>
@@ -577,6 +767,12 @@ Incar Magician : <color=fdb602>Yauze</color>
 Vicious Summoner : <color=fdb602>Ingrim</color>
 Segnale : <color=fdb602>Amie</color>
 Bagi Warrior : <color=fdb602>Virakocha</color>
+Aloken : <color=fdb602>Maia</color>
+Dragon Knight : <color=fdb602>Draco</color>
+Black Wizard : <color=fdb602>Luca</color>
+Concerra : <color=fdb602>Kira</color>
+Segeuriper : <color=fdb602>Leslie</color>
+Half Bagi : <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -798,6 +994,95 @@ for some head banging.
 code 25001 #Reward(Warrior)
 {
 Nothing's going to snarf me.
+}
+
+code 26000
+{
+So they sent an Aloken recruit to me? Good.
+The spear and guardarm demand poise and
+precision, not reckless swinging.
+
+Take this small stipend and report back once
+you are ready to begin your real training.
+}
+
+code 26001
+{
+My spear is ready. Let us begin.
+}
+
+code 27000
+{
+A Dragon Knight! You carry the blood of the
+ancients, yet raw power means nothing without
+discipline.
+
+Take these coins to prepare yourself. Soon we
+will see if your flame burns true.
+}
+
+code 27001
+{
+I won't disappoint you.
+}
+
+code 28000
+{
+Another student of the dark arcane arts?
+Interesting. Power drawn from shadow bites
+back if you lack focus.
+
+Take this small stipend and prepare yourself
+for the battles ahead.
+}
+
+code 28001
+{
+Shadow obeys me. Thanks.
+}
+
+code 29000
+{
+Welcome, young Concerra. The spirits answer
+only those with a steady will and a sharp
+mind.
+
+Take this small reward and get yourself ready
+for what waits outside the walls.
+}
+
+code 29001
+{
+Thank you. I'm ready.
+}
+
+code 30000
+{
+Ah, a new Segeuriper. Do not let that scythe
+weigh you down - balance grace with fury,
+and the Pitborn will fall before you.
+
+Take this stipend and prepare for battle.
+}
+
+code 30001
+{
+I'll put this scythe to work.
+}
+
+code 31000
+{
+A Half Bagi joining the line? Good! We need
+fighters who aren't afraid to get close and
+break a few skulls.
+
+Take these coins and get ready to prove your
+strength.
+}
+
+code 31001
+{
+Count on it!
 }
 
 </cate>
@@ -845,6 +1130,12 @@ Incar Magician : <color=fdb602>Yauze</color>
 Vicious Summoner : <color=fdb602>Ingrim</color>
 Segnale : <color=fdb602>Amie</color>
 Bagi Warrior : <color=fdb602>Virakocha</color>
+Aloken : <color=fdb602>Maia</color>
+Dragon Knight : <color=fdb602>Draco</color>
+Black Wizard : <color=fdb602>Luca</color>
+Concerra : <color=fdb602>Kira</color>
+Segeuriper : <color=fdb602>Leslie</color>
+Half Bagi : <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -1066,6 +1357,95 @@ for some head banging.
 code 25001 #Reward(Warrior)
 {
 Nothing's going to snarf me.
+}
+
+code 26000
+{
+So they sent an Aloken recruit to me? Good.
+The spear and guardarm demand poise and
+precision, not reckless swinging.
+
+Take this small stipend and report back once
+you are ready to begin your real training.
+}
+
+code 26001
+{
+My spear is ready. Let us begin.
+}
+
+code 27000
+{
+A Dragon Knight! You carry the blood of the
+ancients, yet raw power means nothing without
+discipline.
+
+Take these coins to prepare yourself. Soon we
+will see if your flame burns true.
+}
+
+code 27001
+{
+I won't disappoint you.
+}
+
+code 28000
+{
+Another student of the dark arcane arts?
+Interesting. Power drawn from shadow bites
+back if you lack focus.
+
+Take this small stipend and prepare yourself
+for the battles ahead.
+}
+
+code 28001
+{
+Shadow obeys me. Thanks.
+}
+
+code 29000
+{
+Welcome, young Concerra. The spirits answer
+only those with a steady will and a sharp
+mind.
+
+Take this small reward and get yourself ready
+for what waits outside the walls.
+}
+
+code 29001
+{
+Thank you. I'm ready.
+}
+
+code 30000
+{
+Ah, a new Segeuriper. Do not let that scythe
+weigh you down - balance grace with fury,
+and the Pitborn will fall before you.
+
+Take this stipend and prepare for battle.
+}
+
+code 30001
+{
+I'll put this scythe to work.
+}
+
+code 31000
+{
+A Half Bagi joining the line? Good! We need
+fighters who aren't afraid to get close and
+break a few skulls.
+
+Take these coins and get ready to prove your
+strength.
+}
+
+code 31001
+{
+Count on it!
 }
 
 </cate>
@@ -1113,6 +1493,12 @@ Incar Magician : <color=fdb602>Yauze</color>
 Vicious Summoner : <color=fdb602>Ingrim</color>
 Segnale : <color=fdb602>Amie</color>
 Bagi Warrior : <color=fdb602>Virakocha</color>
+Aloken : <color=fdb602>Maia</color>
+Dragon Knight : <color=fdb602>Draco</color>
+Black Wizard : <color=fdb602>Luca</color>
+Concerra : <color=fdb602>Kira</color>
+Segeuriper : <color=fdb602>Leslie</color>
+Half Bagi : <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -1334,6 +1720,95 @@ for some head banging.
 code 25001 #Reward(Warrior)
 {
 Nothing's going to snarf me.
+}
+
+code 26000
+{
+So they sent an Aloken recruit to me? Good.
+The spear and guardarm demand poise and
+precision, not reckless swinging.
+
+Take this small stipend and report back once
+you are ready to begin your real training.
+}
+
+code 26001
+{
+My spear is ready. Let us begin.
+}
+
+code 27000
+{
+A Dragon Knight! You carry the blood of the
+ancients, yet raw power means nothing without
+discipline.
+
+Take these coins to prepare yourself. Soon we
+will see if your flame burns true.
+}
+
+code 27001
+{
+I won't disappoint you.
+}
+
+code 28000
+{
+Another student of the dark arcane arts?
+Interesting. Power drawn from shadow bites
+back if you lack focus.
+
+Take this small stipend and prepare yourself
+for the battles ahead.
+}
+
+code 28001
+{
+Shadow obeys me. Thanks.
+}
+
+code 29000
+{
+Welcome, young Concerra. The spirits answer
+only those with a steady will and a sharp
+mind.
+
+Take this small reward and get yourself ready
+for what waits outside the walls.
+}
+
+code 29001
+{
+Thank you. I'm ready.
+}
+
+code 30000
+{
+Ah, a new Segeuriper. Do not let that scythe
+weigh you down - balance grace with fury,
+and the Pitborn will fall before you.
+
+Take this stipend and prepare for battle.
+}
+
+code 30001
+{
+I'll put this scythe to work.
+}
+
+code 31000
+{
+A Half Bagi joining the line? Good! We need
+fighters who aren't afraid to get close and
+break a few skulls.
+
+Take these coins and get ready to prove your
+strength.
+}
+
+code 31001
+{
+Count on it!
 }
 
 </cate>
@@ -1381,6 +1856,12 @@ Incar Magician : <color=fdb602>Yauze</color>
 Vicious Summoner : <color=fdb602>Ingrim</color>
 Segnale : <color=fdb602>Amie</color>
 Bagi Warrior : <color=fdb602>Virakocha</color>
+Aloken : <color=fdb602>Maia</color>
+Dragon Knight : <color=fdb602>Draco</color>
+Black Wizard : <color=fdb602>Luca</color>
+Concerra : <color=fdb602>Kira</color>
+Segeuriper : <color=fdb602>Leslie</color>
+Half Bagi : <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -1602,6 +2083,95 @@ for some head banging.
 code 25001 #Reward(Warrior)
 {
 Nothing's going to snarf me.
+}
+
+code 26000
+{
+So they sent an Aloken recruit to me? Good.
+The spear and guardarm demand poise and
+precision, not reckless swinging.
+
+Take this small stipend and report back once
+you are ready to begin your real training.
+}
+
+code 26001
+{
+My spear is ready. Let us begin.
+}
+
+code 27000
+{
+A Dragon Knight! You carry the blood of the
+ancients, yet raw power means nothing without
+discipline.
+
+Take these coins to prepare yourself. Soon we
+will see if your flame burns true.
+}
+
+code 27001
+{
+I won't disappoint you.
+}
+
+code 28000
+{
+Another student of the dark arcane arts?
+Interesting. Power drawn from shadow bites
+back if you lack focus.
+
+Take this small stipend and prepare yourself
+for the battles ahead.
+}
+
+code 28001
+{
+Shadow obeys me. Thanks.
+}
+
+code 29000
+{
+Welcome, young Concerra. The spirits answer
+only those with a steady will and a sharp
+mind.
+
+Take this small reward and get yourself ready
+for what waits outside the walls.
+}
+
+code 29001
+{
+Thank you. I'm ready.
+}
+
+code 30000
+{
+Ah, a new Segeuriper. Do not let that scythe
+weigh you down - balance grace with fury,
+and the Pitborn will fall before you.
+
+Take this stipend and prepare for battle.
+}
+
+code 30001
+{
+I'll put this scythe to work.
+}
+
+code 31000
+{
+A Half Bagi joining the line? Good! We need
+fighters who aren't afraid to get close and
+break a few skulls.
+
+Take these coins and get ready to prove your
+strength.
+}
+
+code 31001
+{
+Count on it!
 }
 
 </cate>
@@ -1649,6 +2219,12 @@ Incar Magician : <color=fdb602>Yauze</color>
 Vicious Summoner : <color=fdb602>Ingrim</color>
 Segnale : <color=fdb602>Amie</color>
 Bagi Warrior : <color=fdb602>Virakocha</color>
+Aloken : <color=fdb602>Maia</color>
+Dragon Knight : <color=fdb602>Draco</color>
+Black Wizard : <color=fdb602>Luca</color>
+Concerra : <color=fdb602>Kira</color>
+Segeuriper : <color=fdb602>Leslie</color>
+Half Bagi : <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -1870,6 +2446,95 @@ for some head banging.
 code 25001 #Reward(Warrior)
 {
 Nothing's going to snarf me.
+}
+
+code 26000
+{
+So they sent an Aloken recruit to me? Good.
+The spear and guardarm demand poise and
+precision, not reckless swinging.
+
+Take this small stipend and report back once
+you are ready to begin your real training.
+}
+
+code 26001
+{
+My spear is ready. Let us begin.
+}
+
+code 27000
+{
+A Dragon Knight! You carry the blood of the
+ancients, yet raw power means nothing without
+discipline.
+
+Take these coins to prepare yourself. Soon we
+will see if your flame burns true.
+}
+
+code 27001
+{
+I won't disappoint you.
+}
+
+code 28000
+{
+Another student of the dark arcane arts?
+Interesting. Power drawn from shadow bites
+back if you lack focus.
+
+Take this small stipend and prepare yourself
+for the battles ahead.
+}
+
+code 28001
+{
+Shadow obeys me. Thanks.
+}
+
+code 29000
+{
+Welcome, young Concerra. The spirits answer
+only those with a steady will and a sharp
+mind.
+
+Take this small reward and get yourself ready
+for what waits outside the walls.
+}
+
+code 29001
+{
+Thank you. I'm ready.
+}
+
+code 30000
+{
+Ah, a new Segeuriper. Do not let that scythe
+weigh you down - balance grace with fury,
+and the Pitborn will fall before you.
+
+Take this stipend and prepare for battle.
+}
+
+code 30001
+{
+I'll put this scythe to work.
+}
+
+code 31000
+{
+A Half Bagi joining the line? Good! We need
+fighters who aren't afraid to get close and
+break a few skulls.
+
+Take these coins and get ready to prove your
+strength.
+}
+
+code 31001
+{
+Count on it!
 }
 
 </cate>
@@ -2640,6 +3305,11 @@ you did all right.
 It's time to set you up with a teensy bit bigger
 challenge. What do you say? 
 
+}
+
+code 20001
+{
+I'm ready for the next challenge!
 }
 
 </cate>

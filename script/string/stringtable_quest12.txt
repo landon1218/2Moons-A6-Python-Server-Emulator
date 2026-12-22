@@ -1260,8 +1260,7 @@ Kill <color=fdb602>Davich</color>, the Devil of Terror, in the <color=fdb602>sec
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helmet of Firmament (Rondeau Deva)</color>
-
-
+<color=00ff00>Half Bagi: Juriel Helmet</color>
 }
 
 code 13
@@ -1589,8 +1588,7 @@ Kill <color=fdb602>Mevshuta</color>, the Devil of Terror, in the <color=fdb602>s
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Helmet of Firmament (Casque Lie Deva)</color>
-
-
+<color=00ff00>Half Bagi: Juriel Helmet</color>
 }
 
 code 13
@@ -2060,6 +2058,12 @@ luck.
 <color=01ff00>Vicious Summoner: Wings of Evil Spirit</color>
 <color=00ff00>Segnale : Wings of Spirit</color>
 <color=01ff00>Bagi Warrior: Wings of the Beast</color>
+<color=01ff00>Aloken: Wings of Charm</color>
+<color=01ff00>Dragon Knight: Wings of the Dragon</color>
+<color=01ff00>Black Wizard: Shadow Wings</color>
+<color=01ff00>Concerra: Vengeful Wings</color>
+<color=01ff00>Segeuriper: Halo Wings</color>
+<color=01ff00>Half Bagi: Typhoon Wings</color>
 }
 
 code 13
@@ -3152,8 +3156,8 @@ still have a backside when the Mollusks are done
 with you!
 
 <color=c1c1ff><font=4>Progress</color></font>
-<color=fdb602>Defeated <COUNT1>/50 Mollusk.</color>
-<color=fdb602>Defeated <COUNT2>/1 Mollusk Boss.</color>
+<color=fdb602>Defeated <COUNT1>/50 Fear Mollusk.</color>
+<color=fdb602>Defeated <COUNT2>/1 Fear Mollusk Boss.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 - <color=fdb602>You will be rewarded after finishing the Last Gate.</color> -
@@ -3281,8 +3285,8 @@ come back and speak to <color=fdb602>Julian</color> for your final
 reward!
 
 <color=c1c1ff><font=4>Progress</color></font>
-<color=fdb602>Defeated <COUNT1>/50 Cerberus.</color>
-<color=fdb602>Defeated <COUNT2>/1 Cerberus Boss.</color>
+<color=fdb602>Defeated <COUNT1>/50 Fear Cerberus.</color>
+<color=fdb602>Defeated <COUNT2>/1 Fear Cerberus Boss.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>- Choosing Reward 1 -</color>

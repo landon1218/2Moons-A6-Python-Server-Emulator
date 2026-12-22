@@ -189,6 +189,12 @@ code 30004
 Item: Received +25 Medial.
 }
 
+code 11000
+{
+Please finish the assignment
+and report back.
+}
+
 </cate>
 
 <cate> 9030
@@ -2571,6 +2577,12 @@ Exp.: 300,000.
 code 30004
 {
 Exp.: 900,000.
+}
+
+code 11000
+{
+Please finish the assignment
+and report back.
 }
 
 </cate>

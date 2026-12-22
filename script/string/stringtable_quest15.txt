@@ -39,6 +39,12 @@ Incar Magician : <color=fdb602>Eloi</color>
 Vicious Summoner : <color=fdb602>Giovanni</color>
 Segnale : <color=fdb602>Valerie</color>
 Bagi Warrior : <color=fdb602>Natos</color>
+Aloken : <color=fdb602>Ainu</color>
+Dragon Knight : <color=fdb602>Vaelor</color>
+Black Wizard : <color=fdb602>Krief</color>
+Concerra : <color=fdb602>Cleta</color>
+Segeuriper : <color=fdb602>Leford</color>
+Half Bagi : <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -261,6 +267,95 @@ code 25001 #Reward (Warrior)
 Let me at 'em!
 }
 
+code 26000
+{
+Welcome to Loa Castle, young Aloken. Our
+order values discipline above all, and the
+monsters outside will test every ounce of it.
+
+Take this stipend and prepare yourself for
+your training.
+}
+
+code 26001
+{
+Thank you. I am ready.
+}
+
+code 27000
+{
+A Dragon Knight recruit? Good. Loa needs
+warriors with fire in their veins to hold
+back the Pitborn tide.
+
+Take these coins and prepare yourself for
+what lies beyond the gates.
+}
+
+code 27001
+{
+Consider it done.
+}
+
+code 28000
+{
+A Black Wizard seeking instruction? The
+dark arts are unforgiving, recruit, so keep
+your wits sharp.
+
+Take this small payment and get yourself
+ready for battle.
+}
+
+code 28001
+{
+I'm ready for whatever comes.
+}
+
+code 29000
+{
+Welcome, Concerra. Loa Castle needs every
+binder of spirits we can muster against the
+Abyss.
+
+Take this reward for making it here and
+prepare for your training.
+}
+
+code 29001
+{
+Glad to be here.
+}
+
+code 30000
+{
+A fresh Segeuriper for the defense of Loa.
+Keep your edge sharp and your spirit steady;
+the monsters out there show no mercy.
+
+Take this small stipend and prepare yourself.
+}
+
+code 30001
+{
+Thanks. Let's get started.
+}
+
+code 31000
+{
+Another Half Bagi ready for a brawl? That's
+what I like to see! The Abyss won't know
+what hit it.
+
+Take these coins and get yourself ready for
+battle.
+}
+
+code 31001
+{
+Let's do this!
+}
+
 </cate>
 
 <cate> 1905 #[Lv 1] Beginning of the War (Loa)
@@ -305,6 +400,12 @@ Incar Magician : <color=fdb602>Eloi</color>
 Vicious Summoner : <color=fdb602>Giovanni</color>
 Segnale : <color=fdb602>Valerie</color>
 Bagi Warrior : <color=fdb602>Natos</color>
+Aloken : <color=fdb602>Ainu</color>
+Dragon Knight : <color=fdb602>Vaelor</color>
+Black Wizard : <color=fdb602>Krief</color>
+Concerra : <color=fdb602>Cleta</color>
+Segeuriper : <color=fdb602>Leford</color>
+Half Bagi : <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -527,6 +628,95 @@ code 25001 #Reward (Warrior)
 Let me at 'em!
 }
 
+code 26000
+{
+Welcome to Loa Castle, young Aloken. Our
+order values discipline above all, and the
+monsters outside will test every ounce of it.
+
+Take this stipend and prepare yourself for
+your training.
+}
+
+code 26001
+{
+Thank you. I am ready.
+}
+
+code 27000
+{
+A Dragon Knight recruit? Good. Loa needs
+warriors with fire in their veins to hold
+back the Pitborn tide.
+
+Take these coins and prepare yourself for
+what lies beyond the gates.
+}
+
+code 27001
+{
+Consider it done.
+}
+
+code 28000
+{
+A Black Wizard seeking instruction? The
+dark arts are unforgiving, recruit, so keep
+your wits sharp.
+
+Take this small payment and get yourself
+ready for battle.
+}
+
+code 28001
+{
+I'm ready for whatever comes.
+}
+
+code 29000
+{
+Welcome, Concerra. Loa Castle needs every
+binder of spirits we can muster against the
+Abyss.
+
+Take this reward for making it here and
+prepare for your training.
+}
+
+code 29001
+{
+Glad to be here.
+}
+
+code 30000
+{
+A fresh Segeuriper for the defense of Loa.
+Keep your edge sharp and your spirit steady;
+the monsters out there show no mercy.
+
+Take this small stipend and prepare yourself.
+}
+
+code 30001
+{
+Thanks. Let's get started.
+}
+
+code 31000
+{
+Another Half Bagi ready for a brawl? That's
+what I like to see! The Abyss won't know
+what hit it.
+
+Take these coins and get yourself ready for
+battle.
+}
+
+code 31001
+{
+Let's do this!
+}
+
 </cate>
 
 <cate> 1910 #[Lv 1] Beginning of the War (Loa)
@@ -571,6 +761,12 @@ Incar Magician : <color=fdb602>Eloi</color>
 Vicious Summoner : <color=fdb602>Giovanni</color>
 Segnale : <color=fdb602>Valerie</color>
 Bagi Warrior : <color=fdb602>Natos</color>
+Aloken : <color=fdb602>Ainu</color>
+Dragon Knight : <color=fdb602>Vaelor</color>
+Black Wizard : <color=fdb602>Krief</color>
+Concerra : <color=fdb602>Cleta</color>
+Segeuriper : <color=fdb602>Leford</color>
+Half Bagi : <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -791,6 +987,95 @@ the most good.
 code 25001 #Reward (Warrior)
 {
 Let me at 'em!
+}
+
+code 26000
+{
+Welcome to Loa Castle, young Aloken. Our
+order values discipline above all, and the
+monsters outside will test every ounce of it.
+
+Take this stipend and prepare yourself for
+your training.
+}
+
+code 26001
+{
+Thank you. I am ready.
+}
+
+code 27000
+{
+A Dragon Knight recruit? Good. Loa needs
+warriors with fire in their veins to hold
+back the Pitborn tide.
+
+Take these coins and prepare yourself for
+what lies beyond the gates.
+}
+
+code 27001
+{
+Consider it done.
+}
+
+code 28000
+{
+A Black Wizard seeking instruction? The
+dark arts are unforgiving, recruit, so keep
+your wits sharp.
+
+Take this small payment and get yourself
+ready for battle.
+}
+
+code 28001
+{
+I'm ready for whatever comes.
+}
+
+code 29000
+{
+Welcome, Concerra. Loa Castle needs every
+binder of spirits we can muster against the
+Abyss.
+
+Take this reward for making it here and
+prepare for your training.
+}
+
+code 29001
+{
+Glad to be here.
+}
+
+code 30000
+{
+A fresh Segeuriper for the defense of Loa.
+Keep your edge sharp and your spirit steady;
+the monsters out there show no mercy.
+
+Take this small stipend and prepare yourself.
+}
+
+code 30001
+{
+Thanks. Let's get started.
+}
+
+code 31000
+{
+Another Half Bagi ready for a brawl? That's
+what I like to see! The Abyss won't know
+what hit it.
+
+Take these coins and get yourself ready for
+battle.
+}
+
+code 31001
+{
+Let's do this!
 }
 
 </cate>
@@ -836,6 +1121,12 @@ Incar Magician : <color=fdb602>Eloi</color>
 Vicious Summoner : <color=fdb602>Giovanni</color>
 Segnale : <color=fdb602>Valerie</color>
 Bagi Warrior : <color=fdb602>Natos</color>
+Aloken : <color=fdb602>Ainu</color>
+Dragon Knight : <color=fdb602>Vaelor</color>
+Black Wizard : <color=fdb602>Krief</color>
+Concerra : <color=fdb602>Cleta</color>
+Segeuriper : <color=fdb602>Leford</color>
+Half Bagi : <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -1056,6 +1347,95 @@ the most good.
 code 25001 #Reward (Warrior)
 {
 Let me at 'em!
+}
+
+code 26000
+{
+Welcome to Loa Castle, young Aloken. Our
+order values discipline above all, and the
+monsters outside will test every ounce of it.
+
+Take this stipend and prepare yourself for
+your training.
+}
+
+code 26001
+{
+Thank you. I am ready.
+}
+
+code 27000
+{
+A Dragon Knight recruit? Good. Loa needs
+warriors with fire in their veins to hold
+back the Pitborn tide.
+
+Take these coins and prepare yourself for
+what lies beyond the gates.
+}
+
+code 27001
+{
+Consider it done.
+}
+
+code 28000
+{
+A Black Wizard seeking instruction? The
+dark arts are unforgiving, recruit, so keep
+your wits sharp.
+
+Take this small payment and get yourself
+ready for battle.
+}
+
+code 28001
+{
+I'm ready for whatever comes.
+}
+
+code 29000
+{
+Welcome, Concerra. Loa Castle needs every
+binder of spirits we can muster against the
+Abyss.
+
+Take this reward for making it here and
+prepare for your training.
+}
+
+code 29001
+{
+Glad to be here.
+}
+
+code 30000
+{
+A fresh Segeuriper for the defense of Loa.
+Keep your edge sharp and your spirit steady;
+the monsters out there show no mercy.
+
+Take this small stipend and prepare yourself.
+}
+
+code 30001
+{
+Thanks. Let's get started.
+}
+
+code 31000
+{
+Another Half Bagi ready for a brawl? That's
+what I like to see! The Abyss won't know
+what hit it.
+
+Take these coins and get yourself ready for
+battle.
+}
+
+code 31001
+{
+Let's do this!
 }
 
 </cate>
@@ -1102,6 +1482,12 @@ Incar Magician : <color=fdb602>Eloi</color>
 Vicious Summoner : <color=fdb602>Giovanni</color>
 Segnale : <color=fdb602>Valerie</color>
 Bagi Warrior : <color=fdb602>Natos</color>
+Aloken : <color=fdb602>Ainu</color>
+Dragon Knight : <color=fdb602>Vaelor</color>
+Black Wizard : <color=fdb602>Krief</color>
+Concerra : <color=fdb602>Cleta</color>
+Segeuriper : <color=fdb602>Leford</color>
+Half Bagi : <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -1322,6 +1708,95 @@ the most good.
 code 25001 #Reward (Warrior)
 {
 Let me at 'em!
+}
+
+code 26000
+{
+Welcome to Loa Castle, young Aloken. Our
+order values discipline above all, and the
+monsters outside will test every ounce of it.
+
+Take this stipend and prepare yourself for
+your training.
+}
+
+code 26001
+{
+Thank you. I am ready.
+}
+
+code 27000
+{
+A Dragon Knight recruit? Good. Loa needs
+warriors with fire in their veins to hold
+back the Pitborn tide.
+
+Take these coins and prepare yourself for
+what lies beyond the gates.
+}
+
+code 27001
+{
+Consider it done.
+}
+
+code 28000
+{
+A Black Wizard seeking instruction? The
+dark arts are unforgiving, recruit, so keep
+your wits sharp.
+
+Take this small payment and get yourself
+ready for battle.
+}
+
+code 28001
+{
+I'm ready for whatever comes.
+}
+
+code 29000
+{
+Welcome, Concerra. Loa Castle needs every
+binder of spirits we can muster against the
+Abyss.
+
+Take this reward for making it here and
+prepare for your training.
+}
+
+code 29001
+{
+Glad to be here.
+}
+
+code 30000
+{
+A fresh Segeuriper for the defense of Loa.
+Keep your edge sharp and your spirit steady;
+the monsters out there show no mercy.
+
+Take this small stipend and prepare yourself.
+}
+
+code 30001
+{
+Thanks. Let's get started.
+}
+
+code 31000
+{
+Another Half Bagi ready for a brawl? That's
+what I like to see! The Abyss won't know
+what hit it.
+
+Take these coins and get yourself ready for
+battle.
+}
+
+code 31001
+{
+Let's do this!
 }
 
 </cate>
@@ -1368,6 +1843,12 @@ Incar Magician : <color=fdb602>Eloi</color>
 Vicious Summoner : <color=fdb602>Giovanni</color>
 Segnale : <color=fdb602>Valerie</color>
 Bagi Warrior : <color=fdb602>Natos</color>
+Aloken : <color=fdb602>Ainu</color>
+Dragon Knight : <color=fdb602>Vaelor</color>
+Black Wizard : <color=fdb602>Krief</color>
+Concerra : <color=fdb602>Cleta</color>
+Segeuriper : <color=fdb602>Leford</color>
+Half Bagi : <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -1587,6 +2068,95 @@ the most good.
 code 25001 #Reward (Warrior)
 {
 Let me at 'em!
+}
+
+code 26000
+{
+Welcome to Loa Castle, young Aloken. Our
+order values discipline above all, and the
+monsters outside will test every ounce of it.
+
+Take this stipend and prepare yourself for
+your training.
+}
+
+code 26001
+{
+Thank you. I am ready.
+}
+
+code 27000
+{
+A Dragon Knight recruit? Good. Loa needs
+warriors with fire in their veins to hold
+back the Pitborn tide.
+
+Take these coins and prepare yourself for
+what lies beyond the gates.
+}
+
+code 27001
+{
+Consider it done.
+}
+
+code 28000
+{
+A Black Wizard seeking instruction? The
+dark arts are unforgiving, recruit, so keep
+your wits sharp.
+
+Take this small payment and get yourself
+ready for battle.
+}
+
+code 28001
+{
+I'm ready for whatever comes.
+}
+
+code 29000
+{
+Welcome, Concerra. Loa Castle needs every
+binder of spirits we can muster against the
+Abyss.
+
+Take this reward for making it here and
+prepare for your training.
+}
+
+code 29001
+{
+Glad to be here.
+}
+
+code 30000
+{
+A fresh Segeuriper for the defense of Loa.
+Keep your edge sharp and your spirit steady;
+the monsters out there show no mercy.
+
+Take this small stipend and prepare yourself.
+}
+
+code 30001
+{
+Thanks. Let's get started.
+}
+
+code 31000
+{
+Another Half Bagi ready for a brawl? That's
+what I like to see! The Abyss won't know
+what hit it.
+
+Take these coins and get yourself ready for
+battle.
+}
+
+code 31001
+{
+Let's do this!
 }
 
 </cate>
@@ -1633,6 +2203,12 @@ Incar Magician : <color=fdb602>Eloi</color>
 Vicious Summoner : <color=fdb602>Giovanni</color>
 Segnale : <color=fdb602>Valerie</color>
 Bagi Warrior : <color=fdb602>Natos</color>
+Aloken : <color=fdb602>Ainu</color>
+Dragon Knight : <color=fdb602>Vaelor</color>
+Black Wizard : <color=fdb602>Krief</color>
+Concerra : <color=fdb602>Cleta</color>
+Segeuriper : <color=fdb602>Leford</color>
+Half Bagi : <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -1853,6 +2429,95 @@ the most good.
 code 25001 #Reward (Warrior)
 {
 Let me at 'em!
+}
+
+code 26000
+{
+Welcome to Loa Castle, young Aloken. Our
+order values discipline above all, and the
+monsters outside will test every ounce of it.
+
+Take this stipend and prepare yourself for
+your training.
+}
+
+code 26001
+{
+Thank you. I am ready.
+}
+
+code 27000
+{
+A Dragon Knight recruit? Good. Loa needs
+warriors with fire in their veins to hold
+back the Pitborn tide.
+
+Take these coins and prepare yourself for
+what lies beyond the gates.
+}
+
+code 27001
+{
+Consider it done.
+}
+
+code 28000
+{
+A Black Wizard seeking instruction? The
+dark arts are unforgiving, recruit, so keep
+your wits sharp.
+
+Take this small payment and get yourself
+ready for battle.
+}
+
+code 28001
+{
+I'm ready for whatever comes.
+}
+
+code 29000
+{
+Welcome, Concerra. Loa Castle needs every
+binder of spirits we can muster against the
+Abyss.
+
+Take this reward for making it here and
+prepare for your training.
+}
+
+code 29001
+{
+Glad to be here.
+}
+
+code 30000
+{
+A fresh Segeuriper for the defense of Loa.
+Keep your edge sharp and your spirit steady;
+the monsters out there show no mercy.
+
+Take this small stipend and prepare yourself.
+}
+
+code 30001
+{
+Thanks. Let's get started.
+}
+
+code 31000
+{
+Another Half Bagi ready for a brawl? That's
+what I like to see! The Abyss won't know
+what hit it.
+
+Take these coins and get yourself ready for
+battle.
+}
+
+code 31001
+{
+Let's do this!
 }
 
 </cate>

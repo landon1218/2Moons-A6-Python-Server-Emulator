@@ -28,3 +28,8 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,GUARDING,0,monster\shurani\shurani_guard1.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,GUARDING,1,monster\shurani\shurani_guard2.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,GUARDING,2,monster\shurani\shurani_guard3.anim,10,1,0.5,0,0,0,0,0,0,0,0
+0,STAND,0,Monster\shurani\shurani_stand.anim,1,1,4,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\shurani\shurani_cstand.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\shurani\shurani_walk.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\shurani\shurani_run.anim,1,1,1,0,0,0,0,0,0,0,0
+0,DEAD,0,Monster\shurani\shurani_die.anim,4,1,1.83,0,0,0.1,1,0,0,0,0

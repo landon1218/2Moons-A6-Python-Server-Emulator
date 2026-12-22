@@ -4,61 +4,59 @@
 	visible			true
 	layer			100
 	position		left bottom
-	rect			0 -59 429 -9
-	titlerect 		418 20 429 50 
+	rect			0 -146 428 -12
+	titlerect 		405 0 428 26
 	alwaysontop		true
 	<panel>
 		id			pan_bg
 		enable		true
 		visible		true
 		layer		1
-		rect		0 0 429 50
+		rect		0 0 428 134
 		<image>
 			key		none
 			screen	newMainbar
-			index	1
+			index	240
 		</image>
-		
 		<panel>
-			id			pan_number
+			id			pan_active_row
 			enable		true
 			visible		true
-			layer		120
-			rect		9 7 364 10
-			intersect 	false
+			layer		115
+			rect		2 2 402 42
+			intersect	false
 			<image>
 				key		none
 				screen	newMainbar
-				index	131
+				index	241
 			</image>
 		</panel>
-		
 		<quickslot>
 			id			slot_0
 			enable		true
 			visible		true
 			layer		100
-			rect		3 3 44 44
+			rect		3 3 40 40
 			<panel>
 				id			slot_0_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_0_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_0_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44			
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
 		<quickslot>
@@ -66,30 +64,27 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		47 3 44 44
+			rect		43 3 40 40
 			<panel>
 				id			slot_1_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
-				<image>
-					color	00ffffff
-				</image>
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_1_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_1_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44		
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
 		<quickslot>
@@ -97,27 +92,27 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		91 3 44 44
+			rect		83 3 40 40
 			<panel>
 				id			slot_2_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_2_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_2_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44			
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
 		<quickslot>
@@ -125,27 +120,27 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		138 3 44 44
+			rect		123 3 40 40
 			<panel>
 				id			slot_3_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_3_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_3_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44			
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
 		<quickslot>
@@ -153,27 +148,27 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		182 3 44 44
+			rect		163 3 40 40
 			<panel>
 				id			slot_4_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_4_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_4_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44			
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
 		<quickslot>
@@ -181,27 +176,27 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		226 3 44 44
+			rect		203 3 40 40
 			<panel>
 				id			slot_5_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_5_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_5_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44			
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
 		<quickslot>
@@ -209,27 +204,27 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		273 3 44 44
+			rect		243 3 40 40
 			<panel>
 				id			slot_6_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_6_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_6_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44			
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
 		<quickslot>
@@ -237,27 +232,27 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		317 3 44 44
+			rect		283 3 40 40
 			<panel>
 				id			slot_7_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_7_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_7_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44			
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
 		<quickslot>
@@ -265,36 +260,763 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		361 3 44 44
+			rect		323 3 40 40
 			<panel>
 				id			slot_8_cool
 				enable		true
 				visible		true
 				layer		2
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_8_skill
 				enable		true
 				visible		true
 				layer		1
-				rect		2 2 40 40
+				rect		2 2 36 36
 			</panel>
 			<panel>
 				id			slot_8_grd
 				enable		true
 				visible		true
 				layer		2
-				rect		0 0 44 44			
+				rect		0 0 40 40
 			</panel>
 		</quickslot>
-		
+		<quickslot>
+			id			slot_9
+			enable		true
+			visible		true
+			layer		100
+			rect		363 3 40 40
+			<panel>
+				id			slot_9_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_9_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_9_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_10
+			enable		true
+			visible		true
+			layer		100
+			rect		3 47 40 40
+			<panel>
+				id			slot_10_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_10_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_10_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_11
+			enable		true
+			visible		true
+			layer		100
+			rect		43 47 40 40
+			<panel>
+				id			slot_11_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_11_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_11_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_12
+			enable		true
+			visible		true
+			layer		100
+			rect		83 47 40 40
+			<panel>
+				id			slot_12_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_12_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_12_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_13
+			enable		true
+			visible		true
+			layer		100
+			rect		123 47 40 40
+			<panel>
+				id			slot_13_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_13_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_13_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_14
+			enable		true
+			visible		true
+			layer		100
+			rect		163 47 40 40
+			<panel>
+				id			slot_14_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_14_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_14_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_15
+			enable		true
+			visible		true
+			layer		100
+			rect		203 47 40 40
+			<panel>
+				id			slot_15_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_15_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_15_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_16
+			enable		true
+			visible		true
+			layer		100
+			rect		243 47 40 40
+			<panel>
+				id			slot_16_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_16_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_16_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_17
+			enable		true
+			visible		true
+			layer		100
+			rect		283 47 40 40
+			<panel>
+				id			slot_17_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_17_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_17_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_18
+			enable		true
+			visible		true
+			layer		100
+			rect		323 47 40 40
+			<panel>
+				id			slot_18_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_18_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_18_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_19
+			enable		true
+			visible		true
+			layer		100
+			rect		363 47 40 40
+			<panel>
+				id			slot_19_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_19_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_19_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_20
+			enable		true
+			visible		true
+			layer		100
+			rect		3 91 40 40
+			<panel>
+				id			slot_20_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_20_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_20_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_21
+			enable		true
+			visible		true
+			layer		100
+			rect		43 91 40 40
+			<panel>
+				id			slot_21_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_21_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_21_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_22
+			enable		true
+			visible		true
+			layer		100
+			rect		83 91 40 40
+			<panel>
+				id			slot_22_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_22_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_22_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_23
+			enable		true
+			visible		true
+			layer		100
+			rect		123 91 40 40
+			<panel>
+				id			slot_23_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_23_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_23_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_24
+			enable		true
+			visible		true
+			layer		100
+			rect		163 91 40 40
+			<panel>
+				id			slot_24_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_24_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_24_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_25
+			enable		true
+			visible		true
+			layer		100
+			rect		203 91 40 40
+			<panel>
+				id			slot_25_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_25_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_25_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_26
+			enable		true
+			visible		true
+			layer		100
+			rect		243 91 40 40
+			<panel>
+				id			slot_26_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_26_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_26_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_27
+			enable		true
+			visible		true
+			layer		100
+			rect		283 91 40 40
+			<panel>
+				id			slot_27_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_27_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_27_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_28
+			enable		true
+			visible		true
+			layer		100
+			rect		323 91 40 40
+			<panel>
+				id			slot_28_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_28_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_28_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<quickslot>
+			id			slot_29
+			enable		true
+			visible		true
+			layer		100
+			rect		363 91 40 40
+			<panel>
+				id			slot_29_cool
+				enable		true
+				visible		true
+				layer		2
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_29_skill
+				enable		true
+				visible		true
+				layer		1
+				rect		2 2 36 36
+			</panel>
+			<panel>
+				id			slot_29_grd
+				enable		true
+				visible		true
+				layer		2
+				rect		0 0 40 40
+			</panel>
+		</quickslot>
+		<label>
+			id			lbl_key_0
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		6 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		1
+			</title>
+		</label>
+		<label>
+			id			lbl_key_1
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		46 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		2
+			</title>
+		</label>
+		<label>
+			id			lbl_key_2
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		86 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		3
+			</title>
+		</label>
+		<label>
+			id			lbl_key_3
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		126 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		4
+			</title>
+		</label>
+		<label>
+			id			lbl_key_4
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		166 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		5
+			</title>
+		</label>
+		<label>
+			id			lbl_key_5
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		206 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		6
+			</title>
+		</label>
+		<label>
+			id			lbl_key_6
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		246 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		7
+			</title>
+		</label>
+		<label>
+			id			lbl_key_7
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		286 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		8
+			</title>
+		</label>
+		<label>
+			id			lbl_key_8
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		326 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		9
+			</title>
+		</label>
+		<label>
+			id			lbl_key_9
+			enable		true
+			visible		true
+			layer		125
+			align		left
+			intersect	false
+			rect		366 5 14 14
+			<title>
+				color		FFFFE066
+				fontIndex	2
+				text		0
+			</title>
+		</label>
 		<button>
 			id			btn_slot_up
 			enable		true
 			visible		true
-			layer		100
-			rect		407 4 13 13
+			layer		120
+			rect		408 38 14 14
 			sound		1
 			<image>
 				key		0
@@ -316,20 +1038,21 @@
 			id			lbl_slotNum
 			enable		true
 			visible		true
-			layer		101
+			layer		121
 			align		center
-			rect		410 18 7 13
+			rect		408 68 14 16
 			<title>
-				color		ffffffff
+				color		FFFFD700
 				fontIndex	2
+				text		1
 			</title>
 		</label>
 		<button>
 			id			btn_slot_down
 			enable		true
 			visible		true
-			layer		100
-			rect		407 33 13 13
+			layer		120
+			rect		408 100 14 14
 			sound		1
 			<image>
 				key		0
@@ -347,5 +1070,51 @@
 				index	113
 			</image>
 		</button>
-	</panel>
+	<button>
+id btn_lock
+enable true
+visible false
+layer 120
+sound 1
+rect 408 113 13 13
+<image>
+key 0
+screen newMainbar
+index 247
+</image>
+<image>
+key over
+screen newMainbar
+index 248
+</image>
+<image>
+key down
+screen newMainbar
+index 249
+</image>
+</button>
+<button>
+id btn_unlock
+enable true
+visible true
+layer 120
+sound 1
+rect 408 113 13 13
+<image>
+key 0
+screen newMainbar
+index 250
+</image>
+<image>
+key over
+screen newMainbar
+index 251
+</image>
+<image>
+key down
+screen newMainbar
+index 252
+</image>
+</button>
+</panel>
 </window>

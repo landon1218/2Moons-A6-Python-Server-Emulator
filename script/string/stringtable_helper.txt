@@ -1474,7 +1474,7 @@ code 3
       
      - Argate needed to raise items to level <color=FFF568>+1 ~ +3</color> : <color=A49FD3>Copper Argate</color>
         Argate needed to raise items to level <color=FFF568>+4 ~ +6</color> : <color=A49FD3>Silver Argate</color> 
-        Argate needed to raise items to level <color=FFF568>+7 ~ +9</color> : <color=A49FD3>Gold Argate</color> 
+        Argate needed to raise items to level <color=FFF568>+7 ~ +12</color> : <color=A49FD3>Gold Argate</color> 
 }
 
 </cate>

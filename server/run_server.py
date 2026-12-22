@@ -23,7 +23,12 @@ def main():
                                   log_buf],
                         force=True)   # install_log_buffer already gave root a handler: without force
                                       # basicConfig is a no-op and nothing reaches server.log or stdout
+    if os.name == "nt":                   # a busy computer must not make the world stutter: priority "above normal"
+        import ctypes
+        ctypes.windll.kernel32.SetPriorityClass(ctypes.c_void_p(-1), 0x8000)          # -1: this process
     world = World(cfg)
+    from dkserver import preload
+    preload.run(world)                    # before the ports open: the first player must not wait for the tables
 
     async def go():
         s1 = await net.serve(LoginSession, cfg["host"], cfg["login_port"], world)
@@ -37,6 +42,10 @@ def main():
             log_buffer=log_buf,
         )
         asyncio.get_running_loop().create_task(world.tick_loop())
+        if (cfg.get("bots") or {}).get("enabled"):     # player bots (dkserver/bots, BOTS.md)
+            from dkserver.bots import BotManager
+            world.bots = BotManager(world)
+            world.bots.start()
         await asyncio.gather(s1.serve_forever(), s2.serve_forever(), s3.serve_forever(), s4.serve_forever())
 
     asyncio.run(go())

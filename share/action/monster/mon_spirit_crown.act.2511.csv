@@ -7,7 +7,7 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,STAND,1,Monster\crown\mon_spirit_crown_stand.anim,1,1,1,0,0,0,0,0,0,0,0
 0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
 0,MOVE,0,Monster\crown\mon_spirit_crown_dead.anim,1,1,1,0,0,0,0,0,0,0,0
-0,MOVE,1,,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\crown\mon_spirit_crown_dead.anim,1,1,1,0,0,0,0,0,0,0,0
 0,ATTACK,0,,4,1,1,0,0,0.65,0,1,0,0,0
 0,BLOCKING,0,,10,1,1,0,0,0,0,0,0,0,0
 0,BLOCKED,0,,10,1,1,0,0,0,0,0,0,0,0

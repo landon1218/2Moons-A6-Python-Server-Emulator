@@ -1,4 +1,4 @@
-"""In-game GM / test commands, typed in normal chat with a '.' prefix ('/' is taken by the client, '!' is shout = 0x50d0006).
+﻿"""In-game GM / test commands, typed in normal chat with a '.' prefix ('/' is taken by the client, '!' is shout = 0x50d0006).
 
   .help                     list commands
   .where                    map and position
@@ -24,6 +24,7 @@ Staff administration (role needed in brackets, see dkserver/roles.py):
   .summon <char>            teleport a player to you                               [OPR]
   .ban <char|@acct> [reason] / .unban <char|@acct>                                 [OPR]
   .notice <text>            scrolling banner to everyone                           [OPR]
+  .announce [text]          the same; without text it opens the announcement window [OPR]
   .role <char|@acct> <dev|gm|opr|vgm|none>   GM may hand out OPR/VGM, DEV any role [GM]
 Players without a role cannot use commands; their '.' lines are normal chat.  Calls with admin=True (tools/gm.sh,
 tools/gmto.sh, the control panel) skip the role check.
@@ -33,10 +34,10 @@ from .gamedata import data
 from . import pcdata, roles
 
 # Every command name handle() knows (role gating: roles.cmd_level).
-ALL_CMDS = {"pet", "event", "events", "df", "deadfront", "dks", "siege", "help", "where", "tp", "go", "npc", "strip", "equipall",
+ALL_CMDS = {"bots", "pet", "event", "events", "df", "deadfront", "dks", "siege", "help", "where", "tp", "go", "npc", "strip", "equipall",
             "maps", "mob", "spawn", "kill", "level", "exp", "heal", "hurt", "resync", "die", "god", "rate", "item",
             "items", "money", "dcoin", "dcoins", "drop", "dg", "dungeon", "rebirth", "shadowakris", "variant", "save",
-            "learnall", "helpall", "who", "kick", "mute", "unmute", "goto", "summon", "ban", "unban", "notice", "role"}
+            "learnall", "helpall", "who", "kick", "mute", "unmute", "goto", "summon", "ban", "unban", "notice", "announce", "role"}
 
 
 def _say(sess, text):
@@ -63,7 +64,11 @@ def _dcoin(sess, a):
     w = sess.server
     if not a:
         return _say(sess, "D-coins: %d" % sess.ch.get("dcoin", 0))
-    n = int(a[0])
+    try:
+        n = int(a[0])
+    except ValueError:
+        return _say(sess, "dcoin needs an integer amount")
+    n = max(-pcdata.MAX_DCOIN, min(pcdata.MAX_DCOIN, n))
     online = {p.ch["id"]: p for p in w.players.values() if p.ch}
     if len(a) == 1:
         targets = [sess.ch["id"]]
@@ -82,12 +87,13 @@ def _dcoin(sess, a):
     for cid in targets:
         p = online.get(cid)
         ch = p.ch if p else w.db.char(cid)
-        ch["dcoin"] = max(0, ch.get("dcoin", 0) + n)
+        before = max(0, min(pcdata.MAX_DCOIN, int(ch.get("dcoin", 0) or 0)))
+        ch["dcoin"] = max(0, min(pcdata.MAX_DCOIN, before + n))
         w.db.save_char(ch)
         if p:
             p.send_dcoin()                      # open D-shop windows refresh their balance
         done.append("%s=%d" % (ch["name"], ch["dcoin"]))
-    _say(sess, "D-coins %+d: %s" % (n, ", ".join(done)))
+    _say(sess, "D-coins %+d (cap %s): %s" % (n, format(pcdata.MAX_DCOIN, ","), ", ".join(done)))
 
 
 def muted_for(sess):
@@ -123,6 +129,10 @@ def _kick(p, reason):
         p.save()
     except Exception:
         pass
+    if getattr(p, "is_bot", False):       # a player bot has no connection: its manager logs it out
+        import asyncio
+        asyncio.get_event_loop().create_task(p.manager.logout(p.ch["id"], quiet=True))
+        return
     try:
         p.w.close()                       # the session's on_close removes it from the world
     except Exception:
@@ -183,8 +193,11 @@ def _staff(sess, cmd, a):
         else:
             w.db.set_ban(aid, False, "")
             _say(sess, "unbanned %s" % label)
-    elif cmd == "notice":
-        w.announce_banner(" ".join(a))
+    elif cmd in ("notice", "announce"):
+        if a:
+            w.announce_banner(" ".join(a))
+        elif cmd == "announce":
+            sess.send(0x50f0029, bytes(16))                  # a11ui/announce.cpp: the client's GM announcement window
     elif cmd == "role":
         aid, label = _account_of(w, a[0])
         if aid is None:
@@ -246,6 +259,11 @@ def handle(sess, text, admin=False):
     if cmd == "dks":
         from . import square
         _say(sess, square.command(sess, a))
+        return True
+    if cmd == "bots":
+        from . import bots
+        for line in bots.command(w, a).split("\n"):
+            _say(sess, line)
         return True
     try:
         if _staff(sess, cmd, a):
@@ -388,7 +406,8 @@ def handle(sess, text, admin=False):
             hits = [(i, t) for i, t in sorted(I.table().items.items()) if q in t["name"].lower()][:10]
             _say(sess, " | ".join("%d %s L%d" % (i, t["name"], t["reqlv"]) for i, t in hits) or "none")
         elif cmd == "money":
-            sess.add_money(int(a[0]))
+            n = max(-pcdata.MAX_MONEY, min(pcdata.MAX_MONEY, int(a[0])))
+            sess.add_money(n)
         elif cmd in ("dcoin", "dcoins"):
             _dcoin(sess, a)
         elif cmd == "drop":

@@ -2366,6 +2366,12 @@ code 22000 #10 Contribution Pts Message
 [message]Your Contribution to Braiken increased by 10 Pts.
 }
 
+code 11000
+{
+Bring me Fortress Vouchers
+whenever you have them.
+}
+
 </cate>
 
 

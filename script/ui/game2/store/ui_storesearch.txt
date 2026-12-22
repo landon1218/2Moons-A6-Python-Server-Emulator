@@ -5874,4 +5874,48 @@ fontindex 4
 position 0 3
 </title>
 </label>
+<button>
+id btn_sell
+enable true
+visible true
+layer 100
+rect 172 455 128 19
+sound 1
+<image>
+key none
+screen common
+index 1
+color CC2A3040
+</image>
+<image>
+key over
+screen common
+index 1
+color EE3B4866
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1E2433
+</image>
+<title>
+state none
+color ffffd700
+fontIndex 4
+position 6 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 6 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 7 4
+</title>
+</button>
 </window>

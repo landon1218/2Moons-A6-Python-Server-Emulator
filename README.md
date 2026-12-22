@@ -8,6 +8,17 @@ Trans-Up, Crespo Abyss, DK Square, castle siege, parties, grades, auction house,
 shields.  The client side of that (A11 windows in `a11ui.dll`, the patched `Dekaron.exe`, the client data) is in the
 full game package, not in this repository.
 
+New since 17 December 2026:
+
+- Damage, block, critical hits and resistances follow the original servers' formulas; worn armour counts.
+- Monsters can be gathered: they follow their target until it is too far away or changes maps. The normal swings of the A11 classes hit everything near.
+- Upgrades to +12, towns in festival dress, custom events, voice chat, duels, a quest tracker, missing summons.
+- Player bots that level, trade, chat and join parties and guilds (`bots` in `config.json`).
+- The first login after a server start no longer throws the player out: all tables are read before the ports open.
+
+An older client can log in, but +10 to +12 items, the festival towns, the quest tracker, voice chat and the new summons need the files of the
+full game package.
+
 ## Layout
 
 ```
@@ -22,6 +33,7 @@ server/
   config.json            ports, rates, GM accounts
   dkserver/              server code (includes the web control panel)
   gear_drops.json        option / socket / variant chances of dropped gear (the editor changes them too)
+  custom_events/         events of your own, one file each (README there)
   data/                  quest, grade, pet, status and shop tables (the SQLite database is created here on first run)
 ```
 
@@ -88,6 +100,31 @@ No account has GM rights by default. To grant them, list account names in `serve
 ```
 
 Roles, highest first: `dev`, `gm`, `opr`, `vgm`. GM commands are typed in chat starting with `.` (for example `.god`, `.spawn`, `.tp`).
+
+## Settings in server/config.json
+
+| Setting | Meaning |
+|---------|---------|
+| `rates` | EXP, drop and DIL rates |
+| `max_chars_per_account` | characters per account, 6 at most (the client shows no more) |
+| `auto_learn_skills` | `true`: characters learn every skill of their class and level by themselves; `false`: from skill books |
+| `monster_damage_rate` | scales everything monsters do to players |
+| `max_mob_aggro` | how many monsters follow one player at once |
+| `mob_chase_range` | tiles between a monster and its target at which it gives up; it follows any distance from its home |
+| `bots` | player bots: `enabled`, how many there are (`population`) and how many are online (`min_online` - `max_online`) |
+| `voice_chat` | `{"enabled": true, "radius": 16}`: voice chat between players nearby and in a party (needs the client of the full game package) |
+
+Restart the server after a change.
+
+## Castle siege (Genoa)
+
+The battle is every **Sunday at 21:00**, by the clock of the PC the server runs on.
+
+- The master of the guild that owns the castle can announce another hour, 10 to 22, in the siege window.
+- A GM can type `.siege hour 19` in chat. Either way it counts for the coming battle; after it the hour is 21 again.
+- `.siege start 60` begins a battle now, for 60 minutes. At least one attacking guild has to be registered: `.siege join GUILDNAME`.
+- `.siege` alone shows the owner, the attackers and when the next battle is. `.siege end` stops one.
+- The usual hour (21) and day are written into `server/dkserver/siege.py`; length and costs of the battle are in `share/siege/config.csv` (`WARTIME`, in seconds).
 
 The game client is not in this repository (see "Full game package" above).
 

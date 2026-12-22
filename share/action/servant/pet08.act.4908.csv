@@ -8,5 +8,5 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,SM_STAND,0,Monster\Pet08\Pet08_stand.anim,4,1,17,0,0,0,0,0,0,0,0
 0,SM_STAND,1,Monster\Pet08\Pet08_stand.anim,4,1,17,0,0,0,0,0,0,0,0
 0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
-0,MOVE,0,Monster\Pet08\Pet08_walk.anim,4,1,0.9,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\Pet08\Pet08_run.anim,4,1,0.9,0,0,0,0,0,0,0,0
 0,MOVE,1,Monster\Pet08\Pet08_run.anim,4,1,0.9,0,0,0,0,0,0,0,0

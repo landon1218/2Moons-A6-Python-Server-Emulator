@@ -58,6 +58,7 @@ class ItemTable:
                         stack_min=max(1, _i(g("StackDrop_Min"), 1)),
                         stack_max=max(1, _i(g("StackDrop_Max"), 1)),
                         # fortification chain: each +N is its own item (BeforeLevelIndex / NextLevelIndex)
+                        dfn=_i(g("Level 0 Defance Min")),               # armour and shields: "Def" of the tooltip (low end = high end in all of them)
                         ulv=_i(g("Level 0 Item LV")), rank=_i(g("Rank")), prev=_i(g("BeforeLevelIndex")), next=_i(g("NextLevelIndex")),
                         # socket slot eligibility (0x7905b0 / 0x65a6c0: Wear : Drop Socket 1EA..4EA Rate != 0)
                         socket_rates=(
@@ -145,6 +146,25 @@ def table():
     if TABLE is None:
         TABLE = ItemTable()
     return TABLE
+
+
+_POTIONS = None
+
+
+def potion_ids():
+    """Every item whose use heals at once and waits for the common potion cooldown (inventory.py, cashitems.drink, moreitems.py)."""
+    global _POTIONS
+    if _POTIONS is None:
+        _POTIONS = []
+        for idx, it in sorted(table().items.items()):
+            k, c = it["kind"], it["code"]
+            if it["type"] != 0 or k not in ("etc", "cash") or not it["value"] > 0:
+                continue
+            row = item_status(it["value"]) if c == 28 or k == "etc" and c in (12, 19) or k == "cash" and c == 12 else None
+            if row and (row["hp"] or row["mp"] or row["hp_pct"] or row["mp_pct"]) or \
+                    c in (1, 2, 31, 32) or 0x32 <= c <= 0x37 or k == "cash" and c in (17, 18):
+                _POTIONS.append(idx)
+    return _POTIONS
 
 
 # ---------- item values ----------
@@ -310,12 +330,26 @@ def from_hex(h):
     return {"i": idx, "c": c, "s": s, "o": opts}
 
 
+LEGACY_ITEM_REMAP = {
+    3172: 3171, 3173: 3171, 3174: 3171, 3175: 3171, 3186: 3171,
+    3187: 3171, 3188: 3171, 3189: 3171, 3190: 3171, 3191: 3171, 3192: 3171,
+}
+
+
 def norm(it):
     if isinstance(it, str):
-        return from_hex(it)
-    if isinstance(it, dict) and ("s" not in it or "o" not in it or "c" not in it):
-        # a bare {"i": idx} (older saves, GM / quest grants): fill in what the item stream needs
-        it.setdefault("s", []); it.setdefault("o", []); it.setdefault("c", new_item(it["i"]).get("c", 0))
+        it = from_hex(it)
+    if isinstance(it, dict):
+        if it.get("i") in LEGACY_ITEM_REMAP:
+            it["i"] = LEGACY_ITEM_REMAP[it["i"]]
+        if "s" not in it or "o" not in it or "c" not in it:
+            # a bare {"i": idx} (older saves, GM / quest grants): fill in what the item stream needs
+            it.setdefault("s", []); it.setdefault("o", []); it.setdefault("c", new_item(it["i"]).get("c", 0))
+        if not it.get("c"):
+            t = table().get(it["i"])
+            if t and t["stack"] > 0:
+                # Upgrade legacy pre-stacking saved items (e.g. Return Scrolls / Argates / Event items with c=0)
+                it["c"] = 1
     return it
 
 
@@ -358,6 +392,11 @@ def unit_price(it, price):
 def buy_price(it, buy_ratio=10):
     t = table().get(norm(it)["i"])
     return unit_price(it, t["price"]) * buy_ratio // 10 if t else 0
+
+
+def piece_price(t):
+    """csv Price of one piece (Price is that of a full stack)"""
+    return (t.get("price") or 0) / max(1, t.get("stack") or 1) if t else 0
 
 
 def sell_price(it, sell_ratio=3, max_sell=20000):
@@ -505,10 +544,11 @@ class Bag:
         return sum(e[1].get("c") or 1 for e in self.entries if e[1]["i"] == idx)
 
     def take(self, idx, n):
-        """remove n of item idx (stack-aware); returns True if enough were there"""
+        """remove n of item idx (stack-aware); returns True if enough were there.  From the first cell on, like the client
+        does for 0x5000005 (0x8298c0, walk 0x639660): in any other order the free cells of the two differ afterwards."""
         if self.count(idx) < n:
             return False
-        for e in list(self.entries):
+        for e in sorted(self.entries, key=lambda x: x[0]):
             if n <= 0:
                 break
             if e[1]["i"] != idx:

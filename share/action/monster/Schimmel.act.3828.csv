@@ -4,7 +4,7 @@ Skeleton,Monster\Schimmel.skel,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
 0,STAND,0,Monster\Schimmel\Schimmel_stand.anim,1,1,2,0,0,0,0,0,0,0,0
-0,STAND,1,Monster\Schimmel\Schimmel_cstand.anim,1,1,1,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\Schimmel\Schimmel_stand.anim,1,1,1,0,0,0,0,0,0,0,0
 0,MOVE,0,Monster\Schimmel\Schimmel_walk.anim,1,1,1,0,0,0,0,0,0,0,0
 0,MOVE,1,Monster\Schimmel\Schimmel_crun.anim,1,1,1,0,0,0,0,0,0,0,0
 0,ATTACK,0,Monster\Schimmel\Schimmel_att01.anim,4,1,0.03,0,0,1,0,1,0,0,0

@@ -602,7 +602,7 @@ code 100
 
 code 101
 {
- Destruction
+ Destruct
 }
 
 code 102
@@ -617,7 +617,7 @@ code 103
 
 code 104
 {
-   TransUp
+   Trans-Up
 }
 
 code 200
@@ -637,7 +637,7 @@ code 202
 
 code 203
 {
-  TransUp
+  Trans-Up
 }
 
 code 300
@@ -662,7 +662,7 @@ code 303
 
 code 304
 {
-  TransUp
+  Trans-Up
 }
 
 code 400
@@ -687,7 +687,7 @@ code 403
 
 code 404
 {
-  TransUp
+  Trans-Up
 }
 
 code 500
@@ -707,7 +707,7 @@ code 502
 
 code 503
 {
-  TransUp
+  Trans-Up
 }
 
 code 600
@@ -722,7 +722,7 @@ code 601
 
 code 602
 {
-   TransUp
+   Trans-Up
 }
 
 code 700
@@ -762,7 +762,7 @@ code 1002
 
 code 1003
 {
-<center>Trans Up
+<center>Trans-Up
 }
 
 code 1100
@@ -772,12 +772,12 @@ code 1100
 
 code 1101
 {
-<center>Shadow Krie
+<center>Shadow
 }
 
 code 1102
 {
-<center>Transformation
+<center>Transform
 }
 
 code 1103
@@ -787,7 +787,7 @@ code 1103
 
 code 1104
 {
-<center>Trans Up
+<center>Trans-Up
 }
 
 code 1200
@@ -807,7 +807,7 @@ code 1202
 
 code 1203
 {
-<center>Trans Up
+<center>Trans-Up
 }
 
 code 1300
@@ -827,7 +827,27 @@ code 1302
 
 code 1303
 {
-<center>Trans Up
+<center>Trans-Up
+}
+
+code 800
+{
+<center>Force
+}
+
+code 801
+{
+<center>Egis
+}
+
+code 802
+{
+<center>Inat
+}
+
+code 803
+{
+<center>Trans-Up
 }
 
 </cate>
@@ -2858,7 +2878,7 @@ code 85
 
 code 83
 {
-[Coin Shop] Supplies, books, weapons
+[Coin Shop] Buy with B / P Coins
 }
 
 code 84
@@ -3689,7 +3709,7 @@ code 116
 
 code 117
 {
-+7 ~ +9
++7 ~ +12
 }
 
 code 118

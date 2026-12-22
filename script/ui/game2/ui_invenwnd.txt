@@ -654,4 +654,704 @@
 			position		2 4
 		</title>
 	</button>
+	<panel>
+		id			pan_cool_0
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		7 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_1
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		39 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_2
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		71 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_3
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		103 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_4
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		135 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_5
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		167 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_6
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		199 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_7
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		231 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_8
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		263 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_9
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		295 332 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_10
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		7 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_11
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		39 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_12
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		71 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_13
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		103 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_14
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		135 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_15
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		167 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_16
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		199 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_17
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		231 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_18
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		263 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_19
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		295 364 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_20
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		7 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_21
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		39 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_22
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		71 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_23
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		103 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_24
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		135 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_25
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		167 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_26
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		199 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_27
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		231 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_28
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		263 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_29
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		295 396 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_30
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		7 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_31
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		39 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_32
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		71 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_33
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		103 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_34
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		135 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_35
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		167 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_36
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		199 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_37
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		231 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_38
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		263 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_39
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		295 428 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_40
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		7 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_41
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		39 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_42
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		71 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_43
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		103 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_44
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		135 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_45
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		167 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_46
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		199 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_47
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		231 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_48
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		263 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
+	<panel>
+		id			pan_cool_49
+		enable		true
+		visible		false
+		intersect	false
+		layer		210
+		rect		295 460 31 31
+		<image>
+			key		none
+			screen	common
+			index	1
+			color	c0010101
+		</image>
+	</panel>
 </window>

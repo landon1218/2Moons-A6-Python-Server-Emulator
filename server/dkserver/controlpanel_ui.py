@@ -366,6 +366,12 @@ PANEL_HTML = r"""<!DOCTYPE html>
           <div class="card-hd"><h3>Promotional &amp; Rate Events</h3><span class="muted">Toggle on/off live</span></div>
           <div id="promo-list"></div>
         </div>
+        <div class="card">
+          <div class="card-hd"><h3>Custom Events</h3>
+            <button class="btn btn-sm" onclick="loadEvents(true)">Look for new files</button></div>
+          <p class="muted" style="margin:0 0 12px; font-size:12px;">One file is one event. Put it into <code id="ce-folder"></code> and it shows up here.</p>
+          <div id="custom-list"></div>
+        </div>
       </section>
 
       <!-- GUILDS -->
@@ -913,8 +919,67 @@ function renderAccounts() {
   </tr>`).join('');
 }
 
-async function loadEvents() {
+function settingField(key, name, s) {
+  const id = `ce-${key}-${name}`, at = `id="${id}" data-ce="${key}" data-set="${name}"`;
+  let f;
+  if (s.kind === 'choice') f = `<select class="input" ${at}>${s.options.map(o =>
+    `<option value="${esc(String(o.value))}" ${String(o.value) === String(s.value) ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}</select>`;
+  else if (s.kind === 'flag') f = `<input type="checkbox" ${at} ${s.value ? 'checked' : ''}>`;
+  else if (s.kind === 'number') f = `<input class="input" type="number" step="any" min="${s.low ?? ''}" max="${s.high ?? ''}" ${at} value="${s.value}">`;
+  else f = `<input class="input" type="text" ${at} value="${esc(String(s.value))}">`;
+  return `<label for="${id}" title="${esc(s.help)}" style="display:flex; flex-direction:column; gap:4px; font-size:12px; min-width:150px;">
+    <span class="muted">${esc(s.label)}</span>${f}</label>`;
+}
+
+function renderCustom(d) {
+  document.getElementById('ce-folder').textContent = d.folder || '';
+  const box = document.getElementById('custom-list');
+  if (box.contains(document.activeElement) && document.activeElement.dataset.ce) return;   // somebody is filling in a setting
+  const list = state.events.filter(e => e.kind === 'custom');
+  const broken = Object.entries(d.broken || {}).map(([n, e]) => `<div class="ev-item"><div><strong>${esc(n)}</strong>
+    <span class="badge b-red">Cannot be loaded</span><div class="muted" style="font-size:12px; margin-top:2px;">${esc(e)}</div></div></div>`).join('');
+  box.innerHTML = list.map(e => {
+    const fields = Object.entries(e.settings || {}).map(([n, s]) => settingField(e.key, n, s)).join('');
+    const acts = e.active ? Object.entries(e.actions || {}).map(([n, l]) =>
+      `<button class="btn btn-sm" onclick="eventAction('${e.key}', '${esc(n)}')">${esc(l)}</button>`).join('') : '';
+    return `<div class="ev-item" style="flex-direction:column; align-items:stretch; gap:10px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+        <div><strong>${esc(e.name)}</strong> ${e.active ? '<span class="badge b-green">Active</span>' : '<span class="badge b-gray">Off</span>'}
+          <span class="muted" style="font-size:11px;">${esc(e.file || '')}${e.version ? ' v' + esc(e.version) : ''}</span>
+          <div class="muted" style="font-size:12px; margin-top:2px;">${esc(e.description)}</div>
+          ${e.status ? `<div style="font-size:12px; margin-top:4px;">${esc(e.status)}</div>` : ''}
+          ${e.error ? `<div style="font-size:12px; margin-top:4px; color:var(--red);">${esc(e.error)}</div>` : ''}</div>
+        <button class="btn btn-sm ${e.active ? 'btn-danger' : 'btn-ok'}" onclick="toggleEvent('${e.key}', ${!e.active})">${e.active ? 'Disable' : 'Enable'}</button>
+      </div>
+      ${fields ? `<div class="row" style="flex-wrap:wrap; align-items:flex-end; gap:12px;">${fields}
+        <button class="btn btn-sm btn-primary" onclick="saveEvent('${e.key}')">Save settings</button></div>` : ''}
+      ${acts ? `<div class="row">${acts}</div>` : ''}
+    </div>`;
+  }).join('') + broken || '<p class="muted">No custom events are installed.</p>';
+}
+
+async function saveEvent(key) {
+  const values = {};
+  document.querySelectorAll(`[data-ce="${key}"]`).forEach(f => { values[f.dataset.set] = f.type === 'checkbox' ? f.checked : f.value; });
+  try {
+    const r = await api('POST', '/api/events/settings', { key, values });
+    toast(r.message || 'Saved');
+    if (document.activeElement) document.activeElement.blur();
+    await loadEvents();
+  } catch (e) { toast(e.message, 'err'); }
+}
+
+async function eventAction(key, action) {
+  try {
+    const r = await api('POST', '/api/events/action', { key, action });
+    toast(r.message || 'Done');
+    await loadEvents();
+  } catch (e) { toast(e.message, 'err'); }
+}
+
+async function loadEvents(say) {
   const d = await api('GET', '/api/events');
+  if (say === true) toast('Custom events: ' + d.events.filter(e => e.kind === 'custom').length);
   state.season = d.season;
   state.events = d.events || [];
   const seasons = [
@@ -929,7 +994,8 @@ async function loadEvents() {
     </button>`;
   }).join('');
 
-  const promos = state.events.filter(e => e.kind !== 'seasonal');
+  renderCustom(d);
+  const promos = state.events.filter(e => e.kind !== 'seasonal' && e.kind !== 'custom');
   document.getElementById('promo-list').innerHTML = promos.map(e => `<div class="ev-item">
     <div>
       <strong>${esc(e.name)}</strong> ${e.active ? '<span class="badge b-green">Active</span>' : '<span class="badge b-gray">Off</span>'}

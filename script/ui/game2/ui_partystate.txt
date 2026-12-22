@@ -161,6 +161,48 @@
 			color	ffffffff
 			screen	etc_01
 			index	45
+		</stateimage>
+		<stateimage>
+			key		6
+			color	ffffffff
+			screen	etc_01
+			index	206
+		</stateimage>
+		<stateimage>
+			key		7
+			color	ffffffff
+			screen	etc_01
+			index	207
+		</stateimage>
+		<stateimage>
+			key		8
+			color	ffffffff
+			screen	etc_01
+			index	208
+		</stateimage>
+		<stateimage>
+			key		9
+			color	ffffffff
+			screen	etc_01
+			index	209
+		</stateimage>
+		<stateimage>
+			key		10
+			color	ffffffff
+			screen	etc_01
+			index	210
+		</stateimage>
+		<stateimage>
+			key		11
+			color	ffffffff
+			screen	etc_01
+			index	211
+		</stateimage>
+		<stateimage>
+			key		12
+			color	ffffffff
+			screen	etc_01
+			index	212
 		</stateimage>	
 		
 		<panel>

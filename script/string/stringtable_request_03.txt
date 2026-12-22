@@ -1881,6 +1881,12 @@ code 30004
 DIL: 187,200 DIL
 }
 
+code 11000
+{
+Please finish hunting the monsters
+and return to me.
+}
+
 </cate>
 
 <cate> 5140 #Quilue Rhianna

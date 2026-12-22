@@ -305,3 +305,89 @@ You now soar above all mortals in Trieste!
 }
 
 </cate>
+
+<cate> 1281
+code 11
+{
+Return to Avalon Island
+}
+
+code 100
+{
+Cannot proceed at your current level.
+}
+
+code 1000
+{
+You are not ready to use this altar.
+}
+
+code 10000
+{
+The Altar of Favnil hums with
+ancient energy.
+
+Return to Avalon Island?
+}
+
+code 10001
+{
+Return to Avalon Island.
+}
+
+code 10002
+{
+Stay here.
+}
+
+code 10020
+{
+The altar falls silent.
+}
+
+</cate>
+
+<cate> 1781
+code 11
+{
+[Exchange] Map of Fortress [Ark]
+}
+
+code 100
+{
+Cannot proceed at your current level.
+}
+
+code 1000
+{
+[message] You do not have Map of Fortress [Duke].
+}
+
+code 2000
+{
+[message] Your inventory is full.
+}
+
+code 3000
+{
+Make room in your inventory first.
+}
+
+code 10000
+{
+Would you like to exchange your
+Map of Fortress [Duke] for
+a Map of Fortress [Ark]?
+}
+
+code 10001
+{
+Exchange for Map of Fortress [Ark].
+}
+
+code 10002
+{
+Not right now.
+}
+
+</cate>

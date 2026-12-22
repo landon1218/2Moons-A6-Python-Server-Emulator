@@ -1,5 +1,5 @@
 Creature,ITEM,,,,,,,,,,,,,,
-Index,54001,,,,,,,,,,,,,,
+Index,40050,,,,,,,,,,,,,,
 Skeleton,Item\Armor\WIng\WAR_EQU_WIN.skel,,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime,DefaultAction

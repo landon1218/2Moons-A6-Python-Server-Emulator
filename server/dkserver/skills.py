@@ -24,14 +24,31 @@ def _i(v, d=0):
         return d
 
 
+# StyleCode names of the skill files -> the weapon style number (world.weapon_style; client parser 0x47fcb0, 25.. re/patches/new_classes.py)
+STYLES = {n: i for i, n in enumerate((
+    "FREE", "BAREHANDS", "SHORTSWORD", "SWORD", "LONGSWORD", "SPEAR", "POLEARM", "BOW", "CROSS_BOW", "STAFF", "DUAL", "WAND", "MACE", "AX",
+    "SHIELD", "SHIELD_SHORTSWORD", "SHIELD_SWORD", "SHIELD_MACE", "SHIELD_AX", "GREAT_MACE", "GREAT_AX", "TWIN_SWORD", "BLOODWHIP",
+    "FISHING_ROD", "GAUNTLET", "ALOKEN_SPEAR", "GUARDARM", "GUARDARM_SPEAR", "GUARDARM_SHORTSWORD", "DUALBLADE", "SCYTHE", "ORB",
+    "GREAT_FALCHION", "KATAR", "SEALFORCE"))}
+
+
 class Skill:
     __slots__ = ("idx", "name", "en_name", "file", "cls", "max_level", "kind", "distance", "levels", "combos", "rows",
-                 "target", "avail")
+                 "target", "avail", "styles", "ticks")
+
+    def fits(self, style):
+        """May it be cast with this weapon style in the hands (world.weapon_style)?"""
+        return not self.styles or 0 in self.styles or style in self.styles
 
     @property
     def passive(self):
         """MASTERY / PASSIVE skills only add stat options; they are never cast and never go on the quick bar."""
         return self.kind in ("MASTERY", "PASSIVE")
+
+    def combo_index(self, level, step):
+        """Row of the combo table a step of this level uses: StartComboIndex + (step - 1), at most EndComboIndex"""
+        lv = self.levels[level]; i = lv["combo"] + max(0, step - 1)
+        return min(i, lv["end"]) if lv.get("end") else i
 
     def row(self, level, step):
         """The combo-table row a cast uses: StartComboIndex + (combo step - 1), clamped to EndComboIndex.
@@ -39,10 +56,7 @@ class Skill:
         lv = self.levels.get(level)
         if not lv:
             return None
-        i = lv["combo"] + max(0, step - 1)
-        if lv.get("end"):
-            i = min(i, lv["end"])
-        r = self.rows.get(i)
+        r = self.rows.get(self.combo_index(level, step))
         # steps without a result (Energy Jab's wind-up step 1, its follow-through step 3) do nothing
         return r if r and r[0] else None
 
@@ -71,7 +85,7 @@ def _load(path):
     s.distance = _i(head.get("Distance", ["3"])[0], 3)
     s.target = head.get("Target", [""])[0].strip()
     s.avail = _i(head.get("AvailFlag", ["1"])[0], 1)
-    s.levels, s.combos, s.rows = {}, {}, {}
+    s.levels, s.combos, s.rows, s.styles, s.ticks = {}, {}, {}, set(), {}
     last = None
     sec = None
     for r in rows:
@@ -91,6 +105,8 @@ def _load(path):
         if sec == "ComboIndex" and len(r) > 15:
             if int(r[0]) not in s.rows:      # the first ComboIndex table is the combo table; a later one is styles
                 s.combos[int(r[0])] = [_i(a) for a in r[9:16]]
+                s.ticks[int(r[0])] = _i(r[4])    # ms this step plays
+                if len(r) > 20 and r[20].strip() in STYLES: s.styles.add(STYLES[r[20].strip()])
                 s.rows[int(r[0])] = (_i(r[8]), [_i(a) for a in r[9:16]],
                                      tuple(_i(r[k]) if len(r) > k else 0 for k in (16, 17, 18)))
         elif sec == "LevelIndex" and len(r) > 16 and int(r[0]) > 0:

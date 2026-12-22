@@ -199,7 +199,7 @@ def use(sess, e, it):
         now = time.monotonic()
         if now < getattr(sess, "_potion_ready", 0.0) or not (hp and ch["hp"] < sess.max_hp() or mp and ch["mp"] < sess.max_mp()):
             return False
-        sess._potion_ready = now + sess.POTION_COOLDOWN
+        sess.rest_potions(now)
         for k, on, top in (("hp", hp, sess.max_hp()), ("mp", mp, sess.max_mp())):
             if on:
                 ch[k] = min(top, ch[k] + top * it["value"] // 100)

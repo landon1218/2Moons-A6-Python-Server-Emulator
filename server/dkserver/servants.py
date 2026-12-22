@@ -12,6 +12,8 @@ and pulls aggro: a monster it hits targets the servant (monster_ai accepts a ser
 """
 import csv, logging, math, os, random, struct, time
 
+from . import combat as CB
+from . import walk as WK
 from .gamedata import SHARE
 
 log = logging.getLogger("servant")
@@ -92,6 +94,7 @@ class Servant:
         # animations. It sends the servant's MOVEs (0x50d0000 with the servant id) and hits (0x600000c); the
         # server only relays and resolves them (GameSession.on_move / on_servant_hit).
         self.client_driven = False
+        self.assist = (0, 0.0)                        # the monster its owner's blows sent it to, and when
 
     # --- what monster AI / mob_hit_player use ---
     @property
@@ -106,9 +109,6 @@ class Servant:
 
     def defense(self):
         return (self.st["def_min"] + self.st["def_max"]) / 2.0
-
-    def evade_chance(self):
-        return 0.03
 
     def add_status(self, sid, ms, opts=None):
         pass
@@ -134,7 +134,7 @@ class ServantWorldMixin:
         if old:
             self.servant_remove(old)
         sv = Servant(self, owner, idx, self.new_oid())
-        sv.client_driven = hasattr(owner, "send")
+        sv.client_driven = not getattr(owner, "is_bot", False)       # a bot has no client that could do it
         self.servants[sv.oid] = sv
         mp = self.map(owner.ch["map"])
         for q in self.players_on(mp.id):
@@ -150,6 +150,47 @@ class ServantWorldMixin:
                 return sv
         return None
 
+    def servant_carry(self, owner):
+        """The owner's client loads a map (another one or the same again): the creature goes along, with the HP it has.  The
+        client throws away every actor when it loads, so it is told of it anew once hold_until is over (visibility tick)."""
+        sv = self.servant_of(owner)
+        if not sv or sv.dead:
+            return
+        for q in self.players.values():
+            if q is not owner and sv.oid in getattr(q, "known", ()):
+                q.known.discard(sv.oid)
+                q.send(0x50d0005, struct.pack("<I", sv.oid))
+        for m in self.map(sv.ch["map"]).monsters.values():
+            if m.target == sv.oid:
+                m.target = owner.ch["id"]             # goes on after the owner, or home when they are gone (monster_ai)
+        sv.ch["map"] = owner.ch["map"]
+        ox, oy = owner.pos
+        g = WK.grid(sv.ch["map"])
+        sv.x, sv.y = next(((x, y) for x, y in ((ox + 1.5, oy), (ox - 1.5, oy), (ox, oy + 1.5), (ox, oy - 1.5))
+                           if not g.known or g.line_clear(ox, oy, x, y)), (ox, oy))
+        sv.last_mi = sv.move_dir = sv.target = None
+        sv.moving = False
+        sv.assist = (0, 0.0)
+
+    def servant_assist(self, p, m):
+        """The owner hit `m`: a creature left to act freely fights the same one (S->C 0x50f002d, a11ui/servant.cpp; the owner's
+        client runs the creature and decides by the command it is under).  A blow that hits several does not pull it off the
+        one it is at."""
+        sv = self.servant_of(p)
+        if not sv or sv.dead or not sv.client_driven or m.dead or p.dist(m.x, m.y) > LEASH:
+            return
+        now = time.monotonic()
+        cur, since = sv.assist
+        if cur == m.oid:
+            if now - since < 3 or sv.target == m.oid and now - sv.last_combat < 5:
+                return                                # on its way, or at it already
+        elif m.oid != getattr(p, "last_target", None):
+            at = self.map(sv.ch["map"]).monsters.get(cur)
+            if at and not at.dead:
+                return
+        sv.assist = (m.oid, now)
+        p.send(0x50f002d, struct.pack("<IIII", m.oid, sv.oid, 0, 0))
+
     def servant_remove(self, sv, died=False):
         if self.servants.pop(sv.oid, None) is None:
             return
@@ -161,9 +202,11 @@ class ServantWorldMixin:
         for m in mp.monsters.values():
             if m.target == sv.oid:
                 m.target = sv.owner.ch["id"] if sv.owner.in_world and not sv.owner.dead else None
-        delay = 2.0 if died else 0.0
         from . import skilleffects as SE
-        SE._later(delay, lambda: self.despawn(mp.id, [sv.oid]))
+        if died:
+            SE._later(2.0, lambda: self.despawn(mp.id, [sv.oid]))
+        else:                                         # at once: the owner's panel closes with it, and opens with the name of the next one
+            self.despawn(mp.id, [sv.oid])
         if getattr(sv.owner, "pet_actor", None) is sv:
             sv.owner.pet_actor = None
         log.info("%s's %s %s", sv.owner.ch["name"], sv.st["name"], "died" if died else "left")
@@ -260,9 +303,7 @@ class ServantWorldMixin:
         sv.dir = dir_byte(dx, dy)
         sv.last_combat = now
         self.monster_move(mp, sv, sv.x, sv.y, ST_ATTACK, combo=k["kind"])
-        raw = random.randint(k["min"], max(k["min"], k["max"]))
-        mdef = random.randint(m.st["def_min"], max(m.st["def_min"], m.st["def_max"]))
-        dmg = max(1, int(raw * random.uniform(0.95, 1.05) * 100 / (100 + mdef)))
+        dmg = CB.monster_hit(sv, m, k, (k["min"], k["max"]), a11=o.a11()).dmg
 
         def land():
             if not m.dead and not sv.dead and sv.oid in self.servants:
@@ -333,7 +374,5 @@ class ServantSessionMixin:
         if not m or m.dead or math.hypot(m.x - sv.x, m.y - sv.y) > 16:
             return
         sv.target = m.oid
-        raw = random.randint(k["min"], max(k["min"], k["max"]))
-        mdef = random.randint(m.st["def_min"], max(m.st["def_min"], m.st["def_max"]))
-        dmg = max(1, int(raw * random.uniform(0.95, 1.05) * 100 / (100 + mdef)))
+        dmg = CB.monster_hit(sv, m, k, (k["min"], k["max"]), a11=self.a11()).dmg
         self.server._attack_monster(self, mp, m, False, 1.0, 16, fixed=dmg, attacker_id=sv.oid, aggro_id=sv.oid)

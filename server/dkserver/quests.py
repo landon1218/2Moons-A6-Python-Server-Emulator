@@ -23,6 +23,7 @@ import logging, random, struct, time
 
 from . import commissions, dailies, questdata as QD, specialshop, square
 from . import queststeps as QT
+from .tracker import TrackerMixin
 
 log = logging.getLogger("quests")
 
@@ -141,7 +142,7 @@ def _set_obj_count(a, obj, val):
 NOTICE = 100                                             # lines in the Quest Notice Window
 
 
-class QuestMixin:
+class QuestMixin(TrackerMixin):
     MOD_HANDLERS = {0x50f0008: "on_quest_dialog", 0x50f0000: "on_quest_giveup", 0x5250001: "on_commission_pick", 0x5250003: "on_commission_close"}
 
     async def on_commission_pick(self, p, f8):
@@ -156,7 +157,7 @@ class QuestMixin:
 
     def quest_not_today(self, q):
         self.release_dialog()
-        if QD.TODAY in q.dialog:
+        if q.has_text(QD.TODAY):
             return self.send(0x50f0006, struct.pack("<HH", q.idx, QD.TODAY) + bytes(12))
         return self.sys_msg("You already performed this quest today. Please come back tomorrow.")
 
@@ -183,10 +184,18 @@ class QuestMixin:
             return False
         cls = self.ch.get("cls", 0)
         if q.idx in QD.BRAIKEN_FIRST_ASSIGNMENT:
-            return 0 <= cls < len(QD._BRAIKEN_CLASS_MASTER) and npc_idx == QD._BRAIKEN_CLASS_MASTER[cls]
+            return npc_idx == QD._BRAIKEN_CLASS_MASTER.get(cls)
         if q.idx in QD.LOA_FIRST_ASSIGNMENT:
-            return 0 <= cls < len(QD._LOA_CLASS_MASTER) and npc_idx == QD._LOA_CLASS_MASTER[cls]
+            return npc_idx == QD._LOA_CLASS_MASTER.get(cls)
         return True
+
+    def _turnin_page(self, q):
+        """Which turn-in message page to show for quest q (First Assignment has one page per class)."""
+        if q.idx in QD.BRAIKEN_FIRST_ASSIGNMENT or q.idx in QD.LOA_FIRST_ASSIGNMENT:
+            p = QD.FIRST_ASSIGNMENT_PAGE.get(self.ch.get("cls", 0), QD.TURNIN)
+            if q.has_text(p):
+                return p
+        return q.msg(QD.TURNIN)
 
     def quest_status(self, q):
         st = qstate(self.ch)
@@ -286,21 +295,24 @@ class QuestMixin:
             self.send(0x50f0003, struct.pack("<HBB", q.idx, obj.slot, min(255, val)) + bytes(12))
         if self._objectives_met(q, a):
             self.send(0x50f0004, struct.pack("<HB", q.idx, 1) + bytes(13))
+        self.tracker_sync()
 
     def _notify_objective(self, q, obj, cur, all_done=False):
         """Notify the player on-screen / in green system chat (S->C 0x50f0006, client 0x76bc10 -> 0x764810)
         whenever a quest objective updates or completes. Must be sent AFTER 0x50f0003 so <COUNT1..3> is current."""
+        has_prog = obj.progress_code is not None and q.has_text(obj.progress_code)
+        has_done = obj.done_code is not None and q.has_text(obj.done_code)
         if cur >= obj.count:
-            if obj.progress_code is not None:
+            if has_prog:
                 self.send(0x50f0006, struct.pack("<HH", q.idx, obj.progress_code) + bytes(12))
-            if obj.done_code is not None:
+            if has_done:
                 self.send(0x50f0006, struct.pack("<HH", q.idx, obj.done_code) + bytes(12))
-            elif obj.progress_code is None:
+            elif not has_prog:
                 self.sys_msg("[%s] %s complete (%d/%d)." % (q.title, obj.name or "Objective", cur, obj.count))
-            if all_done and q.complete_code is not None:
+            if all_done and q.complete_code is not None and q.has_text(q.complete_code):
                 self.send(0x50f0006, struct.pack("<HH", q.idx, q.complete_code) + bytes(12))
         else:
-            if obj.progress_code is not None:
+            if has_prog:
                 self.send(0x50f0006, struct.pack("<HH", q.idx, obj.progress_code) + bytes(12))
             else:
                 self.sys_msg("[%s] %s: %d/%d" % (q.title, obj.name or "Objective", cur, obj.count))
@@ -312,37 +324,65 @@ class QuestMixin:
         st = qstate(self.ch)
         Q = QD.quests()
         bag = None
+        full = []
+        any_changed = False
         for k, a in st["active"].items():
             q = Q.get(int(k))
             if not q or not any(o.kind == "item" for o in q.objectives):
                 continue
             if bag is None:
                 bag = self.bag()
+            was_done_before = self._objectives_met(q, a)
+            changed = False
             increased = []
             for obj in q.objectives:
                 if obj.kind == "item":
                     prev = _obj_count(a, obj)
                     val = min(obj.count, bag.count(obj.item_id))
-                    _set_obj_count(a, obj, val)
-                    self.send(0x50f0003, struct.pack("<HBB", q.idx, obj.slot, min(255, val)) + bytes(12))
-                    if val > prev:
-                        increased.append((obj, val))
-                else:
-                    val = _obj_count(a, obj)
-                    self.send(0x50f0003, struct.pack("<HBB", q.idx, obj.slot, min(255, val)) + bytes(12))
+                    if val != prev:
+                        changed = True
+                        any_changed = True
+                        _set_obj_count(a, obj, val)
+                        if val > prev:
+                            increased.append((obj, val))
+            if not changed:
+                continue
+            for obj in q.objectives:
+                val = _obj_count(a, obj)
+                self.send(0x50f0003, struct.pack("<HBB", q.idx, obj.slot, min(255, val)) + bytes(12))
             all_done = self._objectives_met(q, a)
             if all_done:
                 self.send(0x50f0004, struct.pack("<HB", q.idx, 1) + bytes(13))
+            elif was_done_before:
+                self.send(0x50f0004, struct.pack("<HB", q.idx, 0) + bytes(13))
             for obj, val in increased:
                 self._notify_objective(q, obj, val, all_done=all_done)
+                if val == obj.count and QT.has(q):
+                    full.append((q, obj.slot))
+        if any_changed:
+            self.save()
         self.send_quest_targets()
+        for q, slot in full:
+            QT.filled(self, q, slot)
 
     # ---------- dialog ----------
-    def quest_say(self, q, msg):
+    def quest_say(self, q, msg, fallback=None):
         """Show one dialog message.  0x50f0007 {u32 npc oid, u16 quest, u16 message} (client 0x76c340) opens
         the NPC conversation window with the text and its menus and switches the client to Talk State.
         0x50f0006 {u16 quest, u16 message} (0x76bc10) only prints the text as a green chat notice."""
         if msg is None:
+            if fallback:
+                self.sys_msg(fallback)
+            if hasattr(self, "release_dialog"):
+                self.release_dialog()
+            return
+        msg = self.own_page(q, msg)
+        if not q.has_text(msg):
+            log.warning("quest %d (%s) msg %s has no client string; suppressing numeric dialog", q.idx, q.title, msg)
+            if fallback:
+                self.sys_msg(fallback)
+            if hasattr(self, "release_dialog"):
+                self.release_dialog()
             return
         self.quest_shown = (q.idx, msg)
         oid = getattr(self, "quest_npc_oid", 0)
@@ -387,18 +427,29 @@ class QuestMixin:
                 self._send_quest_counters(q, a)
         if s == "today":
             return self.quest_not_today(q)
+        fallback = None
         if s == "done":
-            msg = q.msg(QD.DONE, QD.PROGRESS)
+            msg = q.msg(QD.DONE)
+            fallback = "[%s] You have already completed this quest." % q.title
         elif s == "active":
-            msg = q.msg(QD.TURNIN) if self.quest_ready(q, ni) else q.msg(QD.PROGRESS2, QD.PROGRESS)
+            if self.quest_ready(q, ni):
+                msg = self._turnin_page(q)
+                fallback = "[%s] Ready to turn in." % q.title
+            else:
+                msg = q.progress_msg if q.progress_msg is not None else q.msg(QD.PROGRESS2, QD.PROGRESS)
+                fallback = "[%s] This quest is still in progress." % q.title
         elif s == "locked":
-            msg = q.msg(QD.LOW_LEVEL2, QD.LOW_LEVEL)
+            msg = q.low_level_msg if self.ch["level"] < q.level else None
+            fallback = "[%s] Requires Level %d." % (q.title, q.level) if self.ch["level"] < q.level else "[%s] Complete the previous quest first." % q.title
         elif self.ch["level"] < q.level:
-            msg = q.msg(QD.LOW_LEVEL2, QD.LOW_LEVEL, QD.PROGRESS)
+            msg = q.low_level_msg if q.low_level_msg is not None else q.msg(QD.LOW_LEVEL, QD.LOW_LEVEL2, QD.PROGRESS)
+            fallback = "[%s] Requires Level %d." % (q.title, q.level)
         elif len(st["active"]) >= QD.MAX_ACTIVE:
             msg = q.msg(QD.TOO_MANY)
+            fallback = "Maximum number of active quests (20) reached."
         elif ni >= 0 and ni not in q.offer_npcs:
-            msg = q.msg(QD.PROGRESS2, QD.PROGRESS)
+            msg = q.progress_msg if q.progress_msg is not None else q.msg(QD.PROGRESS2, QD.PROGRESS)
+            fallback = "[%s] Speak with the quest giver to begin this quest." % q.title
         else:
             msg = q.msg(QD.OFFER)
         if told and (s == "active" or s == "available" and msg == QD.OFFER):
@@ -414,7 +465,7 @@ class QuestMixin:
         self.quest_npc = ni
         if npc and npc.get("oid"):
             self.quest_npc_oid = npc["oid"]
-        self.quest_say(q, msg)
+        self.quest_say(q, msg, fallback=fallback)
 
     def _handle_info_dialog(self, q, msg):
         """Navigate pure info/advice/guide dialogs (Master's Advice, How to play 2Moons, etc.) without accepting."""
@@ -521,6 +572,8 @@ class QuestMixin:
         elif (msg == QD.CLAIM
               or (q.idx == 121 and msg == 20002)
               or (QD.TURNIN in q.dialog and msg in q.dialog[QD.TURNIN][1])
+              or ((q.idx in QD.BRAIKEN_FIRST_ASSIGNMENT or q.idx in QD.LOA_FIRST_ASSIGNMENT)
+                  and self._turnin_page(q) in q.dialog and msg in q.dialog[self._turnin_page(q)][1])
               or msg in (self.quest_choice(q) or (0, ()))[1]):
             if self.quest_status(q) == "active" and self.quest_ready(q, ni):
                 pick = self.quest_choice(q)
@@ -531,7 +584,8 @@ class QuestMixin:
                 self.quest_finish(q, choice_msg=msg)
             elif self.quest_status(q) == "active":
                 log.info("%s quest %d claim refused (objectives unmet or wrong npc %s)", self.ch["name"], q.idx, ni)
-                self.quest_say(q, q.msg(QD.PROGRESS2, QD.PROGRESS))
+                pmsg = q.progress_msg if q.progress_msg is not None else q.msg(QD.PROGRESS2, QD.PROGRESS)
+                self.quest_say(q, pmsg, fallback="[%s] This quest is still in progress." % q.title)
         elif msg in q.dialog and q.dialog[msg][1]:
             self.quest_say(q, msg)                  # a branch with its own menu
         elif hasattr(self, "release_dialog"):
@@ -757,6 +811,14 @@ class QuestMixin:
         """(message that asks, {menu: (item, how many)}) when this character picks one of several rewards."""
         return q.choose.get(self.ch.get("cls", 0)) or q.choose.get("*")
 
+    def own_page(self, q, msg):
+        """A6 turn-ins keep one page per class (20000 Azure Knight, 21000 Segita Hunter, ..) listing that class's
+        rewards; the client shows whatever page it is told.  Where msg is one class's page, show this class's own."""
+        pick = self.quest_choice(q)
+        if pick and pick[0] != msg and any(ask == msg for ask, _m in q.choose.values()):
+            return pick[0]
+        return msg
+
     def refresh_npc_quest_icons(self):
         """Push fresh S->C 0x5050006 quest-icon flags for nearby NPCs so newly unlocked quests appear immediately."""
         srv = getattr(self, "server", None)
@@ -781,7 +843,8 @@ class QuestMixin:
             items = items + [i]; counts[i] = n
         from . import items as I
         if items and not all(self.has_room_for(I.norm({"i": i})) for i in items):
-            return self.quest_say(q, q.msg(QD.BAG_FULL, 1))
+            bf = q.bag_full_msg if q.bag_full_msg is not None else q.msg(1100, QD.BAG_FULL, 1)
+            return self.quest_say(q, bf, fallback="Your inventory is full. Please make room to receive the quest reward.")
         # Consume required quest items / DIL if any
         item_objs = [o for o in q.objectives if o.kind == "item"]
         if item_objs:
@@ -819,7 +882,11 @@ class QuestMixin:
         self.send_quest_targets()
         log.info("%s finished quest %d %s (choice=%s): +%d exp +%d dil items %s",
                  ch["name"], q.idx, q.title, choice_msg, exp, dil, items)
-        if 21000 in q.dialog and not q.choose:
+        # Only show 21000 as a post-turnin epilogue when it actually has text and is NOT a per-class turn-in page
+        # (per-class turn-ins define 22000+ as well, e.g. First Assignment 20000=AK, 21000=SH, 22000=IM...).
+        if (21000 in q.dialog and 22000 not in q.dialog and not q.choose
+                and q.idx not in QD.BRAIKEN_FIRST_ASSIGNMENT and q.idx not in QD.LOA_FIRST_ASSIGNMENT
+                and q.has_text(21000)):
             self.quest_say(q, 21000)
         elif hasattr(self, "release_dialog"):
             self.release_dialog()
@@ -858,6 +925,27 @@ class QuestMixin:
         self.send_quest_targets(force=True)
         self.send_quest_notice(force=True)
 
+    def quest_drop_items_for(self, m):
+        """Return list of quest item IDs this player should see drop on the ground when monster m dies."""
+        if not self.ch:
+            return []
+        st = qstate(self.ch)
+        Q = QD.quests()
+        bag = None
+        drops = []
+        for k, a in st["active"].items():
+            q = Q.get(int(k))
+            if not q or not q.objectives:
+                continue
+            for obj in q.objectives:
+                if obj.kind == "item" and obj.item_id > 0 and m.idx in obj.mobs:
+                    if bag is None:
+                        bag = self.bag()
+                    if bag.count(obj.item_id) < obj.count:
+                        if obj.chance >= 1.0 or random.random() < obj.chance:
+                            drops.append(obj.item_id)
+        return drops
+
     def active_quest_target_mobs(self):
         """Sorted list of unique monster indices still needed by this player's incomplete quests."""
         if not self.ch:
@@ -881,7 +969,14 @@ class QuestMixin:
                         bag = self.bag()
                     if bag.count(obj.item_id) < obj.count:
                         mobs.update(obj.mobs)
-        return sorted(m for m in mobs if 0 < m <= 0xFFFF)[:30]
+        # Also mark mobs for active quest_steps "wants" drop triggers (e.g. scripted quest items)
+        for k, (item, n, wmobs, _pct) in QT.load().get("wants", {}).items():
+            if k in st["active"]:
+                if bag is None:
+                    bag = self.bag()
+                if bag.count(item) < n:
+                    mobs.update(wmobs)
+        return sorted(m for m in mobs if 0 < m <= 0xFFFF)[:250]
 
     def send_quest_targets(self, force=False):
         """Send active quest-target monster indices to client (re/patches/nameplate_mods.py, Mod 9).
@@ -889,6 +984,7 @@ class QuestMixin:
         if not self.ch:
             return
         self.send_quest_notice()                         # whatever changes the targets may open or close quests
+        self.tracker_sync()
         mobs = self.active_quest_target_mobs()
         if not force and mobs == getattr(self, "_last_quest_targets", None):
             return

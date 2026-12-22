@@ -22,6 +22,7 @@ S->C 0x5180000 +0 u16 status, +4 u32 length in ms, +8 u32 end on the client's cl
 """
 import logging, math, random, struct, time
 
+from . import combat as CB
 from . import conditions as CO
 from . import items as I
 from . import party as PA
@@ -32,7 +33,7 @@ from .skills import skills, statuses
 log = logging.getLogger("skills")
 
 # skill index -> tiles the caster travels before the hit lands (centre of the area effect)
-LEAP = {83: 1.8}      # Jumping Crash
+LEAP = {83: 1.8, 2021: 2.5}      # Jumping Crash (AK), Leap Attack (Half Bagi — impact at Great Falchion tip)
 # skill index -> extra forward offset (tiles along heading) for ResultEffectID anchor so the ground
 # crack aligns with the weapon impact in front of the landed model (jumpingcrash_boom adds 1.0 via startposition 0 0 -1)
 FX_FORWARD = {83: 0.5}
@@ -80,7 +81,7 @@ class StatusMixin:
         if not cache or cache[0] != known:
             S = skills().by_idx
             main, shield, dual = known[1]
-            out = []
+            out, self._hellion = [], 0
             for idx, lv in known[0]:
                 sk = S.get(idx)
                 if not (sk and sk.passive and lv in sk.levels):
@@ -89,8 +90,13 @@ class StatusMixin:
                 if need == "dual" and not dual or need == "shield" and not shield or                         isinstance(need, set) and main not in need:
                     continue
                 out += sk.levels[lv]["opts"]
+                if "ofthehellion" in sk.file.lower().replace(" ", ""): self._hellion += sum(v for c, v in sk.levels[lv]["opts"] if c == "DEFENSE_MIN_ADD")
             cache = self.__dict__["_passive_cache"] = (known, out)
         return cache[1]
+
+    def hellion_defence(self):
+        """Defence of the level 200 "of the Hellion" passives: A11 points, see combat.armour."""
+        self.passive_opts(); return self._hellion
 
     def gear_opts(self):
         """Option totals of the worn items that count (cached until the suit, the stats or the level change)."""
@@ -98,7 +104,8 @@ class StatusMixin:
 
     def fit_gear(self):
         """[(position, item)] of the worn items the character has the level and the stats for."""
-        return self._gear()[2]
+        snap = self.__dict__.get("_snap")
+        return snap[1] if snap else self._gear()[2]
 
     def _gear(self):
         buffs = {k: self.mod("STAT_%s_ADD" % k.upper(), gear=False) for k in I.STATS}; riding = bool(getattr(self, "riding", False))
@@ -110,6 +117,8 @@ class StatusMixin:
 
     def mod(self, code, gear=True):
         """Sum of an option over active statuses, learned passive skills and worn gear."""
+        snap = self.__dict__.get("_snap")
+        if snap and gear: return snap[0].get(code, 0)
         total = sum(v for c, v in self.passive_opts() if c == code)
         if gear and (not code.startswith("PC_DAMAGE_") or getattr(self, "arena", None)):       # "takes effect only while in DK Square"
             total += self.gear_opts().get(code, 0)
@@ -118,6 +127,18 @@ class StatusMixin:
         for sid in self.statuses:
             total += sum(v for c, v in (own.get(sid) or st.get(sid, {}).get("opts", ())) if c == code) * CO.stacks(self, sid)
         return total
+
+    def snapshot(self):
+        """({option: what mod() gives for it}, fit_gear()): a blow asks for some forty options, combat.still() looks them all up at once."""
+        gear, out = self._gear(), {}; arena = getattr(self, "arena", None)
+        for c, v in gear[1].items():
+            if arena or not c.startswith("PC_DAMAGE_"): out[c] = v
+        for c, v in self.passive_opts(): out[c] = out.get(c, 0) + v
+        st, own = statuses().by_idx, self.__dict__.get("_status_opts", {})
+        for sid in self.statuses:
+            n = CO.stacks(self, sid)
+            for c, v in own.get(sid) or st.get(sid, {}).get("opts", ()): out[c] = out.get(c, 0) + v * n
+        return out, gear[2]
 
     # ---- buff bar ----
     def add_status(self, sid, ms, opts=None):
@@ -227,7 +248,7 @@ _remotes = None
 
 
 def remotes():
-    """data/share/creature/remote.csv: projectile id -> flight effect, MoveSpeed, MaxDistance."""
+    """data/share/creature/remote.csv: projectile id -> flight effect, MoveSpeed, MaxDistance, rc = ResultType: how its hit counts."""
     global _remotes
     if _remotes is None:
         import csv, os
@@ -236,7 +257,7 @@ def remotes():
         p = os.path.join(DIR, "..", "creature", "remote.csv")
         for r in csv.reader(open(p, encoding="cp949", errors="replace")):
             if r and r[0].isdigit():
-                _remotes[int(r[0])] = dict(eid=int(r[1] or 0), life=int(r[3] or 0), speed=float(r[7] or 20),
+                _remotes[int(r[0])] = dict(eid=int(r[1] or 0), life=int(r[3] or 0), speed=float(r[7] or 20), rc=int(r[5] or 0),
                                            maxdist=float(r[6] or 15),
                                            hitcycle=int(r[17] or 0) if len(r) > 17 and r[17].strip().isdigit() else 0)
     return _remotes
@@ -300,13 +321,13 @@ def _later(delay, fn):
 def enemies(world, p, x, y, r, tgt=0):
     """Players an area skill of p reaches: the other army in a DK Square battle; elsewhere, where players may fight at all, only
     the one aimed at and those p is fighting with already."""
-    from . import square as SQ
+    from . import duel as DU, square as SQ
     from .gamedata import data
     out, now = [], time.monotonic()
     pvp = data().maps.get(p.ch["map"], {}).get("pvp")
     for q in list(getattr(world, "players", {}).values()):
         if q is p or not q.ch or q.ch["map"] != p.ch["map"] or not q.in_world or q.dead or getattr(q, "god", False) or not _in_radius(q.pos[0], q.pos[1], x, y, r): continue
-        f = SQ.foes(p, q)
+        f = DU.fighting(p, q) or SQ.foes(p, q)
         if f or f is None and pvp and not PA.same(p, q) and (q.ch["id"] == tgt or now - q.__dict__.get("_fought", {}).get(p.ch["id"], -99) < 30):
             out.append(q)
     return out
@@ -316,12 +337,7 @@ def _in_radius(x, y, cx, cy, r):
     return (x - cx) ** 2 + (y - cy) ** 2 <= r * r
 
 
-# sub code of a 1 000 xxx result -> element (A9: Fire / Ice / Lightning / Poison / Curse @ Single / Area @ Attack)
-ELEMENT_OF_RESULT = {112: "FIRE", 113: "ICE", 114: "LIGHTNING", 115: "POISON", 116: "CURSE", 301: "FIRE", 302: "FIRE", 303: "ICE", 304: "ICE",
-                     305: "LIGHTNING", 306: "LIGHTNING", 307: "POISON", 308: "POISON", 309: "CURSE", 310: "CURSE", 411: "ICE", 412: "POISON",
-                     413: "CURSE", 416: "FIRE", 417: "LIGHTNING", 512: "ICE"}
 KNOCKBACK = (418, 513, 514)
-ELEMENT_OF_TREE = {"m_2": "FIRE", "m_3": "ICE", "m_4": "LIGHTNING", "h_2": "CURSE"}
 
 
 def strikes(sk):
@@ -342,7 +358,7 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
     if not row:
         # no result on this step (wind-up), or a skill without combo data: a plain hit on step 1
         if step <= 1 and tgt and tgt != p.ch["id"] and not sk.rows:
-            world.player_attack(p, tgt, reach=max(4, sk.distance + 2))
+            world.player_attack(p, tgt, reach=max(4, sk.distance + 2), blow=(p.main_kind(), None, 0))
         return
     rc, a, fx = row
     fam, sub = rc // 1000000, rc % 1000000
@@ -351,17 +367,20 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
     if fam == 4 and sub == 103 and a[3] == 0 and a[2] > 0:
         # Evil Cry lv2+ step 2 is coded "area debuff" but carries its neighbours' area-damage args
         # (radius 768, 100, bonus 1267.., 0 ms: a debuff that lasts 0 ms is no debuff): it is the cry's second hit
-        fam, sub = 1, 310
+        rc, fam, sub = 1000310, 1, 310
     mp = world.map(p.ch["map"])
     target = mp.monsters.get(tgt) if tgt else None
     if target and target.dead:
         target = None
     reach = max(4, sk.distance + 3)
 
-    # elemental masteries (Fire / Ice / Lightning Mastery 3..45 %, Curse Mastery 1..8 %) raise the damage of the
-    # skills of their tree: the element is the file's class+tab prefix
-    el = (ELEMENT_OF_RESULT.get(sub) if fam == 1 else None) or ELEMENT_OF_TREE.get(sk.file[:3])
-    emult = 1.0 + (p.mod("DAMAGERATE_%s_ADD" % el) / 100.0 if el else 0.0)
+    # which attack value and element the blow has: its own code says it, for a projectile the one of remote.csv (combat.process)
+    kind, el = CB.process(remotes().get(a[0], {}).get("rc", 0) if fam == 3 else rc)
+    if rc == 5000003: kind = "max"                                # Fury Explosion: the better of the two attack values
+    pct = a[2] if fam == 3 else a[1] if fam == 1 or rc == 5000003 else 0
+    rate = CB.pc_rate(sk, lvl, step)
+    # the first steps of some A11 skills only show their projectile (Curse Circle 0 %, 0 points): nobody is hit by them
+    show = fam == 3 and el and not pct and not a[3] and not a[5]
     shove = fam == 1 and sub in KNOCKBACK
     tgt_pc = world.players.get(tgt) if tgt and not target else None
 
@@ -370,14 +389,14 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
             return
         if fx_each:
             play_effect(world, p, fx, m.x, m.y, heading=heading)
-        world._attack_monster(p, mp, m, False, emult * CO.weakness(m, el), reach, add=add)
+        world._attack_monster(p, mp, m, False, 1.0, reach, add=add, blow=(kind, el, pct))
         if debuff and not m.dead and debuff[1]:
             CO.put(world, p, m, debuff[1], debuff[2], debuff[0])
         if shove: CO.knock(world, p, m)
 
     def hit_pc(q, add, debuff=None):
         """the same on a player one may fight"""
-        world.player_attack(p, q.ch["id"], mult=emult, reach=99, add=add)
+        world.player_attack(p, q.ch["id"], reach=99, add=add, blow=(kind, el, pct, rate))
         if debuff and debuff[1] and not q.dead and q.ch["hp"] > 0: CO.put(world, p, q, debuff[1], debuff[2], debuff[0])
 
     def area(x, y, r, add, debuff=None):
@@ -425,6 +444,7 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
         is_area = sub % 100 >= 5 or a[1] > 0
 
         def land():
+            if show: return
             if is_area:
                 x, y = (target.x, target.y) if target else tgt_pc.pos if foe() else (cx, cy)
                 n = area(x, y, max(1.5, a[1] / TILE), a[3], deb)
@@ -440,7 +460,7 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
         rm = remotes().get(a[0], {})
         aim = target or foe()
         flying = bool(aim and rm and rm["eid"])
-        if rm.get("hitcycle") and is_area:
+        if rm.get("hitcycle") and is_area and not show:
             # a standing remote (Fire Fury's pillar: no flight effect, EffectTime 4000, HitCycle 500):
             # the area is hit every HitCycle ms for the remote's life, centred where it was cast
             x, y = (target.x, target.y) if target else (cx, cy)

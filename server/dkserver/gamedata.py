@@ -1,6 +1,6 @@
 """Static game data from data/share: monsters, per-map spawns and NPCs, exp table, map list."""
 from collections import defaultdict
-import csv, os, glob, logging
+import csv, os, glob, logging, threading
 
 log = logging.getLogger("data")
 from .paths import SHARE
@@ -57,6 +57,10 @@ def max_level():
     return _i(read_formula().get("wMaxLevel"), 170) or 170
 
 
+AURA_RC = 1100342            # A11: a status on every player around the monster
+TARGET_STATUS_RC = 1100341   # A11: a status on the one it hits; ResultValue 1 chance %, 2 status, 3 ms
+
+
 def monster_row(idx, r):
     """What the server needs of a monster.csv row."""
     m = dict(
@@ -67,6 +71,8 @@ def monster_row(idx, r):
         ai=_i(r["AIKey"]), atk_min=_i(r["AttackDamage_Min_Melee"]), atk_max=_i(r["AttackDamage_Max_Melee"]),
         res_light=_i(r.get("LightResist")), res_fire=_i(r.get("FireResist")), res_ice=_i(r.get("IceResist")),
         res_poison=_i(r.get("PoisonResist")), res_curse=_i(r.get("CurseResist")),
+        res_phys=_i(r.get("PhysicalResist")), block=_i(r.get("BlockRate")), guard=_i(r.get("GuardRate")), guard_eff=_i(r.get("GuardEfficiency")),
+        stagger=_i(r.get("DefeatDamage_Min")), material=_i(r.get("Material"), 20),
         atk_range=max(1, _i(r["CellRange_Melee"], 2)), atk_delay=max(800, _i(r["AttackDelay_Melee"], 2000)))
     # every attack kind; its index is also the ATTACK action index in the monster's .act file
     kinds = []
@@ -77,11 +83,19 @@ def monster_row(idx, r):
             continue
         kinds.append(dict(kind=k, ranged=3 <= k <= 5, heal=k == 6,
                           min=_i(r.get("AttackDamage_Min_" + sfx)), max=hi,
+                          abs=(_i(r.get("AbsoluteDamage_Min_" + sfx)), _i(r.get("AbsoluteDamage_Max_" + sfx))),      # nothing stops this part
                           cells=max(1, _i(r.get("CellRange_" + sfx), 2)),
                           delay=max(800, _i(r.get("AttackDelay_" + sfx), 2000)),
                           rc=_i(r.get("ResultCode_" + sfx)),
                           args=[_i(r.get("ResultValue_%s_%d" % (sfx, j))) for j in range(1, 8)]))
     m["kinds"] = kinds
+    # A11's "status around itself" objects (ResultCode 1100342, Rank 5 there: the A Traps of Dravis Underpass, Mana Mons,
+    # Ardeca's reshield): ResultValue 1 radius (1/128 tile), 2 chance %, 3 status.csv index, 4 ms, every AttackDelay.
+    # They never fight: no target, no swing, no damage (they used to hit for 0-1 and replay their effect on the player).
+    if _i(r.get("ResultCode_Melee")) == AURA_RC:
+        a = [_i(r.get("ResultValue_Melee_%d" % j)) for j in range(1, 5)]
+        m["aura"] = dict(radius=max(1.0, a[0] / 128.0), chance=a[1] or 100, status=a[2], ms=a[3] or 3000,
+                         delay=max(800, _i(r.get("AttackDelay_Melee"), 2000)) / 1000.0)
     m["max_sets"] = _i(r.get("MaxItemSet"), 1)
     m["drops"] = [(_i(r.get("ItemSetIndex_%d" % k)), _i(r.get("ItemSetDropRatio_%d" % k)))
                                    for k in range(1, 16) if _i(r.get("ItemSetIndex_%d" % k)) > 0
@@ -123,7 +137,9 @@ class GameData:
                                      move_ms=_i(r.get("DwExploreMoveDelay"), 2000), call=_f(r.get("dwCallTeamCell"), 4))
         for idx, m in self.monsters.items():
             m.update(ai.get(idx, dict(explore=4, sight=8, pursuit=20, stand_ms=2000, move_ms=2000, call=4)))
-            m["aggressive"] = m["ai"] in (1, 3)
+            m["aggressive"] = m["ai"] in (1, 3, 5, 6, 8, 9, 20, 21, 22, 23)
+            if m["aggressive"] and m.get("sight", 0) <= 0:
+                m["sight"] = 8.0
         # exp.csv: level -> exp needed to reach the next level (the client keeps exp per level, carrying the rest)
         self.exp_next = {}
         with open(os.path.join(SHARE, "pc", "exp.csv"), newline="") as f:
@@ -141,7 +157,7 @@ class GameData:
                     continue
                 self.weapons[idx] = dict(name=d.get("Name", ""), reqlv=_i(d.get("ReqLv")), code=_i(d.get("Code")),
                                          range=_i(d.get("Wear : Range")),
-                                         melee=(_i(d.get("Level 0 Melee Min Attack")), _i(d.get("Level 0 Melee Max Attack"))),
+                                         melee=(_i(d.get("Level 0 Melee Min Attack")), _i(d.get("Level 0 Melee Max Attack"))), block=_i(d.get("Level 0 Blocking Rate")),
                                          magic=(_i(d.get("Level 0 Magic Min Attack")), _i(d.get("Level 0 Magic Max Attack"))),
                                          req=dict(str=_i(d.get("Level 0 Str Request")), dex=_i(d.get("Level 0 Dex Request")),
                                                   spr=_i(d.get("Level 0 Spr Request"))))
@@ -372,24 +388,134 @@ def data():
 
 
 _ACTIONS = None
+_ACTIONS_LOCK = threading.Lock()
+_SND_CATE1 = None
+
+
+def snd_cate1_ids():
+    """Effect IDs present in <cate> 1 of data/property/effect/effectscene.snd.txt (monster attack sounds)."""
+    global _SND_CATE1
+    if _SND_CATE1 is None:
+        import re
+        _SND_CATE1 = set()
+        data_root = os.path.dirname(SHARE.rstrip("/\\"))
+        p = os.path.join(data_root, "property", "effect", "effectscene.snd.txt")
+        if os.path.exists(p):
+            try:
+                t = open(p, encoding="latin-1", errors="replace").read()
+                for cm in re.finditer(r"<cate>\s*1\b[^\n]*\n(.*?)</cate>", t, re.S):
+                    for em in re.finditer(r"<effect>\s*id\s+(\d+)\b", cm.group(1)):
+                        _SND_CATE1.add(int(em.group(1)))
+            except OSError:
+                pass
+    return _SND_CATE1
+
+
+def _load_actions():
+    """The action tables of all monsters: 3 s of reading (14 s from a cold disk).  run_server.py starts it with the server; before that the
+    first blow of the first monster after a start did it, and the whole world stood still for that long."""
+    global _ACTIONS
+    if _ACTIONS is None:
+        with _ACTIONS_LOCK:
+            if _ACTIONS is None: _ACTIONS = _read_actions()
+    return _ACTIONS
+
+
+def _read_actions():
+    found = {}
+    data_root = os.path.dirname(SHARE.rstrip("/\\"))
+    anim_root = os.path.join(data_root, "anim")
+    act_root = os.path.join(SHARE, "action")
+
+    def _parse_act(path):
+        rows = {}
+        with open(path, encoding="cp949", errors="replace") as fh:
+            for r in csv.reader(fh):
+                if len(r) > 6 and r[0].strip() == "0" and r[2].strip().isdigit():
+                    act = r[1].strip().upper()
+                    mot = int(r[2])
+                    sec = _f(r[6], 0.0)
+                    anim = r[3].strip().replace("/", "\\").lstrip("\\")
+                    has_anim = bool(anim) and os.path.exists(os.path.join(anim_root, anim))
+                    eff = _i(r[13], 0) if len(r) > 13 else 0
+                    rows[(act, mot)] = (sec, has_anim, eff)
+        return rows
+
+    # 1. Load in exact client order from data/share/action/list.csv so duplicate .act.<id>.csv files
+    #    match the exact action table Dekaron.exe loads (prevents ATTACK motion mismatch / T-poses).
+    list_csv = os.path.join(act_root, "list.csv")
+    if os.path.exists(list_csv):
+        try:
+            with open(list_csv, encoding="cp949", errors="replace") as lf:
+                for line in lf:
+                    rel = line.strip()
+                    if not rel or not rel.lower().startswith("monster\\"):
+                        continue
+                    parts = rel.rsplit(".", 2)
+                    if len(parts) < 3 or not parts[-2].isdigit():
+                        continue
+                    path = os.path.join(act_root, rel.replace("\\", os.sep))
+                    if not os.path.exists(path):
+                        continue
+                    try:
+                        found[int(parts[-2])] = _parse_act(path)
+                    except (ValueError, OSError):
+                        log.warning("bad action table %s", path)
+        except OSError:
+            pass
+
+    # 2. Fallback for any sentry or unlisted monster action tables
+    for path in glob.glob(os.path.join(act_root, "monster", "*.act.*.csv")) + glob.glob(os.path.join(act_root, "sentry", "*.act.*.csv")):
+        try:
+            i = int(path.rsplit(".", 2)[-2])
+            if i not in found:
+                found[i] = _parse_act(path)
+        except (ValueError, OSError):
+            log.warning("bad action table %s", path)
+    return found
+
+
+def warm():
+    """Read in the background what would otherwise stop the world when it is first needed."""
+    def work():
+        _load_actions()
+        snd_cate1_ids()
+    threading.Thread(target=work, name="warm", daemon=True).start()
 
 
 def monster_action_s(idx, action, motion=0):
     """Animation length (seconds) of a monster action from data/share/action/monster/<name>.act.<idx>.csv
     (Style,Action,Index,Animation,...,TimeLength). Monsters only have Style 0 there; None if unknown."""
-    global _ACTIONS
-    if _ACTIONS is None:
-        _ACTIONS = {}
-        for path in glob.glob(os.path.join(SHARE, "action", "monster", "*.act.*.csv")) + glob.glob(os.path.join(SHARE, "action", "sentry", "*.act.*.csv")):
-            try:
-                i = int(path.rsplit(".", 2)[-2])
-                rows = {}
-                with open(path, encoding="cp949", errors="replace") as fh:
-                    for r in csv.reader(fh):
-                        if len(r) > 6 and r[0].strip() == "0" and r[2].strip().isdigit():
-                            rows[(r[1].strip().upper(), int(r[2]))] = _f(r[6], 0.0)
-                _ACTIONS[i] = rows
-            except (ValueError, OSError):
-                log.warning("bad action table %s", path)
-    rows = _ACTIONS.get(idx, {})
-    return rows.get((action, motion)) or rows.get((action, 0)) or None
+    rows = _load_actions().get(idx, {})
+    ent = rows.get((action, motion)) or rows.get((action, 0))
+    return (ent[0] or None) if ent else None
+
+
+def monster_attack_info(idx, want_motion=0):
+    """Resolve a monster's ATTACK motion to a valid index whose .anim exists on disk so the client never T-poses.
+
+    Returns (valid_combo, time_length_s, has_snd_effect).
+      - Prefers want_motion if present with an existing .anim file.
+      - Otherwise maps melee (0..2) to lowest valid ATTACK motion and ranged (3..5) to highest valid ATTACK motion
+        (e.g. Lost Soul Magician 121 only has [4, 5, 6]; Lost Soul Hunter 122 only has [4, 5]).
+      - has_snd_effect is True if that .act row's Effect column points to a <cate> 1 sound scene in effectscene.snd.txt.
+    """
+    rows = _load_actions().get(idx, {})
+    attacks = {m: info for (a, m), info in rows.items() if a == "ATTACK"}
+    if not attacks:
+        return (want_motion, None, False)
+    valid = {m: info for m, info in attacks.items() if info[1]}
+    pool = valid if valid else attacks
+    if want_motion in pool:
+        chosen = want_motion
+    else:
+        keys = sorted(pool)
+        if want_motion >= 3:
+            # Prefer a ranged motion >= 3 if any exist, else cycle across available motions
+            ranged = [k for k in keys if k >= 3]
+            chosen = ranged[want_motion % len(ranged)] if ranged else keys[want_motion % len(keys)]
+        else:
+            chosen = keys[want_motion % len(keys)]
+    sec, _, eff = pool[chosen]
+    has_snd = bool(eff) and (eff in snd_cate1_ids())
+    return (chosen, sec if sec > 0 else None, has_snd)

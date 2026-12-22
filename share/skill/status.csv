@@ -4007,21 +4007,21 @@ Index,Description,IconIndex,OptionCount,Option0_code,Option0_Value,Option1_code,
 13552,Weaken\Immobilize\Prevent skill use,620,3,SPEED_MOVE_MUL,-100,SPEED_ATTACK_MUL,-100,SKILL_USESKILL,1,1
 13553,Weaken\Immobilize\Prevent skill use,620,3,SPEED_MOVE_MUL,-100,SPEED_ATTACK_MUL,-100,SKILL_USESKILL,1,1
 13554,Weaken\Immobilize\Prevent skill use,620,3,SPEED_MOVE_MUL,-100,SPEED_ATTACK_MUL,-100,SKILL_USESKILL,1,1
-13560,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-1,NONE,0,NONE,0,1
-13561,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-2,NONE,0,NONE,0,1
-13562,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-3,NONE,0,NONE,0,1
-13563,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-4,NONE,0,NONE,0,1
-13564,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-5,NONE,0,NONE,0,1
-13565,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-6,NONE,0,NONE,0,1
-13566,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-7,NONE,0,NONE,0,1
-13567,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-8,NONE,0,NONE,0,1
-13568,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-9,NONE,0,NONE,0,1
-13569,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-10,NONE,0,NONE,0,1
-13570,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-11,NONE,0,NONE,0,1
-13571,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-12,NONE,0,NONE,0,1
-13572,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-13,NONE,0,NONE,0,1
-13573,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-14,NONE,0,NONE,0,1
-13574,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,407,1,DAMAGE_PHYSICAL_MUL,-15,NONE,0,NONE,0,1
+13560,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-1,NONE,0,NONE,0,1
+13561,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-2,NONE,0,NONE,0,1
+13562,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-3,NONE,0,NONE,0,1
+13563,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-4,NONE,0,NONE,0,1
+13564,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-5,NONE,0,NONE,0,1
+13565,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-6,NONE,0,NONE,0,1
+13566,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-7,NONE,0,NONE,0,1
+13567,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-8,NONE,0,NONE,0,1
+13568,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-9,NONE,0,NONE,0,1
+13569,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-10,NONE,0,NONE,0,1
+13570,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-11,NONE,0,NONE,0,1
+13571,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-12,NONE,0,NONE,0,1
+13572,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-13,NONE,0,NONE,0,1
+13573,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-14,NONE,0,NONE,0,1
+13574,Weaken\Decrease Melee Attack Power\Decrease Long-ranged Attack Power,757,1,DAMAGE_PHYSICAL_MUL,-15,NONE,0,NONE,0,1
 13580,Strengthen\Increase Melee Attack Power,408,1,DAMAGE_PHYSICAL_MUL,1,NONE,0,NONE,0,1
 13581,Strengthen\Increase Melee Attack Power,408,1,DAMAGE_PHYSICAL_MUL,2,NONE,0,NONE,0,1
 13582,Strengthen\Increase Melee Attack Power,408,1,DAMAGE_PHYSICAL_MUL,3,NONE,0,NONE,0,1
@@ -4685,21 +4685,21 @@ Index,Description,IconIndex,OptionCount,Option0_code,Option0_Value,Option1_code,
 2453,Fire\Constant Damage,513,1,HP_DECREASE_ADD,128152,NONE,0,NONE,0,1
 2454,Fire\Constant Damage,513,1,HP_DECREASE_ADD,132472,NONE,0,NONE,0,1
 2455,Fire\Constant Damage,513,1,HP_DECREASE_ADD,136792,NONE,0,NONE,0,1
-2481,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,5,NONE,0,NONE,0,1
-2482,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,15,NONE,0,NONE,0,1
-2483,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,25,NONE,0,NONE,0,1
-2484,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,35,NONE,0,NONE,0,1
-2485,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,45,NONE,0,NONE,0,1
-2486,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,55,NONE,0,NONE,0,1
-2487,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,65,NONE,0,NONE,0,1
-2488,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,75,NONE,0,NONE,0,1
-2489,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,85,NONE,0,NONE,0,1
-2490,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,95,NONE,0,NONE,0,1
-2491,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
-2492,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
-2493,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
-2494,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
-2495,Impact\MP Decrease,690,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
+2481,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,5,NONE,0,NONE,0,1
+2482,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,15,NONE,0,NONE,0,1
+2483,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,25,NONE,0,NONE,0,1
+2484,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,35,NONE,0,NONE,0,1
+2485,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,45,NONE,0,NONE,0,1
+2486,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,55,NONE,0,NONE,0,1
+2487,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,65,NONE,0,NONE,0,1
+2488,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,75,NONE,0,NONE,0,1
+2489,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,85,NONE,0,NONE,0,1
+2490,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,95,NONE,0,NONE,0,1
+2491,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
+2492,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
+2493,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
+2494,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
+2495,Impact\MP Decrease,758,1,MP_DECREASERATE_MUL,99,NONE,0,NONE,0,1
 2501,Electrocute\Fire Resistance Decrease,691,1,RESIST_FIRE_ADD,-3,NONE,0,NONE,0,1
 2502,Electrocute\Fire Resistance Decrease,691,1,RESIST_FIRE_ADD,-4,NONE,0,NONE,0,1
 2503,Electrocute\Fire Resistance Decrease,691,1,RESIST_FIRE_ADD,-5,NONE,0,NONE,0,1
@@ -4975,11 +4975,11 @@ Index,Description,IconIndex,OptionCount,Option0_code,Option0_Value,Option1_code,
 4653,Curse\Curse Tolerance Decrease,657,1,RESIST_CURSE_ADD,-33,NONE,0,NONE,0,1
 4654,Curse\Curse Tolerance Decrease,657,1,RESIST_CURSE_ADD,-34,NONE,0,NONE,0,1
 4655,Curse\Curse Tolerance Decrease,657,1,RESIST_CURSE_ADD,-36,NONE,0,NONE,0,1
-4661,Curse\Decrease MP,690,1,MP_DECREASERATE_MUL,10,NONE,0,NONE,0,1
-4662,Curse\Decrease MP,690,1,MP_DECREASERATE_MUL,20,NONE,0,NONE,0,1
-4663,Curse\Decrease MP,690,1,MP_DECREASERATE_MUL,30,NONE,0,NONE,0,1
-4664,Curse\Decrease MP,690,1,MP_DECREASERATE_MUL,40,NONE,0,NONE,0,1
-4665,Curse\Decrease MP,690,1,MP_DECREASERATE_MUL,50,NONE,0,NONE,0,1
+4661,Curse\Decrease MP,758,1,MP_DECREASERATE_MUL,10,NONE,0,NONE,0,1
+4662,Curse\Decrease MP,758,1,MP_DECREASERATE_MUL,20,NONE,0,NONE,0,1
+4663,Curse\Decrease MP,758,1,MP_DECREASERATE_MUL,30,NONE,0,NONE,0,1
+4664,Curse\Decrease MP,758,1,MP_DECREASERATE_MUL,40,NONE,0,NONE,0,1
+4665,Curse\Decrease MP,758,1,MP_DECREASERATE_MUL,50,NONE,0,NONE,0,1
 4701,Strengthening\Critical Rate Increases,211,0,NONE,0,NONE,0,NONE,0,1
 4702,Strengthening\Critical Rate Increases,211,0,NONE,0,NONE,0,NONE,0,1
 4703,Strengthening\Critical Rate Increases,211,0,NONE,0,NONE,0,NONE,0,1
@@ -5054,16 +5054,16 @@ Index,Description,IconIndex,OptionCount,Option0_code,Option0_Value,Option1_code,
 8468,Upgrade\Vitality decrease\Block Increase\Monster damage resistance increase,530,1,RATING_BLOCKING_ADD,40,NONE,0,NONE,0,1
 8469,Upgrade\Vitality decrease\Block Increase\Monster damage resistance increase,530,1,RATING_BLOCKING_ADD,45,NONE,0,NONE,0,1
 8470,Upgrade\Vitality decrease\Block Increase\Monster damage resistance increase,530,1,RATING_BLOCKING_ADD,50,NONE,0,NONE,0,1
-8481,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-5,DAMAGE_MAGICAL_MUL,-5,NONE,0,1
-8482,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-5,DAMAGE_MAGICAL_MUL,-5,NONE,0,1
-8483,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-5,DAMAGE_MAGICAL_MUL,-5,NONE,0,1
-8484,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-5,DAMAGE_MAGICAL_MUL,-5,NONE,0,1
-8485,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
-8486,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
-8487,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
-8488,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
-8489,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
-8490,Shock\All Attacks Decrease,704,2,DAMAGE_PHYSICAL_MUL,-7,DAMAGE_MAGICAL_MUL,-7,NONE,0,1
+8481,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-5,DAMAGE_MAGICAL_MUL,-5,NONE,0,1
+8482,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-5,DAMAGE_MAGICAL_MUL,-5,NONE,0,1
+8483,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-5,DAMAGE_MAGICAL_MUL,-5,NONE,0,1
+8484,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-5,DAMAGE_MAGICAL_MUL,-5,NONE,0,1
+8485,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
+8486,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
+8487,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
+8488,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
+8489,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-6,DAMAGE_MAGICAL_MUL,-6,NONE,0,1
+8490,Shock\All Attacks Decrease,759,2,DAMAGE_PHYSICAL_MUL,-7,DAMAGE_MAGICAL_MUL,-7,NONE,0,1
 8496,Shock\Defense Decrease,44,1,DEFENSE_MUL,-5,NONE,0,NONE,0,1
 8497,Shock\Defense Decrease,44,1,DEFENSE_MUL,-5,NONE,0,NONE,0,1
 8498,Shock\Defense Decrease,44,1,DEFENSE_MUL,-5,NONE,0,NONE,0,1
@@ -5620,3 +5620,65 @@ Index,Description,IconIndex,OptionCount,Option0_code,Option0_Value,Option1_code,
 31637,Grade\Max. Physical Attack +995\Max. Magic Attack +995\Max. Ranged Attack +995,0,3,DAMAGE_MAXPHYSICAL_ADD,995,DAMAGE_MAXMAGICAL_ADD,995,RANGE_DAMAGE_MAXRANGECAL_ADD,995,0
 31638,Grade\Defense +3005\Max HP +8400\Max PK Shield +88170,0,3,DEFENSE_MIN_ADD,3005,HP_MAX_ADD,8400,SHIELD_MAX_ADD,88170,0
 31639,Grade\Max. Physical Attack +1015\Max. Magic Attack +1015\Max. Ranged Attack +1015,0,3,DAMAGE_MAXPHYSICAL_ADD,1015,DAMAGE_MAXMAGICAL_ADD,1015,RANGE_DAMAGE_MAXRANGECAL_ADD,1015,0
+6214,Weaken\Decrease all Attack Powers,760,2,DAMAGE_PHYSICAL_MUL,-150,DAMAGE_MAGICAL_MUL,-150,NONE,0,1
+6215,Weaken\Decrease Long-ranged Attack Power,737,0,NONE,0,NONE,0,NONE,0,1
+6216,Weaken\Decrease Melee Attack Power,761,1,DAMAGE_PHYSICAL_MUL,-90,NONE,0,NONE,0,1
+6217,Expel\Immobilize\Resist all types of damage,738,2,SKILL_USESKILL,1,RATING_ANTI_STATUS_ADD,100,NONE,0,1
+6218,Weaken\Decrease healing effectiveness,739,0,NONE,0,NONE,0,NONE,0,1
+6219,Bleed\Increase skill's MP consumption,762,0,NONE,0,NONE,0,NONE,0,1
+6224,Strengthen\Resist Fire status effect,552,0,NONE,0,NONE,0,NONE,0,1
+6230,Bleed\Decrease HP/MP continuously,453,2,HP_DECREASERATE_MUL,8,MP_DECREASERATE_MUL,8,NONE,0,1
+6244,Protection\Increase Physical Resistance,740,1,RESIST_MELEE_ADD,70,NONE,0,NONE,0,1
+6245,Protection\Increase Ice Resistance,741,1,RESIST_ICE_ADD,70,NONE,0,NONE,0,1
+6246,Protection\Increase Lightning Resistance,763,1,RESIST_LIGHTNING_ADD,70,NONE,0,NONE,0,1
+6248,Protection\Increase Curse Resistance,742,1,RESIST_CURSE_ADD,70,NONE,0,NONE,0,1
+7359,Fighting Schwyz・,743,0,NONE,0,NONE,0,NONE,0,0
+7360,Fighting Xyclophish Arkt・,744,0,NONE,0,NONE,0,NONE,0,0
+7361,Fighting Lites K?nigin・,745,0,NONE,0,NONE,0,NONE,0,0
+7362,Fighting King Big Squirmy・,746,0,NONE,0,NONE,0,NONE,0,0
+7363,Fighting Gift Nimon・,747,0,NONE,0,NONE,0,NONE,0,0
+7364,Fighting Drasen Ein・,748,0,NONE,0,NONE,0,NONE,0,0
+7365,Fighting Drasen Zweii・,749,0,NONE,0,NONE,0,NONE,0,0
+7366,Fighting Drasen Driete・,750,0,NONE,0,NONE,0,NONE,0,0
+7367,Fighting Plammer Geist・,751,0,NONE,0,NONE,0,NONE,0,0
+7368,Fighting Death Tarlos・,752,0,NONE,0,NONE,0,NONE,0,0
+7369,Fighting Death Harold・,753,0,NONE,0,NONE,0,NONE,0,0
+7371,It's hot...not?,754,0,NONE,0,NONE,0,NONE,0,1
+7381,Aftermath of the explosion,755,0,NONE,0,NONE,0,NONE,0,1
+7382,Bloody Darkness\Darkness warps around the whole body.,756,0,NONE,0,NONE,0,NONE,0,1
+5701,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-20,NONE,0,NONE,0,1
+5702,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-50,NONE,0,NONE,0,1
+5703,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-80,NONE,0,NONE,0,1
+5704,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-3,NONE,0,NONE,0,1
+5705,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-4,NONE,0,NONE,0,1
+5706,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-5,NONE,0,NONE,0,1
+5707,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-6,NONE,0,NONE,0,1
+5708,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-7,NONE,0,NONE,0,1
+5709,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-7,NONE,0,NONE,0,1
+5710,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-8,NONE,0,NONE,0,1
+5711,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-9,NONE,0,NONE,0,1
+5712,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-10,NONE,0,NONE,0,1
+5713,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-11,NONE,0,NONE,0,1
+5714,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-12,NONE,0,NONE,0,1
+5715,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-13,NONE,0,NONE,0,1
+5721,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-5,NONE,0,NONE,0,1
+5722,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-7,NONE,0,NONE,0,1
+5723,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-9,NONE,0,NONE,0,1
+5724,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-11,NONE,0,NONE,0,1
+5725,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-13,NONE,0,NONE,0,1
+5726,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5727,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5728,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5729,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5730,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5731,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5732,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5733,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5734,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5735,Freeze\Decrease Ice damage,764,1,DAMAGERATE_ICE_ADD,-15,NONE,0,NONE,0,1
+5741,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1
+5742,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1
+5743,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1
+5744,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1
+5745,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1
+5746,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1

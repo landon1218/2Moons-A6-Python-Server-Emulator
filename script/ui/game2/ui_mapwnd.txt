@@ -206,91 +206,1018 @@
 		</title>
 	</button>
 	
-	<panel>
-		id			pan_npclist
-		enable		true
-		visible		false
-		layer		300
-		position	left top
-		rect		6 48 300 400
-		<listbox>
-			id			list_npclist
-			enable		true
-			visible		true
-			layer		500
-			rect		2 2 250 340
-			nodewidth   250
-			nodeheight	16
-			offset		4
-			btnsize		16			
-			<image>
-				key		0
-				screen	bigmap
-				index	61
-			</image>	
-			<title>
-				state		over
-				color		FF74AEE4
-				fontIndex	4
-			</title>
-			<title>
-				state		check
-				color		FFFFB900
-				fontIndex	4
-			</title>
-			<title>
-				state		none
-				color		FFFFFFFF
-				fontIndex	4
-			</title>
-			<vscroll>
-				id			list_npclist_scroll
-				enable		true
-				visible		true
-				layer		1
-				rect		246 9 16 320
-				maxvalue	0
-				buttontick  1
-				<button>
-					id			list_npclist_scroll_upbtn
-					enable		true
-					visible		true
-					layer		100
-					rect		0 1 16 19
-					<image>
-						key		0
-						screen	item_shop_popup
-						index	32
-					</image>
-				</button>
-				<button>
-					id			list_npclist_scroll_downbtn
-					enable		true
-					visible		true
-					layer		100
-					rect		0 300 16 19
-					<image>
-						key		0
-						screen	item_shop_popup
-						index	33
-					</image>
-				</button>
-				<panel>
-					id			list_npclist_scroll_bar
-					enable		true
-					visible		true
-					layer		100
-					rect		0 15 16 32
-					moveable	true
-					<image>
-						key		0
-						screen	item_shop_popup
-						index	34
-					</image>
-				</panel>
-			</vscroll>
-		</listbox>
-	</panel>
+<panel>
+id pan_npclist
+enable true
+visible false
+layer 300
+rect 26 39 286 332
+<panel>
+id npc_edge
+enable true
+visible true
+layer 1
+rect 0 0 286 332
+<image>
+key 0
+screen chat
+index 1
+color FF7A6A50
+</image>
+</panel>
+<panel>
+id npc_back
+enable true
+visible true
+layer 2
+rect 1 1 284 330
+<image>
+key 0
+screen chat
+index 1
+color F6100D0B
+</image>
+</panel>
+<panel>
+id npc_groove
+enable true
+visible true
+layer 3
+rect 267 4 14 324
+<image>
+key 0
+screen chat
+index 1
+color FF2A241D
+</image>
+</panel>
+<label>
+id npn00
+enable true
+visible true
+layer 10
+rect 10 6 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt00
+enable true
+visible true
+layer 10
+rect 106 6 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr00
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 4 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn01
+enable true
+visible true
+layer 10
+rect 10 24 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt01
+enable true
+visible true
+layer 10
+rect 106 24 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr01
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 22 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn02
+enable true
+visible true
+layer 10
+rect 10 42 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt02
+enable true
+visible true
+layer 10
+rect 106 42 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr02
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 40 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn03
+enable true
+visible true
+layer 10
+rect 10 60 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt03
+enable true
+visible true
+layer 10
+rect 106 60 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr03
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 58 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn04
+enable true
+visible true
+layer 10
+rect 10 78 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt04
+enable true
+visible true
+layer 10
+rect 106 78 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr04
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 76 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn05
+enable true
+visible true
+layer 10
+rect 10 96 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt05
+enable true
+visible true
+layer 10
+rect 106 96 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr05
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 94 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn06
+enable true
+visible true
+layer 10
+rect 10 114 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt06
+enable true
+visible true
+layer 10
+rect 106 114 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr06
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 112 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn07
+enable true
+visible true
+layer 10
+rect 10 132 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt07
+enable true
+visible true
+layer 10
+rect 106 132 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr07
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 130 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn08
+enable true
+visible true
+layer 10
+rect 10 150 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt08
+enable true
+visible true
+layer 10
+rect 106 150 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr08
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 148 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn09
+enable true
+visible true
+layer 10
+rect 10 168 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt09
+enable true
+visible true
+layer 10
+rect 106 168 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr09
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 166 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn10
+enable true
+visible true
+layer 10
+rect 10 186 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt10
+enable true
+visible true
+layer 10
+rect 106 186 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr10
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 184 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn11
+enable true
+visible true
+layer 10
+rect 10 204 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt11
+enable true
+visible true
+layer 10
+rect 106 204 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr11
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 202 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn12
+enable true
+visible true
+layer 10
+rect 10 222 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt12
+enable true
+visible true
+layer 10
+rect 106 222 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr12
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 220 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn13
+enable true
+visible true
+layer 10
+rect 10 240 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt13
+enable true
+visible true
+layer 10
+rect 106 240 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr13
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 238 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn14
+enable true
+visible true
+layer 10
+rect 10 258 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt14
+enable true
+visible true
+layer 10
+rect 106 258 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr14
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 256 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn15
+enable true
+visible true
+layer 10
+rect 10 276 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt15
+enable true
+visible true
+layer 10
+rect 106 276 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr15
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 274 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn16
+enable true
+visible true
+layer 10
+rect 10 294 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt16
+enable true
+visible true
+layer 10
+rect 106 294 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr16
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 292 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<label>
+id npn17
+enable true
+visible true
+layer 10
+rect 10 312 92 14
+<title>
+color FFFFFFFF
+fontIndex 4
+</title>
+</label>
+<label>
+id npt17
+enable true
+visible true
+layer 10
+rect 106 312 158 14
+<title>
+color FFC8AA6E
+fontIndex 2
+</title>
+</label>
+<button>
+id npr17
+enable true
+visible true
+layer 120
+type 0
+sound 0
+rect 4 310 262 18
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 38FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 60FFC860
+</image>
+</button>
+<vscroll>
+id npc_scroll
+enable true
+visible true
+layer 130
+maxvalue 0
+buttontick 1
+rect 268 4 12 324
+<button>
+id npc_scroll_upbtn
+enable true
+visible true
+layer 100
+type 1
+rect 0 0 12 12
+<image>
+key 0
+screen etc_01
+index 19
+</image>
+<image>
+key over
+screen etc_01
+index 20
+</image>
+<image>
+key down
+screen etc_01
+index 21
+</image>
+<image>
+key disable
+screen etc_01
+index 18
+</image>
+</button>
+<button>
+id npc_scroll_downbtn
+enable true
+visible true
+layer 100
+type 1
+rect 0 312 12 12
+<image>
+key 0
+screen etc_01
+index 15
+</image>
+<image>
+key over
+screen etc_01
+index 16
+</image>
+<image>
+key down
+screen etc_01
+index 17
+</image>
+<image>
+key disable
+screen etc_01
+index 14
+</image>
+</button>
+<panel>
+id npc_scroll_bar
+enable true
+visible true
+layer 100
+moveable true
+noneimage true
+rect 0 12 12 19
+<image>
+key none
+screen etc_01
+index 24
+</image>
+<image>
+key over
+screen etc_01
+index 25
+</image>
+</panel>
+</vscroll>
+</panel>
 
 	<panel>
 		id			pan_body

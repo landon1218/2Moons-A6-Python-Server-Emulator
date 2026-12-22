@@ -36,7 +36,7 @@ from . import items as I
 
 log = logging.getLogger("fishing")
 
-FISHING_SKILLS = {0: 181, 1: 381, 2: 581, 3: 781, 4: 981, 5: 1181}   # fishingskill.csv (+ Segnale/Bagi books)
+FISHING_SKILLS = {0: 181, 1: 381, 2: 581, 3: 781, 4: 981, 5: 1181, 6: 1381, 7: 2241, 9: 1813, 10: 1581, 11: 1780, 12: 2180}   # fishingskill.csv
 SAMPLE_MS = 200
 FIGHT_LIMIT_MS = 90000
 R_OK, R_NOSKILL, R_LOWSKILL, R_NOROD, R_FAR, R_AREA, R_BUSY, R_FISHING, R_MOUNTED = 1, 2, 3, 4, 5, 6, 8, 9, 10

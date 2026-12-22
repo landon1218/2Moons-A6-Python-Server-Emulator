@@ -17530,7 +17530,7 @@ Let's prove your ability by going to the Maze of Newbies.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-<color=fdb602>Defeated <COUNT1>/1 Devil Worker Boss.</color>
+<color=fdb602>Defeated <COUNT1>/1 Fear Devil Worker Boss.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Pendant of Cure or Saints Rosario,
@@ -17764,7 +17764,7 @@ Let's prove your ability by going to the Maze of Newbies.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-<color=fdb602>Defeated <COUNT1>/1 Cerberus Boss.</color>
+<color=fdb602>Defeated <COUNT1>/1 Fear Cerberus Boss.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Pendant of Cure or Saints Rosario,

@@ -12,8 +12,7 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,MOVE,1,Servant\anathema\anathema_crun.anim,4,1,1,0,0,0,0,0,0,0,0
 0,SM_MOVE,0,Servant\anathema\anathema_swim_walk.anim,4,1,1,0,0,0,0,0,0,0,0
 0,SM_MOVE,1,Servant\anathema\anathema_swim_crun.anim,4,1,1,0,0,0,0,0,0,0,0
-0,ATTACK,4,Servant\anathema\anathema_att01.anim,4,1,1.33,0,0,0.425,0,1,0,114,0
-0,ATTACK,7,Servant\anathema\anathema_att4.anim,4,1,2,0,0,0.45,0,1,0,120,0
+0,ATTACK,3,Servant\anathema\anathema_att01.anim,4,1,1.33,0,0,0.425,0,1,0,114,0
 0,BLOCKING,0,Servant\anathema\anathema_blocking.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,BLOCKED,0,Servant\anathema\anathema_blocking.anim,10,1,1,0,0,0,0,0,0,0,0
 0,BLOCKED,1,Servant\anathema\anathema_blocking.anim,10,1,1,0,0,0,0,0,0,0,0

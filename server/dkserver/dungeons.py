@@ -59,13 +59,14 @@ class DungeonManager:
     # ---- what happens inside
     def on_object_click(self, p, npc, jt, ji):
         f = self.floor_of(p); p.release_dialog()
-        if f and not p.dead: f.fire("on_npc_click", npc["idx"], pc=p, npc=npc)
+        if f and not p.dead and not f.guide_click(p, npc): f.fire("on_npc_click", npc["idx"], pc=p, npc=npc)
 
     def on_dialog_menu(self, p, npc_oid, m, answer):
         f = self.floor_of(p); p.send(0x5260011, bytes(16))
         npc, said = f.asked.get(p.ch["id"], (None, None)) if f else (None, None)
         if not f or said is None or p.dead: return
         if answer not in IN.menus(f.real).get(said, ()): return            # not an answer of the message that was shown
+        if said == IN.GUIDE_MSG and npc and npc.get("idx") == IN.GUIDES.get(f.real): return f.guide_answer(p, answer)
         f.fire("on_npc_answer", npc["idx"] if npc else 0, answer, pc=p, npc=npc)
 
     def on_monster_killed(self, mp, m, killer):

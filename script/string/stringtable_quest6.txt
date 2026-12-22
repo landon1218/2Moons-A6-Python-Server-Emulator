@@ -399,7 +399,7 @@ Destroy the statues in this order:
 <color=00ff00><font=4>Terra Easter</color></font> -> <color=00ff00><font=4>Seraphi Easter</font> </color>-><font=4> <color=00ff00>Arc Easter</color></font>.
 
 <color=c1c1ff><font=4>Progress</color></font>
-<color=fdb602>Speak with Python Gate or Hell Gate.</color>
+<color=fdb602>Speak with Hell Gate.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
 }
@@ -839,6 +839,11 @@ enter the castle.
 code 30001
 {
 Go inside
+}
+
+code 10020
+{
+Return when you have the courage to face him.
 }
 
 </cate>

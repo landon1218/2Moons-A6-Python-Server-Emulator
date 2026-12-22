@@ -5,15 +5,10 @@ from .base import Script
 class Stage1(Script):
     def on_npc_click(self, a1, *rest):
         if a1 == 2601:
-            if self.has_quest(2191) != 1:
-                if self.has_quest(2196) != 1:
-                    if self.quest_done(2190) != 1:
-                        if self.quest_done(2195) != 1:
-                            self.dialog(12000)
-                            return
-                    self.dialog(11000)
-                    return
-            self.dialog(10000)
+            if self.has_quest(2191) == 1 or self.has_quest(2196) == 1:
+                self.dialog(10000)
+                return
+            self.dialog(11000)
 
     def on_npc_answer(self, a1, a2, *rest):
         if 10501 < a2:

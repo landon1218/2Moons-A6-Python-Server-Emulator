@@ -7587,6 +7587,18 @@ code 21001
 {
 Receive the reward
 }
+
+code 10010
+{
+Thank you for accepting
+this mission.
+}
+
+code 10011
+{
+OK
+}
+
 </cate>
 
 <cate> 5365
@@ -7779,6 +7791,13 @@ code 32001
 {
 OK
 }
+
+code 11000
+{
+Please complete the mission
+in Spirit Garden.
+}
+
 </cate>
 
 <cate> 5350

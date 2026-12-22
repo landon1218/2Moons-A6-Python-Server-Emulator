@@ -520,7 +520,17 @@ class ControlPanelAPI:
             return 200, "application/json", json.dumps({
                 "season": ev.current_season(),
                 "events": ev.status_list(),
+                "folder": ev.custom.folder,
+                "broken": {n: e for n, e in ev.custom.errors.items() if not any(d["file"] == n for d in ev.custom.events.values())},
             }).encode()
+
+        if method == "POST" and path == "/api/events/settings":
+            ok, msg = self.world.events.custom.configure(str(body.get("key", "")), body.get("values"))
+            return 200 if ok else 400, "application/json", json.dumps({"ok": ok, "message": msg, "error": msg}).encode()
+
+        if method == "POST" and path == "/api/events/action":
+            ok, msg = self.world.events.custom.act(str(body.get("key", "")), str(body.get("action", "")))
+            return 200 if ok else 400, "application/json", json.dumps({"ok": ok, "message": msg, "error": msg}).encode()
 
         if method == "POST" and path == "/api/events/toggle":
             key = str(body.get("key", ""))

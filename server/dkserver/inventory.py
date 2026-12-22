@@ -153,12 +153,14 @@ class InventoryMixin:
                     held = e[1].get("s") or []
                     if 0 in held and SK.stone_fits(cur["i"], T.get(e[1]["i"])):
                         held[held.index(0)] = cur["i"]
-                        ch["cursor"] = None
+                        if (cur.get("c") or 1) > 1: cur["c"] -= 1             # one of the pile; the others stay on the cursor (a11ui/stacks.cpp)
+                        else: ch["cursor"] = None
                         log.info("%s mounted %s into %s -> sockets=%s",
                                  ch["name"], I.name(cur), I.name(e[1]), held)
                         return True, 0
                     return False, 0
-            if e[1]["i"] == cur["i"] and cur.get("c") and e[1].get("c") is not None:
+            e[1] = I.norm(e[1]); cur = I.norm(cur)
+            if e[1]["i"] == cur["i"] and cur.get("c") and e[1].get("c") and I.max_stack(cur) > 1:
                 room = I.max_stack(cur) - e[1]["c"]
                 n = min(room, cur["c"])
                 e[1]["c"] += n; cur["c"] -= n
@@ -200,6 +202,8 @@ class InventoryMixin:
         self.send(0x50b0002, bytes([0 if ok else 1]) + bytes(15))
         if ok:
             self.save()
+            if hasattr(self, "quest_sync_items"):
+                self.quest_sync_items()
 
     def _storage_money(self, p, deposit):
         amt = struct.unpack_from("<I", p, 0)[0]
@@ -230,7 +234,20 @@ class InventoryMixin:
         self.send(0x50b0008, bytes(16))
 
     # ---------- use (potions, scrolls) ----------
+    # One rest for everything that heals (potion_ids).  The client's own item cooldown starts with 0x5020006; a11ui/cooldown.cpp
+    # draws it on the potions of the bag and the belt and uses none of them until it is over.
     POTION_COOLDOWN = 1.0
+
+    def rest_potions(self, now):
+        """A potion was drunk.  S->C 0x5020006 (client 0x75abc0): +0 u32 ms, +4 u8 group (0 = Health / Mana potions)."""
+        self._potion_ready = now + self.POTION_COOLDOWN
+        self.send(0x5020006, struct.pack("<IB", int(self.POTION_COOLDOWN * 1000), 0) + bytes(11))
+
+    def send_potion_ids(self):
+        """S->C 0x50f0027 {u16 n, n x u16 item, ascending}: what rests with the potions (a11ui/cooldown.cpp)."""
+        ids = I.potion_ids()
+        self.send(0x50f0027, struct.pack("<H%dH" % len(ids), len(ids), *ids))
+
     USE_FAIL = 1        # any non-zero result just releases the client's wait lock ('=' prints a message)
 
     async def on_use_item(self, p, f8):
@@ -279,9 +296,11 @@ class InventoryMixin:
             top = self.max_hp() if key == "hp" else self.max_mp()
             if ch[key] >= top or now < getattr(self, "_potion_ready", 0.0):
                 return False
-            self._potion_ready = now + self.POTION_COOLDOWN
+            self.rest_potions(now)
             ch[key] = min(top, ch[key] + it["value"])
             self.send_points()
+            if hasattr(self, "play_model_effect"):
+                self.play_model_effect(39, 21 if key == "hp" else 31)
             return True
         if it["kind"] == "etc" and it["type"] == 3 and it["code"] == 0:
             from . import pcdata
@@ -366,9 +385,16 @@ class InventoryMixin:
             mh, mm = self.max_hp(), self.max_mp()
             if ch["hp"] >= mh and ch["mp"] >= mm and not row["status"]:
                 return False
-            self._potion_ready = now + self.POTION_COOLDOWN
-            CO.heal(self, row["hp"] + mh * row["hp_pct"] // 100, row["mp"] + mm * row["mp_pct"] // 100)
+            self.rest_potions(now)
+            dh = row["hp"] + mh * row["hp_pct"] // 100
+            dm = row["mp"] + mm * row["mp_pct"] // 100
+            CO.heal(self, dh, dm)
             self.send_points()
+            if hasattr(self, "play_model_effect"):
+                if dh > 0:
+                    self.play_model_effect(39, 21)
+                if dm > 0:
+                    self.play_model_effect(39, 31)
         if row["status"]:
             if not itembuffs.start(self, it, row) and not heals:
                 return False
@@ -507,7 +533,7 @@ class InventoryMixin:
         e[1]["c"] -= 1
         if not e[1]["c"]:
             self.ch["suit"].remove(e)
-            replacement = next((b for b in self.bag().entries
+            replacement = next((b for b in sorted(self.bag().entries, key=lambda x: x[0])
                                 if (t := I.table().get(b[1]["i"])) and t["type"] == 4
                                 and t["code"] == ammo_code and b[1].get("c", 0) > 0), None)
             if replacement:
@@ -531,6 +557,8 @@ class InventoryMixin:
         self.send(0x5020002, bytes([0]) + bytes(15))
         self.server.drop_item(ch["map"], self.pos[0], self.pos[1], cur, owner=ch["id"])
         self.save()
+        if hasattr(self, "quest_sync_items"):
+            self.quest_sync_items()
 
     async def on_pick_item(self, p, f8):
         ch = self.ch
@@ -676,7 +704,20 @@ class InventoryMixin:
         """remove one bag / suit entry on both sides"""
         if where == "suit":
             return self.take_suit_item(e[0])
-        return self.take_bag_item(e[1]["i"], e[1].get("c") or 1)
+        bag = self.bag()
+        mine = next((x for x in bag.entries if x[0] == e[0] and x[1]["i"] == e[1]["i"]), None)
+        if not mine:
+            return False
+        bag.remove(mine); self.send_cell_taken(mine)
+        self.save()
+        if hasattr(self, "quest_sync_items"):
+            self.quest_sync_items()
+        return True
+
+    def send_cell_taken(self, e):
+        """0x50f002a (a11ui.dll): this very thing leaves the client's bag.  0x5000005 takes the first of its kind, which is the
+        wrong one when there are two (rings with other options, say)."""
+        self.send(0x50f002a, bytes(I.pos_split(e[0])) + bytes(13))
 
     def swap_entry(self, where, e, new):
         """replace an item (pet hatching / sleeping / waking): take it away, then hand over the new one"""

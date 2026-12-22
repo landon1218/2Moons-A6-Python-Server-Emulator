@@ -30,6 +30,6 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,DEFEAT,2,Servant\Muspell\Muspell_p4.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,DEFEAT,3,Servant\Muspell\Muspell_p4.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,DEAD,0,Servant\Muspell\Muspell_p4.anim,4,1,0.5,0,0,0.1,1,0,0,0,0
-0,GUARDING,0,Servant\Muspell\Muspell_guard3.anim,10,1,0.5,0,0,0,0,0,0,0,0
-0,GUARDING,1,Servant\Muspell\Muspell_guard3.anim,10,1,0.5,0,0,0,0,0,0,0,0
-0,GUARDING,2,Servant\Muspell\Muspell_guard3.anim,10,1,0.5,0,0,0,0,0,0,0,0
+0,GUARDING,0,Servant\Muspell\Muspell_guard03.anim,10,1,0.5,0,0,0,0,0,0,0,0
+0,GUARDING,1,Servant\Muspell\Muspell_guard03.anim,10,1,0.5,0,0,0,0,0,0,0,0
+0,GUARDING,2,Servant\Muspell\Muspell_guard03.anim,10,1,0.5,0,0,0,0,0,0,0,0

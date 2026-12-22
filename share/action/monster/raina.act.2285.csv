@@ -4,7 +4,7 @@ Skeleton,Monster\Raina.skel,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
 0,STAND,0,Monster\Raina\Raina_stand.anim,1,1,2,0,0,0,0,0,0,0,0
-0,STAND,1,Monster\Raina\Raina_cstand.anim,1,1,1,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\Raina\Raina_stand.anim,1,1,1,0,0,0,0,0,0,0,0
 0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
 0,MOVE,0,Monster\Raina\Raina_walk.anim,1,1,1,0,0,0,0,0,0,0,0
 0,MOVE,1,Monster\Raina\Raina_crun.anim,1,1,1,0,0,0,0,0,0,0,0

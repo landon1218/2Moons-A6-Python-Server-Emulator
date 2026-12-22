@@ -4235,6 +4235,34 @@ buffer,733,UI\Game\theme01\buffer_01.dds,418,66,22,22,0,0,0,0,
 buffer,734,UI\Game\theme01\buffer_03.dds,286,88,22,22,0,0,0,0,
 buffer,735,UI\Game\theme01\buffer_01.dds,88,308,22,22,0,0,0,0,
 buffer,736,UI\Game\theme01\buffer_01.dds,132,0,22,22,0,0,0,0,
+buffer,737,UI\Game\theme01\buffer_01.dds,484,154,22,22,0,0,0,0,
+buffer,738,UI\Game\theme01\buffer_01.dds,484,198,22,22,0,0,0,0,
+buffer,739,UI\Game\theme01\buffer_01.dds,484,220,22,22,0,0,0,0,
+buffer,740,UI\Game\theme01\buffer_01.dds,418,0,22,22,0,0,0,0,
+buffer,741,UI\Game\theme01\buffer_01.dds,418,22,22,22,0,0,0,0,
+buffer,742,UI\Game\theme01\buffer_01.dds,418,88,22,22,0,0,0,0,
+buffer,743,UI\Game\theme01\buffer_03.dds,110,132,22,22,0,0,0,0,	다비흐
+buffer,744,UI\Game\theme01\buffer_03.dds,132,132,22,22,0,0,0,0,	카디룬
+buffer,745,UI\Game\theme01\buffer_03.dds,154,132,22,22,0,0,0,0,	서큐버스퀸
+buffer,746,UI\Game\theme01\buffer_03.dds,176,132,22,22,0,0,0,0,	꿈틀이
+buffer,747,UI\Game\theme01\buffer_03.dds,198,132,22,22,0,0,0,0,	매그크리퍼
+buffer,748,UI\Game\theme01\buffer_03.dds,220,132,22,22,0,0,0,0,	루비신
+buffer,749,UI\Game\theme01\buffer_03.dds,242,132,22,22,0,0,0,0,	파브닐
+buffer,750,UI\Game\theme01\buffer_03.dds,264,132,22,22,0,0,0,0,	일리피아
+buffer,751,UI\Game\theme01\buffer_03.dds,286,132,22,22,0,0,0,0,	루드니
+buffer,752,UI\Game\theme01\buffer_03.dds,308,132,22,22,0,0,0,0,	요그실드
+buffer,753,UI\Game\theme01\buffer_03.dds,330,132,22,22,0,0,0,0,	헤롤드
+buffer,754,UI\Game\theme01\buffer_03.dds,396,132,22,22,0,0,0,0,	불
+buffer,755,UI\Game\theme01\buffer_03.dds,88,154,22,22,0,0,0,0,	폭탄
+buffer,756,UI\Game\theme01\buffer_03.dds,110,154,22,22,0,0,0,0,	도트대미지
+buffer,757,UI\Game\theme01\buffer_01.dds,484,176,22,22,0,0,0,0,
+buffer,758,UI\Game\theme01\buffer_01.dds,374,132,22,22,0,0,0,0,
+buffer,759,UI\Game\theme01\buffer_01.dds,484,132,22,22,0,0,0,0,
+buffer,760,UI\Game\theme01\buffer_01.dds,484,132,22,22,0,0,0,0,
+buffer,761,UI\Game\theme01\buffer_01.dds,484,176,22,22,0,0,0,0,
+buffer,762,UI\Game\theme01\buffer_01.dds,374,132,22,22,0,0,0,0,
+buffer,763,UI\Game\theme01\buffer_01.dds,418,44,22,22,0,0,0,0,
+buffer,764,UI\Game\theme01\buffer_01.dds,396,330,22,22,0,0,0,0,
 
 preloading,0,UI\Game\Loading\loading_a.dds,0,0,128,28,0,0,0,0,
 preloading,1,UI\Game\Loading\credit_001.dds,0,0,1024,768,0,0,0,0,
@@ -7565,6 +7593,16 @@ newMainbar,145,UI\Game\Mainbar\new_mainbar.dds,376,79,26,26,0,0,0,0,가방아이콘 �
 newMainbar,146,UI\Game\Mainbar\new_mainbar.dds,376,111,26,26,0,0,0,0,가방아이콘 마우스 오버
 newMainbar,147,UI\Game\Mainbar\new_mainbar.dds,376,143,26,26,0,0,0,0,가방아이콘 마우스 클릭
 newMainbar,148,UI\Game\Mainbar\new_mainbar.dds,376,175,26,26,0,0,0,0,가방아이콘 비활성
+newMainbar,240,UI\Game\Mainbar\new_mainbar_3x10.dds,0,0,428,134,0,0,0,0,3x10_bg
+newMainbar,241,UI\Game\Mainbar\new_mainbar_3x10.dds,0,140,402,42,0,0,0,0,3x10_active
+newMainbar,242,UI\Game\Mainbar\new_mainbar_rows.dds,0,0,428,90,0,0,0,0,client_ui
+newMainbar,243,UI\Game\Mainbar\new_mainbar_rows.dds,0,96,450,46,0,0,0,0,client_ui
+newMainbar,247,UI\Game\Mainbar\new_mainbar_rows.dds,0,160,13,13,0,0,0,0,client_ui
+newMainbar,248,UI\Game\Mainbar\new_mainbar_rows.dds,16,160,13,13,0,0,0,0,client_ui
+newMainbar,249,UI\Game\Mainbar\new_mainbar_rows.dds,32,160,13,13,0,0,0,0,client_ui
+newMainbar,250,UI\Game\Mainbar\new_mainbar_rows.dds,48,160,13,13,0,0,0,0,client_ui
+newMainbar,251,UI\Game\Mainbar\new_mainbar_rows.dds,64,160,13,13,0,0,0,0,client_ui
+newMainbar,252,UI\Game\Mainbar\new_mainbar_rows.dds,80,160,13,13,0,0,0,0,client_ui
 
 
 newMainbar02,1,UI\Game\Mainbar\new_mainbar_002.dds,7,8,67,31,0,0,0,0,인벤
@@ -7801,6 +7839,32 @@ etc_01,75,UI\Game\theme01\etc_01.dds,140,357,55,22,0,0,0,0,인벤용탭클릭후
 etc_01,76,UI\Game\theme01\etc_01.dds,140,379,55,22,0,0,0,0,인벤용탭기본
 etc_01,77,UI\Game\theme01\etc_01.dds,47,264,22,22,0,0,0,0,엑스체크
 etc_01,78,UI\Game\theme01\etc_01.dds,0,483,344,19,0,0,0,0,채팅입력창
+etc_01,100,UI\Game\theme01\etc_01.dds,0,314,27,25,0,0,0,0,Azure Knight Big
+etc_01,101,UI\Game\theme01\etc_01.dds,27,314,27,25,0,0,0,0,Segita Hunter Big
+etc_01,102,UI\Game\theme01\etc_01.dds,54,314,27,25,0,0,0,0,Incar Magician Big
+etc_01,103,UI\Game\theme01\etc_01.dds,81,314,27,25,0,0,0,0,Vicious Summoner Big
+etc_01,104,UI\Game\theme01\etc_01.dds,108,314,27,25,0,0,0,0,Segnale Big
+etc_01,105,UI\Game\theme01\etc_01.dds,135,314,27,25,0,0,0,0,Bagi Warrior Big
+etc_01,106,UI\Game\theme01\etc_01.dds,162,314,27,25,0,0,0,0,Aloken Big
+etc_01,107,UI\Game\theme01\etc_01.dds,189,314,27,25,0,0,0,0,Dragon Knight Big
+etc_01,108,UI\Game\theme01\etc_01.dds,189,314,27,25,0,0,0,0,Unused Class 8 Big
+etc_01,109,UI\Game\theme01\etc_01.dds,243,314,27,25,0,0,0,0,Black Wizard Big
+etc_01,110,UI\Game\theme01\etc_01.dds,270,314,27,25,0,0,0,0,Concerra Summoner Big
+etc_01,111,UI\Game\theme01\etc_01.dds,297,314,27,25,0,0,0,0,Segeuriper Big
+etc_01,112,UI\Game\theme01\etc_01.dds,324,314,27,25,0,0,0,0,Half Bagi Big
+etc_01,200,UI\Game\theme01\etc_01.dds,0,339,18,18,0,0,0,0,Azure Knight Small
+etc_01,201,UI\Game\theme01\etc_01.dds,18,339,18,18,0,0,0,0,Segita Hunter Small
+etc_01,202,UI\Game\theme01\etc_01.dds,36,339,18,18,0,0,0,0,Incar Magician Small
+etc_01,203,UI\Game\theme01\etc_01.dds,54,339,18,18,0,0,0,0,Vicious Summoner Small
+etc_01,204,UI\Game\theme01\etc_01.dds,72,339,18,18,0,0,0,0,Segnale Small
+etc_01,205,UI\Game\theme01\etc_01.dds,90,339,18,18,0,0,0,0,Bagi Warrior Small
+etc_01,206,UI\Game\theme01\etc_01.dds,108,339,18,18,0,0,0,0,Aloken Small
+etc_01,207,UI\Game\theme01\etc_01.dds,189,339,18,18,0,0,0,0,Dragon Knight Small
+etc_01,208,UI\Game\theme01\etc_01.dds,189,339,18,18,0,0,0,0,Unused Class 8 Small
+etc_01,209,UI\Game\theme01\etc_01.dds,225,339,18,18,0,0,0,0,Black Wizard Small
+etc_01,210,UI\Game\theme01\etc_01.dds,243,339,18,18,0,0,0,0,Concerra Summoner Small
+etc_01,211,UI\Game\theme01\etc_01.dds,261,339,18,18,0,0,0,0,Segeuriper Small
+etc_01,212,UI\Game\theme01\etc_01.dds,279,339,18,18,0,0,0,0,Half Bagi Small
 
 talk,1,UI\Game\theme01\talk.dds,0,0,283,300,0,0,0,0,npc대화창
 
@@ -7825,6 +7889,7 @@ quest,8,UI\Game\quest\quest_memo.dds,0,287,120,22,0,0,0,0,탭평상시
 new_option,1,UI\Game\Option\option.dds,0,0,232,457,0,0,0,0,옵션기본창
 new_option,2,UI\Game\Option\option.dds,232,0,140,214,0,0,0,0,긴탭창
 new_option,3,UI\Game\Option\option.dds,232,214,140,87,0,0,0,0,짧은탭창
+new_option,11,UI\Game\Option\option_tall.dds,0,0,232,480,0,0,0,0,client_ui
 
 new_trade,1,UI\Game\trade\trade.dds,0,0,333,473,0,0,0,0,개인거래창
 new_trade,2,UI\Game\trade\trade.dds,1,473,99,8,0,0,0,0,진행바 기본판
@@ -7911,6 +7976,10 @@ pcpop,112,UI\Game\pcpop\name_border.dds,35,21,10,10,0,0,0,0,보라파티체크
 pcpop,113,UI\Game\pcpop\name_border.dds,46,21,10,10,0,0,0,0,주황파티체크
 pcpop,114,UI\Game\pcpop\name_border.dds,57,21,10,10,0,0,0,0,옥색파티체크
 pcpop,115,UI\Game\pcpop\name_border.dds,68,21,10,10,0,0,0,0,파랑파티체크
+pcpop,42,UI\Game\pcpop\summons.dds,0,0,29,28,0,0,0,0,port_summons
+pcpop,43,UI\Game\pcpop\summons.dds,32,0,29,28,0,0,0,0,port_summons
+pcpop,76,UI\Game\pcpop\summons.dds,64,0,29,28,0,0,0,0,port_summons
+pcpop,77,UI\Game\pcpop\summons.dds,96,0,29,28,0,0,0,0,port_summons
 
 mail,1,UI\Game\mail\mail_list.dds,0,0,321,392,0,0,0,0,받은 편지 리스트 기본창
 mail,2,UI\Game\mail\mail_list.dds,0,393,42,42,0,0,0,0,대금청구아이콘
@@ -8498,3 +8567,13 @@ ItemChange,0,UI\Game\itemchange\itemchange.dds,0,0,333,220,0,0,0,0,
 ItemChange,1,UI\Game\itemchange\itemchange.dds,334,1,48,72,0,0,0,0,
 ItemChange,2,UI\Game\itemchange\itemchange.dds,334,75,48,72,0,0,0,0,
 ItemChange,3,UI\Game\itemchange\itemchange.dds,0,0,1,1,0,0,0,0,
+newquest,5,UI\Game\quest\newquest_01.dds,320,0,162,50,0,22,0,4,client_ui
+newquest,6,UI\Game\quest\newquest_01.dds,483,0,13,13,0,0,0,0,client_ui
+newquest,7,UI\Game\quest\newquest_01.dds,483,13,13,13,0,0,0,0,client_ui
+newquest,8,UI\Game\quest\newquest_01.dds,483,26,13,13,0,0,0,0,client_ui
+newquest,9,UI\Game\quest\newquest_01.dds,320,72,30,30,0,0,0,0,client_ui
+newquest,10,UI\Game\quest\newquest_01.dds,350,72,30,30,0,0,0,0,client_ui
+newquest,11,UI\Game\quest\newquest_01.dds,380,72,30,30,0,0,0,0,client_ui
+newquest,12,UI\Game\Option\voice.dds,0,0,18,16,0,0,0,0,client_ui
+newquest,13,UI\Game\Option\voice.dds,20,0,18,16,0,0,0,0,client_ui
+newquest,14,UI\Game\Option\voice.dds,40,0,18,16,0,0,0,0,client_ui

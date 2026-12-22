@@ -31,7 +31,8 @@ async def serve(world, port):
 
 
 async def run(world, cmd):
-    s = next((p for p in world.players.values() if hasattr(p, "w")), None)        # tools/bench_sellers.py has players without a connection
+    # the first player with a connection (tools/bench_sellers.py and the player bots have none)
+    s = next((p for p in world.players.values() if getattr(p, "w", None) is not None), None)
     verb, _, rest = cmd.partition(" ")
     if verb == "send":
         mid, _, hx = rest.partition(" ")

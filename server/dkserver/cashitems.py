@@ -22,7 +22,7 @@ bug was the Traveler's Backpack request 0x5000008 going unanswered).  Replies ar
   bag vfn 0x74), Master's Mistake sets the count of used skill resets (DAT_00b5cd60 vfn 0x5c), a Regenerator puts that one stat
   back to the class base and returns the points (0x8278e0, stat 0..3 = STR, DEX, CON, SPR as in LoadInfo).
 """
-import asyncio, logging, struct, time
+import asyncio, logging, re, struct, time
 
 from . import conditions as CO
 from . import items as I
@@ -33,12 +33,19 @@ STAT_KEYS = ("str", "dex", "con", "spr")
 MAX_STORAGE_PAGES = 3
 
 
+def exp_kind(name):
+    """Veteran's Amulet 15 (Event) -> veteran's amulet: one kind whatever the duration, version or package is called."""
+    n = re.sub(r"[(\[].*?[)\]]|\d+\s*-?\s*(days?|hours?|hr)?\b|\b[abc]\b", " ", name.lower())
+    return " ".join(n.replace("special ", "").replace("limited edition", "").split())
+
+
 class CashItemMixin:
     MOD_HANDLERS = {0x5000008: "on_cash_backpack", 0x506000f: "on_cash_skill_reset",
                     0x5060013: "on_cash_regenerator", 0x502000b: "on_cash_celebration",
                     0x900000d: "on_cash_guild_mark", 0x5230001: "on_cash_portal",
                     0x5230005: "on_cash_portal_use", 0x5020007: "on_cash_drop",
-                    0x5020009: "on_cash_degrade", 0x502000e: "on_cash_target_use"}
+                    0x5020009: "on_cash_degrade", 0x502000e: "on_cash_target_use",
+                    0x50f0026: "on_auto_pot_cfg"}
     MOD_NAMES = {0x5000008: "CQ_USE_BACKPACK", 0x5000009: "SA_USE_BACKPACK", 0x506000f: "CQ_MASTERS_MISTAKE",
                  0x5060010: "SA_MASTERS_MISTAKE", 0x5060013: "CQ_REGENERATOR", 0x5060014: "SA_REGENERATOR",
                  0x502000b: "CQ_CELEBRATION", 0x502000c: "SA_CELEBRATION", 0x900000d: "CQ_GUILD_MARK",
@@ -48,7 +55,7 @@ class CashItemMixin:
                  0x5230001: "CQ_PORTAL_CREATE", 0x5230002: "SA_PORTAL_CREATE",
                  0x5230003: "PORTAL_APPEAR", 0x5230004: "PORTAL_CLOSE",
                  0x5230005: "CQ_PORTAL_USE", 0x5230006: "SA_PORTAL_USE",
-                 0x5230007: "PORTAL_VANISH"}
+                 0x5230007: "PORTAL_VANISH", 0x50f0026: "CQ_AUTO_POT_CFG"}
 
     def _cash_entry(self, raw, code):
         """bag entry at pos {bag, x, y} holding a cash item of this Code (None if not)"""
@@ -217,10 +224,10 @@ class CashItemMixin:
                 owner.send(0x5230004, bytes([reason]) + bytes(15))
 
     def _prune_owner_portals(self, owner_id, keep=4):
-        """Keep at most `keep` live portal pairs per player: close the oldest beyond that."""
+        """Keep at most `keep` live portals per player: close the oldest beyond that."""
         srv = self.server
         mine = sorted(((prt["created_ms"], mp.id, oid) for mp in srv.maps.values()
-                       for oid, prt in mp.portals.items() if prt["owner_id"] == owner_id and not prt.get("is_return_copy")))
+                       for oid, prt in mp.portals.items() if prt["owner_id"] == owner_id))
         for created, _, _ in mine[:max(0, len(mine) - keep + 1)]:
             for mp in srv.maps.values():
                 for oid in [o for o, q in mp.portals.items() if q["owner_id"] == owner_id and q["created_ms"] == created]:
@@ -231,14 +238,15 @@ class CashItemMixin:
                             pl.send(0x5230007, struct.pack("<I", oid) + bytes(12))
 
     def _spawn_world_portal(self, map_id, x, y, dest_map, dest_x, dest_y, town_map,
-                            created_ms, expires_at, is_return_copy=False):
+                            created_ms, expires_at):
+        from . import pcdata
         srv = self.server
         mp = srv.map(map_id)
         oid = srv.new_oid()
         prt = {
             "oid": oid,
             "owner_id": self.ch["id"],
-            "owner_name": self.ch["name"],
+            "owner_name": pcdata.session_name(self),   # with its tags: the client starts the countdown only for its own name (0x538b50)
             "map": map_id,
             "x": float(x),
             "y": float(y),
@@ -249,7 +257,6 @@ class CashItemMixin:
             "town_map": int(town_map),
             "created_ms": int(created_ms),
             "expires_at": float(expires_at),
-            "is_return_copy": is_return_copy,
         }
         mp.portals[oid] = prt
         pkt = self.portal_appear(prt)
@@ -297,8 +304,8 @@ class CashItemMixin:
         expires = time.monotonic() + self.PORTAL_RETURN_S
 
         if cur_map != town_map:
-            # Field/dungeon -> spawn clickable portal right beside player leading to town,
-            # plus a paired return portal in town leading back to this exact spot (and update Return Portal NPC).
+            # Field/dungeon -> spawn a clickable portal beside the player that leads to the Return Portal NPC of the home town.
+            # Nothing opens there: that NPC (world job 16) takes the player back to this spot.
             dest = town_spot
             until = time.time() + self.PORTAL_RETURN_S
             spot = dict(map=cur_map, x=int(px), y=int(py), until=until)
@@ -308,15 +315,9 @@ class CashItemMixin:
             spots = [s for s in ch.get("portal_spots", []) if s.get("until", 0) > time.time()]
             ch["portal_spots"] = (spots + [spot])[-10:]
             prt = self._spawn_world_portal(cur_map, px + 1.5, py + 1.5, dest[0], dest[1], dest[2],
-                                           town_map, created, expires, is_return_copy=False)
+                                           town_map, created, expires)
             prt["origin"] = [cur_map, int(px), int(py)]
             prt["until_wall"] = until
-            n_copies = sum(1 for q in self.server.map(dest[0]).portals.values()
-                           if q["owner_id"] == ch["id"] and q.get("is_return_copy"))
-            back = self._spawn_world_portal(dest[0], dest[1] + 2.0 + 2.0 * (n_copies % 4), dest[2], cur_map, int(px),
-                                            int(py), town_map, created, expires, is_return_copy=True)
-            back["origin"] = [cur_map, int(px), int(py)]
-            back["until_wall"] = until
         else:
             # Already in return town -> spawn portal leading to saved portal_return/portal_back (or town spawn)
             back = ch.get("portal_return")
@@ -327,7 +328,7 @@ class CashItemMixin:
             else:
                 dest = town_spot
             prt = self._spawn_world_portal(cur_map, px + 1.5, py + 1.5, dest[0], dest[1], dest[2],
-                                           town_map, created, expires, is_return_copy=False)
+                                           town_map, created, expires)
 
         log.info("%s created portal oid=0x%x on map %d (%.1f,%.1f) -> map %d (%d,%d)",
                  ch["name"], prt["oid"], cur_map, prt["x"], prt["y"], dest[0], dest[1], dest[2])
@@ -368,7 +369,9 @@ class CashItemMixin:
         if not stones:
             return refuse("nothing in the sockets")
         before = [[x[0], dict(x[1])] for x in ch["bag"]]
-        bag.remove(e); bag.remove(split)
+        bag.remove(e)
+        if (split[1].get("c") or 1) > 1: split[1]["c"] -= 1
+        else: bag.remove(split)
         if any(bag.add(I.new_item(s)) is None for s in stones):
             ch["bag"][:] = before
             return refuse("no room for the stones")
@@ -394,19 +397,13 @@ class CashItemMixin:
             log.info("%s portal use oid=0x%x refused (missing/expired)", ch["name"], oid)
             return self.send(0x5230006, bytes(6) + bytes([1]) + bytes(9))
         dm, dx, dy = prt["dest_map"], prt["dest_x"], prt["dest_y"]
-        if prt.get("origin") and not prt.get("is_return_copy") and prt["owner_id"] == ch["id"]:
-            # this is the portal the player last used: the town's Return Portal NPC brings them back here
+        if prt.get("origin"):
+            # this is the portal the player last used: the town's Return Portal NPC brings them (the owner's friends as well) back here
             ch["portal_back"] = list(prt["origin"])
             ch["portal_back_until"] = prt.get("until_wall", 0)
-        ch["map"], ch["x"], ch["y"] = dm, int(dx), int(dy)
-        self.pos = (float(dx), float(dy))
-        self.last_mi = None
-        self.known = set()
-        self.known_pc = set()
-        self.hold_until = time.monotonic() + 3.0
-        self.save()
         log.info("%s used portal oid=0x%x -> map %d (%d,%d)", ch["name"], oid, dm, dx, dy)
-        self.send(0x5230006, struct.pack("<HHHB", dm, int(dx), int(dy), 0) + bytes(9))
+        self.warp(dm, dx, dy, reply=(0x5230006, struct.pack("<HHHB", dm, int(dx), int(dy), 0) + bytes(9)))
+        self.save()
 
     # ---- Guild of Glory ----
     async def on_cash_guild_mark(self, p, f8):
@@ -439,6 +436,8 @@ class CashItemMixin:
             return False
         if code in (1, 2, 17, 18) and it["value"] > 0:        # Health / Mana packs (Super = same, auto-used)
             return self.drink(1 if code in (1, 17) else 2, it["value"])
+        if code == 32 and it["value"] > 0:                    # Super Mix Potion: restores both HP and MP
+            return self.drink_mix(it["value"])
         if code == 12:                                         # Abaddon Powder, Trieste Water, Malakite, Ter Blessing
             return self._use_itemstatus(it)
         if code == 20:                                         # Storage Mastery: +1 warehouse page
@@ -452,12 +451,16 @@ class CashItemMixin:
         return False
 
     def exp_bonus(self):
-        """EXP multiplier from worn cash items (Veteran's Amulet AddExpRate 0.2) and an Event of Celebration."""
-        b = 1.0
+        """EXP multiplier from worn cash items (Veteran's Amulet AddExpRate 0.2) and an Event of Celebration.
+        Items of different kinds add up (amulet + lucky charm + talisman ..).  Of one kind, and of everything bought in the D-shop
+        ("ds", also out of a box bought there), only the best counts."""
+        best = {}
         for _, it in self.ch.get("suit", []):
-            t = I.table().get(I.norm(it)["i"])
+            it = I.norm(it); t = I.table().get(it["i"])
             if t and t.get("exprate"):
-                b += t["exprate"]
+                k = "D-shop" if it.get("ds") else exp_kind(t["name"])
+                best[k] = max(best.get(k, 0.0), t["exprate"])
+        b = 1.0 + sum(best.values())
         if self.ch.get("exp_bonus_until", 0) > time.time():
             b += self.ch.get("exp_bonus", 0.1)
         from . import itembuffs
@@ -469,24 +472,67 @@ class CashItemMixin:
         top = self.max_hp() if key == "hp" else self.max_mp()
         if ch[key] >= top or now < getattr(self, "_potion_ready", 0.0):
             return False
-        self._potion_ready = now + self.POTION_COOLDOWN
+        self.rest_potions(now)
         ch[key] = min(top, ch[key] + int(amount * (CO.healing(self) if key == "hp" else 0 if self.mod("MP_RECOVERY_IMPOSSIBLE") else 1 + self.mod("HP_FLUCTUATE_PLUSE_MUL") / 100.0)))
         self.send_points()
+        if hasattr(self, "play_model_effect"):
+            self.play_model_effect(39, 21 if key == "hp" else 31)
         return True
 
+    def drink_mix(self, amount):
+        """Restore both HP and MP from a D-Shop Super Mix Potion (itemcash Type=0, Code=32)."""
+        ch, now = self.ch, time.monotonic()
+        top_hp, top_mp = self.max_hp(), self.max_mp()
+        if (ch["hp"] >= top_hp and ch["mp"] >= top_mp) or now < getattr(self, "_potion_ready", 0.0):
+            return False
+        self.rest_potions(now)
+        need_hp = ch["hp"] < top_hp
+        need_mp = ch["mp"] < top_mp
+        if need_hp:
+            ch["hp"] = min(top_hp, ch["hp"] + int(amount * CO.healing(self)))
+        if need_mp:
+            mp_mult = 0 if self.mod("MP_RECOVERY_IMPOSSIBLE") else 1 + self.mod("HP_FLUCTUATE_PLUSE_MUL") / 100.0
+            ch["mp"] = min(top_mp, ch["mp"] + int(amount * mp_mult))
+        self.send_points()
+        if hasattr(self, "play_model_effect"):
+            if need_hp:
+                self.play_model_effect(39, 21)
+            if need_mp:
+                self.play_model_effect(39, 31)
+        return True
+
+    async def on_auto_pot_cfg(self, p, f8):
+        """C->S 0x50f0026 (a11ui/batchb.cpp): {u8 enabled, u8 hp_pct, u8 mp_pct, u8 pad} from OptionMgr."""
+        if len(p) >= 3:
+            self.auto_pot = (bool(p[0]), min(100, p[1]), min(100, p[2]))
+
     def auto_potion_tick(self, now):
-        """Super Health / Mana Packs (cash Code 17 / 18) work by themselves: below 40% HP / MP the pack in the
-        bag is used (0x5000005 takes one off the client's stack)."""
+        """Auto-drink ONLY D-Shop Auto Potions (itemcash Type=0, Code=17 Super HP, Code=18 Super MP,
+        Code=32 Super Mix) obeying the player's Options settings (autoUsePotion, useHpPotionRatio,
+        useMpPotionRatio). Normal NPC potions and non-Super D-Shop packs are never auto-drunk."""
         if self.dead or now < getattr(self, "_auto_pot_next", 0):
             return
         self._auto_pot_next = now + 1.0
+        enabled, hp_pct, mp_pct = getattr(self, "auto_pot", (True, 40, 40))
+        if not enabled:
+            return
         ch = self.ch
-        for code, key, top in ((17, "hp", self.max_hp()), (18, "mp", self.max_mp())):
-            if ch[key] >= top * 0.4:
+        for kind, cash_code, key, top, pct in (
+            (1, 17, "hp", self.max_hp(), hp_pct),
+            (2, 18, "mp", self.max_mp(), mp_pct),
+        ):
+            if pct <= 0 or top <= 0 or ch[key] >= top * (pct / 100.0):
                 continue
-            for e in list(self.bag().entries):
-                t = I.table().get(e[1]["i"])
-                if t and t["kind"] == "cash" and t["type"] == 0 and t["code"] == code and t["value"] > 0 and t["reqlv"] <= ch["level"]:
-                    if self.drink(1 if code == 17 else 2, t["value"]):
-                        self.take_bag_item(e[1]["i"], 1)     # in-game removal (0x5000005)
+            # Prefer dedicated Super HP (17) / Super MP (18) first, then Super Mix (32)
+            for want_code in (cash_code, 32):
+                used = False
+                for e in list(self.bag().entries):
+                    t = I.table().get(e[1]["i"])
+                    if t and t["kind"] == "cash" and t["type"] == 0 and t["code"] == want_code and t["value"] > 0 and t["reqlv"] <= ch["level"]:
+                        ok = self.drink_mix(t["value"]) if want_code == 32 else self.drink(kind, t["value"])
+                        if ok:
+                            self.take_bag_item(e[1]["i"], 1)     # in-game removal (0x5000005)
+                            used = True
+                        break
+                if used:
                     break

@@ -12,10 +12,9 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,MOVE,1,Servant\Agares\Agares_run.anim,4,1,1,0,0,0,0,0,0,0,0
 0,SM_MOVE,0,Servant\Agares\Agares_walk.anim,4,1,1,0,0,0,0,0,0,0,0
 0,SM_MOVE,1,Servant\Agares\Agares_run.anim,4,1,1,0,0,0,0,0,0,0,0
-0,ATTACK,4,Servant\Agares\Agares_att01.anim,4,1,1.5,0,0,0.48,0,1,0,115,0
-0,ATTACK,5,Servant\Agares\Agares_att02.anim,4,1,2,0,0,0.61,0,1,0,116,0
-0,ATTACK,6,Servant\Agares\Agares_att03.anim,4,1,2,0,0,0.66,0,1,0,117,0
-0,ATTACK,7,Servant\Agares\Agares_att04.anim,4,1,1.5,0,0,0.66,0,1,0,118,0
+0,ATTACK,3,Servant\Agares\Agares_att01.anim,4,1,1.5,0,0,0.48,0,1,0,115,0
+0,ATTACK,4,Servant\Agares\Agares_att02.anim,4,1,2,0,0,0.61,0,1,0,116,0
+0,ATTACK,5,Servant\Agares\Agares_att03.anim,4,1,2,0,0,0.66,0,1,0,117,0
 0,BLOCKING,0,Servant\Agares\Agares_blocking.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,BLOCKED,0,Servant\Agares\Agares_blocking.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,BLOCKED,1,Servant\Agares\Agares_blocking.anim,10,1,0.5,0,0,0,0,0,0,0,0

@@ -1,5 +1,5 @@
 Creature,ITEM,,,,,,,,,,,,,,
-Index,52401,,,,,,,,,,,,,,
+Index,40030,,,,,,,,,,,,,,
 Skeleton,Item\Armor\WIng\SUM_EQU_WIN.skel,,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime,DefaultAction

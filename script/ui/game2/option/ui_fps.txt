@@ -1,0 +1,18 @@
+<window>
+name fps
+enable false
+visible true
+layer 90
+rect 62 28 132 42
+<label>
+id lbl_fps
+enable true
+visible true
+layer 10
+rect 0 0 70 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+</window>

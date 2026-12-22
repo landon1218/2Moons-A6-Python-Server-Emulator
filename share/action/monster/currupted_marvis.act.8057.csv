@@ -5,8 +5,8 @@ Skeleton,Monster\Seleana.skel,,,,,,,,,,,,,
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
 0,STAND,0,Monster\Seleana\Seleana_stand.anim,1,1,1.4,0,0,0,0,0,0,0,0
 0,STAND,1,Monster\Seleana\Seleana_cstand.anim,1,1,1.2,0,0,0,0,0,0,0,0
-0,MOVE,0,Monster\Seleana\Seleana_walk.anim,1,1,1.4,0,0,0,0,0,0,0,0
-0,MOVE,1,Monster\Seleana\Seleana_crun.anim,1,1,1.2,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\Seleana\Seleana_cstand.anim,1,1,1.4,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\Seleana\Seleana_cstand.anim,1,1,1.2,0,0,0,0,0,0,0,0
 0,ATTACK,10,Monster\Seleana\Seleana_att01.anim,4,1,2.3,0,0,0.34,0,1,0,1101,0
 0,ATTACK,11,Monster\Seleana\Seleana_att02.anim,4,1,2.5,0,0,0.5,0,1,0,1102,0
 0,ATTACK,12,Monster\Seleana\Seleana_att03.anim,4,1,1.7,0,0,0.49,0,1,0,1103,0

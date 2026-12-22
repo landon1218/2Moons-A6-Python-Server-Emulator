@@ -3603,6 +3603,23 @@ back when you have made some space and I'll
 give you the damned Seal. Got that?
 }
 
+code 64900
+{
+The others went on without you.
+Shall I take you back to them,
+or do you want to leave this place?
+}
+
+code 64901
+{
+Take me back to my party.
+}
+
+code 64902
+{
+I want to leave.
+}
+
 </cate>
 
 <cate> 28
@@ -5612,6 +5629,23 @@ that's what you need. Yep. Anyways, I'll hand
 over the seal once you make some space.
 }
 
+code 64900
+{
+The others went on without you.
+Shall I take you back to them,
+or do you want to leave this place?
+}
+
+code 64901
+{
+Take me back to my party.
+}
+
+code 64902
+{
+I want to leave.
+}
+
 </cate>
 
 <cate> 29
@@ -6233,6 +6267,23 @@ code 47000
 {
 There is no extra space in the inventory.
 Please try again after emptying at least 2 spaces.
+}
+
+code 64900
+{
+The others went on without you.
+Shall I take you back to them,
+or do you want to leave this place?
+}
+
+code 64901
+{
+Take me back to my party.
+}
+
+code 64902
+{
+I want to leave.
 }
 
 </cate>

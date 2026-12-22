@@ -11,15 +11,29 @@
     "dil": 1.0
   },
   "start_level": 1,
-  "max_chars_per_account": 5,
+  "max_chars_per_account": 8,
   "gm_accounts": [],
-  "auto_learn_skills": true,
+  "auto_learn_skills": false,
   "control_panel_host": "127.0.0.1",
   "control_panel_port": 8080,
   "monster_damage_rate": 1.0,
-  "shield_vs_monsters": true,
+  "shield_vs_monsters": false,
   "deadfront_schedule_minutes": 240,
   "staff_accounts": {},
   "skill_reset_limit": 1,
+  "bots": {
+    "enabled": true,
+    "population": 30,
+    "min_online": 4,
+    "max_online": 20,
+    "logins_per_cycle": 3,
+    "chat": true,
+    "shops": true,
+    "trade": true,
+    "quests": true,
+    "always_on": false
+  },
+  "max_mob_aggro": 6,
+  "mob_chase_range": 45,
   "client_data_path": ""
 }

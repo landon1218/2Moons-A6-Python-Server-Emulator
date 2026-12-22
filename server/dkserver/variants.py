@@ -15,24 +15,38 @@ from . import gearrolls as GR
 from . import items as I
 from .gamedata import data
 
+MIN_LEVEL = 15
+
 VARIANTS = {
-    "gold":   {"id": 1, "scale": 1.15, "hp": 2.0,  "atk": 1.5,  "def": 1.6, "exp": 2.5,  "speed": 1.05, "weight": 4,
-               "drops": [9902, 9906], "gear": 2},   # Gold Argate + Mavric
-    "silver": {"id": 2, "scale": 1.10, "hp": 1.5,  "atk": 1.25, "def": 1.35, "exp": 1.75, "speed": 1.02, "weight": 7,
-               "drops": [9903, 9905], "gear": 1},   # Silver Argate + Mavric
-    "copper": {"id": 3, "scale": 1.05, "hp": 1.25, "atk": 1.1,  "def": 1.15, "exp": 1.35, "speed": 1.0, "weight": 11,
-               "drops": [9901, 9904], "gear": 1},   # Copper Argate + Mavric
-    "flame":  {"id": 4, "scale": 1.15, "hp": 1.3,  "atk": 1.65, "exp": 1.5,  "speed": 1.1,  "element": "fire"},
-    "toxic":  {"id": 5, "scale": 1.10, "hp": 1.6,  "atk": 1.25, "exp": 1.5,  "speed": 0.95, "element": "poison"},
-    "giant":  {"id": 6, "scale": 1.80, "hp": 3.0,  "atk": 2.0,  "exp": 2.25, "speed": 0.65},
-    "small":  {"id": 7, "scale": 0.55, "hp": 0.5,  "atk": 0.75, "exp": 0.85, "speed": 1.5},
-    "exp":    {"id": 8, "scale": 1.20, "hp": 1.25, "atk": 1.1,  "exp": 5.0,  "speed": 1.0,  "aura": (99,)},
+    "gold":   {"id": 1, "scale": 1.15, "hp": 3.5,  "atk": 2.1,  "def": 2.0,  "exp": 3.5,  "speed": 1.05, "weight": 2,
+               "drops": [9902, 9906], "gear": 2},   # Gold Argate + Mavric (rolled, not guaranteed)
+    "silver": {"id": 2, "scale": 1.10, "hp": 2.6,  "atk": 1.75, "def": 1.65, "exp": 2.25, "speed": 1.02, "weight": 4,
+               "drops": [9903, 9905], "gear": 1},   # Silver Argate + Mavric (rolled, not guaranteed)
+    "copper": {"id": 3, "scale": 1.05, "hp": 2.0,  "atk": 1.45, "def": 1.4,  "exp": 1.65, "speed": 1.0,  "weight": 6,
+               "drops": [9901, 9904], "gear": 1},   # Copper Argate + Mavric (rolled, not guaranteed)
+    "flame":  {"id": 4, "scale": 1.15, "hp": 2.4,  "atk": 2.1,  "def": 1.4,  "exp": 2.0,  "speed": 1.1,  "weight": 11, "element": "fire"},
+    "toxic":  {"id": 5, "scale": 1.10, "hp": 2.7,  "atk": 1.7,  "def": 1.5,  "exp": 2.0,  "speed": 0.95, "weight": 11, "element": "poison"},
+    "giant":  {"id": 6, "scale": 1.80, "hp": 4.5,  "atk": 2.4,  "def": 1.8,  "exp": 2.75, "speed": 0.68, "weight": 9},
+    "small":  {"id": 7, "scale": 0.55, "hp": 1.35, "atk": 1.35, "def": 1.2,  "exp": 1.4,  "speed": 1.55, "weight": 10},
+    "exp":    {"id": 8, "scale": 1.20, "hp": 2.2,  "atk": 1.5,  "def": 1.5,  "exp": 5.5,  "speed": 1.0,  "weight": 2,  "aura": (99,)},
     # id 9 = the Shadow Akris world boss (world.SHADOW_VARIANT_ID)
-    "frost":  {"id": 10, "scale": 1.10, "hp": 1.5, "atk": 1.3,  "exp": 1.5,  "speed": 0.95, "element": "ice"},
-    "storm":  {"id": 11, "scale": 1.10, "hp": 1.2, "atk": 1.5,  "exp": 1.5,  "speed": 1.2,  "element": "lightning"},
-    "cursed": {"id": 12, "scale": 1.10, "hp": 1.4, "atk": 1.35, "exp": 1.5,  "speed": 1.0,  "element": "curse"},
+    "frost":  {"id": 10, "scale": 1.10, "hp": 2.6, "atk": 1.75, "def": 1.55, "exp": 2.0,  "speed": 0.95, "weight": 11, "element": "ice"},
+    "storm":  {"id": 11, "scale": 1.10, "hp": 2.2, "atk": 1.95, "def": 1.35, "exp": 2.0,  "speed": 1.2,  "weight": 11, "element": "lightning"},
+    "cursed": {"id": 12, "scale": 1.10, "hp": 2.5, "atk": 1.85, "def": 1.5,  "exp": 2.0,  "speed": 1.0,  "weight": 11, "element": "curse"},
 }
-DEFAULT_WEIGHT = 7
+DEFAULT_WEIGHT = 10
+
+# 10 tiers of socket stones in itemetc.csv (Type=1 Code=0), ascending bonus value, scaled by mob level:
+#   elemental damage stones (Opt 88..92), Magic Attack Pyramids (Opt 35) for tiny, Physical Attack Rhombuses (Opt 32) for giant.
+VARIANT_GEMS = {
+    "flame":  (6330, 6340, 6355, 6370, 6385, 6400, 6415, 6430, 6445, 6460),   # Attack Bead (+Fire)
+    "frost":  (6331, 6341, 6356, 6371, 6386, 6401, 6416, 6431, 6446, 6461),   # Attack Cube (+Ice)
+    "storm":  (6332, 6342, 6357, 6372, 6387, 6402, 6417, 6432, 6447, 6462),   # Attack Sphere (+Lightning)
+    "toxic":  (6333, 6343, 6358, 6373, 6388, 6403, 6418, 6433, 6448, 6463),   # Attack Skull (+Poison)
+    "cursed": (6334, 6344, 6359, 6374, 6389, 6404, 6419, 6434, 6449, 6464),   # Attack Crystal (+Curse)
+    "small":  (6309, 6338, 6353, 6368, 6383, 6398, 6413, 6428, 6443, 6458),   # Pyramid (+Magic Attack)
+    "giant":  (6307, 6337, 6352, 6367, 6382, 6397, 6412, 6427, 6442, 6457),   # Rhombus (+Physical Attack)
+}
 
 # aura  = modeleffect.csv code2 of the looping effects round the body (picked by eye in game)
 # resist= status.csv / itemoption.csv code that lowers the damage
@@ -55,10 +69,40 @@ def pick():
 
 
 def eligible(idx):
-    """Can this monster.csv row be a variant?  Everything that walks and fights, bosses and dungeon monsters included; boxes,
-    coffins, statues and other things that only stand there stay what they are."""
+    """Can this monster.csv row be a variant?  Level 15+ monsters that walk and fight, bosses and dungeon monsters
+    included; starter mobs under level 15, boxes, coffins, statues and stationary objects stay normal."""
     m = data().monsters.get(idx)
-    return bool(m) and m["run"] > 0 and (m["atk_max"] > 0 or any(k.get("max", 0) > 0 for k in m["kinds"]))
+    return bool(m) and m.get("level", 0) >= MIN_LEVEL and not m.get("aura") and m["run"] > 0 and (
+        m["atk_max"] > 0 or any(k.get("max", 0) > 0 for k in m["kinds"]))
+
+
+def gem_for(variant, level):
+    """Socket stone index for an elemental / small / giant variant scaled to the mob's level (10 tiers)."""
+    tiers = VARIANT_GEMS.get(variant)
+    if not tiers:
+        return None
+    tier = min(len(tiers) - 1, max(0, (int(level) - 1) // 18))
+    return tiers[tier]
+
+
+def roll_variant_drops(variant, level, rate=1.0):
+    """Extra non-gear drops from a killed variant:
+      - copper / silver / gold: each Argate & Mavric rolled against elite_stones[variant] (NOT guaranteed).
+      - flame / frost / storm / toxic / cursed / small / giant: high chance to drop a level-scaled socket stone
+        (elemental damage gem for elementals, Pyramid for tiny/small, Rhombus for giant)."""
+    if not variant or variant not in VARIANTS:
+        return []
+    cfg, out = GR.config(), []
+    drops = VARIANTS[variant].get("drops")
+    if drops:
+        chance = min(85.0, cfg["elite_stones"].get(variant, 35.0) * rate)
+        for idx in drops:
+            if random.random() * 100 < chance:
+                out.append(idx)
+    gem = gem_for(variant, level)
+    if gem and random.random() * 100 < min(95.0, cfg["variant_gem_chance"] * rate):
+        out.append(gem)
+    return out
 
 
 def roll(idx):
@@ -78,7 +122,7 @@ def aura(variant):
 
 
 def elemental_damage(el, victim, dmg):
-    """Damage of element `el` after the victim's resistance; a lowered resistance (curses) raises it."""
+    """Damage of element `el` after the victim's resistance (the elite's own rule, on top of combat.py)."""
     resist = getattr(victim, "resist", None)              # servants have none
     if not dmg or not resist:
         return dmg
@@ -117,7 +161,7 @@ def gear_pool():
         t = I.table()
         _pool = {c: [] for c in CLASSES}
         for it in t.items.values():
-            if it["kind"] not in ("weapon", "armor") or it["prev"] or it["ulv"] or not it["next"] or "(Test)" in it["name"]:
+            if it["kind"] not in ("weapon", "armor") or it["prev"] or it["ulv"] or not it["next"] or "(Test)" in it["name"] or it["idx"] == 3171:
                 continue
             p1, p2 = _plus(t, it, 1), _plus(t, it, 2)
             if not p1 or not p2:

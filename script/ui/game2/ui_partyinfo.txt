@@ -362,6 +362,41 @@
 			screen	etc_01
 			index	39	
 		</classimage>
+		<classimage>
+			key		6
+			screen	etc_01
+			index	106
+		</classimage>
+		<classimage>
+			key		7
+			screen	etc_01
+			index	107
+		</classimage>
+		<classimage>
+			key		8
+			screen	etc_01
+			index	108
+		</classimage>
+		<classimage>
+			key		9
+			screen	etc_01
+			index	109
+		</classimage>
+		<classimage>
+			key		10
+			screen	etc_01
+			index	110
+		</classimage>
+		<classimage>
+			key		11
+			screen	etc_01
+			index	111
+		</classimage>
+		<classimage>
+			key		12
+			screen	etc_01
+			index	112
+		</classimage>
 			
 		<panel>
 			id			pcinfoslot_0_classtype_panel

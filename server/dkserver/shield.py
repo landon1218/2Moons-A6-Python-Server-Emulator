@@ -1,10 +1,10 @@
 """The shield: the green bar above the HP bar ("Shield" in the Stats window, "PK Shield" in A11's texts).
 
-Every hit meets the shield first; only what it cannot hold reaches the HP.  In the original only players' hits did, monsters went for the HP
-(A9 DekaronServer 0x5ae170): config.json "shield_vs_monsters": false brings that back.
+A player's (PvP) hit meets the shield first; only what it cannot hold reaches the HP.  Monsters go straight for the HP, as in the original
+(A9 DekaronServer 0x5ae170); config.json "shield_vs_monsters": true makes monsters hit the shield too.
 
 The client works the same numbers out for itself (0x64f170), so both sides must use its formulas:
-  most       ((DEF * DEF_WEIGHTPOINT + level * LEVELWEIGHTPOINT + max HP * HP_WEIGHTPOINT) * EFFICIENCY + SHIELD_MAX_ADD) * (100 + SHIELD_MAX_MUL) %
+  most       ((DEF as in the Stats window, worn armour included * DEF_WEIGHTPOINT + level * LEVELWEIGHTPOINT + max HP * HP_WEIGHTPOINT) * EFFICIENCY + SHIELD_MAX_ADD) * (100 + SHIELD_MAX_MUL) %
   a second   SHIELD_RPS + SHIELD_RPS_LF * level + SHIELD_RECOVERY_ADD / 100        (pcclass.csv)
   broken     at 0 nothing comes back for 60 s
 Every packet with the player's own HP has the shield next to it (0x5090003 +0xc, 0x6000007 +0x20, 0x6000100 +0x18, 0x5060006 +0xc, 0x5280004 +0x10).
@@ -15,9 +15,18 @@ BROKEN_S = 60.0
 
 
 class ShieldMixin:
+    def shown_defense(self):
+        """The first number of "Def" in the Stats window (0x64dad0 -> 0x63d1f0).  Less than that here and the client fills its bar up to
+        its own, higher maximum, and every packet with our lower value takes a piece off again."""
+        from . import items as I
+        c, T = self.cls(), I.table()
+        worn = sum((T.get(I.norm(it)["i"]) or {}).get("dfn", 0) for _, it in self.fit_gear())
+        base = self.stat("con") * c["CON_DEFENSE_RATIO"] + self.ch["level"] * c["LEVEL_DEFENSE_RATIO"] + worn + self.mod("DEFENSE_MIN_ADD")
+        return max(0, int(base * (1 + self.mod("DEFENSE_MUL") / 100.0)))
+
     def shield_max(self):
         c = self.cls()
-        base = min(65535, self.defense()) * c["DEF_WEIGHTPOINT"] + self.ch["level"] * c["LEVELWEIGHTPOINT"] + self.max_hp() * c["HP_WEIGHTPOINT"]
+        base = min(65535, self.shown_defense()) * c["DEF_WEIGHTPOINT"] + self.ch["level"] * c["LEVELWEIGHTPOINT"] + self.max_hp() * c["HP_WEIGHTPOINT"]
         return max(0, int((base * c["EFFICIENCY"] + self.mod("SHIELD_MAX_ADD")) * (1 + self.mod("SHIELD_MAX_MUL") / 100.0)))
 
     def shield_rate(self):

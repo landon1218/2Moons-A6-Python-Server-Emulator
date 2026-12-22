@@ -24,7 +24,7 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,DEFEAT,1,Monster\lupain\lupain_p2.anim,5,1,0.55,0,0,0,0,0,0,,
 0,DEFEAT,2,Monster\lupain\lupain_p3.anim,5,1,0.55,0,0,0,0,0,0,,
 0,DEFEAT,3,Monster\lupain\lupain_p4.anim,5,1,0.55,0,0,0,0,0,0,,
-0,DEAD,0,,4,1,1.2,0,0,0.1,1,0,0,,
+0,DEAD,0,Monster\lupain\lupain_stand.anim,4,1,1.2,0,0,0.1,1,0,0,,
 0,GUARDING,0,monster\lupain\lupain_guard1.anim,10,1,1,0,0,0,0,0,0,,
 0,GUARDING,1,monster\lupain\lupain_guard2.anim,10,1,1,0,0,0,0,0,0,,
 0,GUARDING,2,monster\lupain\lupain_guard3.anim,10,1,1,0,0,0,0,0,0,,

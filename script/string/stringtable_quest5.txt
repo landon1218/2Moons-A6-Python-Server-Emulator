@@ -720,7 +720,7 @@ Separated Family
 Escape and Separation
 
 <color=c1c1ff><font=4>Progress</color></font>
-<color=fdb602>Speak with Gorraine or Cooper.</color>
+<color=fdb602>Speak with Cooper.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Azure Knight : Select one out of:</color>
@@ -748,6 +748,16 @@ Escape and Separation
 <color=00ff00>Segnale : Velorum</color>
 
 <color=00ff00>Bagi Warrior: Smilodon</color>
+<color=00ff00>Aloken : Select one out of:</color>
+               <color=00ff00>Asatears</color>
+               <color=00ff00>Condeni Guard</color>
+<color=00ff00>Dragon Knight: Magnum Shock</color>
+<color=00ff00>Black Wizard: Bendlen</color>
+<color=00ff00>Concerra : Select one out of:</color>
+               <color=00ff00>Flame Sickle</color>
+               <color=00ff00>Sheriark</color>
+<color=00ff00>Segeuriper: Golden Scythe</color>
+<color=00ff00>Half Bagi: Verdis</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Tinto's looking for his parents.  
@@ -977,6 +987,16 @@ Dead or Alive
 <color=00ff00>Segnale : Velorum</color>
 
 <color=00ff00>Bagi Warrior: Smilodon</color>
+<color=00ff00>Aloken : Select one out of:</color>
+               <color=00ff00>Asatears</color>
+               <color=00ff00>Condeni Guard</color>
+<color=00ff00>Dragon Knight: Magnum Shock</color>
+<color=00ff00>Black Wizard: Bendlen</color>
+<color=00ff00>Concerra : Select one out of:</color>
+               <color=00ff00>Flame Sickle</color>
+               <color=00ff00>Sheriark</color>
+<color=00ff00>Segeuriper: Golden Scythe</color>
+<color=00ff00>Half Bagi: Verdis</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Gorraine told you Tinto's parents are dead, 
@@ -1108,6 +1128,16 @@ A Proud Hero
 <color=00ff00>Segnale : Velorum</color>
 
 <color=00ff00>Bagi Warrior: Smilodon</color>
+<color=00ff00>Aloken : Select one out of:</color>
+                     <color=00ff01>Asatears</color>
+                     <color=00ff01>Condeni Guard</color>
+<color=00ff00>Dragon Knight: Magnum Shock</color>
+<color=00ff00>Black Wizard: Bendlen</color>
+<color=00ff00>Concerra : Select one out of:</color>
+                     <color=00ff01>Flame Sickle</color>
+                     <color=00ff01>Sheriark</color>
+<color=00ff00>Segeuriper: Golden Scythe</color>
+<color=00ff00>Half Bagi: Verdis</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Tinto needs your help to properly bury his 
@@ -1349,6 +1379,94 @@ Just the same, choose what you will.
 code 25001
 {
 Smilodon
+}
+
+code 26000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.  
+}
+
+code 26001
+{
+Asatears
+}
+
+code 26002
+{
+Condeni Guard
+}
+
+code 27000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.  
+}
+
+code 27001
+{
+Magnum Shock
+}
+
+code 29000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+}
+
+code 29001
+{
+Bendlen
+}
+
+code 30000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+}
+
+code 30001
+{
+Flame Sickle
+}
+
+code 30002
+{
+Sheriark
+}
+
+code 31000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+}
+
+code 31001
+{
+Golden Scythe
+}
+
+code 32000
+{
+Now I can bury my parents in peace.
+Thank you. No gift can ever express my
+gratitude to you for this, wanderer.
+Just the same, choose what you will.
+}
+
+code 32001
+{
+Verdis
 }
 
 </cate>
@@ -2983,6 +3101,12 @@ Enemy
 <color=00ff01>Vicious Summoner : Nobleocre Armor</color>
 <color=00ff00>Segnale : Mustang Armor</color>
 <color=00ff00>Bagi Warrior : Oxhorn Armor</color>
+<color=00ff00>Aloken : Canna Armor</color>
+<color=00ff00>Dragon Knight : Iszen Armor</color>
+<color=00ff00>Black Wizard : Frentinol Armor</color>
+<color=00ff00>Concerra : Echos Armor</color>
+<color=00ff00>Segeuriper : Orichalcum Armor</color>
+<color=00ff00>Half Bagi : Nasrijel Armor</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb603>Jerome</color>, an <color=fdb603>Augur</color> in <color=fdb603>Braiken </color>has asked you to 
@@ -4452,6 +4576,12 @@ code 20006
 Scarlet Heart
 }
 
+code 10010
+{
+Proceed onward and defeat
+the creatures ahead.
+}
+
 </cate>
 
 <cate> 1073
@@ -4574,6 +4704,12 @@ code 20001
 I'll try, asshole.  
 }
 
+code 10010
+{
+Step forward to the next
+stage of your trial.
+}
+
 </cate>
 
 <cate> 1080
@@ -4638,6 +4774,12 @@ go to <color=fdb603>Charles</color>.
 <color=00ff00>Vicious Summoner: Myst Helmet</color>
 <color=00ff00>Segnale: Lapine Helmet</color>
 <color=00ff00>Bagi Warrior: Jaguar Helmet</color>
+<color=00ff00>Aloken: Croix Helmet</color>
+<color=00ff00>Dragon Knight: Cortel Helmet</color>
+<color=00ff00>Black Wizard: Melton Helmet</color>
+<color=00ff00>Concerra: Raison Helmet</color>
+<color=00ff00>Segeuriper: Umbra Helmet</color>
+<color=00ff00>Half Bagi: Mentiel Helmet</color>
 
 - <color=fdb602>You will be rewarded after finishing the Fourth Gate.</color> -
 }
@@ -4895,6 +5037,12 @@ go to <color=fdb603>Daniel</color>.
 <color=00ff00>Vicious Summoner: Myst Helmet</color>
 <color=00ff00>Segnale: Lapine Helmet</color>
 <color=00ff00>Bagi Warrior: Jaguar Helmet</color>
+<color=00ff00>Aloken: Croix Helmet</color>
+<color=00ff00>Dragon Knight: Cortel Helmet</color>
+<color=00ff00>Black Wizard: Melton Helmet</color>
+<color=00ff00>Concerra: Raison Helmet</color>
+<color=00ff00>Segeuriper: Umbra Helmet</color>
+<color=00ff00>Half Bagi: Mentiel Helmet</color>
 }
 
 code 13
@@ -5002,6 +5150,12 @@ code 20001
 Thanks.
 }
 
+code 11000
+{
+Continue through the Fourth Gate
+and prove your worth.
+}
+
 </cate>
 
 <cate> 1083
@@ -5107,6 +5261,18 @@ Good luck.
 code 20001
 {
 I don't need it.  
+}
+
+code 10010
+{
+Good. Advance to the next
+stage of your training.
+}
+
+code 11000
+{
+Speak with the next guard
+when you are ready.
 }
 
 </cate>
@@ -5534,6 +5700,11 @@ code 20003
 Pristine Indigo Ring
 }
 
+code 11000
+{
+Press on through the Sixth Gate.
+}
+
 </cate>
 
 <cate> 1093
@@ -5597,6 +5768,29 @@ I'll stay here for a while.
 code 10020
 {
 Don't forget what You've learned here.
+}
+
+code 10010
+{
+May the White Lady guide
+your steps back to Braiken.
+}
+
+code 11000
+{
+Speak with me when you are
+ready to leave.
+}
+
+code 20000
+{
+You have completed your training well.
+Return now to the world with pride.
+}
+
+code 20001
+{
+Thank you. I am ready.
 }
 
 </cate>
@@ -6085,6 +6279,12 @@ code 20006
 Scarlet Heart
 }
 
+code 10010
+{
+Proceed onward and defeat
+the creatures ahead.
+}
+
 </cate>
 
 <cate> 1103
@@ -6204,6 +6404,12 @@ code 20001
 I will, dork.
 }
 
+code 10010
+{
+Step forward to the next
+stage of your trial.
+}
+
 </cate>
 
 <cate> 1110
@@ -6265,6 +6471,12 @@ Kill <color=fdb603>50 Mollusks </color>inside the third gate, and go to
 <color=00ff00>Vicious Summoner: Myst Helmet</color>
 <color=00ff00>Segnale: Lapine Helmet</color>
 <color=00ff00>Bagi Warrior: Jaguar Helmet</color>
+<color=00ff00>Aloken: Croix Helmet</color>
+<color=00ff00>Dragon Knight: Cortel Helmet</color>
+<color=00ff00>Black Wizard: Melton Helmet</color>
+<color=00ff00>Concerra: Raison Helmet</color>
+<color=00ff00>Segeuriper: Umbra Helmet</color>
+<color=00ff00>Half Bagi: Mentiel Helmet</color>
 
 - <color=fdb602>You will be rewarded after finishing the Fourth Gate.</color> -
 }
@@ -6514,6 +6726,12 @@ Kill <color=fdb603>Mollusk Boss </color>inside the fourth gate, and go to
 <color=00ff00>Vicious Summoner: Myst Helmet</color>
 <color=00ff00>Segnale: Lapine Helmet</color>
 <color=00ff00>Bagi Warrior: Jaguar Helmet</color>
+<color=00ff00>Aloken: Croix Helmet</color>
+<color=00ff00>Dragon Knight: Cortel Helmet</color>
+<color=00ff00>Black Wizard: Melton Helmet</color>
+<color=00ff00>Concerra: Raison Helmet</color>
+<color=00ff00>Segeuriper: Umbra Helmet</color>
+<color=00ff00>Half Bagi: Mentiel Helmet</color>
 }
 
 code 13
@@ -6607,6 +6825,12 @@ and not get in trouble for it.
 code 20001
 {
 Whatever.
+}
+
+code 11000
+{
+Continue through the Fourth Gate
+and prove your worth.
 }
 
 </cate>
@@ -6713,6 +6937,18 @@ Good luck. You'll need it.
 code 20001
 {
 I need luck like a river needs wet.
+}
+
+code 10010
+{
+Good. Advance to the next
+stage of your training.
+}
+
+code 11000
+{
+Speak with the next guard
+when you are ready.
 }
 
 </cate>
@@ -7128,6 +7364,11 @@ code 20003
 Pristine Indigo Ring
 }
 
+code 11000
+{
+Press on through the Sixth Gate.
+}
+
 </cate>
 
 <cate> 1123
@@ -7191,6 +7432,29 @@ I'll stay here for a while.
 code 10020
 {
 Do not forget what you have learned here.
+}
+
+code 10010
+{
+May the White Lady guide
+your steps back to Loa.
+}
+
+code 11000
+{
+Speak with me when you are
+ready to leave.
+}
+
+code 20000
+{
+You have completed your training well.
+Return now to the world with pride.
+}
+
+code 20001
+{
+Thank you. I am ready.
 }
 
 </cate>

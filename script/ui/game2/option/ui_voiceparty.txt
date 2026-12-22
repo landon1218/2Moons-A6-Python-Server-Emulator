@@ -1,0 +1,20 @@
+<window>
+name voiceparty
+enable false
+visible false
+layer 110
+layertype top
+rect 0 0 18 16
+<panel>
+id pan_sign
+enable true
+visible true
+layer 100
+rect 0 0 18 16
+<image>
+key none
+screen newquest
+index 12
+</image>
+</panel>
+</window>

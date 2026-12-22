@@ -12,8 +12,10 @@ Client (NetHandler@Upgrade, dispatch 0x72ce30):
                   7 not enough DIL (1001/3), anything else = "failed" with nothing changed (1001/11)
 
 Rules come from item/itemupgrade.csv: one row per category (= the item's Code, in file order) and current
-level 0..8: the stone needed (9901 Copper / 9903 Silver / 9902 Gold Argate), DIL cost, success %, and the
-penalty on failure (BACK_TO_ZERO or ALLITEM_DESTRUCT).  Each +N is its own item (NextLevelIndex), up to +9.
+level 0..11: the stone needed (9901 Copper / 9903 Silver / 9902 Gold Argate), DIL cost, success %, and the
+penalty on failure (BACK_TO_ZERO or ALLITEM_DESTRUCT).  Each +N is its own item (NextLevelIndex), up to +12.
++10 to +12 are made by tools/build_upgrades.py: +12 is one item for each colour of its glow, NextLevelIndex of the +11 is the first
+of them, and every colour is equally likely (a11ui/glow.cpp draws them).
 """
 import csv, logging, os, random, struct
 
@@ -58,6 +60,13 @@ def category(it):
 def rule(it):
     cat = category(it)
     return table().get((cat, it.get("ulv", 0))) if cat else None
+
+
+def next_level(it):
+    """The item a successful upgrade makes of it, for the last step one of the colours."""
+    T = I.table().items; first = it["next"]; n = 1
+    while T.get(first + n, {}).get("prev") == it["idx"] and T[first + n]["ulv"] == T[first]["ulv"]: n += 1
+    return first + random.randrange(n)
 
 
 class UpgradeMixin:
@@ -109,15 +118,15 @@ class UpgradeMixin:
             bag.remove(e_st)
         rate = bonus + r["rate"] * float(getattr(getattr(self, "server", None), "upgrade_rate", 1.0))
         if random.uniform(0, 100) < rate:
-            e_it[1]["i"] = it["next"]
-            result, idx = OK, it["next"]
+            e_it[1]["i"] = next_level(it)
+            result, idx = OK, e_it[1]["i"]
         elif r["penalty"] == "ALLITEM_DESTRUCT" and not ch.pop("fortify_safe", None):
             bag.remove(e_it)
             result, idx = DESTROYED, 0
         else:
             base = it
             for _ in range(12):
-                if not base.get("prev"):
+                if base.get("prev") not in T:             # 0, or a number A11 mistyped (the Billion Cecils)
                     break
                 base = T[base["prev"]]
             e_it[1]["i"] = base["idx"]

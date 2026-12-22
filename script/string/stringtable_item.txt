@@ -23610,3 +23610,15 @@ Lasts 365 days.
 
 </cate>
 
+code 41001
+{
+<NAME>
+
+<BUYVALUE>
+<color=F000FF><TIMELIMIT></color>
+<CASHDESCRIPTION>
+
+White Tiger Special Mount Token.
+Equip in your accessory slot and call your mount to
+ride with +50% movement speed.
+}

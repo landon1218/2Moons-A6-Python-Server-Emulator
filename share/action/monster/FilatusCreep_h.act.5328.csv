@@ -26,3 +26,8 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,GUARDING,1,Monster\FilatusCreep\FilatusCreep_guard2.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,GUARDING,2,Monster\FilatusCreep\FilatusCreep_guard3.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,GUARDING,3,Monster\FilatusCreep\FilatusCreep_guard4.anim,10,1,0.5,0,0,0,0,0,0,0,0
+0,STAND,0,Monster\FilatusCreep\FilatusCreep_stand.anim,1,1,2,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\FilatusCreep\FilatusCreep_stand.anim,1,1,2,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\FilatusCreep\FilatusCreep_walk.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\FilatusCreep\FilatusCreep_walk.anim,1,1,1,0,0,0,0,0,0,0,0
+0,DEAD,0,Monster\FilatusCreep\FilatusCreep_die.anim,4,1,4,0,0,0.1,1,0,0,0,0

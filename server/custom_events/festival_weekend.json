@@ -1,0 +1,14 @@
+{
+  "_note": "An event out of ready-made parts. See README.md for the fields.",
+  "name": "Festival Weekend",
+  "description": "+50% EXP and DIL, 25% better drops, and one kill in fifty leaves an extra Argate or Mavric.",
+  "start_msg": "[Event] Festival Weekend has begun! More EXP, more DIL, better drops, and extra Argates and Mavrics on every hunting ground!",
+  "stop_msg": "[Event] Festival Weekend is over. Thank you for celebrating with us!",
+  "exp_mult": 1.5,
+  "drop_mult": 1.25,
+  "dil_mult": 1.5,
+  "npcs": [],
+  "mobs": [],
+  "drop_chance": 0.02,
+  "drops": [9901, 9903, 9904]
+}

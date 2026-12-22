@@ -6,7 +6,7 @@ commands `.event ...`, Python API, or the Server Control Panel) without restarti
 
   Seasonal events (switchable with set_season() or toggled individually):
     - christmas      : Snowman NPCs Burbachi (501) & Rauf (502) in Braiken & Loa,
-                       Santa's Hat (3171..3175, 3186) & Santa Girl (3193) drops.
+                       Santa's Hat (3171) & Santa Girl (3193) drops (rare: 1 in 250 kills).
     - chuseok        : Harvest Moon Festival — Chuseok Rice Cake drops (3854, 3855,
                        3862..3865) and quests 10201 / 10301.
     - valentine      : Valentine's / White Day — Event Candy, Lollipop & Heart drops
@@ -14,6 +14,10 @@ commands `.event ...`, Python API, or the Server Control Panel) without restarti
     - halloween      : Halloween Horror Invasion — spawns Undead Zombie (2340) &
                        Horror Dead Eye/Archer (2380/2390) in hunting maps + Candy
                        (3847/3848) & Argate bonus drops.
+    - thanksgiving   : Pumpkins, Grapes and Pineapples, rarely a Thanksgiving Random Box.
+    Christmas, Valentine, Halloween and Thanksgiving also dress Braiken, Loa and Ardeca (seasonmaps.py, tools/season_maps.py).
+
+  Custom events: the files in server/custom_events/ (customevents.py), kind "custom" in the lists.
 
   Promotional / server events:
     - akris_invasion : Official promotional Statue of Luck (2101..2107) & Golden
@@ -35,9 +39,11 @@ import struct
 import time
 
 from .gamedata import data
+from . import customevents as CE
 from . import gearrolls as GR
 from . import items as I
 from . import variants as VR
+from . import seasonmaps as SM
 
 log = logging.getLogger("events")
 
@@ -62,8 +68,8 @@ EVENT_CATALOG = {
             (7, 502, 253.0, 248.0, 0),   # Loa Castle: Rauf
         ],
         "mobs": [],
-        "drop_chance": 0.15,
-        "drops": [3171, 3172, 3173, 3174, 3175, 3186, 3193],
+        "drop_chance": 0.004,                  # one gift in 250 kills
+        "drops": [3171, 3193],
     },
     "chuseok": {
         "name": "Chuseok / Harvest Moon Festival",
@@ -112,6 +118,20 @@ EVENT_CATALOG = {
         ],
         "drop_chance": 0.18,
         "drops": [3847, 3848, 9901, 9903],
+    },
+    "thanksgiving": {
+        "name": "Thanksgiving Harvest Feast",
+        "kind": "seasonal",
+        "description": "The three towns celebrate the harvest. Monsters drop Pumpkins, Grapes and Pineapples, rarely a Thanksgiving Random Box.",
+        "start_msg": "[Event] The Thanksgiving Harvest Feast has begun! The towns are decked out for the harvest, and monsters carry Pumpkins, fruit and Thanksgiving Boxes!",
+        "stop_msg": "[Event] The Thanksgiving Harvest Feast is over. Thank you for celebrating with us!",
+        "exp_mult": 1.0,
+        "drop_mult": 1.0,
+        "dil_mult": 1.0,
+        "npcs": [],
+        "mobs": [],
+        "drop_chance": 0.18,
+        "drops": [3871] * 24 + [56608] * 12 + [56609] * 12 + [63729, 63730],   # one box in about 140 kills
     },
     "akris_invasion": {
         "name": "Golden Akris & Statue of Luck Promotion",
@@ -211,16 +231,28 @@ class EventManager:
     def __init__(self, world):
         self.world = world
         self.active = set()
+        self.festivals = []   # seasonal events in the order they were switched on: the last one dresses the towns (seasonmaps.py)
         self._npc_oids = {}   # event_key -> [(map_id, oid), ...]
         self._mob_oids = {}   # event_key -> [(map_id, oid), ...]
         self._next_npc_oid = EVENT_NPC_OID_BASE
+        self.builtin = EVENT_CATALOG
+        self.custom = CE.Files(self)
         self._load_state()
+
+    def entry(self, key):
+        """The catalogue entry of a built-in or custom event, None when there is no such event."""
+        return EVENT_CATALOG.get(key) or self.custom.events.get(key)
+
+    def entries(self):
+        return dict(EVENT_CATALOG, **self.custom.events)
 
     def _load_state(self):
         """Every event starts OFF at server start (user rule: 1x rates, no events until an admin turns them on).
         config.json "events_on_start": [keys] may list events to enable at startup."""
-        self.active = {k for k in self.world.cfg.get("events_on_start", []) if k in EVENT_CATALOG}
+        self.active = {k for k in self.world.cfg.get("events_on_start", []) if self.entry(k)}
+        self.festivals = [k for k in self.world.cfg.get("events_on_start", []) if k in self.active and k in SM.LOOKS]
         self.world.db.set_state("active_events", sorted(self.active))
+        for k in self.active: self.custom.start(k)
 
     def _save_state(self):
         self.world.db.set_state("active_events", sorted(self.active))
@@ -238,7 +270,7 @@ class EventManager:
         """Return (exp_mult, drop_mult, dil_mult) from all currently active events."""
         em, dm, mm = 1.0, 1.0, 1.0
         for k in self.active:
-            ev = EVENT_CATALOG.get(k)
+            ev = self.entry(k)
             if not ev:
                 continue
             em *= ev["exp_mult"]
@@ -249,7 +281,8 @@ class EventManager:
     def status_list(self):
         """Structured list of all events for GM / Control Panel / API."""
         out = []
-        for key, ev in EVENT_CATALOG.items():
+        self.custom.scan()
+        for key, ev in self.entries().items():
             out.append({
                 "key": key,
                 "name": ev["name"],
@@ -262,30 +295,40 @@ class EventManager:
                 "spawned_npcs": len(self._npc_oids.get(key, [])),
                 "spawned_mobs": len(self._mob_oids.get(key, [])),
             })
+            if ev["kind"] == "custom":
+                out[-1].update(self.custom.show(key))
         return out
 
     def enable(self, key, announce=True):
         key = key.lower().strip()
-        if key not in EVENT_CATALOG:
+        self.custom.scan()
+        ev = self.entry(key)
+        if not ev:
             return False, "Unknown event: %r" % key
         if key in self.active:
-            return True, "%s is already active." % EVENT_CATALOG[key]["name"]
+            return True, "%s is already active." % ev["name"]
+        dress = SM.look(self.world)
         self.active.add(key)
+        self.festivals = [k for k in self.festivals if k != key] + [key] * (key in SM.LOOKS)
         self._save_state()
         for mp in list(self.world.maps.values()):
             self._spawn_event_on_map(key, mp)
-        ev = EVENT_CATALOG[key]
         if announce and ev.get("start_msg"):
-            self.world.announce_banner(ev["start_msg"])
+            self.world.herald(ev["start_msg"].replace("[Event]", "{[Event]}", 1))
+        self.custom.start(key)
+        SM.changed(self.world, dress)
         log.info("event enabled: %s", key)
         return True, "Enabled event: %s" % ev["name"]
 
     def disable(self, key, announce=True):
         key = key.lower().strip()
-        if key not in EVENT_CATALOG:
+        ev = self.entry(key)
+        if not ev:
             return False, "Unknown event: %r" % key
         if key not in self.active:
-            return True, "%s is already off." % EVENT_CATALOG[key]["name"]
+            return True, "%s is already off." % ev["name"]
+        self.custom.stop(key)
+        dress = SM.look(self.world)
         self.active.discard(key)
         self._save_state()
         self._despawn_event(key)
@@ -298,14 +341,14 @@ class EventManager:
                 mp.monsters.pop(m.oid, None)
                 self.world.despawn(mp.id, [m.oid])
             self.world.shadow_akris = None
-        ev = EVENT_CATALOG[key]
         if announce and ev.get("stop_msg"):
-            self.world.announce_banner(ev["stop_msg"])
+            self.world.herald(ev["stop_msg"].replace("[Event]", "{[Event]}", 1))
+        SM.changed(self.world, dress)
         log.info("event disabled: %s", key)
         return True, "Disabled event: %s" % ev["name"]
 
     def set_season(self, season, announce=True):
-        """Switch the active seasonal event (christmas|chuseok|valentine|halloween|none)."""
+        """Switch the active seasonal event (christmas|chuseok|valentine|halloween|thanksgiving|none)."""
         s = (season or "none").lower().strip()
         if s in ("none", "off", "clear", ""):
             turned_off = []
@@ -326,9 +369,13 @@ class EventManager:
         """Called from World.map() when a map is instantiated."""
         for key in list(self.active):
             self._spawn_event_on_map(key, mp)
+        self.custom.tell_all("on_map_load", mp)
+
+    def tick(self, now):
+        self.custom.tick(now)
 
     def _spawn_event_on_map(self, key, mp):
-        ev = EVENT_CATALOG.get(key)
+        ev = self.entry(key)
         if not ev:
             return
         from .world import Monster
@@ -389,8 +436,9 @@ class EventManager:
                 self.world.drop_item(mp.id, m.x, m.y, I.new_item(bonus_idx), owner=None)
             if killer_sess and killer_sess.ch:
                 killer_sess.ch["dcoin"] = killer_sess.ch.get("dcoin", 0) + 10
+        self.custom.tell_all("on_monster_killed", mp, m, killer_sess)
         for key in list(self.active):
-            ev = EVENT_CATALOG.get(key)
+            ev = self.entry(key)
             if not ev or not ev["drops"] or ev["drop_chance"] <= 0:
                 continue
             if random.random() < min(1.0, ev["drop_chance"] * self.world.effective_drop_rate() / max(1.0, self.world.drop_rate)):
@@ -402,9 +450,24 @@ class EventManager:
 
     def on_player_enter(self, sess):
         """Inform joining players of active seasonal / promo events."""
-        names = [EVENT_CATALOG[k]["name"] for k in sorted(self.active)]
+        names = [self.entry(k)["name"] for k in sorted(self.active) if self.entry(k)]
         if names:
             sess.sys_msg("Active Events: " + ", ".join(names))
+        self.custom.tell_all("on_player_enter", sess)
+
+    def on_map_enter(self, sess):
+        self.custom.tell_all("on_map_enter", sess)
+
+    def on_map_loaded(self, sess):
+        """The client has built its map: windows that were open before are gone."""
+        for k in self.custom.running(): self.custom.events[k]["object"].watching.pop(sess.ch["id"], None)
+
+    def raiders(self, map_id):
+        """The monsters of events on a map that everybody there should fight (bots/brain.py joins in), [] when there are none."""
+        out = []
+        for k in self.custom.running():
+            out += self.custom.call(k, "foes", map_id) or []
+        return out
 
 
 def command(sess, args, say):
@@ -412,7 +475,9 @@ def command(sess, args, say):
       .event list
       .event on <key>
       .event off <key>
-      .event season <christmas|chuseok|valentine|halloween|none>
+      .event season <christmas|chuseok|valentine|halloween|thanksgiving|none>
+      .event set <key> <setting> <value>     settings of a custom event
+      .event do <key> <action>               its buttons
       .event announce <message>
     """
     em = sess.server.events
@@ -432,9 +497,16 @@ def command(sess, args, say):
     elif sub == "season" and len(args) >= 2:
         _ok, msg = em.set_season(args[1])
         say(sess, msg)
+    elif sub == "set" and len(args) >= 4:
+        _ok, msg = em.custom.configure(args[1].lower(), {args[2]: " ".join(args[3:])})
+        say(sess, msg)
+    elif sub == "do" and len(args) >= 3:
+        _ok, msg = em.custom.act(args[1].lower(), args[2])
+        say(sess, msg)
     elif sub in ("announce", "banner", "notice") and len(args) >= 2:
         text = " ".join(args[1:])
         sess.server.announce_banner(text)
         say(sess, "Banner sent: %s" % text)
     else:
-        say(sess, "Usage: .event list | on <key> | off <key> | season <christmas|chuseok|valentine|halloween|none> | announce <msg>")
+        say(sess, "Usage: .event list | on <key> | off <key> | season <christmas|chuseok|valentine|halloween|thanksgiving|none> | set <key> <setting> <value> | "
+                  "do <key> <action> | announce <msg>")

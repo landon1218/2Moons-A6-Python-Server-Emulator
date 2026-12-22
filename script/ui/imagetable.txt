@@ -5233,6 +5233,8 @@ newMainbar,126,UI\Game\Mainbar\new_mainbar.dds,232,246,44,44,0,0,0,0,활성화 클릭
 
 newMainbar,131,UI\Game\Mainbar\new_mainbar.dds,0,297,364,10,0,0,0,0,퀵슬롯 넘버
 newMainbar,132,UI\Game\Mainbar\new_mainbar.dds,0,315,86,10,0,0,0,0,벨트 넘버
+newMainbar,240,UI\Game\Mainbar\new_mainbar_3x10.dds,0,0,428,134,0,0,0,0,3x10_bg
+newMainbar,241,UI\Game\Mainbar\new_mainbar_3x10.dds,0,140,402,42,0,0,0,0,3x10_active
 
 newMainbar02,1,UI\Game\Mainbar\new_mainbar_002.dds,7,8,67,31,0,0,0,0,인벤
 newMainbar02,2,UI\Game\Mainbar\new_mainbar_002.dds,7,39,67,31,0,0,0,0,캐릭터
@@ -5474,6 +5476,32 @@ etc_01,75,UI\Game\theme01\etc_01.dds,140,357,55,22,0,0,0,0,인벤용탭클릭후
 etc_01,76,UI\Game\theme01\etc_01.dds,140,379,55,22,0,0,0,0,인벤용탭기본
 
 etc_01,77,UI\Game\theme01\etc_01.dds,47,264,22,22,0,0,0,0,엑스체크
+etc_01,100,UI\Game\theme01\etc_01.dds,0,314,27,25,0,0,0,0,Azure Knight Big
+etc_01,101,UI\Game\theme01\etc_01.dds,27,314,27,25,0,0,0,0,Segita Hunter Big
+etc_01,102,UI\Game\theme01\etc_01.dds,54,314,27,25,0,0,0,0,Incar Magician Big
+etc_01,103,UI\Game\theme01\etc_01.dds,81,314,27,25,0,0,0,0,Vicious Summoner Big
+etc_01,104,UI\Game\theme01\etc_01.dds,108,314,27,25,0,0,0,0,Segnale Big
+etc_01,105,UI\Game\theme01\etc_01.dds,135,314,27,25,0,0,0,0,Bagi Warrior Big
+etc_01,106,UI\Game\theme01\etc_01.dds,162,314,27,25,0,0,0,0,Aloken Big
+etc_01,107,UI\Game\theme01\etc_01.dds,189,314,27,25,0,0,0,0,Dragon Knight Big
+etc_01,108,UI\Game\theme01\etc_01.dds,189,314,27,25,0,0,0,0,Unused Class 8 Big
+etc_01,109,UI\Game\theme01\etc_01.dds,243,314,27,25,0,0,0,0,Black Wizard Big
+etc_01,110,UI\Game\theme01\etc_01.dds,270,314,27,25,0,0,0,0,Concerra Summoner Big
+etc_01,111,UI\Game\theme01\etc_01.dds,297,314,27,25,0,0,0,0,Segeuriper Big
+etc_01,112,UI\Game\theme01\etc_01.dds,324,314,27,25,0,0,0,0,Half Bagi Big
+etc_01,200,UI\Game\theme01\etc_01.dds,0,339,18,18,0,0,0,0,Azure Knight Small
+etc_01,201,UI\Game\theme01\etc_01.dds,18,339,18,18,0,0,0,0,Segita Hunter Small
+etc_01,202,UI\Game\theme01\etc_01.dds,36,339,18,18,0,0,0,0,Incar Magician Small
+etc_01,203,UI\Game\theme01\etc_01.dds,54,339,18,18,0,0,0,0,Vicious Summoner Small
+etc_01,204,UI\Game\theme01\etc_01.dds,72,339,18,18,0,0,0,0,Segnale Small
+etc_01,205,UI\Game\theme01\etc_01.dds,90,339,18,18,0,0,0,0,Bagi Warrior Small
+etc_01,206,UI\Game\theme01\etc_01.dds,108,339,18,18,0,0,0,0,Aloken Small
+etc_01,207,UI\Game\theme01\etc_01.dds,189,339,18,18,0,0,0,0,Dragon Knight Small
+etc_01,208,UI\Game\theme01\etc_01.dds,189,339,18,18,0,0,0,0,Unused Class 8 Small
+etc_01,209,UI\Game\theme01\etc_01.dds,225,339,18,18,0,0,0,0,Black Wizard Small
+etc_01,210,UI\Game\theme01\etc_01.dds,243,339,18,18,0,0,0,0,Concerra Summoner Small
+etc_01,211,UI\Game\theme01\etc_01.dds,261,339,18,18,0,0,0,0,Segeuriper Small
+etc_01,212,UI\Game\theme01\etc_01.dds,279,339,18,18,0,0,0,0,Half Bagi Small
 
 talk,1,UI\Game\theme01\talk.dds,0,0,283,300,0,0,0,0,npc대화창
 

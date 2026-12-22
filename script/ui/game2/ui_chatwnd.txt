@@ -21,7 +21,7 @@
 			layer		120
 			intersect 	false
 			position	left bottom
-			rect		0 -350 362 290
+			rect		0 -454 362 290
 		<panel>
 			id			pan_alpha
 			enable		true

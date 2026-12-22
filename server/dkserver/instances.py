@@ -160,6 +160,16 @@ def effect(f):
     g.__name__ = f.__name__; return g
 
 
+# The entrance NPC of a dungeon whose later stages no longer answer him (Cave of Abyss: Gibeon starts the test in stage 1 only).
+# Who dies there gets up at the entrance (DungeonManager.revive_point) and was locked out behind the doors the script had opened
+# for the party.  Once the script has moved the party past the entrance, talking to him offers the way back to the party's last
+# place (the last script move: Floor.checkpoint) or the way out.  Texts: stringtable_dungeon_01.txt <cate> map, menus:
+# share/dungeon/Dungeon_<map>_*.csv (tools/dungeon_guides.py adds both).
+GUIDES = {27: 2601, 28: 2601, 29: 2501}
+# Numbers no dungeon file uses: 32000..32002 are the third test's door in the Rookie Maze, which then led back to the last checkpoint.
+GUIDE_MSG, GUIDE_BACK, GUIDE_OUT = 64900, 64901, 64902
+
+
 # Crespo Abyss wants both Shield Protectors dead within 5 seconds, 190 tiles apart: meant for two groups.  Who is there alone gets the time to walk over.
 ABYSS, ALONE = (76, 85, 86, 87), {(3, 5): 120}
 
@@ -168,6 +178,7 @@ class Floor:
     def __init__(self, dungeon, real, vid):
         self.dungeon, self.real, self.id = dungeon, real, vid; self.world = dungeon.world; self.vars, self.hud = {}, [0] * COUNTS; self.times, self.missions = {}, {}; self.bricks = {}
         self.pc = self.npc = self.mob = self.asking = None; self.forced = self.started = self.closing = False; self.where = None; self.seen = {}; self.asked = {}
+        self.checkpoint = None                                              # (x, y) of the script's last move: where the party is
         data().maps[vid] = dict(data().maps[real], real=real); self.map = self.world.map(vid)
         for uid, b in placed_bricks(real).items():
             if b[4]: self.brick_create(uid)
@@ -284,10 +295,24 @@ class Floor:
 
     @effect
     def move(self, x, y):
-        if self.pc: self.bring(self.pc, x, y)
+        if self.pc: self.checkpoint = (x, y); self.bring(self.pc, x, y)
 
     def move_party(self, x, y):
+        self.checkpoint = (x, y)
         for p in self.players(): self.bring(p, x, y)
+
+    # ---- the entrance guide (GUIDES)
+    def guide_click(self, p, npc):
+        """True when the click was the guide's: his choices instead of the script."""
+        if GUIDES.get(self.real) != npc.get("idx") or not self.checkpoint or self.closing: return False
+        was = self.pc, self.npc; self.pc, self.npc = p, npc
+        try: self.dialog(GUIDE_MSG)
+        finally: self.pc, self.npc = was
+        return True
+
+    def guide_answer(self, p, answer):
+        if answer == GUIDE_BACK and self.checkpoint: self.bring(p, *self.checkpoint)
+        elif answer == GUIDE_OUT: self.dungeon.let_out(p)
 
     move_troop = move_party
 

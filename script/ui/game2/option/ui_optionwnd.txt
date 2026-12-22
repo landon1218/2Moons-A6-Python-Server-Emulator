@@ -3,7 +3,7 @@
 	enable			true
 	visible			true
 	layer			100
-	rect			396 155 628 612
+	rect			396 145 628 625
 	alwaysontop		true
 	titlerect		0 0 216 24
 	<panel>
@@ -11,11 +11,11 @@
 		enable		true
 		visible		true
 		layer		10
-		rect		0 0 232 457		
+		rect		0 0 232 480		
 		<image>
 			key		0
 			screen	new_option
-			index	1
+			index	11
 		</image>		
 		<label>
 			id			lbl_title
@@ -59,7 +59,7 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		16 432 57 19
+			rect		16 455 57 19
 			align		center
 			sound  		0
 			<image>
@@ -93,7 +93,7 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		88 432 57 19
+			rect		88 455 57 19
 			align		center
 			sound		0
 			<image>
@@ -127,7 +127,7 @@
 			enable		true
 			visible		true
 			layer		100
-			rect		159 432 57 19
+			rect		159 455 57 19
 			align		center
 			sound		0
 			<image>
@@ -427,7 +427,7 @@
 			enable		true
 			visible		false
 			layer		100
-			rect		0 80 232 352	
+			rect		0 103 232 352	
 			<label>
 				id			lbl_gamma
 				enable		true
@@ -1012,7 +1012,7 @@
 			enable		true
 			visible		false
 			layer		100
-			rect		0 5 232 352
+			rect		0 28 232 352
 			
 			<label>
 				id			lbl_trace
@@ -1168,21 +1168,312 @@
 						index	17
 					</image>
 				</nodeinfo>		
-			</combobox>			
+			</combobox>
+<label>
+id lbl_viewdist
+enable true
+visible true
+layer 10
+rect 20 170 190 14
+<title>
+color FFF4BE3D
+fontIndex 4
+</title>
+</label>
+<panel>
+id pan_viewdist_line
+enable true
+visible true
+layer 100
+rect 32 195 168 2
+<image>
+key none
+screen etc_01
+index 30
+</image>
+</panel>
+<slidebar>
+id sld_viewdist
+enable true
+visible true
+layer 110
+min 0
+max 70
+minmaxpos 12 180
+rect 20 190 192 12
+<panel>
+id sld_viewdist_bar
+enable true
+visible true
+layer 100
+moveable true
+noneimage true
+rect 12 0 9 12
+<image>
+key none
+screen etc_01
+index 22
+</image>
+<image>
+key over
+screen etc_01
+index 23
+</image>
+</panel>
+<button>
+id sld_viewdist_minus
+enable true
+visible true
+layer 100
+type 0
+rect 0 0 12 12
+<image>
+key 0
+screen etc_01
+index 11
+</image>
+<image>
+key over
+screen etc_01
+index 12
+</image>
+<image>
+key down
+screen etc_01
+index 13
+</image>
+</button>
+<button>
+id sld_viewdist_plus
+enable true
+visible true
+layer 100
+type 0
+rect 180 0 12 12
+<image>
+key 0
+screen etc_01
+index 7
+</image>
+<image>
+key over
+screen etc_01
+index 8
+</image>
+<image>
+key down
+screen etc_01
+index 9
+</image>
+</button>
+</slidebar>
+<label>
+id lbl_zoommax
+enable true
+visible true
+layer 10
+rect 20 216 190 14
+<title>
+color FFF4BE3D
+fontIndex 4
+</title>
+</label>
+<panel>
+id pan_zoommax_line
+enable true
+visible true
+layer 100
+rect 32 241 168 2
+<image>
+key none
+screen etc_01
+index 30
+</image>
+</panel>
+<slidebar>
+id sld_zoommax
+enable true
+visible true
+layer 110
+min 0
+max 50
+minmaxpos 12 180
+rect 20 236 192 12
+<panel>
+id sld_zoommax_bar
+enable true
+visible true
+layer 100
+moveable true
+noneimage true
+rect 12 0 9 12
+<image>
+key none
+screen etc_01
+index 22
+</image>
+<image>
+key over
+screen etc_01
+index 23
+</image>
+</panel>
+<button>
+id sld_zoommax_minus
+enable true
+visible true
+layer 100
+type 0
+rect 0 0 12 12
+<image>
+key 0
+screen etc_01
+index 11
+</image>
+<image>
+key over
+screen etc_01
+index 12
+</image>
+<image>
+key down
+screen etc_01
+index 13
+</image>
+</button>
+<button>
+id sld_zoommax_plus
+enable true
+visible true
+layer 100
+type 0
+rect 180 0 12 12
+<image>
+key 0
+screen etc_01
+index 7
+</image>
+<image>
+key over
+screen etc_01
+index 8
+</image>
+<image>
+key down
+screen etc_01
+index 9
+</image>
+</button>
+</slidebar>
+<label>
+id lbl_fps
+enable true
+visible true
+layer 10
+rect 20 262 190 14
+<title>
+color FFF4BE3D
+fontIndex 4
+</title>
+</label>
+<panel>
+id pan_fps
+enable true
+visible true
+layer 99
+rect 44 280 144 16
+<image>
+key 0
+screen new_option_a
+index 91
+</image>
+</panel>
+<combobox>
+id com_fps
+enable true
+visible true
+layer 100
+border false
+rect 44 280 144 20
+<iteminfo>
+rect 5 0 134 20
+</iteminfo>
+<nodeinfo>
+selrect 0 0 144 15
+btnrect 130 0 12 12
+<image>
+key board_body
+screen party
+index 4
+</image>
+<image>
+key btn_none
+screen etc_01
+index 15
+</image>
+<image>
+key btn_over
+screen etc_01
+index 16
+</image>
+<image>
+key btn_down
+screen etc_01
+index 17
+</image>
+</nodeinfo>
+</combobox>
+<panel>
+id pan_showfps
+enable true
+visible true
+layer 110
+rect 44 306 15 15
+<image>
+key 0
+screen etc_01
+index 59
+</image>
+</panel>
+<panel>
+id pan_showfps_check
+enable true
+visible true
+layer 120
+intersect false
+rect 46 301 18 18
+<image>
+key 0
+screen etc_01
+index 26
+</image>
+</panel>
+<label>
+id lbl_showfps
+enable true
+visible true
+layer 10
+rect 66 306 150 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+			
 		</panel>
 		<panel>
 			id			pan_sound
 			enable		true
 			visible		false
 			layer		100
-			rect		0 80 232 352
+			rect		0 103 232 352
 			
 			<panel>
 				id			pan_mp3
 				enable		true
 				visible		true
 				layer		110
-				rect		44 6 15 15
+				rect		20 6 15 15
 				<image>
 					key		0
 					screen	etc_01
@@ -1195,7 +1486,7 @@
 				enable		true
 				visible		true
 				layer		120
-				rect		46 1 18 18
+				rect		22 1 18 18
 				<image>
 					key		0
 					screen	etc_01
@@ -1207,7 +1498,7 @@
 				enable		true
 				visible		true
 				layer		10
-				rect		67 6 75 14
+				rect		43 6 75 14
 				<title>
 					color		ffffffff
 					fontIndex	4
@@ -1220,7 +1511,7 @@
 				enable		true
 				visible		true
 				layer		10
-				rect		21 34 90 14
+				rect		120 6 90 14
 				<title>
 					color		FFF4BE3D
 					fontIndex	4
@@ -1233,7 +1524,7 @@
 				enable		true
 				visible		true
 				layer		10
-				rect		22 58 32 14
+				rect		22 28 80 14
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -1245,7 +1536,7 @@
 				enable		true
 				visible		true
 				layer		100
-				rect		32 81 159 2
+				rect		32 49 159 2
 				<image>
 					key			none
 					screen		etc_01
@@ -1257,7 +1548,7 @@
 				enable		true
 				visible		true
 				layer		110
-				rect		20 76 192 12
+				rect		20 44 192 12
 				min			0
 				max			100
 				minmaxpos	12 180
@@ -1333,7 +1624,7 @@
 				enable		true
 				visible		true
 				layer		110
-				rect		44 94 15 15
+				rect		146 28 15 15
 				<image>
 					key		0
 					screen	etc_01
@@ -1346,7 +1637,7 @@
 				enable		true
 				visible		true
 				layer		120
-				rect		46 89 18 18
+				rect		148 23 18 18
 				<image>
 					key		0
 					screen	etc_01
@@ -1358,7 +1649,7 @@
 				enable		true
 				visible		true
 				layer		10
-				rect		67 94 110 14
+				rect		168 28 50 14
 				<title>
 					color		ffffffff
 					fontIndex	4
@@ -1371,7 +1662,7 @@
 				enable		true
 				visible		true
 				layer		10
-				rect		22 132 110 14
+				rect		22 62 110 14
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -1383,7 +1674,7 @@
 				enable		true
 				visible		true
 				layer		100
-				rect		32 155 168 2
+				rect		32 83 168 2
 				<image>
 					key			none
 					screen		etc_01
@@ -1395,7 +1686,7 @@
 				enable		true
 				visible		true
 				layer		110
-				rect		20 150 192 12
+				rect		20 78 192 12
 				min			0
 				max			100
 				minmaxpos	12 180
@@ -1471,7 +1762,7 @@
 				enable		true
 				visible		true
 				layer		110
-				rect		44 168 15 15
+				rect		146 62 15 15
 				<image>
 					key		0
 					screen	etc_01
@@ -1484,7 +1775,7 @@
 				enable		true
 				visible		true
 				layer		120
-				rect		46 163 18 18
+				rect		148 57 18 18
 				<image>
 					key		0
 					screen	new_option_a
@@ -1496,20 +1787,599 @@
 				enable		true
 				visible		true
 				layer		10
-				rect		67 168 110 14
+				rect		168 62 50 14
 				<title>
 					color		ffffffff
 					fontIndex	2
 					text2 		2001 28
 				</title>
 			</label>			
-		</panel>
+		<label>
+id lbl_voicetitle
+enable true
+visible true
+layer 10
+rect 20 104 190 14
+<title>
+color FFF4BE3D
+fontIndex 4
+</title>
+</label>
+<panel>
+id pan_voiceon
+enable true
+visible true
+layer 110
+rect 98 104 15 15
+<image>
+key 0
+screen etc_01
+index 59
+</image>
+</panel>
+<panel>
+id pan_voiceon_check
+enable true
+visible true
+layer 120
+intersect false
+rect 100 99 18 18
+<image>
+key 0
+screen etc_01
+index 26
+</image>
+</panel>
+<label>
+id lbl_voiceon
+enable true
+visible true
+layer 10
+rect 120 104 110 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_voiceint
+enable true
+visible true
+layer 10
+rect 22 129 70 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<panel>
+id pan_voicein
+enable true
+visible true
+layer 159
+rect 90 128 122 16
+<image>
+key 0
+screen new_option_a
+index 91
+</image>
+</panel>
+<combobox>
+id com_voicein
+enable true
+visible true
+layer 160
+border false
+rect 90 128 122 20
+<iteminfo>
+rect 5 0 112 20
+</iteminfo>
+<nodeinfo>
+selrect 0 0 122 15
+btnrect 108 0 12 12
+<image>
+key board_body
+screen party
+index 4
+</image>
+<image>
+key btn_none
+screen etc_01
+index 15
+</image>
+<image>
+key btn_over
+screen etc_01
+index 16
+</image>
+<image>
+key btn_down
+screen etc_01
+index 17
+</image>
+</nodeinfo>
+</combobox>
+<label>
+id lbl_voiceoutt
+enable true
+visible true
+layer 10
+rect 22 151 70 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<panel>
+id pan_voiceout
+enable true
+visible true
+layer 154
+rect 90 150 122 16
+<image>
+key 0
+screen new_option_a
+index 91
+</image>
+</panel>
+<combobox>
+id com_voiceout
+enable true
+visible true
+layer 155
+border false
+rect 90 150 122 20
+<iteminfo>
+rect 5 0 112 20
+</iteminfo>
+<nodeinfo>
+selrect 0 0 122 15
+btnrect 108 0 12 12
+<image>
+key board_body
+screen party
+index 4
+</image>
+<image>
+key btn_none
+screen etc_01
+index 15
+</image>
+<image>
+key btn_over
+screen etc_01
+index 16
+</image>
+<image>
+key btn_down
+screen etc_01
+index 17
+</image>
+</nodeinfo>
+</combobox>
+<label>
+id lbl_voicemic
+enable true
+visible true
+layer 10
+rect 22 174 190 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<panel>
+id pan_voicemic_line
+enable true
+visible true
+layer 100
+rect 32 195 168 2
+<image>
+key none
+screen etc_01
+index 30
+</image>
+</panel>
+<slidebar>
+id sld_voicemic
+enable true
+visible true
+layer 110
+min 0
+max 40
+minmaxpos 12 180
+rect 20 190 192 12
+<panel>
+id sld_voicemic_bar
+enable true
+visible true
+layer 100
+moveable true
+noneimage true
+rect 12 0 9 12
+<image>
+key none
+screen etc_01
+index 22
+</image>
+<image>
+key over
+screen etc_01
+index 23
+</image>
+</panel>
+<button>
+id sld_voicemic_minus
+enable true
+visible true
+layer 100
+type 0
+rect 0 0 12 12
+<image>
+key 0
+screen etc_01
+index 11
+</image>
+<image>
+key over
+screen etc_01
+index 12
+</image>
+<image>
+key down
+screen etc_01
+index 13
+</image>
+</button>
+<button>
+id sld_voicemic_plus
+enable true
+visible true
+layer 100
+type 0
+rect 180 0 12 12
+<image>
+key 0
+screen etc_01
+index 7
+</image>
+<image>
+key over
+screen etc_01
+index 8
+</image>
+<image>
+key down
+screen etc_01
+index 9
+</image>
+</button>
+</slidebar>
+<label>
+id lbl_voicevol
+enable true
+visible true
+layer 10
+rect 22 208 190 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<panel>
+id pan_voicevol_line
+enable true
+visible true
+layer 100
+rect 32 229 168 2
+<image>
+key none
+screen etc_01
+index 30
+</image>
+</panel>
+<slidebar>
+id sld_voicevol
+enable true
+visible true
+layer 110
+min 0
+max 40
+minmaxpos 12 180
+rect 20 224 192 12
+<panel>
+id sld_voicevol_bar
+enable true
+visible true
+layer 100
+moveable true
+noneimage true
+rect 12 0 9 12
+<image>
+key none
+screen etc_01
+index 22
+</image>
+<image>
+key over
+screen etc_01
+index 23
+</image>
+</panel>
+<button>
+id sld_voicevol_minus
+enable true
+visible true
+layer 100
+type 0
+rect 0 0 12 12
+<image>
+key 0
+screen etc_01
+index 11
+</image>
+<image>
+key over
+screen etc_01
+index 12
+</image>
+<image>
+key down
+screen etc_01
+index 13
+</image>
+</button>
+<button>
+id sld_voicevol_plus
+enable true
+visible true
+layer 100
+type 0
+rect 180 0 12 12
+<image>
+key 0
+screen etc_01
+index 7
+</image>
+<image>
+key over
+screen etc_01
+index 8
+</image>
+<image>
+key down
+screen etc_01
+index 9
+</image>
+</button>
+</slidebar>
+<label>
+id lbl_voicehowt
+enable true
+visible true
+layer 10
+rect 22 247 70 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<panel>
+id pan_voicehow
+enable true
+visible true
+layer 149
+rect 90 246 122 16
+<image>
+key 0
+screen new_option_a
+index 91
+</image>
+</panel>
+<combobox>
+id com_voicehow
+enable true
+visible true
+layer 150
+border false
+rect 90 246 122 20
+<iteminfo>
+rect 5 0 112 20
+</iteminfo>
+<nodeinfo>
+selrect 0 0 122 15
+btnrect 108 0 12 12
+<image>
+key board_body
+screen party
+index 4
+</image>
+<image>
+key btn_none
+screen etc_01
+index 15
+</image>
+<image>
+key btn_over
+screen etc_01
+index 16
+</image>
+<image>
+key btn_down
+screen etc_01
+index 17
+</image>
+</nodeinfo>
+</combobox>
+<label>
+id lbl_voicetot
+enable true
+visible true
+layer 10
+rect 22 269 70 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<panel>
+id pan_voiceto
+enable true
+visible true
+layer 144
+rect 90 268 122 16
+<image>
+key 0
+screen new_option_a
+index 91
+</image>
+</panel>
+<combobox>
+id com_voiceto
+enable true
+visible true
+layer 145
+border false
+rect 90 268 122 20
+<iteminfo>
+rect 5 0 112 20
+</iteminfo>
+<nodeinfo>
+selrect 0 0 122 15
+btnrect 108 0 12 12
+<image>
+key board_body
+screen party
+index 4
+</image>
+<image>
+key btn_none
+screen etc_01
+index 15
+</image>
+<image>
+key btn_over
+screen etc_01
+index 16
+</image>
+<image>
+key btn_down
+screen etc_01
+index 17
+</image>
+</nodeinfo>
+</combobox>
+<label>
+id lbl_talkkey
+enable true
+visible true
+layer 10
+rect 22 293 90 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_talkkey
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 291 86 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_miclevel
+enable true
+visible true
+layer 10
+rect 22 315 36 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<panel>
+id pan_micback
+enable true
+visible true
+layer 60
+rect 60 316 84 12
+<image>
+key none
+screen chat
+index 1
+color FF1A1512
+</image>
+</panel>
+<processbar>
+id bar_mic
+enable true
+visible true
+layer 100
+rect 62 318 80 8
+maxsize 80
+<image>
+key 0
+screen etc_01
+index 32
+</image>
+</processbar>
+<label>
+id lbl_voiceis
+enable true
+visible true
+layer 10
+rect 150 315 80 14
+<title>
+color FFE08060
+fontIndex 2
+</title>
+</label>
+</panel>
 		<panel>
 			id			pan_game
 			enable		true
 			visible		false
 			layer		100
-			rect		0 80 232 352
+			rect		0 103 232 352
 			<label>
 				id			lbl_control
 				enable		true
@@ -1855,7 +2725,7 @@
 			enable		true
 			visible		false
 			layer		100
-			rect		0 80 232 352
+			rect		0 103 232 352
 			<panel>
 				id			pan_minihelp
 				enable		true
@@ -2055,7 +2925,7 @@
 			enable		true
 			visible		false
 			layer		100
-			rect		0 80 232 352
+			rect		0 103 232 352
 			<label>
 				id			lbl_auto
 				enable		true
@@ -2305,5 +3175,2036 @@
 				</button>
 			</slidebar>
 		</panel>
-	</panel>
+	<button>
+id btn_face
+enable true
+visible true
+layer 300
+type 0
+align center
+rect 11 69 70 22
+<image>
+key 0
+screen etc_01
+index 55
+</image>
+<image>
+key check
+screen etc_01
+index 54
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 6
+text Interface
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 0 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 4
+</title>
+</button>
+<button>
+id btn_keys
+enable true
+visible true
+layer 300
+type 0
+align center
+rect 81 69 70 22
+<image>
+key 0
+screen etc_01
+index 55
+</image>
+<image>
+key check
+screen etc_01
+index 54
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 6
+text Keys
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 0 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 4
+</title>
+</button>
+<button>
+id btn_pad
+enable true
+visible true
+layer 300
+type 0
+align center
+rect 151 69 70 22
+<image>
+key 0
+screen etc_01
+index 55
+</image>
+<image>
+key check
+screen etc_01
+index 54
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 6
+text Controller
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 0 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 4
+</title>
+</button>
+<panel>
+id pan_face
+enable true
+visible false
+layer 100
+rect 0 103 232 352
+<label>
+id lbl_rowstitle
+enable true
+visible true
+layer 10
+rect 20 5 190 14
+<title>
+color FFF4BE3D
+fontIndex 4
+</title>
+</label>
+<panel>
+id pan_rows
+enable true
+visible true
+layer 129
+rect 44 24 144 16
+<image>
+key 0
+screen new_option_a
+index 91
+</image>
+</panel>
+<combobox>
+id com_rows
+enable true
+visible true
+layer 130
+border false
+rect 44 24 144 20
+<iteminfo>
+rect 5 0 134 20
+</iteminfo>
+<nodeinfo>
+selrect 0 0 144 15
+btnrect 130 0 12 12
+<image>
+key board_body
+screen party
+index 4
+</image>
+<image>
+key btn_none
+screen etc_01
+index 15
+</image>
+<image>
+key btn_over
+screen etc_01
+index 16
+</image>
+<image>
+key btn_down
+screen etc_01
+index 17
+</image>
+</nodeinfo>
+</combobox>
+<panel>
+id pan_barlock
+enable true
+visible true
+layer 110
+rect 44 52 15 15
+<image>
+key 0
+screen etc_01
+index 59
+</image>
+</panel>
+<panel>
+id pan_barlock_check
+enable true
+visible true
+layer 120
+intersect false
+rect 46 47 18 18
+<image>
+key 0
+screen etc_01
+index 26
+</image>
+</panel>
+<label>
+id lbl_barlock
+enable true
+visible true
+layer 10
+rect 66 52 150 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_barhelp
+enable true
+visible true
+layer 10
+rect 44 72 180 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_barhelp2
+enable true
+visible true
+layer 10
+rect 44 87 180 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_tracktitle
+enable true
+visible true
+layer 10
+rect 20 114 190 14
+<title>
+color FFF4BE3D
+fontIndex 4
+</title>
+</label>
+<panel>
+id pan_tracker
+enable true
+visible true
+layer 110
+rect 44 133 15 15
+<image>
+key 0
+screen etc_01
+index 59
+</image>
+</panel>
+<panel>
+id pan_tracker_check
+enable true
+visible true
+layer 120
+intersect false
+rect 46 128 18 18
+<image>
+key 0
+screen etc_01
+index 26
+</image>
+</panel>
+<label>
+id lbl_tracker
+enable true
+visible true
+layer 10
+rect 66 133 150 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_trackhelp
+enable true
+visible true
+layer 10
+rect 44 153 180 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_trackhelp2
+enable true
+visible true
+layer 10
+rect 44 168 180 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+</panel>
+<panel>
+id pan_keys
+enable true
+visible false
+layer 100
+rect 0 103 232 352
+<label>
+id lbl_kn00
+enable true
+visible true
+layer 10
+rect 14 5 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv00
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 2 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn01
+enable true
+visible true
+layer 10
+rect 14 25 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv01
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 22 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn02
+enable true
+visible true
+layer 10
+rect 14 45 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv02
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 42 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn03
+enable true
+visible true
+layer 10
+rect 14 65 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv03
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 62 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn04
+enable true
+visible true
+layer 10
+rect 14 85 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv04
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 82 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn05
+enable true
+visible true
+layer 10
+rect 14 105 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv05
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 102 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn06
+enable true
+visible true
+layer 10
+rect 14 125 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv06
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 122 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn07
+enable true
+visible true
+layer 10
+rect 14 145 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv07
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 142 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn08
+enable true
+visible true
+layer 10
+rect 14 165 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv08
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 162 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn09
+enable true
+visible true
+layer 10
+rect 14 185 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv09
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 182 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn10
+enable true
+visible true
+layer 10
+rect 14 205 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv10
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 202 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn11
+enable true
+visible true
+layer 10
+rect 14 225 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv11
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 222 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_kn12
+enable true
+visible true
+layer 10
+rect 14 245 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_kv12
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 242 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<vscroll>
+id key_scroll
+enable true
+visible true
+layer 130
+maxvalue 0
+buttontick 1
+rect 214 2 12 258
+<button>
+id key_scroll_upbtn
+enable true
+visible true
+layer 100
+type 1
+rect 0 0 12 12
+<image>
+key 0
+screen etc_01
+index 19
+</image>
+<image>
+key over
+screen etc_01
+index 20
+</image>
+<image>
+key down
+screen etc_01
+index 21
+</image>
+<image>
+key disable
+screen etc_01
+index 18
+</image>
+</button>
+<button>
+id key_scroll_downbtn
+enable true
+visible true
+layer 100
+type 1
+rect 0 246 12 12
+<image>
+key 0
+screen etc_01
+index 15
+</image>
+<image>
+key over
+screen etc_01
+index 16
+</image>
+<image>
+key down
+screen etc_01
+index 17
+</image>
+<image>
+key disable
+screen etc_01
+index 14
+</image>
+</button>
+<panel>
+id key_scroll_bar
+enable true
+visible true
+layer 100
+moveable true
+noneimage true
+rect 0 12 12 19
+<image>
+key none
+screen etc_01
+index 24
+</image>
+<image>
+key over
+screen etc_01
+index 25
+</image>
+</panel>
+</vscroll>
+<label>
+id lbl_keyhelp
+enable true
+visible true
+layer 10
+rect 14 268 204 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_keyhelp2
+enable true
+visible true
+layer 10
+rect 14 283 204 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_keynormal
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 14 302 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+</panel>
+<panel>
+id pan_pad
+enable true
+visible false
+layer 100
+rect 0 103 232 352
+<panel>
+id pan_padon
+enable true
+visible true
+layer 110
+rect 14 4 15 15
+<image>
+key 0
+screen etc_01
+index 59
+</image>
+</panel>
+<panel>
+id pan_padon_check
+enable true
+visible true
+layer 120
+intersect false
+rect 16 -1 18 18
+<image>
+key 0
+screen etc_01
+index 26
+</image>
+</panel>
+<label>
+id lbl_padon
+enable true
+visible true
+layer 10
+rect 36 4 150 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_padis
+enable true
+visible true
+layer 10
+rect 36 22 180 14
+<title>
+color FF929292
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_pn00
+enable true
+visible true
+layer 10
+rect 14 45 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv00
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 42 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn01
+enable true
+visible true
+layer 10
+rect 14 65 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv01
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 62 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn02
+enable true
+visible true
+layer 10
+rect 14 85 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv02
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 82 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn03
+enable true
+visible true
+layer 10
+rect 14 105 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv03
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 102 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn04
+enable true
+visible true
+layer 10
+rect 14 125 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv04
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 122 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn05
+enable true
+visible true
+layer 10
+rect 14 145 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv05
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 142 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn06
+enable true
+visible true
+layer 10
+rect 14 165 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv06
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 162 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn07
+enable true
+visible true
+layer 10
+rect 14 185 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv07
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 182 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn08
+enable true
+visible true
+layer 10
+rect 14 205 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv08
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 202 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn09
+enable true
+visible true
+layer 10
+rect 14 225 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv09
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 222 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<label>
+id lbl_pn10
+enable true
+visible true
+layer 10
+rect 14 245 112 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_pv10
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 126 242 84 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+<vscroll>
+id pad_scroll
+enable true
+visible true
+layer 130
+maxvalue 0
+buttontick 1
+rect 214 42 12 218
+<button>
+id pad_scroll_upbtn
+enable true
+visible true
+layer 100
+type 1
+rect 0 0 12 12
+<image>
+key 0
+screen etc_01
+index 19
+</image>
+<image>
+key over
+screen etc_01
+index 20
+</image>
+<image>
+key down
+screen etc_01
+index 21
+</image>
+<image>
+key disable
+screen etc_01
+index 18
+</image>
+</button>
+<button>
+id pad_scroll_downbtn
+enable true
+visible true
+layer 100
+type 1
+rect 0 206 12 12
+<image>
+key 0
+screen etc_01
+index 15
+</image>
+<image>
+key over
+screen etc_01
+index 16
+</image>
+<image>
+key down
+screen etc_01
+index 17
+</image>
+<image>
+key disable
+screen etc_01
+index 14
+</image>
+</button>
+<panel>
+id pad_scroll_bar
+enable true
+visible true
+layer 100
+moveable true
+noneimage true
+rect 0 12 12 19
+<image>
+key none
+screen etc_01
+index 24
+</image>
+<image>
+key over
+screen etc_01
+index 25
+</image>
+</panel>
+</vscroll>
+<label>
+id lbl_padhelp
+enable true
+visible true
+layer 10
+rect 14 268 212 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_padhelp2
+enable true
+visible true
+layer 10
+rect 14 283 204 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<button>
+id btn_padnormal
+enable true
+visible true
+layer 100
+align center
+sound 0
+rect 14 302 110 18
+<image>
+key none
+screen common
+index 1
+color CC2A2024
+</image>
+<image>
+key over
+screen common
+index 1
+color EE4A3A34
+</image>
+<image>
+key down
+screen common
+index 1
+color FF1C1416
+</image>
+<title>
+state none
+color ffd8d0c0
+fontIndex 2
+position 0 3
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 4
+</title>
+</button>
+</panel>
+</panel>
 </window>

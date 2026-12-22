@@ -355,6 +355,22 @@ Hurry. The festival is going to start soon.
 
 }
 
+code 20000
+{
+Asray sent you here, did he? That loudmouth
+merchant couldn't keep a secret if his life
+depended on it!
+
+Fine, yes, I make the special seasoning sauce
+for Noire's festival. Talk to me again if you
+want to earn a bottle of it.
+}
+
+code 20001
+{
+Tell me what you need for the sauce.
+}
+
 </cate>
 
 <cate> 208 #Winning Agatha's Favor

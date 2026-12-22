@@ -65,7 +65,7 @@ _MOB_EXACT = {
     "rudney": {3610},
     "sylvan": {2031},                                 # Lv. 32 Sylvan
     "lantea": {2509},                                 # Lv. 127 Lantea
-    "argama boss": {801, 2047},                       # Argama / Fear Argama
+    "argama boss": {2047},                            # Fear Argama
     "dark zombie boss": {2045},                       # Lv. 14 Fear Dark Zombie Boss
     "devil worker boss": {2036},                      # Lv. 17 Fear Devil Worker Boss
     "molluck boss": {2037},                           # Lv. 15 Fear Mollusk Boss
@@ -90,13 +90,13 @@ _EXPLICIT_OBJECTIVES = {
     1501: [(1, 1, "kill", "Davich", {1802, 2314}, 0, 0)],
     1511: [(1, 1, "kill", "Mevshuta", {1801}, 0, 0)],
     # Rookie Maze / Maze of Newbies (Julian 801, Adrian 1)
-    1611: [(1, 50, "kill", "Fear Argama", {801, 2047}, 0, 0)],
+    1611: [(1, 50, "kill", "Fear Argama", {2047}, 0, 0)],
     1612: [
-        (1, 50, "kill", "Mollusk", {901, 2049}, 0, 0),
+        (1, 50, "kill", "Fear Mollusk", {2049}, 0, 0),
         (2, 1, "kill", "Mollusk Boss", {2037}, 0, 0),
     ],
     1613: [
-        (1, 50, "kill", "Cerberus", {803, 2051}, 0, 0),
+        (1, 50, "kill", "Fear Cerberus", {2051}, 0, 0),
         (2, 1, "kill", "Cerberus Boss", {2046}, 0, 0),
     ],
     2191: [(1, 1, "kill", "Devil Worker Boss", {2036}, 0, 0)],
@@ -219,12 +219,42 @@ _EXPLICIT_ROLES = {
     2214: ({143}, {811}),                  # Carmen -> Mystra
 }
 
-# Braiken & Loa First Assignment (1801..1831, 1901..1931): starter NPC offers, 6 Skill Masters turn in
-_BRAIKEN_MASTERS = {125, 126, 116, 127, 139, 155}
-_LOA_MASTERS = {724, 725, 716, 726, 738, 751}
-# Class order: 0=AK, 1=SH, 2=IM, 3=VS, 4=SG, 5=BW
-_BRAIKEN_CLASS_MASTER = [125, 126, 116, 127, 139, 155]
-_LOA_CLASS_MASTER = [724, 725, 716, 726, 738, 751]
+# Braiken & Loa First Assignment (1801..1831, 1901..1931): starter NPC offers, all 12 Skill Masters turn in
+# Class IDs: 0=AK, 1=SH, 2=IM, 3=VS, 4=SG, 5=BW, 6=Aloken, 7=Dragon Knight, 9=Black Wizard, 10=Concerra, 11=Segeuriper, 12=Half Bagi
+_BRAIKEN_CLASS_MASTER = {
+    0: 125,   # Duncan (Knight)
+    1: 126,   # Tanesia (Hunter)
+    2: 116,   # Yauze (Magician)
+    3: 127,   # Ingrim (Summoner)
+    4: 139,   # Amie (Segnale)
+    5: 155,   # Virakocha (Bagi Warrior)
+    6: 164,   # Maia (Aloken)
+    7: 190,   # Draco (Dragon Knight)
+    9: 184,   # Luca (Black Wizard)
+    10: 178,  # Kira (Concerra)
+    11: 181,  # Leslie (Segeuriper)
+    12: 187,  # Eras (Half Bagi)
+}
+_LOA_CLASS_MASTER = {
+    0: 724,   # Judene (Knight)
+    1: 725,   # Bruna (Hunter)
+    2: 716,   # Eloi (Magician)
+    3: 726,   # Giovanni (Summoner)
+    4: 738,   # Valerie (Segnale)
+    5: 751,   # Natos (Bagi Warrior)
+    6: 759,   # Ainu (Aloken)
+    7: 781,   # Vaelor (Dragon Knight)
+    9: 775,   # Krief (Black Wizard)
+    10: 769,  # Cleta (Concerra)
+    11: 772,  # Leford (Segeuriper)
+    12: 778,  # Lian (Half Bagi)
+}
+_BRAIKEN_MASTERS = set(_BRAIKEN_CLASS_MASTER.values())
+_LOA_MASTERS = set(_LOA_CLASS_MASTER.values())
+FIRST_ASSIGNMENT_PAGE = {
+    0: 20000, 1: 21000, 2: 22000, 3: 23000, 4: 24000, 5: 25000,
+    6: 26000, 7: 27000, 9: 28000, 10: 29000, 11: 30000, 12: 31000,
+}
 
 # Cross-chain prerequisites (quest -> required completed quest)
 _EXTRA_PREREQ = {
@@ -290,15 +320,32 @@ def plain(text):
     return _TAG.sub("", text or "").strip()
 
 
+def _quest_string_files():
+    """Exact QUEST stringtable files listed in script/string/list.txt (matching Dekaron.exe's loader)."""
+    lst = os.path.join(STRINGS, "list.txt")
+    if os.path.exists(lst):
+        out = []
+        with open(lst, encoding="latin-1") as f:
+            for raw in f:
+                s = raw.strip()
+                if s.upper().startswith("QUEST,"):
+                    rel = s.split(",", 1)[1].strip().replace("\\", os.sep).replace("/", os.sep)
+                    fp = os.path.join(SCRIPT, rel)
+                    if os.path.exists(fp):
+                        out.append(fp)
+        if out:
+            return out
+    return [os.path.join(STRINGS, fn) for fn in sorted(os.listdir(STRINGS))
+            if fn.startswith(("stringtable_quest", "stringtable_request")) and fn.endswith(".txt")]
+
+
 def _strings():
-    """{quest: {code: text}} from every stringtable_quest*.txt and stringtable_request*.txt (the first commissions)."""
+    """{quest: {code: text}} from every QUEST stringtable the client loads via list.txt."""
     out = defaultdict(dict)
-    for fn in sorted(os.listdir(STRINGS)):
-        if not (fn.startswith(("stringtable_quest", "stringtable_request")) and fn.endswith(".txt")):
-            continue
+    for fp in _quest_string_files():
         cate = code = None
         buf = None
-        with open(os.path.join(STRINGS, fn), encoding="latin-1") as f:
+        with open(fp, encoding="latin-1") as f:
             for raw in f:
                 line = raw.rstrip("\r\n")
                 if buf is not None:
@@ -319,6 +366,57 @@ def _strings():
                 if line.strip() == "{" and cate is not None and code is not None:
                     buf = []
     return out
+
+
+_LOW_LEVEL_HINTS = (
+    "level", "req.", "ready", "strong", "experience", "qualif",
+    "weak", "early", "underpowered", "too low", "come back later", "death wish",
+    "trustworthy",
+)
+_INV_HINTS = ("inventory", "bag", "space", "room", "empty", "slot")
+
+
+def _attach_string_meta(quests, strings):
+    """Record which dialog message IDs actually exist in the client's loaded QUEST stringtables,
+    and classify low-level / bag-full / in-progress messages so the server never sends a missing code."""
+    for q in quests.values():
+        s = strings.get(q.idx, {})
+        q.valid_codes = frozenset(mid for mid, (sc, _m) in q.dialog.items() if sc in s)
+        # Low-level dialog/notice: prefer 1000 (NPC dialog) if its text is about level/readiness,
+        # then 100 / 150 only if present and not an inventory-full or kill-counter string.
+        low = None
+        if 1000 in q.valid_codes:
+            t = plain(s.get(q.dialog[1000][0], "")).lower()
+            if any(h in t for h in _LOW_LEVEL_HINTS) and not any(h in t for h in _INV_HINTS):
+                low = 1000
+        if low is None:
+            for cand in (100, 150):
+                if cand in q.valid_codes:
+                    t = plain(s.get(q.dialog[cand][0], "")).lower()
+                    if not any(h in t for h in _INV_HINTS) and "<count" not in t and "not have" not in t and "dil" not in t:
+                        low = cand
+                        break
+        q.low_level_msg = low
+        # Bag-full dialog/notice: prefer 1100 (NPC dialog), then 110, then 100 if inventory-related.
+        bf = None
+        if 1100 in q.valid_codes:
+            t = plain(s.get(q.dialog[1100][0], "")).lower()
+            if any(h in t for h in _INV_HINTS):
+                bf = 1100
+        if bf is None and 110 in q.valid_codes:
+            bf = 110
+        if bf is None and 100 in q.valid_codes:
+            t = plain(s.get(q.dialog[100][0], "")).lower()
+            if any(h in t for h in _INV_HINTS):
+                bf = 100
+        q.bag_full_msg = bf
+        # In-progress reminder: prefer 11000, else 1000 only if 1000 isn't the low-level rejection.
+        if PROGRESS2 in q.valid_codes:
+            q.progress_msg = PROGRESS2
+        elif PROGRESS in q.valid_codes and q.low_level_msg != PROGRESS:
+            q.progress_msg = PROGRESS
+        else:
+            q.progress_msg = None
 
 
 def _dialog(path):
@@ -359,7 +457,8 @@ class Quest:
                  "objectives", "kill_count", "kill_name", "mobs",
                  "reward_exp", "reward_dil", "reward_dcoin",
                  "reward_items", "reward_counts", "random_rewards", "class_rewards", "choice_rewards", "choose", "reward_points", "decline_turnin",
-                 "prev", "next", "extra_prereq", "class_prereq", "complete_code", "daily", "commission")
+                 "prev", "next", "extra_prereq", "class_prereq", "complete_code", "daily", "commission",
+                 "valid_codes", "low_level_msg", "bag_full_msg", "progress_msg")
 
     def __init__(self, idx):
         self.idx, self.parent, self.title, self.level = idx, idx, "", 1
@@ -386,11 +485,23 @@ class Quest:
         self.commission = None     # {"price", "boards", "random", "high"}: from a Commission Center (commissions.py)
         self.daily = False         # can be done again the next day (A11 quest type 4)
         self.complete_code = None  # optional 0x50f0006 MessageIndex when all multi-objectives complete
+        self.valid_codes = None    # frozenset of MessageIndex with text in client stringtables (None for synthetic tests)
+        self.low_level_msg = None
+        self.bag_full_msg = None
+        self.progress_msg = None
+
+    def has_text(self, mid):
+        """True iff mid exists in this quest's dialog AND has a string in the client's loaded stringtables."""
+        if mid not in self.dialog:
+            return False
+        if self.valid_codes is None:
+            return True
+        return mid in self.valid_codes
 
     def msg(self, *wanted):
-        """The first of these message numbers the quest's dialog defines."""
+        """The first of these message numbers the quest's dialog defines AND has a valid client string for."""
         for w in wanted:
-            if w in self.dialog:
+            if self.has_text(w):
                 return w
         return None
 
@@ -478,7 +589,7 @@ def _apply_class_and_roles(quests):
     """Assign exact class restrictions and offer/turn-in NPC sets for all class chains & multi-giver quests."""
     # 1. Six-class Braiken/Loa starter combat chains (1841..1897)
     for base, masters in ((1840, _BRAIKEN_CLASS_MASTER), (1870, _LOA_CLASS_MASTER)):
-        for c, npc in enumerate(masters):
+        for c in range(6):
             for step in (1, 2):
                 qid = base + c * 5 + step
                 if qid in quests:
@@ -489,7 +600,8 @@ def _apply_class_and_roles(quests):
         (1941, _BRAIKEN_CLASS_MASTER, 115),
         (1971, _LOA_CLASS_MASTER, 713),
     ):
-        for c, sm_npc in enumerate(masters):
+        for c in range(6):
+            sm_npc = masters[c]
             qid = base + c * 5
             if qid in quests:
                 q = quests[qid]
@@ -725,6 +837,7 @@ def load_from_json(path=QUESTS_JSON):
                     for ck, (ask, menus) in (rew.get("choose") or {}).items()}
         q.dialog = {int(dk): (int(dv[0]), [int(m) for m in dv[1]]) for dk, dv in (v.get("dialog") or {}).items()}
         quests[qid] = q
+    _attach_string_meta(quests, _strings())
     return quests
 
 
@@ -904,6 +1017,7 @@ def load_from_csv():
         for a, b in zip(kids, kids[1:]):
             quests[b].prev, quests[a].next = a, b
     _apply_class_and_roles(quests)
+    _attach_string_meta(quests, strings)
     return quests
 
 

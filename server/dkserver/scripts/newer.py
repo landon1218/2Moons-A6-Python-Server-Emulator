@@ -424,7 +424,7 @@ class IceCastle(Staged):
 
 def castle(m, k, rank):
     base = 6500 + 100 * k; stone = 5172 + 8 * k; c = type("IceCastle" + rank, (IceCastle,), dict(MAP=m, BASE=base, STONE=stone, RANK=rank, KEY=7226 if not k else 6732 + k, TITLE="Ice Castle [%s]" % rank))
-    c.STAGES = c.way(0); c.LABEL = {n: "Pull the lever." for n in (10001, 10006, 10011, 10015, 10020, 10025)} | {10029: "Touch the statue."}; return c
+    c.STAGES = c.way(0); c.LABEL = {**{n: "Pull the lever." for n in (10001, 10006, 10011, 10015, 10020, 10025)}, 10029: "Touch the statue."}; return c
 
 
 CASTLES = tuple(castle(167 + k, k, r) for k, r in enumerate(("Core", "Fear", "Baron", "Earl", "Duke", "Arc", "Doom", "Hell")))

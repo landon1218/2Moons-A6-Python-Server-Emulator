@@ -104,6 +104,7 @@ class DShopMixin:
         if ok:
             new = I.new_item(idx, _counts.get(idx))     # "5 EA" packs are a stack of 5
             from . import pets
+            if it.get("exprate") or it.get("code") in (24, 25): new["ds"] = 1      # cashitems.exp_bonus: D-shop EXP items do not add up
             if it.get("period") and not pets.is_pet_item(idx):     # a pet's 30 days start when it hatches
                 new["x"] = int(time.time()) + it["period"]   # 15 / 30-day items: expiry (see expire_items)
             bag = self.bag()

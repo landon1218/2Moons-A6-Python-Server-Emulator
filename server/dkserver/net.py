@@ -5,6 +5,7 @@ from .proto import Decoder, encode, DEFAULT_KEY
 log = logging.getLogger("net")
 START = time.monotonic()
 PKTLOG = None
+QUIET = (0x20083, 0x20084, 0x50f0033)              # not in the packet log: pings, voice (25 a second)
 
 
 def now_ms():
@@ -66,7 +67,7 @@ class Session:
                 if not data:
                     break
                 for msg_id, seq, f8, payload, _ in self.dec.feed(data):
-                    if msg_id not in (0x20083, 0x20084): pktlog("%s C>S %08x %-22s seq=%d f8=%x | %s" % (self.server_name, msg_id, self.NAMES.get(msg_id, ""), seq, f8, hexs(payload)))
+                    if msg_id not in QUIET: pktlog("%s C>S %08x %-22s seq=%d f8=%x | %s" % (self.server_name, msg_id, self.NAMES.get(msg_id, ""), seq, f8, hexs(payload)))
                     if not (msg_id & 0x80) and msg_id >> 16 != 2:
                         self.send(0x20005, struct.pack(">HH", seq, 0))   # ACK reliable client message
                     await self.dispatch(msg_id, seq, f8, payload)

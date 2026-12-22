@@ -23,3 +23,8 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,GUARDING,0,Monster\Filatus\Filatus_guard3.anim,10,1,0.66,0,0,0,0,0,0,0,0
 0,GUARDING,1,Monster\Filatus\Filatus_guard3.anim,10,1,0.66,0,0,0,0,0,0,0,0
 0,GUARDING,2,Monster\Filatus\Filatus_guard3.anim,10,1,0.66,0,0,0,0,0,0,0,0
+0,STAND,0,Monster\Filatus\Filatus_stand.anim,1,1,2,0,0,0,0,0,0,899,0
+0,STAND,1,Monster\Filatus\Filatus_cstand.anim,1,1,2,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\Filatus\Filatus_walk.anim,1,1,2,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\Filatus\Filatus_crun.anim,1,1,1.5,0,0,0,0,0,0,0,0
+0,DEAD,0,Monster\Filatus\Filatus_die.anim,4,1,5,0,0,0.1,1,0,0,903,0

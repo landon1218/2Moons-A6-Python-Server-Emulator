@@ -17882,7 +17882,8 @@ code 12
 Enter the instance dungeon Elonohm and meet Ent.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Elonohm Guide Zurupas or Haze.
+Enter Elonohm via Zurupas and speak
+with Haze.
 }
 
 code 13
@@ -19811,7 +19812,7 @@ You have to talk to <color=fdb602>Thuban</color> at the request
 of <color=fdb602>Molokai</color> the Avalon sailor.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Molokai or Thuban.
+Speak with Thuban.
 
 <color=c1c2ff><font=4>Rewards</color></font>
 You can choose one of:
@@ -22241,7 +22242,7 @@ Deadlands.
 Let's meet him and obtain that artifact.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Hosea or Genta.
+Speak with Genta.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>2,000,000 EXP</color>
@@ -24430,8 +24431,8 @@ you've received the wolf's fang
 from <color=fdb602>Baruna</color>.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Verdi or Altar of Terra or Altar of Terra Exit or
-Lorca.
+Enter Altar of Terra and exit through
+Altar of Terra Exit.
 
 <color=c1c1ff><font=4>Rewards</color></font>
 }
@@ -29264,7 +29265,7 @@ Campaign to discourage the use of unauthorized
 third party programs in Dekaron.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Orpheus or Esteban.
+Return to the Clean Campaign NPC.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=ffcc00>Trieste Blessing (Binding)</color>
@@ -31220,8 +31221,8 @@ Let's talk to the <color=fdb602>Man that Lost Everything</color> in the
 castle keep.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with One Who Lost Everything or Tenkar or
-Kentar.
+Speak with One Who Lost Everything and
+Tenkar, then return to Kentar.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>2,700,000 EXP</color>
@@ -31794,8 +31795,8 @@ to find clues about the <color=fdb602>Man that Lost His Name</color>
 and <color=fdb602>Man that Lost His Memory</color>.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Katz or One Who Lost His Name or One Who
-Lost His Memory.
+Speak with One Who Lost His Name and
+One Who Lost His Memory, then Katz.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>2,500,000 EXP</color>
@@ -32370,6 +32371,18 @@ code 21001
 {
 OK
 }
+
+code 11000
+{
+Please help recover my
+lost memories.
+}
+
+code 11001
+{
+OK
+}
+
 </cate>
 
 <cate> 3871
@@ -37380,7 +37393,7 @@ bridge.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Zemaraim or Lorca.
+Speak with Lorca.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>17,500 EXP</color>
@@ -40219,7 +40232,7 @@ you to deliver <color=fdb602>a bottle of Hidden Liquor</color> to <color=fdb602>
 in the Nameless Plaza.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Ranto or Beggar.
+Speak with Beggar.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>300,000 EXP</color>
@@ -42599,8 +42612,8 @@ Book of Darkness
 to check <color=fdb602>Book of Darkness</color> in the Shadow Shield.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Nasal or Book of Darkness 1 or Book of
-Darkness 2.
+Check Book of Darkness 1 and Book of
+Darkness 2, then return to Nasal.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>1,500,000 EXP</color>
@@ -43275,7 +43288,7 @@ in the Tower of Spell.
 Commander Luster asked you to find Knight Leonic.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Luster or Leonic.
+Speak with Leonic, then return to Luster.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>10,000,000 EXP</color>
@@ -44463,7 +44476,7 @@ the <color=fdb602>Penril's Skin Package</color> to <color=fdb602>Rauf</color> at
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Rauf or Penril Collector Ethan.
+Speak with Rauf.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>12,500 EXP</color>
@@ -44662,6 +44675,11 @@ purify <color=fdb602>Eastern Heihaff</color> by exterminating
 <color=00ff00>Senale: Lapine Helmet</color>
 <color=00ff00>Bagi Warrior: Jaguar Helmet</color>
 <color=00ff00>Aloken: Croix Helmet</color>
+<color=00ff00>Dragon Knight: Cortel Helmet</color>
+<color=00ff00>Black Wizard: Melton Helmet</color>
+<color=00ff00>Concerra: Raison Helmet</color>
+<color=00ff00>Segeuriper: Umbra Helmet</color>
+<color=00ff00>Half Bagi: Mentiel Helmet</color>
 <color=00ff00>3,000 Dil</color>
 }
 
@@ -45515,6 +45533,11 @@ by defeating <color=fdb602>Sasquatches</color> in the <color=fdb602>Sasquatch's 
 <color=00ff00>Segnale - Shamua</color>
 <color=00ff00>Bagi Warrior - Mach Punch</color>
 <color=00ff00>Aloken - Pathnir</color>
+<color=00ff00>Dragon Knight - Mega Blunt</color>
+<color=00ff00>Black Wizard - Sertine</color>
+<color=00ff00>Concerra - Windmill</color>
+<color=00ff00>Segeuriper - Back Breaker</color>
+<color=00ff00>Half Bagi - Tabar</color>
 }
 
 code 13
@@ -45828,6 +45851,11 @@ Speak with Theodore.
 <color=00ff00>Senale: Lapine Gloves +2</color>
 <color=00ff00>Bagi Warrior: Jaguar Gloves +2</color>
 <color=00ff00>Aloken: Croix Gloves +2</color>
+<color=00ff00>Dragon Knight: Iszen Gloves +2</color>
+<color=00ff00>Black Wizard: Frentinol Gloves +2</color>
+<color=00ff00>Concerra: Echos Gloves +2</color>
+<color=00ff00>Segeuriper: Orichalcum Gloves +2</color>
+<color=00ff00>Half Bagi: Nasrijel Gloves +2</color>
 }
 
 code 13
@@ -46204,7 +46232,7 @@ Secret of Parca Temple
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Kata or Irene.
+Speak with Irene.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>9,000 EXP</color>
@@ -46404,7 +46432,7 @@ who is in charge of the <color=fdb602>western shield</color>.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Maurice or Irene.
+Speak with Maurice.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>9,000 EXP</color>
@@ -46576,6 +46604,11 @@ the shield.
 <color=00ff00>Senale: Mustang Pants</color>
 <color=00ff00>Bagi Warrior: Oxhorn Pants</color>
 <color=00ff00>Aloken: Canna Pants</color>
+<color=00ff00>Dragon Knight: Iszen Pants</color>
+<color=00ff00>Black Wizard: Frentinol Pants</color>
+<color=00ff00>Concerra: Echos Pants</color>
+<color=00ff00>Segeuriper: Orichalcum Pants</color>
+<color=00ff00>Half Bagi: Nasrijel Pants</color>
 <color=00ff00>5000 Dil</color>
 }
 
@@ -46738,6 +46771,11 @@ Defeat the monsters deep inside the shield.
 <color=00ff00>Senale: Mustang Gloves</color>
 <color=00ff00>Bagi Warrior: Oxhorn Gloves</color>
 <color=00ff00>Aloken: Canna Gloves</color>
+<color=00ff00>Dragon Knight: Iszen Gloves</color>
+<color=00ff00>Black Wizard: Frentinol Gloves</color>
+<color=00ff00>Concerra: Echos Gloves</color>
+<color=00ff00>Segeuriper: Orichalcum Gloves</color>
+<color=00ff00>Half Bagi: Nasrijel Gloves</color>
 <color=00ff00>5000 Dil</color>
 }
 
@@ -46913,7 +46951,7 @@ who is in charge of the <color=fdb602>eastern shield</color>.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Maurice or Ricardo.
+Speak with Ricardo.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>9,300 EXP</color>
@@ -47230,6 +47268,11 @@ Defeat the monsters deep inside the shield.
 <color=00ff00>Senale: Mustang Helmet +1</color>
 <color=00ff00>Bagi Warrior: Oxhorn Helmet +1</color>
 <color=00ff00>Aloken: Canna Helmet +1</color>
+<color=00ff00>Dragon Knight: Iszen Helmet +1</color>
+<color=00ff00>Black Wizard: Frentinol Helmet +1</color>
+<color=00ff00>Concerra: Echos Helmet +1</color>
+<color=00ff00>Segeuriper: Orichalcum Helmet +1</color>
+<color=00ff00>Half Bagi: Nasrijel Helmet +1</color>
 <color=00ff00>5000 Dil</color>
 }
 
@@ -47412,7 +47455,7 @@ about the secret of the Chambers of Seal.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Irene or Camila.
+Speak with Camila.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>14,700 EXP</color>
@@ -47574,7 +47617,7 @@ Go to <color=fdb602>Camila</color>'s master <color=fdb602>Kata</color> in front 
 the monsters in the Chamber of Goddess.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Kata or Camila.
+Speak with Kata.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>12,500 EXP</color>
@@ -47729,7 +47772,7 @@ To the Crevasse of Revenge
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Kata or Alo.
+Speak with Alo.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>15,000 EXP</color>
@@ -47947,6 +47990,11 @@ for <color=fdb602>Tinto</color>.
 <color=00ff00>Senale: Mustang Boots</color>
 <color=00ff00>Bagi Warrior: Oxhorn Boots</color>
 <color=00ff00>Aloken: Canna Boots</color>
+<color=00ff00>Dragon Knight: Iszen Boots</color>
+<color=00ff00>Black Wizard: Frentinol Boots</color>
+<color=00ff00>Concerra: Echos Boots</color>
+<color=00ff00>Segeuriper: Orichalcum Boots</color>
+<color=00ff00>Half Bagi: Nasrijel Boots</color>
 <color=00ff00>5000 Dil</color>
 }
 
@@ -48162,6 +48210,11 @@ collect <color=fdb602>Farrell Carcer's SkinScraps</color> for <color=fdb602>Tint
 <color=00ff00>Senale: Mustang Armor</color>
 <color=00ff00>Bagi Warrior: Oxhorn Armor</color>
 <color=00ff00>Aloken: Canna Armor</color>
+<color=00ff00>Dragon Knight: Iszen Armor</color>
+<color=00ff00>Black Wizard: Frentinol Armor</color>
+<color=00ff00>Concerra: Echos Armor</color>
+<color=00ff00>Segeuriper: Orichalcum Armor</color>
+<color=00ff00>Half Bagi: Nasrijel Armor</color>
 <color=00ff00>5000 Dil</color>
 }
 
@@ -48508,6 +48561,11 @@ from the Mantises around the front yard of
 <color=00f000>Segnale: Atiranks Pants</color>
 <color=00f000>Bagi Warrior: Brabus Pants</color>
 <color=00f000>Aloken: Melt Pants</color>
+<color=00f000>Dragon Knight: Cortel Pants</color>
+<color=00f000>Black Wizard: Melton Pants</color>
+<color=00f000>Concerra: Raison Pants</color>
+<color=00f000>Segeuriper: Umbra Pants</color>
+<color=00f000>Half Bagi: Mentiel Pants</color>
 }
 
 code 13
@@ -48819,6 +48877,11 @@ between the <color=fdb602>Deneb Village</color> and the nearby <color=fdb602>riv
 <color=00f000>Segnale: Atiranks Boots</color>
 <color=00f000>Bagi Warrior: Brabus Boots</color>
 <color=00f000>Aloken: Melt Boots</color>
+<color=00f000>Dragon Knight: Cortel Boots</color>
+<color=00f000>Black Wizard: Melton Boots</color>
+<color=00f000>Concerra: Raison Boots</color>
+<color=00f000>Segeuriper: Umbra Boots</color>
+<color=00f000>Half Bagi: Mentiel Boots</color>
 }
 
 code 13
@@ -49107,7 +49170,7 @@ at the <color=fdb602>Hemming Campsite</color>.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Noire or Pounds.
+Speak with Pounds.
 
 <color=c1c1ff>Reward</color>
 <color=00f000>1,700 EXP</color>
@@ -49291,6 +49354,11 @@ everywhere on the <color=fdb602>Golden Plain</color>.
 <color=00f000>Segnale: Atiranks Armor</color>
 <color=00f000>Bagi Warrior: Brabus Armor</color>
 <color=00f000>Aloken: Melt Armor</color>
+<color=00f000>Dragon Knight: Cortel Armor</color>
+<color=00f000>Black Wizard: Melton Armor</color>
+<color=00f000>Concerra: Raison Armor</color>
+<color=00f000>Segeuriper: Umbra Armor</color>
+<color=00f000>Half Bagi: Mentiel Armor</color>
 }
 
 code 13
@@ -49727,6 +49795,11 @@ You can find the enemy on the <color=fdb602>Logging Camp in </color>
 <color=00f000>Segnale: Atiranks Gloves +1</color>
 <color=00f000>Bagi Warrior: Brabus Gloves +1</color>
 <color=00f000>Aloken: Melt Gloves +1</color>
+<color=00f000>Dragon Knight: Cortel Gloves +1</color>
+<color=00f000>Black Wizard: Melton Gloves +1</color>
+<color=00f000>Concerra: Raison Gloves +1</color>
+<color=00f000>Segeuriper: Umbra Gloves +1</color>
+<color=00f000>Half Bagi: Mentiel Gloves +1</color>
 }
 
 code 13
@@ -50054,6 +50127,11 @@ and then report to <color=fdb602>Hemming</color>.
 <color=00f000>Segnale: Atiranks Helmet</color>
 <color=00f000>Bagi Warrior: Brabus Helmet</color>
 <color=00f000>Aloken: Melt Helmet</color>
+<color=00f000>Dragon Knight: Cortel Helmet</color>
+<color=00f000>Black Wizard: Melton Helmet</color>
+<color=00f000>Concerra: Raison Helmet</color>
+<color=00f000>Segeuriper: Umbra Helmet</color>
+<color=00f000>Half Bagi: Mentiel Helmet</color>
 }
 
 code 13
@@ -50208,6 +50286,11 @@ inside the <color=fdb602>Barren Canyon</color>.
 <color=00f000>Segnale: Tufaiothon +2 <1 Socket></color>
 <color=00f000>Bagi Warrior: Ogre Knuckle +2 <1 Socket></color>
 <color=00f000>Aloken: Canoyenne Pulver +2 <1 Socket></color>
+<color=00f000>Dragon Knight: Judgement Hammer +2 <1 Socket></color>
+<color=00f000>Black Wizard: Kerial +2 <1 Socket></color>
+<color=00f000>Concerra: Steel Wind +2 <1 Socket></color>
+<color=00f000>Segeuriper: Bronze Scythe +2 <1 Socket></color>
+<color=00f000>Half Bagi: Bilrium +2 <1 Socket></color>
 }
 
 code 13
@@ -51254,7 +51337,7 @@ Please deliver Frozen Lakeside Keeper Parak's
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Varula or Parak.
+Speak with Varula.
 
 <color=c1c1ff>Reward</color>
 <color=00f000>17,500 EXP</color>
@@ -51571,7 +51654,7 @@ Varula's request in regards to Guiness and
 Sheepskin.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Varula or Cooper.
+Speak with Cooper.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>17,500 EXP</color>
@@ -51714,7 +51797,7 @@ Please deliver Crespo Merchant <color=fdb602>Cooper's</color>
 in the <color=fdb602>Retreat of Depavity</color>.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Guiness or Cooper.
+Speak with Guiness.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>17,500 EXP</color>
@@ -52384,7 +52467,7 @@ Please send Gorraine's encouraging message to
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Gorraine or Helmut.
+Speak with Helmut.
 
 <color=c1c1ff>Reward</color>
 <color=00f000>17,500 EXP</color>
@@ -52664,7 +52747,7 @@ Let's go to <color=fdb602>Maximus</color> for more information.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Karin or Maximus.
+Speak with Maximus.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>25 EXP</color>
@@ -52854,6 +52937,11 @@ Speak with Fionelle.
 <color=00ff00>Segnale: Rose Pants</color>
 <color=00ff00>Bagi Warrior: Spine Pants</color>
 <color=00ff00>Aloken: Meltiria Pants</color>   <font=4> </font>
+<color=00ff00>Dragon Knight: Cortel Pants</color>   <font=4> </font>
+<color=00ff00>Black Wizard: Melton Pants</color>   <font=4> </font>
+<color=00ff00>Concerra: Raison Pants</color>   <font=4> </font>
+<color=00ff00>Segeuriper: Umbra Pants</color>   <font=4> </font>
+<color=00ff00>Half Bagi: Mentiel Pants</color>   <font=4> </font>
 }
 
 code 13
@@ -53215,6 +53303,11 @@ around the <color=fdb602>Marblai Fortress and Deneb River</color>.
 <color=00ff00>Segnale: Rose Armor</color>
 <color=00ff00>Bagi Warrior: Spine Armor</color>
 <color=00ff00>Aloken: Meltiria Armor</color>
+<color=00ff00>Dragon Knight: Cortel Armor</color>
+<color=00ff00>Black Wizard: Melton Armor</color>
+<color=00ff00>Concerra: Raison Armor</color>
+<color=00ff00>Segeuriper: Umbra Armor</color>
+<color=00ff00>Half Bagi: Mentiel Armor</color>
 }
 
 code 13
@@ -53383,7 +53476,7 @@ at the <color=fdb602>Tower of Guard</color><color=ffffff> north of Marblai Fortr
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Fionelle or Fredric.
+Speak with Fredric.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>100 EXP</color>
@@ -53737,6 +53830,11 @@ into </font> <font=4>demons.</font>
 <color=00ff00><font=4>Segnale - Galbaria (1 Socket)</color></font>
 <color=00ff00><font=4>Bagi Warrior - Cestus (1 Socket)</color></font>
 <color=00ff00><font=4>Aloken - Soliderity (1 Socket)</color></font>
+<color=00ff00><font=4>Dragon Knight - Crusher</color></font>
+<color=00ff00><font=4>Black Wizard - Marmon</color></font>
+<color=00ff00><font=4>Concerra - Dual Blades</color></font>
+<color=00ff00><font=4>Segeuriper - Scythe</color></font>
+<color=00ff00><font=4>Half Bagi - Keltis</color></font>
 }
 
 code 13
@@ -54179,6 +54277,11 @@ Heaven.</font> <font=4>Let's liberate <color=fdb602>10 Lost Soul Knights</color>
 <color=00ff00><font=4>Segnale: Kerev +1 (+1 Socket)</color></font>
 <color=00ff00><font=4>Bagi Warrior: Slugger +1 (+1 Socket)</color></font>
 <color=00ff00><font=4>Aloken: Glave +1 (+1 Socket)</color></font>
+<color=00ff00><font=4>Dragon Knight: Judgement Hammer +1</color></font>
+<color=00ff00><font=4>Black Wizard: Kerial +1</color></font>
+<color=00ff00><font=4>Concerra: Steel Wind +1</color></font>
+<color=00ff00><font=4>Segeuriper: Bronze Scythe +1</color></font>
+<color=00ff00><font=4>Half Bagi: Bilrium +1</color></font>
 }
 
 code 13
@@ -55631,6 +55734,11 @@ in the Room of Curruption.
 <color=00ff00>Segnale: Noblesse Gloves +1</color>
 <color=00ff00>Bagi Warrior: Lumen Gloves +1</color>
 <color=00ff00>Aloken: Chaprin Gloves +1</color>
+<color=00ff00>Dragon Knight: Morta Gloves +1</color>
+<color=00ff00>Black Wizard: Benilreki Gloves +1</color>
+<color=00ff00>Concerra: Agril Gloves +1</color>
+<color=00ff00>Segeuriper: Cordis Gloves +1</color>
+<color=00ff00>Half Bagi: Enjadzon Gloves +1</color>
 }
 
 code 13
@@ -55917,6 +56025,11 @@ from Kiana in the Room of Cry.
 <color=00ff00>Segnale: Noblesse Armor +1</color>
 <color=00ff00>Bagi Warrior: Lumen Armor +1</color>
 <color=00ff00>Aloken: Chaprin Armor +1</color>
+<color=00ff00>Dragon Knight: Iszen Armor +1</color>
+<color=00ff00>Black Wizard: Frentinol Armor +1</color>
+<color=00ff00>Concerra: Echos Armor +1</color>
+<color=00ff00>Segeuriper: Orichalcum Armor +1</color>
+<color=00ff00>Half Bagi: Nasrijel Armor +1</color>
 }
 
 code 13
@@ -56379,6 +56492,11 @@ Monarch of the Dead
 <color=00ff00>Segnale: Tucana</color>
 <color=00ff00>Bagi Warrior: Typhoon</color>
 <color=00ff00>Aloken: Muncgerret</color>
+<color=00ff00>Dragon Knight: Titan Hammer</color>
+<color=00ff00>Black Wizard: Muhlen</color>
+<color=00ff00>Concerra: Falcon Wing</color>
+<color=00ff00>Segeuriper: Grass Cutter</color>
+<color=00ff00>Half Bagi: Tabarzin</color>
 }
 
 code 13
@@ -58240,6 +58358,11 @@ King <color=fdb602>Davich</color> in the Room of Sacrifice.
 <color=00ff00>Segnale: Karpa</color>
 <color=00ff00>Bagi Warrior: Lion Fang</color>
 <color=00ff00>Aloken: Ancient Javelin</color>
+<color=00ff00>Dragon Knight: Titan Hammer</color>
+<color=00ff00>Black Wizard: Muhlen</color>
+<color=00ff00>Concerra: Falcon Wing</color>
+<color=00ff00>Segeuriper: Grass Cutter</color>
+<color=00ff00>Half Bagi: Tabarzin</color>
 }
 
 code 13
@@ -58650,6 +58773,11 @@ You can find Menaks at the Entrance to the two Canals.
 <color=00ff00>Segnale: Noblesse Helmet +1</color>
 <color=00ff00>Bagi Warrior: Lumen Helmet +1</color>
 <color=00ff00>Aloken: Chaprin Helmet +1</color>
+<color=00ff00>Dragon Knight: Iszen Helmet +1</color>
+<color=00ff00>Black Wizard: Frentinol Helmet +1</color>
+<color=00ff00>Concerra: Echos Helmet +1</color>
+<color=00ff00>Segeuriper: Orichalcum Helmet +1</color>
+<color=00ff00>Half Bagi: Nasrijel Helmet +1</color>
 }
 
 code 13
@@ -58766,7 +58894,7 @@ to <color=fdb602>Aaron </color>who hides on the left side of the
 Room of Corruption in the Den of Norak
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Manthalena or Aaron.
+Speak with Aaron.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>15,000 EXP</color>
@@ -58909,6 +59037,11 @@ roaming below the Room of Curruption.
 <color=00ff00>Segnale: Noblesse Boots</color>
 <color=00ff00>Bagi Warrior: Lumen Boots</color>
 <color=00ff00>Aloken: Chaprin Boots</color>
+<color=00ff00>Dragon Knight: Morta Boots</color>
+<color=00ff00>Black Wizard: Benilreki Boots</color>
+<color=00ff00>Concerra: Agril Boots</color>
+<color=00ff00>Segeuriper: Cordis Boots</color>
+<color=00ff00>Half Bagi: Enjadzon Boots</color>
 }
 
 code 13
@@ -59054,7 +59187,7 @@ the merchant in the Room of Prayer.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Aaron or Laena.
+Speak with Laena.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>15,000 EXP</color>
@@ -59545,7 +59678,7 @@ Finding the Frozen Camp
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Wilde or Alo.
+Speak with Wilde.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>15,000 EXP</color>
@@ -60213,7 +60346,7 @@ to terrorize the Catastrophs has succeeded.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Wilde or Lennon or Bartis.
+Speak with Lennon.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>10,000 DIL</color>
@@ -61080,7 +61213,8 @@ Cenkarof Hill.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Reina or Joshua or Neil or Jansen.
+Deliver vials to Neil and Jansen, then
+report to Commander Joshua.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>59,800 EXP</color>
@@ -61463,7 +61597,7 @@ the Lake Camp.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Jansen or Gellos.
+Speak with Gellos.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>19,500 EXP</color>
@@ -62522,7 +62656,7 @@ request supplies from <color=fdb602>Manthalena </color>in Den of Norak.
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Manthalena or Buravo Lander.
+Speak with Manthalena.
 
 <color=c1c1ff>Reward</color>
 <color=00ff00>20,000 EXP</color>
@@ -62958,7 +63092,7 @@ Please deliver <color=fdb602>Helmut's Letter</color> to <color=fdb602>Gorraine</
 in Crespo.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Gorraine or Helmut.
+Speak with Gorraine.
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>107,500 EXP</color>
@@ -63287,7 +63421,7 @@ who is between Ionill's Home and the Retreat of
 Depavity in <color=fdb602>Northwest Crespo</color>.
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Gorraine or Guiness.
+Speak with Guiness.
 
 <color=c1c1ff>Reward</color>
 <color=00f000>17,500 EXP</color>
@@ -63878,7 +64012,7 @@ You can move to Draco Desert via the <color=fdb602>portal</color> of
 
 
 <color=c1c1ff><font=4>Progress</color></font>
-Speak with Guiness or Hamon.
+Speak with Hamon.
 
 <color=c1c1ff>Reward</color>
 <color=00f000>17,500 EXP</color>
@@ -64517,6 +64651,11 @@ from <color=fdb602>Moths</color> around the <color=fdb602>Marblai Fortress</colo
 <color=00ff00>Segnale - Rose Boots, Rose Gloves</color>
 <color=00ff00>Bagi Warrior - Spine Boots and Spine Gloves</color>
 <color=00ff00>Aloken - Meltiria Boots and Meltiria Gloves</color>
+<color=00ff00>Dragon Knight - Cortel Boots, Cortel Gloves</color>
+<color=00ff00>Black Wizard - Melton Boots, Melton Gloves</color>
+<color=00ff00>Concerra - Raison Boots, Raison Gloves</color>
+<color=00ff00>Segeuriper - Umbra Boots, Umbra Gloves</color>
+<color=00ff00>Half Bagi - Mentiel Boots, Mentiel Gloves</color>
 }
 
 code 13
@@ -64711,6 +64850,11 @@ Feeble's Crest
 <color=00ff00>Segnale - Rose Helmet</color>
 <color=00ff00>Bagi Warrior - Spine Helmet</color>
 <color=00ff00>Aloken - Meltiria Helmet</color>
+<color=00ff00>Dragon Knight - Cortel Helmet</color>
+<color=00ff00>Black Wizard - Melton Helmet</color>
+<color=00ff00>Concerra - Raison Helmet</color>
+<color=00ff00>Segeuriper - Umbra Helmet</color>
+<color=00ff00>Half Bagi - Mentiel Helmet</color>
 }
 
 code 13
@@ -64911,6 +65055,11 @@ Corrupt Darkness
 <color=00ff00>Segnale : Rose Helmet</color>
 <color=00ff00>Bagi : Spine Helmet</color>
 <color=00ff00>Aloken : Meltiria Helmet</color>
+<color=00ff00>Dragon Knight : Cortel Helmet</color>
+<color=00ff00>Black Wizard : Melton Helmet</color>
+<color=00ff00>Concerra : Raison Helmet</color>
+<color=00ff00>Segeuriper : Umbra Helmet</color>
+<color=00ff00>Half Bagi : Mentiel Helmet</color>
 }
 
 code 13

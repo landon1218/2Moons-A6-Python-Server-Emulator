@@ -21,3 +21,8 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 0,GUARDING,0,monster\Noaes\Noaes_guard1.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,GUARDING,1,monster\Noaes\Noaes_guard2.anim,10,1,0.5,0,0,0,0,0,0,0,0
 0,GUARDING,2,monster\Noaes\Noaes_guard3.anim,10,1,0.5,0,0,0,0,0,0,0,0
+0,STAND,0,Monster\Noaes\Noaes_stand.anim,1,1,2,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\Noaes\Noaes_cstand.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\Noaes\Noaes_walk.anim,1,1,1,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\Noaes\Noaes_crun.anim,1,1,1,0,0,0,0,0,0,0,0
+0,DEAD,0,Monster\Noaes\Noaes_die.anim,4,1,2,0,0,0.1,1,0,0,0,0

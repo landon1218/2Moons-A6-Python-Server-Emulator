@@ -166,3 +166,4 @@ index,name,mesh,tpack,skel,anim,time,twoside,maxdiffuse,shadow,fog,transparent,u
 165,ws_wreck-small_02,Object\junk\ws_wreck-small_02.mesh,,,,0,1,,1,0,0,0,0,0,0,0,30,Object\junk\ws_wreck-small_02.mesh,,
 166,ws_wreck-small_03,Object\junk\ws_wreck-small_03.mesh,,,,0,1,,1,0,0,0,0,0,0,0,30,Object\junk\ws_wreck-small_03.mesh,,
 167,ws_wreck-small_04,Object\junk\ws_wreck-small_04.mesh,,,,0,1,,1,0,0,0,0,0,0,0,30,Object\junk\ws_wreck-small_04.mesh,,
+168,a_corpes_01_fc,Object\junk\a_corpes_01.mesh,Object\junk\a_corpes_01_fc.tpack,,,0,,,1,0,0,0,0,0,0,0,30,Object\junk\a_corpes_01.mesh,,0

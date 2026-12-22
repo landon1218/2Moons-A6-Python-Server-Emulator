@@ -185,15 +185,16 @@ CLEANSE = {7000006: (True, False), 7000007: (False, True), 7000008: (False, True
 
 # ---------- damage ----------
 def taken(x, dmg, ranged=False, pvp=False):
-    """Damage after A11's reductions: all damage, melee / far damage, monsters / players, defeat rate (armour that gives way)."""
+    """Damage after the reductions that come last: Decrease Damage, monsters' / players' tolerance, damage from near / from afar."""
     if dmg <= 0:
         return dmg
     tol = mod(x, "KNIGHT_SPECIAL_PC_TOLERANCE" if pvp else "KNIGHT_SPECIAL_MONSTER_TOLERANCE")
     if tol >= 100:
         return 0                                                 # "100% chance of blocking all damage"
-    cut = mod(x, "DAMAGERATE_DAMAGEHP_MUL") + tol + (mod(x, "RESIST_DISTANCE_RANGEDAMAGE") if ranged else mod(x, "RESIST_MELEE_ADD") + mod(x, "RESIST_DISTANCE_MELEEDAMAGE"))
-    cut += mod(x, "DEFENSE_DEFEATRATE_MUL")
-    return max(1, int(dmg * (100 - max(-100, min(90, cut))) / 100))
+    d = float(dmg)
+    for cut in (tol, mod(x, "DAMAGERATE_DAMAGEHP_MUL"), mod(x, "RESIST_DISTANCE_RANGEDAMAGE" if ranged else "RESIST_DISTANCE_MELEEDAMAGE")):
+        d *= (100 - max(-100, min(90, cut))) / 100.0
+    return max(1, int(d))
 
 
 def struck(world, src, x, dmg):
@@ -303,11 +304,6 @@ def force(m, ranged=False):
     """Factor on a monster's damage (Darkness, Curse of Weakness ..)."""
     v = mod(m, "RANGE_DAMAGE_RANGECAL_MUL") if ranged and mod(m, "RANGE_DAMAGE_RANGECAL_MUL") else mod(m, "DAMAGE_PHYSICAL_MUL") or mod(m, "DAMAGE_MAGICAL_MUL")
     return max(0.1, 1 + v / 100.0)
-
-
-def weakness(m, el):
-    """Extra share of elemental skill damage a lowered resistance lets through."""
-    return 1 - min(0, mod(m, "RESIST_%s_ADD" % el) + mod(m, "RESIST_ALL_ADD")) / 100.0 if el else 1.0
 
 
 # ---------- hiding (Invisible Shadow) ----------

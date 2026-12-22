@@ -121,6 +121,48 @@
 				fontIndex	2
 			</title>
 		</label>
+		<panel>
+			id			pan_cool_0
+			enable		true
+			visible		false
+			intersect	false
+			layer		50
+			rect		5 5 31 31
+			<image>
+				key		none
+				screen	common
+				index	1
+				color	c0010101
+			</image>
+		</panel>
+		<panel>
+			id			pan_cool_1
+			enable		true
+			visible		false
+			intersect	false
+			layer		50
+			rect		41 5 31 31
+			<image>
+				key		none
+				screen	common
+				index	1
+				color	c0010101
+			</image>
+		</panel>
+		<panel>
+			id			pan_cool_2
+			enable		true
+			visible		false
+			intersect	false
+			layer		50
+			rect		77 5 31 31
+			<image>
+				key		none
+				screen	common
+				index	1
+				color	c0010101
+			</image>
+		</panel>
 	</panel>
 	<panel>
 		id			panel_layer2

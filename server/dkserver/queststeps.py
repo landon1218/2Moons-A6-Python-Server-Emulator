@@ -138,7 +138,7 @@ def says(p, q, npc):
     for c in row(p, q, npc, 0) or ():
         if c[0] == "say":
             k, m = (c[1], c[2]) if len(c) > 2 else (q.idx, c[1]); t = QD.quests().get(k)
-            if t and m in t.dialog: return t, m
+            if t and t.has_text(m): return t, m
     return None
 
 
@@ -201,7 +201,7 @@ def leads(p, q, npc, to):
 
 # ---------------------------------------------------------------- doing
 def notice(p, q, n):
-    if n in q.dialog: p.send(0x50f0006, struct.pack("<HH", q.idx, n) + bytes(12))
+    if q.has_text(n): p.send(0x50f0006, struct.pack("<HH", q.idx, n) + bytes(12))
 
 
 def do(p, q, cmds, skip=()):
@@ -238,7 +238,7 @@ def do(p, q, cmds, skip=()):
             if to: p.release_dialog(); p.pass_gate(*to); return True
         elif c[0] == "say" and "say" not in skip:
             t, m = (Q.get(c[1]), c[2]) if len(c) > 2 else (q, c[1])
-            if not t or m not in t.dialog: continue
+            if not t or not t.has_text(m): continue
             over = True
             if t is not q and takes(t, getattr(p, "quest_npc", -1), QD.ACCEPT) and m == QD.OFFER: p.quest_open({"idx": p.quest_npc}, t.idx)      # the next quest, if it can be taken
             else: p.quest_say(t, m)

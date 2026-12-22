@@ -7,6 +7,16 @@ from . import pcdata
 log = logging.getLogger("login")
 
 
+MOST_CHARS = 6      # character_list_btn_0 - _5: the character window has no more
+
+
+def most_chars(cfg):
+    """config.json "max_chars_per_account", as many as the client can show"""
+    try: n = int(cfg.get("max_chars_per_account", cfg.get("max_chars", 5)))
+    except (TypeError, ValueError): n = 5
+    return max(1, min(MOST_CHARS, n))
+
+
 class LoginSession(Session):
     server_name = "login"
     HANDLERS = {0x3000000: "on_login", 0x3000004: "on_login", 0x3000005: "on_login",
@@ -63,14 +73,14 @@ class LoginSession(Session):
         log.info("pclist account %s -> %d chars", getattr(self, "account_id", 0), len(chars))
 
     async def on_create(self, p, f8):
-        """0x3020000: +0x10 name char[25], +0x29 u8 start Location_Index (arrange/location.csv), +0x2a u8 class -> 0x3020001 (+0x10 i32 result, <0 = error)"""
+        """0x3020000: +0x10 name char[25], +0x29 u8 start town (its map: 0 Braiken, 7 Loa), +0x2a u8 class -> 0x3020001 (+0x10 i32 result, <0 = error)"""
         name, start, cls = cstr(p[0:25]), p[25], p[26]
         acc = getattr(self, "account_id", 0)
         chars = self.server.db.chars(acc)
         err = 0
         if not acc: err = -1
         elif cls not in pcdata.tables().classes: err = -1      # the columns of pc/pcclass.csv
-        elif len(chars) >= self.server.cfg.get("max_chars", 5): err = -3
+        elif len(chars) >= most_chars(self.server.cfg): err = -3
         elif not (2 <= len(name) <= 16) or not all(c.isalnum() for c in name): err = -2
         else:
             slot = min(set(range(8)) - {c["slot"] for c in chars})

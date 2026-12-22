@@ -229,6 +229,12 @@ reward you.
 <color=00ff00>Vicious Summoner: Pyramid</color>
 <color=00ff00>Segnale: Pyramid</color>
 <color=00ff00>Bagi Warrior: Rhombus</color>
+<color=00ff00>Aloken: Rhombus</color>
+<color=00ff00>Dragon Knight: Rhombus</color>
+<color=00ff00>Black Wizard: Pyramid</color>
+<color=00ff00>Concerra: Pyramid</color>
+<color=00ff00>Segeuriper: Pyramid</color>
+<color=00ff00>Half Bagi: Rhombus</color>
 }
 
 code 13
@@ -2212,6 +2218,12 @@ Kill <color=fdb602>10 Frozen Giants</color> that are trying to come through the
 <color=00ff00>Vicious Summoner: Harpas </color>
 <color=00ff00>Segnale: Formalhoute</color>
 <color=00ff00>Bagi Warrior: Taurus</color>
+<color=00ff00>Aloken: Roar Cuisine</color>
+<color=00ff00>Dragon Knight: Crawler Hammer</color>
+<color=00ff00>Black Wizard: Hiamos</color>
+<color=00ff00>Concerra: Steel Glass</color>
+<color=00ff00>Segeuriper: Shadow Splitter</color>
+<color=00ff00>Half Bagi: Talwar</color>
 }
 
 code 13
@@ -2404,6 +2416,12 @@ Kill 10 <color=fdb602>Fallen Bishops</color> in <color=fdb602>Castor Cave</color
 <color=00ff00>Vicious Summoner: Illujankas Helmet </color>
 <color=00ff00>Segnale: Ore Helmet</color>
 <color=00ff00>Bagi Warrior: Manitu Helmet</color>
+<color=00ff00>Aloken: Himmel Helmet</color>
+<color=00ff00>Dragon Knight: Morta Helmet</color>
+<color=00ff00>Black Wizard: Benilreki Helmet</color>
+<color=00ff00>Concerra: Agril Helmet</color>
+<color=00ff00>Segeuriper: Cordis Helmet</color>
+<color=00ff00>Half Bagi: Enjadzon Helmet</color>
 }
 
 code 13
@@ -2558,6 +2576,12 @@ them eternal rest.
 <color=00ff00>Vicious Summoner: Vigorous Necklet</color>
 <color=00ff00>Segnale: Vigorous Necklet</color>
 <color=00ff00>Bagi Warrior: Soul Libier</color>
+<color=00ff00>Aloken: Soul Libier</color>
+<color=00ff00>Dragon Knight: Soul Libier</color>
+<color=00ff00>Black Wizard: Vigorous Necklet</color>
+<color=00ff00>Concerra: Vigorous Necklet</color>
+<color=00ff00>Segeuriper: Vigorous Necklet</color>
+<color=00ff00>Half Bagi: Soul Libier</color>
 }
 
 code 13
@@ -2728,6 +2752,12 @@ and <color=fdb602>15 Lasputin Knights</color>.
 <color=00ff00>Vicious Summoner: Neperius</color>
 <color=00ff00>Segnale: Serpens</color>
 <color=00ff00>Bagi Warrior: Phobia</color>
+<color=00ff00>Aloken: Pierce Rain</color>
+<color=00ff00>Dragon Knight: Magnum Shock</color>
+<color=00ff00>Black Wizard: Bendlen</color>
+<color=00ff00>Concerra: Flame Sickle</color>
+<color=00ff00>Segeuriper: Golden Scythe</color>
+<color=00ff00>Half Bagi: Verdis</color>
 }
 
 code 13
@@ -2941,6 +2971,12 @@ Kill <color=fdb602>15 Succubi</color> and <color=fdb602>15 Lasputin Knights</col
 <color=00ff00>Vicious Summoner: Phoenix Armor</color>
 <color=00ff00>Segnale:Lumier Armor</color>
 <color=00ff00>Bagi Warrior: Bagi Warrior: Leo Armor</color>
+<color=00ff00>Aloken: Opana Armor</color>
+<color=00ff00>Dragon Knight: Sizen Armor</color>
+<color=00ff00>Black Wizard: Ekun Armor</color>
+<color=00ff00>Concerra: Geophile Armor</color>
+<color=00ff00>Segeuriper: Anis Armor</color>
+<color=00ff00>Half Bagi: Juriel Armor</color>
 }
 
 code 13

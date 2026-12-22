@@ -1,0 +1,898 @@
+<window>
+name questassist
+enable true
+visible true
+layer 100
+rect 0 0 190 120
+titlerect 0 0 190 20
+<button>
+id btn_redo
+enable true
+visible false
+layer 1
+rect 0 0 30 30
+<image>
+key none
+screen newquest
+index 9
+</image>
+<image>
+key over
+screen newquest
+index 10
+</image>
+<image>
+key down
+screen newquest
+index 11
+</image>
+</button>
+<panel>
+id pan_body
+enable true
+visible true
+layer 1
+rect 0 0 190 120
+<image>
+key none
+screen newquest
+index 5
+</image>
+<label>
+id lbl_tagtitle
+enable true
+visible true
+layer 10
+align center
+rect 0 4 190 14
+<title>
+color ffffffff
+fontIndex 4
+</title>
+</label>
+<button>
+id btn_minimize
+enable true
+visible true
+layer 100
+rect 172 5 13 13
+<image>
+key none
+screen etc_01
+index 3
+</image>
+<image>
+key over
+screen etc_01
+index 4
+</image>
+<image>
+key down
+screen etc_01
+index 5
+</image>
+</button>
+<button>
+id btn_cancel0
+enable true
+visible false
+layer 120
+rect 4 24 13 13
+<image>
+key none
+screen newquest
+index 6
+</image>
+<image>
+key over
+screen newquest
+index 7
+</image>
+<image>
+key down
+screen newquest
+index 8
+</image>
+</button>
+<button>
+id btn_quest0
+enable true
+visible false
+layer 110
+type 0
+sound 0
+rect 18 24 168 14
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 28FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 40FFC860
+</image>
+</button>
+<button>
+id btn_cancel1
+enable true
+visible false
+layer 120
+rect 4 24 13 13
+<image>
+key none
+screen newquest
+index 6
+</image>
+<image>
+key over
+screen newquest
+index 7
+</image>
+<image>
+key down
+screen newquest
+index 8
+</image>
+</button>
+<button>
+id btn_quest1
+enable true
+visible false
+layer 110
+type 0
+sound 0
+rect 18 24 168 14
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 28FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 40FFC860
+</image>
+</button>
+<button>
+id btn_cancel2
+enable true
+visible false
+layer 120
+rect 4 24 13 13
+<image>
+key none
+screen newquest
+index 6
+</image>
+<image>
+key over
+screen newquest
+index 7
+</image>
+<image>
+key down
+screen newquest
+index 8
+</image>
+</button>
+<button>
+id btn_quest2
+enable true
+visible false
+layer 110
+type 0
+sound 0
+rect 18 24 168 14
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 28FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 40FFC860
+</image>
+</button>
+<button>
+id btn_cancel3
+enable true
+visible false
+layer 120
+rect 4 24 13 13
+<image>
+key none
+screen newquest
+index 6
+</image>
+<image>
+key over
+screen newquest
+index 7
+</image>
+<image>
+key down
+screen newquest
+index 8
+</image>
+</button>
+<button>
+id btn_quest3
+enable true
+visible false
+layer 110
+type 0
+sound 0
+rect 18 24 168 14
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 28FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 40FFC860
+</image>
+</button>
+<button>
+id btn_cancel4
+enable true
+visible false
+layer 120
+rect 4 24 13 13
+<image>
+key none
+screen newquest
+index 6
+</image>
+<image>
+key over
+screen newquest
+index 7
+</image>
+<image>
+key down
+screen newquest
+index 8
+</image>
+</button>
+<button>
+id btn_quest4
+enable true
+visible false
+layer 110
+type 0
+sound 0
+rect 18 24 168 14
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 28FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 40FFC860
+</image>
+</button>
+<button>
+id btn_cancel5
+enable true
+visible false
+layer 120
+rect 4 24 13 13
+<image>
+key none
+screen newquest
+index 6
+</image>
+<image>
+key over
+screen newquest
+index 7
+</image>
+<image>
+key down
+screen newquest
+index 8
+</image>
+</button>
+<button>
+id btn_quest5
+enable true
+visible false
+layer 110
+type 0
+sound 0
+rect 18 24 168 14
+<image>
+key none
+screen chat
+index 1
+color 00FFFFFF
+</image>
+<image>
+key over
+screen chat
+index 1
+color 28FFC860
+</image>
+<image>
+key down
+screen chat
+index 1
+color 40FFC860
+</image>
+</button>
+<label>
+id lbl_line00
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line01
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line02
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line03
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line04
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line05
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line06
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line07
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line08
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line09
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line10
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line11
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line12
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line13
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line14
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line15
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line16
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line17
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line18
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line19
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line20
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line21
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line22
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line23
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line24
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line25
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line26
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line27
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line28
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line29
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line30
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line31
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line32
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line33
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line34
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line35
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line36
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line37
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line38
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line39
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line40
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line41
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line42
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line43
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line44
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line45
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line46
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+<label>
+id lbl_line47
+enable true
+visible false
+layer 60
+rect 20 24 164 14
+<title>
+color ffffffff
+fontIndex 2
+</title>
+</label>
+</panel>
+</window>

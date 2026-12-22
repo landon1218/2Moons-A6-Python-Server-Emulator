@@ -1485,6 +1485,12 @@ Castor Cave is in <color=fdb602>North Morte</color>.
 <color=00ff00>Vicious Summoner: Nobleocre Boots</color>
 <color=00ff00>Segnale: Mustang Boots</color>
 <color=00ff00>Bagi Warrior: Oxhorn Boots</color>
+<color=00ff00>Aloken: Canna Boots</color>
+<color=00ff00>Dragon Knight: Iszen Boots</color>
+<color=00ff00>Black Wizard: Frentinol Boots</color>
+<color=00ff00>Concerra: Echos Boots</color>
+<color=00ff00>Segeuriper: Orichalcum Boots</color>
+<color=00ff00>Half Bagi: Nasrijel Boots</color>
 
 
 <color=00ff00>Extra Rewards: 900 DIL</color>
@@ -3515,6 +3521,12 @@ Take the <color=fdb602>Heart of Eternity </color>you've received from
 <color=00ff00>Vicious Summoner: Schuma Boots</color>
 <color=00ff00>Segnale: Etranger Boots</color>
 <color=00ff00>Bagi Warrior: Chuck Boots</color>
+<color=00ff00>Aloken: Carimto Boots</color>
+<color=00ff00>Dragon Knight: Morta Boots</color>
+<color=00ff00>Black Wizard: Benilreki Boots</color>
+<color=00ff00>Concerra: Agril Boots</color>
+<color=00ff00>Segeuriper: Cordis Boots</color>
+<color=00ff00>Half Bagi: Enjadzon Boots</color>
 
 <color=00ff00>Rewards: 2000 DIL</color>
 }
@@ -4009,6 +4021,11 @@ code 20001
 What the hell is your problem?
 }
 
+code 10020
+{
+Very well. Return when you are ready to help.
+}
+
 </cate>
 
 <cate> 142
@@ -4051,6 +4068,12 @@ Go to <color=fdb602>Sonia </color>and ask why she's given Poison.
 <color=00ff00>Vicious Summoner: Calicarash</color>
 <color=00ff00>Segnale: Shamour</color>
 <color=00ff00>Bagi Warrior: Mach Punch</color>
+<color=00ff00>Aloken: Pathnir</color>
+<color=00ff00>Dragon Knight: Mega Blunt</color>
+<color=00ff00>Black Wizard: Sertine</color>
+<color=00ff00>Concerra: Windmill</color>
+<color=00ff00>Segeuriper: Back Breaker</color>
+<color=00ff00>Half Bagi: Tabar</color>
 
 <color=00ff00>Exp.</color>
 }
@@ -4169,6 +4192,11 @@ code 20011
 Uh... What can I say? Thank you.
 }
 
+code 10020
+{
+Come back if you change your mind.
+}
+
 </cate>
 
 <cate> 150
@@ -4242,6 +4270,12 @@ Give the <color=fdb602>Marrowtar </color>from <color=fdb602>Sonia</color> to  <c
 <color=00ff00>Vicious Summoner: Nobleocre Glove</color>
 <color=00ff00>Segnale: Mustang Glove</color>
 <color=00ff00>Bagi Warrior: Oxhorn Glove</color>
+<color=00ff00>Aloken: Canna Glove</color>
+<color=00ff00>Dragon Knight: Iszen Gloves</color>
+<color=00ff00>Black Wizard: Frentinol Gloves</color>
+<color=00ff00>Concerra: Echos Gloves</color>
+<color=00ff00>Segeuriper: Orichalcum Gloves</color>
+<color=00ff00>Half Bagi: Nasrijel Gloves</color>
 
 <color=00ff00>Additional Rewards: 1500 DIL</color>
 }
@@ -4368,6 +4402,11 @@ darkness.
 code 20001
 {
 Oooo-kay, then.
+}
+
+code 10020
+{
+Very well. Come back when you are ready.
 }
 
 </cate>

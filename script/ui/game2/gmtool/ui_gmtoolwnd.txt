@@ -141,7 +141,7 @@
 	<button>
 		id			btn_view
 		enable		true
-		visible		true
+		visible		false
 		layer		100
 		rect		200 0 100 15
 		<image>

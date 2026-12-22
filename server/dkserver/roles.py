@@ -24,7 +24,7 @@ ALL_TAGS = tuple(r[1] for r in ROLES.values()) + ("[DEKARON]",)
 # Minimum level per command (aliases share an entry).  Commands not listed need GM (3).
 VGM_CMDS = {"help", "where", "who", "go", "tp", "npc", "maps", "mob", "items", "heal", "save",
             "kick", "mute", "unmute", "goto"}
-OPR_CMDS = {"ban", "unban", "summon", "notice"}
+OPR_CMDS = {"ban", "unban", "summon", "notice", "announce"}
 DEV_ONLY = {"rate", "learnall", "variant", "shadowakris", "hurt", "die", "resync"}
 
 

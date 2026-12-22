@@ -376,7 +376,7 @@ Scythe
 
 code 935
 {
-Wings
+Lv10 Wings
 }
 
 code 1100
@@ -477,6 +477,271 @@ Supply
 code 1903
 {
 Weapon
+}
+
+code 936
+{
+Lv102
+}
+
+code 937
+{
+New Armors
+}
+
+code 1120
+{
+Protection
+}
+
+code 1121
+{
+Destruct
+}
+
+code 1122
+{
+Dual
+}
+
+code 1123
+{
+Mastery
+}
+
+code 1124
+{
+Trans-Up
+}
+
+code 1125
+{
+Archer
+}
+
+code 1126
+{
+Combat
+}
+
+code 1127
+{
+Support
+}
+
+code 1128
+{
+Trans-Up
+}
+
+code 1130
+{
+Passive
+}
+
+code 1131
+{
+Fire
+}
+
+code 1132
+{
+Ice
+}
+
+code 1133
+{
+Lightning
+}
+
+code 1134
+{
+Trans-Up
+}
+
+code 1135
+{
+Support
+}
+
+code 1136
+{
+Twinblade
+}
+
+code 1137
+{
+Staff
+}
+
+code 1138
+{
+Pets
+}
+
+code 1139
+{
+Trans-Up
+}
+
+code 1140
+{
+Heal
+}
+
+code 1141
+{
+Curse
+}
+
+code 1142
+{
+Blood
+}
+
+code 1143
+{
+Trans-Up
+}
+
+code 1145
+{
+Spirit
+}
+
+code 1146
+{
+Martial Arts
+}
+
+code 1147
+{
+Trans-Up
+}
+
+code 1150
+{
+Spear
+}
+
+code 1151
+{
+Guardarm
+}
+
+code 1152
+{
+Spell
+}
+
+code 1153
+{
+Trans-Up
+}
+
+code 1155
+{
+Force
+}
+
+code 1156
+{
+Egis
+}
+
+code 1157
+{
+Inat
+}
+
+code 1158
+{
+Trans-Up
+}
+
+code 1165
+{
+Energy
+}
+
+code 1166
+{
+Destruction
+}
+
+code 1167
+{
+Pain
+}
+
+code 1168
+{
+Trans-Up
+}
+
+code 1170
+{
+Rule
+}
+
+code 1171
+{
+Shadow
+}
+
+code 1172
+{
+Transform
+}
+
+code 1173
+{
+Summon
+}
+
+code 1174
+{
+Trans-Up
+}
+
+code 1175
+{
+Heal
+}
+
+code 1176
+{
+Curse
+}
+
+code 1177
+{
+Scythe
+}
+
+code 1178
+{
+Trans-Up
+}
+
+code 1180
+{
+Falchion
+}
+
+code 1181
+{
+Katar
+}
+
+code 1182
+{
+Fury
+}
+
+code 1183
+{
+Trans-Up
 }
 
 </cate>

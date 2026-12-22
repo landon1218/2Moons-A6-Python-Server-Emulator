@@ -4,10 +4,10 @@ Skeleton,Monster\Artichoke_J.skel,,,,,,,,,,,,,
 
 Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timing,Split,Timing2,Freeze,Effect,CancelTime
 0,STAND,0,Monster\Artichoke_J\Artichoke_J_stand.anim,4,1,4,0,0,0,0,0,0,0,0
-0,STAND,1,,4,1,0,0,0,0,0,0,0,0,0
+0,STAND,1,Monster\Artichoke_J\Artichoke_J_stand.anim,4,1,4,0,0,0,0,0,0,0,0
 0,REVIVE,0,,0,1,0,0,0,0,0,0,0,0,0
-0,MOVE,0,,4,1,0,0,0,0,0,0,0,0,0
-0,MOVE,1,,4,1,0,0,0,0,0,0,0,0,0
+0,MOVE,0,Monster\Artichoke_J\Artichoke_J_stand.anim,4,1,4,0,0,0,0,0,0,0,0
+0,MOVE,1,Monster\Artichoke_J\Artichoke_J_stand.anim,4,1,4,0,0,0,0,0,0,0,0
 0,ATTACK,4,Monster\Artichoke_J\Artichoke_J_att1.anim,4,1,2,0,0,0.6,0,1,0,1189,0
 0,BLOCKING,0,,10,1,0,0,0,0,0,0,0,0,0
 0,BLOCKED,0,,10,1,0,0,0,0,0,0,0,0,0

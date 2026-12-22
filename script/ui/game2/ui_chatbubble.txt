@@ -37,7 +37,7 @@
 		visible		true
 		layer		100
 		rect		4 4 10 10
-		lineheight	16
+		lineheight	19
 		margin		0 0
 		fonttype	2
 		color		FFFFFFFF
@@ -49,7 +49,7 @@
 			layer		1
 			intersect	false
 			position	left bottom
-			rect		0 -24 24 24
+			rect		0 -29 24 24
 		</panel>		
 	</textbox>	
 </window>

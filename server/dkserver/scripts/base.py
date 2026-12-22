@@ -14,6 +14,6 @@ class Script:
     def _nothing(self, *a): return 0
 
     on_create = on_map_move = on_timer = on_get_item = on_kill_monster = on_destroy_brick = on_npc_click = on_npc_answer = on_end = on_mission_fail = on_kill_pc = on_kill_pc_by = _nothing
-    on_level_up = on_close_pc = on_call_event = on_use_and_delete_item = on_limit_item_end = on_suicidal_monster = on_end_pk = priv_84 = priv_88 = _nothing
+    on_level_up = on_close_pc = on_call_event = on_use_and_delete_item = on_limit_item_end = on_suicidal_monster = on_end_pk = on_delete_status = priv_84 = priv_88 = _nothing
 
     def can_enter(self, *a): return 1

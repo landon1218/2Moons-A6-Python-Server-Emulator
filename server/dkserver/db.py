@@ -24,6 +24,22 @@ class DB:
         create table if not exists guilds(id integer primary key autoincrement,
             name text unique collate nocase, data text);
         create table if not exists server_state(key text primary key, value text);
+        create table if not exists auction_listings(
+            id integer primary key autoincrement,
+            seller_id integer not null,
+            seller_name text not null,
+            price integer not null,
+            item_json text not null,
+            created_at real not null
+        );
+        create table if not exists auction_payouts(
+            id integer primary key autoincrement,
+            seller_id integer not null,
+            amount integer not null,
+            item_name text not null,
+            buyer_name text not null,
+            created_at real not null
+        );
         """)
         # Safe schema migration for account ban columns on existing DBs
         cols = {r[1] for r in self.c.execute("pragma table_info(accounts)").fetchall()}
@@ -244,3 +260,71 @@ class DB:
     def all_state(self):
         rows = self.c.execute("select key, value from server_state").fetchall()
         return {k: json.loads(v) for k, v in rows}
+
+    # ---------- global auction house persistence ----------
+    def ah_list(self, seller_id=None):
+        if seller_id is None:
+            rows = self.c.execute(
+                "select id, seller_id, seller_name, price, item_json, created_at from auction_listings order by id"
+            ).fetchall()
+        else:
+            rows = self.c.execute(
+                "select id, seller_id, seller_name, price, item_json, created_at from auction_listings where seller_id=? order by id",
+                (seller_id,),
+            ).fetchall()
+        return [
+            {"id": r[0], "seller_id": r[1], "seller_name": r[2], "price": r[3],
+             "item": json.loads(r[4]), "t": r[5]}
+            for r in rows
+        ]
+
+    def ah_get(self, listing_id):
+        r = self.c.execute(
+            "select id, seller_id, seller_name, price, item_json, created_at from auction_listings where id=?",
+            (listing_id,),
+        ).fetchone()
+        if not r:
+            return None
+        return {"id": r[0], "seller_id": r[1], "seller_name": r[2], "price": r[3],
+                "item": json.loads(r[4]), "t": r[5]}
+
+    def ah_add(self, seller_id, seller_name, price, item, created_at):
+        with self.lock:
+            cur = self.c.execute(
+                "insert into auction_listings(seller_id, seller_name, price, item_json, created_at) values(?,?,?,?,?)",
+                (int(seller_id), str(seller_name), int(price), json.dumps(item), float(created_at)),
+            )
+            self.c.commit()
+            return cur.lastrowid
+
+    def ah_add_many(self, rows):
+        """[(seller id, seller name, price, item, created at), ..] in one go"""
+        with self.lock:
+            self.c.executemany("insert into auction_listings(seller_id, seller_name, price, item_json, created_at) values(?,?,?,?,?)",
+                               [(int(s), str(n), int(p), json.dumps(it), float(t)) for s, n, p, it, t in rows])
+            self.c.commit()
+
+    def ah_remove(self, listing_id):
+        with self.lock:
+            cur = self.c.execute("delete from auction_listings where id=?", (int(listing_id),))
+            self.c.commit()
+            return cur.rowcount > 0
+
+    def ah_add_payout(self, seller_id, amount, item_name, buyer_name, created_at):
+        with self.lock:
+            self.c.execute(
+                "insert into auction_payouts(seller_id, amount, item_name, buyer_name, created_at) values(?,?,?,?,?)",
+                (int(seller_id), int(amount), str(item_name), str(buyer_name), float(created_at)),
+            )
+            self.c.commit()
+
+    def ah_take_payouts(self, seller_id):
+        with self.lock:
+            rows = self.c.execute(
+                "select id, amount, item_name, buyer_name, created_at from auction_payouts where seller_id=? order by id",
+                (int(seller_id),),
+            ).fetchall()
+            if rows:
+                self.c.execute("delete from auction_payouts where seller_id=?", (int(seller_id),))
+                self.c.commit()
+        return [{"id": r[0], "amount": r[1], "item_name": r[2], "buyer_name": r[3], "t": r[4]} for r in rows]

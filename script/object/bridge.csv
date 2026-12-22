@@ -85,3 +85,7 @@ index,name,mesh,tpack,skel,anim,time,twoside,maxdiffuse,shadow,fog,transparent,u
 83,sc_stair_big,Object\bridge\sc_stair_big.mesh,,,,0,,,1,0,0,0,0,0,0,1,30,Object\bridge\sc_stair_big.mesh,,0
 84,sc_stair_small,Object\bridge\sc_stair_small.mesh,,,,0,,,1,0,0,0,0,0,0,1,30,Object\bridge\sc_stair_small.mesh,,0
 85,ga_fishing_bridge,Object\Bridge\ga_fishing_bridge.mesh,,,,0,,,1,0,0,0,0,0,0,0,30,Object\Bridge\ga_fishing_bridge.mesh,,0
+86,mo_bridge_02_snow,Object\bridge\mo_bridge_02_snow.mesh,,,,0,1,,1,0,0,0,0,0,0,0,30,,,
+87,mo_bridge_03_snow,Object\bridge\mo_bridge_03_snow.mesh,,,,0,1,,1,0,0,0,0,0,0,0,30,,,
+88,mo_bridge_01_snow,Object\bridge\mo_bridge_01_snow.mesh,,,,0,1,,1,0,0,0,0,0,0,0,30,,,
+89,re_shrine-bridge_01_snow,Object\bridge\re_shrine-bridge_01_snow.mesh,,,,0,1,,1,0,0,0,0,0,0,0,30,,,

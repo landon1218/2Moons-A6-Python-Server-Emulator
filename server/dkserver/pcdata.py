@@ -64,11 +64,13 @@ def max_mp(cls, level, spr):
 
 
 def new_char(cls, start_loc=0):
-    """start_loc = Location_Index the client picked on the 'Select Start Area' dialog (create msg +0x29)."""
+    """start_loc = the town picked in the 'Select Start Area' window (create msg +0x29), as its map: 0 Braiken Castle, 7 Loa Castle.
+    Each town has three places in arrange/location.csv (Braiken 1-3, Loa 7-9; three further on is where the same people return to)."""
     t = tables(); c = t.classes[cls]
     loc_i, ret_i = t.start.get(cls, (1, 4))
-    if start_loc in t.locations:
-        loc_i, ret_i = start_loc, (start_loc + 3 if start_loc + 3 in t.locations else start_loc)
+    town = {0: 1, 7: 7}.get(start_loc)
+    if town and town + (loc_i - 1) % 3 + 3 in t.locations:
+        loc_i = town + (loc_i - 1) % 3; ret_i = loc_i + 3
     loc, ret = t.locations[loc_i], t.locations[ret_i]
     ch = dict(cls=cls, level=1, exp=0, money=0, store_money=0, storage_money=0,
               str=c["STR_DEF"], dex=c["DEX_DEF"], con=c["CON_DEF"], spr=c["SPR_DEF"],
@@ -186,6 +188,12 @@ def ensure_char(ch):
         ch["skills"].insert(0, [starter, 1])
         if not any(sl[1] == starter for sl in ch["skill_slots"]):
             ch["skill_slots"].append([0, starter])
+    if not ch.get("bar_low"):
+        # the skill bar's page 1 used to be its top row and is the lowest one now: a bar arranged from the bottom up keeps its look
+        ch["bar_low"] = 1
+        rows = {sl[0] // 10 for sl in ch["skill_slots"]}
+        if 2 in rows and 0 not in rows:
+            ch["skill_slots"] = [[(2 - p // 10) * 10 + p % 10, i] for p, i in ch["skill_slots"]]
     if not ch.get("starter_gear"):
         ch["starter_gear"] = 1
         ch.setdefault("suit", [])
@@ -292,11 +300,14 @@ def bag_flag(ch):
 # would pass it (a GM ".money" of 2e9 showed 0 in the bag while the server held 2e9 -> could still buy).
 # Values past 2^32 also made LoadInfo's struct.pack throw and cut off the character list.
 MAX_MONEY = 1000000000
+MAX_DCOIN = 1000000000
 
 
 def clamp_money(ch):
     for k in ("money", "store_money", "storage_money"):
         ch[k] = max(0, min(int(ch.get(k, 0) or 0), MAX_MONEY))
+    if "dcoin" in ch:
+        ch["dcoin"] = max(0, min(int(ch.get("dcoin", 0) or 0), MAX_DCOIN))
 
 
 def money_room(ch, n):

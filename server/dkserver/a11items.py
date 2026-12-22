@@ -77,12 +77,15 @@ def open_box(sess, e, it, with_key=False):
         sess.sys_msg("Your inventory is full: %s holds %d item(s)." % (it["name"], len(give)))
         return False
 
+    bought = I.norm(e[1]).get("ds")                               # a D-shop box: what it holds is D-shop ware too
+
     def hand_over():
         if key:
             sess.take_bag_item(key[1]["i"], 1)
         if b.get("need", 1) > 1:                                # the use itself took one
             sess.take_bag_item(it["idx"], b["need"] - 1)
         for g in give:
+            if bought and I.table().get(g["i"]).get("exprate"): g["ds"] = 1
             sess.give_item(g)
         sess.sys_msg("%s: %s." % (it["name"], ", ".join(I.table().get(g["i"])["name"] for g in give[:6])))
         log.info("%s opened %s -> %s", sess.ch["name"], it["name"], [g["i"] for g in give])
@@ -133,5 +136,5 @@ def megaphone(sess, text):
     if not getattr(sess, "megaphone", None):
         return False
     sess.megaphone = None
-    sess.server.announce_banner("%s: %s" % (sess.ch["name"], text))
+    sess.server.herald("{%s:} %s" % (sess.ch["name"], text.replace("{", "(").replace("}", ")")), "FFFFFF", "00E0FF")
     return True

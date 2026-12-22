@@ -2579,7 +2579,7 @@ or <color=fdb602>Judiana</color> the skill master in Loa Castle.
 
 <color=0080ff><font=4>TIP 2. <Level 10 Arrival Rewards></color></font>
 
-<color=fdb602>Magenta Candy (Increases in Attacking Power by+15 / 20°³)</color>
+<color=fdb602>Magenta Candy (Increases in Attacking Power by+15 / 20 pcs)</color>
 
 <color=ff0080>< If there is not enough space in your inventory, a reward item can </color>
 <color=ff0080>   be dropped in the field.> </color>
@@ -2595,7 +2595,7 @@ skill master in Loa Castle.
 
 <color=0080ff><font=4>TIP 2. <Level 10 Arrival Rewards></color></font>
 
-<color=fdb602>Magenta Candy (Increases in Attacking Power by+15 / 20°³)</color>
+<color=fdb602>Magenta Candy (Increases in Attacking Power by+15 / 20 pcs)</color>
 
 <color=ff0080>< If there is not enough space in your inventory, a reward item can </color>
 <color=ff0080>   be dropped in the field.> </color>
@@ -3273,7 +3273,7 @@ very talented...
 Okay, I will guide you to the transport ship. 
 Are you ready to move?
 
-<color=fdb602>< If you select ‘Transfer? the entire </color>
+<color=fdb602>< If you select 'Transfer' the entire </color>
 <color=fdb602>  expedition will automatically travel by warp </color>
 <color=fdb602>   to the inside of the transport ship.></color>
 }
