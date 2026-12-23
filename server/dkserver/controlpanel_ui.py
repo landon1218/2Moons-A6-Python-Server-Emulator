@@ -188,6 +188,30 @@ PANEL_HTML = r"""<!DOCTYPE html>
   .item-opt { padding: 6px 10px; cursor: pointer; display: flex; justify-content: space-between; font-size: 12px; border-bottom: 1px solid #161f2c; }
   .item-opt:hover { background: var(--bg-hover); }
 
+  /* Item viewer */
+  .modal-wide { max-width: 1000px; }
+  .iv { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(0, 420px); gap: 20px; align-items: start; }
+  .iv h4 { margin: 0 0 8px; font-size: 13px; }
+  .iv-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .iv-tabs button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  .iv-grid { display: grid; gap: 2px; background: var(--border); border: 1px solid var(--border); border-radius: 6px; padding: 2px; }
+  .iv-cell { background: var(--bg); aspect-ratio: 1; min-width: 0; }
+  .iv-item { height: 0; min-height: 100%; }
+  .iv-item {
+    position: relative; z-index: 1; min-width: 0; overflow: hidden; padding: 2px 3px; border-radius: 3px; cursor: pointer; text-align: left;
+    background: #1d2a3d; border: 1px solid #33465f; color: var(--text); font: inherit; font-size: 9px; line-height: 1.15; overflow-wrap: anywhere;
+  }
+  .iv-item:hover, .iv-item:focus-visible, .iv-item.sel { border-color: var(--accent); outline: none; }
+  .iv-item b { position: absolute; right: 2px; bottom: 1px; font-size: 10px; background: rgba(0,0,0,.7); padding: 0 3px; border-radius: 3px; }
+  .iv-worn { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .iv-worn td { padding: 5px 6px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .iv-worn tr { cursor: pointer; }
+  .iv-worn tr:hover td { background: var(--bg-hover); }
+  .iv-info { margin-top: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); font-size: 12px; min-height: 96px; }
+  .iv-info ul { margin: 6px 0 0; padding-left: 18px; }
+  .g-MAGIC { color: #7dc4ff; } .g-NOBLE { color: #c79bff; } .g-DIVIN { color: #ffd75e; }
+  @media (max-width: 820px) { .iv { grid-template-columns: minmax(0, 1fr); } }
+
   /* Toast */
   .toast {
     position: fixed; right: 20px; bottom: 20px; z-index: 200;
@@ -570,6 +594,22 @@ PANEL_HTML = r"""<!DOCTYPE html>
   </div>
 </div>
 
+<!-- ITEM VIEWER -->
+<div class="modal-bg" id="modal-items">
+  <div class="modal modal-wide">
+    <div class="modal-hd"><h3 id="iv-title">Items</h3>
+      <div class="row"><button class="btn btn-sm" onclick="openItems(iv.id)">Refresh</button><button class="btn btn-sm" onclick="closeModal('modal-items')">Close</button></div></div>
+    <div class="iv">
+      <div><h4>Equipment</h4><table class="iv-worn"><tbody id="iv-worn"></tbody></table></div>
+      <div>
+        <div class="iv-tabs" id="iv-tabs"></div>
+        <div class="iv-grid" id="iv-grid"></div>
+        <div class="iv-info" id="iv-info"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast"></div>
 
 <script>
@@ -846,6 +886,7 @@ function renderOverviewOnline() {
     <td class="mono">${fmtNum(c.money)}</td>
     <td class="row">
       <button class="btn btn-sm" onclick="openEdit(${c.id})">Edit</button>
+      <button class="btn btn-sm" onclick="openItems(${c.id})">Items</button>
       <button class="btn btn-sm btn-primary" onclick="openGrant(${c.id})">Give</button>
       <button class="btn btn-sm btn-ok" onclick="quickCharAction(${c.id},'heal')">Heal</button>
       <button class="btn btn-sm btn-danger" onclick="quickCharAction(${c.id},'kick')">Kick</button>
@@ -880,6 +921,7 @@ function renderChars() {
     <td class="mono">${c.map} (${c.x},${c.y})</td>
     <td class="row">
       <button class="btn btn-sm" onclick="openEdit(${c.id})">Edit</button>
+      <button class="btn btn-sm" onclick="openItems(${c.id})">Items</button>
       <button class="btn btn-sm btn-primary" onclick="openGrant(${c.id})">Give / Warp</button>
       ${c.online ? `<button class="btn btn-sm btn-danger" onclick="quickCharAction(${c.id},'kick')">Kick</button>` : ''}
     </td>
@@ -1127,6 +1169,48 @@ async function saveCharEdit() {
     toast('Character saved');
     await loadChars();
   } catch (e) { toast(e.message, 'err'); }
+}
+
+// ---------- ITEM VIEWER ----------
+let iv = null, ivTab = 'bag:0', ivList = [];
+const IV_BAGS = [['bag', 'Bag'], ['storage', 'Stash'], ['pet_bag', 'Pet bag']];
+async function openItems(cid) {
+  try { iv = await api('GET', `/api/character/${cid}/items`); } catch (e) { return toast(e.message, 'err'); }
+  ivTab = 'bag:0';
+  document.getElementById('iv-title').textContent = `${iv.name}: ${iv.online ? 'online' : 'offline'}, ${fmtNum(iv.money)} DIL, ${fmtNum(iv.storage_money)} DIL in the stash`;
+  renderItems();
+  openModal('modal-items');
+}
+function renderItems() {
+  const [key, page] = ivTab.split(':'), g = iv[key];
+  ivList = [...iv.equipment, ...g.items.filter(i => i.page === Number(page)), ...(iv.cursor ? [iv.cursor] : [])];
+  document.getElementById('iv-worn').innerHTML = iv.equipment.map((i, n) => `<tr tabindex="0" onclick="showItem(${n})" onkeydown="if(event.key==='Enter')showItem(${n})">
+    <td class="muted">${esc(i.slot)}</td><td class="g-${esc(i.grade)}">${esc(i.name)}${i.count ? ' x' + i.count : ''}</td></tr>`).join('')
+    || '<tr><td class="muted">Nothing equipped.</td></tr>';
+  document.getElementById('iv-tabs').innerHTML = IV_BAGS.flatMap(([k, label]) => Array.from({ length: iv[k].pages }, (_, p) => {
+    const count = iv[k].items.filter(i => i.page === p).length;
+    return `<button class="btn btn-sm" aria-pressed="${ivTab === k + ':' + p}" onclick="ivTab='${k}:${p}';renderItems()">${label}${iv[k].pages > 1 ? ' ' + (p + 1) : ''} (${count})</button>`;
+  })).join('') + (iv.cursor ? `<button class="btn btn-sm" onclick="showItem(${ivList.length - 1})">On the cursor: ${esc(iv.cursor.name)}</button>` : '');
+  const el = document.getElementById('iv-grid');
+  el.style.gridTemplateColumns = `repeat(${g.w}, minmax(0, 1fr))`;
+  let html = '';
+  for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) html += `<div class="iv-cell" style="grid-area:${y + 1}/${x + 1}"></div>`;
+  ivList.forEach((i, n) => {
+    if (i.page === undefined) return;
+    html += `<button class="iv-item g-${esc(i.grade)}" id="iv-i${n}" title="${esc(i.name)}" style="grid-area:${i.y + 1}/${i.x + 1}/span ${i.h}/span ${i.w}" onclick="showItem(${n})">${esc(i.name)}${i.count ? `<b>${i.count}</b>` : ''}</button>`;
+  });
+  el.innerHTML = html;
+  document.getElementById('iv-info').innerHTML = '<span class="muted">Click an item to see its details.</span>';
+}
+function showItem(n) {
+  const i = ivList[n];
+  document.querySelectorAll('.iv-item.sel').forEach(e => e.classList.remove('sel'));
+  const cell = document.getElementById('iv-i' + n);
+  if (cell) cell.classList.add('sel');
+  const line = [`ID ${i.id}`, i.kind, i.level ? `level ${i.level}` : '', i.count ? `${fmtNum(i.count)} pieces` : ''].filter(Boolean).join(', ');
+  const list = [...i.sockets.map(s => 'Socket: ' + (s || 'empty')), ...i.options];
+  document.getElementById('iv-info').innerHTML = `<strong class="g-${esc(i.grade)}">${esc(i.name)}</strong><div class="muted">${esc(line)}</div>`
+    + (list.length ? '<ul>' + list.map(s => `<li>${esc(s)}</li>`).join('') + '</ul>' : '');
 }
 
 function openGrant(cid) {

@@ -207,6 +207,9 @@ def struck(world, src, x, dmg):
             drop(world, x, sid)
     if not hasattr(x, "mod") or src is None or getattr(x, "_reflecting", False):
         return
+    if hasattr(src, "mod") and not src.dead and not src.god:                     # (the Mana Reflection rings; monsters have no MP to lose)
+        mana = int(x.mod("REFLECT_DAMAGEMP_ADD") + dmg * x.mod("REFLECT_DAMAGEMP_MUL") / 100)
+        if mana > 0: src.ch["mp"] = max(0, src.ch["mp"] - mana); src.send_points()
     back = int(x.mod("REFLECT_DAMAGEHP_ADD") + dmg * x.mod("REFLECT_DAMAGEHP_MUL") / 100)
     if back <= 0:
         return

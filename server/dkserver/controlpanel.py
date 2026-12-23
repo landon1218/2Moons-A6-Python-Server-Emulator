@@ -308,6 +308,15 @@ class ControlPanelAPI:
         log.info("panel: edited character %s (id=%d, online=%s)", ch["name"], char_id, sess is not None)
         return {"ok": True, "id": char_id, "name": ch["name"], "online": sess is not None}
 
+    def character_items(self, char_id):
+        """Item viewer: equipment, bag, stash and pet's bag of one character, online or not (charitems.view)."""
+        from . import charitems
+        sess = self.world.players.get(char_id)
+        ch = sess.ch if sess else self.world.db.char(char_id)
+        if not ch:
+            return {"ok": False, "error": "Character not found"}
+        return dict(charitems.view(ch), ok=True, id=char_id, online=sess is not None)
+
     def character_action(self, char_id, body):
         action = str(body.get("action", "")).lower().strip()
         sess = self.world.players.get(char_id)
@@ -362,7 +371,7 @@ class ControlPanelAPI:
                 if ok:
                     self.world.db.save_char(ch)
             if not ok:
-                return {"ok": False, "error": "%s's inventory is full" % ch["name"]}
+                return {"ok": False, "error": "%s: %s" % (ch["name"], I.no_room(ch, it))}
             log.info("panel: gave %s x%d to %s", t["name"], count, ch["name"])
             return {"ok": True, "message": "Gave %s to %s" % (t["name"], ch["name"])}
         if action == "heal":
@@ -609,6 +618,9 @@ class ControlPanelAPI:
 
         if method == "POST" and len(parts) == 3 and parts[0] == "api" and parts[1] == "character" and parts[2].isdigit():
             return 200, "application/json", json.dumps(self.edit_character(int(parts[2]), body)).encode()
+
+        if method == "GET" and len(parts) == 4 and parts[0] == "api" and parts[1] == "character" and parts[2].isdigit() and parts[3] == "items":
+            return 200, "application/json", json.dumps(self.character_items(int(parts[2]))).encode()
 
         if method == "POST" and len(parts) == 4 and parts[0] == "api" and parts[1] == "character" and parts[2].isdigit() and parts[3] == "action":
             return 200, "application/json", json.dumps(self.character_action(int(parts[2]), body)).encode()

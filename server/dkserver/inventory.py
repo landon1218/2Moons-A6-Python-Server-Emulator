@@ -12,7 +12,7 @@ The client performs the swap itself on result 0, so the server mirrors the same 
   C->S 0x5020001 CQDrop_Item   +0 u32, +4 u16 (ground pos)  S->C 0x5020002 +0 u8 result
   C->S 0x5020003 CQPick_Item   +0 u32 ground id, +4 u8      S->C 0x5020004 +0 raw item(0x24), +0x24 12 bytes,
                                                                    +0x30 u8 0=cursor 1=auto-bag, +0x31 u8 result
-  C->S 0x5030000 CQDrop_Money  +0 u32, +4 u16, +8 u32 amount  S->C 0x5030001 +0 u32 amount, +4 u8 result
+  C->S 0x5030000 CQDrop_Money  +0 u32, +4 u16, +8 u32 amount  S->C 0x5030001 +0 u32 DIL LEFT (the client sets it), +4 u8 result
   C->S 0x5030003 CQPick_Money  +0 u32 ground id             S->C 0x5030004 +0 u32 amount, +4 u8 result
 (payload offsets; see PROTOCOL.md "Items" and re/specs/inventory.md, drops.md)
 """
@@ -209,14 +209,18 @@ class InventoryMixin:
         amt = struct.unpack_from("<I", p, 0)[0]
         ch = self.ch
         src, dst = ("money", "storage_money") if deposit else ("storage_money", "money")
-        ok = getattr(self, "storage_open", False) and 0 < amt <= ch.get(src, 0)
+        from .pcdata import MAX_MONEY
+        # 0x757240 / 0x756fc0: 0 ok, 1 "Failed to ..", deposit 2 "Not enough DIL to deposit", 3 "Maximum amount ..", withdraw 2 "cannot be more than 1,000,000,000 DIL"
+        ok, why = getattr(self, "storage_open", False) and 0 < amt <= ch.get(src, 0), 1
+        if ok and ch.get(dst, 0) + amt > MAX_MONEY: ok, why = False, 3 if deposit else 2      # the rest would be cut off at the next login
+        elif not ok and deposit and amt > ch.get(src, 0): why = 2
         if ok:
             ch[src] -= amt
             ch[dst] = ch.get(dst, 0) + amt
             self.save()
         log.info("%s storage %s %d -> %s (bag %d, storage %d)", ch["name"], "save" if deposit else "load", amt, ok,
                  ch.get("money", 0), ch.get("storage_money", 0))
-        return bytes([0 if ok else 1]) + bytes(15)
+        return bytes([0 if ok else why]) + bytes(15)
 
     async def on_storage_save_money(self, p, f8):
         """0x50b0003 CQ_SaveMoney (0x7582a0): +0 u32 DIL into the warehouse. Reply 0x50b0004 (0x757240) +0 u8."""
@@ -261,10 +265,18 @@ class InventoryMixin:
         e = self.bag().at(pos) if pos is not None else None
         it = e and I.table().get(e[1]["i"])
         self._use_entry, self._after_use = e, None
+        from . import clickuse
+        if it and clickuse.wearable(it) and not self.dead:                       # gear: a click puts it on
+            self.send(0x5000003, bytes([self.USE_FAIL]) + bytes(15))            # (nothing is used up; this frees the client's wait lock)
+            ok = clickuse.wear(self, e, it)
+            log.info("%s CQUse_Item raw=%s -> %s %s", ch["name"], p[:4].hex(), it["name"], "put on" if ok else "not put on")
+            return
         ok = bool(it) and not self.dead and not (self.statuses and CO.handless(self)) and self._level_ok(it) and self._use_effect(it)
         log.info("%s CQUse_Item raw=%s -> %s %s", ch["name"], p[:4].hex(), it and it["name"], "ok" if ok else "refused")
         self.send(0x5000003, bytes([0 if ok else self.USE_FAIL]) + bytes(15))
         if not ok:
+            if it and not self.dead:
+                clickuse.hint(self, it)
             return
         if e[1].get("c") and e[1]["c"] > 1:
             e[1]["c"] -= 1
@@ -674,11 +686,11 @@ class InventoryMixin:
         return True
 
     # In game the client never re-reads LoadSuit / LoadBag / LoadStorage (0x204000x are handled only by the
-    # LOCK-phase table 0x50b8c0), so resync_items cannot change what it shows. These are the in-game primitives:
+    # LOCK-phase table 0x50b8c0).  These are the in-game primitives:
     #   add:    SA_Pick 0x5020004 dest=1 (give_item; auto-place like the client)
     #   remove: 0x5000005 (0x759fe0 -> 0x8298c0) {u16 item index, u16, u32 count}: takes that many of the item out of
-    #           the client's bag ("Item(s) has been taken away."). (0x5000004 = 0x75bcc0 is the opposite: it builds
-    #           an item from a raw record and puts it in the bag);  0x509000d (0x759910) {u32 suit position}: the
+    #           the client's bag ("Item(s) has been taken away."). (0x5000004 = 0x75bcc0 is the opposite: {u8 page, u8 x, u8 y,
+    #           u8, raw item} puts this item into this cell, send_cell_put);  0x509000d (0x759910) {u32 suit position}: the
     #           item worn there is dropped from the equipment.
     def take_bag_item(self, idx, count=1, server_side=True):
         """server_side=False: the server's bag was already changed, only tell the client"""
@@ -719,6 +731,30 @@ class InventoryMixin:
         wrong one when there are two (rings with other options, say)."""
         self.send(0x50f002a, bytes(I.pos_split(e[0])) + bytes(13))
 
+    def send_cell_put(self, e):
+        """0x5000004 (0x75bcc0): the client builds this thing and puts it into this very cell of its bag."""
+        self.send(0x5000004, bytes(I.pos_split(e[0])) + b"\0" + I.raw(e[1]))
+
+    def put_in_bag(self, it):
+        """Into a free place of the bag, on both sides, and never onto the body as give_item does.  False = no room."""
+        bag = self.bag()
+        pos = bag.free_spot(it)
+        if pos is None:
+            return False
+        e = [pos, dict(I.norm(it))]
+        bag.entries.append(e); self.send_cell_put(e)
+        return True
+
+    def undress(self):
+        """Everything worn goes into the bag, on both sides; returns what found no room."""
+        for e in list(self.ch.get("suit", [])):
+            if self.put_in_bag(e[1]):
+                self.ch["suit"].remove(e)
+                self.send(0x509000d, struct.pack("<I", e[0]) + bytes(12))
+        self.save()
+        self.on_equipment_changed()
+        return self.ch["suit"]
+
     def swap_entry(self, where, e, new):
         """replace an item (pet hatching / sleeping / waking): take it away, then hand over the new one"""
         self.take_entry(where, e)
@@ -731,10 +767,11 @@ class InventoryMixin:
         amount = struct.unpack_from("<I", p, 8)[0]
         log.info("%s CQDrop_Money raw=%s amount=%d", ch["name"], p[:12].hex(), amount)
         if amount <= 0 or amount > ch["money"]:
-            self.send(0x5030001, struct.pack("<IB", amount, 1) + bytes(11))
+            self.send(0x5030001, struct.pack("<IB", ch["money"], 1) + bytes(11))
             return
         ch["money"] -= amount
-        self.send(0x5030001, struct.pack("<IB", amount, 0) + bytes(11))
+        # 0x75b250: the client takes this as what is LEFT, and says "old - left" was dropped.  With the dropped amount in it the inventory showed that.
+        self.send(0x5030001, struct.pack("<IB", ch["money"], 0) + bytes(11))
         self.server.drop_money(ch["map"], self.pos[0], self.pos[1], amount, owner=ch["id"])
         self.save()
 
@@ -774,12 +811,12 @@ class InventoryMixin:
         return n
 
     def resync_items(self):
-        """Re-send LoadSuit + LoadInven so the client's bag/equipment match the server's records."""
-        from . import pcdata
-        ch = self.ch
-        pre = struct.pack("<II", ch["id"], ch["slot"])
-        self.send(0x2040001, pre + pcdata.loadsuit(ch))
-        self.send_bag(pre)
+        """Make the client's bag the same as the server's: every cell is emptied, then filled again."""
+        for page in range(I.bag_pages(self.ch)):
+            for n in range(I.BAG_CELLS):
+                self.send(0x50f002a, bytes((page, n % I.BAG_W, n // I.BAG_W)) + bytes(13))
+        for e in self.bag().entries:
+            self.send_cell_put(e)
 
     def send_bag(self, pre):
         for rec in I.loadbag_records(self.ch):

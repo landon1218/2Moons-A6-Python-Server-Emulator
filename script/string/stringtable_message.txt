@@ -1365,7 +1365,7 @@ You've failed throwing DIL away.
 
 code 22
 {
-You've received the item(s).
+ has been put in your bag.
 }
 
 code 23

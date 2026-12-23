@@ -5,19 +5,16 @@ A Python (asyncio + SQLite) login/game server emulator for the 2Moons (Dekaron A
 It serves the A6 client with the Dekaron A11 content ported in: 12 classes (Aloken, Dragon Knight, Black Wizard,
 Concerra Summoner, Segeuriper, Half Bagi beside the six A6 classes), A11 maps, quests, dungeons, items and sets,
 Trans-Up, Crespo Abyss, DK Square, castle siege, parties, grades, auction house, commissions, sealing, options and
-shields.  The client side of that (A11 windows in `a11ui.dll`, the patched `Dekaron.exe`, the client data) is in the
-full game package, not in this repository.
+shields.  The game client is a separate download; use the client of the same release.
 
-New since 17 December 2026:
+New since the first release of 22 December 2026:
 
-- Damage, block, critical hits and resistances follow the original servers' formulas; worn armour counts.
-- Monsters can be gathered: they follow their target until it is too far away or changes maps. The normal swings of the A11 classes hit everything near.
-- Upgrades to +12, towns in festival dress, custom events, voice chat, duels, a quest tracker, missing summons.
-- Player bots that level, trade, chat and join parties and guilds (`bots` in `config.json`).
-- The first login after a server start no longer throws the player out: all tables are read before the ports open.
-
-An older client can log in, but +10 to +12 items, the festival towns, the quest tracker, voice chat and the new summons need the files of the
-full game package.
+- The mailbox works in both directions: letters with an item and DIL, reply, delete (`mail_fee`, `mail_tax` in `config.json`).
+- Shouts: a chat line beginning with `!` reaches the whole server.
+- Dropping DIL no longer shows the wrong amount, and nothing above 1,000,000,000 DIL is lost in the warehouse or the auction house.
+- Item and equipment viewer in the control panel, GM commands `.wipe` and `.mail`, `.item` finds room on every bag page.
+- Repaired skills and items: Dead Spark and the like burn what they touch, Ossuary of Blacksmith and others do something again.
+- Castle siege: a pendant goes to the guild that did it the most damage.
 
 ## Layout
 
@@ -37,24 +34,14 @@ server/
   data/                  quest, grade, pet, status and shop tables (the SQLite database is created here on first run)
 ```
 
-### Full game package (zip)
-
-The zip holds the game and the server in one folder:
-
-```
-2Moons/
-  launch.exe             starts the game (bin\Dekaron.exe sel0)
-  bin/                   the patched Dekaron.exe, a11ui.dll (A11 windows), sound DLLs, settings
-  data/                  the client's data; its share/ and script/ are the tables the server reads too
-  server/, editor/       as above
-  Start Server.bat, Item and Mob Editor.bat, start_server.sh
-```
+## Quick start (Windows)
 
 1. Install Python 3.8 or newer (https://www.python.org/downloads/, tick "Add python.exe to PATH").
 2. Double-click `Start Server.bat` and leave its window open.
-3. Start `launch.exe` (Windows asks for administrator rights: the game needs them; if nothing happens, right-click
-   `launch.exe` -> Run as administrator).
-4. Log in with any name and password: the account is created on first login.
+3. Start `launch.exe` in the client's folder and log in with any name and password: the account is created on the first login.
+
+**Updating:** stop the server and keep a copy of `server/data/2moons.db` (accounts and characters). Unpack the new server into a new folder, put
+the database into its `server/data` folder and enter your own settings in the new `server/config.json` again.
 
 `share` and `script` must sit in the root folder (beside `server`). If they are missing, the server
 stops at startup and says where to put them. `data\share` + `data\script` (the client's own layout) is
@@ -112,7 +99,8 @@ Roles, highest first: `dev`, `gm`, `opr`, `vgm`. GM commands are typed in chat s
 | `max_mob_aggro` | how many monsters follow one player at once |
 | `mob_chase_range` | tiles between a monster and its target at which it gives up; it follows any distance from its home |
 | `bots` | player bots: `enabled`, how many there are (`population`) and how many are online (`min_online` - `max_online`) |
-| `voice_chat` | `{"enabled": true, "radius": 16}`: voice chat between players nearby and in a party (needs the client of the full game package) |
+| `voice_chat` | `{"enabled": true, "radius": 16}`: voice chat between players nearby and in a party |
+| `mail_fee`, `mail_tax` | postage: DIL for each letter (1000) and percent of the DIL inside (1) |
 
 Restart the server after a change.
 
@@ -126,8 +114,6 @@ The battle is every **Sunday at 21:00**, by the clock of the PC the server runs 
 - `.siege` alone shows the owner, the attackers and when the next battle is. `.siege end` stops one.
 - The usual hour (21) and day are written into `server/dkserver/siege.py`; length and costs of the battle are in `share/siege/config.csv` (`WARTIME`, in seconds).
 
-The game client is not in this repository (see "Full game package" above).
-
 ## Web control panel
 
 Starts with the server at http://127.0.0.1:8080: online players, characters, accounts, logs,
@@ -138,11 +124,10 @@ announcements, events, item grants and formula.ini.
 Double-click `Item and Mob Editor.bat`; it opens http://127.0.0.1:8765 in your browser. It edits
 monster stats and drop slots (`share/creature/monster.csv`), itemsets (`share/item/itemset.csv`) and item
 stats (`share/item/item*.csv`). A backup (`*.before_drop_editor.bak`) is written before a table is first
-changed. Restart the server to load edits. In the full game package the editor works on the client's
-`data/share` directly, so client and server stay the same; with a separate server copy, copy edited tables that the
-client also reads into the client's `data/share` as well.
+changed. Restart the server to load edits. The client has its own copy of these tables: copy the files you edited into the
+client's `data/share` as well, so both show the same.
 
-3D model previews need the game client's model files (found by themselves in the full game package). Otherwise set `client_data_path` in `server/config.json`
+3D model previews need the game client's model files: set `client_data_path` in `server/config.json`
 to the client's data folder, for example `"C:\\Games\\2Moons\\data"`. Textures need Pillow, which the
 .bat installs on first run. Without them the editor still edits every table.
 

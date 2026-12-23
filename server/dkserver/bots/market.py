@@ -239,7 +239,7 @@ class Market:
             return
         b.inbox.clear()
         await b.on_market_visit(struct.pack("<I", q.ch["id"]), 0)
-        await b.on_market_buy(struct.pack("<I", q.ch["id"]) + MK.pos3(int(n)) + b"\0", 0)
+        await b.on_market_buy(struct.pack("<I", q.ch["id"]) + MK.pos3(int(n)) + b"\1", 0)
         r = b.take(0x51a000d)
         await b.on_market_leave(b"", 0)
         if r and r[7] == 0:

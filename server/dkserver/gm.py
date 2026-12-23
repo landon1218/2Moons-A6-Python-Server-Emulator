@@ -25,19 +25,24 @@ Staff administration (role needed in brackets, see dkserver/roles.py):
   .ban <char|@acct> [reason] / .unban <char|@acct>                                 [OPR]
   .notice <text>            scrolling banner to everyone                           [OPR]
   .announce [text]          the same; without text it opens the announcement window [OPR]
+  .wipe [char]              empty a bag (yours without a name), online or not; equipment, stash, pet's bag and DIL stay
+                            also .ci and .clearinventory                           [GM]
+  .mail <char|all> [item:<id>[x<n>]] [dil:<n>] <text>   a letter from the staff  [GM]
   .role <char|@acct> <dev|gm|opr|vgm|none>   GM may hand out OPR/VGM, DEV any role [GM]
 Players without a role cannot use commands; their '.' lines are normal chat.  Calls with admin=True (tools/gm.sh,
 tools/gmto.sh, the control panel) skip the role check.
 """
-import math, random, struct, time
+import logging, math, random, struct, time
 from .gamedata import data
 from . import pcdata, roles
+
+log = logging.getLogger("gm")
 
 # Every command name handle() knows (role gating: roles.cmd_level).
 ALL_CMDS = {"bots", "pet", "event", "events", "df", "deadfront", "dks", "siege", "help", "where", "tp", "go", "npc", "strip", "equipall",
             "maps", "mob", "spawn", "kill", "level", "exp", "heal", "hurt", "resync", "die", "god", "rate", "item",
             "items", "money", "dcoin", "dcoins", "drop", "dg", "dungeon", "rebirth", "shadowakris", "variant", "save",
-            "learnall", "helpall", "who", "kick", "mute", "unmute", "goto", "summon", "ban", "unban", "notice", "announce", "role"}
+            "learnall", "helpall", "who", "kick", "mute", "unmute", "goto", "summon", "ban", "unban", "notice", "announce", "role", "wipe", "ci", "clearinventory", "mail"}
 
 
 def _say(sess, text):
@@ -193,6 +198,42 @@ def _staff(sess, cmd, a):
         else:
             w.db.set_ban(aid, False, "")
             _say(sess, "unbanned %s" % label)
+    elif cmd == "mail":                          # .mail <char|all> [item:<id>[x<n>]] [dil:<n>] <text>
+        from . import items as I, mail as ML
+        item, dil, words = None, 0, list(a[1:])
+        try:
+            while words and words[0].lower().startswith(("item:", "dil:")):
+                k, v = words.pop(0).lower().split(":", 1)
+                if k == "dil": dil = max(0, min(pcdata.MAX_MONEY, int(v)))
+                else:
+                    i, _, n = v.partition("x")
+                    if not I.table().get(int(i)): raise ValueError
+                    item = I.new_item(int(i), int(n) if n else None)
+        except (ValueError, KeyError):
+            _say(sess, "That is not an item or an amount."); return True
+        if not a or not (words or item or dil):
+            _say(sess, "Usage: .mail <character|all> [item:<id>[x<n>]] [dil:<n>] <text>"); return True
+        w, who = sess.server, a[0].lower()
+        ids = [r[0] for r in w.db.c.execute("select c.id from characters c join accounts a on a.id=c.account_id where c.deleted=0 and "
+                                            + ("a.name not like 'bot!_%' escape '!'" if who == "all" else "lower(c.name)=?"), () if who == "all" else (who,))]
+        for cid in ids:
+            ML.post(w.db, cid, "2Moons", "A letter from the staff", " ".join(words), dict(item) if item else None, dil); ML.announce(w, cid)
+        _say(sess, "Mail sent to %d character%s." % (len(ids), "s"[:len(ids) != 1]) if ids else "There is no character called %s." % a[0])
+        log.warning("%s mailed %s: item %s, %d DIL", sess.ch["name"], a[0], item and I.name(item), dil)
+    elif cmd in ("wipe", "ci", "clearinventory"):
+        from . import charitems
+        n = pcdata.strip_tag(a[0]).lower() if a else sess.ch["name"].lower()
+        r = w.db.c.execute("select id, name, account_id from characters where lower(name)=? and deleted=0", (n,)).fetchone()
+        if not r:
+            _say(sess, "no character %r" % n)
+        elif r[0] != sess.ch["id"] and not _outranks(sess, w.db.get_role(r[2])):
+            _say(sess, "you cannot wipe %s" % r[1])
+        else:
+            name, count = charitems.wipe(w, r[0], by=sess.ch["name"])
+            t = w.players.get(r[0])
+            if count and t and t is not sess:
+                t.sys_msg("Your inventory was emptied by %s." % sess.ch["name"])
+            _say(sess, "%s: %d item%s removed from the bag, equipment kept" % (name, count, "" if count == 1 else "s"))
     elif cmd in ("notice", "announce"):
         if a:
             w.announce_banner(" ".join(a))
@@ -310,28 +351,17 @@ def handle(sess, text, admin=False):
                 _say(sess, "-> %s (npc %d) map %d %.0f,%.0f" % (nm, n["idx"], m, n["x"], n["y"]))
                 sess.warp(m, n["x"] + 2, n["y"] + 2)
         elif cmd == "strip":
-            # !strip: move every equipped item into the bag (then re-send suit + bag)
-            from . import items as I
-            ch = sess.ch
-            bag = I.Bag(ch)
-            for e in list(ch.get("suit", [])):
-                if bag.add(dict(e[1])) is not None:
-                    ch["suit"].remove(e)
-            sess.resync_items()
-            sess.on_equipment_changed()
-            sess.save()
-            _say(sess, "unequipped; %d items still worn (bag full)" % len(ch["suit"]))
+            left = sess.undress()
+            _say(sess, "unequipped" + ("; no room in the bag for %d more" % len(left) if left else ""))
         elif cmd == "equipall":
             # !equipall: wear every bag item that fits a free equipment slot
             from . import items as I
             ch = sess.ch
             bag, n = I.Bag(ch), 0
             for e in list(bag.entries):
-                pos = sess.auto_equip_pos(e[1])
-                if pos is not None and not sess.suit_get(pos):
-                    bag.remove(e); ch["suit"].append([pos, e[1]]); n += 1
-            sess.resync_items(); sess.save()
-            _say(sess, "equipped %d items (re-login to refresh the model)" % n)
+                if sess.auto_equip_pos(e[1]) is not None:
+                    sess.swap_entry("bag", e, e[1]); n += 1      # handed over anew, the client puts it on like a picked up thing
+            _say(sess, "equipped %d items" % n)
         elif cmd == "maps":
             _say(sess, "maps: " + " ".join(str(m) for m, v in sorted(data().maps.items()) if v["mon"]))
         elif cmd == "mob":
@@ -379,7 +409,7 @@ def handle(sess, text, admin=False):
             ch["hp"] = max(1, ch["hp"] - n); ch["mp"] = max(0, ch["mp"] - n)
             sess.send_points()
         elif cmd == "resync":
-            sess.resync_items()
+            sess.reload_character("Reloading your character: select it again to continue.")
         elif cmd == "die":
             ch["hp"] = 0
             x, y = sess.pos
@@ -398,8 +428,8 @@ def handle(sess, text, admin=False):
             idx = I.table().find(q)
             if idx is None:
                 _say(sess, "no item %r" % q); return True
-            ok = sess.give_item(I.new_item(idx, n))
-            _say(sess, "%s %s" % ("got" if ok else "bag full:", I.table().get(idx)["name"]))
+            it = I.new_item(idx, n)
+            _say(sess, "got %s" % I.table().get(idx)["name"] if sess.give_item(it) else I.no_room(ch, it))
         elif cmd == "items":
             from . import items as I
             q = " ".join(a).lower()

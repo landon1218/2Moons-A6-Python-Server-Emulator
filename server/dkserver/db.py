@@ -41,6 +41,8 @@ class DB:
             created_at real not null
         );
         """)
+        from . import mail
+        self.c.executescript(mail.SCHEMA)
         # Safe schema migration for account ban columns on existing DBs
         cols = {r[1] for r in self.c.execute("pragma table_info(accounts)").fetchall()}
         if "banned" not in cols:

@@ -57,7 +57,7 @@ from . import dungeons as DG
 from . import messenger as MSN
 from . import fishing as FS
 from . import gates
-from . import rebirth as RB, auction as AH, square as SQ, specialshop as SP, siege as SG
+from . import rebirth as RB, auction as AH, mail as ML, square as SQ, specialshop as SP, siege as SG
 from . import variants as VR
 from .clientsync import ClientSyncMixin
 from .voice import VoiceMixin
@@ -631,6 +631,7 @@ class World(SV.ServantWorldMixin):
         self.events.tick(now)
         self.square.tick(now)
         self.siege.tick(now)
+        ML.tick(self, now)
         DU.tick(self, now)
         self.expire_portals(now)
         from . import ah_seeder as AHS
@@ -1347,11 +1348,11 @@ def chat_wrap(text, first=CHAT_FIRST):
 # A11's own spelling
 
 
-class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.ShieldMixin, PA.PartyMixin, FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, CI.CashItemMixin, SE.StatusMixin, QM.QuestMixin, UP.UpgradeMixin, OP.OptionMixin, SL.SealMixin, SK.SocketMixin, DS.DShopMixin, MK.MarketMixin, TRD.TradeMixin, AH.AuctionMixin, VH.VehicleMixin, PT.PetMixin, GL.GuildMixin, SQ.SquareMixin, SG.SiegeMixin, DF.DeadFrontMixin, DG.DungeonMixin, InventoryMixin, Session):
+class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.ShieldMixin, PA.PartyMixin, FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, CI.CashItemMixin, SE.StatusMixin, QM.QuestMixin, UP.UpgradeMixin, OP.OptionMixin, SL.SealMixin, SK.SocketMixin, DS.DShopMixin, MK.MarketMixin, TRD.TradeMixin, AH.AuctionMixin, ML.MailMixin, VH.VehicleMixin, PT.PetMixin, GL.GuildMixin, SQ.SquareMixin, SG.SiegeMixin, DF.DeadFrontMixin, DG.DungeonMixin, InventoryMixin, Session):
     server_name = "game"
     entered_at = siege_seen = 0.0  # when the last map was entered, and for which of them siege.py has told the pendants' owners
     HANDLERS = {0x4000000: "on_lock", 0x4000006: "on_unlock", 0x9020000: "on_enter_ready", 0x50d0000: "on_move",
-                0x6000000: "on_attack", 0x600000c: "on_servant_hit", 0x5060007: "on_respawn_req", 0x50d0003: "on_chat", 0x5060000: "on_whisper",
+                0x6000000: "on_attack", 0x600000c: "on_servant_hit", 0x5060007: "on_respawn_req", 0x50d0003: "on_chat", 0x50d0006: "on_shout", 0x50d0002: "on_sector", 0x5060000: "on_whisper",
                 0x5060011: "on_stat_apply", 0x5060002: "on_stat_up", 0x6040000: "on_skill",
                 0x5150008: "on_skill_cast", 0x515000a: "on_skill_step",
                 0x5150002: "on_skill_levelup", 0x5150004: "on_skill_slot_set", 0x5150006: "on_skill_slot_clear",
@@ -1367,7 +1368,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
                 0x0c000000: "on_mail_list", 0x0c000003: "on_mail_count",
                 0x0c000005: "on_mail_read", 0x0c000007: "on_mail_get_item",
                 0x0c000009: "on_mail_get_money", 0x0c00000b: "on_mail_delete",
-                0x51f0000: "on_mail_ready", 0x51f0001: "on_mail_close",
+                0x51f0000: "on_mail_ready", 0x51f0001: "on_mail_close", 0x51f0010: "on_mail_send",
                 0x50a0007: "on_shop_bulk_buy", 0x6020001: "on_action_target", 0x5120003: "on_remote_delete",
                 0x6020002: "on_remote_contact", 0x509000a: "on_stat_req",
                 0x509000b: "on_stat_resp", 0x5010000: "on_inven_req", 0x5010002: "on_inven_action",
@@ -1954,6 +1955,34 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         t = text.encode("latin-1", "replace")
         self.server.broadcast(self.ch["map"], 0x50d0003, struct.pack("<IHH", self.ch["id"], len(t) + 1, kind) + t + b"\0")
 
+    async def on_sector(self, p, f8):
+        """0x50d0002 C->S {u32 actor, u16 sector}: somebody crossed the border of a sector of the client's map (0x53ed60, 0x549110).  What is
+        seen goes by distance here, there is nothing to answer."""
+
+    SHOUT_DELAY = 10.0          # seconds; the client has the same (0x763130)
+
+    async def on_shout(self, p, f8):
+        """0x50d0006 C->S, a chat line beginning with '!': +0 u8 length of the name, +1 u8 length of the text, +4 name, text (no NULs, 0x765160).
+        S->C is the same record (0x761b80): "name : text" in the colour of shouts, for everybody in the world."""
+        if not self.ch or len(p) < 4 or not getattr(self, "in_world", False):
+            return
+        text = bytes(p[4 + p[0]:4 + p[0] + p[1]]).split(b"\0")[0].strip()
+        if not text:
+            return
+        from . import gm
+        if gm.muted_for(self):
+            return self.sys_msg("You are muted for %d more minute(s)." % (gm.muted_for(self) // 60 + 1))
+        now = time.monotonic()
+        if now - getattr(self, "shouted", -1e9) < self.SHOUT_DELAY - 1:
+            return self.sys_msg("You can shout again in %d seconds." % max(1, round(self.SHOUT_DELAY - now + self.shouted)))
+        self.shouted = now
+        name = pcdata.session_name(self).encode("latin-1", "replace")[:24]; text = text[:250 - len(name)]
+        log.info("shout %s: %s", self.ch["name"], text.decode("latin-1"))
+        rec = bytes([len(name), len(text), 0, 0]) + name + text
+        for q in list(self.server.players.values()):
+            if q.ch and getattr(q, "in_world", False):
+                q.send(0x50d0006, rec)
+
     async def on_whisper(self, p, f8):
         """0x5060000 C->S whisper ("Name text): +0 u8 sender len, +1 u8 target len, +2 u8 text len, +3 u8 (unused),
         +4 sender, target, text (no NULs).  S->C 0x5060000 is the same record (handler 0x761e20 shows it in the
@@ -2390,6 +2419,8 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
                 self.send_guild_login()
                 if hasattr(self, "deliver_auction_payouts"):
                     self.deliver_auction_payouts()
+                if ML.counts(self.server.db, self.ch["id"])[1]:
+                    self.mail_notice()
                 self.server.events.on_player_enter(self)
                 self.server.deadfront.on_player_enter(self)
                 self.server.square.welcome(self)
@@ -2474,34 +2505,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         """0x5330000 C->S: keepalive/latency ping -> S->C 0x5330001 (FUN_00701600: byte 0 in 1..3 = healthy)."""
         self.send(0x5330001, bytes([1]) + bytes(15))
 
-    # ---- mailbox (NPC job 15).  Mail is receive-only in this client (no send request exists):
-    # C->S 0x0c000000 CQ_MailList, 03 CQ_MailCount, 05 ReadMail, 07 CQ_GetItem, 09 CQ_GetMoney, 0b CQ_DeleteMail;
-    # S->C 0x0c000001 MailListStart (0x7231a0: +0 i32 result 0 ok / -1..-4 errors, +4 u16, +6 u16, +8 u16 count
-    # (>= 10: mailbox full), +0xa u8 append flag), entries 0x2070002 SA_MailList (serialized after +8),
-    # 0x0c000002 MailListEnd (0x7236e0, empty), 0x0c000004 MailCount (+0 i32 result, +4 u16 count).
-    async def on_mail_list(self, p, f8):
-        self.send(0x0c000001, struct.pack("<iHHHB", 0, 0, 0, 0, 0) + bytes(5))
-        self.send(0x0c000002, b"")
-
-    async def on_mail_count(self, p, f8):
-        self.send(0x0c000004, struct.pack("<iH", 0, 0) + bytes(10))
-
-    async def on_mail_read(self, p, f8):
-        """0x0c000005 ReadMail -> 0x0c000006 (0x723780: +0x14 i32 result, -1 error)."""
-        self.send(0x0c000006, bytes(0x14) + struct.pack("<i", -1) + bytes(8))
-
-    async def on_mail_get_item(self, p, f8):
-        """0x0c000007 CQ_GetItem -> 0x0c000008 (0x723ae0: +0x14 i32 result, -1 error)."""
-        self.send(0x0c000008, bytes(0x14) + struct.pack("<i", -1) + bytes(8))
-
-    async def on_mail_get_money(self, p, f8):
-        """0x0c000009 CQ_GetMoney -> 0x0c00000a (0x723e50: +0x14 i32 result, -1 error)."""
-        self.send(0x0c00000a, bytes(0x14) + struct.pack("<i", -1) + bytes(8))
-
-    async def on_mail_delete(self, p, f8):
-        """0x0c00000b CQ_DeleteMail -> 0x0c00000c (0x7240a0: +0x14 i32 result, -1 error)."""
-        self.send(0x0c00000c, bytes(0x14) + struct.pack("<i", -1) + bytes(8))
-
+    # ---- mailbox (NPC job 15): mail.py; the window's own messages are here
     async def on_mail_ready(self, p, f8):
         """C->S 0x51f0000 (0x793720, no wait lock): sent by mail dialog controller; must NOT close the window."""
         log.debug("mail dialog ready (%x)", len(p))

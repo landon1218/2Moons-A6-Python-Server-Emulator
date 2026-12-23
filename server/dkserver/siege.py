@@ -4,7 +4,7 @@ windows and packets are the ones the client has had all along.  Offsets here cou
 A week:  a guild master asks for the battle (Leonhart / Bastian, job 22: fee, guild level, emblem, members)  ->  ASKED
          from Wednesday 18:00 on they begin the Seal Ritual (job 32)  ->  RITUAL, and finish the Cave of Abyss (map 29)  ->  PASSED
          they register with it (job 23), three guilds at most  ->  FIGHTER;   the castle's owner may announce the hour (job 24)
-Sunday:  the battle, 80 minutes.  Break the gates and the pendants (a broken one belongs to the guild that broke it), get up again at
+Sunday:  the battle, 80 minutes.  Break the gates and the pendants (a broken one goes to the guild that did it the most damage), get up again at
          one's own side or at an own pendant, and with two of them let someone stand by Juto for five minutes: that guild gets the castle.
 Not known from any file and chosen here: who holds the pendants at the start (the owner), what a place in the week costs a small server
 (config "siege": members 1), the owner's income (a part of what the shops take), a castle that keeps its gates' fortification after a won battle.
@@ -36,7 +36,7 @@ WATCH = {36: (0x52d0000, MAP), 40: (0x5310000, 22)}                             
 def config():
     """share/siege/config.csv"""
     out = dict(MONEY=50000000, LEVEL=3, MAXSENTRY=100, WARTIME=4800, REVIVALTICK=15000, DESCREASETICKPERZEOLITE=2000, REIGNOCCUPYTIME=300,
-               REIGNMAXDISTANCE=5, INFORMALARMTIME=5, ZEOLITENONPKTIME=300000)
+               REIGNMAXDISTANCE=5, INFORMALARMTIME=5, ZEOLITENONPKTIME=300000, DAMAGEBONUSRATIO=15)
     p = os.path.join(I.SHARE, "siege", "config.csv")
     if os.path.exists(p): out.update({r[0].strip(): int(r[1]) for r in csv.reader(open(p, encoding="latin-1")) if len(r) > 1 and r[1].strip().lstrip("-").isdigit()})
     return out
@@ -269,10 +269,13 @@ class Siege:
     def hit(self, m, p, dmg): s = self.side(p); m.by[s] = m.by.get(s, 0) + dmg
 
     def down(self, m, p):
-        """A gate or a pendant is broken.  A pendant comes back at once for the guild that broke it."""
+        """A gate or a pendant is broken.  A pendant comes back at once for the guild that did it the most damage; who breaks it gets
+        DAMAGEBONUSRATIO % of its endurance on top, and wins a tie (A9 DS.exe 0x4fd570, 0x4fd630)."""
         m.corpse_at = 0; m.respawn_at = 1e18; now = time.monotonic(); m.state = IN.ST_DEAD
         log.info("%s broke %s", p.ch["name"], m.st["name"])
-        self.back.append((now + (2 if m.uid in GATES else 3), m, self.side(p)))
+        last = self.side(p); m.by[last] = m.by.get(last, 0) + m.st["hp"] * self.cfg["DAMAGEBONUSRATIO"] // 100
+        most = max((g for g in m.by if self.state(g) in (OWNER, FIGHTER)), key=lambda g: (m.by[g], g == last), default=last)
+        self.back.append((now + (2 if m.uid in GATES else 3), m, most))
         if m.uid not in GATES: m.owner = 0
 
     def guard_down(self, m):

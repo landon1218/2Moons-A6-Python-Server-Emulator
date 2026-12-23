@@ -116,6 +116,16 @@ class AuctionMixin:
             self.shop_searching = False
             self.send(0x51a0016, bytes(16))
 
+    def _auction_pay(self, db, amt, item, buyer, when):
+        """What fits into the purse now (a purse holds pcdata.MAX_MONEY, the rest would be cut off at the next login); the rest waits."""
+        from .pcdata import money_room
+        ch = self.ch; fits = money_room(ch, amt); ch["money"] = ch.get("money", 0) + fits
+        if fits < amt: db.ah_add_payout(ch["id"], amt - fits, item, buyer, when)
+        if hasattr(self, "sys_msg"):
+            if fits: self.sys_msg("Auction sold: %s to %s for %s DIL." % (item, buyer, f"{fits:,}"))
+            if fits < amt: self.sys_msg("%s DIL for %s wait at the auction: you cannot carry more." % (f"{amt - fits:,}", item))
+        return fits
+
     def deliver_auction_payouts(self):
         """Credit any pending DIL from offline Global AH sales."""
         ch = getattr(self, "ch", None)
@@ -127,11 +137,7 @@ class AuctionMixin:
             return 0
         total = 0
         for po in payouts:
-            amt = max(0, int(po["amount"]))
-            ch["money"] = min(2_000_000_000, ch.get("money", 0) + amt)
-            total += amt
-            if hasattr(self, "sys_msg"):
-                self.sys_msg("Auction sold: %s to %s for %s DIL." % (po["item_name"], po["buyer_name"], f"{amt:,}"))
+            total += self._auction_pay(db, max(0, int(po["amount"])), po["item_name"], po["buyer_name"], po["t"])
         self.sync_money()
         self.save()
         return total
@@ -181,10 +187,8 @@ class AuctionMixin:
         if sid > 0:
             online = self.server.players.get(sid)
             if online and online.ch and online.in_world:
-                online.ch["money"] = min(2_000_000_000, online.ch.get("money", 0) + price)
+                online._auction_pay(db, price, iname, ch["name"], time.time())
                 online.sync_money(); online.save()
-                if hasattr(online, "sys_msg"):
-                    online.sys_msg("Auction sold: %s to %s for %s DIL." % (iname, ch["name"], f"{price:,}"))
             else:
                 db.ah_add_payout(sid, price, iname, ch["name"], time.time())
         return OK

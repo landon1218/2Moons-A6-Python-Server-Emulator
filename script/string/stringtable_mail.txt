@@ -65,4 +65,272 @@ code 13
 Receive DIL
 }
 
+code 14
+{
+Received Mail:
+}
+
+code 15
+{
+Unread Mail:
+}
+
+code 16
+{
+<color=ff0000>Only the 10 newest letters are shown here.</color>
+<color=ff0000>Delete the ones you have read to see the others.</color>
+}
+
+code 17
+{
+1 M
+}
+
+code 18
+{
+100 K
+}
+
+code 19
+{
+10 K
+}
+
+code 20
+{
+Postage: %s DIL
+}
+
+code 21
+{
+Cancel
+}
+
+code 22
+{
+Open Mail
+}
+
+code 23
+{
+From
+}
+
+code 24
+{
+<color=ff0000>A letter can only be deleted</color>
+<color=ff0000>once its item and DIL are taken.</color>
+}
+
+code 25
+{
+Reply
+}
+
+code 26
+{
+Close
+}
+
+code 27
+{
+Can send upto 100 thousand Dils only.
+}
+
+code 28
+{
+Please type in the receiver.
+}
+
+code 29
+{
+Please enter the title.
+}
+
+code 30
+{
+Please enter the body of your mail.
+}
+
+code 31
+{
+You don't have enough Dils.
+}
+
+code 32
+{
+Send Mail
+}
+
+code 33
+{
+<color=00ff00>Attachment</color> %s <color=00ff00>Attached Dil</color> %s
+}
+
+code 34
+{
+None
+}
+
+code 35
+{
+Mail has been sent.
+}
+
+code 36
+{
+Cannot find the recipient.
+}
+
+code 38
+{
+Item to attach do not exist in the inventory.
+}
+
+code 39
+{
+Cannot send sould bound items.
+}
+
+code 40
+{
+Can't send quest items.
+}
+
+code 41
+{
+Cannot send mail due to system failure.
+}
+
+code 44
+{
+Attachment
+}
+
+code 45
+{
+Attached DIL
+}
+
+code 46
+{
+Cannot attach periodic items.
+}
+
+code 47
+{
+Cannot attach items you are wearing.
+}
+
+code 48
+{
+<color=ff0000>To be deleted</color>
+}
+
+code 49
+{
+You cannot exchange your equipments while
+using the Mailbox.
+}
+
+code 50
+{
+%d day(s)
+}
+
+code 51
+{
+Invalid input.
+}
+
+code 52
+{
+Failed to verify the number of mail messages.
+}
+
+code 53
+{
+No mail has been received.
+}
+
+code 54
+{
+Error when checking mailbox
+}
+
+code 55
+{
+Cannot modify now.
+}
+
+code 56
+{
+Update message error
+}
+
+code 57
+{
+No mail has been received.
+}
+
+code 58
+{
+There are no available items to accept.
+}
+
+code 59
+{
+There is no available dil to accept.
+}
+
+code 60
+{
+Your dil will exceed 1,000,000,000 upon accepting this dil; cannot accept the dil.
+}
+
+code 61
+{
+Failed to execute the mail deletion process.
+}
+
+code 62
+{
+Failed to delete the mail.
+}
+
+code 63
+{
+Failed to load the list of mail messages.
+}
+
+code 64
+{
+The mail cannot be deleted because it has an item attachment.
+}
+
+code 65
+{
+The mail cannot be deleted because it has a dil attachment.
+}
+
+code 66
+{
+This character is restricted from sending mail.
+}
+
+code 67
+{
+Click an item in your inventory to put it into the letter.
+}
+
+code 68
+{
+Take Item
+}
+
+code 69
+{
+Take DIL
+}
+
 </cate>

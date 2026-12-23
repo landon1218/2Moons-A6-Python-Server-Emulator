@@ -622,6 +622,16 @@ def bag_pages(ch):
     return max(2, min(BAGS, int(ch.get("bag_pages", 2))))
 
 
+def no_room(ch, it):
+    """Why a thing does not go into the bag: a tall one needs its cells in one piece, however many single cells are free."""
+    bag, (w, h) = Bag(ch), size(it)
+    free = bag.PAGES * bag.W * bag.H - len(set().union(*[bag.cells(*e) or set() for e in bag.entries]))
+    t = table().get(norm(it)["i"]) or {"name": "?"}
+    if free < w * h:
+        return "No room for %s: all %d bag pages are full." % (t["name"], bag.PAGES)
+    return "No room for %s: it needs %d x %d free cells in one piece. %d cells are free on %d pages, but none of the gaps is big enough." % (t["name"], w, h, free, bag.PAGES)
+
+
 def loadstorage_record(ch, key="storage"):
     """LoadStorage (0x2040003): u16 TotalSize (BE), then {u8 size incl. these 2 bytes, u8 position, stream item}.
     key "pet_bag" shows the pet's inventory in the same window."""

@@ -37,6 +37,9 @@ LEAP = {83: 1.8, 2021: 2.5}      # Jumping Crash (AK), Leap Attack (Half Bagi â€
 # skill index -> extra forward offset (tiles along heading) for ResultEffectID anchor so the ground
 # crack aligns with the weapon impact in front of the landed model (jumpingcrash_boom adds 1.0 via startposition 0 0 -1)
 FX_FORWARD = {83: 0.5}
+AROUND = 3000005      # a repeating area of a skill one casts on oneself: with this code it burns round the caster and goes where the caster goes
+#                       (Dead Spark's "flame on the body", Blowoffury's shield, Dark Soul); 3000006 stays where it was cast (Protection Sanctuary)
+TOUCH = 0.25          # seconds between two looks at who touches such a flame
 TILE = 128.0          # Arg radii are in 1/128 tile units (Jumping Crash 384 = 3 tiles, Distance 4)
 
 # option codes that change server-side numbers (status.csv / passive skill rows)
@@ -257,7 +260,7 @@ def remotes():
         p = os.path.join(DIR, "..", "creature", "remote.csv")
         for r in csv.reader(open(p, encoding="cp949", errors="replace")):
             if r and r[0].isdigit():
-                _remotes[int(r[0])] = dict(eid=int(r[1] or 0), life=int(r[3] or 0), speed=float(r[7] or 20), rc=int(r[5] or 0),
+                _remotes[int(r[0])] = dict(eid=int(r[1] or 0), sid=int(r[2] or 0), life=int(r[3] or 0), speed=float(r[7] or 20), rc=int(r[5] or 0),
                                            maxdist=float(r[6] or 15),
                                            hitcycle=int(r[17] or 0) if len(r) > 17 and r[17].strip().isdigit() else 0)
     return _remotes
@@ -344,8 +347,40 @@ def strikes(sk):
     """Is this skill an attack: does any of its steps damage or weaken an enemy (apply() below)?"""
     if sk.passive:
         return False
-    codes = {r[0] for lv in sk.levels for step in range(8) for r in [sk.row(lv, step)] if r}
-    return any(c // 1000000 in (1, 3) or c // 1000000 == 4 and c % 1000000 in (2, 103, 201) for c in codes) or not sk.rows
+    codes = {_does(r) for lv in sk.levels for step in range(8) for r in [sk.row(lv, step)] if r}
+    return any(c // 1000000 in (1, 3) or c // 1000000 == 4 and c % 1000000 in (2, 103, 201, 202) for c in codes) or not sk.rows
+
+
+def _does(row):
+    """The result code of a row; of a projectile that helps or weakens instead of striking (Shield Field), the code of what it does."""
+    rc = row[0]; own = remotes().get(row[1][0], {}).get("rc", 0) if rc // 1000000 == 3 else 0
+    return own if own // 1000000 == 4 else rc
+
+
+def _burn(world, p, sk, rm, r, blow, foes):
+    """A repeating area that goes with its caster: whoever touches it is hit at once, and again every HitCycle while still in it."""
+    n = max(1, math.ceil(rm["hitcycle"] / 1000.0 / TOUCH)); ticks = max(1, rm["life"] // rm["hitcycle"]) * n
+    here, last, gone = p.ch["map"], {}, []
+
+    def look(i):
+        if gone or p.ch is None or p.ch["map"] != here or p.dead: gone.append(1); return
+        hits = 0
+        for v in foes(*p.pos, r):
+            k = v.ch["id"] if hasattr(v, "pos") else v.oid
+            if i - last.get(k, -n) >= n: last[k] = i; blow(v); hits += 1
+        if hits: log.info("%s %s burns %d (%d/%d)", p.ch["name"], sk.file, hits, i + 1, ticks)
+    for i in range(ticks): _later(0.3 + i * rm["hitcycle"] / 1000.0 / n, lambda i=i: look(i))
+
+
+def _pulse(world, p, mp, rc, a, x, y, tgt):
+    """One beat of an area that helps the party (4000101) or weakens enemies (4000202).  a = Arg1..: projectile, radius, chance, status, ms"""
+    r = max(1.5, a[1] / TILE)
+    if not CO.harms(a[3]):
+        who = [q for q in PA.near(world, p, x, y, r) if random.randint(1, 100) <= max(1, a[2])]
+        for q in who: q.add_status(a[3], a[4])
+        return len(who)
+    who = [m for m in list(mp.monsters.values()) if not m.dead and not m.team and _in_radius(m.x, m.y, x, y, r)] + enemies(world, p, x, y, r, tgt)
+    return sum(1 for v in who if CO.put(world, p, v, a[3], a[4], a[2]))
 
 
 def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
@@ -463,17 +498,25 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
         if rm.get("hitcycle") and is_area and not show:
             # a standing remote (Fire Fury's pillar: no flight effect, EffectTime 4000, HitCycle 500):
             # the area is hit every HitCycle ms for the remote's life, centred where it was cast
-            x, y = (target.x, target.y) if target else (cx, cy)
+            alone = sk.on_self()                         # whatever else is chosen, such a skill is about its caster
+            x, y = (target.x, target.y) if target and not alone else (cx, cy)
             r = max(1.5, a[1] / TILE)
             play_effect(world, p, fx, x, y)
-            if flying:
+            if flying and not alone:
                 launch_remote(world, p, a[0], aim)      # remotes with their own visual (storms, waves)
+            elif rm["eid"]:                              # nobody to fly to: it stands where it was cast
+                play_effect(world, p, (rm["eid"], rm["sid"], rm["life"]), x, y, heading=heading)
+            if alone and rc == AROUND:
+                def foes(x, y, r): return [m for m in list(mp.monsters.values()) if not m.dead and _in_radius(m.x, m.y, x, y, r)] + enemies(world, p, x, y, r, tgt)
+                return _burn(world, p, sk, rm, r, lambda v: hit_pc(v, a[3], deb) if hasattr(v, "pos") else hit(v, a[3], deb, fx_each=False), foes)
             cyc = rm["hitcycle"] / 1000.0
             ticks = max(1, rm["life"] // rm["hitcycle"])
 
             def tick(i):
                 if p.ch is None or p.ch["map"] != mp.id:
                     return
+                if rm["rc"] // 1000000 == 4:
+                    return log.info("%s %s beat %d/%d -> %d", p.ch["name"], sk.file, i + 1, ticks, _pulse(world, p, mp, rc, a, x, y, tgt))
                 n = sum(1 for m in list(mp.monsters.values())
                         if not m.dead and _in_radius(m.x, m.y, x, y, r) and (hit(m, a[3], deb, fx_each=False) or True))
                 n += sum(1 for q in enemies(world, p, x, y, r, tgt) if hit_pc(q, a[3], deb) or True)

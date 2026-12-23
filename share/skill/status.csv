@@ -5646,9 +5646,9 @@ Index,Description,IconIndex,OptionCount,Option0_code,Option0_Value,Option1_code,
 7371,It's hot...not?,754,0,NONE,0,NONE,0,NONE,0,1
 7381,Aftermath of the explosion,755,0,NONE,0,NONE,0,NONE,0,1
 7382,Bloody Darkness\Darkness warps around the whole body.,756,0,NONE,0,NONE,0,NONE,0,1
-5701,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-20,NONE,0,NONE,0,1
-5702,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-50,NONE,0,NONE,0,1
-5703,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-80,NONE,0,NONE,0,1
+5701,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-1,NONE,0,NONE,0,1
+5702,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-1,NONE,0,NONE,0,1
+5703,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-2,NONE,0,NONE,0,1
 5704,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-3,NONE,0,NONE,0,1
 5705,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-4,NONE,0,NONE,0,1
 5706,Poison\Decrease all elemental resistances,298,1,RESIST_ALL_ADD,-5,NONE,0,NONE,0,1
@@ -5682,3 +5682,52 @@ Index,Description,IconIndex,OptionCount,Option0_code,Option0_Value,Option1_code,
 5744,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1
 5745,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1
 5746,Addiction\Max HP Decrease,700,1,HP_MAX_MUL,-10,NONE,0,NONE,0,1
+2521,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-3,NONE,0,NONE,0,1
+2522,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-4,NONE,0,NONE,0,1
+2523,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-5,NONE,0,NONE,0,1
+2524,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-7,NONE,0,NONE,0,1
+2525,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-9,NONE,0,NONE,0,1
+2526,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-10,NONE,0,NONE,0,1
+2527,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-11,NONE,0,NONE,0,1
+2528,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-13,NONE,0,NONE,0,1
+2529,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-14,NONE,0,NONE,0,1
+2530,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-16,NONE,0,NONE,0,1
+2531,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-19,NONE,0,NONE,0,1
+2532,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-21,NONE,0,NONE,0,1
+2533,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-24,NONE,0,NONE,0,1
+2534,Electrocute\Ice Resistance Decrease,570,1,RESIST_ICE_ADD,-27,NONE,0,NONE,0,1
+3467,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,82300,NONE,0,NONE,0,1
+3468,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,87700,NONE,0,NONE,0,1
+3469,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,93100,NONE,0,NONE,0,1
+3470,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,98500,NONE,0,NONE,0,1
+3471,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,103900,NONE,0,NONE,0,1
+3472,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,109300,NONE,0,NONE,0,1
+3473,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,114700,NONE,0,NONE,0,1
+3474,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,120100,NONE,0,NONE,0,1
+3475,Bleeding\Constant HP Decrease\Guard Decrease,697,1,HP_DECREASE_ADD,125500,NONE,0,NONE,0,1
+3776,Shock\Can't Move,360,3,SPEED_MOVE_MUL,-100,SPEED_ATTACK_MUL,-100,SKILL_USESKILL,1,1
+3791,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,5,HP_MAX_MUL,5,STAT_STR_ADD,25,1
+3792,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,6,HP_MAX_MUL,6,STAT_STR_ADD,28,1
+3793,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,7,HP_MAX_MUL,7,STAT_STR_ADD,30,1
+3794,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,8,HP_MAX_MUL,8,STAT_STR_ADD,33,1
+3795,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,9,HP_MAX_MUL,9,STAT_STR_ADD,35,1
+3796,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,10,HP_MAX_MUL,10,STAT_STR_ADD,38,1
+3797,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,11,HP_MAX_MUL,11,STAT_STR_ADD,40,1
+3798,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,12,HP_MAX_MUL,12,STAT_STR_ADD,43,1
+3799,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,13,HP_MAX_MUL,13,STAT_STR_ADD,45,1
+3800,Upgrade\Speed Move Increase\Max HP Increase\STR DEX Heal SPR Increase,765,3,SPEED_MOVE_MUL,15,HP_MAX_MUL,15,STAT_STR_ADD,50,1
+3801,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-5,HP_MAX_MUL,-3,STAT_STR_ADD,-12,1
+3802,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-6,HP_MAX_MUL,-4,STAT_STR_ADD,-14,1
+3803,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-7,HP_MAX_MUL,-4,STAT_STR_ADD,-16,1
+3804,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-8,HP_MAX_MUL,-5,STAT_STR_ADD,-18,1
+3805,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-9,HP_MAX_MUL,-5,STAT_STR_ADD,-20,1
+3806,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-10,HP_MAX_MUL,-6,STAT_STR_ADD,-22,1
+3807,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-11,HP_MAX_MUL,-6,STAT_STR_ADD,-24,1
+3808,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-12,HP_MAX_MUL,-7,STAT_STR_ADD,-26,1
+3809,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-13,HP_MAX_MUL,-7,STAT_STR_ADD,-28,1
+3810,Upgrade\Speed Move Decrease\Max HP Decrease\STR DEX Heal SPR Decrease,766,3,SPEED_MOVE_MUL,-15,HP_MAX_MUL,-10,STAT_STR_ADD,-30,1
+4401,Recovery\Continuous Shield Recovery,767,1,SHIELD_RECOVERY_ADD,130000,NONE,0,NONE,0,1
+4402,Recovery\Continuous Shield Recovery,767,1,SHIELD_RECOVERY_ADD,140000,NONE,0,NONE,0,1
+4403,Recovery\Continuous Shield Recovery,767,1,SHIELD_RECOVERY_ADD,150000,NONE,0,NONE,0,1
+4404,Recovery\Continuous Shield Recovery,767,1,SHIELD_RECOVERY_ADD,160000,NONE,0,NONE,0,1
+4405,Recovery\Continuous Shield Recovery,767,1,SHIELD_RECOVERY_ADD,170000,NONE,0,NONE,0,1

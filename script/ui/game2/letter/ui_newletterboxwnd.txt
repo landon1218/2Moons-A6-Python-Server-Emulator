@@ -1,0 +1,1092 @@
+<window>
+name newletterwnd
+enable true
+visible true
+layer 100
+position center center
+rect -334 -311 -3 312
+titlerect 7 7 295 30
+<panel>
+id pan_back
+enable true
+visible true
+layer 1
+rect 0 0 331 623
+<image>
+key none
+screen New2018_letter
+index 1
+</image>
+<label>
+id lbl_wndtitle
+enable true
+visible true
+layer 10
+align center
+rect 8 12 315 24
+<title>
+color ffffffff
+fontIndex 4
+text2 250 1
+</title>
+</label>
+<button>
+id btn_close
+enable true
+visible true
+layer 100
+rect 302 12 15 15
+sound 0
+<image>
+key none
+screen New2018_letter
+index 101
+</image>
+<image>
+key over
+screen New2018_letter
+index 102
+</image>
+<image>
+key down
+screen New2018_letter
+index 103
+</image>
+</button>
+<button>
+id btn_tab_0
+enable true
+visible true
+layer 100
+align center
+rect 9 39 74 22
+<image>
+key none
+screen New2018_letter
+index 105
+</image>
+<image>
+key check
+screen New2018_letter
+index 104
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 6
+text2 250 2
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 4
+</title>
+</button>
+<button>
+id btn_tab_1
+enable true
+visible true
+layer 100
+align center
+rect 86 39 74 22
+<image>
+key none
+screen New2018_letter
+index 105
+</image>
+<image>
+key check
+screen New2018_letter
+index 104
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 0 6
+text2 250 32
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 0 6
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 1 7
+</title>
+<title>
+state check
+color ffffffff
+fontIndex 2
+position 0 4
+</title>
+</button>
+<panel>
+id pan_receivebox
+enable true
+visible true
+layer 0
+rect 7 63 317 516
+<image>
+key none
+screen New2018_letter
+index 3
+</image>
+<label>
+id lbl_tagtotalletter
+enable true
+visible true
+layer 100
+align center
+rect 17 9 55 13
+<title>
+color fff4be3d
+fontIndex 4
+text2 250 14
+</title>
+</label>
+<label>
+id lbl_totalletter
+enable true
+visible true
+layer 100
+align center
+rect 73 9 40 13
+<title>
+color fff4be3d
+fontIndex 4
+</title>
+</label>
+<label>
+id lbl_tagnotreadletter
+enable true
+visible true
+layer 100
+align center
+rect 170 9 80 13
+<title>
+color fff4be3d
+fontIndex 4
+text2 250 15
+</title>
+</label>
+<label>
+id lbl_notreadletter
+enable true
+visible true
+layer 100
+align center
+rect 255 9 40 13
+<title>
+color fff4be3d
+fontIndex 4
+</title>
+</label>
+<label>
+id lbl_tagwarning
+enable true
+visible false
+layer 100
+align center
+multiline true
+rect 6 29 303 28
+<title>
+color fff4be3d
+fontIndex 4
+text2 250 16
+</title>
+</label>
+<maillist>
+id maillist
+enable true
+visible true
+layer 100
+rect 0 65 317 451
+nodewidth 300
+nodeheight 45
+offset 0
+topmargin 0
+gab 0
+<casebox>
+id maillist_listcontent_0
+enable true
+visible false
+layer 100
+align left top
+rect 1 0 300 45
+icon 5 1 47 43
+title 60 6 230 20
+content 60 24 296 38
+time 236 6 296 20
+<iconimg>
+key none
+screen New2018_letter
+index 2
+</image>
+<image>
+key none
+color 0x00000000
+</image>
+<image>
+key over
+screen New2018_letter
+index 27
+</image>
+<image>
+key check
+screen New2018_letter
+index 27
+</image>
+</casebox>
+<vscroll>
+id maillist_scroll
+enable true
+visible true
+layer 10
+rect 300 0 13 450
+maxvalue 0
+buttontick 1
+<button>
+id maillist_scroll_upbtn
+enable true
+visible true
+layer 100
+rect 0 0 13 13
+type 1
+<image>
+key 0
+screen New2018_letter
+index 109
+</image>
+<image>
+key over
+screen New2018_letter
+index 110
+</image>
+<image>
+key down
+screen New2018_letter
+index 111
+</image>
+</button>
+<button>
+id maillist_scroll_downbtn
+enable true
+visible true
+layer 100
+rect 0 437 13 13
+type 1
+<image>
+key 0
+screen New2018_letter
+index 112
+</image>
+<image>
+key over
+screen New2018_letter
+index 113
+</image>
+<image>
+key down
+screen New2018_letter
+index 114
+</image>
+</button>
+<panel>
+id maillist_scroll_bar
+enable true
+visible true
+layer 100
+rect 0 0 13 36
+moveable true
+noneimage true
+<image>
+key none
+screen New2018_letter
+index 115
+</image>
+<image>
+key over
+screen New2018_letter
+index 116
+</image>
+</panel>
+</vscroll>
+</maillist>
+</panel>
+<panel>
+id pan_sendbox
+enable true
+visible false
+layer 100
+rect 7 63 317 516
+<image>
+key none
+screen New2018_letter
+index 2
+</image>
+<label>
+id lbl_tagreceivename
+enable true
+visible true
+layer 100
+align center
+rect 18 13 53 13
+<title>
+color fff4be3d
+fontIndex 4
+text2 250 7
+</title>
+</label>
+<edit>
+id edit_receivename
+enable true
+visible true
+layer 200
+rect 83 13 100 13
+maxlength 20
+font_type 2
+input_type 0
+align over
+color ffffffff
+multiline false
+<image>
+key none
+color 0x00000000
+</image>
+</edit>
+<panel>
+id pan_friendlist
+enable true
+visible false
+layer 300
+rect 81 27 145 112
+<image>
+key none
+screen New2018_letter
+index 24
+</image>
+<button>
+id btn_friend_0
+enable true
+visible false
+layer 20
+rect 2 1 127 15
+sound 0
+<image>
+key none
+color 0x00000000
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 4 1
+</title>
+<title>
+state over
+color FF74AEE4
+fontIndex 4
+position 4 1
+</title>
+<title>
+state down
+color FFFFB900
+fontIndex 4
+position 4 1
+</title>
+</button>
+<button>
+id btn_friend_1
+enable true
+visible false
+layer 20
+rect 2 17 127 15
+sound 0
+<image>
+key none
+color 0x00000000
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 4 1
+</title>
+<title>
+state over
+color FF74AEE4
+fontIndex 4
+position 4 1
+</title>
+<title>
+state down
+color FFFFB900
+fontIndex 4
+position 4 1
+</title>
+</button>
+<button>
+id btn_friend_2
+enable true
+visible false
+layer 20
+rect 2 33 127 15
+sound 0
+<image>
+key none
+color 0x00000000
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 4 1
+</title>
+<title>
+state over
+color FF74AEE4
+fontIndex 4
+position 4 1
+</title>
+<title>
+state down
+color FFFFB900
+fontIndex 4
+position 4 1
+</title>
+</button>
+<button>
+id btn_friend_3
+enable true
+visible false
+layer 20
+rect 2 49 127 15
+sound 0
+<image>
+key none
+color 0x00000000
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 4 1
+</title>
+<title>
+state over
+color FF74AEE4
+fontIndex 4
+position 4 1
+</title>
+<title>
+state down
+color FFFFB900
+fontIndex 4
+position 4 1
+</title>
+</button>
+<button>
+id btn_friend_4
+enable true
+visible false
+layer 20
+rect 2 64 127 15
+sound 0
+<image>
+key none
+color 0x00000000
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 4 1
+</title>
+<title>
+state over
+color FF74AEE4
+fontIndex 4
+position 4 1
+</title>
+<title>
+state down
+color FFFFB900
+fontIndex 4
+position 4 1
+</title>
+</button>
+<button>
+id btn_friend_5
+enable true
+visible false
+layer 20
+rect 2 80 127 15
+sound 0
+<image>
+key none
+color 0x00000000
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 4 1
+</title>
+<title>
+state over
+color FF74AEE4
+fontIndex 4
+position 4 1
+</title>
+<title>
+state down
+color FFFFB900
+fontIndex 4
+position 4 1
+</title>
+</button>
+<button>
+id btn_friend_6
+enable true
+visible false
+layer 20
+rect 2 96 127 15
+sound 0
+<image>
+key none
+color 0x00000000
+</image>
+<title>
+state none
+color ffffffff
+fontIndex 4
+position 4 1
+</title>
+<title>
+state over
+color FF74AEE4
+fontIndex 4
+position 4 1
+</title>
+<title>
+state down
+color FFFFB900
+fontIndex 4
+position 4 1
+</title>
+</button>
+<vscroll>
+id scr_friend
+enable true
+visible true
+layer 200
+rect 131 1 13 110
+maxvalue 0
+buttontick 1
+<button>
+id scr_friend_upbtn
+enable true
+visible true
+layer 100
+rect 0 0 13 13
+type 1
+<image>
+key 0
+screen New2018_letter
+index 109
+</image>
+<image>
+key over
+screen New2018_letter
+index 110
+</image>
+<image>
+key down
+screen New2018_letter
+index 111
+</image>
+</button>
+<button>
+id scr_friend_downbtn
+enable true
+visible true
+layer 100
+rect 0 97 13 13
+type 1
+<image>
+key 0
+screen New2018_letter
+index 112
+</image>
+<image>
+key over
+screen New2018_letter
+index 113
+</image>
+<image>
+key down
+screen New2018_letter
+index 114
+</image>
+</button>
+<panel>
+id scr_friend_bar
+enable true
+visible true
+layer 100
+rect 0 0 13 36
+moveable true
+noneimage true
+<image>
+key none
+screen New2018_letter
+index 115
+</image>
+<image>
+key over
+screen New2018_letter
+index 116
+</image>
+</panel>
+</vscroll>
+</panel>
+<button>
+id btn_listbox
+enable true
+visible true
+layer 210
+rect 212 13 14 14
+sound 0
+<image>
+key none
+screen etc_01
+index 15
+</image>
+<image>
+key over
+screen etc_01
+index 16
+</image>
+<image>
+key down
+screen etc_01
+index 17
+</image>
+</button>
+<label>
+id lbl_tagtitle
+enable true
+visible true
+layer 100
+align left
+rect 18 40 53 13
+<title>
+color fff4be3d
+fontIndex 4
+text2 250 9
+</title>
+</label>
+<edit>
+id edit_title
+enable true
+visible true
+layer 10
+rect 83 40 221 13
+maxlength 30
+font_type 2
+input_type 0
+align over
+color ffffffff
+multiline false
+<image>
+key none
+color 0x00000000
+</image>
+</edit>
+<textbox>
+id textbox
+enable true
+visible true
+layer 9
+rect 49 67 275 250
+lineheight 16
+inputmode true
+input_type 0
+maxlength 500
+margin 10 4
+fonttype 2
+autoline true
+color FFFFFFFF
+<vscroll>
+id textbox_scroll
+enable true
+visible true
+layer 10
+rect 250 0 12 250
+maxvalue 0
+buttontick 1
+<button>
+id textbox_scroll_upbtn
+enable true
+visible true
+layer 100
+rect 0 0 13 13
+type 1
+<image>
+key 0
+screen New2018_letter
+index 109
+</image>
+<image>
+key over
+screen New2018_letter
+index 110
+</image>
+<image>
+key down
+screen New2018_letter
+index 111
+</image>
+</button>
+<button>
+id textbox_scroll_downbtn
+enable true
+visible true
+layer 100
+rect 0 237 13 13
+type 1
+<image>
+key 0
+screen New2018_letter
+index 112
+</image>
+<image>
+key over
+screen New2018_letter
+index 113
+</image>
+<image>
+key down
+screen New2018_letter
+index 114
+</image>
+</button>
+<panel>
+id textbox_scroll_bar
+enable true
+visible true
+layer 100
+rect 0 0 13 36
+moveable true
+noneimage true
+<image>
+key none
+screen New2018_letter
+index 115
+</image>
+<image>
+key over
+screen New2018_letter
+index 116
+</image>
+</panel>
+</vscroll>
+</textbox>
+<label>
+id lbl_tagsendgoods
+enable true
+visible true
+align center
+layer 108
+rect 1 324 136 13
+<title>
+color fff4be3d
+fontIndex 2
+text2 250 10
+</title>
+</label>
+<label>
+id lbl_tagsenddil
+enable true
+visible true
+align center
+layer 108
+rect 139 324 177 13
+<title>
+color fff4be3d
+fontIndex 2
+text2 250 11
+</title>
+</label>
+<item>
+id letter_item
+enable true
+visible true
+layer 1
+rect 18 361 102 136
+cellsize 32 32
+moveable true
+align center
+</item>
+<edit>
+id edit_dil
+enable true
+visible true
+layer 100
+rect 188 374 103 11
+maxlength 10
+font_type 2
+input_type 2
+align right
+color ff00ff00
+multiline false
+<image>
+key none
+color 0x00000000
+</image>
+</edit>
+<button>
+id btn_million
+enable true
+visible true
+layer 100
+rect 148 398 46 21
+sound 0
+<image>
+key none
+screen New2018_letter
+index 4
+</image>
+<image>
+key over
+screen New2018_letter
+index 5
+</image>
+<image>
+key down
+screen New2018_letter
+index 6
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 5 1
+text2 250 17
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 5 1
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 6 2
+</title>
+</button>
+<button>
+id btn_100thousand
+enable true
+visible true
+layer 100
+rect 204 398 46 21
+sound 0
+<image>
+key none
+screen New2018_letter
+index 4
+</image>
+<image>
+key over
+screen New2018_letter
+index 5
+</image>
+<image>
+key down
+screen New2018_letter
+index 6
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 8 1
+text2 250 18
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 8 1
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 9 2
+</title>
+</button>
+<button>
+id btn_10thousand
+enable true
+visible true
+layer 100
+rect 260 398 46 21
+sound 0
+<image>
+key none
+screen New2018_letter
+index 4
+</image>
+<image>
+key over
+screen New2018_letter
+index 5
+</image>
+<image>
+key down
+screen New2018_letter
+index 6
+</image>
+<title>
+state none
+color ff929292
+fontIndex 2
+position 12 1
+text2 250 19
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 2
+position 12 1
+</title>
+<title>
+state down
+color ff929292
+fontIndex 2
+position 13 2
+</title>
+</button>
+<label>
+id lbl_tagtax
+enable true
+visible true
+align center
+layer 108
+rect 139 456 178 13
+<title>
+color fff4be3d
+fontIndex 2
+text2 250 20
+</title>
+</label>
+<button>
+id btn_send
+enable true
+visible true
+layer 100
+rect 157 491 65 20
+sound 0
+<image>
+key none
+screen New2018_letter
+index 106
+</image>
+<image>
+key over
+screen New2018_letter
+index 107
+</image>
+<image>
+key down
+screen New2018_letter
+index 108
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 12 3
+text2 250 12
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 12 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 13 4
+</title>
+</button>
+<button>
+id btn_cancel
+enable true
+visible true
+layer 100
+rect 233 491 65 20
+sound 0
+<image>
+key none
+screen New2018_letter
+index 106
+</image>
+<image>
+key over
+screen New2018_letter
+index 107
+</image>
+<image>
+key down
+screen New2018_letter
+index 108
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 16 3
+text2 250 21
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 16 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 17 4
+</title>
+</button>
+</panel>
+</panel>
+</window>

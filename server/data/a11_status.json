@@ -19971,6 +19971,146 @@
 ]
 ]
 },
+"2521": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-3
+]
+]
+},
+"2522": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-4
+]
+]
+},
+"2523": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-5
+]
+]
+},
+"2524": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-7
+]
+]
+},
+"2525": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-9
+]
+]
+},
+"2526": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-10
+]
+]
+},
+"2527": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-11
+]
+]
+},
+"2528": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-13
+]
+]
+},
+"2529": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-14
+]
+]
+},
+"2530": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-16
+]
+]
+},
+"2531": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-19
+]
+]
+},
+"2532": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-21
+]
+]
+},
+"2533": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-24
+]
+]
+},
+"2534": {
+"desc": "Electrocute\\Ice Resistance Decrease",
+"group": 112,
+"opts": [
+[
+"RESIST_ICE_ADD",
+-27
+]
+]
+},
 "2541": {
 "desc": "Freeze\\Prevent movement",
 "group": 111,
@@ -31001,6 +31141,132 @@
 ]
 ]
 },
+"3467": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+82300
+],
+[
+"BALANCE_GUARD_ADD",
+-300
+]
+]
+},
+"3468": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+87700
+],
+[
+"BALANCE_GUARD_ADD",
+-400
+]
+]
+},
+"3469": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+93100
+],
+[
+"BALANCE_GUARD_ADD",
+-500
+]
+]
+},
+"3470": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+98500
+],
+[
+"BALANCE_GUARD_ADD",
+-600
+]
+]
+},
+"3471": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+103900
+],
+[
+"BALANCE_GUARD_ADD",
+-700
+]
+]
+},
+"3472": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+109300
+],
+[
+"BALANCE_GUARD_ADD",
+-800
+]
+]
+},
+"3473": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+114700
+],
+[
+"BALANCE_GUARD_ADD",
+-900
+]
+]
+},
+"3474": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+120100
+],
+[
+"BALANCE_GUARD_ADD",
+-1000
+]
+]
+},
+"3475": {
+"desc": "Bleeding\\Constant HP Decrease\\Guard Decrease",
+"group": 108,
+"opts": [
+[
+"HP_DECREASE_ADD",
+125500
+],
+[
+"BALANCE_GUARD_ADD",
+-1100
+]
+]
+},
 "3481": {
 "desc": "Protection\\Hiding",
 "group": 104,
@@ -32503,6 +32769,586 @@
 ]
 ]
 },
+"3776": {
+"desc": "Shock\\Can't Move",
+"group": 109,
+"opts": [
+[
+"ACTION_DISALLOW_MOVE",
+1
+]
+]
+},
+"3791": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+5
+],
+[
+"HP_MAX_MUL",
+5
+],
+[
+"STAT_STR_ADD",
+25
+],
+[
+"STAT_DEX_ADD",
+25
+],
+[
+"STAT_CON_ADD",
+25
+],
+[
+"STAT_SPR_ADD",
+25
+]
+]
+},
+"3792": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+6
+],
+[
+"HP_MAX_MUL",
+6
+],
+[
+"STAT_STR_ADD",
+28
+],
+[
+"STAT_DEX_ADD",
+28
+],
+[
+"STAT_CON_ADD",
+28
+],
+[
+"STAT_SPR_ADD",
+28
+]
+]
+},
+"3793": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+7
+],
+[
+"HP_MAX_MUL",
+7
+],
+[
+"STAT_STR_ADD",
+30
+],
+[
+"STAT_DEX_ADD",
+30
+],
+[
+"STAT_CON_ADD",
+30
+],
+[
+"STAT_SPR_ADD",
+30
+]
+]
+},
+"3794": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+8
+],
+[
+"HP_MAX_MUL",
+8
+],
+[
+"STAT_STR_ADD",
+33
+],
+[
+"STAT_DEX_ADD",
+33
+],
+[
+"STAT_CON_ADD",
+33
+],
+[
+"STAT_SPR_ADD",
+33
+]
+]
+},
+"3795": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+9
+],
+[
+"HP_MAX_MUL",
+9
+],
+[
+"STAT_STR_ADD",
+35
+],
+[
+"STAT_DEX_ADD",
+35
+],
+[
+"STAT_CON_ADD",
+35
+],
+[
+"STAT_SPR_ADD",
+35
+]
+]
+},
+"3796": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+10
+],
+[
+"HP_MAX_MUL",
+10
+],
+[
+"STAT_STR_ADD",
+38
+],
+[
+"STAT_DEX_ADD",
+38
+],
+[
+"STAT_CON_ADD",
+38
+],
+[
+"STAT_SPR_ADD",
+38
+]
+]
+},
+"3797": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+11
+],
+[
+"HP_MAX_MUL",
+11
+],
+[
+"STAT_STR_ADD",
+40
+],
+[
+"STAT_DEX_ADD",
+40
+],
+[
+"STAT_CON_ADD",
+40
+],
+[
+"STAT_SPR_ADD",
+40
+]
+]
+},
+"3798": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+12
+],
+[
+"HP_MAX_MUL",
+12
+],
+[
+"STAT_STR_ADD",
+43
+],
+[
+"STAT_DEX_ADD",
+43
+],
+[
+"STAT_CON_ADD",
+43
+],
+[
+"STAT_SPR_ADD",
+43
+]
+]
+},
+"3799": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+13
+],
+[
+"HP_MAX_MUL",
+13
+],
+[
+"STAT_STR_ADD",
+45
+],
+[
+"STAT_DEX_ADD",
+45
+],
+[
+"STAT_CON_ADD",
+45
+],
+[
+"STAT_SPR_ADD",
+45
+]
+]
+},
+"3800": {
+"desc": "Upgrade\\Speed Move Increase\\Max HP Increase\\STR DEX Heal SPR Increase",
+"group": 102,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+15
+],
+[
+"HP_MAX_MUL",
+15
+],
+[
+"STAT_STR_ADD",
+50
+],
+[
+"STAT_DEX_ADD",
+50
+],
+[
+"STAT_CON_ADD",
+50
+],
+[
+"STAT_SPR_ADD",
+50
+]
+]
+},
+"3801": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-5
+],
+[
+"HP_MAX_MUL",
+-3
+],
+[
+"STAT_STR_ADD",
+-12
+],
+[
+"STAT_DEX_ADD",
+-12
+],
+[
+"STAT_CON_ADD",
+-12
+],
+[
+"STAT_SPR_ADD",
+-12
+]
+]
+},
+"3802": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-6
+],
+[
+"HP_MAX_MUL",
+-4
+],
+[
+"STAT_STR_ADD",
+-14
+],
+[
+"STAT_DEX_ADD",
+-14
+],
+[
+"STAT_CON_ADD",
+-14
+],
+[
+"STAT_SPR_ADD",
+-14
+]
+]
+},
+"3803": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-7
+],
+[
+"HP_MAX_MUL",
+-4
+],
+[
+"STAT_STR_ADD",
+-16
+],
+[
+"STAT_DEX_ADD",
+-16
+],
+[
+"STAT_CON_ADD",
+-16
+],
+[
+"STAT_SPR_ADD",
+-16
+]
+]
+},
+"3804": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-8
+],
+[
+"HP_MAX_MUL",
+-5
+],
+[
+"STAT_STR_ADD",
+-18
+],
+[
+"STAT_DEX_ADD",
+-18
+],
+[
+"STAT_CON_ADD",
+-18
+],
+[
+"STAT_SPR_ADD",
+-18
+]
+]
+},
+"3805": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-9
+],
+[
+"HP_MAX_MUL",
+-5
+],
+[
+"STAT_STR_ADD",
+-20
+],
+[
+"STAT_DEX_ADD",
+-20
+],
+[
+"STAT_CON_ADD",
+-20
+],
+[
+"STAT_SPR_ADD",
+-20
+]
+]
+},
+"3806": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-10
+],
+[
+"HP_MAX_MUL",
+-6
+],
+[
+"STAT_STR_ADD",
+-22
+],
+[
+"STAT_DEX_ADD",
+-22
+],
+[
+"STAT_CON_ADD",
+-22
+],
+[
+"STAT_SPR_ADD",
+-22
+]
+]
+},
+"3807": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-11
+],
+[
+"HP_MAX_MUL",
+-6
+],
+[
+"STAT_STR_ADD",
+-24
+],
+[
+"STAT_DEX_ADD",
+-24
+],
+[
+"STAT_CON_ADD",
+-24
+],
+[
+"STAT_SPR_ADD",
+-24
+]
+]
+},
+"3808": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-12
+],
+[
+"HP_MAX_MUL",
+-7
+],
+[
+"STAT_STR_ADD",
+-26
+],
+[
+"STAT_DEX_ADD",
+-26
+],
+[
+"STAT_CON_ADD",
+-26
+],
+[
+"STAT_SPR_ADD",
+-26
+]
+]
+},
+"3809": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-13
+],
+[
+"HP_MAX_MUL",
+-7
+],
+[
+"STAT_STR_ADD",
+-28
+],
+[
+"STAT_DEX_ADD",
+-28
+],
+[
+"STAT_CON_ADD",
+-28
+],
+[
+"STAT_SPR_ADD",
+-28
+]
+]
+},
 "381": {
 "desc": "Protection\\All Damage Tolerance Increase",
 "group": 104,
@@ -32510,6 +33356,36 @@
 [
 "DAMAGERATE_DAMAGEHP_MUL",
 15
+]
+]
+},
+"3810": {
+"desc": "Upgrade\\Speed Move Decrease\\Max HP Decrease\\STR DEX Heal SPR Decrease",
+"group": 109,
+"opts": [
+[
+"SPEED_MOVE_MUL",
+-15
+],
+[
+"HP_MAX_MUL",
+-10
+],
+[
+"STAT_STR_ADD",
+-30
+],
+[
+"STAT_DEX_ADD",
+-30
+],
+[
+"STAT_CON_ADD",
+-30
+],
+[
+"STAT_SPR_ADD",
+-30
 ]
 ]
 },
@@ -33042,6 +33918,56 @@
 [
 "RESIST_CURSE_ADD",
 -10
+]
+]
+},
+"4401": {
+"desc": "Recovery\\Continuous Shield Recovery",
+"group": 101,
+"opts": [
+[
+"SHIELD_RECOVERY_ADD",
+130000
+]
+]
+},
+"4402": {
+"desc": "Recovery\\Continuous Shield Recovery",
+"group": 101,
+"opts": [
+[
+"SHIELD_RECOVERY_ADD",
+140000
+]
+]
+},
+"4403": {
+"desc": "Recovery\\Continuous Shield Recovery",
+"group": 101,
+"opts": [
+[
+"SHIELD_RECOVERY_ADD",
+150000
+]
+]
+},
+"4404": {
+"desc": "Recovery\\Continuous Shield Recovery",
+"group": 101,
+"opts": [
+[
+"SHIELD_RECOVERY_ADD",
+160000
+]
+]
+},
+"4405": {
+"desc": "Recovery\\Continuous Shield Recovery",
+"group": 101,
+"opts": [
+[
+"SHIELD_RECOVERY_ADD",
+170000
 ]
 ]
 },
@@ -36705,7 +37631,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--20
+-1
 ]
 ]
 },
@@ -36715,7 +37641,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--50
+-1
 ]
 ]
 },
@@ -36725,7 +37651,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--80
+-2
 ]
 ]
 },
@@ -36735,7 +37661,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--110
+-3
 ]
 ]
 },
@@ -36745,7 +37671,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--140
+-4
 ]
 ]
 },
@@ -36755,7 +37681,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--170
+-5
 ]
 ]
 },
@@ -36765,7 +37691,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--200
+-6
 ]
 ]
 },
@@ -36775,7 +37701,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--230
+-7
 ]
 ]
 },
@@ -36785,7 +37711,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--260
+-7
 ]
 ]
 },
@@ -36795,7 +37721,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--290
+-8
 ]
 ]
 },
@@ -36805,7 +37731,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--320
+-9
 ]
 ]
 },
@@ -36815,7 +37741,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--350
+-10
 ]
 ]
 },
@@ -36825,7 +37751,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--380
+-11
 ]
 ]
 },
@@ -36835,7 +37761,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--410
+-12
 ]
 ]
 },
@@ -36845,7 +37771,7 @@
 "opts": [
 [
 "RESIST_ALL_ADD",
--440
+-13
 ]
 ]
 },

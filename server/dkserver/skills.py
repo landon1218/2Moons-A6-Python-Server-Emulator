@@ -40,6 +40,12 @@ class Skill:
         """May it be cast with this weapon style in the hands (world.weapon_style)?"""
         return not self.styles or 0 in self.styles or style in self.styles
 
+    def on_self(self):
+        """Only ever cast on oneself: none of the Target bits for somebody else (2 friend, 4 enemy, 8 anybody, 1 anything near, 32 the fallen)."""
+        t = 0
+        for v in str(self.target or "").split(): t |= _i(v)
+        return t == 16
+
     @property
     def passive(self):
         """MASTERY / PASSIVE skills only add stat options; they are never cast and never go on the quick bar."""

@@ -16,7 +16,8 @@ Visitor
          {u8 size, u8 linear pos, u32 BE price, LIMIT 12 bytes, u32 open time, item stream}
   C->S 0x51a000c {u32 owner, pos3, u8 flag} buy -> S->C 0x51a000d {u32 price, pos3, u8 result, u8 flag}
        result 1 no user, 2 no item, 3 item on cursor, 4 bag full, 5 not enough DIL; the client takes the
-       price from its own wallet (0x8275e0) and moves the item into the bag.
+       price from its own wallet (0x8275e0) and moves the item: flag 0 onto its cursor, flag 1 where a picked up
+       thing goes (0x78a8b0 -> 0x827870).
   C->S 0x51a0002 leave -> S->C 0x51a0003
 pos3 = {page, column, row}: linear = page*50 + row*10 + column (LoadStoreItem splits the byte that way).
 """
@@ -124,7 +125,7 @@ class MarketMixin:
         mk = self.market()
         mk["open"] = False
         for n, e in list(mk["items"].items()):
-            if self.place_item(e["item"]):
+            if self.bag().add(dict(I.norm(e["item"]))) is not None:
                 del mk["items"][n]
         self.save()
         pl = struct.pack("<IB", ch["id"], 0) + bytes(11)
@@ -194,6 +195,10 @@ class MarketMixin:
             res = NO_ITEM
         elif ch.get("money", 0) < price:
             res = NO_MONEY
+        elif not flag and ch.get("cursor"):
+            res = CURSOR_ITEM
+        elif not flag:
+            ch["cursor"] = e["item"]
         elif not self.place_item(e["item"]):
             res = BAG_FULL
         if not res:
@@ -202,7 +207,6 @@ class MarketMixin:
             log.info("%s bought %s from %s for %d", ch["name"], I.name(e["item"]), o.ch["name"], price)
         self.send(0x51a000d, struct.pack("<I", price if not res else 0) + p3 + bytes([res, flag]) + bytes(7))
         if not res:
-            self.resync_items()       # the item is in the server bag; make the client's bag match
             o.market_sold(int(n))
 
     def market_sold(self, cell):
