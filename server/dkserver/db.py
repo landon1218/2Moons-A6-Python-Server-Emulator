@@ -1,5 +1,15 @@
-"""SQLite persistence: accounts + characters (character state stored as JSON blob)."""
-import sqlite3, os, json, hashlib, shutil, threading
+"""SQLite persistence: accounts + characters (character state stored as JSON blob).
+
+A commit waits for the disk: 60 ms on an SSD, more on a hard disk, and the world stood still for every single one (each pick-up, sale, quest
+step ... saves; measured on 2026-12-23: 30 characters online, answers after 330 ms, nearly all of it here).  So a running server
+(World.tick_loop) calls defer(): statements still run at once and in order, characters wait in memory (`pending`), and flush_soon() has a
+thread write and commit everything of the last second in ONE transaction.  An auction sale and the bag it goes into are therefore on
+the disk both or not at all.  Tools and tests never call defer(): there every write is committed on the spot, as before.
+
+While it runs the file is in SQLite's WAL mode: a commit only appends to 2moons.db-wal, and the thread carries that over into 2moons.db right
+away (_carry_over), on a connection of its own.  With the rollback journal everybody who read something waited for the disk with it: a login
+stopped the world for up to half a second.  A proper stop leaves one plain file; after a crash the -wal beside it is read at the next start."""
+import atexit, contextlib, sqlite3, os, json, hashlib, logging, shutil, threading
 
 PATH = os.path.join(os.path.dirname(__file__), "..", "data", "2moons.db")
 
@@ -9,13 +19,19 @@ PATH = os.path.join(os.path.dirname(__file__), "..", "data", "2moons.db")
 # and no body (seen with id 18).  So character ids start above those ranges, above the monsters (world.MON_BASE,
 # counting up from 0x10000) and below the NPCs (world.NPC_BASE 0x8000000).
 CHAR_BASE = 0x4000000
+WAL_MOST = 8 << 20                    # the -wal starts over once it is this big
 
 
 class DB:
     def __init__(self, path=PATH):
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        self.path, self.wal = path, False
         self.c = sqlite3.connect(path, check_same_thread=False)
-        self.lock = threading.Lock()
+        self.lock = threading.RLock()
+        self.deferred = False            # defer(): commits are left to flush_soon() / flush()
+        self.pending = {}                # character id -> its JSON, not written yet
+        self.writing = {}                # what the thread is writing now
+        self._work = threading.Event()
         self.c.executescript("""
         create table if not exists accounts(id integer primary key autoincrement, name text unique collate nocase,
             pwhash text, gm integer default 0, created text default current_timestamp);
@@ -83,6 +99,105 @@ class DB:
             elif seq[0] < CHAR_BASE:
                 self.c.execute("update sqlite_sequence set seq=? where name='characters'", (CHAR_BASE + seq[0],))
 
+    # ---------- commits (see the top of this file) ----------
+    def commit(self):
+        """Called with the lock held, after a write."""
+        if not self.deferred: self.c.commit()
+
+    def defer(self):
+        if self.deferred: return
+        self.deferred = True
+        self.c.commit()
+        self.wal = self.c.execute("pragma journal_mode=wal").fetchone()[0].lower() == "wal"        # not on a network drive: then commits block as before
+        if self.wal: self.c.execute("pragma synchronous=normal"); self.c.execute("pragma wal_autocheckpoint=0")
+        atexit.register(self.close)
+        self._thread = threading.Thread(target=self._writer, name="db", daemon=True); self._thread.start()
+
+    def flush_soon(self):
+        """From the world's loop, between two handlers: what one handler changed is never torn apart."""
+        if self._work.is_set() or not (self.pending or self.writing or self.c.in_transaction): return
+        self.writing, self.pending = {**self.writing, **self.pending}, {}        # writing: only after a failure
+        self._work.set()
+
+    def _carry_over(self, disk):
+        """From the -wal into 2moons.db, both synced.  Nobody waits for this."""
+        disk.execute("pragma wal_checkpoint(passive)").fetchone()
+
+    @staticmethod
+    def _hold(keep, on=True):
+        """While `keep` reads the newest state, the next commit goes behind it in the -wal.  Otherwise it would start the -wal over, now that all of it
+        has been carried over, and that waits for the disk: a login did, for a quarter of a second."""
+        if keep.in_transaction: keep.execute("rollback")
+        if on: keep.execute("begin"); keep.execute("select count(*) from server_state").fetchone()
+
+    def _start_over(self, disk, keep):
+        """The -wal has grown: a small write of the thread's own starts it again, so that the waiting happens here."""
+        with self.lock:                                           # nobody is between reading and writing now
+            if self.c.in_transaction: return                      # something waits for the next commit: next time
+            self._hold(keep, False)
+            try: disk.execute("insert or replace into server_state(key,value) values('wal_started','1')")
+            except sqlite3.OperationalError: pass
+            self._hold(keep)
+
+    def _writer(self):
+        disk, keep = (sqlite3.connect(self.path, isolation_level=None, timeout=0.2) for _ in range(2)) if self.wal else (None, None)
+        while self.deferred:
+            self._work.wait()
+            try:
+                with self.lock: self._write()
+                if disk:
+                    self._hold(keep); self._carry_over(disk)
+                    if os.path.getsize(self.path + "-wal") > WAL_MOST: self._start_over(disk, keep)
+            except sqlite3.ProgrammingError: break                # the database was closed
+            except Exception:                                     # disk full, file locked by a copy program: again with the next lot
+                logging.getLogger("db").exception("saving")
+            self._work.clear()
+        if disk: disk.close(); keep.close()
+
+    def _write(self):
+        rows = self.writing
+        if rows: self.c.executemany("update characters set data=? where id=?", [(d, i) for i, d in rows.items()])
+        self.c.commit()
+        self.writing = {}
+
+    def flush(self):
+        """Everything to the disk now (stop of the server)."""
+        with self.lock:
+            self.writing = {**self.writing, **self.pending}; self.pending = {}
+            self._write()
+
+    def close(self):
+        """The last flush; afterwards writes are committed on the spot again."""
+        if not self.deferred: return
+        try: self.flush()
+        except sqlite3.ProgrammingError: pass                     # closed already
+        except Exception: logging.getLogger("db").exception("last save")
+        self.deferred = False; self._work.set()
+        if threading.current_thread() is not self._thread: self._thread.join(20)
+        if self.wal:
+            try:
+                with self.lock: self.c.execute("pragma journal_mode=delete"); self.c.execute("pragma synchronous=full")
+                self.wal = False
+            except sqlite3.Error: pass                            # somebody else has the file open: it stays as it is, which is no harm
+
+    @contextlib.contextmanager
+    def together(self):
+        """with db.together(): several statements that count all or, after an exception, not at all."""
+        with self.lock:
+            if not self.c.in_transaction: self.c.execute("begin")
+            self.c.execute("savepoint together")
+            waiting = dict(self.pending), dict(self.writing)
+            try: yield
+            except BaseException:
+                self.pending, self.writing = waiting
+                self.c.execute("rollback to together"); self.c.execute("release together"); self.commit()
+                raise
+            self.c.execute("release together"); self.commit()
+
+    def _data(self, cid, raw):
+        """The newest JSON of a character: the one still waiting, or the one from the file."""
+        return self.pending.get(cid) or self.writing.get(cid) or raw
+
     @staticmethod
     def _h(pw):
         return hashlib.sha256(("2moons:" + pw).encode()).hexdigest()
@@ -96,7 +211,7 @@ class DB:
                     return 0, 1
                 cur = self.c.execute("insert into accounts(name,pwhash,gm) values(?,?,?)",
                                      (name, self._h(pw), 1 if name.lower() in gm_names else 0))
-                self.c.commit()
+                self.commit()
                 self._config_role(cur.lastrowid, name, gm_names, staff)
                 return cur.lastrowid, 0
             if row[1] != self._h(pw):
@@ -115,7 +230,7 @@ class DB:
             self.c.execute("update accounts set role=?, gm=1 where id=?", (want, account_id))
         elif not cur and name.lower() in gm_names:
             self.c.execute("update accounts set role='gm', gm=1 where id=?", (account_id,))
-        self.c.commit()
+        self.commit()
 
     def is_gm(self, account_id):
         r = self.c.execute("select gm from accounts where id=?", (account_id,)).fetchone()
@@ -133,7 +248,7 @@ class DB:
         from . import roles
         role = roles.norm(role)
         self.c.execute("update accounts set role=?, gm=? where id=?", (role, 1 if role else 0, account_id))
-        self.c.commit()
+        self.commit()
 
     def set_gm(self, account_id, is_gm):
         with self.lock:
@@ -143,7 +258,7 @@ class DB:
         with self.lock:
             self.c.execute("update accounts set banned=?, ban_reason=? where id=?",
                            (1 if banned else 0, str(reason or "")[:200], account_id))
-            self.c.commit()
+            self.commit()
 
     def accounts(self):
         rows = self.c.execute(
@@ -167,7 +282,7 @@ class DB:
         ).fetchall()
         out = []
         for cid, aid, slot, name, raw, aname, gm_f, ban_f in rows:
-            d = json.loads(raw)
+            d = json.loads(self._data(cid, raw))
             d.update(id=cid, account_id=aid, slot=slot, name=name,
                      account_name=aname, gm=gm_f or "", banned=bool(ban_f))
             out.append(d)
@@ -176,27 +291,35 @@ class DB:
     def chars(self, account_id):
         rows = self.c.execute("select id, slot, name, data from characters where account_id=? and deleted=0 order by slot",
                               (account_id,)).fetchall()
-        return [dict(json.loads(d), id=i, slot=s, name=n) for i, s, n, d in rows]
+        return [dict(json.loads(self._data(i, d)), id=i, slot=s, name=n) for i, s, n, d in rows]
 
     def char(self, char_id):
         r = self.c.execute("select id, slot, name, data, account_id from characters where id=?", (char_id,)).fetchone()
-        return dict(json.loads(r[3]), id=r[0], slot=r[1], name=r[2], account_id=r[4]) if r else None
+        return dict(json.loads(self._data(char_id, r[3])), id=r[0], slot=r[1], name=r[2], account_id=r[4]) if r else None
 
     def create_char(self, account_id, slot, name, data):
         with self.lock:
             try:
                 cur = self.c.execute("insert into characters(account_id,slot,name,data) values(?,?,?,?)",
                                      (account_id, slot, name, json.dumps(data)))
-                self.c.commit()
+                self.commit()
                 return cur.lastrowid
             except sqlite3.IntegrityError:
                 return 0
 
     def save_char(self, ch):
-        d = {k: v for k, v in ch.items() if k not in ("id", "slot", "name", "account_id")}
+        d = json.dumps({k: v for k, v in ch.items() if k not in ("id", "slot", "name", "account_id")})
+        if self.deferred:
+            self.pending[ch["id"]] = d
+            return
         with self.lock:
-            self.c.execute("update characters set data=? where id=?", (json.dumps(d), ch["id"]))
-            self.c.commit()
+            self.c.execute("update characters set data=? where id=?", (d, ch["id"]))
+            self.commit()
+
+    def save_char_now(self, ch):
+        """Inside together(): the row itself, so that it counts with the other statements."""
+        self.pending.pop(ch["id"], None); self.writing.pop(ch["id"], None)
+        self.c.execute("update characters set data=? where id=?", (json.dumps({k: v for k, v in ch.items() if k not in ("id", "slot", "name", "account_id")}), ch["id"]))
 
     def rename_char(self, char_id, name):
         with self.lock:
@@ -204,7 +327,7 @@ class DB:
                 return False
             try:
                 self.c.execute("update characters set name=? where id=?", (name, char_id))
-                self.c.commit()
+                self.commit()
                 return True
             except sqlite3.IntegrityError:
                 return False
@@ -212,7 +335,7 @@ class DB:
     def delete_char(self, char_id):
         with self.lock:
             self.c.execute("update characters set deleted=1, name=name||'#del'||id where id=?", (char_id,))
-            self.c.commit()
+            self.commit()
 
     def guilds(self):
         rows = self.c.execute("select id, name, data from guilds order by id").fetchall()
@@ -230,7 +353,7 @@ class DB:
         with self.lock:
             try:
                 cur = self.c.execute("insert into guilds(name, data) values(?,?)", (name, json.dumps(data)))
-                self.c.commit()
+                self.commit()
                 return cur.lastrowid
             except sqlite3.IntegrityError:
                 return 0
@@ -239,12 +362,12 @@ class DB:
         d = {k: v for k, v in g.items() if k not in ("id", "name")}
         with self.lock:
             self.c.execute("update guilds set data=? where id=?", (json.dumps(d), g["id"]))
-            self.c.commit()
+            self.commit()
 
     def delete_guild(self, guild_id):
         with self.lock:
             self.c.execute("delete from guilds where id=?", (guild_id,))
-            self.c.commit()
+            self.commit()
 
     def get_state(self, key, default=None):
         r = self.c.execute("select value from server_state where key=?", (key,)).fetchone()
@@ -257,7 +380,7 @@ class DB:
                 "on conflict(key) do update set value=excluded.value",
                 (key, json.dumps(value)),
             )
-            self.c.commit()
+            self.commit()
 
     def all_state(self):
         rows = self.c.execute("select key, value from server_state").fetchall()
@@ -296,7 +419,7 @@ class DB:
                 "insert into auction_listings(seller_id, seller_name, price, item_json, created_at) values(?,?,?,?,?)",
                 (int(seller_id), str(seller_name), int(price), json.dumps(item), float(created_at)),
             )
-            self.c.commit()
+            self.commit()
             return cur.lastrowid
 
     def ah_add_many(self, rows):
@@ -304,12 +427,12 @@ class DB:
         with self.lock:
             self.c.executemany("insert into auction_listings(seller_id, seller_name, price, item_json, created_at) values(?,?,?,?,?)",
                                [(int(s), str(n), int(p), json.dumps(it), float(t)) for s, n, p, it, t in rows])
-            self.c.commit()
+            self.commit()
 
     def ah_remove(self, listing_id):
         with self.lock:
             cur = self.c.execute("delete from auction_listings where id=?", (int(listing_id),))
-            self.c.commit()
+            self.commit()
             return cur.rowcount > 0
 
     def ah_add_payout(self, seller_id, amount, item_name, buyer_name, created_at):
@@ -318,7 +441,7 @@ class DB:
                 "insert into auction_payouts(seller_id, amount, item_name, buyer_name, created_at) values(?,?,?,?,?)",
                 (int(seller_id), int(amount), str(item_name), str(buyer_name), float(created_at)),
             )
-            self.c.commit()
+            self.commit()
 
     def ah_take_payouts(self, seller_id):
         with self.lock:
@@ -328,5 +451,5 @@ class DB:
             ).fetchall()
             if rows:
                 self.c.execute("delete from auction_payouts where seller_id=?", (int(seller_id),))
-                self.c.commit()
+                self.commit()
         return [{"id": r[0], "amount": r[1], "item_name": r[2], "buyer_name": r[3], "t": r[4]} for r in rows]

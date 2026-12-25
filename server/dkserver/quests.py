@@ -195,7 +195,7 @@ class QuestMixin(TrackerMixin):
             p = QD.FIRST_ASSIGNMENT_PAGE.get(self.ch.get("cls", 0), QD.TURNIN)
             if q.has_text(p):
                 return p
-        return q.msg(QD.TURNIN)
+        return q.msg(q.turnin_msg)
 
     def quest_status(self, q):
         st = qstate(self.ch)
@@ -484,6 +484,7 @@ class QuestMixin(TrackerMixin):
             if msg in (12001, 13101, 14001, 15001, 16001, 17001, 18001,
                        11002, 11102, 11202, 11302, 12003, 13003, 19002):
                 return self.quest_say(q, q.msg(20000))
+        if q.follow(msg): return self.quest_say(q, q.follow(msg))
         if msg in q.dialog and q.dialog[msg][1]:
             return self.quest_say(q, msg)
         self.release_dialog()
@@ -561,9 +562,9 @@ class QuestMixin(TrackerMixin):
             self.save()
             self.send_quest_targets()
             log.info("%s accepted quest %d %s", self.ch["name"], q.idx, q.title)
-            self.quest_say(q, q.msg(QD.ACCEPTED))
+            self.quest_say(q, q.msg(QD.ACCEPTED, q.follow(QD.ACCEPT), *([10100] if q.turnin_msg != QD.TURNIN else [])))
         elif msg == QD.DECLINE:
-            self.quest_say(q, q.msg(QD.DECLINED))
+            self.quest_say(q, q.msg(QD.DECLINED, *([10200] if q.turnin_msg != QD.TURNIN else [])))
         elif q.idx == 2181 and self.quest_status(q) == "active" and (msg == 10011 or msg in _QUIZ_2181_ANSWERS):
             self._handle_quiz_2181(q, msg, st["active"][str(q.idx)])
         elif msg in q.decline_turnin:
@@ -571,7 +572,7 @@ class QuestMixin(TrackerMixin):
                 self.release_dialog()
         elif (msg == QD.CLAIM
               or (q.idx == 121 and msg == 20002)
-              or (QD.TURNIN in q.dialog and msg in q.dialog[QD.TURNIN][1])
+              or (q.turnin_msg in q.dialog and msg in q.dialog[q.turnin_msg][1])
               or ((q.idx in QD.BRAIKEN_FIRST_ASSIGNMENT or q.idx in QD.LOA_FIRST_ASSIGNMENT)
                   and self._turnin_page(q) in q.dialog and msg in q.dialog[self._turnin_page(q)][1])
               or msg in (self.quest_choice(q) or (0, ()))[1]):
@@ -586,6 +587,8 @@ class QuestMixin(TrackerMixin):
                 log.info("%s quest %d claim refused (objectives unmet or wrong npc %s)", self.ch["name"], q.idx, ni)
                 pmsg = q.progress_msg if q.progress_msg is not None else q.msg(QD.PROGRESS2, QD.PROGRESS)
                 self.quest_say(q, pmsg, fallback="[%s] This quest is still in progress." % q.title)
+        elif q.follow(msg):
+            self.quest_say(q, q.follow(msg))        # an answer that has something to tell: "What is A Type?"
         elif msg in q.dialog and q.dialog[msg][1]:
             self.quest_say(q, msg)                  # a branch with its own menu
         elif hasattr(self, "release_dialog"):
@@ -888,6 +891,8 @@ class QuestMixin(TrackerMixin):
                 and q.idx not in QD.BRAIKEN_FIRST_ASSIGNMENT and q.idx not in QD.LOA_FIRST_ASSIGNMENT
                 and q.has_text(21000)):
             self.quest_say(q, 21000)
+        elif choice_msg and q.follow(choice_msg):
+            self.quest_say(q, q.follow(choice_msg))      # "So, you mentioned a reward?"
         elif hasattr(self, "release_dialog"):
             self.release_dialog()
 

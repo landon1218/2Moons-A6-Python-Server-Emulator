@@ -2409,7 +2409,7 @@ fontIndex 2
 				enable		true
 				visible		true
 				layer		10
-				rect		66 25 110 14
+				rect		66 25 162 14
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -2429,11 +2429,11 @@ fontIndex 2
 				</image>
 			</panel>
 			<label>
-				id			lbl_control_0
+				id			lbl_control_1
 				enable		true
 				visible		true
 				layer		100
-				rect		66 45 110 14
+				rect		66 45 162 14
 				<title>
 					color		ffffffff
 					fontIndex	2

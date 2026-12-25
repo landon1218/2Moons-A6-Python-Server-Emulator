@@ -4,7 +4,8 @@ from .proto import Decoder, encode, DEFAULT_KEY
 
 log = logging.getLogger("net")
 START = time.monotonic()
-PKTLOG = None
+LOG_PACKETS = False                                # config "packet_log": every packet to logs/packets.log (for working on the server; it costs time)
+PKTLOG = None                                      # the open file; a tool that puts one here wants the log too
 QUIET = (0x20083, 0x20084, 0x50f0033)              # not in the packet log: pings, voice (25 a second)
 
 
@@ -40,12 +41,16 @@ class Session:
         self.peer = writer.get_extra_info("peername")
         self.closed = False
         self.clock_ref = None
+        self.waiting = []
 
     def client_now(self, ahead_ms=0):
         """The client's game clock in ms (MoveInfo timestamps must use it: the client schedules each MoveInfo
         on a per-actor timeline at that time).  The 0x20081 handshake reply syncs the client clock to our
         now_ms() (verified: client DAT_00b5c6ec->vt+0x20 == now_ms within a few ms)."""
         return (now_ms() + ahead_ms) & 0xFFFFFFFF
+
+    waiting = ()                          # packets on their way out (flush_out)
+    server = None
 
     # ---------- sending ----------
     def send(self, msg_id, payload=b"", field8=0, quiet=False):
@@ -54,9 +59,22 @@ class Session:
             self.out_seq = (self.out_seq + 1) & 0xFFFF
         seq = self.out_seq if reliable else 0
         pkt = encode(msg_id, payload, seq=seq, field8=field8, key=self.key)
-        if not quiet: pktlog("%s S>C %08x %-22s seq=%d len=%d f8=%x | %s" % (self.server_name, msg_id, self.NAMES.get(msg_id, ""), seq, len(pkt), field8, hexs(payload)))
-        if not self.closed:
-            self.w.write(pkt)
+        if (LOG_PACKETS or PKTLOG) and not quiet: pktlog("%s S>C %08x %-22s seq=%d len=%d f8=%x | %s" % (self.server_name, msg_id, self.NAMES.get(msg_id, ""), seq, len(pkt), field8, hexs(payload)))
+        if self.closed: return
+        try: loop = asyncio.get_running_loop()
+        except RuntimeError: return self.w.write(pkt)           # a test without a loop
+        if not self.waiting: loop.call_soon(self.flush_out)
+        self.waiting.append(pkt)
+
+    def flush_out(self):
+        """Everything sent since the last look at the network leaves in one piece: a system call for each packet cost more than the packet."""
+        out, self.waiting = self.waiting, []
+        if out and not self.closed: self.w.write(b"".join(out))
+
+    def hang_up(self):
+        """Ends the connection; what was said before still arrives."""
+        self.flush_out()
+        self.w.close()
 
     # ---------- receiving ----------
     async def run(self):
@@ -67,16 +85,19 @@ class Session:
                 if not data:
                     break
                 for msg_id, seq, f8, payload, _ in self.dec.feed(data):
-                    if msg_id not in QUIET: pktlog("%s C>S %08x %-22s seq=%d f8=%x | %s" % (self.server_name, msg_id, self.NAMES.get(msg_id, ""), seq, f8, hexs(payload)))
+                    if (LOG_PACKETS or PKTLOG) and msg_id not in QUIET: pktlog("%s C>S %08x %-22s seq=%d f8=%x | %s" % (self.server_name, msg_id, self.NAMES.get(msg_id, ""), seq, f8, hexs(payload)))
                     if not (msg_id & 0x80) and msg_id >> 16 != 2:
                         self.send(0x20005, struct.pack(">HH", seq, 0))   # ACK reliable client message
                     await self.dispatch(msg_id, seq, f8, payload)
+                self.flush_out()
                 await self.w.drain()
         except (ConnectionError, asyncio.IncompleteReadError) as e:
             log.info("%s: %s disconnected (%s)", self.server_name, self.peer, e)
         except Exception:
             log.exception("%s: session error", self.server_name)
         finally:
+            try: self.flush_out()
+            except Exception: pass
             self.closed = True
             await self.on_close()
             try:

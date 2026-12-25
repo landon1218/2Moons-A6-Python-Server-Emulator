@@ -7,14 +7,28 @@ Concerra Summoner, Segeuriper, Half Bagi beside the six A6 classes), A11 maps, q
 Trans-Up, Crespo Abyss, DK Square, castle siege, parties, grades, auction house, commissions, sealing, options and
 shields.  The game client is a separate download; use the client of the same release.
 
+New in 1.4.0 (24 December 2026):
+
+- Party PvP by request: click a player and challenge them, alone or with a party. Four arenas, optional stakes (see below).
+- 690 bosses, named, dungeon and event monsters give Grade Points and Purchase Points with the values of Action 11 (`rates.points`).
+- The rank stands above the name (`name_display.rank`).
+- A switch for every kind of log line; the noisy ones are off (`log`).
+
 New since the first release of 22 December 2026:
 
+- The Colosseum: Battle Royale, Party PvP and guild matches, with ranking and coin shops (see below).
+- The event of the Deadlands: the Army of Destruction, three times a day. Off until you switch it on.
+- No more lag with many players or bots: database writes, monsters and bots no longer hold each other up.
+- Short names over heads; special monsters and +12 gear are told by colour (`name_display`).
+- Bagis no longer lose normal attacks in their combo, 35 quests with dead answers and the rice cake exchange work.
 - The mailbox works in both directions: letters with an item and DIL, reply, delete (`mail_fee`, `mail_tax` in `config.json`).
 - Shouts: a chat line beginning with `!` reaches the whole server.
 - Dropping DIL no longer shows the wrong amount, and nothing above 1,000,000,000 DIL is lost in the warehouse or the auction house.
 - Item and equipment viewer in the control panel, GM commands `.wipe` and `.mail`, `.item` finds room on every bag page.
 - Repaired skills and items: Dead Spark and the like burn what they touch, Ossuary of Blacksmith and others do something again.
 - Castle siege: a pendant goes to the guild that did it the most damage.
+- Mounts can be swapped while riding, D-Shop wings can be picked by every class, duels hit again.
+- Open-world PvP: other players can be attacked with Ctrl on PvP maps. Towns and the other maps stay peaceful.
 
 ## Layout
 
@@ -40,7 +54,8 @@ server/
 2. Double-click `Start Server.bat` and leave its window open.
 3. Start `launch.exe` in the client's folder and log in with any name and password: the account is created on the first login.
 
-**Updating:** stop the server and keep a copy of `server/data/2moons.db` (accounts and characters). Unpack the new server into a new folder, put
+**Updating:** stop the server and keep a copy of `server/data/2moons.db` (accounts and characters). If there are files `2moons.db-wal` or `2moons.db-journal` beside it, the server was not
+stopped cleanly: they belong to it, copy them too. Unpack the new server into a new folder, put
 the database into its `server/data` folder and enter your own settings in the new `server/config.json` again.
 
 `share` and `script` must sit in the root folder (beside `server`). If they are missing, the server
@@ -92,7 +107,7 @@ Roles, highest first: `dev`, `gm`, `opr`, `vgm`. GM commands are typed in chat s
 
 | Setting | Meaning |
 |---------|---------|
-| `rates` | EXP, drop and DIL rates |
+| `rates` | EXP, drop and DIL rates; `points`: Grade and Purchase Points of monsters (`1` as in Action 11, `2` double, `0` none) |
 | `max_chars_per_account` | characters per account, 6 at most (the client shows no more) |
 | `auto_learn_skills` | `true`: characters learn every skill of their class and level by themselves; `false`: from skill books |
 | `monster_damage_rate` | scales everything monsters do to players |
@@ -101,8 +116,76 @@ Roles, highest first: `dev`, `gm`, `opr`, `vgm`. GM commands are typed in chat s
 | `bots` | player bots: `enabled`, how many there are (`population`) and how many are online (`min_online` - `max_online`) |
 | `voice_chat` | `{"enabled": true, "radius": 16}`: voice chat between players nearby and in a party |
 | `mail_fee`, `mail_tax` | postage: DIL for each letter (1000) and percent of the DIL inside (1) |
+| `events_on_start` | events that run from the start, for example `["deadland"]`; all others wait until they are switched on |
+| `colosseum` | see below |
+| `name_display` | what names say in the game, see below |
+| `party_pvp` | see below |
+| `log` | what the server log holds, see below |
+| `packet_log` | `true`: every packet goes into the log, for looking for errors only: it slows a full server down |
 
 Restart the server after a change.
+
+### Names over heads, special monsters and +12 gear (`name_display`)
+
+| Key | Values | Meaning |
+|-----|--------|---------|
+| `level` | `true` / `false` | "Lv. 50" before a player's name |
+| `rebirth` | `true` / `false` | "[R2]" before it |
+| `staff` | `true` / `false` | "[GM]", "[DEV]" .. before it |
+| `rank` | `true` / `false` | the rank (Grade) in a line of its own above the name |
+| `monster_variants` | `"colour"`, `"text"`, `"both"`, `"off"` | Gold, Silver, Copper, Fire, Poison, Giant, Small .. monsters: name in that colour, or "[Gold]" over it |
+| `upgrade_colours` | `"colour"`, `"text"`, `"both"`, `"off"` | +12 gear: name in the colour of its glow, or "+12 Deep Green" written out |
+
+Without these lines only the character name is shown and the rest is told by colour. They can also be changed while the server runs: in the control panel
+(Rates tab, "Name Display") or in chat with `.names`, for example `.names level on` or `.names monster_variants text`. Both write the change into `config.json`.
+
+### What the server log holds (`log`)
+
+| Key | Default | Lines |
+|-----|---------|-------|
+| `skills` | `false` | every skill and hit |
+| `world` | `false` | attacks, movement, NPC talks, portals |
+| `inventory` | `false` | every item moved, picked up or used |
+| `quests`, `bots`, `economy`, `chat` | `true` | quests, player bots, trades and shops, chat |
+| `file` | `true` | write `server/logs/server.log` at all |
+| `file_mb` | `20` | a full file is put aside, three old ones are kept |
+
+Errors, warnings, logins, GM commands and events are always written. While the server runs: control panel (Rates tab, "Server Log") or `.log` in chat, for example `.log skills on`.
+For looking for an error switch everything on for a while.
+
+## Grade Points, Purchase Points and ranks
+
+- Bosses, named monsters and the monsters of dungeons and events give both, 690 kinds with the values of Action 11 (`server/data/monster_points.json`: Grade Points, least and most
+  Purchase Points, chance in 1/100000). Ordinary monsters give none. A party near the kill shares them.
+- DK Square, some quests and the Crespo Abyss give points too.
+- The rank follows the Grade Points and the level: `server/data/a11_grade.csv`. It stands in the Stats window and above the name.
+
+## Party PvP
+
+Click a player, open the menu with the arrow beside the name and choose **Party PvP**, below PvP. Choose arena, time and stake, then Challenge.
+
+- Without a party it is one against one; in a party only the leader can ask or answer, and every member is asked whether to come. Up to 6 a side.
+- Four arenas, 15 / 30 / 60 minutes. 30 seconds to get ready, then the wall falls. The last side standing wins; nobody gets up again.
+- A stake (100 to 99,999 DIL) is paid by everybody and goes to the winners. Who leaves the match loses it. A draw gives it back.
+- Player bots accept too, without a stake.
+
+`"party_pvp": {"open": true, "stakes": true}` in `config.json` switches it, or only the stakes, off.
+
+## Colosseum
+
+Any town teleporter leads to the Colosseum Lobby (100 DIL). From level 76 on; people of about the same level meet each other (seven classes).
+
+- **Lawrence**: Battle Royale, 2 to 8 players. **Leonard**: Party PvP, two parties of 2 or of 3 to 5; the leader registers. **Ferdianand**: guild match, up to 7 a side.
+- The statue shows the best fighters. Matches give B Coins and P Coins for the two shops in the lobby.
+- Who waits longer than `wait_s` seconds gets player bots as opponents.
+
+`"colosseum": {"open": true, "bots": true, "wait_s": 60, "royale_least": 2, "guild_least": 3}` in `config.json` changes it; without the line these values apply.
+GMs: `.colosseum` shows who waits and which matches run, `.colosseum royale` + `.colosseum start` begins one at once, `.colosseum next` rings the clock, `.colosseum open` / `close`.
+
+## The Deadlands under attack
+
+`.event on deadland` or the control panel (Events) switches it on. At 07:00, 14:00 and 23:00, by the clock of the PC the server runs on, 300 soldiers have to fall within half an hour;
+then Antria in the Deadlands hands out the Token of Destruction for Umbar's Hangout. Hours, number and length can be changed in the panel. `.event do deadland now` begins one in a minute.
 
 ## Castle siege (Genoa)
 

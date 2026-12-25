@@ -70,7 +70,7 @@ class WalkGrid:
         self.w = self.h = 0
         self.walk = None
         self.scale = 1.0
-        self._paths = OrderedDict()
+        self._paths, self._border = OrderedDict(), {}
         name = attr_file(map_id)
         p = ci(os.path.join(SHARE, "mapredcell", name)) if name else None
         if p and os.path.exists(p):
@@ -79,19 +79,15 @@ class WalkGrid:
             if w and h and len(b) >= 8 + 2 * w * h:
                 bad = blocked_attrs()
                 attrs = struct.unpack_from("<%dH" % (w * h), b, 8)
-                self.walk = bytearray(0 if a in bad else 1 for a in attrs)
+                free = bytearray(b"\1") * 65536
+                for a in bad: free[a] = 0
+                self.walk = bytearray(map(free.__getitem__, attrs))
                 self.w, self.h, self.scale = w, h, w / 512.0
                 cw, chh = (w + COARSE - 1) // COARSE, (h + COARSE - 1) // COARSE
-                cg = bytearray(cw * chh)
-                for cy in range(chh):
-                    for cx in range(cw):
-                        n = 0
-                        for dy in range(COARSE):
-                            for dx in range(COARSE):
-                                x, y = cx * COARSE + dx, cy * COARSE + dy
-                                if x < w and y < h and self.walk[y * w + x]:
-                                    n += 1
-                        cg[cy * cw + cx] = 1 if n * 2 >= COARSE * COARSE else 0
+                cg, half = bytearray(), bytes(int(n * 2 >= COARSE * COARSE) for n in range(256))      # open: at least half of its cells are
+                for y in range(0, h, COARSE):       # a row of numbers added up as one long number
+                    rows = [self.walk[r * w + x:(r + 1) * w:COARSE].ljust(cw, b"\0") for r in range(y, min(h, y + COARSE)) for x in range(COARSE)]
+                    cg += sum(int.from_bytes(r, "little") for r in rows).to_bytes(cw, "little").translate(half)
                 self.cw, self.ch_, self.coarse = cw, chh, cg
 
     @property
@@ -127,11 +123,12 @@ class WalkGrid:
     def line_clear(self, x0, y0, x1, y1):
         if self.walk is None:
             return True
-        d = math.hypot(x1 - x0, y1 - y0)
-        n = max(1, int(d * 2.5))
-        for k in range(n + 1):
+        dx, dy, walk, w, h, s = x1 - x0, y1 - y0, self.walk, self.w, self.h, self.scale
+        n = max(1, int(math.hypot(dx, dy) * 2.5))
+        for k in range(n + 1):                      # walkable(), written out: this runs some ten thousand times a second
             t = k / n
-            if not self.walkable(x0 + (x1 - x0) * t, y0 + (y1 - y0) * t):
+            cx, cy = int((x0 + dx * t) * s), int((y0 + dy * t) * s)
+            if not (0 <= cx < w and 0 <= cy < h and walk[cy * w + cx] == 1):
                 return False
         return True
 
@@ -143,17 +140,12 @@ class WalkGrid:
         g = self.nearest_walkable(x1, y1, 10)
         if not s or not g:
             return None
-        cs = (int(s[0] * self.scale) // COARSE, int(s[1] * self.scale) // COARSE)
-        cg = (int(g[0] * self.scale) // COARSE, int(g[1] * self.scale) // COARSE)
-        key = (cs, cg, budget)
+        key = self._key(s, g, budget)
         if key in self._paths:
             self._paths.move_to_end(key)
             raw = self._paths[key]
         else:
-            raw = self._astar(cs, cg, self._open, budget)
-            self._paths[key] = raw
-            if len(self._paths) > 400:
-                self._paths.popitem(last=False)
+            raw = self._keep(key, self._astar(key[0], key[1], self._open, budget))
         if raw is None:
             return None
         pts = [s] + [self._coarse_pt(cx, cy) for cx, cy in raw[1:-1]] + [g]
@@ -204,6 +196,15 @@ class WalkGrid:
         return 0 <= cx < self.cw and 0 <= cy < self.ch_ and self.coarse[cy * self.cw + cx] == 1
 
     def _astar(self, s, g, is_open, budget):
+        """The cells from s to g, or None.  is_open: self._open (coarse cells) or self._fopen (all cells)."""
+        look = self._look(s, g, is_open, budget)
+        while True:
+            try: next(look)
+            except StopIteration as e: return e.value
+
+    def _look(self, s, g, is_open, budget, rest=0):
+        """The search itself: a generator that stops for a moment every `rest` cells (find()), its value is the way.
+        A cell is one number, x * H + y, in a copy of the grid with a closed border: no tuples and no calls for each of them."""
         if not is_open(*s):
             s = self._near_open(s, is_open)
         if not is_open(*g):
@@ -212,38 +213,71 @@ class WalkGrid:
             return None
         if s == g:
             return [s, g]
-        h = lambda c: max(abs(c[0] - g[0]), abs(c[1] - g[1])) + 0.414 * min(abs(c[0] - g[0]), abs(c[1] - g[1]))
-        openq = [(h(s), 0.0, s)]
-        came = {s: None}
-        cost = {s: 0.0}
+        T, H = self._bordered(is_open == self._open)
+        gx, gy = g[0] + 1, g[1] + 1
+        start, goal = (s[0] + 1) * H + s[1] + 1, gx * H + gy
+        push, pop, far = heapq.heappush, heapq.heappop, 1e18
+        ax, ay = abs(s[0] - g[0]), abs(s[1] - g[1])
+        openq = [((ax if ax > ay else ay) + 0.414 * (ay if ax > ay else ax), 0.0, start)]
+        came, cost = {start: None}, {start: 0.0}
         n = 0
         while openq:
-            _f, c, cur = heapq.heappop(openq)
-            if cur == g:
+            _f, c, cur = pop(openq)
+            if cur == goal:
                 out = []
                 while cur is not None:
-                    out.append(cur)
+                    out.append((cur // H - 1, cur % H - 1))
                     cur = came[cur]
                 return out[::-1]
-            if c > cost.get(cur, 1e18):
+            if c > cost[cur]:
                 continue
             n += 1
             if n > budget:
                 return None
-            x, y = cur
-            for dx, dy, w in ((1, 0, 1), (-1, 0, 1), (0, 1, 1), (0, -1, 1),
-                              (1, 1, 1.414), (1, -1, 1.414), (-1, 1, 1.414), (-1, -1, 1.414)):
-                nx, ny = x + dx, y + dy
-                if not is_open(nx, ny):
-                    continue
-                if dx and dy and not (is_open(x + dx, y) and is_open(x, y + dy)):
-                    continue                        # no cutting corners
-                nc = c + w
-                if nc < cost.get((nx, ny), 1e18):
-                    cost[(nx, ny)] = nc
-                    came[(nx, ny)] = cur
-                    heapq.heappush(openq, (nc + h((nx, ny)), nc, (nx, ny)))
+            if rest and not n % rest:
+                yield
+            x, y = divmod(cur, H)
+            right, left, down, up = T[cur + H], T[cur - H], T[cur + 1], T[cur - 1]
+            c1, c2 = c + 1, c + 1.414
+            for ok, to, nc, nx, ny in ((right, cur + H, c1, x + 1, y), (left, cur - H, c1, x - 1, y), (down, cur + 1, c1, x, y + 1), (up, cur - 1, c1, x, y - 1),
+                                       (right and down, cur + H + 1, c2, x + 1, y + 1), (right and up, cur + H - 1, c2, x + 1, y - 1),
+                                       (left and down, cur - H + 1, c2, x - 1, y + 1), (left and up, cur - H - 1, c2, x - 1, y - 1)):      # no cutting corners
+                if ok and T[to] and nc < cost.get(to, far):
+                    cost[to] = nc
+                    came[to] = cur
+                    ax, ay = abs(nx - gx), abs(ny - gy)
+                    push(openq, (nc + ((ax if ax > ay else ay) + 0.414 * (ay if ax > ay else ax)), nc, to))
         return None
+
+    def _bordered(self, coarse):
+        """(the grid column by column with a closed border, the height of such a column)"""
+        have = self._border.get(coarse)
+        if not have:
+            g, w, h = (self.coarse, self.cw, self.ch_) if coarse else (self.walk, self.w, self.h)
+            have = self._border[coarse] = (bytes(h + 2) + b"".join(b"\0" + bytes(g[x::w]) + b"\0" for x in range(w)) + bytes(h + 2), h + 2)
+        return have
+
+    async def find(self, x0, y0, x1, y1, turn, budget=BUDGET):
+        """Looks for a long way in small steps, awaiting turn() between them; path() then has it ready."""
+        if self.walk is None or math.hypot(x1 - x0, y1 - y0) < 12 or self.line_clear(x0, y0, x1, y1): return
+        s, g = self.nearest_walkable(x0, y0, 6), self.nearest_walkable(x1, y1, 10)
+        if not s or not g: return
+        key = self._key(s, g, budget)
+        if key in self._paths: return
+        look = self._look(key[0], key[1], self._open, budget, 200)
+        while True:
+            try: next(look)
+            except StopIteration as e: return self._keep(key, e.value)
+            await turn()
+
+    def _key(self, s, g, budget):
+        return ((int(s[0] * self.scale) // COARSE, int(s[1] * self.scale) // COARSE), (int(g[0] * self.scale) // COARSE, int(g[1] * self.scale) // COARSE), budget)
+
+    def _keep(self, key, raw):
+        self._paths[key] = raw
+        if len(self._paths) > 400:
+            self._paths.popitem(last=False)
+        return raw
 
     def _near_open(self, c, is_open, r=6):
         for d in range(1, r + 1):
@@ -254,17 +288,37 @@ class WalkGrid:
         return None
 
 
-_grids = {}
+class Walled(WalkGrid):
+    """The private copy of a map with walls that come and go (colosseum.py): the map's grid without the tiles they stand on."""
+    def __init__(self, base):
+        self.__dict__.update(base.__dict__); self.base = base; self.walk, self.coarse = bytearray(base.walk), bytearray(base.coarse); self._paths, self._border = OrderedDict(), {}
+
+    def wall(self, x, y, up, r=1):
+        """A wall around (x, y) is there now, or no longer."""
+        (x0, y0), (x1, y1) = self.cell(x - r, y - r), self.cell(x + r, y + r); w = self.w
+        for cy in range(y0, y1):
+            for cx in range(x0, x1): self.walk[cy * w + cx] = 0 if up else self.base.walk[cy * w + cx]
+        for gy in range(y0 // COARSE, (y1 - 1) // COARSE + 1):
+            for gx in range(x0 // COARSE, (x1 - 1) // COARSE + 1):
+                n = sum(self.walk[(gy * COARSE + j) * w + gx * COARSE + i] == 1 for j in range(COARSE) for i in range(COARSE)); self.coarse[gy * self.cw + gx] = int(n * 2 >= COARSE * COARSE)
+        self._paths.clear(); self._border.clear()
+
+
+_grids, walled = {}, {}
 
 
 def grid(map_id):
+    if map_id >= 2000:                              # the private copy of a map: its own walls, else like the map itself
+        if map_id in walled: return walled[map_id]
+        from ..square import client_map
+        map_id = client_map(map_id)
     if map_id not in _grids:
         try:
             _grids[map_id] = WalkGrid(map_id)
         except Exception:
             log.exception("walk grid of map %s", map_id)
             g = WalkGrid.__new__(WalkGrid)
-            g.map_id, g.walk, g.w, g.h, g.scale, g._paths = map_id, None, 0, 0, 1.0, OrderedDict()
+            g.map_id, g.walk, g.w, g.h, g.scale, g._paths, g._border = map_id, None, 0, 0, 1.0, OrderedDict(), {}
             _grids[map_id] = g
     return _grids[map_id]
 

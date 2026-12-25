@@ -13,7 +13,11 @@
   .god                      toggle: monsters deal no damage
   .rate <x>                 EXP multiplier for everyone
   .save                     save character now
+  .names [what on|off]      what is shown over heads: level, rebirth, staff, rank ..  (namedisplay.py)
+  .log [what on|off]        which lines the server writes: skills, world, inventory, quests, bots, economy, chat ..  (logswitch.py)
   .dcoin [n [char|@acct]]   show / add D-shop coins (self, a character, or every character of an account)
+  .colosseum [royale | party | guild]   register for a match; without a word: who waits, which matches run; also:
+             start (begin at once, bots fill up), next (ring the clock), end (call the match off), open | close, best (ranking)
 
 Staff administration (role needed in brackets, see dkserver/roles.py):
   .who                      online players                                         [VGM]
@@ -39,10 +43,10 @@ from . import pcdata, roles
 log = logging.getLogger("gm")
 
 # Every command name handle() knows (role gating: roles.cmd_level).
-ALL_CMDS = {"bots", "pet", "event", "events", "df", "deadfront", "dks", "siege", "help", "where", "tp", "go", "npc", "strip", "equipall",
+ALL_CMDS = {"bots", "pet", "event", "events", "df", "deadfront", "dks", "colosseum", "colo", "siege", "help", "where", "tp", "go", "npc", "strip", "equipall",
             "maps", "mob", "spawn", "kill", "level", "exp", "heal", "hurt", "resync", "die", "god", "rate", "item",
             "items", "money", "dcoin", "dcoins", "drop", "dg", "dungeon", "rebirth", "shadowakris", "variant", "save",
-            "learnall", "helpall", "who", "kick", "mute", "unmute", "goto", "summon", "ban", "unban", "notice", "announce", "role", "wipe", "ci", "clearinventory", "mail"}
+            "learnall", "helpall", "who", "kick", "mute", "unmute", "goto", "summon", "ban", "unban", "notice", "announce", "role", "wipe", "ci", "clearinventory", "mail", "names", "log"}
 
 
 def _say(sess, text):
@@ -139,7 +143,7 @@ def _kick(p, reason):
         asyncio.get_event_loop().create_task(p.manager.logout(p.ch["id"], quiet=True))
         return
     try:
-        p.w.close()                       # the session's on_close removes it from the world
+        p.hang_up() if hasattr(p, "hang_up") else p.w.close()       # the session's on_close removes it from the world
     except Exception:
         pass
 
@@ -234,6 +238,17 @@ def _staff(sess, cmd, a):
             if count and t and t is not sess:
                 t.sys_msg("Your inventory was emptied by %s." % sess.ch["name"])
             _say(sess, "%s: %d item%s removed from the bag, equipment kept" % (name, count, "" if count == 1 else "s"))
+    elif cmd == "names":                                     # .names            .names level on            .names monster_variants text
+        from . import namedisplay as ND
+        try:
+            now = ND.change(w, {a[0].lower(): a[1]}) if len(a) > 1 else ND.settings(w)
+            _say(sess, "Names show: " + ", ".join("%s %s" % (k, {True: "on", False: "off"}.get(v, v)) for k, v in now.items()))
+        except ValueError as e:
+            _say(sess, "%s" % e)
+    elif cmd == "log":                                       # .log            .log skills on            .log file_mb 50
+        from . import logswitch as LS
+        try: _say(sess, "Log: " + LS.words(LS.change(w, {a[0].lower(): a[1]}) if len(a) > 1 else LS.settings(w.cfg)))
+        except ValueError as e: _say(sess, "%s" % e)
     elif cmd in ("notice", "announce"):
         if a:
             w.announce_banner(" ".join(a))
@@ -297,6 +312,10 @@ def handle(sess, text, admin=False):
         from . import siege
         _say(sess, siege.command(sess, a))
         return True
+    if cmd in ("colosseum", "colo"):
+        from . import colosseum
+        _say(sess, colosseum.command(sess, a))
+        return True
     if cmd == "dks":
         from . import square
         _say(sess, square.command(sess, a))
@@ -315,7 +334,7 @@ def handle(sess, text, admin=False):
                 "." + c for c in sorted(ALL_CMDS) if roles.can(role, c))))
         elif cmd == "helpall":
             _say(sess, "!where !tp map x y !go place !maps !spawn mob [n] [still|aggro|tank], !npc name|idx, !strip, !equipall !mob name !kill [r] !level n !exp n "
-                       "!heal !hurt n !die !god !rate x !save !item name [n] !items q !money n !dcoin [n [char|@account]] !drop name !event !df")
+                       "!heal !hurt n !die !god !rate x !save !item name [n] !items q !money n !dcoin [n [char|@account]] !drop name !event !df !dks !colosseum [royale|party|guild|start|next|end|open|close|best]")
         elif cmd == "where":
             _say(sess, "map %d  x %.1f  y %.1f  lvl %d  exp %d" % (ch["map"], sess.pos[0], sess.pos[1], ch["level"], ch["exp"]))
         elif cmd == "tp":
@@ -434,7 +453,7 @@ def handle(sess, text, admin=False):
             from . import items as I
             q = " ".join(a).lower()
             hits = [(i, t) for i, t in sorted(I.table().items.items()) if q in t["name"].lower()][:10]
-            _say(sess, " | ".join("%d %s L%d" % (i, t["name"], t["reqlv"]) for i, t in hits) or "none")
+            _say(sess, " | ".join("%d %s L%d" % (i, t["name"].replace("+12 ", "+12: "), t["reqlv"]) for i, t in hits) or "none")   # ": " keeps the word for the glow
         elif cmd == "money":
             n = max(-pcdata.MAX_MONEY, min(pcdata.MAX_MONEY, int(a[0])))
             sess.add_money(n)

@@ -5731,3 +5731,8 @@ Index,Description,IconIndex,OptionCount,Option0_code,Option0_Value,Option1_code,
 4403,Recovery\Continuous Shield Recovery,767,1,SHIELD_RECOVERY_ADD,150000,NONE,0,NONE,0,1
 4404,Recovery\Continuous Shield Recovery,767,1,SHIELD_RECOVERY_ADD,160000,NONE,0,NONE,0,1
 4405,Recovery\Continuous Shield Recovery,767,1,SHIELD_RECOVERY_ADD,170000,NONE,0,NONE,0,1
+7100,Death sentence,768,0,NONE,0,NONE,0,NONE,0,1
+7101,Blessing of the Dead\Increase Melee\Long-ranged\Magic Attack Power,769,2,DAMAGE_PHYSICAL_MUL,5,DAMAGE_MAGICAL_MUL,5,NONE,0,1
+7102,Blessing of the Dead\Increase Defense\Magic Defense,770,2,DEFENSE_MUL,5,RESIST_ALL_ADD,5,NONE,0,1
+7103,Blessing of the Dead\Increase Guard,771,1,RATING_GUARD_ADD,5,NONE,0,NONE,0,1
+7104,Blessing of the Dead\Increase Vitality,772,0,NONE,0,NONE,0,NONE,0,1

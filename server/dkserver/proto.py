@@ -19,11 +19,13 @@ MAX_PACKET = 0x400
 DEFAULT_KEY = 0x0F          # key0 ^ key1 before the handshake reply changes it
 
 
+_MASKS = {}                 # (key, length) -> the whole pad as one number: one XOR instead of one for each byte
+
+
 def xor(buf: bytes, k: int) -> bytes:
-    b = bytearray(buf)
-    for i in range(4, len(b)):
-        b[i] ^= _PAD[i] ^ k
-    return bytes(b)
+    n = len(buf); m = _MASKS.get((k, n))
+    if m is None: m = _MASKS[k, n] = int.from_bytes(bytes(4) + bytes(p ^ k for p in _PAD[4:n]), "little")
+    return (int.from_bytes(buf, "little") ^ m).to_bytes(n, "little")
 
 
 def encode(msg_id: int, payload: bytes, seq: int = 0, field8: int = 0, key: int = DEFAULT_KEY) -> bytes:

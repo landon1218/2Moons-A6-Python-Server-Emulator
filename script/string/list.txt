@@ -79,6 +79,9 @@ NORMAL,string/stringtable_searchstore.txt
 # 160
 NORMAL,string/stringtable_dksquare.txt
 
+# 360
+NORMAL,string/stringtable_colosseum.txt
+
 # 2008
 NORMAL,string/stringtable_partywarUI.txt
 

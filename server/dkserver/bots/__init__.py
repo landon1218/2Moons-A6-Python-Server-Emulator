@@ -47,6 +47,18 @@ class BotManager:
         self.questing = Questing(self)
         self.market = Market(self)
         self.task = None
+        self.round = 0.0                 # when the first bot began in this round of the event loop
+
+    BUDGET = 0.004                       # seconds the bots together may think before the network is looked at again
+
+    def turn(self):
+        """May a bot think now?  No: again in the next round."""
+        now = time.perf_counter()
+        if not self.round:
+            self.round = now
+            asyncio.get_running_loop().call_soon(setattr, self, "round", 0.0)
+            return True
+        return now - self.round < self.BUDGET
 
     # ---------------------------------------------------------------- roster
     def save_roster(self):

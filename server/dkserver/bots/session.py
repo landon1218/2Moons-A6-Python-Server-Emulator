@@ -53,6 +53,8 @@ class BotSession(W.GameSession):
         self.leg = None              # (x0, y0, x1, y1, t0, t1) of the MOVE playing now
         self.combo = 0
         self.next_swing = 0.0
+        self.next_calm = 0.0
+        self.tops = None             # (max HP, max MP) of the last look: for the bot's own decisions
         self.brain = None
         from .social import Social
         from .fighting import Book
@@ -148,17 +150,14 @@ class BotSession(W.GameSession):
         if now >= getattr(self, "next_expire_check", 0):
             self.next_expire_check = now + 120
             self.expire_items()
-        self.status_tick(now)
-        self.shield_tick(now)
         self.duel_tick(now)
-        GRD.tick(self, now)
-        if not self.dead and now >= self.next_regen:
-            self.next_regen = now + 3
-            if now - self.last_combat > 5:
-                more = CO.healing(self)
-                self.ch["hp"] = min(self.max_hp(), self.ch["hp"] + int(max(1, self.max_hp() / 20) * more))
-                if not self.mod("MP_RECOVERY_IMPOSSIBLE"):
-                    self.ch["mp"] = min(self.max_mp(), self.ch["mp"] + max(1, int(self.max_mp() / 20 * more)))
+        if now >= self.next_calm:                               # nobody watches a bar here: once a second will do
+            self.next_calm = now + 1
+            self.status_tick(now)
+            GRD.tick(self, now)
+            with CB.still(self):
+                self.recover(now)
+                self.tops = self.max_hp(), self.max_mp()
         if now - self.last_save > 60:
             self.last_save = now
             self.ch["x"], self.ch["y"] = int(self.pos[0]), int(self.pos[1])
@@ -259,6 +258,9 @@ class BotSession(W.GameSession):
             return float(w.get("range") or 14)
         return 2.2
 
+    def most_hp(self): return self.tops[0] if self.tops else self.max_hp()
+    def most_mp(self): return self.tops[1] if self.tops else self.max_mp()
+
     def has_ammo(self):
         w = self.weapon()
         code = {10: 15, 11: 16}.get(w.get("code")) if w else None
@@ -305,6 +307,17 @@ class BotSession(W.GameSession):
             if self.duel: self.say(random.choice(("ok lets go", "sure", "bring it", "ok, one round")))
             else: self.say(random.choice(("not now", "busy, sorry", "maybe later", "no thx") if busy or not shy else
                                          ("lol no", "that would not be fair", "no way")))
+        SE._later(random.uniform(1.5, 4.0), answer)
+
+    def on_party_pvp_asked(self, plan):
+        """The same for a Party PvP (partypvp.py); it brings friends when the other side is a party."""
+        def answer():
+            pvp = self.server.party_pvp
+            if not pvp.plans or plan not in pvp.plans.values(): return
+            busy = self.dead or self.ch["hp"] < self.max_hp() * 0.6 or time.monotonic() - self.last_combat < 4
+            yes = not busy and random.random() < 0.9 and (abs(plan.by.ch["level"] - self.ch["level"]) <= 40 or random.random() < 0.5)
+            self.say(random.choice(("ok lets go", "sure, see you in the arena", "bring it")) if yes else random.choice(("not now", "busy, sorry", "maybe later")))
+            pvp.answer(plan, yes)
         SE._later(random.uniform(1.5, 4.0), answer)
 
     def on_duel_over(self, other, won):

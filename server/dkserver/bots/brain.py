@@ -9,7 +9,7 @@ Every wait is short (<= 0.5 s), so a bot reacts to being hit, dying or being log
 import asyncio, logging, math, random, struct, time
 
 from ..gamedata import data
-from .. import duel as DU
+from .. import duel as DU, square as SQ
 from .. import items as I
 from . import nav, economy as EC, chat
 
@@ -33,6 +33,10 @@ class Dueling(Exception):
 
 class Trading(Exception):
     """A trade window is open."""
+
+
+class InArena(Exception):
+    """Stands in a hall of the Colosseum."""
 
 
 class Following(Exception):
@@ -82,6 +86,7 @@ class Brain:
         while b.in_world:
             now, do = do, self.life
             try:
+                await self.nap(0.05)                     # never round and round without letting go of the world
                 await now()
             except Died:
                 do = self.after_death
@@ -89,6 +94,8 @@ class Brain:
                 do = self.duel
             except Trading:
                 do = self.trade
+            except InArena:
+                do = self.arena
             except Following:
                 do = self.follow
             except Defending:
@@ -101,9 +108,10 @@ class Brain:
                 raise
             except Exception:
                 log.exception("bot %s brain", b.ch["name"])
-                await asyncio.sleep(5)
+                await self.nap(5)
 
     def check(self):
+        if self.bot.arena: raise InArena()
         if self.bot.dead:
             raise Died()
         if self.bot.duel and self.bot.duel.state in (DU.COUNT, DU.FIGHT):
@@ -116,6 +124,14 @@ class Brain:
             self.next_alarm = mono() + 3
             if self.raider(): raise Defending()
 
+    async def nap(self, s):
+        """asyncio.sleep, and then this bot's turn: many bots waking up at once must not hold up the players (BotManager.turn)."""
+        await asyncio.sleep(s)
+        while not self.mgr.turn(): await asyncio.sleep(0)
+
+    async def breathe(self):
+        await self.nap(0)
+
     async def sleep(self, s):
         end = mono() + s
         while True:
@@ -123,12 +139,12 @@ class Brain:
             left = end - mono()
             if left <= 0:
                 return
-            await asyncio.sleep(min(0.5, left))
+            await self.nap(min(0.5, left))
             self.heal()
 
     async def wait_hold(self):
         while mono() < self.bot.hold_until:
-            await asyncio.sleep(0.3)
+            await self.nap(0.3)
 
     def dist(self, x, y):
         return math.hypot(self.bot.pos[0] - x, self.bot.pos[1] - y)
@@ -138,9 +154,9 @@ class Brain:
         if b.dead or not b.in_world:
             return
         ch = b.ch
-        if ch["hp"] < b.max_hp() * self.p.get("drink_at", 0.45):
+        if ch["hp"] < b.most_hp() * self.p.get("drink_at", 0.45):
             EC.drink(b, EC.HP_POT)
-        elif b.max_mp() and ch["mp"] < b.max_mp() * 0.25:
+        elif b.most_mp() and ch["mp"] < b.most_mp() * 0.25:
             EC.drink(b, EC.MP_POT)
 
     def alloc_stats(self):
@@ -180,11 +196,12 @@ class Brain:
                 if tries >= 3:
                     raise Stuck("cannot reach (%d,%d)" % (x, y))
                 last = b.pos
+                await g.find(*b.pos, x, y, self.breathe)
                 if not b.walk_to(x, y, run):
                     tries += 1
                     await self.sleep(0.4)
                     continue
-            await asyncio.sleep(0.3)
+            await self.nap(0.3)
             self.heal()
         if b.walking:
             b.stop()
@@ -192,11 +209,7 @@ class Brain:
     def attacker(self):
         """A monster close by that has picked this bot as its target, or None."""
         b = self.bot
-        cid = b.ch["id"]
-        for m in self.world.map(b.ch["map"]).monsters.values():
-            if m.target == cid and not m.dead and self.dist(m.x, m.y) < 6:
-                return m
-        return None
+        return next((m for m in self.world.hunted_by(self.world.map(b.ch["map"]), b.ch["id"]) if self.dist(m.x, m.y) < 6), None)
 
     async def wander(self, cx, cy, radius=8):
         g = nav.grid(self.bot.ch["map"])
@@ -289,6 +302,7 @@ class Brain:
         if random.random() < 0.3:
             chat.hello(self)
         while True:
+            await self.nap(0.2)                          # whatever comes back at once below: the world must get its turn
             self.alloc_stats()
             await b.book.learn()
             EC.wear_best(b)
@@ -338,7 +352,7 @@ class Brain:
         """After being stuck: home by any means (the return point is always reachable by respawn rules)."""
         b = self.bot
         b.stop()
-        await asyncio.sleep(1)
+        await self.nap(1)
         if b.ch["map"] != b.ch.get("rmap", 0):
             try:
                 await self.go_home()
@@ -370,11 +384,38 @@ class Brain:
                     if mono() >= b.next_swing:
                         b.swing(m)
                         b.next_swing = mono() + self.p.get("swing", 1.1) * (1.2 if reach > 5 else 1.0)
-            await asyncio.sleep(0.25)
+            await self.nap(0.25)
         if b.duel_down:
             return await self.after_death()
         b.stand()
-        await asyncio.sleep(random.uniform(1.0, 2.5))
+        await self.nap(random.uniform(1.0, 2.5))
+
+    async def arena(self):
+        """A match of the Colosseum: goes for the nearest enemy, breaks a crystal that lies close, waits when it is beaten (colosseum.py leads it in and out)."""
+        b, m, self.state, foe, again = self.bot, self.bot.arena, "colosseum", None, 0.0
+        b.stop(); log.info("bot %s fights in the Colosseum (map %d)", b.ch["name"], m.map)
+        while b.in_world and b.arena is m:
+            await self.nap(0.25); now = mono()
+            if b.dead or not m.state == SQ.RUNNING or now < b.hold_until:
+                if b.walking: b.stop()
+                foe = None; continue
+            if now >= again or not foe or foe.dead or foe.ch is None or foe.arena is not m:
+                again = now + 2; foes = [f.sess for f in m.alive() if SQ.foes(b, f.sess)]
+                foe = min(foes, key=lambda q: self.dist(*q.pos) * (0.6 if q is foe else 1.0), default=None)
+            x = next((c for c in m.crystals.values() if self.dist(c.x, c.y) < 5), None); self.heal()
+            t = x or foe and Rival(foe)
+            if not t or now < b.book.busy: continue
+            away, reach = self.dist(t.x, t.y), b.reach(); c = b.book.heal(b) if b.ch["hp"] < b.most_hp() * 0.4 else None
+            if c or not x and now >= b.next_swing and (c := b.book.attack(t, away)):
+                own = c[0].idx in b.book.own
+                if b.walking: b.stop()
+                await b.book.cast(*c, 0 if own else t.oid, *((None, None) if own else (t.x, t.y))); b.next_swing = b.book.busy + random.uniform(0.1, 0.4)
+            elif away > reach:
+                if (not b.walking or b.path and math.hypot(b.path[-1][0] - t.x, b.path[-1][1] - t.y) > 1.5) and not b.walk_to(t.x, t.y): again = 0.0; foe = None
+            else:
+                if b.walking: b.stop()
+                if now >= b.next_swing: b.swing(t); b.next_swing = now + self.p.get("swing", 1.1) * (1.2 if reach > 5 else 1.0)
+        await self.nap(random.uniform(1.0, 3.0)); self.last_town = 0.0
 
     async def trade(self):
         """Stands still in front of the other one until the window closes (social.py does the dealing)."""
@@ -383,8 +424,8 @@ class Brain:
         t = b.trade; q = t and t.other(b).sess
         if q: b.stand(self.toward(*q.pos))
         while b.in_world and not b.dead and b.trade and b.trade.open:
-            await asyncio.sleep(0.4)
-        await asyncio.sleep(random.uniform(0.8, 2.0))
+            await self.nap(0.4)
+        await self.nap(random.uniform(0.8, 2.0))
 
     def toward(self, x, y):
         from ..world import dir_byte
@@ -424,7 +465,7 @@ class Brain:
                         if not b.walk_to(q.pos[0] + 2 * math.cos(a), q.pos[1] + 2 * math.sin(a)) and not b.walk_to(*q.pos): await self.sleep(1)
                 elif b.walking and self.dist(*q.pos) < 2.5: b.stop()
                 await self.sleep(0.3)
-            await asyncio.sleep(1)
+            await self.nap(1)
         finally:
             self.following = False
         self.last_town = 0.0
@@ -472,7 +513,7 @@ class Brain:
         return False
 
     async def cast(self, sk, lvl, oid=0, at=None):
-        await asyncio.sleep(await self.bot.book.cast(sk, lvl, oid, *(at or (None, None))))
+        await self.nap(await self.bot.book.cast(sk, lvl, oid, *(at or (None, None))))
 
     def party_target(self, q):
         """What attacks one of the party, else what the player is fighting."""
@@ -485,14 +526,14 @@ class Brain:
     async def after_death(self):
         b = self.bot
         if b.duel_down:                                # lost a duel: gets up where it lies
-            await asyncio.sleep(random.uniform(3.0, 4.5))
+            await self.nap(random.uniform(3.0, 4.5))
             if b.duel_down: b.duel_rise()
             return
         self.state = "dead"
         log.info("bot %s died on map %d (lv %d)", b.ch["name"], b.ch["map"], b.ch["level"])
         if random.random() < 0.25:
             chat.died(self)
-        await asyncio.sleep(random.uniform(4, 10))
+        await self.nap(random.uniform(4, 10))
         if not b.in_world:
             return
         await b.on_respawn_req(b"", 0)
@@ -500,7 +541,7 @@ class Brain:
         b.last_mi = None
         b.forget_me_for_viewers()                     # viewers drop the body; pc_view_tick shows it again standing
         await self.wait_hold()
-        await asyncio.sleep(random.uniform(1, 3))
+        await self.nap(random.uniform(1, 3))
 
     # ---------------------------------------------------------------- town
     async def town(self):
@@ -645,7 +686,7 @@ class Brain:
         b, ch = self.bot, self.bot.ch
         if b.bag().free_spot({"i": 3801, "c": 1, "s": [], "o": []}) is None or self.free_cells() < 3:
             return "bag"
-        if EC.potions(b, EC.HP_POT) == 0 and ch["hp"] < b.max_hp() * 0.5 and ch.get("money", 0) > 500:
+        if EC.potions(b, EC.HP_POT) == 0 and ch["hp"] < b.most_hp() * 0.5 and ch.get("money", 0) > 500:
             return "potions"
         if g.level < ch["level"] - 7:
             return "outgrown"
@@ -704,11 +745,11 @@ class Brain:
                 b.stop()
                 return
             if now < b.book.busy:                                # a cast still plays
-                await asyncio.sleep(0.2)
+                await self.nap(0.2)
                 continue
             d = self.dist(m.x, m.y)
             reach = max(b.reach(), b.book.far()) + width * 0.5
-            c = b.book.heal(b) if b.ch["hp"] < b.max_hp() * 0.5 else None
+            c = b.book.heal(b) if b.ch["hp"] < b.most_hp() * 0.5 else None
             if c or now >= b.next_swing and (c := b.book.attack(m, d - width * 0.5)):
                 own = c[0].idx in b.book.own
                 if b.walking: b.stop()
@@ -722,7 +763,7 @@ class Brain:
                     if not b.walk_to(m.x, m.y):
                         self.ignore[m.oid] = now + (8 if rally else 300)
                         return
-                await asyncio.sleep(0.25)
+                await self.nap(0.25)
                 self.heal()
                 continue
             if b.walking:
@@ -730,7 +771,7 @@ class Brain:
             if now >= b.next_swing:
                 b.swing(m)
                 b.next_swing = now + self.p.get("swing", 1.1) * (1.2 if b.reach() > 5 else 1.0)
-            await asyncio.sleep(0.25)
+            await self.nap(0.25)
             self.heal()
         if m.dead:
             self.kills += 1
@@ -738,7 +779,7 @@ class Brain:
 
     async def loot(self):
         b = self.bot
-        await asyncio.sleep(random.uniform(0.3, 0.9))
+        await self.nap(random.uniform(0.3, 0.9))
         mp = self.world.map(b.ch["map"])
         for _ in range(6):
             self.check()

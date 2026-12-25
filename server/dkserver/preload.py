@@ -7,12 +7,12 @@ import importlib, logging, time
 
 log = logging.getLogger("world")
 
-TABLES = [("gamedata", "data warps snd_cate1_ids _load_actions"), ("pcdata", "tables"), ("items", "table item_status potion_ids option_table"), ("options", "table"),
+TABLES = [("gamedata", "data warps snd_cate1_ids _load_actions shop exchange teleport npc_jobs"), ("pcdata", "tables"), ("items", "table item_status potion_ids option_table"), ("options", "table"),
           ("skills", "skills statuses"), ("skilleffects", "remotes spells"), ("combat", "armour_rules"), ("questdata", "quests"), ("quests", "exchanges"), ("queststeps", "load"),
           ("grades", "table statuses"), ("gearrolls", "config option_levels"), ("variants", "gear_pool"), ("servants", "servant_data"), ("transup", "data"), ("upgrade", "table"),
           ("seal", "table"), ("socketing", "tables"), ("specialshop", "table"), ("fishing", "data"), ("dshop", "prices"), ("guild", "guild_cfg"), ("a11items", "boxes"),
-          ("auction", "categories")]
-ARGS = {"item_status": (0,)}
+          ("auction", "categories"), ("monsterpoints", "table"), ("partypvp", "arenas")]
+ARGS = {"item_status": (0,), "shop": (0,), "exchange": (0,), "teleport": (0,), "npc_jobs": (0,)}
 
 
 def run(world):
@@ -28,6 +28,10 @@ def run(world):
     for map_id in start_maps(world):
         try: world.map(map_id)
         except Exception: log.exception("preload map %s", map_id)
+    if (world.cfg.get("bots") or {}).get("enabled"):
+        from .bots import nav
+        for map_id in nav.edges(): nav.grid(map_id)                          # half a second each on the big maps (3, 6): not when the first bot arrives there
+        nav.grounds()
     log.info("all tables read in %.1f s", time.monotonic() - t)
 
 

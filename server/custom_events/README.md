@@ -8,6 +8,7 @@ Event files are programs and run with the server's rights. Only install files fr
 
 | file | what it is |
 |---|---|
+| `deadland.py` | the original's event of the Deadlands: three times a day 300 soldiers of the Army of Destruction have to fall within half an hour, then Antria hands out the Token for Umbar's Hangout |
 | `town_siege.py` | waves of raiders, a level 150 warlord with guards and totems, treasure chests |
 | `starfall.py` | stars fall on hunting grounds: guardians, a core to break, a shower of loot |
 | `festival_weekend.json` | better rates and extra drops, the shortest kind of event |
@@ -62,9 +63,9 @@ class GoldenSpider(CE.Event):
 ```
 
 **Hooks**: `setup` (file loaded), `on_start`, `on_stop`, `on_tick(now)`, `on_monster_killed(map, monster, killer)`, `on_player_enter(p)` (login),
-`on_map_enter(p)`, `on_map_load(map)`, `on_action(name)`, `on_settings()`, `status()`, `foes(map_id)` (monsters player bots should help to fight).
+`on_map_enter(p)`, `on_map_load(map)`, `on_action(name)`, `on_settings()`, `status()`, `foes(map_id)` (monsters player bots should help to fight), `on_npc_click(p, npc)` (True = this event talks), `on_npc_answer(p, npc, answer)`.
 
-**Tools**: `self.cfg[..]` settings, `self.herald(text)`, `self.tell(map, text)`, `self.countdown(map, seconds)` (the client's Time Limit window), `self.players(map)`, `self.spawn(map, index, x, y, ..)`,
+**Tools**: `self.cfg[..]` settings, `self.herald(text)`, `self.tell(map, text)`, `self.countdown(map, seconds)` (the client's Time Limit window), `self.players(map)`, `self.notice(text_map, code, maps)` (a text of the client's own with banner and sound), `self.talk(p, npc, text_map, code)` (an NPC's window), `self.spawn(map, index, x, y, ..)`,
 `self.march(monster, points)`, `self.remove(monsters)`, `self.spot(map, x, y, near, far)`, `self.drop(map, x, y, item, count)`, `self.drop_dil(..)`,
 `self.random_gear(low, high, (plus, plus))`, `self.finish()` (switches the event off), `self.world` (everything else).
 `spawn` takes stats that replace the table's (`hp`, `aggressive`, `sight`, `attack=1.5`, `aura=..`, `keeps_wounds=True` ..).

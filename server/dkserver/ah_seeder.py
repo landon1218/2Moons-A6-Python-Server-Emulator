@@ -403,7 +403,7 @@ def reprice(db):
         fit = fit_price(rec["item"], variance=False)
         if not fit / 2 <= rec["price"] <= fit * 2:
             with db.lock:
-                db.c.execute("UPDATE auction_listings SET price=? WHERE id=?", (fit_price(rec["item"]), rec["id"])); db.c.commit()
+                db.c.execute("UPDATE auction_listings SET price=? WHERE id=?", (fit_price(rec["item"]), rec["id"])); db.commit()
             n += 1
     if n:
         log.info("Auction House: %d server listings repriced", n)

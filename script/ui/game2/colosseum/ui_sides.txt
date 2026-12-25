@@ -1,0 +1,637 @@
+<window>
+name colosides
+enable true
+visible true
+modal false
+layer 100
+position center top
+rect -512 0 512 200
+<panel>
+id pan_red
+enable true
+visible true
+layer 100
+rect 291 57 160 34
+<image>
+key none
+screen colosseum
+index 17
+</image>
+</panel>
+<panel>
+id pan_blue
+enable true
+visible true
+layer 100
+rect 545 57 160 34
+<image>
+key none
+screen colosseum
+index 18
+</image>
+</panel>
+<panel>
+id pan_swords
+enable true
+visible true
+layer 100
+rect 451 63 79 83
+<image>
+key none
+screen colosseum
+index 19
+</image>
+</panel>
+<panel>
+id ntm0
+enable true
+visible false
+layer 110
+rect 456 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm1
+enable true
+visible false
+layer 110
+rect 471 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm2
+enable true
+visible false
+layer 110
+rect 486 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm3
+enable true
+visible false
+layer 110
+rect 501 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm4
+enable true
+visible false
+layer 110
+rect 516 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id drc0
+enable true
+visible false
+layer 100
+rect 403 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id drs0
+enable true
+visible false
+layer 90
+rect 410 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id drh0
+enable true
+visible false
+layer 80
+rect 410 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id drc1
+enable true
+visible false
+layer 100
+rect 355 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id drs1
+enable true
+visible false
+layer 90
+rect 362 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id drh1
+enable true
+visible false
+layer 80
+rect 362 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id drc2
+enable true
+visible false
+layer 100
+rect 307 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id drs2
+enable true
+visible false
+layer 90
+rect 314 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id drh2
+enable true
+visible false
+layer 80
+rect 314 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id drc3
+enable true
+visible false
+layer 100
+rect 259 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id drs3
+enable true
+visible false
+layer 90
+rect 266 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id drh3
+enable true
+visible false
+layer 80
+rect 266 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id drc4
+enable true
+visible false
+layer 100
+rect 211 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id drs4
+enable true
+visible false
+layer 90
+rect 218 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id drh4
+enable true
+visible false
+layer 80
+rect 218 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id drc5
+enable true
+visible false
+layer 100
+rect 163 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id drs5
+enable true
+visible false
+layer 90
+rect 170 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id drh5
+enable true
+visible false
+layer 80
+rect 170 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id drc6
+enable true
+visible false
+layer 100
+rect 115 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id drs6
+enable true
+visible false
+layer 90
+rect 122 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id drh6
+enable true
+visible false
+layer 80
+rect 122 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id dbc0
+enable true
+visible false
+layer 100
+rect 545 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id dbs0
+enable true
+visible false
+layer 90
+rect 552 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id dbh0
+enable true
+visible false
+layer 80
+rect 552 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id dbc1
+enable true
+visible false
+layer 100
+rect 593 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id dbs1
+enable true
+visible false
+layer 90
+rect 600 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id dbh1
+enable true
+visible false
+layer 80
+rect 600 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id dbc2
+enable true
+visible false
+layer 100
+rect 641 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id dbs2
+enable true
+visible false
+layer 90
+rect 648 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id dbh2
+enable true
+visible false
+layer 80
+rect 648 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id dbc3
+enable true
+visible false
+layer 100
+rect 689 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id dbs3
+enable true
+visible false
+layer 90
+rect 696 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id dbh3
+enable true
+visible false
+layer 80
+rect 696 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id dbc4
+enable true
+visible false
+layer 100
+rect 737 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id dbs4
+enable true
+visible false
+layer 90
+rect 744 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id dbh4
+enable true
+visible false
+layer 80
+rect 744 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id dbc5
+enable true
+visible false
+layer 100
+rect 785 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id dbs5
+enable true
+visible false
+layer 90
+rect 792 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id dbh5
+enable true
+visible false
+layer 80
+rect 792 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+<panel>
+id dbc6
+enable true
+visible false
+layer 100
+rect 833 88 47 47
+<image>
+key none
+screen colosseum
+index 20
+</image>
+</panel>
+<processbar>
+id dbs6
+enable true
+visible false
+layer 90
+rect 840 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 27
+</image>
+</processbar>
+<processbar>
+id dbh6
+enable true
+visible false
+layer 80
+rect 840 96 30 31
+maxsize 30
+<image>
+key none
+screen colosseum
+index 28
+</image>
+</processbar>
+</window>

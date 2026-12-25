@@ -8,7 +8,8 @@
   "rates": {
     "exp": 1.0,
     "drop": 1.0,
-    "dil": 1.0
+    "dil": 1.0,
+    "points": 1.0
   },
   "start_level": 1,
   "max_chars_per_account": 8,
@@ -35,5 +36,29 @@
   },
   "max_mob_aggro": 6,
   "mob_chase_range": 45,
+  "name_display": {
+    "level": false,
+    "rebirth": false,
+    "staff": false,
+    "rank": true,
+    "monster_variants": "colour",
+    "upgrade_colours": "colour"
+  },
+  "log": {
+    "skills": false,
+    "world": false,
+    "inventory": false,
+    "quests": true,
+    "bots": true,
+    "economy": true,
+    "chat": true,
+    "file": true,
+    "file_mb": 20
+  },
+  "party_pvp": {
+    "open": true,
+    "stakes": true
+  },
+  "packet_log": false,
   "client_data_path": ""
 }

@@ -121,6 +121,8 @@ class Fighter:
 
 
 class Battle:
+    colosseum = False                                             # sess.arena is a Battle or a colosseum.Match
+
     def __init__(self, square, number, rank):
         self.sq, self.world, self.number, self.rank = square, square.world, number, rank
         self.id, self.goal = number << 16 | random.randrange(1, 0xffff), RANKS[rank][2]
@@ -374,7 +376,7 @@ class Square:
     def create(self, sess):
         no = lambda why: sess.send(0x20000004, routed(bytes([why]) + bytes(15)))
         if self.penalty(sess): return no(3)
-        if self.waiting(sess) or getattr(sess, "arena", None) or not rank_of(sess.ch["level"]): return no(1)
+        if self.waiting(sess) or getattr(sess, "arena", None) or sess.server.colosseum.ticket(sess) or not rank_of(sess.ch["level"]): return no(1)
         n = next((i for i in range(1, MAX_ROOMS + 1) if i not in self.battles), 0)
         if not n: return no(2)
         b = self.battles[n] = Battle(self, n, rank_of(sess.ch["level"])); b.people.append(sess); self._in(sess, 0x20000004, b)
@@ -385,7 +387,7 @@ class Square:
         if not b: return no(4)
         if self.penalty(sess): return no(5)
         if b.state == ENDED: return no(3)
-        if self.waiting(sess) or getattr(sess, "arena", None) or b.rank != rank_of(sess.ch["level"]): return no(1)
+        if self.waiting(sess) or getattr(sess, "arena", None) or sess.server.colosseum.ticket(sess) or b.rank != rank_of(sess.ch["level"]): return no(1)
         if b.count() >= MOST: return no(2)
         if b.state == WAITING: b.people.append(sess); self._in(sess, 0x20000005, b); b.people_changed()
         else: self._in(sess, 0x20000005, b); b.ask(sess, time.monotonic(), True)
@@ -406,7 +408,7 @@ class Square:
 
     def detach(self, sess):
         """The player's own wish to leave: "Leave Now", the NPC."""
-        b = getattr(sess, "arena", None); f = b and b.fighters.get(sess.ch["id"])
+        b = getattr(sess, "arena", None); f = b and not b.colosseum and b.fighters.get(sess.ch["id"])
         if not f: return sess.send(0x53c0017, bytes(16))
         if b.state == RUNNING and (sess.dead or time.monotonic() - sess.last_combat < 10): return sess.send(0x53c0021, bytes([1]) + bytes(15))
         self.went(sess); b.out(f, home=True)
@@ -419,6 +421,7 @@ class Square:
         """Any warp: scroll, teleporter, GM."""
         b = getattr(sess, "arena", None)
         if not b or not sess.ch: return
+        if b.colosseum: return b.moved(sess, map_id)
         f = b.fighters.get(sess.ch["id"])
         if map_id == b.map: f.shown = False
         else: self.went(sess); b.out(f, home=False)
@@ -428,6 +431,7 @@ class Square:
         b = self.waiting(sess)
         if b: b.people.remove(sess); b.people_changed()
         b = getattr(sess, "arena", None)
+        if b and sess.ch and b.colosseum: return b.gone(sess)
         if b and sess.ch:
             f = b.fighters[sess.ch["id"]]; f.here = f.shown = False
             if b.stone and b.stone[0] is f: b.stone_lost(time.monotonic())
@@ -441,7 +445,7 @@ class Square:
     # ---- warp stones ----
     def warp_stone(self, sess, npc):
         b = getattr(sess, "arena", None); team, camp = WARP_STONES[npc["idx"]]
-        if not b: return sess.release_dialog()
+        if not b or b.colosseum: return sess.release_dialog()
         sess.send(0x5260002, struct.pack("<IHH", npc["oid"], FIELD, CAMPS[team][camp][4] if team == b.team(sess) else NO_FOE))
 
     def warp_choice(self, sess, npc_oid, menu):
@@ -464,6 +468,7 @@ class SquareMixin:
     def may_hit_guard(self, m):
         """a guard stone of the other army; remembers who helped to break it"""
         b = self.arena
+        if b and b.colosseum: return b.may_hit(self, m)
         if not b or b.state != RUNNING or m.oid not in b.guards or b.team(self) in (0, m.team): return False
         b.guard_hit(m, self); return True
 
@@ -473,7 +478,7 @@ class SquareMixin:
         self.release_dialog()
         if jt == JOB_ENTER: sq.detach(self) if self.arena else sq.open(self)
         elif jt == JOB_LEAVE: sq.detach(self)
-        elif self.arena: self.arena.stone_ask(self)
+        elif self.arena and not self.arena.colosseum: self.arena.stone_ask(self)
         else: self.send(0x53c001e, struct.pack("<4I", 4, 0, 0, 0))
 
     async def on_dks_list(self, p, f8):
@@ -500,7 +505,7 @@ class SquareMixin:
 
 def command(sess, a):
     """!dks [start | end | score n | stone]: the lobby or battle one is in."""
-    sq = sess.server.square; b = sess.arena or sq.waiting(sess); what = a[0] if a else ""
+    sq = sess.server.square; b = (None if getattr(sess.arena, "colosseum", False) else sess.arena) or sq.waiting(sess); what = a[0] if a else ""
     if not b: return "DK Square: %s" % (", ".join("#%d rank %d %s %d people" % (x.number, x.rank, {1: "waiting", 5: "fighting", 6: "over"}[x.state], x.count()) for x in sq.battles.values()) or "no lobbies")
     f = b.fighters.get(sess.ch["id"])
     if what == "start" and b.state == WAITING: b.forced = True; return "The battle begins."

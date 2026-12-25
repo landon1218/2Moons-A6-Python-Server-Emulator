@@ -10,8 +10,9 @@ Client: 0x6eexxx (states 1 none, 2 asked someone, 3 was asked, 4 countdown, 5 fi
   S->C 0x5220004 {u32 id, u32 sn}                        "... has requested a PvP duel" with yes / no
   C->S 0x5220005 {char name[25], +0x1c u32 id, +0x20 u8 0 yes | 1 no}
   S->C 0x5220006 {u32 id, u8 0 yes | 1 no}               the answer, to the one who asked
-  S->C 0x5220007 {u32 asker, u32 asked, u32 sn, char asker[25], char asked[25], u16 map, u16 x*128, u16 y*128}
-                                                         five seconds to go; the place is the middle of the two
+  S->C 0x5220007 {u32 asked, u32 asker, u32 sn, char asked[25], char asker[25], u16 map, u16 x*128, u16 y*128}
+                                                         five seconds to go; the place is the middle of the two.  0x6f6100: who asked takes
+                                                         the first as opponent, who was asked the second (the other way round nobody can hit)
   C->S 0x5220008 {u32 id, char name[25]}                 the client's countdown is over
   S->C 0x5220009                                         fight
   C->S 0x522000a                                         am I still inside?  (32 tiles around the middle)
@@ -77,7 +78,7 @@ class Duel:
         self.state, self.since = COUNT, time.monotonic()
         self.mid = ((a.pos[0] + b.pos[0]) / 2, (a.pos[1] + b.pos[1]) / 2)
         name = lambda p: p.ch["name"].encode("latin-1", "replace")[:24].ljust(25, b"\0")
-        pl = (struct.pack("<III", a.ch["id"], b.ch["id"], self.sn) + name(a) + name(b)
+        pl = (struct.pack("<III", b.ch["id"], a.ch["id"], self.sn) + name(b) + name(a)
               + struct.pack("<HHH", a.ch["map"], int(self.mid[0] * 128) & 0xFFFF, int(self.mid[1] * 128) & 0xFFFF)).ljust(0x44, b"\0")
         for p in self.both():
             p.send(0x5220007, pl)

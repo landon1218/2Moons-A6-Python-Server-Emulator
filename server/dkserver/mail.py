@@ -52,24 +52,20 @@ def counts(db, cid):
     n, seen = db.c.execute("select count(*), coalesce(sum(seen),0) from mail where to_id=?", (cid,)).fetchone(); return n, n - seen
 
 
-def _save_char(db, ch):
-    db.c.execute("update characters set data=? where id=?", (json.dumps({k: v for k, v in ch.items() if k not in ("id", "slot", "name", "account_id")}), ch["id"]))
-
-
 def post(db, to_id, sender, title, body, item=None, money=0, from_id=0, keep=KEEP, payer=None, returned=0):
     """Put a letter into a box.  payer: the character dict whose changed bag and DIL are saved with it."""
     now = time.time()
-    with db.lock, db.c:
+    with db.together():
         cur = db.c.execute("insert into mail(to_id, from_id, sender, title, body, item_json, money, returned, sent, until) values(?,?,?,?,?,?,?,?,?,?)",
                            (to_id, from_id, clean(sender, NAME) or "?", clean(title, TITLE), clean(body, TEXT, True), json.dumps(item) if item else None, int(money), returned, now, now + keep))
-        if payer: _save_char(db, payer)
+        if payer: db.save_char_now(payer)
     return cur.lastrowid
 
 
 def _change(db, sql, args, ch=None):
-    with db.lock, db.c:
+    with db.together():
         n = db.c.execute(sql, args).rowcount
-        if n and ch: _save_char(db, ch)
+        if n and ch: db.save_char_now(ch)
     return n > 0
 
 

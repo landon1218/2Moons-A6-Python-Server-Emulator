@@ -1,0 +1,873 @@
+<cate> 360
+
+code 1
+{
+Kills
+}
+
+code 2
+{
+P Points
+}
+
+code 3
+{
+P Coin
+}
+
+code 4
+{
+Win Streak
+}
+
+code 5
+{
+Win Streak
+}
+
+code 6
+{
+<center>Waiting to join the %s mode...
+}
+
+code 7
+{
+<center>%s is available.
+<center>Do you want to join?
+<center>(You will join in %d sec.)
+}
+
+code 8
+{
+Battle Royale
+}
+
+code 9
+{
+Party Match
+}
+
+code 10
+{
+Results
+}
+
+code 11
+{
+Your Coins
+}
+
+code 12
+{
+B Point
+}
+
+code 13
+{
+Died
+}
+
+code 14
+{
+Killed
+}
+
+code 15
+{
+Buffs
+}
+
+code 16
+{
+Kills:
+}
+
+code 17
+{
+<overlab><center>        <img screen=colosseum index=48 width=340 height=34></overlab>
+<center><DEFENDER>                             <ATTACKER>
+}
+
+code 18
+{
+th Guild Tournament Donation Ranking
+}
+
+code 19
+{
+Ranking
+}
+
+code 20
+{
+Server
+}
+
+code 21
+{
+Guild
+}
+
+code 22
+{
+Guild Master
+}
+
+code 23
+{
+Guildsmen
+}
+
+code 24
+{
+Strongest Cid Candidate
+}
+
+code 25
+{
+Reserved Cid Candidate
+}
+
+code 26
+{
+Do you want to donate Coins?
+
+How many?
+}
+
+code 27
+{
+Donate <ITEM>
+}
+
+code 28
+{
+Donate <VALUE> <ITEM>
+}
+
+code 29
+{
+Colosseum
+}
+
+code 30
+{
+You are not in a guild.
+}
+
+code 31
+{
+You do not have enough items.
+}
+
+code 32
+{
+Failed to connect to the guild server.
+}
+
+code 33
+{
+Failed.
+}
+
+code 34
+{
+<VALUE> <ITEM> have been donated.
+}
+
+code 35
+{
+<center>%d players are waiting.
+}
+
+code 36
+{
+Weekly
+}
+
+code 37
+{
+Monthly
+}
+
+code 38
+{
+Search
+}
+
+code 39
+{
+Class
+}
+
+code 40
+{
+Name
+}
+
+code 41
+{
+Level
+}
+
+code 42
+{
+Server
+}
+
+code 43
+{
+Guild
+}
+
+code 44
+{
+Colosseum Total Score
+}
+
+code 45
+{
+Battle Royale Score
+}
+
+code 46
+{
+Party Ranking Tournament Score
+}
+
+code 47
+{
+ wins
+}
+
+code 48
+{
+Record
+}
+
+code 49
+{
+ defeats
+}
+
+code 50
+{
+Final Round
+}
+
+code 51
+{
+Battle Royal Ranking
+}
+
+code 52
+{
+Party Ranking Tournament Ranking
+}
+
+code 53
+{
+Round 3
+}
+
+code 54
+{
+Contributor Record
+}
+
+code 55
+{
+Died/Killed
+}
+
+code 56
+{
+Azure Knight
+}
+
+code 57
+{
+Segita Hunter
+}
+
+code 58
+{
+Incar Magician
+}
+
+code 59
+{
+Vicious Summoner
+}
+
+code 60
+{
+Segnale
+}
+
+code 61
+{
+Bagi Warrior
+}
+
+code 62
+{
+Aloken
+}
+
+code 63
+{
+Total Ranking
+}
+
+code 65
+{
+Party Ranking
+}
+
+code 66
+{
+Min:         - Max:
+}
+
+code 67
+{
+Ranking
+}
+
+code 68
+{
+My Ranking
+}
+
+code 69
+{
+My Guild
+}
+
+code 70
+{
+Reset
+}
+
+code 71
+{
+My INFO.
+}
+
+code 72
+{
+Finish
+}
+
+code 73
+{
+My Friends
+}
+
+code 74
+{
+All
+}
+
+code 75
+{
+Enter
+}
+
+code 76
+{
+Final Round
+}
+
+code 77
+{
+ Round 3
+}
+
+code 78
+{
+ Round 2
+}
+
+code 79
+{
+ Round 1
+}
+
+code 80
+{
+Status
+}
+
+code 81
+{
+Exit
+}
+
+code 82
+{
+Close
+}
+
+code 83
+{
+No data was found.
+}
+
+code 84
+{
+Out of range. 
+}
+
+code 85
+{
+Out of range. 
+}
+
+code 86
+{
+Please only enter numeric values.
+}
+
+code 87
+{
+Loading data...
+}
+
+code 88
+{
+Searching...
+}
+
+code 89
+{
+Please wait.
+}
+
+code 90
+{
+The search has failed. Please try again later.
+}
+
+code 100
+{
+Niete (Evil) characters cannot use the Colosseum.
+}
+
+code 101
+{
+Waiting for a Colosseum match...
+}
+
+code 102
+{
+Only Party Masters can request for a party match.
+}
+
+code 103
+{
+You cannot request a Colosseum match while in a party.
+}
+
+code 104
+{
+Cannot request to party members in a different channel.
+}
+
+code 105
+{
+Your party is currently waiting to join Dead Front; your request cannot be processed.
+}
+
+code 106
+{
+Your party is currently waiting for a party PvP; your request cannot be processed.
+}
+
+code 107
+{
+Some of your party members are currently playing in instance dungeons; your request cannot be processed.
+}
+
+
+code 108
+{
+Your party is currently using the Search Party menu; your request cannot be processed.
+}
+
+code 109
+{
+Some of your party members are ranked differently than the others; your request cannot be processed.
+}
+
+code 110
+{
+Some data is missing.
+}
+
+code 111
+{
+System error.
+}
+
+code 112
+{
+The maximum number of Colosseums has been reached.
+}
+
+code 113
+{
+Cannot find the Colosseum channel server.
+}
+
+code 114
+{
+Failed to create the Colosseum battle map.
+}
+
+code 115
+{
+Failed to manage the Colosseum battle map.
+}
+
+code 116
+{
+Failed to create the Colosseum Match mode.
+}
+
+code 117
+{
+No Colosseum Match history was found.
+}
+
+code 118
+{
+No request was made to start the Colosseum.
+}
+
+code 119
+{
+You have cancelled joining the Colosseum Match.
+}
+
+code 120
+{
+You have cancelled registering the Colosseum Match.
+}
+
+code 121
+{
+The Colosseum Match has not been registered; the match cannot cancelled.
+}
+
+code 122
+{
+Processing your Colosseum Match at the server end...
+}
+
+code 123
+{
+Your party has been disorganized while requesting for a Party Ranking Tournament in Colosseum.
+}
+
+code 124
+{
+Only Party Masters can cancel Colosseum Matches.
+}
+
+code 125
+{
+A system error occurred while cancelling the Colosseum Match.
+}
+
+code 126
+{
+Your party has exceeded the maximum capacity.
+}
+
+code 127
+{
+th Guild Tournament Participant
+}
+
+code 128
+{
+Request Cid
+}
+
+code 129
+{
+Select Cid
+}
+
+code 130
+{
+16 Matches
+}
+
+code 131
+{
+Quarterfinals
+}
+
+code 132
+{
+Semifinals
+}
+
+code 133
+{
+Finals
+}
+
+code 134
+{
+Request Cid
+}
+
+code 135
+{
+Reset
+}
+
+code 136
+{
+Cancel
+}
+
+code 137
+{
+%2d/%2d/%02d (MM/DD/HH)
+}
+
+code 138
+{
+Cid requested.
+}
+
+code 139
+{
+<center>%s
+<center><color=0xffff00>%s</color>
+<center><color=0x00ffff>%s</color>
+}
+
+code 140
+{
+<center>Win
+<center><color=0xffff00>%s</color>
+<center><color=0x00ff00>%d : %d
+}
+
+code 141
+{
+Select Players
+}
+
+code 142
+{
+Register
+}
+
+code 143
+{
+Close
+}
+
+code 144
+{
+Registration succeeded.
+}
+
+code 145
+{
+Match of the Day
+}
+
+code 146
+{
+Watch
+}
+
+code 147
+{
+Your ranking is not eligible to join Colosseum.
+}
+
+code 149
+{
+[Message] We are now accepting participants for the Colosseum Battle Royale.@<effectui>2156,1,5000,1
+}
+
+code 150
+{
+You cannot request to join the Colosseum while registering to DK Square.
+}
+
+code 151
+{
+Bet
+}
+
+code 152
+{
+Exit
+}
+
+code 153
+{
+Finish Round
+}
+
+code 154
+{
+The Match of the Day data has been updated. Please reopen the window.
+}
+
+code 155
+{
+Bet
+}
+
+code 156
+{
+The bet has been processed.
+}
+
+code 157
+{
+Not enough Coins.
+}
+
+code 158
+{
+Prize money collected.
+}
+
+code 159
+{
+[Message] We are now accepting participants for the Colosseum Party Ranking Tournament.@<effectui>2156,1,5000,1
+}
+
+code 160
+{
+Prize Money
+}
+
+code 161
+{
+Claim Prize Money
+}
+
+code 162
+{
+Guild Battle Results
+}
+
+code 163
+{
+Round
+}
+
+code 164
+{
+Winner
+}
+
+code 165
+{
+Round
+}
+
+code 166
+{
+It is past the time to request for a Battle Royale.
+}
+
+code 167
+{
+It is past the time to request for a Party Ranking Tournament.
+}
+
+code 200
+{
+Enter
+}
+
+code 201
+{
+Cancel
+}
+
+code 202
+{
+Leave
+}
+
+code 203
+{
+Guild Match
+}
+
+code 204
+{
+Rank
+}
+
+code 205
+{
+Wins
+}
+
+code 206
+{
+Battles
+}
+
+code 207
+{
+Best Fighters of the Colosseum
+}
+
+code 208
+{
+Total Score
+}
+
+code 209
+{
+Battle Royale
+}
+
+code 210
+{
+Party PvP
+}
+
+code 211
+{
+Challenge
+}
+
+code 212
+{
+Change
+}
+
+code 213
+{
+Arena
+}
+
+code 214
+{
+Time
+}
+
+code 215
+{
+Stake
+}
+
+</cate>

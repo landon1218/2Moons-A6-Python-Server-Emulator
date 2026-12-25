@@ -732,3 +732,236 @@ code 44500 #If Yosh'ma is already summoned
 
 </cate>
 
+<cate> 63
+code 5
+{
+Converse.
+}
+
+code 100
+{
+[message] The Deadlands event will begin in 5 minutes. @<effectui>2065,1,6000,1@<sound>0,3004
+}
+
+code 110
+{
+Your Inventory is full; you cannot receive the item.
+}
+
+code 120
+{
+[message] The Deadlands event will begin in 1 minute.
+}
+
+code 160
+{
+[Message] The Elonohm Sanctum event will begin soon.@<effectui>2127,1,10000,1@<sound>0,3004
+}
+
+code 170
+{
+[Message] The Elonohm Sanctum event has begun.@<effectui>2128,1,10000,1@<sound>0,3004
+}
+
+code 300
+{
+The item is already in your possession.
+}
+
+code 400
+{
+[message] The Deadlands event has begun. (Time Limit: 30 Min)
+}
+
+code 410
+{
+[message] Defeat 50 Soldiers of Destruction (Goal: 250 Left)
+}
+
+code 420
+{
+[message] Defeat 100 Soldiers of Destruction (Goal: 200 Left)
+}
+
+code 430
+{
+[message] Defeat 150 Soldiers of Destruction (Goal: 150 Left)
+}
+
+code 440
+{
+[message] Defeat 200 Soldiers of Destruction (Goal: 100 Left)
+}
+
+code 450
+{
+[message] Defeat 250 Soldiers of Destruction (Goal: 50 Left)
+}
+
+code 460
+{
+[message] Congratulations! You have eliminated all of the monsters.
+}
+
+code 500
+{
+[message] The Deadlands event will end in 1 minute.
+}
+
+code 600
+{
+[message] The Deadlands event has ended.@<effectui>2019,1,4000,1
+}
+
+code 700
+{
+[message] You are given additional 10 minutes to eliminate remaining monsters.@<effectui>2026,1,4000,1
+}
+
+code 800
+{
+Please empty your bag first if you'd like to receive a reward.
+
+<color=fdb602>[You must have at least 1 empty cell in the Inventory</color>
+ <color=fdb602>to receive a reward.]</color>
+}
+
+code 1000
+{
+[message] You can receive a Token of Destruction from NPC Antria. (Time Limit: 30 Min)
+}
+
+code 1100
+{
+[message] You have failed the mission; cannot receive the Token of Destruction.
+}
+
+code 1200
+{
+[message] The time for exchanging Tokens of Destruction has ended.
+}
+
+code 1300
+{
+[message] 20 minutes remaining until the end of the event.
+}
+
+code 1400
+{
+[message] 10 minutes remaining until the end of the event.
+}
+
+code 1500
+{
+[message] 1 minute remaining until the end of the event.
+}
+
+code 1600
+{
+[message] Overtime has ended; the event monsters are now vanishing.
+}
+
+code 10000
+{
+Umbar is the commander of the <color=fdb602>Army of Destruction</color>.
+
+A group of fearless Dekaron heroes were 
+able to enter Umbar Hideout without alerting 
+the monsters, but they all were executed by 
+<color=fdb602>Bereth</color>, one of Umbar's henchmen. 
+
+Since the incident, Umbar has restricted 
+access to his hideout except during
+certain hours. In order to enter his hideout, 
+you need an item called the <color=fdb602>Token of Destruction</color>.
+}
+
+code 10001
+{
+Please give me the token.
+}
+
+code 11000
+{
+Do you want the Token of Destruction? 
+
+I must test to see if you're qualified to have it.....
+I don't want to be responsible for yet another 
+meaningless death. If you're able to hold off 
+the <color=fdb602>Army of Destruction</color>, I'll give you the 
+<color=fdb602>Token of Destruction</color>. For your information, they 
+attack this Outpost <color=fdb602>3 times a day</color>. 
+
+Please defend our base and come back 
+in one piece.
+}
+
+code 12000
+{
+Umbar is the commander of the <color=fdb602>Army of Destruction</color>.
+
+A group of fearless Dekaron heroes were 
+able to enter Umbar Hideout without alerting 
+the monsters, but they all were executed by 
+<color=fdb602>Bereth</color>, one of Umbar's henchmen.
+
+Since the incident, Umbar has restricted 
+access to his hideout except during
+certain hours. In order to enter his hideout, 
+you need an item called the <color=fdb602>Token of Destruction</color>.
+}
+
+code 12001
+{
+Please give me the token.
+}
+
+code 13000
+{
+You are truly a hero that can singlehandedly 
+repel the Army of Destruction from 
+this Land of Death.  I hope you'll be able to 
+eliminate <color=fdb602>Umbar the Fate Destroyer</color>.
+The future of Trieste Continent rests on your 
+shoulders. Please get rid of them for the sake 
+of everyone here...Umbar and his soldiers may 
+be too strong for you to fight alone. 
+
+Please bring a Party of warriors with you. 
+Don't worry, I can give you many tokens as 
+you want.
+}
+
+code 13001
+{
+Receive the token.
+}
+
+code 14000
+{
+<color=fdb602>Antria's Token of Destruction radiates with light.</color>
+
+Remember that this token is a copy
+that loses its effect once the light goes out.
+You'd better hurry up 
+before its light vanishes.
+}
+
+code 14001
+{
+OK
+}
+
+code 15000
+{
+I think I already gave you the token.
+Did you lose it?
+Please check your Inventory one more time.
+}
+
+code 15001
+{
+OK
+}
+
+</cate>

@@ -421,6 +421,7 @@ PANEL_HTML = r"""<!DOCTYPE html>
               <div class="field"><label>Base Drop Rate</label><input class="input" type="number" step="0.5" min="0.1" id="r-drop"></div>
               <div class="field"><label>Base DIL Rate</label><input class="input" type="number" step="0.5" min="0.1" id="r-dil"></div>
               <div class="field"><label>Monster Damage</label><input class="input" type="number" step="0.1" min="0.05" id="r-dmg"></div>
+              <div class="field"><label>Grade / Purchase Points of monsters</label><input class="input" type="number" step="0.5" min="0" id="r-points"></div>
             </div>
             <p class="muted" id="r-effective" style="margin:6px 0 12px; font-size:12px;"></p>
             <button class="btn btn-primary" onclick="saveRates()">Apply Rates</button>
@@ -432,6 +433,33 @@ PANEL_HTML = r"""<!DOCTYPE html>
               <input class="input" id="rb-announce" placeholder="e.g. Double EXP weekend is now active!">
             </div>
             <button class="btn btn-primary" onclick="sendAnnounce('rb-announce')">Send Banner</button>
+          </div>
+          <div class="card">
+            <div class="card-hd"><h3>Name Display</h3><span class="muted">What names say in the game; kept in config.json</span></div>
+            <div class="form-grid">
+              <div class="field"><label>Level over players</label><select class="input" id="n-level"><option value="false">Hidden</option><option value="true">Shown</option></select></div>
+              <div class="field"><label>Rebirth tag over players</label><select class="input" id="n-rebirth"><option value="false">Hidden</option><option value="true">Shown</option></select></div>
+              <div class="field"><label>Staff tag over players</label><select class="input" id="n-staff"><option value="false">Hidden</option><option value="true">Shown</option></select></div>
+              <div class="field"><label>Rank above the name</label><select class="input" id="n-rank"><option value="true">Shown</option><option value="false">Hidden</option></select></div>
+              <div class="field"><label>Special monsters</label><select class="input" id="n-monster_variants"><option value="colour">Colour only</option><option value="text">Words only</option><option value="both">Both</option><option value="off">Neither</option></select></div>
+              <div class="field"><label>+12 gear</label><select class="input" id="n-upgrade_colours"><option value="colour">Colour only</option><option value="text">Words only</option><option value="both">Both</option><option value="off">Neither</option></select></div>
+            </div>
+            <button class="btn btn-primary" onclick="saveNames()">Apply Names</button>
+          </div>
+          <div class="card">
+            <div class="card-hd"><h3>Server Log</h3><span class="muted">Which lines are written; warnings and errors always are. Kept in config.json</span></div>
+            <div class="form-grid">
+              <div class="field"><label>Skills and attacks</label><select class="input" id="l-skills"><option value="false">Off</option><option value="true">On</option></select></div>
+              <div class="field"><label>World: NPCs, shops, warps, deaths</label><select class="input" id="l-world"><option value="false">Off</option><option value="true">On</option></select></div>
+              <div class="field"><label>Inventory and loot</label><select class="input" id="l-inventory"><option value="false">Off</option><option value="true">On</option></select></div>
+              <div class="field"><label>Quests</label><select class="input" id="l-quests"><option value="false">Off</option><option value="true">On</option></select></div>
+              <div class="field"><label>Player bots</label><select class="input" id="l-bots"><option value="false">Off</option><option value="true">On</option></select></div>
+              <div class="field"><label>Trades, auctions, upgrades</label><select class="input" id="l-economy"><option value="false">Off</option><option value="true">On</option></select></div>
+              <div class="field"><label>Chat</label><select class="input" id="l-chat"><option value="false">Off</option><option value="true">On</option></select></div>
+              <div class="field"><label>Write logs/server.log</label><select class="input" id="l-file"><option value="false">Off</option><option value="true">On</option></select></div>
+              <div class="field"><label>New file after (MB)</label><input class="input" type="number" min="1" max="2000" id="l-file_mb"></div>
+            </div>
+            <button class="btn btn-primary" onclick="saveLog()">Apply Log</button>
           </div>
         </div>
       </section>
@@ -627,6 +655,8 @@ const state = {
   logLatestId: 0,
   logs: [],
   ratesDirty: false,
+  namesDirty: false,
+  logDirty: false,
 };
 
 const LOG_CATS = [
@@ -813,7 +843,9 @@ function initNav() {
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') document.querySelectorAll('.modal-bg.open').forEach(m => m.classList.remove('open'));
   });
-  ['r-exp', 'r-drop', 'r-dil', 'r-dmg'].forEach(id => {
+  document.querySelectorAll('select[id^="n-"]').forEach(e => e.addEventListener('input', () => { state.namesDirty = true; }));
+  document.querySelectorAll('[id^="l-"]').forEach(e => e.addEventListener('input', () => { state.logDirty = true; }));
+  ['r-exp', 'r-drop', 'r-dil', 'r-dmg', 'r-points'].forEach(id => {
     document.getElementById(id).addEventListener('input', () => { state.ratesDirty = true; });
   });
 }
@@ -841,11 +873,14 @@ async function loadStatus() {
   const df = s.deadfront;
   document.getElementById('k-df').textContent = df ? ('Dead Front: ' + (df.phase || 'idle')) : 'Dead Front: N/A';
 
+  if (!state.namesDirty) for (const k in s.names) document.getElementById('n-' + k).value = String(s.names[k]);
+  if (!state.logDirty) for (const k in s.log) document.getElementById('l-' + k).value = String(s.log[k]);
   if (!state.ratesDirty) {
     document.getElementById('r-exp').value = s.rates.exp;
     document.getElementById('r-drop').value = s.rates.drop;
     document.getElementById('r-dil').value = s.rates.dil;
     document.getElementById('r-dmg').value = s.rates.dmg;
+    document.getElementById('r-points').value = s.rates.points;
   }
   document.getElementById('r-effective').textContent =
     `Effective (including active events): EXP ${s.rates.effective_exp}x · Drop ${s.rates.effective_drop}x · DIL ${s.rates.effective_dil}x`;
@@ -1376,6 +1411,30 @@ async function disbandGuild(gid, name) {
   } catch (e) { toast(e.message, 'err'); }
 }
 
+async function saveNames() {
+  try {
+    const body = {};
+    document.querySelectorAll('select[id^="n-"]').forEach(e => { body[e.id.slice(2)] = e.value; });
+    const r = await api('POST', '/api/names', body);
+    if (!r.ok) throw new Error(r.error);
+    state.namesDirty = false;
+    toast('Name display updated');
+    await loadStatus();
+  } catch (e) { toast(e.message, 'err'); }
+}
+
+async function saveLog() {
+  try {
+    const body = {};
+    document.querySelectorAll('[id^="l-"]').forEach(e => { body[e.id.slice(2)] = e.value; });
+    const r = await api('POST', '/api/log', body);
+    if (!r.ok) throw new Error(r.error);
+    state.logDirty = false;
+    toast('Server log updated');
+    await loadStatus();
+  } catch (e) { toast(e.message, 'err'); }
+}
+
 async function saveRates() {
   try {
     await api('POST', '/api/rates', {
@@ -1383,6 +1442,7 @@ async function saveRates() {
       drop: Number(document.getElementById('r-drop').value),
       dil: Number(document.getElementById('r-dil').value),
       dmg: Number(document.getElementById('r-dmg').value),
+      points: Number(document.getElementById('r-points').value),
     });
     state.ratesDirty = false;
     toast('Server rates updated');

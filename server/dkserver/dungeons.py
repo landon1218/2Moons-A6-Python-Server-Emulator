@@ -11,6 +11,7 @@ from .gamedata import data
 log = logging.getLogger("dungeons")
 DUNGEON_ENTRY_JOBS, DUNGEON_OBJECT_JOBS = (19, 34), (31, 39)                # npc.csv JobType: entrances / everything a script answers for
 DUNGEON_NPC_JOBS = DUNGEON_ENTRY_JOBS + DUNGEON_OBJECT_JOBS
+STANDS_FOR = {b: a for a, b in IN.STANDINS.items()}
 NO_DUNGEON, TOO_LOW, TOO_HIGH, NOT_FIT, RIDING = 4, 15, 16, 11, 23          # result codes; the client has its own order for the texts of <cate> 2004
 
 
@@ -59,10 +60,12 @@ class DungeonManager:
     # ---- what happens inside
     def on_object_click(self, p, npc, jt, ji):
         f = self.floor_of(p); p.release_dialog()
+        if not f and npc and not p.dead: return self.world.events.custom.npc_click(p, npc)
         if f and not p.dead and not f.guide_click(p, npc): f.fire("on_npc_click", npc["idx"], pc=p, npc=npc)
 
     def on_dialog_menu(self, p, npc_oid, m, answer):
         f = self.floor_of(p); p.send(0x5260011, bytes(16))
+        if not f and not p.dead and self.world.events.custom.npc_answer(p, m, answer): return
         npc, said = f.asked.get(p.ch["id"], (None, None)) if f else (None, None)
         if not f or said is None or p.dead: return
         if answer not in IN.menus(f.real).get(said, ()): return            # not an answer of the message that was shown
@@ -71,10 +74,10 @@ class DungeonManager:
 
     def on_monster_killed(self, mp, m, killer):
         f = self.floors.get(mp.id)
-        if f: f.fire("on_kill_monster", m.idx, pc=killer, mob=m)
+        if f: f.fire("on_kill_monster", STANDS_FOR.get(m.idx, m.idx) if f.real == 64 else m.idx, pc=killer, mob=m)
 
     def on_brick_killed(self, mp, b, killer):
-        f = self.floors.get(mp.id)
+        f = self.floors.get(mp.id) or self.world.colosseum.hall(mp.id)
         if f: f.brick_broken(b, killer)
 
     def tick(self, now):
@@ -171,5 +174,5 @@ class DungeonMixin:
     async def on_dungeon_dialog_menu(self, p, f8):
         if not self.ch or len(p) < 8: return
         npc_oid, m, answer = struct.unpack_from("<IHH", p, 0)
-        if getattr(self, "arena", None): return self.server.square.warp_choice(self, npc_oid, answer)      # DK Square: warp stone
+        if getattr(self, "arena", None) and not self.arena.colosseum: return self.server.square.warp_choice(self, npc_oid, answer)      # DK Square: warp stone
         self.server.dungeons.on_dialog_menu(self, npc_oid, m, answer)

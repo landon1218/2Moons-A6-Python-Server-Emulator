@@ -41537,6 +41537,63 @@
 ]
 ]
 },
+"7100": {
+"desc": "Death sentence",
+"group": 125,
+"opts": []
+},
+"7101": {
+"desc": "Blessing of the Dead\\Increase Melee\\Long-ranged\\Magic Attack Power",
+"group": 125,
+"opts": [
+[
+"DAMAGE_PHYSICAL_MUL",
+5
+],
+[
+"RANGE_DAMAGE_RANGECAL_MUL",
+5
+],
+[
+"DAMAGE_MAGICAL_MUL",
+5
+]
+]
+},
+"7102": {
+"desc": "Blessing of the Dead\\Increase Defense\\Magic Defense",
+"group": 125,
+"opts": [
+[
+"DEFENSE_MUL",
+5
+],
+[
+"RESIST_ALL_ADD",
+5
+]
+]
+},
+"7103": {
+"desc": "Blessing of the Dead\\Increase Guard",
+"group": 125,
+"opts": [
+[
+"RATING_GUARD_ADD",
+5
+]
+]
+},
+"7104": {
+"desc": "Blessing of the Dead\\Increase Vitality",
+"group": 125,
+"opts": [
+[
+"BALANCE_VITALITY_ADD",
+100
+]
+]
+},
 "7108": {
 "desc": "Increase HP Recovery\\Shield Recovery\\Immobilize",
 "group": 125,

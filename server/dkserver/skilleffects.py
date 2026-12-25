@@ -79,13 +79,14 @@ class StatusMixin:
     # ---- stat modifiers ----
     def passive_opts(self):
         """Options of learned MASTERY / PASSIVE skills (cached until the skill list changes)."""
-        known = (tuple(tuple(s) for s in self.ch.get("skills", [])), wielded(self.ch))
+        ch = self.ch
+        known = (repr(ch.get("skills")), [(p, repr(it)) for p, it in ch.get("suit") or () if p == 4 or p == 5])     # asked for thousands of times a second
         cache = self.__dict__.get("_passive_cache")
         if not cache or cache[0] != known:
             S = skills().by_idx
-            main, shield, dual = known[1]
+            main, shield, dual = wielded(ch)
             out, self._hellion = [], 0
-            for idx, lv in known[0]:
+            for idx, lv in ch.get("skills", []):
                 sk = S.get(idx)
                 if not (sk and sk.passive and lv in sk.levels):
                     continue
@@ -94,8 +95,14 @@ class StatusMixin:
                     continue
                 out += sk.levels[lv]["opts"]
                 if "ofthehellion" in sk.file.lower().replace(" ", ""): self._hellion += sum(v for c, v in sk.levels[lv]["opts"] if c == "DEFENSE_MIN_ADD")
-            cache = self.__dict__["_passive_cache"] = (known, out)
+            total = {}
+            for c, v in out: total[c] = total.get(c, 0) + v
+            cache = self.__dict__["_passive_cache"] = (known, out, total)
         return cache[1]
+
+    def passive_sum(self, code):
+        """What the passive skills add to one option."""
+        self.passive_opts(); return self.__dict__["_passive_cache"][2].get(code, 0)
 
     def hellion_defence(self):
         """Defence of the level 200 "of the Hellion" passives: A11 points, see combat.armour."""
@@ -122,7 +129,7 @@ class StatusMixin:
         """Sum of an option over active statuses, learned passive skills and worn gear."""
         snap = self.__dict__.get("_snap")
         if snap and gear: return snap[0].get(code, 0)
-        total = sum(v for c, v in self.passive_opts() if c == code)
+        total = self.passive_sum(code)
         if gear and (not code.startswith("PC_DAMAGE_") or getattr(self, "arena", None)):       # "takes effect only while in DK Square"
             total += self.gear_opts().get(code, 0)
         st = statuses().by_idx

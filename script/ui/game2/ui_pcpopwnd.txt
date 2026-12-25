@@ -4,7 +4,7 @@
 	visible			true
 	layer			100
 	position		center top
-	rect			66 0 159 141
+	rect			66 0 159 161
 	alwaysontop		true
 	
 	<panel>
@@ -12,7 +12,7 @@
 		enable		true
 		visible		true
 		layer		100
-		rect		0 0 53 141
+		rect		0 0 70 161
 		<button>
 			id		btn_follow
 			enable		true
@@ -20,7 +20,7 @@
 			layer		101
 			type		0
 			align 		center
-			rect		0 0 53 21
+			rect		0 0 70 21
 			<image>
 				key		none
 				screen	pcpop
@@ -63,7 +63,7 @@
 			layer		101
 			type		0
 			align 		center
-			rect		0 20 53 21
+			rect		0 20 70 21
 			<image>
 				key		none
 				screen	pcpop
@@ -106,7 +106,7 @@
 			layer		101
 			type		0
 			align 		center
-			rect		0 40 53 21
+			rect		0 40 70 21
 			<image>
 				key		none
 				screen	pcpop
@@ -149,7 +149,7 @@
 			layer		101
 			type		0
 			align 		center
-			rect		0 60 53 21
+			rect		0 60 70 21
 			<image>
 				key		none
 				screen	pcpop
@@ -192,7 +192,7 @@
 			layer		101
 			type		0
 			align 		center
-			rect		0 80 53 21
+			rect		0 80 70 21
 			<image>
 				key		none
 				screen	pcpop
@@ -235,7 +235,7 @@
 			layer		101
 			type		0
 			align 		center
-			rect		0 100 53 21
+			rect		0 100 70 21
 			<image>
 				key		none
 				screen	pcpop
@@ -272,13 +272,56 @@
 			</title>
 		</button>
 		<button>
+			id			btn_partypvp
+			enable		true
+			visible		true
+			layer		101
+			type		0
+			align 		center
+			rect		0 120 70 21
+			<image>
+				key		none
+				screen	pcpop
+				index	2
+			</image>
+			<image>
+				key		over
+				screen	pcpop
+				index	3
+			</image>
+			<image>
+				key		down
+				screen	pcpop
+				index	3
+			</image>
+			<title>
+				state 		none
+				color		ff929292
+				fontIndex	4
+				position	0 5
+				text2		240 9
+			</title>
+			<title>
+				state 		over
+				color		ffffffff
+				fontIndex	4
+				position	0 5
+			</title>
+			<title>
+				state 		down
+				color		ff929292
+				fontIndex	4
+				position	0 6
+			</title>
+		</button>
+		<button>
 			id		btn_inviteguild
 			enable		true
 			visible		true
 			layer		101
 			type		0
 			align 		center
-			rect		0 120 53 21
+			rect		0 140 70 21
 			<image>
 				key		none
 				screen	pcpop

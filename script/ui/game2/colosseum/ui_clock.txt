@@ -1,0 +1,102 @@
+<window>
+name coloclock
+enable true
+visible true
+modal false
+layer 300
+position inverse inverse
+alwaysontop true
+<panel>
+id pan_body
+enable true
+visible true
+layer 100
+rect -202 217 202 105
+position right top
+intersect false
+<panel>
+id pan_wait
+enable true
+visible false
+layer 100
+rect 0 0 202 40
+<image>
+key none
+screen colosseum
+index 74
+</image>
+</panel>
+<panel>
+id pan_death
+enable true
+visible false
+layer 100
+rect 0 0 202 40
+<image>
+key none
+screen colosseum
+index 49
+</image>
+</panel>
+<panel>
+id ntm0
+enable true
+visible false
+layer 110
+rect 61 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm1
+enable true
+visible false
+layer 110
+rect 76 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm2
+enable true
+visible false
+layer 110
+rect 91 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm3
+enable true
+visible false
+layer 110
+rect 106 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+<panel>
+id ntm4
+enable true
+visible false
+layer 110
+rect 121 60 19 21
+<image>
+key none
+screen ImageNumber_01
+index 0
+</image>
+</panel>
+</panel>
+</window>

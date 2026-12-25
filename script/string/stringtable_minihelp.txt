@@ -73,8 +73,9 @@ Press "<color=FCFC00>M</color>" to see the full map of the current area.
 
 code 12
 {
-Press the "<color=FCFC00>Tab</color>" key to switch between weapon sets I and II (if you
+Press the "<color=FCFC00>B</color>" key to switch between weapon sets I and II (if you
 have equipped weapons in each).
+Press "<color=FCFC00>Tab</color>" to target the nearest enemy.
 }
 
 code 13

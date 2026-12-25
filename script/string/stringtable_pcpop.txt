@@ -44,5 +44,10 @@ code 101
 Register Friend
 }
 
+code 9
+{
+Party PvP
+}
+
 </cate>
 

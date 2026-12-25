@@ -24,6 +24,7 @@ import time
 from urllib.parse import parse_qs, urlparse
 
 from . import items as I
+from . import logswitch, namedisplay
 from . import pcdata
 from .gamedata import data
 
@@ -160,7 +161,7 @@ class ControlPanelAPI:
             pass
         try:
             if getattr(sess, "w", None) is not None:
-                sess.w.close()
+                sess.hang_up() if hasattr(sess, "hang_up") else sess.w.close()
         except Exception:
             pass
         if sess.ch and self.world.players.get(sess.ch["id"]) is sess:
@@ -185,10 +186,13 @@ class ControlPanelAPI:
                 "drop": self.world.drop_rate,
                 "dil": self.world.dil_rate,
                 "dmg": self.world.dmg_rate,
+                "points": getattr(self.world, "points_rate", 1.0),
                 "effective_exp": round(self.world.effective_exp_rate(), 3),
                 "effective_drop": round(self.world.effective_drop_rate(), 3),
                 "effective_dil": round(self.world.effective_dil_rate(), 3),
             },
+            "names": namedisplay.settings(self.world),
+            "log": logswitch.settings(self.world.cfg),
             "season": ev.current_season() if ev else None,
             "active_events": sorted(ev.active) if ev else [],
             "deadfront": df.status() if df else None,
@@ -408,9 +412,19 @@ class ControlPanelAPI:
             self.world.dil_rate = max(0.1, float(body["dil"]))
         if "dmg" in body:
             self.world.dmg_rate = max(0.05, float(body["dmg"]))
-        log.info("panel: rates updated exp=%g drop=%g dil=%g dmg=%g",
-                 self.world.exp_rate, self.world.drop_rate, self.world.dil_rate, self.world.dmg_rate)
+        if "points" in body:
+            self.world.points_rate = max(0.0, float(body["points"]))
+        log.info("panel: rates updated exp=%g drop=%g dil=%g dmg=%g points=%g",
+                 self.world.exp_rate, self.world.drop_rate, self.world.dil_rate, self.world.dmg_rate, getattr(self.world, "points_rate", 1.0))
         return {"ok": True, "rates": self.get_status()["rates"]}
+
+    def set_names(self, body):
+        try: return {"ok": True, "names": namedisplay.change(self.world, dict(body))}
+        except ValueError as e: return {"ok": False, "error": str(e)}
+
+    def set_log(self, body):
+        try: return {"ok": True, "log": logswitch.change(self.world, dict(body))}
+        except ValueError as e: return {"ok": False, "error": str(e)}
 
     def announce(self, text):
         text = str(text or "").strip()
@@ -600,6 +614,10 @@ class ControlPanelAPI:
         if method == "POST" and path == "/api/rates":
             return 200, "application/json", json.dumps(self.set_rates(body)).encode()
 
+        if method == "POST" and path == "/api/names":
+            return 200, "application/json", json.dumps(self.set_names(body)).encode()
+        if method == "POST" and path == "/api/log":
+            return 200, "application/json", json.dumps(self.set_log(body)).encode()
         if method == "POST" and path == "/api/announce":
             return 200, "application/json", json.dumps(self.announce(body.get("text", ""))).encode()
 

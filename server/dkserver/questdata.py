@@ -417,6 +417,10 @@ def _attach_string_meta(quests, strings):
             q.progress_msg = PROGRESS
         else:
             q.progress_msg = None
+        # The Elonohm quests count on by one: 10100 accepted, 10200 declined, 10300 level too low, 20000 "what are you still doing here?", 30000 done.
+        if q.dialog.get(30000, (0, ()))[1] and TURNIN in q.dialog and not q.dialog[TURNIN][1]:
+            q.turnin_msg, q.progress_msg = 30000, TURNIN if TURNIN in q.valid_codes else q.progress_msg
+            if 10300 in q.valid_codes: q.low_level_msg = 10300
 
 
 def _dialog(path):
@@ -451,8 +455,26 @@ class Objective:
             self.progress_code, self.done_code)
 
 
+def _follow():
+    """{quest: {answer: page it opens}}: the quest files list pages and answers, which page follows an answer was in the original server's scripts."""
+    out = {}
+    for quests, m in ((range(1841, 1897, 5), {10011: 10100, 10012: 10200, 10101: 10200, 10201: 10100}),      # Qualification Test: "What is A Type?", "What is B Type?"
+                      (range(1842, 1898, 5), {10011: 10100, 10101: 10110, 10111: 10120}),                       # Spider Hunt, Mofa Hunt: levels and stat points
+                      ((502, 2082) + tuple(range(2122, 2178, 5)), {10011: 10100}),
+                      ((581, 582, 583, 584, 585, 591, 592, 593, 594, 595, 1501, 1511), {10011: 10100}),         # "reading the letter"
+                      ((971, 1041, 1051), {15101: 15110}), ((1701,), {10011: 11000}), ((1702,), {10003: 45000}),
+                      ((1071, 1101), {10011: 10100, 10012: 10200, 10201: 10210, 10211: 10220, 10221: 10230}),   # the training centres: skills, sockets, parties
+                      ((1081, 1111), {10011: 10100, 10101: 10110, 10102: 10120, 10103: 10130}),
+                      ((1091, 1121), {10011: 10100, 10101: 10110, 10111: 10120, 10121: 10130})):
+        for k in quests: out[k] = m
+    return out
+
+
+FOLLOW = _follow()
+
+
 class Quest:
-    __slots__ = ("idx", "parent", "title", "level", "dialog", "givers",
+    __slots__ = ("turnin_msg", "idx", "parent", "title", "level", "dialog", "givers",
                  "offer_npcs", "turnin_npcs", "cls", "is_info",
                  "objectives", "kill_count", "kill_name", "mobs",
                  "reward_exp", "reward_dil", "reward_dcoin",
@@ -489,6 +511,13 @@ class Quest:
         self.low_level_msg = None
         self.bag_full_msg = None
         self.progress_msg = None
+        self.turnin_msg = TURNIN
+
+    def follow(self, m):
+        """The page the answer m opens, None = the talk ends."""
+        to = FOLLOW.get(self.idx, {}).get(m); c = self.dialog.get(m, (0, ()))[1]
+        if to is None and len(c) == 1 and any(m in ms for _t, ms in self.dialog.values()): to = c[0]      # newer files say it themselves
+        return to if to is not None and self.has_text(to) else None
 
     def has_text(self, mid):
         """True iff mid exists in this quest's dialog AND has a string in the client's loaded stringtables."""

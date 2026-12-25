@@ -2906,6 +2906,26 @@ code 96
 [Gate] Go through.
 }
 
+code 81
+{
+[Colosseum] Battle Royale
+}
+
+code 82
+{
+[Colosseum] Party PvP
+}
+
+code 88
+{
+[Colosseum] Guild Match
+}
+
+code 89
+{
+[Colosseum] Best Fighters
+}
+
 </cate>
 
 <cate> 210

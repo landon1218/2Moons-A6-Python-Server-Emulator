@@ -92,6 +92,8 @@ class Event:
     def on_settings(self): pass                        # settings were changed while the event is on
     def status(self): return ""                        # a line for the panel
     def foes(self, map_id): return []                  # monsters of this event everybody on that map should fight: player bots join in
+    def on_npc_click(self, p, npc): return False       # somebody talks to an NPC with a job of dungeon scripts (31, 39); True = it is this event's
+    def on_npc_answer(self, p, npc, answer): pass      # an answer of the menu that talk() showed
 
     # what an event can do
     def herald(self, text): self.world.herald(text)
@@ -99,6 +101,20 @@ class Event:
     def tell(self, map_id, text):
         """A line in the chat of everybody on that map."""
         for p in self.players(map_id): p.sys_msg(text)
+
+    def notice(self, text_map, code, maps=None):
+        """A message of the client's own texts (category DUNGEON, `text_map` = its number), banner and sound included, for everybody
+        on these maps (None = everywhere)."""
+        for p in self.players():
+            if maps is None or p.ch["map"] in maps: self.notice_to(p, text_map, code)
+
+    @staticmethod
+    def notice_to(p, text_map, code): p.send(0x5260001, struct.pack("<HH", text_map, code) + bytes(12))
+
+    def talk(self, p, npc, text_map, code):
+        """An NPC's window with a text of that category; its answers (share/dungeon/dungeon_<map>_*.csv) come to on_npc_answer."""
+        p.event_talk = (self.key, npc, text_map, code)
+        p.send(0x5260002, struct.pack("<IHH", npc["oid"], text_map, code) + bytes(8))
 
     def players(self, map_id=None):
         if map_id is not None: return [p for p in self.world.players_on(map_id) if p.ch and p.in_world]
@@ -350,6 +366,20 @@ class Files:
 
     def tell_all(self, hook, *args):
         for k in self.running(): self.call(k, hook, *args)
+
+    # ---------- NPCs that talk for an event (dungeons.py) ----------
+    def npc_click(self, p, npc):
+        p.event_talk = None
+        return any(self.call(k, "on_npc_click", p, npc) for k in self.running())
+
+    def npc_answer(self, p, text_map, answer):
+        """True when the window that was answered belongs to an event."""
+        from . import instances as IN
+        said, p.event_talk = getattr(p, "event_talk", None), None
+        if not said: return False
+        key, npc, where, code = said
+        if key in self.manager.active and where == text_map and answer in IN.menus(where).get(code, ()): self.call(key, "on_npc_answer", p, npc, answer)
+        return True
 
     def tick(self, now):
         for k in self.running():

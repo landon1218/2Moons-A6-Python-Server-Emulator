@@ -14952,7 +14952,7 @@ Male Bunny Rabbit 30
 code 221
 {
 Thorned Wings
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 224
@@ -15168,31 +15168,31 @@ Several kinds: see the list.
 code 429
 {
 Carnival Wings
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 430
 {
 Wings of Fate
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 431
 {
 Sword Master's Wings
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 432
 {
 Wings of Vampire
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 433
 {
 Wings of Protection
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 434
@@ -15258,25 +15258,25 @@ Several kinds: see the list.
 code 447
 {
 Inferno Wings
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 448
 {
 Lust Wings
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 449
 {
 Delirious Wings
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 450
 {
 Angelic Wings
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 454
@@ -15287,20 +15287,20 @@ Several kinds: see the list.
 
 code 455
 {
-Soul Wings
-Several kinds: see the list.
+Soul Wings Blue
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 457
 {
 Bag Wings
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 458
 {
-Dragon Wings
-Several kinds: see the list.
+Red Dragon Wings
+For: Knight, Hunter, Magician, Bagi, Segnale, Summoner.
 }
 
 code 459
@@ -15318,7 +15318,7 @@ Several kinds: see the list.
 code 461
 {
 Tattoo Costume
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 462
@@ -15384,13 +15384,13 @@ Bagi Horror Costume 30
 code 504
 {
 Polar Bear Set
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 505
 {
 Santa Set
-Several kinds: see the list.
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 }
 
 code 506
@@ -15415,6 +15415,192 @@ code 509
 {
 Half Warrior Belteine Set
 Belteine Half Bagi 15 Days
+}
+
+code 510
+{
+Pet 3
+Several kinds: see the list.
+}
+
+code 511
+{
+Tattoo Costume 2
+For: Aloken, Concerra, Segeuriper.
+}
+
+code 512
+{
+Polar Bear Set 2
+For: Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 513
+{
+Santa Set 2
+For: Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 514
+{
+Guild of Glory B 2
+Several kinds: see the list.
+}
+
+code 515
+{
+Alliance of Glory A 2
+Several kinds: see the list.
+}
+
+code 516
+{
+Alliance of Glory B 2
+Several kinds: see the list.
+}
+
+code 517
+{
+Emblem Effects 2
+Several kinds: see the list.
+}
+
+code 518
+{
+Red Dragon Wings 2
+For: Aloken, Segeuriper, Concerra, Black Wizard, Half Bagi, Dragon Knight.
+}
+
+code 519
+{
+Gold Dragon Wings
+For: Knight, Hunter, Magician, Bagi, Segnale, Summoner.
+}
+
+code 520
+{
+Gold Dragon Wings 2
+For: Aloken, Segeuriper, Concerra, Black Wizard, Half Bagi, Dragon Knight.
+}
+
+code 521
+{
+Blue Dragon Wings
+For: Knight, Hunter, Magician, Bagi, Segnale, Summoner.
+}
+
+code 522
+{
+Blue Dragon Wings 2
+For: Aloken, Segeuriper, Concerra, Black Wizard, Half Bagi, Dragon Knight.
+}
+
+code 523
+{
+Bag Wings 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 524
+{
+Thorned Wings 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 525
+{
+Soul Wings Blue 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 526
+{
+Soul Wings Purple
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
+}
+
+code 527
+{
+Soul Wings Purple 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 528
+{
+Soul Wings Red
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
+}
+
+code 529
+{
+Soul Wings Red 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 530
+{
+Soul Wings Orange
+For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
+}
+
+code 531
+{
+Soul Wings Orange 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 532
+{
+Carnival Wings 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 533
+{
+Wings of Fate 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 534
+{
+Sword Master's Wings 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 535
+{
+Wings of Vampire 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 536
+{
+Wings of Protection 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 537
+{
+Inferno Wings 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 538
+{
+Lust Wings 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 539
+{
+Delirious Wings 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+}
+
+code 540
+{
+Angelic Wings 2
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
 }
 
 </cate>

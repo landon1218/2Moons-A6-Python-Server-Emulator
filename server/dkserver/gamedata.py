@@ -1,6 +1,6 @@
 """Static game data from data/share: monsters, per-map spawns and NPCs, exp table, map list."""
 from collections import defaultdict
-import csv, os, glob, logging, threading
+import time, csv, os, glob, logging, threading
 
 log = logging.getLogger("data")
 from .paths import SHARE
@@ -37,11 +37,26 @@ def _path(rel):
     return p
 
 
+_formula = [0.0, None, {}]           # looked at last, its (time, size), what it says
+
+
 def read_formula(path=None):
+    """The rules of formula.ini.  Many blows and every kill ask for one: the file is looked at again every 2 seconds at most."""
+    if path: return _read_formula(path)
+    now = time.monotonic()
+    if now >= _formula[0] + 2 or not _formula[2]:
+        p = os.path.join(SHARE, "formula.ini"); _formula[0] = now
+        try: st = os.stat(p); sig = (p, st.st_mtime_ns, st.st_size)
+        except OSError: sig = (p,)
+        if sig != _formula[1]: _formula[1:] = [sig, _read_formula(p)]
+    return _formula[2]
+
+
+def _read_formula(path):
     """share/formula.ini ("key<tabs>,value" per line, the client reads it too: FUN_00628130) -> {key: str}."""
     out = {}
     try:
-        with open(path or os.path.join(SHARE, "formula.ini"), encoding="latin-1") as f:
+        with open(path, encoding="latin-1") as f:
             for line in f:
                 if "," in line:
                     k, v = line.split(",", 1)

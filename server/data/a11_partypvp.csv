@@ -1,0 +1,5 @@
+Index,Mode,ModeName,MapIndex,MapImgIndex,WaitTime(SEC),TimeLimit(MIN),EntryLimit,EntryPointMin,EntryPointMax,EntryPointType,ObserverSpeed,Start_X_0,Start_Y_0,Start_X_1,Start_Y_1,Start_X_2,Start_Y_2,Start_X_3,Start_Y_3
+1,0,Battle 1,56,1,30,30,12,100,99999,0,5,255,282,255,228,251,246,257,246
+2,0,Battle 2,57,2,30,30,12,100,99999,0,5,255,275,255,235,252,242,258,242
+3,0,Battle 3,58,3,30,30,12,100,99999,0,5,235,255,275,255,242,250,242,257
+4,0,Battle 4,59,4,30,30,12,100,99999,0,5,242,248,268,248,245,244,245,249

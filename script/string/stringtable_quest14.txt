@@ -2719,19 +2719,21 @@ monsters!
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -2742,17 +2744,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -3232,19 +3234,21 @@ lose your training wheels, eh?
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -3255,17 +3259,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -3752,20 +3756,21 @@ cause... if you ever get off your ass, that is.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
 
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -3776,17 +3781,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -4256,19 +4261,21 @@ I'll be right here... waiting. <grin>
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -4279,17 +4286,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -4755,20 +4762,21 @@ still be here.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
 
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -4779,17 +4787,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -5251,19 +5259,21 @@ the Bagi!
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -5274,17 +5284,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -5744,19 +5754,21 @@ probaby all yellow.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -5767,17 +5779,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -6278,19 +6290,21 @@ probaby all yellow.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -6301,17 +6315,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -6835,19 +6849,21 @@ again.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -6858,17 +6874,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -7372,19 +7388,21 @@ yourself dirty. Otherwise, stay out of my way.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -7395,17 +7413,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -7887,19 +7905,21 @@ but you will not like the pain, child.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -7910,17 +7930,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -8432,19 +8452,21 @@ capable, and decide right next time.
 
 code 10100 #A Type description
 {
-When using the <color=fdb602>A Type</color>, clicking on the <color=fdb602>right</color>
-<color=fdb602>mouse button</color> will attackthe target.
+When using the <color=fdb602>A Type</color>, clicking <color=fdb602>once</color> on a
+monster with the <color=fdb602>left mouse button</color> attacks it.
+You go on until it is dead.
 
-When using this method, click on the <color=fdb602>skill icon</color> in
-one of your shortcut slots on the bottom of the
-screen, or press the <color=fdb602>shortcut keys</color><color=fdb603>(1~6)</color> and click
-on the monster with <color=fdb603>right </color> <color=fdb603>mouse button</color>
+To use a skill, click on its <color=fdb602>icon</color> in one of the
+shortcut slots on the bottom of the screen, or
+press its <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color>. Then click on the
+monster with the <color=fdb603>right mouse button</color>.
 
-The best feature of this type is that, when you
-want to use a wide range attack skill, you don't
-have to click on the target. The skill will be
-executed when you click an area where want to
-use the skill.
+The best feature of this type is that a wide
+range skill needs no target: click on the area
+where you want to use it.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 
@@ -8455,17 +8477,17 @@ Then, what is B Type?
 
 code 10200 #B Type description
 {
-When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color> in
-order to attack the monster.You can select the
-target by clicking once on the monster with <color=fdb602>left</color>
-<color=fdb602>mouse button</color>. Click again to attack the target.
-You may also press "<color=fdb602> ~</color> " after selecting a target
-to attack.
+When using the <color=fdb602>B Type</color>, you need to <color=fdb602>click twice</color>
+to attack: the first click with the <color=fdb602>left mouse</color>
+<color=fdb602>button</color> selects the monster, the second one
+attacks it. You may also press "<color=fdb602>~</color>" after
+selecting it.
 
-When you are using a skill, the target must be
-selected. After selecting the monster with left
-mouse button, press the <color=fdb602>shortcut key</color> <color=fdb602>(1~6)</color> of
-the desired skill to execute it.
+To use a skill, select the monster first, then
+press the <color=fdb602>shortcut key</color> <color=fdb603>(1~0)</color> of the skill.
+
+You can change the type at any time: press <color=fdb602>Esc</color>,
+then choose Option and the tab Game.
 
 }
 

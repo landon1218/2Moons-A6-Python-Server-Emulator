@@ -70,6 +70,7 @@ def wear(sess, e, t):
             continue
         sess.take_entry("bag", e)
         for x in off:
+            sess.before_suit_leaves(x[0])
             ch["suit"].remove(x); sess.send(0x509000d, struct.pack("<I", x[0]) + bytes(12)); sess.put_in_bag(x[1])
         sess.give_item(it, quiet_fail=True)
         log.info("%s changed %s for %s", ch["name"], ", ".join(I.name(x[1]) for x in off), I.name(it))

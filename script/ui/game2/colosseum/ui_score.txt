@@ -1,0 +1,1495 @@
+<window>
+name coloscore
+enable true
+visible true
+modal false
+layer 100
+position center center
+rect -427 -212 428 212
+titlerect 6 6 849 32
+alwaysontop true
+<panel>
+id pan_back
+enable true
+visible true
+layer 100
+rect 0 0 855 424
+<image>
+key none
+screen colosseum
+index 1
+</image>
+<panel>
+id pan_winlose
+enable true
+visible true
+layer 100
+rect 308 35 239 69
+<image>
+key none
+screen colosseum
+index 2
+</image>
+</panel>
+<label>
+id tr0
+enable true
+visible true
+layer 110
+rect 6 162 144 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 160 104
+</title>
+</label>
+<label>
+id rnm0
+enable true
+visible true
+layer 110
+rect 34 188 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rnm1
+enable true
+visible true
+layer 110
+rect 34 214 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rnm2
+enable true
+visible true
+layer 110
+rect 34 240 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rnm3
+enable true
+visible true
+layer 110
+rect 34 266 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rnm4
+enable true
+visible true
+layer 110
+rect 34 292 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rnm5
+enable true
+visible true
+layer 110
+rect 34 318 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rnm6
+enable true
+visible true
+layer 110
+rect 34 344 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tr1
+enable true
+visible true
+layer 110
+rect 150 162 44 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 160 106
+</title>
+</label>
+<label>
+id rsv0
+enable true
+visible true
+layer 110
+rect 150 188 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rsv1
+enable true
+visible true
+layer 110
+rect 150 214 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rsv2
+enable true
+visible true
+layer 110
+rect 150 240 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rsv3
+enable true
+visible true
+layer 110
+rect 150 266 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rsv4
+enable true
+visible true
+layer 110
+rect 150 292 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rsv5
+enable true
+visible true
+layer 110
+rect 150 318 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rsv6
+enable true
+visible true
+layer 110
+rect 150 344 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tr2
+enable true
+visible true
+layer 110
+rect 194 162 44 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 160 107
+</title>
+</label>
+<label>
+id rlv0
+enable true
+visible true
+layer 110
+rect 194 188 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rlv1
+enable true
+visible true
+layer 110
+rect 194 214 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rlv2
+enable true
+visible true
+layer 110
+rect 194 240 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rlv3
+enable true
+visible true
+layer 110
+rect 194 266 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rlv4
+enable true
+visible true
+layer 110
+rect 194 292 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rlv5
+enable true
+visible true
+layer 110
+rect 194 318 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rlv6
+enable true
+visible true
+layer 110
+rect 194 344 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tr3
+enable true
+visible true
+layer 110
+rect 238 162 44 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 360 1
+</title>
+</label>
+<label>
+id rkl0
+enable true
+visible true
+layer 110
+rect 238 188 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rkl1
+enable true
+visible true
+layer 110
+rect 238 214 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rkl2
+enable true
+visible true
+layer 110
+rect 238 240 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rkl3
+enable true
+visible true
+layer 110
+rect 238 266 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rkl4
+enable true
+visible true
+layer 110
+rect 238 292 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rkl5
+enable true
+visible true
+layer 110
+rect 238 318 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rkl6
+enable true
+visible true
+layer 110
+rect 238 344 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tr4
+enable true
+visible true
+layer 110
+rect 282 162 94 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 360 2
+</title>
+</label>
+<label>
+id rpp0
+enable true
+visible true
+layer 110
+rect 282 188 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpp1
+enable true
+visible true
+layer 110
+rect 282 214 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpp2
+enable true
+visible true
+layer 110
+rect 282 240 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpp3
+enable true
+visible true
+layer 110
+rect 282 266 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpp4
+enable true
+visible true
+layer 110
+rect 282 292 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpp5
+enable true
+visible true
+layer 110
+rect 282 318 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpp6
+enable true
+visible true
+layer 110
+rect 282 344 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tr5
+enable true
+visible true
+layer 110
+rect 376 162 44 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 360 3
+</title>
+</label>
+<label>
+id rpc0
+enable true
+visible true
+layer 110
+rect 376 188 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpc1
+enable true
+visible true
+layer 110
+rect 376 214 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpc2
+enable true
+visible true
+layer 110
+rect 376 240 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpc3
+enable true
+visible true
+layer 110
+rect 376 266 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpc4
+enable true
+visible true
+layer 110
+rect 376 292 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpc5
+enable true
+visible true
+layer 110
+rect 376 318 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id rpc6
+enable true
+visible true
+layer 110
+rect 376 344 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<panel>
+id rcl0
+enable true
+visible false
+layer 100
+rect 9 184 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id rcl1
+enable true
+visible false
+layer 100
+rect 9 210 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id rcl2
+enable true
+visible false
+layer 100
+rect 9 236 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id rcl3
+enable true
+visible false
+layer 100
+rect 9 262 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id rcl4
+enable true
+visible false
+layer 100
+rect 9 288 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id rcl5
+enable true
+visible false
+layer 100
+rect 9 314 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id rcl6
+enable true
+visible false
+layer 100
+rect 9 340 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<label>
+id tb0
+enable true
+visible true
+layer 110
+rect 434 162 144 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 160 104
+</title>
+</label>
+<label>
+id bnm0
+enable true
+visible true
+layer 110
+rect 462 188 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bnm1
+enable true
+visible true
+layer 110
+rect 462 214 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bnm2
+enable true
+visible true
+layer 110
+rect 462 240 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bnm3
+enable true
+visible true
+layer 110
+rect 462 266 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bnm4
+enable true
+visible true
+layer 110
+rect 462 292 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bnm5
+enable true
+visible true
+layer 110
+rect 462 318 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bnm6
+enable true
+visible true
+layer 110
+rect 462 344 116 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tb1
+enable true
+visible true
+layer 110
+rect 578 162 44 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 160 106
+</title>
+</label>
+<label>
+id bsv0
+enable true
+visible true
+layer 110
+rect 578 188 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bsv1
+enable true
+visible true
+layer 110
+rect 578 214 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bsv2
+enable true
+visible true
+layer 110
+rect 578 240 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bsv3
+enable true
+visible true
+layer 110
+rect 578 266 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bsv4
+enable true
+visible true
+layer 110
+rect 578 292 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bsv5
+enable true
+visible true
+layer 110
+rect 578 318 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bsv6
+enable true
+visible true
+layer 110
+rect 578 344 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tb2
+enable true
+visible true
+layer 110
+rect 622 162 44 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 160 107
+</title>
+</label>
+<label>
+id blv0
+enable true
+visible true
+layer 110
+rect 622 188 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id blv1
+enable true
+visible true
+layer 110
+rect 622 214 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id blv2
+enable true
+visible true
+layer 110
+rect 622 240 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id blv3
+enable true
+visible true
+layer 110
+rect 622 266 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id blv4
+enable true
+visible true
+layer 110
+rect 622 292 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id blv5
+enable true
+visible true
+layer 110
+rect 622 318 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id blv6
+enable true
+visible true
+layer 110
+rect 622 344 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tb3
+enable true
+visible true
+layer 110
+rect 666 162 44 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 360 1
+</title>
+</label>
+<label>
+id bkl0
+enable true
+visible true
+layer 110
+rect 666 188 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bkl1
+enable true
+visible true
+layer 110
+rect 666 214 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bkl2
+enable true
+visible true
+layer 110
+rect 666 240 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bkl3
+enable true
+visible true
+layer 110
+rect 666 266 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bkl4
+enable true
+visible true
+layer 110
+rect 666 292 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bkl5
+enable true
+visible true
+layer 110
+rect 666 318 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bkl6
+enable true
+visible true
+layer 110
+rect 666 344 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tb4
+enable true
+visible true
+layer 110
+rect 710 162 94 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 360 2
+</title>
+</label>
+<label>
+id bpp0
+enable true
+visible true
+layer 110
+rect 710 188 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpp1
+enable true
+visible true
+layer 110
+rect 710 214 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpp2
+enable true
+visible true
+layer 110
+rect 710 240 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpp3
+enable true
+visible true
+layer 110
+rect 710 266 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpp4
+enable true
+visible true
+layer 110
+rect 710 292 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpp5
+enable true
+visible true
+layer 110
+rect 710 318 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpp6
+enable true
+visible true
+layer 110
+rect 710 344 94 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id tb5
+enable true
+visible true
+layer 110
+rect 804 162 44 14
+align center
+<title>
+color ffffffff
+fontIndex 4
+position 0 3
+text2 360 3
+</title>
+</label>
+<label>
+id bpc0
+enable true
+visible true
+layer 110
+rect 804 188 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpc1
+enable true
+visible true
+layer 110
+rect 804 214 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpc2
+enable true
+visible true
+layer 110
+rect 804 240 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpc3
+enable true
+visible true
+layer 110
+rect 804 266 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpc4
+enable true
+visible true
+layer 110
+rect 804 292 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpc5
+enable true
+visible true
+layer 110
+rect 804 318 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<label>
+id bpc6
+enable true
+visible true
+layer 110
+rect 804 344 44 14
+align center
+<title>
+color ffffffff
+fontIndex 2
+position 0 3
+</title>
+</label>
+<panel>
+id bcl0
+enable true
+visible false
+layer 100
+rect 437 184 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id bcl1
+enable true
+visible false
+layer 100
+rect 437 210 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id bcl2
+enable true
+visible false
+layer 100
+rect 437 236 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id bcl3
+enable true
+visible false
+layer 100
+rect 437 262 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id bcl4
+enable true
+visible false
+layer 100
+rect 437 288 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id bcl5
+enable true
+visible false
+layer 100
+rect 437 314 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<panel>
+id bcl6
+enable true
+visible false
+layer 100
+rect 437 340 22 22
+<image>
+key none
+screen colosseum
+index 5
+</image>
+</panel>
+<button>
+id btn_leave
+enable true
+visible true
+layer 120
+rect 740 382 94 19
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 360 202
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+</panel>
+</window>

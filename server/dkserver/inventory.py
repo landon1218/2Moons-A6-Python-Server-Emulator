@@ -474,6 +474,8 @@ class InventoryMixin:
             ok = False
         elif cur is not None and (not self.can_wear(cur) or not self.suit_accepts(pos, cur, allow_occupied=True)):
             ok = False
+        elif e is not None and hasattr(self, "mount_held") and self.mount_held(pos):
+            ok = False                                                                          # it is being ridden
         elif cur is not None and e is not None and pos in (4, 5) and e[1]["i"] == cur["i"] and cur.get("c") and e[1].get("c") is not None:
             # Mirror client 0x655550: merge matching stackable ammo in hand slots.
             room = I.max_stack(cur) - e[1]["c"]
@@ -702,10 +704,16 @@ class InventoryMixin:
             self.quest_sync_items()
         return True
 
+    def before_suit_leaves(self, pos):
+        """whoever sits on the mount worn there gets off first (vehicle.get_off)"""
+        if hasattr(self, "get_off"):
+            self.get_off(pos)
+
     def take_suit_item(self, pos):
         e = self.suit_get(pos)
         if not e:
             return False
+        self.before_suit_leaves(pos)
         self.ch["suit"].remove(e)
         self.send(0x509000d, struct.pack("<I", pos) + bytes(12))
         self.save()
@@ -749,6 +757,7 @@ class InventoryMixin:
         """Everything worn goes into the bag, on both sides; returns what found no room."""
         for e in list(self.ch.get("suit", [])):
             if self.put_in_bag(e[1]):
+                self.before_suit_leaves(e[0])
                 self.ch["suit"].remove(e)
                 self.send(0x509000d, struct.pack("<I", e[0]) + bytes(12))
         self.save()

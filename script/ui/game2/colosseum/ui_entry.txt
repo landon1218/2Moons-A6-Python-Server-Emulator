@@ -1,0 +1,115 @@
+<window>
+name coloentry
+enable true
+visible true
+modal false
+layer 110
+position center center
+rect -116 -78 116 79
+titlerect 0 0 211 24
+alwaysontop true
+<panel>
+id pan_back
+enable true
+visible true
+layer 1
+rect 0 0 232 157
+<image>
+key none
+screen etc_01
+index 1
+</image>
+</panel>
+<label>
+id lbl_title
+enable true
+visible true
+layer 110
+rect 28 3 174 14
+align center
+<title>
+color ffF4BE3D
+fontIndex 4
+position 0 3
+</title>
+</label>
+<label>
+id lbl_text
+enable true
+visible true
+layer 110
+rect 5 35 220 92
+align center
+multiline true
+lineheight 20
+<title>
+color ffffffff
+fontIndex 3
+position 0 3
+</title>
+</label>
+<button>
+id btn_entry
+enable true
+visible true
+layer 120
+rect 47 132 57 19
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 360 200
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+<button>
+id btn_cancel
+enable true
+visible true
+layer 120
+rect 127 132 57 19
+align center
+<image>
+key none
+screen etc_01
+index 2
+</image>
+<title>
+state none
+color ff929292
+fontIndex 4
+position 0 3
+text2 360 201
+</title>
+<title>
+state over
+color ffffffff
+fontIndex 4
+position 0 3
+</title>
+<title>
+state down
+color ff929292
+fontIndex 4
+position 1 4
+</title>
+</button>
+</window>

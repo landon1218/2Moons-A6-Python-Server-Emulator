@@ -116,6 +116,9 @@ def a11_ids(kind):
     return {int(a): int(b) for a, b in json.load(open(p))[kind].items()} if os.path.exists(p) else {}
 
 
+STANDINS = {3990: 7562}                                # monsters of the original scripts that are something else here: 3990 (Savnock) is the Shadow Akris
+
+
 def item(i): return a11_ids("items").get(i, i)
 def quest(q): return a11_ids("quests").get(q, q)
 
@@ -339,6 +342,7 @@ class Floor:
     # ---- monsters
     def put_monster(self, idx, x, y, variant=ROLL):
         from .world import Monster
+        idx = STANDINS.get(idx, idx)
         if idx not in data().monsters: log.warning("map %d: no monster %d", self.real, idx); return None
         m = Monster(self.world.new_oid(), idx, self.id, float(min(511, max(0, x))), float(min(511, max(0, y))), 1e9, VR.roll(idx) if variant is ROLL else variant); self.map.monsters[m.oid] = m; return m
 

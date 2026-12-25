@@ -6,8 +6,10 @@ points are spent.  grade.csv: a grade lasts up to its Low_Royal points and needs
 a PK shield (Reward2) and six options (defence, HP, physical / magical / ranged attack, shield) as long as it is held.
 
 S->C 0x50f0025 (a11ui.dll, Stats window): u32 points, u32 points of the next grade (0 = none), u32 Purchase Points, u32 shield, u32 full shield,
-u16 free stat points, u16 free skill points, grade name[32]"""
-import csv, json, os, struct
+u16 free stat points, u16 free skill points, grade name[32], u16 grade
+Other players see the grade over the name (namedisplay.py "rank"): it comes with 0x5080000 (+0x7c) and 0x5080001 (+0x62).
+Monsters give points as well: monsterpoints.py."""
+import csv, json, os, struct, time
 
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"); MOST = 2000000000; FOREVER = 20 * 86400 * 1000
 _t = _st = None
@@ -69,10 +71,13 @@ def hold(p):
 def name(ch): return table()[ch.get("grade", 0)]["name"]
 
 
-def give(p, n):
+def give(p, n, quiet=0):
+    """quiet: seconds in which somebody who can get no more is told so only once."""
     ch = p.ch; have, top = ch.get("gp", 0), cap(ch); ch["gp"] = new = max(have, min(top, have + n))
     if new > have: p.sys_msg("Acquired Grade Points: [ %s ]" % format(new - have, ","))
-    else: p.sys_msg("Your Level has exceeded the maximum eligibility; you cannot receive more Grade Points." if top < MOST else "You cannot receive more Grade Points.")
+    elif not quiet or time.monotonic() >= getattr(p, "_grade_full", 0):
+        p._grade_full = time.monotonic() + quiet
+        p.sys_msg("Your Level has exceeded the maximum eligibility; you cannot receive more Grade Points." if top < MOST else "You cannot receive more Grade Points.")
     check(p); show(p); p.save()
 
 
@@ -87,13 +92,13 @@ def check(p):
     if g <= ch.get("grade", 0): return
     ch["grade"] = g; ch["statpoint"] = pcdata.stat_points_left(ch); ch["skillpoint"] = pcdata.skill_points_left(ch)
     p.sys_msg("Your Grade has increased. You are a %s now." % name(ch)); show(p)
-    if p.in_world: p.send_points()
+    if p.in_world: p.send_points(); p.broadcast_look()
 
 
 def record(p):
     ch = p.ch; g = due(ch); t = table(); nxt = t[g]["upto"] if g < len(t) - 1 else 0
     return (struct.pack("<IIIIIHH", ch.get("gp", 0), nxt, ch.get("pp", 0), p.shield, p.shield_max(),
-                                  min(65535, ch.get("statpoint", 0)), min(65535, ch.get("skillpoint", 0))) + name(ch).encode("latin-1")[:31].ljust(32, b"\0"))
+                                  min(65535, ch.get("statpoint", 0)), min(65535, ch.get("skillpoint", 0))) + name(ch).encode("latin-1")[:31].ljust(32, b"\0") + struct.pack("<H", ch.get("grade", 0)))
 
 
 def show(p):

@@ -3,7 +3,7 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 0,,8,Veteran's Amulet,0,0,8,1
 0,,93,Storage Mastery,0,0,93,1
 0,,11,Traveler's Backpack,0,0,11,1
-1,22,10,Gemcraft Booster,0,0,10,2
+1,25,10,Gemcraft Booster,0,0,10,2
 1,,1,Guild of Glory A Pack,0,0,1,0
 1,,9,Guild of Glory B Pack,0,0,9,0
 1,,2,Portal Scroll,0,0,2,0
@@ -23,9 +23,12 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 1,,157,Blacksmith's Protector,0,0,157,1
 1,,171,Alchemist's Protector,0,0,171,1
 1,,227,Guild of Glory B,0,0,227,1
+1,,514,Guild of Glory B 2,0,0,514,1
 1,,225,Alliance of Glory A,0,0,225,1
+1,,515,Alliance of Glory A 2,0,0,515,1
 1,,226,Alliance of Glory B,0,0,226,1
-2,26,93,Storage Mastery,0,0,93,1
+1,,516,Alliance of Glory B 2,0,0,516,1
+2,27,93,Storage Mastery,0,0,93,1
 2,,7,Mount Special,0,0,7,1
 2,,8,Veteran's Amulet,0,0,8,2
 2,,11,Traveler's Backpack,0,0,11,2
@@ -37,6 +40,7 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 2,,454,WINTER PETS,0,0,454,1
 2,,500,Pet,0,0,500,1
 2,,434,Pet 2,0,0,434,1
+2,,510,Pet 3,0,0,510,1
 2,,463,Soccer Ball Pet,0,0,463,1
 2,,501,Awakening Ocarina,0,0,501,1
 2,,502,Mount Special,0,0,502,1
@@ -93,7 +97,7 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 3,,105,Miere MP Potion,0,0,105,1
 3,,108,Super Miere HP Potion,0,0,108,1
 3,,109,Super Miere MP Potion,0,0,109,1
-4,146,88,Knight's Adventure Suit,0,0,88,1
+4,173,88,Knight's Adventure Suit,0,0,88,1
 4,,89,Hunter's Adventure Suit,0,0,89,1
 4,,91,Magician's Adventure Suit,0,0,91,1
 4,,90,Summoner's Adventure Suit,0,0,90,1
@@ -165,6 +169,7 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 4,,425,Half Warrior Belteine Set,0,0,425,1
 4,,462,Soccer Costume,0,0,462,1
 4,,461,Tattoo Costume,0,0,461,1
+4,,511,Tattoo Costume 2,0,0,511,1
 4,,459,Paladin Costume,0,0,459,1
 4,,460,Pirate Costume,0,0,460,1
 4,,213,Wedding Costumes,0,0,213,1
@@ -188,7 +193,9 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 4,,443,Warrior Horror Set,0,0,443,1
 4,,503,Aloken Horror Set,0,0,503,1
 4,,504,Polar Bear Set,0,0,504,1
+4,,512,Polar Bear Set 2,0,0,512,1
 4,,505,Santa Set,0,0,505,1
+4,,513,Santa Set 2,0,0,513,1
 4,,411,Knight Premium Set,0,0,411,1
 4,,412,Hunter Premium Set,0,0,412,1
 4,,413,Magician Premium Set,0,0,413,1
@@ -226,16 +233,40 @@ Tab,Count,ImageIndex,Name,X,Y,String,Deco
 4,,219,Male Bunny Rabbit,0,0,219,1
 4,,218,Female Bunny Rabbit,0,0,218,1
 4,,327,Emblem Effects,0,0,327,1
-4,,458,Dragon Wings,0,0,458,1
+4,,517,Emblem Effects 2,0,0,517,1
+4,,458,Red Dragon Wings,0,0,458,1
+4,,518,Red Dragon Wings 2,0,0,518,1
+4,,519,Gold Dragon Wings,0,0,519,1
+4,,520,Gold Dragon Wings 2,0,0,520,1
+4,,521,Blue Dragon Wings,0,0,521,1
+4,,522,Blue Dragon Wings 2,0,0,522,1
 4,,457,Bag Wings,0,0,457,1
+4,,523,Bag Wings 2,0,0,523,1
 4,,221,Thorned Wings,0,0,221,1
-4,,455,Soul Wings,0,0,455,1
+4,,524,Thorned Wings 2,0,0,524,1
+4,,455,Soul Wings Blue,0,0,455,1
+4,,525,Soul Wings Blue 2,0,0,525,1
+4,,526,Soul Wings Purple,0,0,526,1
+4,,527,Soul Wings Purple 2,0,0,527,1
+4,,528,Soul Wings Red,0,0,528,1
+4,,529,Soul Wings Red 2,0,0,529,1
+4,,530,Soul Wings Orange,0,0,530,1
+4,,531,Soul Wings Orange 2,0,0,531,1
 4,,429,Carnival Wings,0,0,429,1
+4,,532,Carnival Wings 2,0,0,532,1
 4,,430,Wings of Fate,0,0,430,1
+4,,533,Wings of Fate 2,0,0,533,1
 4,,431,Sword Master's Wings,0,0,431,1
+4,,534,Sword Master's Wings 2,0,0,534,1
 4,,432,Wings of Vampire,0,0,432,1
+4,,535,Wings of Vampire 2,0,0,535,1
 4,,433,Wings of Protection,0,0,433,1
+4,,536,Wings of Protection 2,0,0,536,1
 4,,447,Inferno Wings,0,0,447,1
+4,,537,Inferno Wings 2,0,0,537,1
 4,,448,Lust Wings,0,0,448,1
+4,,538,Lust Wings 2,0,0,538,1
 4,,449,Delirious Wings,0,0,449,1
+4,,539,Delirious Wings 2,0,0,539,1
 4,,450,Angelic Wings,0,0,450,1
+4,,540,Angelic Wings 2,0,0,540,1
