@@ -18,7 +18,7 @@ from collections import defaultdict
 
 log = logging.getLogger("quests")
 
-from .paths import SHARE, SCRIPT
+from .paths import SHARE, SCRIPT, ci
 STRINGS = os.path.join(SCRIPT, "string")
 
 OFFER, ACCEPT, DECLINE, ACCEPTED, DECLINED = 10000, 10001, 10002, 10010, 10020
@@ -330,13 +330,15 @@ def _quest_string_files():
                 s = raw.strip()
                 if s.upper().startswith("QUEST,"):
                     rel = s.split(",", 1)[1].strip().replace("\\", os.sep).replace("/", os.sep)
-                    fp = os.path.join(SCRIPT, rel)
+                    fp = ci(os.path.join(SCRIPT, rel))        # the list says String/Stringtable_quest16.txt, the disk string/stringtable_quest16.txt
                     if os.path.exists(fp):
                         out.append(fp)
+                    else:
+                        log.error("quest texts missing: list.txt names %s, which is not there; its quests have no dialogs", rel)
         if out:
             return out
     return [os.path.join(STRINGS, fn) for fn in sorted(os.listdir(STRINGS))
-            if fn.startswith(("stringtable_quest", "stringtable_request")) and fn.endswith(".txt")]
+            if fn.lower().startswith(("stringtable_quest", "stringtable_request")) and fn.lower().endswith(".txt")]
 
 
 def _strings():
@@ -1072,4 +1074,6 @@ def quests():
     if _cache is None:
         _cache = load()
         log.info("loaded %d quests (%d offered by NPCs)", len(_cache), sum(1 for q in _cache.values() if q.givers))
+        mute = sorted(q.idx for q in _cache.values() if q.givers and not q.valid_codes)
+        if mute: log.error("%d quests offered by NPCs have no texts at all: %s", len(mute), mute[:40])
     return _cache

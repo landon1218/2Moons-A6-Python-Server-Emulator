@@ -51,7 +51,7 @@ from . import guild as GL
 from . import servants as SV
 from . import cashitems as CI
 from . import events as EV
-from . import seasonmaps
+from . import seasonmaps, clientsync as CSY
 from . import deadfront as DF
 from . import dungeons as DG
 from . import messenger as MSN
@@ -1010,13 +1010,13 @@ class World(SV.ServantWorldMixin):
 
     def mob_damage(self, p, raw, k=None, m=None):
         """What a blow of a monster (raw = its attack, (least, most) or one number) does to a player or servant; 0 = blocked."""
-        if p.god or time.monotonic() < getattr(p, "shelter", 0): return 0      # Recall: 3 seconds out of harm's way
+        if p.god or time.monotonic() < getattr(p, "shelter", 0) or CSY.loading(p): return 0      # Recall: 3 seconds out of harm's way
         lo, hi = raw if isinstance(raw, (tuple, list)) else (raw, raw)
         h = CB.monster_hit(m, p, k, (lo, hi), mult=self.dmg_rate)
         return CO.taken(p, h.dmg, bool(k and self.mob_projectile(k))) if h.dmg else 0
 
     def mob_hit_player(self, mp, m, p, raw, now=None, k=None):
-        if m.dead or p.dead or not p.in_world or p.ch["map"] != mp.id:
+        if m.dead or p.dead or not p.in_world or p.ch["map"] != mp.id or CSY.loading(p):
             return
         # debuff riders (ResultValue_4 chance %, _5 status.csv index, _6 ms), e.g. Fistrom's poison 6013;
         # A11's 1100341 puts them first (_1 chance, _2 status, _3 ms): Arrogant Agama, Exhausted Hatchling
@@ -1100,7 +1100,7 @@ class World(SV.ServantWorldMixin):
         m.ahead = 0.0
         if m.st.get("aggressive") and not m.returning:
             for p in near:
-                if p.dist(m.x, m.y) <= m.st["sight"] and not p.god_hidden() and p.ch["level"] >= m.st.get("spares", 0):
+                if p.dist(m.x, m.y) <= m.st["sight"] and not p.god_hidden() and not CSY.loading(p) and p.ch["level"] >= m.st.get("spares", 0):
                     n = self.aggro_count(mp, p.ch["id"])
                     if n >= self.max_mob_aggro and n >= self.max_aggro_for(p):
                         continue
@@ -1393,7 +1393,7 @@ class World(SV.ServantWorldMixin):
         dmg_kind = 1 if crit else 0
         if force:
             dmg = tp.ch["hp"]
-        elif tp.god or time.monotonic() < getattr(tp, "shelter", 0):
+        elif tp.god or time.monotonic() < getattr(tp, "shelter", 0) or CSY.loading(tp):
             dmg = 0
         elif dmg:
             far = (kind or p.basic_kind()) != "melee"
@@ -1865,7 +1865,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         self.known = set()
         self.known_pc = set()
         self.forget_me_for_viewers()
-        self.hold_until = time.monotonic() + 3.0   # map reload on the client
+        self.hold_back()                              # map reload on the client
         self.send(*(reply or (0x5280004, struct.pack("<B3xIiiIHHHH", 0, ch["exp"], ch["hp"], ch["mp"], self.shield, 0, SQ.client_map(map_id), int(x), int(y)))))
         df = getattr(getattr(self, "server", None), "deadfront", None)
         if df:
@@ -2029,6 +2029,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
             nx, ny = x / 128.0, y / 128.0
             if self.stale_step(nx, ny):
                 return
+            self.on_first_step()
             if (nx - ox) ** 2 + (ny - oy) ** 2 > 0.04:
                 PT.cancel_delay(self)
             self.ch["x"], self.ch["y"], self.ch["dir"] = x // 128, y // 128, d
@@ -2117,6 +2118,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         """0x6000000 (size 0x20): +0 attacker, +4 target, +8 u16 motion, +0xa u8 weapon style, +0xb u8 number of the swing in the combo (0..4)."""
         att, tgt = struct.unpack_from("<II", p, 0)
         if self.ch and not self.dead and att == self.ch["id"] and self.may_strike():
+            self.on_first_step()
             self.server.player_attack(self, tgt, auto=True, sweep=CB.sweep_radius(self.ch["cls"], self.held_style(), p[11]) if len(p) > 11 else 0.0)
 
     STAT_KEYS = ("str", "dex", "con", "spr")
@@ -2303,6 +2305,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         ch = self.ch
         if not ch or self.dead:
             return
+        self.on_first_step()
         _caster, key, combo = struct.unpack_from("<IHB", p, 0)
         tgt = self.skill_target
         idx, lvl = key >> 4, key & 0xF
@@ -2506,6 +2509,8 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         """Nothing more about the world once the character has left it: the client has thrown its world away by then, and a
         buff that ran out in that second (0x5180001) made it read a null pointer (0x744c47)."""
         if self.left and msg_id >> 16 != 2:
+            return
+        if self.hold_until and a and self.too_early(msg_id, a[0]):
             return
         super().send(msg_id, *a, **k)
 
@@ -2963,7 +2968,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         self.forget_me_for_viewers()
         self.known = set()
         self.known_pc = set()
-        self.hold_until = time.monotonic() + 3.0
+        self.hold_back()
         self.save()
         log.info("%s warp trigger %d -> map %d (%d,%d) %s",
                  ch["name"], warp_id, to_loc["map"], int(to_loc["x"]), int(to_loc["y"]), to_loc.get("name", ""))
@@ -3020,7 +3025,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         self.forget_me_for_viewers()
         self.known = set()
         self.known_pc = set()
-        self.hold_until = time.monotonic() + 3.0
+        self.hold_back()
         self.teleport_npc = None
         self.save()
         self.release_dialog()

@@ -465,7 +465,34 @@ class QuestMixin(TrackerMixin):
         self.quest_npc = ni
         if npc and npc.get("oid"):
             self.quest_npc_oid = npc["oid"]
-        self.quest_say(q, msg, fallback=fallback)
+        if msg is None and ni >= 0 and self.quest_without_words(q, s, ni):
+            return
+        self.quest_say(q, msg, fallback=fallback or "[%s] Come back later." % q.title)
+
+    def quest_without_words(self, q, s, npc):
+        """The page that offers a quest or takes it back has no text: it is taken or handed in right away, so that a text that is missing
+        never stops a quest.  Should not happen: questdata names the file that is missing when the server starts."""
+        ready = s == "active" and self.quest_ready(q, npc)
+        if not (ready or s == "available" and npc in q.offer_npcs and self.ch["level"] >= q.level and len(qstate(self.ch)["active"]) < QD.MAX_ACTIVE):
+            return False
+        log.error("quest %d (%s) has no text for this page: %s without a dialog", q.idx, q.title, "handed in" if ready else "taken")
+        if ready:
+            pick = self.quest_choice(q); self.quest_finish(q, choice_msg=sorted(pick[1])[0] if pick else QD.CLAIM)
+        else:
+            self.quest_take(q, npc)
+        done = str(q.idx) not in qstate(self.ch)["active"] if ready else str(q.idx) in qstate(self.ch)["active"]
+        if done: self.sys_msg("[%s] %s." % (q.title, "Quest complete" if ready else "Quest accepted"))
+        self.release_dialog()
+        return True
+
+    def quest_take(self, q, npc):
+        """The quest goes into the journal."""
+        a = qstate(self.ch)["active"][str(q.idx)] = {"n": 0, "counts": {str(o.slot): 0 for o in q.objectives}, "npc": npc}
+        self.send(0x50f0002, struct.pack("<H", q.idx) + bytes(14))
+        self._send_quest_counters(q, a)
+        self.save()
+        self.send_quest_targets()
+        log.info("%s accepted quest %d %s", self.ch["name"], q.idx, q.title)
 
     def _handle_info_dialog(self, q, msg):
         """Navigate pure info/advice/guide dialogs (Master's Advice, How to play 2Moons, etc.) without accepting."""
@@ -555,13 +582,7 @@ class QuestMixin(TrackerMixin):
                 return self.quest_open(None if ni < 0 else {"idx": ni}, qidx)
             if len(st["active"]) >= QD.MAX_ACTIVE:
                 return self.quest_say(q, q.msg(QD.TOO_MANY))
-            counts = {str(o.slot): 0 for o in q.objectives}
-            a = st["active"][str(q.idx)] = {"n": 0, "counts": counts, "npc": ni}
-            self.send(0x50f0002, struct.pack("<H", q.idx) + bytes(14))
-            self._send_quest_counters(q, a)
-            self.save()
-            self.send_quest_targets()
-            log.info("%s accepted quest %d %s", self.ch["name"], q.idx, q.title)
+            self.quest_take(q, ni)
             self.quest_say(q, q.msg(QD.ACCEPTED, q.follow(QD.ACCEPT), *([10100] if q.turnin_msg != QD.TURNIN else [])))
         elif msg == QD.DECLINE:
             self.quest_say(q, q.msg(QD.DECLINED, *([10200] if q.turnin_msg != QD.TURNIN else [])))

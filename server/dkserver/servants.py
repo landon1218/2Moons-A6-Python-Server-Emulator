@@ -357,6 +357,7 @@ class ServantSessionMixin:
         sv = self.own_servant(sid)
         if not sv:
             return
+        self.on_first_step()
         now = time.monotonic()
         kinds = sv.st["kinds"]
         k = next((k for k in kinds if k["kind"] == p[0xd]), None) or next((k for k in kinds if not k["heal"]), None)

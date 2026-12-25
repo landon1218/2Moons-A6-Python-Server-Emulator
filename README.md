@@ -7,6 +7,15 @@ Concerra Summoner, Segeuriper, Half Bagi beside the six A6 classes), A11 maps, q
 Trans-Up, Crespo Abyss, DK Square, castle siege, parties, grades, auction house, commissions, sealing, options and
 shields.  The game client is a separate download; use the client of the same release.
 
+New in 1.4.1 (25 December 2026) - update the server and the client together:
+
+- 137 quests had no dialog on Linux and could be neither taken nor handed in ("Whereabouts of Special Seasoning Sauce", "A Strange Sort of a Farmer" and others). They work now.
+  Any quest text that is ever missing again is named in the log, and its quest still works.
+- The client no longer closes when a town changes to or from its Christmas dress: the server waits until the client has loaded the map.
+- Monsters no longer notice or hurt a player who still looks at the loading screen.
+- Denebe has the right Spiders for "Spider Attack" and "Spider Meat": 115 of the plain Spider of Action 11 in the place of the Poison Spiders.
+  A client older than 1.4.1 closes when it sees one.
+
 New in 1.4.0 (24 December 2026):
 
 - Party PvP by request: click a player and challenge them, alone or with a party. Four arenas, optional stakes (see below).

@@ -550,7 +550,7 @@ class DeadFrontMixin:
         self.last_mi = None
         self.known = set()
         self.known_pc = set()
-        self.hold_until = time.monotonic() + 3.0
+        self.hold_back()
         self.save()
         df.registered[ch["id"]] = map_id
         log.info("%s entered Dead Front [%s] (map %d) consuming ticket at (%d,%d,%d)",
