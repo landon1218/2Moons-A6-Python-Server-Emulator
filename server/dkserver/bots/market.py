@@ -262,7 +262,7 @@ class Market:
             for e in mine:
                 if not EC.better(q, e[1]):
                     continue
-                price = max(50, round(value(e[1]) * random.uniform(1.1, 1.8), -1))
+                price = max(50, int(round(value(e[1]) * random.uniform(1.1, 1.8), -1)))     # (round(x, -1) of a float is a float)
                 if q.ch.get("money", 0) - EC.KEEP_DIL < price:
                     continue
                 try:
@@ -276,6 +276,7 @@ class Market:
 
     def swap(self, seller, buyer, e, price):
         """Item for DIL, both sides at once (what a finished trade window does)."""
+        price = int(price)
         if e not in seller.bag().entries or buyer.ch.get("money", 0) < price or buyer.bag().free_spot(e[1]) is None:
             return False
         seller.bag().remove(e)

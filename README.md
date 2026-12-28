@@ -18,6 +18,7 @@ New in 1.4.2 (28 December 2026) - update the server and the client together:
 - The pet window no longer stays open after a new login. The button for a fifth bag page, which does not exist, is gone from six windows. The price field of the personal shop takes digits only.
 - Control panel: the Warp list knows 766 places on 132 maps, has a search, and warps nobody before a place is chosen.
 - A character name that is taken is said to be taken.
+- Player bots that had traded with each other can shop again: a trade left them with a fraction of a DIL, and every purchase failed after that.
 
 New in 1.4.1 (25 December 2026):
 

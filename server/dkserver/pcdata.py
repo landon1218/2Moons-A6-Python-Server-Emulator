@@ -179,6 +179,8 @@ def skill_points_left(ch):
 def ensure_char(ch):
     """Fill fields added after a character was created (old saves) and refresh the derived point counters."""
     ch.setdefault("rebirth", 0)
+    for k in ("money", "store_money", "storage_money"):                     # bots that traded with each other had 62131.0 DIL until 1.4.2 and could buy nothing
+        if isinstance(ch.get(k), float): ch[k] = int(ch[k])
     if "dark" in ch: ch["gp"] = ch.get("gp", 0) + ch.pop("dark")           # the Grade Points' old name
     ch.setdefault("skills", [])          # [[skill index, level], ...]
     ch.setdefault("skill_slots", [])     # [[quick-slot position, skill index], ...]
