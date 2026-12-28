@@ -4558,7 +4558,7 @@ Pyramid
 
 code 20003
 {
-Merial
+Medial
 }
 
 code 20004
@@ -6261,7 +6261,7 @@ Pyramid
 
 code 20003
 {
-Merial
+Medial
 }
 
 code 20004

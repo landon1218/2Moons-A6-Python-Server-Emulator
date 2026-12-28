@@ -783,8 +783,8 @@ position 0 4
 </button>
 <button>
 id btn_changebag_4
-enable true
-visible true
+enable false
+visible false
 align center
 layer 200
 rect 280 306 46 22

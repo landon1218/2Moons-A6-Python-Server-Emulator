@@ -68,6 +68,20 @@ def dual_ok(a, b):
 SWAP_PAIRS = ((4, 13), (5, 14))
 
 
+def stow_cursor(ch):
+    """The client logs in with an empty cursor: what it still held at logout goes back into the bag, else into the stash.  With both
+    full it waits in ch["left_over"] for the next login; before 1.4.2 it was gone.  Returns what was put away: [(item, "bag" / "stash")]."""
+    wait, put, left = ch.pop("left_over", []) + ([ch["cursor"]] if ch.get("cursor") else []), [], []
+    ch["cursor"] = None
+    for it in wait:
+        where = "bag" if I.Bag(ch).add(it) is not None else "stash" if I.Storage(ch).add(it) is not None else None
+        put.append((it, where)) if where else left.append(it)
+    if left:
+        ch["left_over"] = left
+        log.warning("%s: no room for %s, kept for the next login", ch.get("name"), ", ".join(I.name(i) for i in left))
+    return put
+
+
 class InventoryMixin:
     MOD_HANDLERS = {0x5000000: "on_pick_inven", 0x50c0000: "on_pick_suit", 0x50c0002: "on_swap_weapon",
                     0x5020001: "on_drop_item", 0x5020003: "on_pick_item", 0x5030000: "on_drop_money",
@@ -143,13 +157,23 @@ class InventoryMixin:
             return True, 0
         if len(hits) == 1:
             e = hits[0]
+            e[1] = I.norm(e[1]); cur = I.norm(cur)
+            # Two piles of the same thing become one, socket stones too (a11ui/stacks.cpp: the client alone never put stones together,
+            # and in the stash no piles at all)
+            if e[1]["i"] == cur["i"] and cur.get("c") and e[1].get("c") and I.max_stack(cur) > 1:
+                n = max(0, min(I.max_stack(cur) - e[1]["c"], cur["c"]))
+                e[1]["c"] += n; cur["c"] -= n
+                if cur["c"] <= 0:
+                    ch["cursor"] = None
+                return True, 0
             # Client Package::CheckPut (0x639930) + JoinItem (0x639ba0) + Bag::Change (0x617ea0):
             # dropping a Socket Stone (0x100) onto an item in the inventory bag mounts it into the
-            # first empty socket (0) if itemsocket.csv allows it, and NEVER swaps it with another item.
-            if is_main_bag:
-                from . import socketing as SK
-                T = I.table().items
-                if SK.is_stone(T.get(cur["i"])):
+            # first empty socket (0) if itemsocket.csv allows it, and NEVER swaps it with another item.  In the stash
+            # (Storage::Change 0x616380) nothing happens at all.
+            from . import socketing as SK
+            T = I.table().items
+            if SK.is_stone(T.get(cur["i"])):
+                if is_main_bag:
                     held = e[1].get("s") or []
                     if 0 in held and SK.stone_fits(cur["i"], T.get(e[1]["i"])):
                         held[held.index(0)] = cur["i"]
@@ -158,15 +182,7 @@ class InventoryMixin:
                         log.info("%s mounted %s into %s -> sockets=%s",
                                  ch["name"], I.name(cur), I.name(e[1]), held)
                         return True, 0
-                    return False, 0
-            e[1] = I.norm(e[1]); cur = I.norm(cur)
-            if e[1]["i"] == cur["i"] and cur.get("c") and e[1].get("c") and I.max_stack(cur) > 1:
-                room = I.max_stack(cur) - e[1]["c"]
-                n = min(room, cur["c"])
-                e[1]["c"] += n; cur["c"] -= n
-                if cur["c"] <= 0:
-                    ch["cursor"] = None
-                return True, 0
+                return False, 0
             bag.remove(e)
             bag.entries.append([pos, cur]); ch["cursor"] = e[1]
             return True, 0

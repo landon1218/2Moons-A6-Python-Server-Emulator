@@ -11,7 +11,7 @@ TABLES = [("gamedata", "data warps snd_cate1_ids _load_actions shop exchange tel
           ("skills", "skills statuses"), ("skilleffects", "remotes spells"), ("combat", "armour_rules"), ("questdata", "quests"), ("quests", "exchanges"), ("queststeps", "load"),
           ("grades", "table statuses"), ("gearrolls", "config option_levels"), ("variants", "gear_pool"), ("servants", "servant_data"), ("transup", "data"), ("upgrade", "table"),
           ("seal", "table"), ("socketing", "tables"), ("specialshop", "table"), ("fishing", "data"), ("dshop", "prices"), ("guild", "guild_cfg"), ("a11items", "boxes"),
-          ("auction", "categories"), ("monsterpoints", "table"), ("partypvp", "arenas")]
+          ("auction", "categories"), ("monsterpoints", "table"), ("partypvp", "arenas"), ("places", "places")]
 ARGS = {"item_status": (0,), "shop": (0,), "exchange": (0,), "teleport": (0,), "npc_jobs": (0,)}
 
 

@@ -5607,7 +5607,7 @@ Effect:
 Made with the Master Alchemist's willpower, this
 item doubles your alchemical success rate.
 <color=ffcc00>Consumable Item</color>:
-Place in the Option Making Window to use.
+Place in Isadora's Option Making Window to use.
 }
 
 code 60126 #A11 60126
@@ -5617,7 +5617,7 @@ Effect:
 Made with the Master Alchemist's willpower, this
 item doubles your alchemical success rate.
 <color=ffcc00>Consumable Item</color>:
-Place in the Option Making Window to use.
+Place in Isadora's Option Making Window to use.
 }
 
 code 60127 #A11 60127
@@ -5627,7 +5627,7 @@ Effect:
 Made with the Master Alchemist's willpower,
 this item doubles your alchemical success rate.
 <color=ffcc00>Consumable Item</color>:
-Place in the Option Making Window to use.
+Place in Isadora's Option Making Window to use.
 }
 
 code 60128 #A11 60128
@@ -6458,11 +6458,12 @@ The alchemists who have noticed this created
 a secret potion to erase options on the items.
 
 <color=ffcc00>Effect</color> : 
-Erases the option on the top of the item with
+Erases the last option of the item with
 <color=ff0000>100%</color> success rate.
 
 <color=ffcc00>Consumable Item</color> :
-Put the item into the item option fortification window to use.
+Put it into Isadora's Option Making Window
+together with the item.
 }
 
 code 60320 #A11 60320
@@ -6490,12 +6491,13 @@ The alchemists who have noticed this created
 a secret potion to erase options on the items.
 
 <color=ffcc00>Effect</color> : 
-Erases the option on the top of the item with
+Erases the last option of the item with
 <color=ff0000>100%</color> success rate.
 <color=ffcc00>5EA : 10% Discount</color>
 
 <color=ffcc00>Consumable Item</color> :
-Put the item into the item option fortification window to use.
+Put it into Isadora's Option Making Window
+together with the item.
 }
 
 code 60322 #A11 60322
@@ -6508,12 +6510,13 @@ The alchemists who have noticed this created
 a secret potion to erase options on the items.
 
 <color=ffcc00>Effect</color> : 
-Erases the option on the top of the item with
+Erases the last option of the item with
 <color=ff0000>100%</color> success rate.
 <color=ffcc00>10EA : 25% Discount</color>
 
 <color=ffcc00>Consumable Item</color> :
-Put the item into the item option fortification window to use.
+Put it into Isadora's Option Making Window
+together with the item.
 }
 
 code 60326 #A11 60326
@@ -11665,6 +11668,11 @@ code 8319
 Wings of Fate (Half Bagi)
 }
 
+code 9520
+{
+Wings of Fate (Dragon Knight)
+}
+
 code 8604
 {
 Sword Master's Wing (Knight)
@@ -11718,6 +11726,11 @@ Swordmaster Wings (Black Wizard)
 code 8616
 {
 Swordmaster Wings (Half Bagi)
+}
+
+code 9521
+{
+Sword Master's Wing (Dragon Knight)
 }
 
 code 8631
@@ -11775,6 +11788,11 @@ code 8641
 Wings of Protection (Half Bagi)
 }
 
+code 9522
+{
+Wings of Protection (Dragon Knight)
+}
+
 code 8644
 {
 Wings of Vampire (Knight)
@@ -11830,6 +11848,11 @@ code 8654
 Wings of Vampire (Half Bagi)
 }
 
+code 9523
+{
+Wings of Vampire (Dragon Knight)
+}
+
 code 8655
 {
 Wings of Carnival (Knight)
@@ -11883,6 +11906,11 @@ Wings of Carnival (Black Wizard)
 code 8665
 {
 Wings of Carnival (Half Bagi)
+}
+
+code 9524
+{
+Wings of Carnival (Dragon Knight)
 }
 
 code 8788
@@ -12090,6 +12118,11 @@ code 9303
 Inferno Wings (Half Bagi)
 }
 
+code 9525
+{
+Inferno Wings (Dragon Knight)
+}
+
 code 9304
 {
 Lust Wings (Knight)
@@ -12143,6 +12176,11 @@ Lust Wings (Black Wizard)
 code 9314
 {
 Lust Wings (Half Bagi)
+}
+
+code 9526
+{
+Lust Wings (Dragon Knight)
 }
 
 code 9315
@@ -12200,6 +12238,11 @@ code 9325
 Delirious Wings (Half Bagi)
 }
 
+code 9527
+{
+Delirious Wings (Dragon Knight)
+}
+
 code 9326
 {
 Angelic Wings (Knight)
@@ -12253,6 +12296,11 @@ Angelic Wings (Black Wizard)
 code 9336
 {
 Angelic Wings (Half Bagi)
+}
+
+code 9528
+{
+Angelic Wings (Dragon Knight)
 }
 
 code 9337
@@ -12310,6 +12358,11 @@ code 9347
 Thorned Wings (Half Bagi)
 }
 
+code 9529
+{
+Thorned Wings (Dragon Knight)
+}
+
 code 9348
 {
 Soul Wings Blue (Knight)
@@ -12363,6 +12416,11 @@ Soul Wings Blue (Black Wizard)
 code 9358
 {
 Soul Wings Blue (Half Bagi)
+}
+
+code 9530
+{
+Soul Wings Blue (Dragon Knight)
 }
 
 code 9359
@@ -12420,6 +12478,11 @@ code 9369
 Soul Wings Purple (Half Bagi)
 }
 
+code 9531
+{
+Soul Wings Purple (Dragon Knight)
+}
+
 code 9370
 {
 Soul Wings Red (Knight)
@@ -12475,6 +12538,11 @@ code 9380
 Soul Wings Red (Half Bagi)
 }
 
+code 9532
+{
+Soul Wings Red (Dragon Knight)
+}
+
 code 9381
 {
 Soul Wings Orange (Knight)
@@ -12528,6 +12596,11 @@ Soul Wings Orange (Black Wizard)
 code 9391
 {
 Soul Wings Orange (Half Bagi)
+}
+
+code 9533
+{
+Soul Wings Orange (Dragon Knight)
 }
 
 code 9392
@@ -12618,6 +12691,11 @@ Bag Wings (Black Wizard)
 code 9412
 {
 Bag Wings (Half Bagi)
+}
+
+code 9534
+{
+Bag Wings (Dragon Knight)
 }
 
 code 9413
@@ -15498,19 +15576,19 @@ For: Aloken, Segeuriper, Concerra, Black Wizard, Half Bagi, Dragon Knight.
 code 523
 {
 Bag Wings 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 524
 {
 Thorned Wings 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 525
 {
 Soul Wings Blue 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 526
@@ -15522,7 +15600,7 @@ For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 code 527
 {
 Soul Wings Purple 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 528
@@ -15534,7 +15612,7 @@ For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 code 529
 {
 Soul Wings Red 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 530
@@ -15546,61 +15624,61 @@ For: Knight, Hunter, Magician, Summoner, Segnale, Bagi.
 code 531
 {
 Soul Wings Orange 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 532
 {
 Carnival Wings 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 533
 {
 Wings of Fate 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 534
 {
 Sword Master's Wings 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 535
 {
 Wings of Vampire 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 536
 {
 Wings of Protection 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 537
 {
 Inferno Wings 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 538
 {
 Lust Wings 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 539
 {
 Delirious Wings 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 code 540
 {
 Angelic Wings 2
-For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi.
+For: Aloken, Concerra, Segeuriper, Black Wizard, Half Bagi, Dragon Knight.
 }
 
 </cate>

@@ -34,19 +34,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
-
-Azure Knight : <color=fdb602>Duncan</color>
-Segita Hunter : <color=fdb602>Tanesia</color>
-Incar Magician : <color=fdb602>Yauze</color>
-Vicious Summoner : <color=fdb602>Ingrim</color>
-Segnale : <color=fdb602>Amie</color>
-Bagi Warrior : <color=fdb602>Virakocha</color>
-Aloken : <color=fdb602>Maia</color>
-Dragon Knight : <color=fdb602>Draco</color>
-Black Wizard : <color=fdb602>Luca</color>
-Concerra : <color=fdb602>Kira</color>
-Segeuriper : <color=fdb602>Leslie</color>
-Half Bagi : <color=fdb602>Eras</color>
+Azure Knight: <color=fdb602>Duncan</color>,  Segita Hunter: <color=fdb602>Tanesia</color>
+Incar Magician: <color=fdb602>Yauze</color>,  Vicious Summoner: <color=fdb602>Ingrim</color>
+Segnale: <color=fdb602>Amie</color>,  Bagi Warrior: <color=fdb602>Virakocha</color>
+Aloken: <color=fdb602>Maia</color>,  Dragon Knight: <color=fdb602>Draco</color>
+Black Wizard: <color=fdb602>Luca</color>,  Concerra: <color=fdb602>Kira</color>
+Segeuriper: <color=fdb602>Leslie</color>,  Half Bagi: <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -397,19 +390,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
-
-Azure Knight : <color=fdb602>Duncan</color>
-Segita Hunter : <color=fdb602>Tanesia</color>
-Incar Magician : <color=fdb602>Yauze</color>
-Vicious Summoner : <color=fdb602>Ingrim</color>
-Segnale : <color=fdb602>Amie</color>
-Bagi Warrior : <color=fdb602>Virakocha</color>
-Aloken : <color=fdb602>Maia</color>
-Dragon Knight : <color=fdb602>Draco</color>
-Black Wizard : <color=fdb602>Luca</color>
-Concerra : <color=fdb602>Kira</color>
-Segeuriper : <color=fdb602>Leslie</color>
-Half Bagi : <color=fdb602>Eras</color>
+Azure Knight: <color=fdb602>Duncan</color>,  Segita Hunter: <color=fdb602>Tanesia</color>
+Incar Magician: <color=fdb602>Yauze</color>,  Vicious Summoner: <color=fdb602>Ingrim</color>
+Segnale: <color=fdb602>Amie</color>,  Bagi Warrior: <color=fdb602>Virakocha</color>
+Aloken: <color=fdb602>Maia</color>,  Dragon Knight: <color=fdb602>Draco</color>
+Black Wizard: <color=fdb602>Luca</color>,  Concerra: <color=fdb602>Kira</color>
+Segeuriper: <color=fdb602>Leslie</color>,  Half Bagi: <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -760,19 +746,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
-
-Azure Knight : <color=fdb602>Duncan</color>
-Segita Hunter : <color=fdb602>Tanesia</color>
-Incar Magician : <color=fdb602>Yauze</color>
-Vicious Summoner : <color=fdb602>Ingrim</color>
-Segnale : <color=fdb602>Amie</color>
-Bagi Warrior : <color=fdb602>Virakocha</color>
-Aloken : <color=fdb602>Maia</color>
-Dragon Knight : <color=fdb602>Draco</color>
-Black Wizard : <color=fdb602>Luca</color>
-Concerra : <color=fdb602>Kira</color>
-Segeuriper : <color=fdb602>Leslie</color>
-Half Bagi : <color=fdb602>Eras</color>
+Azure Knight: <color=fdb602>Duncan</color>,  Segita Hunter: <color=fdb602>Tanesia</color>
+Incar Magician: <color=fdb602>Yauze</color>,  Vicious Summoner: <color=fdb602>Ingrim</color>
+Segnale: <color=fdb602>Amie</color>,  Bagi Warrior: <color=fdb602>Virakocha</color>
+Aloken: <color=fdb602>Maia</color>,  Dragon Knight: <color=fdb602>Draco</color>
+Black Wizard: <color=fdb602>Luca</color>,  Concerra: <color=fdb602>Kira</color>
+Segeuriper: <color=fdb602>Leslie</color>,  Half Bagi: <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -1123,19 +1102,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
-
-Azure Knight : <color=fdb602>Duncan</color>
-Segita Hunter : <color=fdb602>Tanesia</color>
-Incar Magician : <color=fdb602>Yauze</color>
-Vicious Summoner : <color=fdb602>Ingrim</color>
-Segnale : <color=fdb602>Amie</color>
-Bagi Warrior : <color=fdb602>Virakocha</color>
-Aloken : <color=fdb602>Maia</color>
-Dragon Knight : <color=fdb602>Draco</color>
-Black Wizard : <color=fdb602>Luca</color>
-Concerra : <color=fdb602>Kira</color>
-Segeuriper : <color=fdb602>Leslie</color>
-Half Bagi : <color=fdb602>Eras</color>
+Azure Knight: <color=fdb602>Duncan</color>,  Segita Hunter: <color=fdb602>Tanesia</color>
+Incar Magician: <color=fdb602>Yauze</color>,  Vicious Summoner: <color=fdb602>Ingrim</color>
+Segnale: <color=fdb602>Amie</color>,  Bagi Warrior: <color=fdb602>Virakocha</color>
+Aloken: <color=fdb602>Maia</color>,  Dragon Knight: <color=fdb602>Draco</color>
+Black Wizard: <color=fdb602>Luca</color>,  Concerra: <color=fdb602>Kira</color>
+Segeuriper: <color=fdb602>Leslie</color>,  Half Bagi: <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -1486,19 +1458,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
-
-Azure Knight : <color=fdb602>Duncan</color>
-Segita Hunter : <color=fdb602>Tanesia</color>
-Incar Magician : <color=fdb602>Yauze</color>
-Vicious Summoner : <color=fdb602>Ingrim</color>
-Segnale : <color=fdb602>Amie</color>
-Bagi Warrior : <color=fdb602>Virakocha</color>
-Aloken : <color=fdb602>Maia</color>
-Dragon Knight : <color=fdb602>Draco</color>
-Black Wizard : <color=fdb602>Luca</color>
-Concerra : <color=fdb602>Kira</color>
-Segeuriper : <color=fdb602>Leslie</color>
-Half Bagi : <color=fdb602>Eras</color>
+Azure Knight: <color=fdb602>Duncan</color>,  Segita Hunter: <color=fdb602>Tanesia</color>
+Incar Magician: <color=fdb602>Yauze</color>,  Vicious Summoner: <color=fdb602>Ingrim</color>
+Segnale: <color=fdb602>Amie</color>,  Bagi Warrior: <color=fdb602>Virakocha</color>
+Aloken: <color=fdb602>Maia</color>,  Dragon Knight: <color=fdb602>Draco</color>
+Black Wizard: <color=fdb602>Luca</color>,  Concerra: <color=fdb602>Kira</color>
+Segeuriper: <color=fdb602>Leslie</color>,  Half Bagi: <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -1849,19 +1814,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
-
-Azure Knight : <color=fdb602>Duncan</color>
-Segita Hunter : <color=fdb602>Tanesia</color>
-Incar Magician : <color=fdb602>Yauze</color>
-Vicious Summoner : <color=fdb602>Ingrim</color>
-Segnale : <color=fdb602>Amie</color>
-Bagi Warrior : <color=fdb602>Virakocha</color>
-Aloken : <color=fdb602>Maia</color>
-Dragon Knight : <color=fdb602>Draco</color>
-Black Wizard : <color=fdb602>Luca</color>
-Concerra : <color=fdb602>Kira</color>
-Segeuriper : <color=fdb602>Leslie</color>
-Half Bagi : <color=fdb602>Eras</color>
+Azure Knight: <color=fdb602>Duncan</color>,  Segita Hunter: <color=fdb602>Tanesia</color>
+Incar Magician: <color=fdb602>Yauze</color>,  Vicious Summoner: <color=fdb602>Ingrim</color>
+Segnale: <color=fdb602>Amie</color>,  Bagi Warrior: <color=fdb602>Virakocha</color>
+Aloken: <color=fdb602>Maia</color>,  Dragon Knight: <color=fdb602>Draco</color>
+Black Wizard: <color=fdb602>Luca</color>,  Concerra: <color=fdb602>Kira</color>
+Segeuriper: <color=fdb602>Leslie</color>,  Half Bagi: <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>
@@ -2212,19 +2170,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
-
-Azure Knight : <color=fdb602>Duncan</color>
-Segita Hunter : <color=fdb602>Tanesia</color>
-Incar Magician : <color=fdb602>Yauze</color>
-Vicious Summoner : <color=fdb602>Ingrim</color>
-Segnale : <color=fdb602>Amie</color>
-Bagi Warrior : <color=fdb602>Virakocha</color>
-Aloken : <color=fdb602>Maia</color>
-Dragon Knight : <color=fdb602>Draco</color>
-Black Wizard : <color=fdb602>Luca</color>
-Concerra : <color=fdb602>Kira</color>
-Segeuriper : <color=fdb602>Leslie</color>
-Half Bagi : <color=fdb602>Eras</color>
+Azure Knight: <color=fdb602>Duncan</color>,  Segita Hunter: <color=fdb602>Tanesia</color>
+Incar Magician: <color=fdb602>Yauze</color>,  Vicious Summoner: <color=fdb602>Ingrim</color>
+Segnale: <color=fdb602>Amie</color>,  Bagi Warrior: <color=fdb602>Virakocha</color>
+Aloken: <color=fdb602>Maia</color>,  Dragon Knight: <color=fdb602>Draco</color>
+Black Wizard: <color=fdb602>Luca</color>,  Concerra: <color=fdb602>Kira</color>
+Segeuriper: <color=fdb602>Leslie</color>,  Half Bagi: <color=fdb602>Eras</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Braiken Castle is short of manpower, and the <color=fdb602>Skill Masters</color>

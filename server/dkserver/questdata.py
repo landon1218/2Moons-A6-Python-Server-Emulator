@@ -430,7 +430,7 @@ def _dialog(path):
     with open(path, newline="", encoding="latin-1") as f:
         for r in csv.reader(f):
             if len(r) >= 7 and r[0].strip().isdigit():
-                tree[int(r[0])] = (int(r[1] or 0), [int(x) for x in r[2:7] if x.strip().isdigit() and int(x)])
+                tree[int(r[0])] = (int(r[1] or 0), [int(x) for x in r[2:] if x.strip().isdigit() and int(x)])
     return tree
 
 

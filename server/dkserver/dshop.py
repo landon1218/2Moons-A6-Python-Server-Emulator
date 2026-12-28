@@ -18,6 +18,7 @@ log = logging.getLogger("dshop")
 BUY_FAIL = 1
 _prices = None
 _counts = {}            # item index -> pack size from the list's Description ("5 EA", "2500 EA")
+_forever = set()                                                                    # the list calls them Permanent
 
 
 def prices():
@@ -33,10 +34,18 @@ def prices():
                         _prices[int(r[ic])] = int(r[pc])      # the item list (read last) wins
                     except (TypeError, ValueError, KeyError):
                         continue
+                    if (r.get("Description") or "").strip() == "Permanent": _forever.add(int(r[ic]))
                     m = re.match(r"\s*(\d+)\s*EA", r.get("Description") or "")
                     if m:
                         _counts[int(r[ic])] = int(m.group(1))
     return _prices
+
+
+def sold_for_good(idx):
+    """The shop says Permanent and the item has no time of its own (a pet has: it falls asleep)."""
+    from . import pets
+    t = I.table().get(idx); prices()
+    return idx in _forever and bool(t) and not t.get("period") and not pets.is_pet_item(idx)
 
 
 def buy_reply(result, it, balance, price=0):
@@ -66,6 +75,8 @@ class DShopMixin:
         for key in ("bag", "suit"):
             for e in list(ch.get(key, [])):
                 x = e[1].get("x") if isinstance(e[1], dict) else None
+                if x and sold_for_good(e[1]["i"]):   # "Permanent" things sold with a year to live until 1.4.1
+                    e[1].pop("x"); x = None
                 if x and x <= now:
                     self.take_entry(key, e)          # in-game removal packets (inventory.take_*)
                     gone.append(I.name(e[1]))

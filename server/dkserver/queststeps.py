@@ -202,6 +202,18 @@ def leads(p, q, npc, to):
 # ---------------------------------------------------------------- doing
 def notice(p, q, n):
     if q.has_text(n): p.send(0x50f0006, struct.pack("<HH", q.idx, n) + bytes(12))
+    elif n in NOTICES: p.sys_msg(NOTICES[n])
+
+
+NOTICES = {99: "You cannot take on any more quests.", 110: "There is no room for this in your bag."}        # for quests that were left without the text
+
+
+def too_low(p, q, cmds=None):
+    """A guide who only lets characters of some level pass (Lorca: 77): the message that says so, None for everybody else.
+    Without cmds: does this guide lead anywhere at all?"""
+    if not q.is_info or p.ch["level"] >= q.level: return None
+    if cmds is None: cmds = [c for by in load()["quests"].get(str(q.idx), {}).values() for rows in by.values() for r in rows for c in r[2]]
+    return next((m for m in (1000, 100) if q.has_text(m)), 0) if any(c[0] == "warp" for c in cmds) else None
 
 
 def do(p, q, cmds, skip=()):

@@ -56,6 +56,14 @@ class Skill:
         lv = self.levels[level]; i = lv["combo"] + max(0, step - 1)
         return min(i, lv["end"]) if lv.get("end") else i
 
+    def step_of(self, level, combo):
+        """The step (1, 2 ..) a 0x6040000 means.  The client sends the ComboIndex itself, the row of the combo table: Whirlwind lv2 is
+        11, 12, 13, 14.  Only at level 1 is that the same as the step.  A number outside of the level's rows counts as a step."""
+        lv = self.levels.get(level)
+        if lv and lv["combo"] <= combo <= (lv.get("end") or lv["combo"]):
+            return combo - lv["combo"] + 1
+        return max(1, combo)
+
     def row(self, level, step):
         """The combo-table row a cast uses: StartComboIndex + (combo step - 1), clamped to EndComboIndex.
         Returns (ResultCode, [Arg1..Arg7], (ResultEffectID, ResultSceneID, ResultEffectTime)) or None."""

@@ -128,7 +128,7 @@ class Book:
         for k in range(1, n + 1):
             at += max(50, sk.ticks.get(lv["combo"] + k - 1, 400)) / 1000.0
             if sk.row(lvl, k) or k == 1: steps.append((k, at))
-        hit = lambda k: b.in_world and not b.dead and b.ch and b.ch["map"] == ch["map"] and self._step(key, k, px, py, ch["dir"])
+        hit = lambda k: b.in_world and not b.dead and b.ch and b.ch["map"] == ch["map"] and self._step(key, lv["combo"] + k - 1, px, py, ch["dir"])      # the row, as a client sends it
         for k, t in steps: SE._later(min(t, 4.0), lambda k=k: hit(k))
         at = min(max(at, 0.6), 4.0)
         self.busy = time.monotonic() + at

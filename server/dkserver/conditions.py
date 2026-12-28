@@ -124,9 +124,13 @@ def unarmed(x):
     return bool(mod(x, "ACTION_DISALLOW_ATTACK") or mod(x, "ACTION_SLEEP") or mod(x, "ACTION_DISALLOW_TARGET") or mod(x, "SPEED_ATTACK_MUL") <= -100)
 
 
+def stunned(x):
+    return bool(mod(x, "ACTION_SLEEP") or mod(x, "ACTION_DISALLOW_ATTACK"))
+
+
 def speechless(x):
     """No skills (Great Mana Barrier: "at the cost of your ability to use skills")."""
-    return bool(mod(x, "SKILL_USESKILL") or mod(x, "ACTION_SLEEP") or mod(x, "ACTION_DISALLOW_ATTACK"))
+    return bool(mod(x, "SKILL_USESKILL") or stunned(x))
 
 
 def handless(x):

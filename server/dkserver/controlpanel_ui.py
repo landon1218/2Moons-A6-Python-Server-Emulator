@@ -553,7 +553,8 @@ PANEL_HTML = r"""<!DOCTYPE html>
     </div>
     <div class="field" style="margin-top:6px;">
       <label>Quick Preset Location</label>
-      <select id="ed-preset" onchange="applyEditPreset(this.value)"></select>
+      <input class="input" id="ed-preset-q" placeholder="Search name, region, portal or map ID" autocomplete="off" oninput="fillPlaces('ed-preset')" style="margin-bottom:6px;">
+      <select id="ed-preset" onchange="applyEditPreset(this.value)" style="width:100%;"></select>
     </div>
     <div class="modal-foot">
       <button class="btn" onclick="closeModal('modal-edit')">Cancel</button>
@@ -582,8 +583,9 @@ PANEL_HTML = r"""<!DOCTYPE html>
       </div>
       <div class="field">
         <label>Quick Teleport</label>
+        <input class="input" id="gr-warp-q" placeholder="Search name, region, portal or map ID" autocomplete="off" oninput="fillPlaces('gr-warp')" style="margin-bottom:6px;">
         <div class="row">
-          <select id="gr-warp" style="flex:1;"></select>
+          <select id="gr-warp" style="flex:1;min-width:0;"></select>
           <button class="btn btn-sm" onclick="doPresetWarp()">Warp</button>
         </div>
       </div>
@@ -649,7 +651,7 @@ const state = {
   events: [],
   season: null,
   guilds: [],
-  presets: [],
+  places: [],
   logCat: 'all',
   logPaused: false,
   logLatestId: 0,
@@ -853,7 +855,6 @@ function initNav() {
 async function loadStatus() {
   const s = await api('GET', '/api/status');
   state.status = s;
-  state.presets = s.presets || [];
   document.getElementById('srv-name').textContent = s.server_name || '2Moons Server';
   document.getElementById('srv-dot').className = 'dot';
   document.getElementById('srv-uptime').textContent = 'Up ' + fmtUptime(s.uptime_s);
@@ -886,16 +887,30 @@ async function loadStatus() {
     `Effective (including active events): EXP ${s.rates.effective_exp}x · Drop ${s.rates.effective_drop}x · DIL ${s.rates.effective_dil}x`;
 
   if (df) renderDeadFront(df);
-  populatePresets();
 }
 
-function populatePresets() {
-  const sel1 = document.getElementById('ed-preset');
-  const sel2 = document.getElementById('gr-warp');
-  if (sel1.options.length > 0) return;
-  sel1.innerHTML = '<option value="">-- Choose a preset location --</option>' +
-    state.presets.map((p, i) => `<option value="${i}">${esc(p.name)} (Map ${p.map}: ${p.x},${p.y})</option>`).join('');
-  sel2.innerHTML = state.presets.map((p, i) => `<option value="${i}">${esc(p.name)}</option>`).join('');
+async function loadPlaces() {
+  const d = await api('GET', '/api/places');
+  state.places = d.places || [];
+  fillPlaces('ed-preset'); fillPlaces('gr-warp');
+}
+
+// A number finds the map with exactly this ID, other text the places whose name, region or portals contain it (or else all of its words).
+function findPlaces(query) {
+  const q = query.trim().toLowerCase();
+  const all = state.places.map((p, i) => [p, i]);
+  if (!q) return all;
+  if (/^[0-9]+$/.test(q)) return all.filter(([p]) => p.map === Number(q));
+  const hits = all.filter(([p]) => p.label.toLowerCase().includes(q));
+  return hits.length ? hits : all.filter(([p]) => q.split(/[ ]+/).every(w => p.label.toLowerCase().includes(w)));
+}
+
+function fillPlaces(id) {
+  const sel = document.getElementById(id), was = sel.value;
+  const hits = findPlaces(document.getElementById(id + '-q').value);
+  sel.innerHTML = `<option value="">${hits.length ? `-- Choose a location (${hits.length}) --` : 'No matching locations'}</option>` +
+    hits.map(([p, i]) => `<option value="${i}">${esc(p.label)}</option>`).join('');
+  sel.value = hits.some(([, i]) => String(i) === was) ? was : '';
 }
 
 async function loadChars() {
@@ -1179,13 +1194,15 @@ function openEdit(cid) {
   for (const f of ['level','exp','money','dcoin','str','dex','con','spr','statpoint','skillpoint','hp','mp','map','x','y']) {
     document.getElementById('ed-' + f).value = c[f];
   }
+  document.getElementById('ed-preset-q').value = '';
   document.getElementById('ed-preset').value = '';
+  fillPlaces('ed-preset');
   openModal('modal-edit');
 }
 
 function applyEditPreset(idx) {
   if (idx === '') return;
-  const p = state.presets[Number(idx)];
+  const p = state.places[Number(idx)];
   if (!p) return;
   document.getElementById('ed-map').value = p.map;
   document.getElementById('ed-x').value = p.x;
@@ -1249,6 +1266,7 @@ function showItem(n) {
 }
 
 function openGrant(cid) {
+  document.getElementById('gr-warp-q').value = ''; document.getElementById('gr-warp').value = ''; fillPlaces('gr-warp');
   const c = state.chars.find(x => x.id === cid);
   if (!c) return;
   document.getElementById('grant-title').textContent = `Manage ${c.name} (Lv.${c.level})`;
@@ -1306,8 +1324,9 @@ function pickItem(id) {
 
 async function doPresetWarp() {
   const cid = document.getElementById('gr-id').value;
-  const p = state.presets[Number(document.getElementById('gr-warp').value)];
-  if (!p) return;
+  const pick = document.getElementById('gr-warp').value;
+  const p = pick === '' ? null : state.places[Number(pick)];
+  if (!p) { toast('Choose a location first', 'err'); return; }
   try {
     const r = await api('POST', `/api/character/${cid}/action`, { action: 'teleport', map: p.map, x: p.x, y: p.y });
     toast(r.message || 'Teleported');
@@ -1463,6 +1482,7 @@ async function sendAnnounce(inputId) {
 
 async function refreshAll() {
   try {
+    if (!state.places.length) await loadPlaces();      // once: what is typed and chosen in the lists stays
     await Promise.all([loadStatus(), loadChars(), loadAccounts()]);
     if (state.tab === 'events') await loadEvents();
     if (state.tab === 'guilds') await loadGuilds();

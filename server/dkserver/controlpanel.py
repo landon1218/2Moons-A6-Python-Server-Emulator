@@ -25,7 +25,7 @@ from urllib.parse import parse_qs, urlparse
 
 from . import items as I
 from . import logswitch, namedisplay
-from . import pcdata
+from . import pcdata, places
 from .gamedata import data
 
 log = logging.getLogger("panel")
@@ -44,17 +44,6 @@ CLASS_NAMES = {
     11: "Segeuriper",
     12: "Half Bagi",
 }
-
-PRESET_WARPS = [
-    {"name": "Braiken Castle", "map": 0, "x": 264, "y": 242},
-    {"name": "North Ares", "map": 1, "x": 250, "y": 250},
-    {"name": "Denebe", "map": 2, "x": 250, "y": 250},
-    {"name": "Norak Cave 1F", "map": 3, "x": 150, "y": 150},
-    {"name": "Loa Castle", "map": 7, "x": 250, "y": 250},
-    {"name": "Crespo", "map": 11, "x": 250, "y": 250},
-    {"name": "Chain of Fire (Dead Front)", "map": 45, "x": 334, "y": 252},
-]
-
 
 def _classify_log(record):
     name = (record.name or "").lower()
@@ -197,7 +186,6 @@ class ControlPanelAPI:
             "active_events": sorted(ev.active) if ev else [],
             "deadfront": df.status() if df else None,
             "dungeons": dg.status() if dg else None,
-            "presets": PRESET_WARPS,
         }
 
     def get_accounts(self):
@@ -387,7 +375,11 @@ class ControlPanelAPI:
             sess.sys_msg("You have been healed by an administrator.")
             return {"ok": True, "message": "Healed %s" % ch["name"]}
         if action == "teleport":
-            mp, x, y = int(body.get("map", 0)), int(body.get("x", 250)), int(body.get("y", 250))
+            if any(str(body.get(k, "")).strip() == "" for k in ("map", "x", "y")):
+                return {"ok": False, "error": "Choose a location first"}
+            mp, x, y = int(body["map"]), int(body["x"]), int(body["y"])
+            if mp not in data().maps:
+                return {"ok": False, "error": "There is no map %d" % mp}
             if sess:
                 sess.warp(mp, x, y)
             else:
@@ -511,6 +503,9 @@ class ControlPanelAPI:
 
         if method == "GET" and path == "/api/status":
             return 200, "application/json", json.dumps(self.get_status()).encode()
+
+        if method == "GET" and path == "/api/places":                        # asked for once, when the page opens
+            return 200, "application/json", json.dumps({"places": [{k: p[k] for k in ("label", "map", "x", "y")} for p in places.places()]}).encode()
 
         if method == "GET" and path == "/api/logs":
             cat = qs.get("category", ["all"])[0]

@@ -31,12 +31,13 @@ Character numbering failed!
 
 code 7
 {
-Character registration failed!
+Use 2-16 letters or numbers.
+Spaces and special characters are not allowed.
 }
 
 code 8
 {
-Character suit info registration failed!
+This account cannot have any more characters.
 }
 
 code 9

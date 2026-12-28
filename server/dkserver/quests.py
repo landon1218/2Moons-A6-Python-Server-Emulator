@@ -415,6 +415,8 @@ class QuestMixin(TrackerMixin):
             return self.sys_msg("[%s] is not for you at the moment." % q.title)
         if q.is_info:
             self.quest_npc = ni
+            if QT.has(q) and QT.too_low(self, q) is not None:
+                return self.quest_too_low(q)
             return self.quest_say(*(told or (q, q.msg(QD.OFFER, QD.PROGRESS, QD.PROGRESS2))))
         s = self.quest_status(q)
         pre = _prereq(q, self.ch.get("cls", 0))
@@ -721,6 +723,11 @@ class QuestMixin(TrackerMixin):
         else:
             self.release_dialog()
 
+    def quest_too_low(self, q):
+        """The way this guide knows is for a higher level."""
+        m = QT.too_low(self, q); fallback = "[%s] is for level %d and up." % (q.title, q.level)
+        return self.quest_say(q, m or None, fallback=fallback)
+
     def quest_step(self, q, npc, msg):
         """An answer in a quest whose original script we have (queststeps.py).  False: let the general rules decide."""
         cmds = QT.row(self, q, npc, msg)
@@ -761,6 +768,8 @@ class QuestMixin(TrackerMixin):
             self.quest_open({"idx": npc}, q.idx); return True
         if not q.is_info and not QT.free(q) and s != "active" and names - {"say", "notice"}:
             return False
+        if QT.too_low(self, q, cmds) is not None:
+            self.quest_too_low(q); return True
         if not QT.do(self, q, cmds): self.release_dialog()
         return True
 

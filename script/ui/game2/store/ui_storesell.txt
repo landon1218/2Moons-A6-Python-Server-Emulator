@@ -1400,7 +1400,7 @@ layer 100
 rect 116 379 158 16
 maxlength 10
 font_type 2
-input_type 1
+input_type 2
 align 0
 color ffffffff
 multiline false

@@ -2181,7 +2181,7 @@ No.
 code 33000
 {
 If you wish to pass me, you need the Key of
-Iron...
+Venom...
 
 Do you wish to pass me?
 
@@ -3140,6 +3140,126 @@ Yes.
 code 34102
 {
 Nope.
+}
+
+code 1000
+{
+This seal opens only for those who have already
+beaten Fistrom.
+
+Complete the quest <color=fdb602>Fistrom</color> first.
+With the Key of Flame you can pass through the
+<color=fdb602>Gate of Qualification</color>.
+}
+
+code 1001
+{
+I understand.
+}
+
+code 100
+{
+[Message] Complete the quest Fistrom first.
+}
+
+code 1100
+{
+This seal opens only for those who have already
+beaten Tider.
+
+Complete the quest <color=fdb602>Tider</color> first.
+With the Key of Ice you can pass through the
+<color=fdb602>Gate of Qualification</color>.
+}
+
+code 1101
+{
+I understand.
+}
+
+code 200
+{
+[Message] Complete the quest Tider first.
+}
+
+code 1200
+{
+This seal opens only for those who have already
+beaten Esimed.
+
+Complete the quest <color=fdb602>Esimed</color> first.
+With the Key of Lightning you can pass through the
+<color=fdb602>Gate of Qualification</color>.
+}
+
+code 1201
+{
+I understand.
+}
+
+code 300
+{
+[Message] Complete the quest Esimed first.
+}
+
+code 1400
+{
+This seal opens only for those who have already
+beaten Frizkhan Lord.
+
+Complete the quest <color=fdb602>Frizkhan Lord</color> first.
+With the Key of Iron you can pass through the
+<color=fdb602>Gate of Qualification</color>.
+}
+
+code 1401
+{
+I understand.
+}
+
+code 500
+{
+[Message] Complete the quest Frizkhan Lord first.
+}
+
+code 1500
+{
+This seal opens only for those who have already
+beaten Giant Horace.
+
+Complete the quest <color=fdb602>Giant Horace</color> first.
+With the Key of Venom you can pass through the
+<color=fdb602>Gate of Qualification</color>.
+}
+
+code 1501
+{
+I understand.
+}
+
+code 600
+{
+[Message] Complete the quest Giant Horace first.
+}
+
+code 1600
+{
+This seal opens only for those who have already
+beaten Succubus Queen.
+
+Complete the quest <color=fdb602>Succubus Queen</color> first.
+With the Key of Dreams you can pass through the
+<color=fdb602>Gate of Qualification</color>.
+}
+
+code 1601
+{
+I understand.
+}
+
+code 700
+{
+[Message] Complete the quest Succubus Queen first.
 }
 
 </cate>

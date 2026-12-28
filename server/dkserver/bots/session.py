@@ -16,6 +16,7 @@ from .. import items as I
 from .. import pcdata
 from .. import skilleffects as SE
 from .. import conditions as CO
+from ..inventory import stow_cursor
 from .. import combat as CB
 from .. import grades as GRD
 from .. import duel as DU
@@ -92,10 +93,7 @@ class BotSession(W.GameSession):
         SQ.bring_home(ch)
         self.server.siege.bring_home(ch)
         pcdata.ensure_char(ch)
-        if ch.get("cursor"):
-            if I.Bag(ch).add(ch["cursor"]) is None:
-                log.warning("bot %s: cursor item %s lost (bag full)", ch["name"], I.name(ch["cursor"]))
-            ch["cursor"] = None
+        stow_cursor(ch)
         if not nav.usable_map(ch["map"]) and ch["map"] not in (0, 7):
             ch["map"], ch["x"], ch["y"] = ch.get("rmap", 0), ch.get("rx", 232), ch.get("ry", 158)
         ch["hp"] = min(max(1, ch["hp"]), self.max_hp())

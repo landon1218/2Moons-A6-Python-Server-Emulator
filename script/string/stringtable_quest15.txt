@@ -32,19 +32,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 <color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
-
-Azure Knight : <color=fdb602>Judene</color>
-Segita Hunter : <color=fdb602>Bruna</color>
-Incar Magician : <color=fdb602>Eloi</color>
-Vicious Summoner : <color=fdb602>Giovanni</color>
-Segnale : <color=fdb602>Valerie</color>
-Bagi Warrior : <color=fdb602>Natos</color>
-Aloken : <color=fdb602>Ainu</color>
-Dragon Knight : <color=fdb602>Vaelor</color>
-Black Wizard : <color=fdb602>Krief</color>
-Concerra : <color=fdb602>Cleta</color>
-Segeuriper : <color=fdb602>Leford</color>
-Half Bagi : <color=fdb602>Lian</color>
+Azure Knight: <color=fdb602>Judene</color>,  Segita Hunter: <color=fdb602>Bruna</color>
+Incar Magician: <color=fdb602>Eloi</color>,  Vicious Summoner: <color=fdb602>Giovanni</color>
+Segnale: <color=fdb602>Valerie</color>,  Bagi Warrior: <color=fdb602>Natos</color>
+Aloken: <color=fdb602>Ainu</color>,  Dragon Knight: <color=fdb602>Vaelor</color>
+Black Wizard: <color=fdb602>Krief</color>,  Concerra: <color=fdb602>Cleta</color>
+Segeuriper: <color=fdb602>Leford</color>,  Half Bagi: <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -393,19 +386,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 <color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
-
-Azure Knight : <color=fdb602>Judene</color>
-Segita Hunter : <color=fdb602>Bruna</color>
-Incar Magician : <color=fdb602>Eloi</color>
-Vicious Summoner : <color=fdb602>Giovanni</color>
-Segnale : <color=fdb602>Valerie</color>
-Bagi Warrior : <color=fdb602>Natos</color>
-Aloken : <color=fdb602>Ainu</color>
-Dragon Knight : <color=fdb602>Vaelor</color>
-Black Wizard : <color=fdb602>Krief</color>
-Concerra : <color=fdb602>Cleta</color>
-Segeuriper : <color=fdb602>Leford</color>
-Half Bagi : <color=fdb602>Lian</color>
+Azure Knight: <color=fdb602>Judene</color>,  Segita Hunter: <color=fdb602>Bruna</color>
+Incar Magician: <color=fdb602>Eloi</color>,  Vicious Summoner: <color=fdb602>Giovanni</color>
+Segnale: <color=fdb602>Valerie</color>,  Bagi Warrior: <color=fdb602>Natos</color>
+Aloken: <color=fdb602>Ainu</color>,  Dragon Knight: <color=fdb602>Vaelor</color>
+Black Wizard: <color=fdb602>Krief</color>,  Concerra: <color=fdb602>Cleta</color>
+Segeuriper: <color=fdb602>Leford</color>,  Half Bagi: <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -754,19 +740,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 <color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
-
-Azure Knight : <color=fdb602>Judene</color>
-Segita Hunter : <color=fdb602>Bruna</color>
-Incar Magician : <color=fdb602>Eloi</color>
-Vicious Summoner : <color=fdb602>Giovanni</color>
-Segnale : <color=fdb602>Valerie</color>
-Bagi Warrior : <color=fdb602>Natos</color>
-Aloken : <color=fdb602>Ainu</color>
-Dragon Knight : <color=fdb602>Vaelor</color>
-Black Wizard : <color=fdb602>Krief</color>
-Concerra : <color=fdb602>Cleta</color>
-Segeuriper : <color=fdb602>Leford</color>
-Half Bagi : <color=fdb602>Lian</color>
+Azure Knight: <color=fdb602>Judene</color>,  Segita Hunter: <color=fdb602>Bruna</color>
+Incar Magician: <color=fdb602>Eloi</color>,  Vicious Summoner: <color=fdb602>Giovanni</color>
+Segnale: <color=fdb602>Valerie</color>,  Bagi Warrior: <color=fdb602>Natos</color>
+Aloken: <color=fdb602>Ainu</color>,  Dragon Knight: <color=fdb602>Vaelor</color>
+Black Wizard: <color=fdb602>Krief</color>,  Concerra: <color=fdb602>Cleta</color>
+Segeuriper: <color=fdb602>Leford</color>,  Half Bagi: <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -1114,19 +1093,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 <color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
-
-Azure Knight : <color=fdb602>Judene</color>
-Segita Hunter : <color=fdb602>Bruna</color>
-Incar Magician : <color=fdb602>Eloi</color>
-Vicious Summoner : <color=fdb602>Giovanni</color>
-Segnale : <color=fdb602>Valerie</color>
-Bagi Warrior : <color=fdb602>Natos</color>
-Aloken : <color=fdb602>Ainu</color>
-Dragon Knight : <color=fdb602>Vaelor</color>
-Black Wizard : <color=fdb602>Krief</color>
-Concerra : <color=fdb602>Cleta</color>
-Segeuriper : <color=fdb602>Leford</color>
-Half Bagi : <color=fdb602>Lian</color>
+Azure Knight: <color=fdb602>Judene</color>,  Segita Hunter: <color=fdb602>Bruna</color>
+Incar Magician: <color=fdb602>Eloi</color>,  Vicious Summoner: <color=fdb602>Giovanni</color>
+Segnale: <color=fdb602>Valerie</color>,  Bagi Warrior: <color=fdb602>Natos</color>
+Aloken: <color=fdb602>Ainu</color>,  Dragon Knight: <color=fdb602>Vaelor</color>
+Black Wizard: <color=fdb602>Krief</color>,  Concerra: <color=fdb602>Cleta</color>
+Segeuriper: <color=fdb602>Leford</color>,  Half Bagi: <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -1475,19 +1447,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 <color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
-
-Azure Knight : <color=fdb602>Judene</color>
-Segita Hunter : <color=fdb602>Bruna</color>
-Incar Magician : <color=fdb602>Eloi</color>
-Vicious Summoner : <color=fdb602>Giovanni</color>
-Segnale : <color=fdb602>Valerie</color>
-Bagi Warrior : <color=fdb602>Natos</color>
-Aloken : <color=fdb602>Ainu</color>
-Dragon Knight : <color=fdb602>Vaelor</color>
-Black Wizard : <color=fdb602>Krief</color>
-Concerra : <color=fdb602>Cleta</color>
-Segeuriper : <color=fdb602>Leford</color>
-Half Bagi : <color=fdb602>Lian</color>
+Azure Knight: <color=fdb602>Judene</color>,  Segita Hunter: <color=fdb602>Bruna</color>
+Incar Magician: <color=fdb602>Eloi</color>,  Vicious Summoner: <color=fdb602>Giovanni</color>
+Segnale: <color=fdb602>Valerie</color>,  Bagi Warrior: <color=fdb602>Natos</color>
+Aloken: <color=fdb602>Ainu</color>,  Dragon Knight: <color=fdb602>Vaelor</color>
+Black Wizard: <color=fdb602>Krief</color>,  Concerra: <color=fdb602>Cleta</color>
+Segeuriper: <color=fdb602>Leford</color>,  Half Bagi: <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -1836,19 +1801,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 <color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
-
-Azure Knight : <color=fdb602>Judene</color>
-Segita Hunter : <color=fdb602>Bruna</color>
-Incar Magician : <color=fdb602>Eloi</color>
-Vicious Summoner : <color=fdb602>Giovanni</color>
-Segnale : <color=fdb602>Valerie</color>
-Bagi Warrior : <color=fdb602>Natos</color>
-Aloken : <color=fdb602>Ainu</color>
-Dragon Knight : <color=fdb602>Vaelor</color>
-Black Wizard : <color=fdb602>Krief</color>
-Concerra : <color=fdb602>Cleta</color>
-Segeuriper : <color=fdb602>Leford</color>
-Half Bagi : <color=fdb602>Lian</color>
+Azure Knight: <color=fdb602>Judene</color>,  Segita Hunter: <color=fdb602>Bruna</color>
+Incar Magician: <color=fdb602>Eloi</color>,  Vicious Summoner: <color=fdb602>Giovanni</color>
+Segnale: <color=fdb602>Valerie</color>,  Bagi Warrior: <color=fdb602>Natos</color>
+Aloken: <color=fdb602>Ainu</color>,  Dragon Knight: <color=fdb602>Vaelor</color>
+Black Wizard: <color=fdb602>Krief</color>,  Concerra: <color=fdb602>Cleta</color>
+Segeuriper: <color=fdb602>Leford</color>,  Half Bagi: <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are
@@ -2196,19 +2154,12 @@ First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 <color=fdb602>Visit the Skill Master</color> inside <color=fdb602>the Loa Castle</color>.
-
-Azure Knight : <color=fdb602>Judene</color>
-Segita Hunter : <color=fdb602>Bruna</color>
-Incar Magician : <color=fdb602>Eloi</color>
-Vicious Summoner : <color=fdb602>Giovanni</color>
-Segnale : <color=fdb602>Valerie</color>
-Bagi Warrior : <color=fdb602>Natos</color>
-Aloken : <color=fdb602>Ainu</color>
-Dragon Knight : <color=fdb602>Vaelor</color>
-Black Wizard : <color=fdb602>Krief</color>
-Concerra : <color=fdb602>Cleta</color>
-Segeuriper : <color=fdb602>Leford</color>
-Half Bagi : <color=fdb602>Lian</color>
+Azure Knight: <color=fdb602>Judene</color>,  Segita Hunter: <color=fdb602>Bruna</color>
+Incar Magician: <color=fdb602>Eloi</color>,  Vicious Summoner: <color=fdb602>Giovanni</color>
+Segnale: <color=fdb602>Valerie</color>,  Bagi Warrior: <color=fdb602>Natos</color>
+Aloken: <color=fdb602>Ainu</color>,  Dragon Knight: <color=fdb602>Vaelor</color>
+Black Wizard: <color=fdb602>Krief</color>,  Concerra: <color=fdb602>Cleta</color>
+Segeuriper: <color=fdb602>Leford</color>,  Half Bagi: <color=fdb602>Lian</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Loa Castle is short of manpower, and the <color=fdb602>Skill Masters</color> are

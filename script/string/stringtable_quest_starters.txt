@@ -1202,6 +1202,119 @@ code 24002
 {
 Mandau (Twin Swords)
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Galbaria</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Galbaria
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Cestus</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Cestus
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Soliderity</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Soliderity
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Crusher</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Crusher
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Marmon</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Marmon
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Dual Blades</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Dual Blades
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Scythe</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Scythe
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Keltis</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Keltis
+}
+
 </cate>
 
 <cate> 24540
@@ -1638,6 +1751,119 @@ code 24002
 {
 Kashtan +1  (Twin Swords)
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Kerev +1</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Kerev +1
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Slugger +1</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Slugger +1
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Glave +1</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Glave +1
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Judgement Hammer +1</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Judgement Hammer +1
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Kerial +1</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Kerial +1
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Steel Wind +1</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Steel Wind +1
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Bronze Scythe +1</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Bronze Scythe +1
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Bilrium +1</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Bilrium +1
+}
+
 </cate>
 
 <cate> 24552
@@ -4048,6 +4274,119 @@ code 24002
 {
 Mandau (Twin Swords)
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Galbaria</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Galbaria
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Cestus</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Cestus
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Soliderity</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Soliderity
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Crusher</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Crusher
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Marmon</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Marmon
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Dual Blades</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Dual Blades
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Scythe</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Scythe
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Keltis</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Keltis
+}
+
 </cate>
 
 <cate> 25540
@@ -4486,6 +4825,119 @@ code 24002
 {
 Kashtan +1  (Twin Swords)
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Kerev +1</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Kerev +1
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Slugger +1</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Slugger +1
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Glave +1</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Glave +1
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Judgement Hammer +1</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Judgement Hammer +1
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Kerial +1</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Kerial +1
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Steel Wind +1</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Steel Wind +1
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Bronze Scythe +1</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Bronze Scythe +1
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Bilrium +1</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Bilrium +1
+}
+
 </cate>
 
 <cate> 25552

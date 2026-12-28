@@ -85,7 +85,7 @@ class LoginSession(Session):
         else:
             slot = min(set(range(8)) - {c["slot"] for c in chars})
             cid = self.server.db.create_char(acc, slot, name, pcdata.new_char(cls, start))
-            if not cid: err = -12  # name taken
+            if not cid: err = -11  # name taken (the client: -2 naming rules, -3 too many characters, -11 name in use, -12 banned word)
         log.info("create char %r class %d start %d -> %d", name, cls, start, err)
         self.send(0x3020001, struct.pack("<i", err) + b"\0" * 12)
 

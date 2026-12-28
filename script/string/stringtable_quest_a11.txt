@@ -3340,18 +3340,17 @@ exchange with it?
 
 code 10401
 {
-Medial (+55) [Symbol 1]
+Medial (+9 Defense) [Symbol 1]
 }
 
 code 10402
 {
-Rhombus (+42 Short-ranged, +47 Long-ranged
-ATK) [Symbol 1]
+Rhombus (+24 Physical ATK) [Symbol 1]
 }
 
 code 10403
 {
-Pyramid (+44 Magic ATK) [Symbol 1]
+Pyramid (+20 Magic ATK) [Symbol 1]
 }
 
 code 10500
@@ -3421,6 +3420,217 @@ code 20001
 {
 Confirm
 }
+
+code 40700
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 40701
+{
+Iszen Helmet[Sign 6]
+}
+
+code 40702
+{
+Iszen Gloves[Sign 4]
+}
+
+code 40703
+{
+Iszen Boots[Sign 4]
+}
+
+code 40750
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 40751
+{
+Morta Helmet[Sign 8]
+}
+
+code 40752
+{
+Morta Gloves[Sign 6]
+}
+
+code 40753
+{
+Morta Boots[Sign 6]
+}
+
+code 40900
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 40901
+{
+Frentinol Helmet[Sign 6]
+}
+
+code 40902
+{
+Frentinol Gloves[Sign 4]
+}
+
+code 40903
+{
+Frentinol Boots[Sign 4]
+}
+
+code 40950
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 40951
+{
+Benilreki Helmet[Sign 8]
+}
+
+code 40952
+{
+Benilreki Gloves[Sign 6]
+}
+
+code 40953
+{
+Benilreki Boots[Sign 6]
+}
+
+code 41000
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41001
+{
+Echos Helmet[Sign 6]
+}
+
+code 41002
+{
+Echos Gloves[Sign 4]
+}
+
+code 41003
+{
+Echos Boots[Sign 4]
+}
+
+code 41050
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41051
+{
+Agril Helmet[Sign 8]
+}
+
+code 41052
+{
+Agril Gloves[Sign 6]
+}
+
+code 41053
+{
+Agril Boots[Sign 6]
+}
+
+code 41100
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41101
+{
+Orichalcum Helmet[Sign 6]
+}
+
+code 41102
+{
+Orichalcum Gloves[Sign 4]
+}
+
+code 41103
+{
+Orichalcum Boots[Sign 4]
+}
+
+code 41150
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41151
+{
+Cordis Helmet[Sign 8]
+}
+
+code 41152
+{
+Cordis Gloves[Sign 6]
+}
+
+code 41153
+{
+Cordis Boots[Sign 6]
+}
+
+code 41200
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41201
+{
+Nasrijel Helmet[Sign 6]
+}
+
+code 41202
+{
+Nasrijel Gloves[Sign 4]
+}
+
+code 41203
+{
+Nasrijel Boots[Sign 4]
+}
+
+code 41250
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41251
+{
+Enjadzon Helmet[Sign 8]
+}
+
+code 41252
+{
+Enjadzon Gloves[Sign 6]
+}
+
+code 41253
+{
+Enjadzon Boots[Sign 6]
+}
+
 </cate>
 
 <cate> 3247
@@ -3684,6 +3894,112 @@ code 20001
 {
 Confirm
 }
+
+code 40700
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 40701
+{
+Sizen Helmet[Sign 10]
+}
+
+code 40702
+{
+Sizen Gloves[Sign 8]
+}
+
+code 40703
+{
+Sizen Boots[Sign 8]
+}
+
+code 40900
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 40901
+{
+Ekun Helmet[Sign 10]
+}
+
+code 40902
+{
+Ekun Gloves[Sign 8]
+}
+
+code 40903
+{
+Ekun Boots[Sign 8]
+}
+
+code 41000
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41001
+{
+Geophile Helmet[Sign 10]
+}
+
+code 41002
+{
+Geophile Gloves[Sign 8]
+}
+
+code 41003
+{
+Geophile Boots[Sign 8]
+}
+
+code 41100
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41101
+{
+Anis Helmet[Sign 10]
+}
+
+code 41102
+{
+Anis Gloves[Sign 8]
+}
+
+code 41103
+{
+Anis Boots[Sign 8]
+}
+
+code 41200
+{
+It's an armory! What would you like to exchange
+with it?
+}
+
+code 41201
+{
+Juriel Helmet[Sign 10]
+}
+
+code 41202
+{
+Juriel Gloves[Sign 8]
+}
+
+code 41203
+{
+Juriel Boots[Sign 8]
+}
+
 </cate>
 
 <cate> 3265
@@ -4046,18 +4362,17 @@ What would you like to exchange with it?
 
 code 10701
 {
-Rhombus (+48 Short-ranged, +53 Long-ranged
-ATK) [Medal 4]
+Rhombus (+48 Physical ATK) [Medal 4]
 }
 
 code 10702
 {
-Pyramid (+50 Magic ATK) [Medal 4]
+Pyramid (+49 Magic ATK) [Medal 4]
 }
 
 code 10703
 {
-Medial (+62) [Medal 25]
+Medial (+38 Defense) [Medal 25]
 }
 
 code 10800
@@ -4068,7 +4383,7 @@ What would you like to exchange with it?
 
 code 10801
 {
-Aur Necklace (Defense+26)[Medal 8]
+Aur Necklace (+80 Defense) [Medal 8]
 }
 
 code 10900
@@ -4107,6 +4422,127 @@ code 20001
 {
 Confirm
 }
+
+code 40700
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 40701
+{
+Phoenix Flame[Medal 14]
+}
+
+code 40750
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 40751
+{
+Superior Phoenix Flame[Medal 20]
+}
+
+code 40900
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 40901
+{
+Dallavitre[Medal 14]
+}
+
+code 40950
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 40951
+{
+Superior Dallavitre[Medal 20]
+}
+
+code 41000
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 41001
+{
+Lava Dual Blades[Medal 14]
+}
+
+code 41050
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 41051
+{
+Superior Lava Dual Blades[Medal 20]
+}
+
+code 41100
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 41101
+{
+Sting Scythe[Medal 14]
+}
+
+code 41150
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 41151
+{
+Superior Sting Scythe[Medal 20]
+}
+
+code 41200
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 41201
+{
+Blova[Medal 14]
+}
+
+code 41202
+{
+Elwizend[Medal 14]
+}
+
+code 41250
+{
+It's a weapon!
+What would you like to exchange with it?
+}
+
+code 41251
+{
+Superior Blova[Medal 20]
+}
+
+code 41252
+{
+Superior Elwizend[Medal 20]
+}
+
 </cate>
 
 <cate> 3296
@@ -4181,7 +4617,7 @@ What would you like to exchange with it?
 
 code 10011
 {
-Glaur Necklace (+30 Defense)[Badge 8]
+Glaur Necklace (+100 Defense) [Badge 8]
 }
 
 code 10020
@@ -4192,8 +4628,7 @@ What would you like to exchange with it?
 
 code 10021
 {
-Rhombus (+54 Short-ranged, +60 Long-ranged
-ATK) [Badge 6]
+Rhombus (+56 Physical ATK) [Badge 6]
 }
 
 code 10022
@@ -4203,7 +4638,7 @@ Pyramid (+57 Magic ATK) [Badge 6]
 
 code 10023
 {
-Medial(+25)[Badge 12]
+Medial (+25 Defense) [Badge 12]
 }
 
 code 10030
@@ -4304,7 +4739,7 @@ What would you like to exchange with it?
 
 code 10011
 {
-Bore Necklace(+34Defense)[Seal 8]
+Bor Necklace (+120 Defense) [Seal 8]
 }
 
 code 10012
@@ -4330,7 +4765,7 @@ All Defence(+1%)[Seal 4]
 
 code 10022
 {
-Medial(+25)[Seal 8]
+Medial (+25 Defense) [Seal 8]
 }
 
 code 10030
@@ -23508,6 +23943,162 @@ code 30001
 {
 OK
 }
+
+code 40700
+{
+Did you bring an Ancient Artifact?
+Good, I can use it to imbue your wings
+with a new power.
+Tell me which kind of power you want.
+Oh, and make sure to keep your wings
+in your Inventory
+while we're doing this.
+}
+
+code 40701
+{
+[Lv.151] Wings of the Dragon
+}
+
+code 40702
+{
+[Lv.161] Wings of the Dragon [Eo]
+}
+
+code 40703
+{
+[Lv.171] Wings of the Dragon [Xera]
+}
+
+code 40704
+{
+[Lv.181] Wings of the Dragon [Ys]
+}
+
+code 40900
+{
+Did you bring an Ancient Artifact?
+Good, I can use it to imbue your wings
+with a new power.
+Tell me which kind of power you want.
+Oh, and make sure to keep your wings
+in your Inventory
+while we're doing this.
+}
+
+code 40901
+{
+[Lv.151] Lightless Wings
+}
+
+code 40902
+{
+[Lv.161] Lightless Wings [Eo]
+}
+
+code 40903
+{
+[Lv.171] Lightless Wings [Xera]
+}
+
+code 40904
+{
+[Lv.181] Lightless Wings [Ys]
+}
+
+code 41000
+{
+Did you bring an Ancient Artifact?
+Good, I can use it to imbue your wings
+with a new power.
+Tell me which kind of power you want.
+Oh, and make sure to keep your wings
+in your Inventory
+while we're doing this.
+}
+
+code 41001
+{
+[Lv.151] Wings of Chaos
+}
+
+code 41002
+{
+[Lv.161] Wings of Chaos [Eo]
+}
+
+code 41003
+{
+[Lv.171] Wings of Chaos [Xera]
+}
+
+code 41004
+{
+[Lv.181] Wings of Chaos [Ys]
+}
+
+code 41100
+{
+Did you bring an Ancient Artifact?
+Good, I can use it to imbue your wings
+with a new power.
+Tell me which kind of power you want.
+Oh, and make sure to keep your wings
+in your Inventory
+while we're doing this.
+}
+
+code 41101
+{
+[Lv.151] Wings of Transcendence
+}
+
+code 41102
+{
+[Lv.161] Wings of Transcendence [Eo]
+}
+
+code 41103
+{
+[Lv.171] Wings of Transcendence [Xera]
+}
+
+code 41104
+{
+[Lv.181] Wings of Transcendence [Ys]
+}
+
+code 41200
+{
+Did you bring an Ancient Artifact?
+Good, I can use it to imbue your wings
+with a new power.
+Tell me which kind of power you want.
+Oh, and make sure to keep your wings
+in your Inventory
+while we're doing this.
+}
+
+code 41201
+{
+[Lv.151] Tempest Wings
+}
+
+code 41202
+{
+[Lv.161] Tempest Wings [Eo]
+}
+
+code 41203
+{
+[Lv.171] Tempest Wings [Xera]
+}
+
+code 41204
+{
+[Lv.181] Tempest Wings [Ys]
+}
+
 </cate>
 
 <cate> 2356
@@ -27557,6 +28148,82 @@ code 20001
 {
 OK
 }
+
+code 40700
+{
+Which skill book do you want?
+}
+
+code 40701
+{
+Gablang [Price: 570,000 DIL]
+}
+
+code 40702
+{
+Demolition Immob [Price: 570,000 DIL]
+}
+
+code 40900
+{
+Which skill book do you want?
+}
+
+code 40901
+{
+Degar [Price: 570,000 DIL]
+}
+
+code 40902
+{
+Dark Thorn [Price: 570,000 DIL]
+}
+
+code 41000
+{
+Which skill book do you want?
+}
+
+code 41001
+{
+Lamina [Price: 570,000 DIL]
+}
+
+code 41002
+{
+Fury Explosion [Price: 570,000 DIL]
+}
+
+code 41100
+{
+Which skill book do you want?
+}
+
+code 41101
+{
+Morieta [Price: 570,000 DIL]
+}
+
+code 41102
+{
+Curse Blizzard [Price: 570,000 DIL]
+}
+
+code 41200
+{
+Which skill book do you want?
+}
+
+code 41201
+{
+Morak [Price: 570,000 DIL]
+}
+
+code 41202
+{
+Bone Crush [Price: 570,000 DIL]
+}
+
 </cate>
 
 <cate> 3471
@@ -45817,6 +46484,119 @@ code 26002
 {
 Divine Rod
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Shamua</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Shamua
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Mach Punch</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Mach Punch
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Pathnir</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Pathnir
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Mega Blunt</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Mega Blunt
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Sertine</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Sertine
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Windmill</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Windmill
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Back Breaker</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Back Breaker
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Tabar</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Tabar
+}
+
 </cate>
 
 <cate> 4343
@@ -50514,6 +51294,119 @@ code 24002
 {
 Cruel Bone +2 (Twin)
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Tufaiothon +2</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Tufaiothon +2
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Ogre Knuckle +2</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Ogre Knuckle +2
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Canoyenne Pulver +2</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Canoyenne Pulver +2
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Judgement Hammer +2</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Judgement Hammer +2
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Kerial +2</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Kerial +2
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Steel Wind +2</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Steel Wind +2
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Bronze Scythe +2</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Bronze Scythe +2
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Bilrium +2</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Bilrium +2
+}
+
 </cate>
 
 <cate> 4446
@@ -54044,6 +54937,119 @@ code 24002
 {
 Mandau (Twin Swords)
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Galbaria</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Galbaria
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Cestus</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Cestus
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Soliderity</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Soliderity
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Crusher</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Crusher
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Marmon</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Marmon
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Dual Blades</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Dual Blades
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Scythe</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Scythe
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Keltis</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Keltis
+}
+
 </cate>
 
 <cate> 4541
@@ -54488,6 +55494,119 @@ code 24002
 {
 Kashtan +1  (Twin Swords)
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Kerev +1</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Kerev +1
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Slugger +1</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Slugger +1
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Glave +1</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Glave +1
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Judgement Hammer +1</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Judgement Hammer +1
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Kerial +1</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Kerial +1
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Steel Wind +1</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Steel Wind +1
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Bronze Scythe +1</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Bronze Scythe +1
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Bilrium +1</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Bilrium +1
+}
+
 </cate>
 
 <cate> 4552
@@ -56689,6 +57808,119 @@ code 24002
 {
 Immortal Nova
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Tucana</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Tucana
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Typhoon</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Typhoon
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Muncgerret</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Muncgerret
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Titan Hammer</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Titan Hammer
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Muhlen</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Muhlen
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Falcon Wing</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Falcon Wing
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Grass Cutter</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Grass Cutter
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Tabarzin</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Tabarzin
+}
+
 </cate>
 
 <cate> 4626
@@ -58591,6 +59823,119 @@ code 24002
 {
 Elemental Cane (Staff)
 }
+
+code 40400
+{
+Here is your reward:
+<color=fdb602>Karpa</color>
+
+It is made for a Segnale, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40401
+{
+Receive the Karpa
+}
+
+code 40500
+{
+Here is your reward:
+<color=fdb602>Lion Fang</color>
+
+It is made for a Bagi Warrior, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40501
+{
+Receive the Lion Fang
+}
+
+code 40600
+{
+Here is your reward:
+<color=fdb602>Ancient Javelin</color>
+
+It is made for an Aloken, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40601
+{
+Receive the Ancient Javelin
+}
+
+code 40700
+{
+Here is your reward:
+<color=fdb602>Titan Hammer</color>
+
+It is made for a Dragon Knight, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40701
+{
+Receive the Titan Hammer
+}
+
+code 40900
+{
+Here is your reward:
+<color=fdb602>Muhlen</color>
+
+It is made for a Black Wizard, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 40901
+{
+Receive the Muhlen
+}
+
+code 41000
+{
+Here is your reward:
+<color=fdb602>Falcon Wing</color>
+
+It is made for a Concerra Summoner, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41001
+{
+Receive the Falcon Wing
+}
+
+code 41100
+{
+Here is your reward:
+<color=fdb602>Grass Cutter</color>
+
+It is made for a Segeuriper, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41101
+{
+Receive the Grass Cutter
+}
+
+code 41200
+{
+Here is your reward:
+<color=fdb602>Tabarzin</color>
+
+It is made for a Half Bagi, so there is nothing
+to choose. You receive it automatically.
+}
+
+code 41201
+{
+Receive the Tabarzin
+}
+
 </cate>
 
 <cate> 4661

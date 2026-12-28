@@ -7,7 +7,19 @@ Concerra Summoner, Segeuriper, Half Bagi beside the six A6 classes), A11 maps, q
 Trans-Up, Crespo Abyss, DK Square, castle siege, parties, grades, auction house, commissions, sealing, options and
 shields.  The game client is a separate download; use the client of the same release.
 
-New in 1.4.1 (25 December 2026) - update the server and the client together:
+New in 1.4.2 (28 December 2026) - update the server and the client together:
+
+- Skills above level 1 do their damage again. Every level of every attack skill was checked.
+- Quick selling: while a shop of an NPC is open, hold Ctrl and right-click an item in your bag. Upgraded, socketed, Divine or better gear and D-Shop items ask for a second click.
+  Dropping an item on the shop's window still works.
+- Dragon Knights have all 18 kinds of wings. Inferno wings and many others hang and move as they should, and the D-Shop shows how long an item really lasts.
+- Equal socket stones and piles in the stash go together.
+- Quests: all skill masters are in sight in the first quest, classes added later get their own rewards and exchange pages, guides say which level they want, and doors, gates and keys of the dungeons are named right.
+- The pet window no longer stays open after a new login. The button for a fifth bag page, which does not exist, is gone from six windows. The price field of the personal shop takes digits only.
+- Control panel: the Warp list knows 766 places on 132 maps, has a search, and warps nobody before a place is chosen.
+- A character name that is taken is said to be taken.
+
+New in 1.4.1 (25 December 2026):
 
 - 137 quests had no dialog on Linux and could be neither taken nor handed in ("Whereabouts of Special Seasoning Sauce", "A Strange Sort of a Farmer" and others). They work now.
   Any quest text that is ever missing again is named in the log, and its quest still works.

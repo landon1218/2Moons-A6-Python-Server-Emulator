@@ -163,6 +163,7 @@ class OptionMixin:
                     have.append(o); made.append(o)
             res = MADE_TWO if len(made) == 2 else MADE
         else:
+            safe = safe or bool(have and ch.pop("option_safe", None))      # a Protector that was armed by a click before 1.4.2
             lost = 0 if safe else min(len(have), pick(r["high_loss"] if high else r["low_loss"]))
             if lost:
                 del have[-lost:]

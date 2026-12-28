@@ -10,9 +10,9 @@
   024 Shield potions                          give back <Value> points of the shield (shield.py)
   025 Trieste keys                            open a Trieste treasure box (which needs one)
   032-037 percent potions, cards              <Value> % of HP / MP / both
-  10d Alchemist's Will                        adds a random option to the piece of gear in the FIRST CELL of the bag
-  10e Alchemist's Arrangement                 takes that piece's top option off
-  10f / 110 Protectors, 111 Craftsman's T.    armed by the click, used up by the next option craft / fortify
+  10d Alchemist's Will, 10e Arrangement,      a hint only: they belong into Isadora's Option Making Window (options.py)
+  10f Alchemist's Protector
+  110 Protector, 111 Craftsman's Talisman     armed by the click, used up by the next fortify
   307 Life Bead                               carried: on respawn the player gets up on the spot with <Value> % HP and MP
   900 cakes and figures                       ornament at the feet (inventory._use_ornament)
 
@@ -23,7 +23,6 @@ from . import items as I
 
 log = logging.getLogger("items+")
 CAMO_S = 3600                                   # OWN
-OPTION_RATE = 35                                # OWN: percent, times the multiplier in the Will's name
 FOREVER = 10 * 365 * 86400
 REGEN = {0x006: 0, 0x008: 1, 0x007: 2, 0x009: 3}
 NAME_OK = re.compile(r"[A-Za-z0-9]{3,16}$")
@@ -52,22 +51,6 @@ def _run(coro):
         coro.send(None)
     except StopIteration:
         pass
-
-
-def target(sess):
-    """(entry, item row) of the gear in the first cell of the bag, or a message and (None, None)."""
-    e = sess.bag().at(0)
-    t = e and I.table().get(e[1]["i"])
-    if not t or t["kind"] not in ("weapon", "armor"):
-        sess.sys_msg("Put the weapon or armor into the first cell of your bag, then use this again.")
-        return None, None
-    return e, t
-
-
-def refresh(sess, e):
-    """Show a changed bag item: the client is given the item anew."""
-    it = dict(e[1])
-    sess.swap_entry("bag", e, it)
 
 
 def is_key(t):
@@ -205,29 +188,16 @@ def use(sess, e, it):
                 ch[k] = min(top, ch[k] + top * it["value"] // 100)
         sess.send_points()
         return True
-    if kind == "cash" and c == 0x10d:
-        return _craft(sess, it)
-    if kind == "cash" and c == 0x10e:
-        g, t = target(sess)
-        if not g:
-            return False
-        if not g[1].get("o"):
-            sess.sys_msg("%s has no option to remove." % t["name"])
-            return False
-
-        def off():
-            g[1]["o"] = list(g[1]["o"])[1:]
-            refresh(sess, g); sess.sys_msg("The top option of %s is gone." % t["name"])
-        sess._after_use = off
-        return True
-    if kind == "cash" and c in (0x10f, 0x110, 0x111):
-        what = {0x10f: "option_safe", 0x110: "fortify_safe", 0x111: "accessory_bonus"}[c]
+    if kind == "cash" and c in (0x10d, 0x10e, 0x10f):
+        sess.sys_msg("%s is used in the Option Making Window: talk to Isadora and choose Create / Remove Options." % it["name"])
+        return False                                            # options.py; until 1.4.1 a click worked on whatever lay in the first cell of the bag
+    if kind == "cash" and c in (0x110, 0x111):
+        what = {0x110: "fortify_safe", 0x111: "accessory_bonus"}[c]
         if ch.get(what):
             sess.sys_msg("One of these is already waiting for your next attempt.")
             return False
         ch[what] = percent(it["name"], 18) if c == 0x111 else 1
-        sess.sys_msg({0x10f: "Your next option craft keeps the old options if it fails.",
-                      0x110: "Your next fortify cannot destroy the item.",
+        sess.sys_msg({0x110: "Your next fortify cannot destroy the item.",
                       0x111: "Your next accessory fortify has +%d%% chance." % ch[what]}[c])
         return True
     if c == 0x307:
@@ -240,35 +210,6 @@ def use(sess, e, it):
 
 def I_pos(e):
     return bytes(I.pos_split(e[0]))
-
-
-def _craft(sess, it):
-    import random
-    from . import gearrolls
-    g, t = target(sess)
-    if not g:
-        return False
-    have = list(g[1].get("o") or ())
-    if len(have) >= 4 or not gearrolls.can_roll(t):
-        sess.sys_msg("%s cannot take another option." % t["name"])
-        return False
-    m = re.search(r"(?:x\s?(\d)|(\d)\s?x)\b", it["name"], re.I)
-    rate = min(95, OPTION_RATE * int(next(x for x in m.groups() if x)) if m else OPTION_RATE * 2)
-    ok = random.uniform(0, 100) < rate
-    safe = sess.ch.pop("option_safe", None)
-
-    def done():
-        if ok:
-            g[1]["o"] = have + gearrolls.roll_options(t, 1)
-            msg = "%s: a new option appears (%d%%)." % (t["name"], rate)
-        elif have and not safe:
-            g[1]["o"] = have[:-1]; msg = "The craft failed (%d%%): %s lost an option." % (rate, t["name"])
-        else:
-            msg = "The craft failed (%d%%)." % rate
-        refresh(sess, g); sess.sys_msg(msg)
-        log.info("%s option craft on %s: %s %s", sess.ch["name"], t["name"], rate, ok)
-    sess._after_use = done
-    return True
 
 
 def _pet(sess, c):

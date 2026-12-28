@@ -26,7 +26,7 @@ from .gamedata import data, monster_action_s, monster_attack_info
 from . import gamedata as GD
 from . import items as I
 from . import moreitems
-from .inventory import InventoryMixin
+from .inventory import InventoryMixin, stow_cursor
 from . import skilleffects as SE
 from . import transup as TU
 from . import conditions as CO
@@ -44,6 +44,7 @@ from . import socketing as SK
 from . import dshop as DS
 from . import market as MK
 from . import trade as TRD
+from .quicksell import QuickSellMixin
 from . import vehicle as VH
 from . import walk as WK
 from . import pets as PT
@@ -1446,7 +1447,7 @@ def chat_wrap(text, first=CHAT_FIRST):
 # A11's own spelling
 
 
-class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.ShieldMixin, PA.PartyMixin, FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, CI.CashItemMixin, SE.StatusMixin, QM.QuestMixin, UP.UpgradeMixin, OP.OptionMixin, SL.SealMixin, SK.SocketMixin, DS.DShopMixin, MK.MarketMixin, TRD.TradeMixin, AH.AuctionMixin, ML.MailMixin, VH.VehicleMixin, PT.PetMixin, GL.GuildMixin, SQ.SquareMixin, CL.ColosseumMixin, PP.PartyPvpMixin, SG.SiegeMixin, DF.DeadFrontMixin, DG.DungeonMixin, InventoryMixin, Session):
+class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.ShieldMixin, PA.PartyMixin, FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, CI.CashItemMixin, SE.StatusMixin, QM.QuestMixin, UP.UpgradeMixin, OP.OptionMixin, SL.SealMixin, SK.SocketMixin, DS.DShopMixin, QuickSellMixin, MK.MarketMixin, TRD.TradeMixin, AH.AuctionMixin, ML.MailMixin, VH.VehicleMixin, PT.PetMixin, GL.GuildMixin, SQ.SquareMixin, CL.ColosseumMixin, PP.PartyPvpMixin, SG.SiegeMixin, DF.DeadFrontMixin, DG.DungeonMixin, InventoryMixin, Session):
     server_name = "game"
     entered_at = siege_seen = 0.0  # when the last map was entered, and for which of them siege.py has told the pendants' owners
     HANDLERS = {0x4000000: "on_lock", 0x4000006: "on_unlock", 0x9020000: "on_enter_ready", 0x50d0000: "on_move",
@@ -2166,7 +2167,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
             ok = self._apply_stats(adds)
         self.send(0x5060003, struct.pack("<i", 0 if ok else -1) + bytes(12))
 
-    skill_target = 0
+    skill_target = cast_started = 0
 
     async def on_skill_slot_set(self, p, f8):
         """0x5150004 C->S (sender 0x75fd10, drag from the skill window onto the quick bar):
@@ -2250,7 +2251,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         01 09 | 01 00 | 00 00 | 28 02 01 00 | a7 72 8b 4e | b4 99 00 bf 08 9d
         +0 u16 skill key (index<<4 | level), +2 u8 ?, +3 u8, +4 u16, +6 u32 TARGET id, +0xa u16 x*128, +0xc u16 y*128."""
         key, tgt = struct.unpack_from("<H", p, 0)[0], struct.unpack_from("<I", p, 6)[0]
-        self.skill_target = tgt
+        self.skill_target, self.cast_started = tgt, key >> 4
         log.debug("skill cast key %04x target %08x", key, tgt)
         if self.ch and len(p) >= 0xe:
             x, y = struct.unpack_from("<HH", p, 0xa)
@@ -2299,8 +2300,8 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
 
     async def on_skill(self, p, f8):
         """0x6040000 [SKILLACTION][SENDRESULT] (builder 0x763842) = the skill's hit lands, size 0x24:
-        +0 u32 caster id, +4 u16 skill key (index<<4 | level), +6 u8 combo, +7..+0xb u8, +0xc u16 x, +0xe u16 y.
-        The target is the one from the preceding 0x5150008 cast."""
+        +0 u32 caster id, +4 u16 skill key (index<<4 | level), +6 u8 ComboIndex (the row, not the step: skills.step_of),
+        +7..+0xb u8, +0xc u16 x, +0xe u16 y.  The target is the one from the preceding 0x5150008 cast."""
         from .skills import skills
         ch = self.ch
         if not ch or self.dead:
@@ -2315,21 +2316,29 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
                  sk.file if sk else "?", tgt, combo, p[:0x24].hex())
         if not sk or idx not in known:
             return
+        step = sk.step_of(lvl if lvl in sk.levels else known[idx], combo)
         lvl = known[idx]
         if sk.passive or SE.strikes(sk) and not self.may_strike():
             return
         if TU.refuses(self, sk):
-            if combo <= 1: self.sys_msg(TU.TEXT)
-            return
-        if self.statuses and (CO.speechless(self) or self.mod("SKILL_USE_CHARGE_SKILL") and idx == CHARGED):
+            if step <= 1: self.sys_msg(TU.TEXT)
             return
         now = time.monotonic()
+        cur = getattr(self, "casting", None)
+        # The first step of a cast pays for it; the others (Whirlwind has four) belong to it and must not be refused by the cooldown
+        # it started.  A cast that was refused stays refused: its other steps do nothing either.
+        first = step <= 1 or not cur or cur[0] != idx or now - cur[1] > 15 or not cur[2] and self.cast_started == idx
+        self.cast_started = 0
+        # A status of the skill itself must not stop its own next steps (Rapid Fire: "no other skills" while the arrows fly)
+        if self.statuses and ((CO.speechless(self) if first else CO.stunned(self)) or self.mod("SKILL_USE_CHARGE_SKILL") and idx == CHARGED):
+            if first: self.casting = (idx, now, False)
+            return
+        if not first and not cur[2]:
+            return
         cd = self.__dict__.setdefault("cooldowns", {})
         lv = sk.levels.get(lvl, {})
-        cur = getattr(self, "casting", None)
-        if combo <= 1 or not cur or cur[0] != idx or now - cur[1] > 15:
-            # first step of a cast: cooldown and MP are paid once; later combo steps (Whirlwind sends
-            # 1..4) belong to the same cast and must not be refused by the cooldown just started
+        if first:
+            self.casting = (idx, now, False)
             if now < cd.get(idx, 0) - 0.3:
                 return
             cost = lv.get("mp", 0)
@@ -2338,7 +2347,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
             if ch["mp"] < cost:
                 return
             cd[idx] = now + lv.get("cool", 0) / 1000.0
-            self.casting = (idx, now)
+            self.casting = (idx, now, True)
             if SE.strikes(sk) and CO.hidden(self): CO.reveal(self)
             if not any(r and r[0] == 6100001 for r in (sk.row(lvl, 1), sk.row(lvl, 2))): self.last_cast = idx
             ch["mp"] -= cost
@@ -2357,7 +2366,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
             cx, cy = lx, ly
         if tgt in self.server.map(ch["map"]).monsters:
             self.last_target = tgt
-        SE.apply(self.server, self, sk, lvl, combo, tgt, cx, cy, heading=heading)
+        SE.apply(self.server, self, sk, lvl, step, tgt, cx, cy, heading=heading)
 
     def skill_ready(self, idx):
         """Forget the cooldown of a skill, here and on the client's quick bar (0x50f0023, a11ui/transup.cpp)."""
@@ -2453,11 +2462,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         self.server.siege.bring_home(ch)
         self.ch, self.account_id = ch, acc
         self.gm = self.server.db.get_role(acc) if acc else ""   # staff role (roles.py), "" = player
-        if ch.get("cursor"):
-            # the client logs in with an empty cursor: an item still held at logout goes back into the bag
-            if I.Bag(ch).add(ch["cursor"]) is None:
-                log.warning("%s: cursor item %s lost (bag full)", ch["name"], I.name(ch["cursor"]))
-            ch["cursor"] = None
+        stow_cursor(ch)
         ch["hp"] = min(max(1, ch["hp"]), self.max_hp()); ch["mp"] = min(ch["mp"], self.max_mp())
         self.shield_login()
         self.pos = (float(ch["x"]), float(ch["y"]))
@@ -2760,6 +2765,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
         if jt in (0, SG.JOB_GUARDS):             # 33 = the guards for Genoa Castle
             self.shop = (oid, ji)
             self.send(0x50a0000, struct.pack("<IHB", oid, ji, 0) + bytes(9))
+            self.quick_sell_hint()
         elif jt == QM.commissions.JOB:
             QM.commissions.open_board(self, oid, ji)
         elif jt in SP.JOBS:
