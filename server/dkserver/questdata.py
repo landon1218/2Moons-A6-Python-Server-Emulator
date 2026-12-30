@@ -480,7 +480,7 @@ class Quest:
                  "offer_npcs", "turnin_npcs", "cls", "is_info",
                  "objectives", "kill_count", "kill_name", "mobs",
                  "reward_exp", "reward_dil", "reward_dcoin",
-                 "reward_items", "reward_counts", "random_rewards", "class_rewards", "choice_rewards", "choose", "reward_points", "decline_turnin",
+                 "reward_items", "reward_counts", "random_rewards", "class_rewards", "choice_rewards", "choose", "reward_sockets", "reward_points", "decline_turnin",
                  "prev", "next", "extra_prereq", "class_prereq", "complete_code", "daily", "commission",
                  "valid_codes", "low_level_msg", "bag_full_msg", "progress_msg")
 
@@ -501,6 +501,7 @@ class Quest:
         self.class_rewards = {}    # {cls_int: [item_id, ...]}
         self.choice_rewards = {}   # {turnin_menu_msg: [item_id, ...]}
         self.reward_points = 0     # rank and purchase points (DK Square)
+        self.reward_sockets = {}   # {item_id: empty sockets it comes with}
         self.choose = {}           # {cls_int or "*": (message that asks, {menu_msg: (item_id, how many)})}: asked after the turn-in
         self.decline_turnin = frozenset()
         self.prev, self.next = None, None
@@ -861,6 +862,7 @@ def load_from_json(path=QUESTS_JSON):
             if int(n) > 1:
                 q.reward_counts[int(i)] = int(n)
         q.reward_points = int(rew.get("points", 0))
+        q.reward_sockets = {int(i): int(n) for i, n in (rew.get("sockets") or {}).items()}
         q.random_rewards = [[float(w), int(i), int(n)] for w, i, n in rew.get("random") or []]
         q.class_rewards = {int(ck): [int(i) for i in cv] for ck, cv in (rew.get("class_items") or {}).items()}
         q.choice_rewards = {int(ck): [int(i) for i in cv] for ck, cv in (rew.get("choice_items") or {}).items()}
@@ -912,15 +914,16 @@ def load_from_csv():
             items_by_name.setdefault(bare, i)
     for q in quests.values():
         s = strings.get(q.idx, {})
-        q.title = plain(s.get(11, "")) or "Quest %d" % q.idx
+        q.title = plain(s.get(11, "")) or "[Lv.1] Quest %d" % q.idx
         # Info / guide / advice / gate dialogs lack a CLAIM (20001) turn-in or have no QuestBookCode (12)
         q.is_info = (
             (CLAIM not in q.dialog and TURNIN not in q.dialog)
             or (q.parent in _UNLINK_PARENTS)
             or (12 not in s)
         )
-        for c in (150, 100, 1000):
-            m = re.search(r"Level\s*(\d+)", plain(s.get(c, "")), re.I)
+        own = re.match(r"\[Lv\.(\d+)\]", q.title)          # "[Lv.32] Cry of the Echidna"
+        for c in (11,) if own else (150, 100, 1000):
+            m = own or re.search(r"Level\s*(\d+)", plain(s.get(c, "")), re.I)
             if m:
                 q.level = int(m.group(1))
                 break

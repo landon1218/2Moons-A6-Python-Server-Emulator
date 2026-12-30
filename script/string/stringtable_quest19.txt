@@ -1,7 +1,7 @@
 <cate> 2200 #Whereabouts of Aquirai Investigators
 code 1 #Title
 {
-[Lv. 131] Whereabouts of Aquirai Investigators
+[Lv.131] Whereabouts of Aquirai Investigators
 }
 
 code 13 #Journal
@@ -56,7 +56,9 @@ It's still very interesting how Coerth and Esteban
 don't get along. There's got to be a story behind
 their animosity, but that's not my job. I did what
 I was told. Still, why are they so unfriendly to
-each other. We're all on the same side, right? 
+each other. We're all on the same side, right?
+
+Level 131
 }
 
 </cate>
@@ -64,16 +66,16 @@ each other. We're all on the same side, right?
 <cate> 2201 #Damaged Inquiry Journal
 code 11 #Title
 {
-Damaged Inquiry Journal
+[Lv.131] Damaged Inquiry Journal
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Whereabouts of Aquirai Investigators
+[Lv.131] Whereabouts of Aquirai Investigators
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Damaged Inquiry Journal
+[Lv.131] Damaged Inquiry Journal
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 The Order of Incar has asked Coerth, the young regent,
@@ -83,6 +85,8 @@ expedition team.
 He asked you to take the damaged inquiry journal to
 Esteban for recovery. Meet Esteban, give him the
 damaged inquiry journal and ask him to restore it.
+
+Level 131
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Request that Esteban restore the damaged inquiry</color>
@@ -114,6 +118,8 @@ Esteban himself, so he's sending me. Oh well,
 I guess it's my problem now.
 
 <color=c1c1ff></color>
+
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -320,16 +326,16 @@ Do I need anything besides Lantea's scales?
 <cate> 2202 #Special Ingredient
 code 11 #Title
 {
-Special Ingredient
+[Lv.131] Special Ingredient
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Whereabouts of Aquirai Investigators
+[Lv.131] Whereabouts of Aquirai Investigators
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Special Ingredient
+[Lv.131] Special Ingredient
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 The scales of Lanteas, which lurk in the deep ocean of
@@ -341,10 +347,13 @@ journal once you get him Lantea's scales.
 
 Kill Lanteas in Aquarius and obtain 100 Lantea's Scales.
 
+Level 131
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have collected <COUNT1>/100 Lantea's Scales.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>400,000 DIL</color>
 <color=00ff00>Recovered Inquiry Journal</color>
 }
 
@@ -387,6 +396,7 @@ Aquarius right now and hunt those Lanteas. The
 dude wants 100 of the smelly fish bits, so I
 guess I'd better get busy.
 
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -520,26 +530,29 @@ They smell a bit fishy, but here you go.
 <cate> 2203 #Delivering the Recovered Inquiry Journal
 code 11 #Title
 {
-Delivering the Recovered Inquiry Journal
+[Lv.131] Delivering the Recovered Inquiry Journal
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Whereabouts of Aquirai Investigators
+[Lv.131] Whereabouts of Aquirai Investigators
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Delivering the recovered inquiry journal
+[Lv.131] Delivering the recovered inquiry journal
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have received the partially recovered inquiry journal
 from Esteban. Time to deliver it to Coerth, as you
 promised.
 
+Level 131
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Deliver the restored Inquiry Journal to Coerth.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>200,000 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -595,8 +608,9 @@ It's still very interesting how Coerth and Esteban
 don't get along. There's got to be a story behind
 their animosity, but that's not my job. I did what
 I was told. Still, why are they so unfriendly to
-each other. We're all on the same side, right? 
+each other. We're all on the same side, right?
 
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -742,7 +756,7 @@ Um... Sure. Whatever you say.
 <cate> 2210 #Prophesy of Grand Sorceress Mystra
 code 1 #Title
 {
-[Lv. 131] Prophesy of Grand Sorceress Mystra
+[Lv.131] Prophesy of Grand Sorceress Mystra
 }
 
 code 13 #Journal
@@ -802,6 +816,7 @@ and be done with it. Of course, I have a feeling
 they're not quite done with me. Ever get the 
 feeling you're a pawn in a larger game?
 
+Level 131
 }
 
 </cate>
@@ -809,19 +824,21 @@ feeling you're a pawn in a larger game?
 <cate> 2211 #Encountering the Grand Sorceress Mystra
 code 11 #Title
 {
-Encountering the Grand Sorceress Mystra
+[Lv.131] Encountering the Grand Sorceress Mystra
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Prophesy of Grand Sorceress Mystra 
+[Lv.131] Prophesy of Grand Sorceress Mystra 
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Encountering the Grand Sorceress Mystra
+[Lv.131] Encountering the Grand Sorceress Mystra
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Deliver the inquiry journal to Mystra and offer your help.
+
+Level 131
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Deliver the inquiry journal to Mystra.</color>
@@ -842,6 +859,7 @@ dirty work. But I don't care. Dirty work is what I
 do. 
 So step one is to deliver the journal to Mystra.
 
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -949,16 +967,16 @@ Here you go, and welcome to it.
 <cate> 2212 #Magical Stone of Soul
 code 11 #Title
 {
-Magical Stone of Soul
+[Lv.131] Magical Stone of Soul
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Prophesy of Grand Sorceress Mystra
+[Lv.131] Prophesy of Grand Sorceress Mystra
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
- Magical Stone of Soul
+[Lv.131] Magical Stone of Soul
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have been asked to help out to stop the disaster that
@@ -969,6 +987,8 @@ You need to ask Braiken's alchemist, Carmen, to make the
 Magical Stone of Soul.
 
 Get the Magical Stone of Soul from Carmen.
+
+Level 131
 
 <color=c1c1ff><font=4>Progress</color></font>
 Please ask Carmen to make the Magical Stone of Soul.
@@ -1006,6 +1026,7 @@ get such a stone from the alchemist, Carmen.
 Another errand for someone too "important" do
 do it themselves.
 
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -1206,16 +1227,16 @@ A favor? I suppose so.
 <cate> 2213 #Finding the Ingredients for Magical Stone
 code 11 #Title
 {
-Finding the Ingredients for Magical Stone
+[Lv.131] Finding the Ingredients for Magical Stone
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Prophesy of Grand Sorceress Mystra
+[Lv.131] Prophesy of Grand Sorceress Mystra
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Finding the Ingredients for Magical Stone
+[Lv.131] Finding the Ingredients for Magical Stone
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Carmen needs items that are embedded with strong
@@ -1229,12 +1250,15 @@ combined as a source for the ancient soul magic.
 You have to get "Powder of Soul" form Gabian Legert and
 Fret, and "Heart of Soul" from Magimata
 
+Level 131
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have collected <COUNT1>/1 Heart of Soul from Magimata.</color>
 <color=fdb602>You have collected <COUNT1>/1 Powder of Soul from Legert.</color> <color=fdb602>You
 have collected <COUNT1>/1 Powder of Soul from Fret.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>200,000 DIL</color>
 <color=00ff00>Magical Stone of Soul</color>
 }
 
@@ -1281,8 +1305,9 @@ of "Heart of the Soul" from Magimata and
 Fret. I have a feeling that none of these guys
 are going to just hand me what I need. 
 I think I'll polish up the weapon a bit. Yep, it's
-time to grit my teeth and think of Haran... right? 
+time to grit my teeth and think of Haran... right?
 
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -1444,16 +1469,16 @@ Yes, I will be right here.
 <cate> 2214 #Delivering the Magical Stone of Soul
 code 11 #Title
 {
-Delivering the Magical Stone of Soul
+[Lv.131] Delivering the Magical Stone of Soul
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Prophesy of Grand Sorceress Mystra
+[Lv.131] Prophesy of Grand Sorceress Mystra
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Delivering the Magical Stone of Soul
+[Lv.131] Delivering the Magical Stone of Soul
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You must deliver the Magical Stone of Soul that Carmen
@@ -1462,10 +1487,13 @@ has made to Mystra at North Morte.
 Deliver the Magical Stone of Soul safely and listen to
 Mystra again.
 
+Level 131
+
 <color=c1c1ff><font=4>Progress</color></font>
 Deliver Magical Stone of Soul to Mystra.
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>200,000 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -1526,6 +1554,7 @@ and be done with it. Of course, I have a feeling
 they're not quite done with me. Ever get the 
 feeling you're a pawn in a larger game?
 
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -1667,7 +1696,7 @@ Sure... Any time.
 <cate> 2220 #Mystra's Request
 code 1 #Title
 {
-[Lv. 131] Mystra's Request
+[Lv.131] Mystra's Request
 }
 
 code 13 #Journal
@@ -1690,6 +1719,8 @@ Favnil at Avalon Isle, Oread in his tomb, and
 Illipia in the Cursed Maze. No sweat. Well, 
 actually, a lot of sweat...
 and blood... preferably not mine!
+
+Level 131
 }
 
 </cate>
@@ -1697,16 +1728,16 @@ and blood... preferably not mine!
 <cate> 2221 #Getting the Blood of Evil Dragons
 code 11 #Title
 {
-Getting the Blood of Evil Dragons
+[Lv.131] Getting the Blood of Evil Dragons
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Mystra's Request
+[Lv.131] Mystra's Request
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Getting the Blood of Evil Dragons
+[Lv.131] Getting the Blood of Evil Dragons
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Mystra is about to perform a forbidden magic through the
@@ -1718,12 +1749,15 @@ Kill Favnil in Avalon Isle, Oread in the Tomb of Black
 Dragon, and Illipia in the Cursed Maze, and get their blood
 to Mystra.
 
+Level 131
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have obtained <COUNT1>/1 Favnil's blood.</color>
 <color=fdb602>You have obtained <COUNT3>/1 Oread's blood.</color>
 <color=fdb602>You have obtained <COUNT2>/1 Illipia's blood.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>200,000 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -1747,6 +1781,8 @@ Favnil at Avalon Isle, Oread in his tomb, and
 Illipia in the Cursed Maze. No sweat. Well, 
 actually, a lot of sweat...
 and blood... preferably not mine!
+
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -1926,7 +1962,7 @@ Good luck then. I have dragon guts to wash off.
 <cate> 2230 #Disaster of This Land
 code 1 #Title
 {
-[Lv. 131] Disaster of This Land
+[Lv.131] Disaster of This Land
 }
 
 code 13 #Journal
@@ -1951,7 +1987,7 @@ bound to be a total mindf*cker. I think I'm going to need a
 lot of friends to get through this, and I wonder if I'm just
 plain crazy even to try.
 
-
+Level 131
 }
 
 </cate>
@@ -1959,16 +1995,16 @@ plain crazy even to try.
 <cate> 2231 #Killing Tyrant Rudney
 code 11 #Title
 {
-Killing Tyrant Rudene
+[Lv.131] Killing Tyrant Rudene
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv. 131] Disaster of This Land
+[Lv.131] Disaster of This Land
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Killing Tyrant Rudene
+[Lv.131] Killing Tyrant Rudene
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Mystra's forbidden magic revealed that the forces holding
@@ -1989,10 +2025,13 @@ provided by Mystra, awake Tyrant Rudene who is not at
 full strength yet, and kill him with help from other warriors
 of Haran.
 
+Level 131
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have acquired <COUNT1>/1 Tyrant Rudene's Dark Stone.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>750,000 DIL</color>
 <color=00ff00>Necklace </color>
 }
 
@@ -2018,6 +2057,7 @@ bound to be a total mindf*cker. I think I'm going to need a
 lot of friends to get through this, and I wonder if I'm just
 plain crazy even to try.
 
+Level 131
 }
 
 code 99 #Exceeding Quest Message
@@ -2165,7 +2205,7 @@ Damn straight. Watch my dust!
 <cate> 2240 #Shadows of Night
 code 1 #Title
 {
-[Lv 130] Shadows of Night
+[Lv.130] Shadows of Night
 }
 
 code 13 #Journal
@@ -2177,6 +2217,8 @@ of Pilgrimage, and she is destroying it little by
 little. 
 
  For the sake of the resting souls, I must stop her.
+
+Level 130
 }
 
 </cate>
@@ -2184,16 +2226,16 @@ little.
 <cate> 2241 #Assassin of Darkness
 code 11 #List
 {
-Assassin of Darkness
+[Lv.130] Assassin of Darkness
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 130] Shadows of Night
+[Lv.130] Shadows of Night
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Assassin of Darkness
+[Lv.130] Assassin of Darkness
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard about Quilue Rhianna from the
@@ -2209,6 +2251,8 @@ Undo Masokie.
 You have to kill monsters from the Space of Pilgrimage and
 the Aquirai Ruins to fill up the crystal with the power of
 the Abyss.
+
+Level 130
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have filled up <COUNT1> % of the crystal.</color>
@@ -2226,6 +2270,8 @@ of Pilgrimage, and she is destroying it little by
 little. 
 
  For the sake of the resting souls, I must stop her.
+
+Level 130
 }
 
 code 99 #exceeding quest message
@@ -2321,7 +2367,7 @@ Masokie. Come back when you have the crystal.
 <cate> 2250 #Shadows of Night
 code 1 #Title
 {
-[Lv 130] Shadows of Night
+[Lv.130] Shadows of Night
 }
 
 code 13 #Journal
@@ -2333,6 +2379,8 @@ of Pilgrimage, and she is destroying it little by
 little. 
 
  For the sake of the resting souls, I must stop her.
+
+Level 130
 }
 
 </cate>
@@ -2340,16 +2388,16 @@ little.
 <cate> 2251 #Assassin of Darkness
 code 11 #List
 {
-Assassin of Darkness
+[Lv.130] Assassin of Darkness
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 130] Shadows of Night
+[Lv.130] Shadows of Night
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Assassin of Darkness
+[Lv.130] Assassin of Darkness
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard about Quilue Rhianna from the
@@ -2366,6 +2414,7 @@ You have to kill monsters such as Aquira Khan and Spirit of
 Ancient Hunter from the Space of Pilgrimage to fill up the
 crystal and return it to the Incarnation of Helion.
 
+Level 130
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have filled up <COUNT1> % of the Crystal of Pain.</color>
@@ -2383,6 +2432,8 @@ of Pilgrimage, and she is destroying it little by
 little. 
 
  For the sake of the resting souls, I must stop her.
+
+Level 130
 }
 
 code 99 #exceeding quest message
@@ -2538,7 +2589,7 @@ Space of Pilgrimage.
 <cate> 2260 #Shadows of Night
 code 1 #Title
 {
-[Lv 130] Shadows of Night
+[Lv.130] Shadows of Night
 }
 
 code 13 #Journal
@@ -2550,6 +2601,8 @@ of Pilgrimage, and she is destroying it little by
 little. 
 
  For the sake of the resting souls, I must stop her.
+
+Level 130
 }
 
 </cate>
@@ -2557,16 +2610,16 @@ little.
 <cate> 2261 #Assassin of Darkness
 code 11 #List
 {
-Assassin of Darkness
+[Lv.130] Assassin of Darkness
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 130] Shadows of Night
+[Lv.130] Shadows of Night
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Assassin of Darkness
+[Lv.130] Assassin of Darkness
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard about Quilue Rhianna from the
@@ -2587,6 +2640,7 @@ You have to kill monsters such as Gavian Legert and Pyron
 from the Aquirai Ruins to fill up the crystal with the power
 of the Abyss and return it to the Incarnation of Helion.
 
+Level 130
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have filled up <COUNT1> % of the Crystal of Dispair.</color>
@@ -2604,6 +2658,8 @@ of Pilgrimage, and she is destroying it little by
 little. 
 
  For the sake of the resting souls, I must stop her.
+
+Level 130
 }
 
 code 99 #exceeding quest message
@@ -2758,7 +2814,7 @@ Space of Pilgrimage.
 <cate> 2270 #Secret of the Darkness
 code 1 #Title
 {
-Secret of the Darkness
+[Lv.130] Secret of the Darkness
 }
 
 code 13 #Journal
@@ -2769,7 +2825,9 @@ The Incarnation of Helion wants to study
 Quilue's Treasure to figure out how she is coming 
 over in a human form. In exchange, he has 
 something for me. I think it could be a good deal 
-he's offering. Worth a try. 
+he's offering. Worth a try.
+
+Level 130
 }
 
 </cate>
@@ -2777,21 +2835,22 @@ he's offering. Worth a try.
 <cate> 2271 #Quilue's Treasure
 code 11 #List
 {
-Quilue's Treasure
+[Lv.130] Quilue's Treasure
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Secret of the Darkness
+[Lv.130] Secret of the Darkness
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Quilue's Treasure
+[Lv.130] Quilue's Treasure
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Give Quilue's Treasure to the Incarnation of Helion and
 receive the gift from Helion.
 
+Level 130
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2808,7 +2867,9 @@ The Incarnation of Helion wants to study
 Quilue's Treasure to figure out how she is coming 
 over in a human form. In exchange, he has 
 something for me. I think it could be a good deal 
-he's offering. Worth a try. 
+he's offering. Worth a try.
+
+Level 130
 }
 
 code 99 #exceeding quest message
@@ -2889,7 +2950,7 @@ Take this gift from Helion. Use it with care.
 <cate> 2280 #Resurrection of Yosh'ma Diamechi
 code 1 #Title
 {
-[Lv 135] Resurrection of Yosh'ma Diamechi
+[Lv.135] Resurrection of Yosh'ma Diamechi
 }
 
 code 13 #Journal
@@ -2914,6 +2975,8 @@ But we need some help from you. We need Aquira
 Archimage's soul stone in order to perform the requiem.
 The priest will give me the summoning stone to summon
 Yosh'ma Diamechi.
+
+Level 135
 }
 
 </cate>
@@ -2921,16 +2984,16 @@ Yosh'ma Diamechi.
 <cate> 2281 #Forbidden Summoning Stone
 code 11 #Title
 {
-Forbidden Summoning Stone
+[Lv.135] Forbidden Summoning Stone
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 135] Resurrection of Yosh'ma Diamechi
+[Lv.135] Resurrection of Yosh'ma Diamechi
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Forbidden Summoning Stone
+[Lv.135] Forbidden Summoning Stone
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard the story about Yosh'ma Diamechi from
@@ -2947,6 +3010,8 @@ and seal him once and for all.
 [You can collect at maximum 10 soul stones. More soul
 stones will produce a summoning stone with a greater
 chance of summoning Yosh'ma Diamechi.]
+
+Level 135
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have collected <COUNT1> Aquira Archmagi's soul stone.</color>
@@ -2980,6 +3045,8 @@ But we need some help from you. We need Aquira
 Archimage's soul stone in order to perform the requiem.
 The priest will give me the summoning stone to summon
 Yosh'ma Diamechi.
+
+Level 135
 }
 
 code 99 #exceeding quest message
@@ -3374,7 +3441,7 @@ code 21301
 <cate> 2285 #Resurrection of Yosh'ma Diamechi
 code 1 #Title
 {
-[Lv 135] Resurrection of Yosh'ma Diamechi
+[Lv.135] Resurrection of Yosh'ma Diamechi
 }
 
 code 13 #Journal
@@ -3412,7 +3479,7 @@ Forbidden Summoning Stone
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 135] Resurrection of Yosh'ma Diamechi
+[Lv.135] Resurrection of Yosh'ma Diamechi
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
 Forbidden Summoning Stone
@@ -3859,7 +3926,7 @@ code 21301
 <cate> 2290 #Sealing Yosh'ma Diamechi Again
 code 1 #Title
 {
-Hell Fragment Exchange Center
+[Lv.130] Hell Fragment Exchange Center
 }
 
 code 13 #Journal
@@ -3872,6 +3939,7 @@ Fragment. This must be the one that the Incar's priest
 was talking about. Now, should I put it into the
 Summoning Stone of Hades?
 
+Level 130
 }
 
 </cate>
@@ -3879,16 +3947,16 @@ Summoning Stone of Hades?
 <cate> 2291 #Exchanging Hell Fragment
 code 11 #List
 {
-Exchanging Hell Fragment
+[Lv.130] Exchanging Hell Fragment
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Sealing Yosh'ma Diamechi Again
+[Lv.130] Sealing Yosh'ma Diamechi Again
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Exchanging Hell Fragment
+[Lv.130] Exchanging Hell Fragment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 
@@ -3897,6 +3965,8 @@ The world is safer now. But what about that Hell
 Fragment? Should I insert it into Summoning Stone of
 Hades and receive a reward? I don't know what I'll get,
 but I hope it will help me in the future.
+
+Level 130
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3914,6 +3984,8 @@ him again. When I defeated him, he dropped the Hell
 Fragment. This must be the one that the Incar's priest
 was talking about. Now, should I put it into the
 Summoning Stone of Hades?
+
+Level 130
 }
 
 code 99 #exceeding quest message
@@ -3989,7 +4061,7 @@ the the blessing of Incar.
 <cate> 2296 #Description of Incarnation of Helion
 code 11 #List
 {
-Ruler of Space of Pilgrimage
+[Lv.1] Ruler of Space of Pilgrimage
 }
 
 code 12 #List
@@ -4019,7 +4091,9 @@ code 13 #Journal
 <color=c1c1ff><font=4>Ruler of Space of Pilgrimage</color></font>
 
 I have been warned to be wary around the
-Incarnation of Helion. 
+Incarnation of Helion.
+
+Level 1
 }
 
 code 10000 #issue dialogue
@@ -4049,7 +4123,7 @@ Got it!
 <cate> 10200 #Braiken's Full Moon Festival
 code 1 #Exchanging the Rice Cake
 {
-Exchanging the rainbow-colored rice cake
+[Lv.1] Exchanging the rainbow-colored rice cake
 }
 
 </cate>
@@ -4057,7 +4131,7 @@ Exchanging the rainbow-colored rice cake
 <cate> 10201 #Braiken's Full Moon Festival
 code 11 #Title
 {
-[Exchange] Rainbow-colored rice cake
+[Lv.1] [Exchange] Rainbow-colored rice cake
 }
 
 code 110 #Insufficient Inventory Message
@@ -4145,7 +4219,7 @@ I've been starving for days, you see?
 <cate> 10300 #Braiken's Full Moon Festival
 code 1 #Braiken's Full Moon Festival
 {
-Exchanging the rainbow-colored rice cake
+[Lv.1] Exchanging the rainbow-colored rice cake
 }
 
 </cate>
@@ -4153,7 +4227,7 @@ Exchanging the rainbow-colored rice cake
 <cate> 10301 #Braiken's Full Moon Festival
 code 11 #Title
 {
-[Exchange] Rainbow-colored rice cake
+[Lv.1] [Exchange] Rainbow-colored rice cake
 }
 
 code 110 #Insufficient Inventory Message
@@ -4241,7 +4315,7 @@ some more.
 <cate> 15630 #Changing Your Mount (Braiken)
 code 1 #Title
 {
-Upgrading Your Mount
+[Lv.1] Upgrading Your Mount
 }
 
 </cate>
@@ -4249,7 +4323,7 @@ Upgrading Your Mount
 <cate> 15631 #Upgrading Your Mount (Braiken)
 code 11 #Upgrading Animal Vehicle
 {
-[Exchange] Upgrade my mount.
+[Lv.1] [Exchange] Upgrade my mount.
 }
 
 code 500 #successful trade message
@@ -4375,7 +4449,7 @@ You need to make some space and come back.
 <cate> 15640 #Changing Your Mount (Loa)
 code 1 #Title
 {
-Upgrading Your Mount
+[Lv.1] Upgrading Your Mount
 }
 
 </cate>
@@ -4383,7 +4457,7 @@ Upgrading Your Mount
 <cate> 15641 #Upgrading Your Mount (Loa)
 code 11 #Upgrading Your Mount
 {
-[Exchange] Upgrade my mount.
+[Lv.1] [Exchange] Upgrade my mount.
 }
 
 code 500 #successful trade message
@@ -4513,7 +4587,7 @@ You need to make some space and come back.
 <cate> 15650 #Exchanging Fiuma Mount (Braiken)
 code 1 #Exchanging Fiuma Animal Vehicle
 {
-Exchanging Fiuma
+[Lv.35] Exchanging Fiuma
 }
 
 </cate>
@@ -4521,7 +4595,7 @@ Exchanging Fiuma
 <cate> 15651 #Changing Mount Fiuma (Braiken)
 code 11 #Title
 {
-[Exchange] I would like to exchange Fiuma.
+[Lv.35] [Exchange] I would like to exchange Fiuma.
 }
 
 code 100 #Insufficient level message
@@ -4593,7 +4667,7 @@ Empty your inventory and come back.
 <cate> 15660 #Exchanging Fiuma Mount (Loa)
 code 1 #Exchanging Fiuma Animal Ride
 {
-Exchanging Fiuma
+[Lv.35] Exchanging Fiuma
 }
 
 </cate>
@@ -4601,7 +4675,7 @@ Exchanging Fiuma
 <cate> 15661 #Exchanging Fiuma Mount (Loa)
 code 11 #Title
 {
-[Exchange] I would like to exchange Fiuma.
+[Lv.35] [Exchange] I would like to exchange Fiuma.
 }
 
 code 100 #Insufficient Level message
@@ -4675,7 +4749,7 @@ Empty your inventory and come back.
 <cate> 15670 #Exchange Low-level Reward: Experiened Batte (Braiken)
 code 1 #exchange reward item
 {
-Exchange ticket for reward item
+[Lv.1] Exchange ticket for reward item
 }
 
 </cate>
@@ -4683,7 +4757,7 @@ Exchange ticket for reward item
 <cate> 15671 #Exchange Low-level Reward: Experiened Batte(Braiken)
 code 11 #Title
 {
-[Exchange] Exchange the exchange ticket.
+[Lv.1] [Exchange] Exchange the exchange ticket.
 }
 
 code 100 #Insufficient level message
@@ -4745,7 +4819,7 @@ space.
 <cate> 15680 #Exchange Low-level Reward: Experiened Batte (Loa)
 code 1 #exchange reward item
 {
-Exchange ticket for reward item
+[Lv.1] Exchange ticket for reward item
 }
 
 </cate>
@@ -4753,7 +4827,7 @@ Exchange ticket for reward item
 <cate> 15681 #Exchange Low-level Reward: Experiened Batte (Loa)
 code 11 #Title
 {
-[Exchange] Exchange the exchange ticket.
+[Lv.1] [Exchange] Exchange the exchange ticket.
 }
 
 code 100 #Insufficient level message

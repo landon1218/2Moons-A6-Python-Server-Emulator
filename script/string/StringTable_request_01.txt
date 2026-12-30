@@ -15,7 +15,7 @@ NPC Commissioner: Tanesia
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Instructor of Segitas
+[Lv.90] Instructor of Segitas
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Tanesia
@@ -38,6 +38,8 @@ into a zombie. Tanesia's request is to give eternal rest to
 her friend whose soul is no longer her own.  Hera isn't
 alone; her zombie minions are killing folks left and right.
 This commission is to Kill <color=fdb602>15 Heras</color> and come back.
+
+Level 90
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Heras.</color>
@@ -214,7 +216,7 @@ NPC Commissioner: Giovanni
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Summoner's Pathos
+[Lv.100] Summoner's Pathos
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Giovanni
@@ -338,7 +340,7 @@ code 10020
 code 20000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv. 100] Summoner's Pathos
+[Lv.100] Summoner's Pathos
 
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=ffff00>Adventure Pts: 5,000</color>
@@ -371,7 +373,7 @@ NPC Commissioner: Gregory
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv.82]Pieces of Wings
+[Lv.82] Pieces of Wings
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Gregory
@@ -385,6 +387,8 @@ Lv 82 or higher
 <color=c1c1ff><font=4>Details</color></font>
 Gregory wants you to kill <color=fdb602>Giant Bees</color> that live in the north of
 Requies and collect <color=fdb602>20 pieces of wings</color>.
+
+Level 82
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/20 pieces of wings of Giant Bees.</color>
@@ -537,6 +541,8 @@ Agatha has commissioned you to get ingredients for cooking.  Kill
 the<color=fdb602> Echidna Queens</color> that live around the shore of Avalon Island
 and get<color=fdb602> 20 of their scales</color>.
 
+Level 82
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/20 scales of Echidna Queen.</color>
 
@@ -592,7 +598,7 @@ code 5000
 code 10000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv.82] Ingredients for Cooking
+[Lv.86] Ingredients for Cooking
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Agatha
@@ -639,7 +645,7 @@ You've declined the quest.
 code 20000
 {
 <font=4><color=c1c1ff>Commissioned Quest Title</font></color>
-[Lv.82] Ingredients for Cooking
+[Lv.86] Ingredients for Cooking
 
 <font=4><color=c1c1ff>Rewards</font></color>
 <color=ffff00>Adventure Pts: 1600</color>
@@ -687,6 +693,8 @@ Lv 80 or higher
 Britten has commissioned you to get <color=fdb602>50 Mysterious Leaves</color> that
 will be used to make a medicine.  The Mysterious Leaves can be
 obtained by killing Lakers in Requies.
+
+Level 80
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/50 Mysterious Leaves.</color>
@@ -743,7 +751,7 @@ code 5000
 code 10000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv.80]Mysterious Leaves
+[Lv.80] Mysterious Leaves
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Britten
@@ -839,6 +847,8 @@ Dorothy often travels to Avalon, and she's having a hell of a
 time traveling at night because of the damn Flows. 
 Therefore, she has commissioned you to kill <color=fdb602>100 Flows </color>on Avalon.
 
+Level 94
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Flows.</color>
 
@@ -889,7 +899,7 @@ code 5000
 code 10000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv.94]Unsafe Nights
+[Lv.94] Unsafe Nights
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Dorothy
@@ -986,6 +996,8 @@ Molokai has been having a f*ck of a time working because
 Devil Asrons are always trying to eat him.  He has commissioned
 you to kill <color=fdb602>100 Devil Asrons</color>.
 
+Level 87
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Devil Asrons.</color>
 
@@ -1036,7 +1048,7 @@ code 5000
 code 10000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv.88]Violent Monsters
+[Lv.87] Violent Monsters
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Molokai
@@ -1132,6 +1144,8 @@ Kalhail has run out of arrows and has commissioned you to kill
 <color=fdb602>Bellitas</color> in the Tomb of Black Dragon and get <color=fdb602>50 Arrowheads</color> to
 make arrows.
 
+Level 101
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/50 Arrowheads.</color>
 
@@ -1187,7 +1201,7 @@ code 5000
 code 10000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv.101]Arrowheads
+[Lv.101] Arrowheads
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Kalhail
@@ -1283,6 +1297,8 @@ Axion, the blacksmith at Braiken, is making a new weapon, but
 he needs better steel.  Pieces of Steel can be obtained from
 Gielogun Warriors.  He has commissioned you to get him <color=fdb602>100</color>
 <color=fdb602>Pieces of Steel</color>.
+
+Level 86
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/100 Pieces of Steel.</color>
@@ -1407,7 +1423,7 @@ Receive the Reward
 <cate> 9200
 code 1
 {
-[Lv..80] Revenge of Sailors
+[Lv.80] Revenge of Sailors
 }
 
 </cate>
@@ -1421,7 +1437,7 @@ NPC Commissioner: Bingo
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Revenge of Sailors
+[Lv.80] Revenge of Sailors
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Bingo
@@ -1435,6 +1451,8 @@ Bingo
 <color=c1c1ff><font=4>Details</color></font>
 Echidna Queens lure unwary souls into the jungle and devour
 them.  Bingo has commissioned you to <color=fdb602>kill 100 Echidna Queens</color>.
+
+Level 80
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Echidna Queens.</color>
@@ -1566,7 +1584,7 @@ NPC Commissioner: Smaraim
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Ingredients for Potion
+[Lv.75] Ingredients for Potion
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Smaraim
@@ -1584,6 +1602,8 @@ from Syph eyes.
 
 Could you help Smaraim by <color=fdb602>hunting Syphs and getting 25</color>
 <color=fdb602>of their</color> <color=fdb602>eyes?</color>
+
+Level 75
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/25 eyes of Syph.</color>
@@ -1748,7 +1768,7 @@ NPC Commissioner: Bruna
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Angelica the Traitor
+[Lv.85] Angelica the Traitor
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Bruna
@@ -1763,6 +1783,8 @@ Bruna
 Bruna the Segita Hunter master has commissioned you to
 kill <color=fdb602>10</color> <color=fdb602>Angelicas</color>, traitors who once followed the Segita
 way. Would you like to <color=fdb602>kill the traitors</color>?
+
+Level 85
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Angelicas.</color>
@@ -1921,7 +1943,7 @@ NPC Commissioner: Duncan
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Contaminated Soul
+[Lv.98] Contaminated Soul
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Duncan
@@ -1942,6 +1964,8 @@ Duncan has requested a commission to save those souls that
 became monsters.  Killing Kalluses and collecting <color=fdb602>"Souls of</color>
 <color=fdb602>Kalluses"</color> will save the souls of those knights.  Would you like to
 kill Kalluses at Python Castle to save those souls?
+
+Level 98
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/100 souls of Kalluses.</color>
@@ -2105,6 +2129,8 @@ Order and called themselves Loopers.
 <color=fdb602>Kill 10 Loopers</color> and help The Azure Order clear themselves
 of the false accusation.
 
+Level 95
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Loopers.</color>
 
@@ -2247,7 +2273,7 @@ Exp.: 1,350,000.
 <cate> 9300
 code 1
 {
-[Lv..80] Threats from Lakers
+[Lv.80] Threats from Lakers
 }
 
 </cate>
@@ -2261,7 +2287,7 @@ NPC Commissioner: Gregory
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Threats from Lakers
+[Lv.80] Threats from Lakers
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Gregory
@@ -2418,7 +2444,7 @@ NPC Commissioner: ???
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Shock from the Torture
+[Lv.80] Shock from the Torture
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 ???
@@ -2436,6 +2462,8 @@ in Python Castle and he wants revenge.
 
 The commission is simple: Go to Python Castle, kill <color=fdb602>10</color>
 <color=fdb602>Styxes </color>and come back.
+
+Level 80
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Styxes.</color>
@@ -2604,7 +2632,7 @@ NPC Commissioner: Virakocha
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Hunting Seetooth Fighters
+[Lv.105] Hunting Seetooth Fighters
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Virakocha
@@ -2620,6 +2648,8 @@ The Seetooth Fighters that live in The Cursed Maze were
 once Bagi Warriors.  They were changed by infernal
 experiments and thrown into the maze.  It's a disgrace to
 our kind. Could you kill <color=fdb602>15 Seetooth Fighters</color>?
+
+Level 105
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Seetooth Fighters.</color>
@@ -2782,7 +2812,7 @@ NPC Commissioner: Gino
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Getting Rid of the Threat
+[Lv.110] Getting Rid of the Threat
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Gino
@@ -2799,6 +2829,8 @@ Cursed Maze. He was chased off by Seetooth hunters
 and now he feels like a pussy.
 He's looking for some one to go and <color=fdb602>kill 15 Seetooth</color>
 <color=fdb602>Hunters</color> .
+
+Level 110
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Seetooth Hunters.</color>
@@ -2961,7 +2993,7 @@ NPC Commissioner: Gino
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Getting Rid of the Threat
+[Lv.110] Getting Rid of the Threat
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Gino
@@ -2977,6 +3009,8 @@ Gino went to see what kind of monsters were in the Cursed
 Maze. He was chased off by Seetooth hunters and now he 
 feels like a pussy.
 He's looking for some one to go and <color=fdb602>kill 15 Seetooth Hunters</color> .
+
+Level 110
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Seetooth Hunters.</color>
@@ -3143,6 +3177,8 @@ The Black Dragon.  He wants revenge.
 
 Please kill <color=fdb602>15 Altheramins</color> give Decep his revenge.
 
+Level 102
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Altheramins.</color>
 
@@ -3304,7 +3340,7 @@ NPC Commissioner: Bingo
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-<font=4>Providing a Safe Course</font>
+<font=4>[Lv.115] Providing a Safe Course</font>
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 <font=4>Bingo</font>
@@ -3332,6 +3368,8 @@ people's lives.
 Could you provide a safe course by
 <color=fdb602>killing 30 Figuras, 30 Imagos, and </color>
 <color=fdb602>30 Cascades</color>?
+
+Level 115
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've hunted <COUNT1>/ 30 Figuras.</color>

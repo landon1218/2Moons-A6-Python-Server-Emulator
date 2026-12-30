@@ -1,7 +1,7 @@
 <cate> 1150
 code 1
 {
-[Lv 85] Darkness at the Desert's Edge
+[Lv.85] Darkness at the Desert's Edge
 }
 
 code 13
@@ -30,6 +30,8 @@ The Prince of Chaos is toast. I whipped him like a rabid
 dog. As he died, a vision came to me of a dragon which
 flew out from his eyes.
 Where does this beast dwell?
+
+Level 85
 }
 
 </cate>
@@ -37,16 +39,16 @@ Where does this beast dwell?
 <cate> 1151
 code 11
 {
-Across the Desert
+[Lv.85] Across the Desert
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Darkness at the Desert's Edge
+[Lv.85] Darkness at the Desert's Edge
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Across the Desert
+[Lv.85] Across the Desert
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Hamon</color> fears <color=fdb602>Baphomet, Prince of Chaos</color> may break the
@@ -57,10 +59,13 @@ may be found.
 Meet <color=fdb602>Carlyle</color>, at Python Castle in the <color=fdb602>southwest of Draco</color>
 <color=fdb602>Desert</color>, and see what he knows.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Carlyle.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -70,6 +75,8 @@ code 13
 Carlyle is the last of all those who once guarded this
 unholy place. He is cursed with the gift of long life. It is
 good to remember that all gifts are not a great benefit.
+
+Level 85
 }
 
 code 100
@@ -225,16 +232,16 @@ I do.
 <cate> 1152
 code 11
 {
-Key to Python Castle
+[Lv.85] Key to Python Castle
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Darkness at the Desert's Edge
+[Lv.85] Darkness at the Desert's Edge
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Key to Python Castle
+[Lv.85] Key to Python Castle
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>You need a key to get into Python Castle</color>. It is actually a
@@ -243,10 +250,13 @@ necklace, but you need <color=fdb602>the souls of guards that roam</color>
 
 Kill <color=fdb602>100 Carbons in Python</color> and return to <color=fdb602>Carlyle</color>.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Carbons.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 }
 
 code 13
@@ -264,7 +274,7 @@ bitches I have ever seen. It is all I can do just to stay
 alive in this godsforsaken place. If these guys are just the
 B-squad, what the f8ck is inside the castle?
 
-
+Level 85
 }
 
 code 99
@@ -373,16 +383,16 @@ So what chance do we have?
 <cate> 1153
 code 11
 {
-Statues of The Six
+[Lv.85] Statues of The Six
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Darkness at the Desert's Edge
+[Lv.85] Darkness at the Desert's Edge
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Statues of The Six
+[Lv.85] Statues of The Six
 
 <color=c1c1ff><font=4>Details</color></font>
 You have the <color=fdb602>key to Python Castle</color>.
@@ -398,10 +408,13 @@ Destroy the statues in this order:
 ->
 <color=00ff00><font=4>Terra Easter</color></font> -> <color=00ff00><font=4>Seraphi Easter</font> </color>-><font=4> <color=00ff00>Arc Easter</color></font>.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Hell Gate.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -424,6 +437,7 @@ B-squad, what the f8ck is inside the castle?
 I have tested my will against stone and I have triumphed.
 Let Baphomet tremble, for I'm coming after his ass.
 
+Level 85
 }
 
 code 99
@@ -633,16 +647,16 @@ Trieste
 <cate> 1154
 code 11
 {
-Prince of Chaos
+[Lv.85] Prince of Chaos
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Darkness at the Desert's Edge
+[Lv.85] Darkness at the Desert's Edge
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Prince of Chaos
+[Lv.85] Prince of Chaos
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb602>Baphomet</color>
@@ -652,10 +666,13 @@ the castle.
 Kill <color=fdb602>Baphomet</color> in his chamber, and enter the next room.
 Then talk to <color=fdb602>Sumatra Choi</color>.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Baphomet.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>200,000 DIL</color>
 <color=00ff00>Dark Eye (All resistance + 15%)</color>
 }
 
@@ -685,6 +702,8 @@ The Prince of Chaos is toast. I whipped him like a rabid
 dog. As he died, a vision came to me of a dragon which
 flew out from his eyes.
 Where does this beast dwell?
+
+Level 85
 }
 
 code 99
@@ -851,7 +870,7 @@ Return when you have the courage to face him.
 <cate> 1160
 code 1
 {
-Going outside
+[Lv.1] Going outside
 }
 
 </cate>
@@ -859,7 +878,7 @@ Going outside
 <cate> 1161
 code 11
 {
-Going outside
+[Lv.1] Going outside
 }
 
 code 1000
@@ -907,7 +926,7 @@ Go outside.
 <cate> 1170
 code 1
 {
-Progress of Quests
+[Lv.1] Progress of Quests
 }
 
 </cate>
@@ -915,7 +934,7 @@ Progress of Quests
 <cate> 1171
 code 11
 {
-Progress of Quests
+[Lv.1] Progress of Quests
 }
 
 code 10000
@@ -937,7 +956,7 @@ I'll go there.
 <cate> 1180
 code 1
 {
-Enter Python Castle
+[Lv.1] Enter Python Castle
 }
 
 </cate>
@@ -945,7 +964,7 @@ Enter Python Castle
 <cate> 1181
 code 11
 {
-Enter Python Castle
+[Lv.1] Enter Python Castle
 }
 
 code 110
@@ -997,7 +1016,7 @@ Go inside.
 <cate> 1190
 code 1
 {
-Enter Python Castle
+[Lv.1] Enter Python Castle
 }
 
 </cate>
@@ -1005,7 +1024,7 @@ Enter Python Castle
 <cate> 1191
 code 11
 {
-Enter Python Castle
+[Lv.1] Enter Python Castle
 }
 
 code 100

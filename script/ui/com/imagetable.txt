@@ -1447,27 +1447,27 @@ skill_icon,1307,UI\Game\skill\S_Alo.dds,280,240,40,40,0,0,0,0, 블레스 오브 큔
 skill_icon,1308,UI\Game\skill\S_Alo.dds,280,280,40,40,0,0,0,0, 그레이트 블레스 오브 큔
 skill_icon,1305,UI\Game\skill\S_Alo.dds,280,320,40,40,0,0,0,0, 아쿠아 리무버
 skill_icon,1306,UI\Game\skill\S_Alo.dds,280,360,40,40,0,0,0,0, 아쿠아 퍼지
-skill_icon,1321,UI\Game\skill\S_Bagi_Warrior.dds,280,80,40,40,0,0,0,0,헬리온의 축복
-skill_icon,1322,UI\Game\skill\S_Bagi_Warrior.dds,280,120,40,40,0,0,0,0,헬리온의 의지
-skill_icon,1323,UI\Game\skill\S_Bagi_Warrior.dds,280,160,40,40,0,0,0,0,헬리온의 신념
-skill_icon,1324,UI\Game\skill\S_Bagi_Warrior.dds,360,440,40,40,0,0,0,0,헬리온의 권능
+skill_icon,1321,UI\Game\skill\a11_s_bagi_warrior.dds,280,80,40,40,0,0,0,0,헬리온의 축복
+skill_icon,1322,UI\Game\skill\a11_s_bagi_warrior.dds,280,120,40,40,0,0,0,0,헬리온의 의지
+skill_icon,1323,UI\Game\skill\a11_s_bagi_warrior.dds,280,160,40,40,0,0,0,0,헬리온의 신념
+skill_icon,1324,UI\Game\skill\a11_s_bagi_warrior.dds,360,440,40,40,0,0,0,0,헬리온의 권능
 skill_icon,1212,UI\Game\skill\S_Alo.dds,280,400,40,40,0,0,0,0,쎄라비
 skill_icon,1213,UI\Game\skill\S_Alo.dds,280,440,40,40,0,0,0,0,레젤데쉬레
 skill_icon,1244,UI\Game\skill\S_Alo.dds,360,0,40,40,0,0,0,0,라데팡스
 skill_icon,1251,UI\Game\skill\S_Segita_Hunter.dds,440,360,40,40,0,0,0,0,리투어
 skill_icon,1252,UI\Game\skill\S_Segita_Hunter.dds,440,440,40,40,0,0,0,0,드로이테
-skill_icon,1254,UI\Game\skill\S_Segita_Hunter.dds,440,320,40,40,0,0,0,0,이노트라
-skill_icon,1255,UI\Game\skill\S_Segita_Hunter.dds,440,360,40,40,0,0,0,0,인디토
-skill_icon,1256,UI\Game\skill\S_Segita_Hunter.dds,440,440,40,40,0,0,0,0,데스트로
-skill_icon,1257,UI\Game\skill\S_Segita_Hunter.dds,440,400,40,40,0,0,0,0,시니스트
-skill_icon,1230,UI\Game\skill\S_Bagi_Warrior.dds,360,240,40,40,0,0,0,0,특성: 근접 공격력
-skill_icon,1231,UI\Game\skill\S_Bagi_Warrior.dds,360,400,40,40,0,0,0,0,특성: 활력
-skill_icon,1232,UI\Game\skill\S_Bagi_Warrior.dds,440,80,40,40,0,0,0,0,특성: 근접 피해 내성
-skill_icon,1233,UI\Game\skill\S_Bagi_Warrior.dds,440,120,40,40,0,0,0,0,특성: 원거리 피해 내성
-skill_icon,1234,UI\Game\skill\S_Bagi_Warrior.dds,440,160,40,40,0,0,0,0,특성: 마법 저항력
-skill_icon,1235,UI\Game\skill\S_Bagi_Warrior.dds,440,200,40,40,0,0,0,0,특성: 상태이상 저항
-skill_icon,1236,UI\Game\skill\S_Bagi_Warrior.dds,440,280,40,40,0,0,0,0,특성: PVP 피해 내성
-skill_icon,1237,UI\Game\skill\S_Bagi_Warrior.dds,440,320,40,40,0,0,0,0,특성: PVE 피해 내성
+skill_icon,1254,UI\Game\skill\a11_s_segita_hunter.dds,440,320,40,40,0,0,0,0,이노트라
+skill_icon,1255,UI\Game\skill\a11_s_segita_hunter.dds,440,360,40,40,0,0,0,0,인디토
+skill_icon,1256,UI\Game\skill\a11_s_segita_hunter.dds,440,440,40,40,0,0,0,0,데스트로
+skill_icon,1257,UI\Game\skill\a11_s_segita_hunter.dds,440,400,40,40,0,0,0,0,시니스트
+skill_icon,1230,UI\Game\skill\a11_s_bagi_warrior.dds,360,240,40,40,0,0,0,0,특성: 근접 공격력
+skill_icon,1231,UI\Game\skill\a11_s_bagi_warrior.dds,360,400,40,40,0,0,0,0,특성: 활력
+skill_icon,1232,UI\Game\skill\a11_s_bagi_warrior.dds,440,80,40,40,0,0,0,0,특성: 근접 피해 내성
+skill_icon,1233,UI\Game\skill\a11_s_bagi_warrior.dds,440,120,40,40,0,0,0,0,특성: 원거리 피해 내성
+skill_icon,1234,UI\Game\skill\a11_s_bagi_warrior.dds,440,160,40,40,0,0,0,0,특성: 마법 저항력
+skill_icon,1235,UI\Game\skill\a11_s_bagi_warrior.dds,440,200,40,40,0,0,0,0,특성: 상태이상 저항
+skill_icon,1236,UI\Game\skill\a11_s_bagi_warrior.dds,440,280,40,40,0,0,0,0,특성: PVP 피해 내성
+skill_icon,1237,UI\Game\skill\a11_s_bagi_warrior.dds,440,320,40,40,0,0,0,0,특성: PVE 피해 내성
 skill_icon,1299,UI\Game\skill\S_Alo.dds,440,0,40,40,0,0,0,0,파이널 퍼니쉬
 skill_icon,1300,UI\Game\skill\S_Alo.dds,440,40,40,40,0,0,0,0,제네시스 스피어
 skill_icon,1390,UI\Game\skill\S_Segita_Hunter.dds,440,280,40,40,0,0,0,0,크레이지 어로우
@@ -1844,6 +1844,7 @@ skill_icon,2184,UI\Game\skill\S_Half_bagi.dds,280,120,40,40,0,0,0,0,퓨리 블래스�
 skill_icon,2161,UI\Game\skill\a11_s_bagi_warrior.dds,280,80,40,40,0,0,0,0,헬리온의 축복
 skill_icon,2162,UI\Game\skill\a11_s_bagi_warrior.dds,280,120,40,40,0,0,0,0,헬리온의 의지
 skill_icon,2163,UI\Game\skill\a11_s_bagi_warrior.dds,280,160,40,40,0,0,0,0,헬리온의 신념
+skill_icon,2164,UI\Game\skill\a11_s_bagi_warrior.dds,360,440,40,40,0,0,0,0,헬리온의 권능
 skill_icon,2186,UI\Game\skill\S_Half_bagi.dds,280,160,40,40,0,0,0,0,블러드 디펜스
 skill_icon,2185,UI\Game\skill\S_Half_bagi.dds,280,200,40,40,0,0,0,0,엔져 할루시네이션
 skill_icon,2050,UI\Game\skill\a11_s_segita_hunter.dds,440,320,40,40,0,0,0,0,프론트
@@ -2581,6 +2582,7 @@ skill_icon,12184,UI\Game\skill\S_Half_bagi.dds,240,120,40,40,0,0,0,0,퓨리 블래스
 skill_icon,12161,UI\Game\skill\a11_s_bagi_warrior.dds,240,80,40,40,0,0,0,0,헬리온의 축복
 skill_icon,12162,UI\Game\skill\a11_s_bagi_warrior.dds,240,120,40,40,0,0,0,0,헬리온의 의지
 skill_icon,12163,UI\Game\skill\a11_s_bagi_warrior.dds,240,160,40,40,0,0,0,0,헬리온의 신념
+skill_icon,12164,UI\Game\skill\a11_s_bagi_warrior.dds,320,440,40,40,0,0,0,0,헬리온의 권능
 skill_icon,12186,UI\Game\skill\S_Half_bagi.dds,240,160,40,40,0,0,0,0,블러드 디펜스
 skill_icon,12185,UI\Game\skill\S_Half_bagi.dds,240,200,40,40,0,0,0,0,엔져 할루시네이션
 skill_icon,12050,UI\Game\skill\a11_s_segita_hunter.dds,400,320,40,40,0,0,0,0,프론트

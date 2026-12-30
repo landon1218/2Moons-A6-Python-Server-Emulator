@@ -1,7 +1,7 @@
 <cate> 1480
 code 1
 {
-Defending Ares
+[Lv.2] Defending Ares
 }
 
 code 13
@@ -21,6 +21,8 @@ hard.
 
 At last I have left the boring castle and can start busting
 heads and causing a little carnage in Ares.
+
+Level 2
 }
 
 </cate>
@@ -28,16 +30,16 @@ heads and causing a little carnage in Ares.
 <cate> 1481
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Everyone knows the whole land has gone to 
@@ -59,6 +61,8 @@ A warrior is a warrior, and kills what needs killing.
 So I'm off to smash <color=fdb602>10 Spider Larvae</color> and show 
 the <color=fdb602>Skill Master</color> their guts.
 
+Level 2
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You've hunted <COUNT1>/10 Spider Larvae.</color>
@@ -73,6 +77,8 @@ code 13
 
 I have to go squash some spider babies. Are they kidding?
 What do they think I am, some weak-ass Incar?
+
+Level 2
 }
 
 code 99
@@ -237,20 +243,22 @@ What washes off bug guts?
 <cate> 1482
 code 11
 {
-Wiping Out Spiders
+[Lv.5] Wiping Out Spiders
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Wiping Out Spiders
+[Lv.5] Wiping Out Spiders
 
 <color=c1c1ff><font=4>Details</color></font>
 No sense smashing babies, when the parents 
 are running around free. Time to kill <color=fdb602>10 Spiders</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -273,6 +281,8 @@ clean, after.
 After the babies, I get to kill the adults. 
 Messier, but more fun. I like the way they splat 
 when I hammer my fist down on them!
+
+Level 5
 }
 
 code 99
@@ -442,21 +452,23 @@ Come on. Give me more.
 <cate> 1483
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 
 
 Visit <color=fdb602>Adrian</color> at <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -484,8 +496,9 @@ make me breathe hard.
 
 At last I have left the boring castle and can 
 start busting heads and causing a little carnage 
-in Ares. 
+in Ares.
 
+Level 5
 }
 
 code 99
@@ -594,7 +607,7 @@ Martial Arts Mastery
 <cate> 1490
 code 1
 {
-Defending Morte
+[Lv.5] Defending Morte
 }
 
 code 13
@@ -616,6 +629,8 @@ easier than the blaveruses.
 Whew. Finally I can stretch my legs and do 
 some serious killing in Morte. Castles are too 
 tame and they smell like humans, and worse.
+
+Level 5
 }
 
 </cate>
@@ -623,16 +638,16 @@ tame and they smell like humans, and worse.
 <cate> 1491
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 The whole f-ing world is full of monsters. Some say it's
@@ -647,6 +662,8 @@ nibble your ankles. Nothing to bother me, but he seems to
 think it's going to show him what I'm made of. What a
 fool.
 
+Level 2
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've caught <COUNT1>/10 Blaveruses.</color>
 
@@ -660,7 +677,9 @@ code 13
 
 They told me to kill some squishy bugs that 
 crunch when you punch 'em. Makes a mess and 
-smells bad, but I don't care. Killin' is killin'. 
+smells bad, but I don't care. Killin' is killin'.
+
+Level 2
 }
 
 code 99
@@ -819,16 +838,16 @@ Thank you.
 <cate> 1492
 code 11
 {
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 
 <color=c1c1ff><font=4>Details</color></font>
 Moths! I have to kill moths. They call them 
@@ -836,6 +855,8 @@ Mofas, and they're pretty big, but get real.
 What can a moth do to me, other than get its 
 guts all over me? Ugh. I hate bugs. But I have 
 to go kill <color=fdb602>10 Mofas</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -859,6 +880,7 @@ Now that was a total pain in the ass, swatting at
 those flying Mofas. But they squish even easier 
 than the blaveruses.
 
+Level 5
 }
 
 code 99
@@ -1036,16 +1058,16 @@ Thank you.
 <cate> 1493
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 Wow. I proved I could handle beetles and moths. 
@@ -1054,6 +1076,8 @@ I'm supposed to find some soldier in North Morte.
 He's called Julian. Wonder what he wants. 
 
 Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -1082,6 +1106,8 @@ easier than the blaveruses.
 Whew. Finally I can stretch my legs and do 
 some serious killing in Morte. Castles are too 
 tame and they smell like humans, and worse.
+
+Level 5
 }
 
 code 99
@@ -1184,7 +1210,7 @@ Martial Arts Mastery
 <cate> 1500
 code 1
 {
-Secret Letter of Zodiac (B)
+[Lv.60] Secret Letter of Zodiac (B)
 }
 
 code 13
@@ -1213,6 +1239,8 @@ inflicts on his victims. Well, the motherf8cker won't be
 scaring anybody again, but I've got a few new scars to
 remember him by. Screw it. He's toast and the helm will
 hide the scars!
+
+Level 60
 }
 
 </cate>
@@ -1220,16 +1248,16 @@ hide the scars!
 <cate> 1501
 code 11
 {
-The Truth Revealed
+[Lv.60] The Truth Revealed
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Secret Letter of Zodiac
+[Lv.60] Secret Letter of Zodiac
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Truth Revealed
+[Lv.60] The Truth Revealed
 
 <color=c1c1ff><font=4>Details</color></font>
 Helicita, from the Order of the Incar, has sent 
@@ -1255,10 +1283,13 @@ of Davich that they desire.
 Kill <color=fdb602>Davich</color>, the Devil of Terror, in the <color=fdb602>second </color>
 <color=fdb602>floor of Castor Cave</color>, and return to <color=fdb602>me</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Davich.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Helmet of Firmament (Rondeau Deva)</color>
 <color=00ff00>Half Bagi: Juriel Helmet</color>
 }
@@ -1288,6 +1319,8 @@ inflicts on his victims. Well, the motherf8cker won't be
 scaring anybody again, but I've got a few new scars to
 remember him by. Screw it. He's toast and the helm will
 hide the scars!
+
+Level 60
 }
 
 code 99
@@ -1513,7 +1546,7 @@ It is good.
 <cate> 1510
 code 1
 {
-Secret Letter of Zodiac (L)
+[Lv.60] Secret Letter of Zodiac (L)
 }
 
 code 13
@@ -1542,6 +1575,8 @@ inflicts on his victims. Well, the motherf8cker won't be
 scaring anybody again, but I've got a few new scars to
 remember him by. Screw it. He's toast and the helm will
 hide the scars!
+
+Level 60
 }
 
 </cate>
@@ -1549,16 +1584,16 @@ hide the scars!
 <cate> 1511
 code 11
 {
-The Truth Revealed
+[Lv.60] The Truth Revealed
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Secret Letter of Zodiac (L)
+[Lv.60] Secret Letter of Zodiac (L)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Truth Revealed
+[Lv.60] The Truth Revealed
 
 <color=c1c1ff><font=4>Details</color></font>
 Helicita, from the Order of the Incar, has sent 
@@ -1583,10 +1618,13 @@ of Davich that they desire.
 Kill <color=fdb602>Mevshuta</color>, the Devil of Terror, in the <color=fdb602>second </color>
 <color=fdb602>floor of Castor Cave</color>, and return to <color=fdb602>me</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Mevshuta.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Helmet of Firmament (Casque Lie Deva)</color>
 <color=00ff00>Half Bagi: Juriel Helmet</color>
 }
@@ -1617,6 +1655,8 @@ inflicts on his victims. Well, the motherf8cker won't be
 scaring anybody again, but I've got a few new scars to
 remember him by. Screw it. He's toast and the helm will
 hide the scars!
+
+Level 60
 }
 
 code 99
@@ -1845,7 +1885,7 @@ It is good.
 <cate> 1520
 code 1
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 </cate>
@@ -1853,7 +1893,7 @@ What is a Commissioned Quest?
 <cate> 1521
 code 11
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 code 1000
@@ -1923,7 +1963,7 @@ To main
 <cate> 1530
 code 1
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 </cate>
@@ -1931,7 +1971,7 @@ What is a Commissioned Quest?
 <cate> 1531
 code 11
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 code 1000
@@ -2003,7 +2043,7 @@ To main
 <cate> 1540
 code 1
 {
-[Lv 102] Redistribution of Wings
+[Lv.102] Redistribution of Wings
 }
 
 code 13
@@ -2017,8 +2057,9 @@ it would cost me <color=fdb601>25,000,000 DIL</color>. I would have
 paid twice as much, so I said yes, but he told 
 me this was a one-time offer, and if I screwed 
 up again, I could forget it. No more wings for 
-me. So, I am going to be sure I don't lose these. 
+me. So, I am going to be sure I don't lose these.
 
+Level 102
 }
 
 </cate>
@@ -2026,16 +2067,16 @@ me. So, I am going to be sure I don't lose these.
 <cate> 1541
 code 11
 {
-Redistribution of Wings
+[Lv.102] Redistribution of Wings
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Redistribution of Wings
+[Lv.102] Redistribution of Wings
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Redistribution of Wings
+[Lv.102] Redistribution of Wings
 
 <color=c1c1ff><font=4>Details</color></font>
 It's hard to imagine how dumb you have to be 
@@ -2048,10 +2089,13 @@ you could buy a replacement pair, but only this
 once. Lose them again and you're sh*t out of 
 luck.
 
+Level 102
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Hosea.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Azure Knight: Wings of Holiness</color>
 <color=01ff00>Segita Hunter: Wings of the Wind</color>
 <color=00ff00>Incar Magician: Wings of the Sun</color>
@@ -2077,8 +2121,9 @@ it would cost me <color=fdb601>25,000,000 DIL</color>. I would have
 paid twice as much, so I said yes, but he told me 
 this was a one-time offer, and if I screwed up 
 again, I could forget it. No more wings for me. 
-So, I am going to be sure I don't lose these. 
+So, I am going to be sure I don't lose these.
 
+Level 102
 }
 
 code 99
@@ -2236,7 +2281,7 @@ They will not be distributed again.
 <cate> 1550
 code 1
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 </cate>
@@ -2244,7 +2289,7 @@ What is a Commissioned Quest?
 <cate> 1551
 code 11
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 code 1000
@@ -2316,7 +2361,7 @@ To main
 <cate> 1560
 code 1
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 </cate>
@@ -2324,7 +2369,7 @@ What is a Commissioned Quest?
 <cate> 1561
 code 11
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 code 1000
@@ -2396,7 +2441,7 @@ To main
 <cate> 1570
 code 1
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 </cate>
@@ -2404,7 +2449,7 @@ What is a Commissioned Quest?
 <cate> 1571
 code 11
 {
-What is a Commissioned Quest?
+[Lv.1] What is a Commissioned Quest?
 }
 
 code 1000
@@ -2476,7 +2521,7 @@ the user will randomly receive 1 of 4 rewards.
 <cate> 1600
 code 1
 {
-[Lv 5] Rookie Maze
+[Lv.5] Rookie Maze
 }
 
 code 13
@@ -2505,6 +2550,7 @@ he know who I am? Well, I'm going to get this
 Maze cleared if its the last thing I do! I just
 hope it isn't the last thing I do...
 
+Level 5
 }
 
 </cate>
@@ -2512,16 +2558,16 @@ hope it isn't the last thing I do...
 <cate> 1601
 code 11
 {
-First Gate
+[Lv.5] First Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Rookie Maze
+[Lv.5] Rookie Maze
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-First Gate
+[Lv.5] First Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 So, I hear you want to be a Soldier of Braiken?
@@ -2533,6 +2579,8 @@ Head out to the <color=fdb602>Rookie Maze</color>, through the
 First Gate, and hunt <color=fdb602>50 Fear Argamas</color> and the
 <color=fdb602>Argama Boss</color>, then get your sorry butt back to
 <color=fdb602>Adrian</color>. And step on it!
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2548,6 +2596,8 @@ I met this guard, Adrian, who seems to have
 taken a dislike to me. I'm going to have to
 prove to him I have what it takes. This old
 Maze doesnt look too bad...
+
+Level 5
 }
 
 code 99
@@ -2640,16 +2690,16 @@ I am ready. What's your problem?
 <cate> 1602
 code 11
 {
-Second Gate
+[Lv.5] Second Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Rookie Maze
+[Lv.5] Rookie Maze
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Second Gate
+[Lv.5] Second Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 Any rookie with a sword and a gleam in their eye could
@@ -2660,6 +2710,8 @@ Go back to the <color=fdb602>Rookie Maze</color> and kill <color=fdb602>50 Fear 
 and the <color=fdb602>Fear </color> <color=fdb602>Dark Zombie Boss</color> and return to <color=fdb602>Adrian</color>.
 
 If you can...
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2683,6 +2735,8 @@ Adrian was pretty surprised. I've heard rumors
 this second gate is tough, but I have to show 
 this town I can be just as good a soldier as 
 anyone else...
+
+Level 5
 }
 
 code 99
@@ -2763,16 +2817,16 @@ I'm ready now! Get a clue.
 <cate> 1603
 code 11
 {
-Last Gate
+[Lv.5] Last Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Rookie Maze
+[Lv.5] Rookie Maze
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Last Gate
+[Lv.5] Last Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 You made it to the Final Gate!
@@ -2784,6 +2838,8 @@ Head inside and hunt down <color=fdb602>50 Fear Devil</color>
 <color=fdb602>Workers and the Fear Devil Worker Boss</color> in the
 <color=fdb602>Rookie Maze</color>, then go back and speak to
 <color=fdb602>Adrian</color> outside.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2826,6 +2882,8 @@ he is being such a pain in the ass to me? Doesn't
 he know who I am? Well, I'm going to get this 
 Maze cleared if its the last thing I do! I just
 hope it isn't the last thing I do...
+
+Level 5
 }
 
 code 99
@@ -2958,7 +3016,7 @@ Choose reward 2
 <cate> 1610
 code 1
 {
-[Lv 5] Rookie Maze
+[Lv.5] Rookie Maze
 }
 
 code 13
@@ -2989,6 +3047,8 @@ was too good to last. Well, I'm going to get this
 third Gate cleared and teach him a lesson. 
 Hurt them in the wallet, and they wont forget
 my name in a hurry!
+
+Level 5
 }
 
 </cate>
@@ -2996,16 +3056,16 @@ my name in a hurry!
 <cate> 1611
 code 11
 {
-First Gate
+[Lv.5] First Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Rookie Maze
+[Lv.5] Rookie Maze
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-First Gate
+[Lv.5] First Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 Hey there Rookie, welcome to hell!
@@ -3021,10 +3081,13 @@ and speak to <color=fdb602>Julian</color>.
 And in case you were in any doubt, we call it
 the <color=fdb602>Rookie Maze</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/50 Fear Argama.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 - <color=fdb602>You will be rewarded after finishing the Last Gate.</color> -
 }
 
@@ -3038,6 +3101,8 @@ to one somewhere in this place. He's asked me
 to head into the Maze, and seems to think I
 will have no problem. Come to think of it, he
 did seem a little too friendly...
+
+Level 5
 }
 
 code 99
@@ -3133,16 +3198,16 @@ I'm ready now, lets do this!
 <cate> 1612
 code 11
 {
-Second Gate
+[Lv.5] Second Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Rookie Maze
+[Lv.5] Rookie Maze
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Second Gate
+[Lv.5] Second Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 My friend the Rookie! Welcome back! Ready for
@@ -3155,11 +3220,14 @@ your backside over to <color=fdb602>Julian</color>. Presuming you
 still have a backside when the Mollusks are done
 with you!
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/50 Fear Mollusk.</color>
 <color=fdb602>Defeated <COUNT2>/1 Fear Mollusk Boss.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 - <color=fdb602>You will be rewarded after finishing the Last Gate.</color> -
 }
 
@@ -3181,6 +3249,8 @@ friend seems impressed. With my new found
 skills and confidence I'm going to risk the second
 one. Let's hope its as simple as this guy makes
 out...
+
+Level 5
 }
 
 code 99
@@ -3259,16 +3329,16 @@ No! I'm ready for anything!
 <cate> 1613
 code 11
 {
-Last Gate
+[Lv.5] Last Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Rookie Maze
+[Lv.5] Rookie Maze
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Last Gate
+[Lv.5] Last Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 Well here it is. This is the last of them. You did
@@ -3284,19 +3354,21 @@ to stop you? Just get in there and hunt <color=fdb602>50 Fear </color>
 come back and speak to <color=fdb602>Julian</color> for your final 
 reward!
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/50 Fear Cerberus.</color>
 <color=fdb602>Defeated <COUNT2>/1 Fear Cerberus Boss.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>- Choosing Reward 1 -</color>
-<color=00ff00>1000 DIL</color>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Pendant of Cure</color>
 <color=00ff00>Berserker's Ring</color>
 <color=00ff00>Max Rhombus</color>
 
 <color=00ff00>- Choosing Reward 2 -</color>
-<color=00ff00>1000 DIL</color>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>St. Rosario</color>
 <color=00ff00>Berserker's Ring</color>
 <color=00ff00>Max Pyramid</color>
@@ -3330,6 +3402,8 @@ was too good to last. Well, I'm going to get this
 third Gate cleared and teach him a lesson. 
 Hurt them in the wallet, and they wont forget
 my name in a hurry!
+
+Level 5
 }
 
 code 99
@@ -3470,12 +3544,12 @@ Choose reward 2
 <cate> 4992
 code 1
 {
-[Lv 115] Road to Aquarius
+[Lv.115] Road to Aquarius
 }
 
 code 11
 {
-[Lv 115] Road to Aquarius
+[Lv.115] Road to Aquarius
 }
 
 code 100

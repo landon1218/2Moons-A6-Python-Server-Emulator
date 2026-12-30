@@ -30,7 +30,7 @@ from . import items as I
 log = logging.getLogger("cash")
 
 STAT_KEYS = ("str", "dex", "con", "spr")
-MAX_STORAGE_PAGES = 3
+MAX_STORAGE_PAGES = 2                           # the client shows two stash tabs
 
 
 def exp_kind(name):

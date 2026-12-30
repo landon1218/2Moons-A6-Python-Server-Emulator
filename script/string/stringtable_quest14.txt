@@ -1,7 +1,7 @@
 <cate> 1800 #[Lv 1] Beginning of the War (Braiken)
 code 1 #Title
 {
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 }
 
 code 13 # Journal
@@ -14,6 +14,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 </cate>
@@ -21,16 +22,16 @@ Well, I can do that. Maybe I can prove myself that way.
 <cate> 1801 #First Assignment
 code 11 #List
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
@@ -51,10 +52,13 @@ The Immortal Land.
 Go speak with your skill master and find out how you can
 help.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Report to your Skill Master.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>500 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -68,6 +72,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -357,7 +362,7 @@ Count on it!
 <cate> 1805 #[Lv 1] Beginning of the War (Braiken)
 code 1 #Title
 {
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 }
 
 code 13 # Journal
@@ -370,6 +375,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 </cate>
@@ -377,16 +383,16 @@ Well, I can do that. Maybe I can prove myself that way.
 <cate> 1806 #First Assignment
 code 11 #List
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
@@ -407,10 +413,13 @@ The Immortal Land.
 Go speak with your skill master and find out how you can
 help.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Report to your Skill Master.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>500 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -424,6 +433,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -713,7 +723,7 @@ Count on it!
 <cate> 1810 #[Lv 1] Beginning of the War (Braiken)
 code 1 #Title
 {
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 }
 
 code 13 # Journal
@@ -726,6 +736,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 </cate>
@@ -733,16 +744,16 @@ Well, I can do that. Maybe I can prove myself that way.
 <cate> 1811 #First Assignment
 code 11 #List
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
@@ -763,10 +774,13 @@ The Immortal Land.
 Go speak with your skill master and find out how you can
 help.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Report to your Skill Master.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>500 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -780,6 +794,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -1069,7 +1084,7 @@ Count on it!
 <cate> 1815 #[Lv 1] Beginning of the War (Braiken)
 code 1 #Title
 {
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 }
 
 code 13 # Journal
@@ -1082,6 +1097,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 </cate>
@@ -1089,16 +1105,16 @@ Well, I can do that. Maybe I can prove myself that way.
 <cate> 1816 #First Assignment
 code 11 #List
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
@@ -1119,10 +1135,13 @@ The Immortal Land.
 Go speak with your skill master and find out how you can
 help.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Report to your Skill Master.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>500 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -1136,6 +1155,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -1425,7 +1445,7 @@ Count on it!
 <cate> 1820 #[Lv 1] Beginning of the War (Braiken)
 code 1 #Title
 {
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 }
 
 code 13 # Journal
@@ -1438,6 +1458,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 </cate>
@@ -1445,16 +1466,16 @@ Well, I can do that. Maybe I can prove myself that way.
 <cate> 1821 #First Assignment
 code 11 #List
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
@@ -1475,10 +1496,13 @@ The Immortal Land.
 Go speak with your skill master and find out how you can
 help.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Report to your Skill Master.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>500 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -1492,6 +1516,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -1781,7 +1806,7 @@ Count on it!
 <cate> 1825 #[Lv 1] Beginning of the War (Braiken)
 code 1 #Title
 {
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 }
 
 code 13 # Journal
@@ -1794,6 +1819,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 </cate>
@@ -1801,16 +1827,16 @@ Well, I can do that. Maybe I can prove myself that way.
 <cate> 1826 #First Assignment
 code 11 #List
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
@@ -1831,10 +1857,13 @@ The Immortal Land.
 Go speak with your skill master and find out how you can
 help.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Report to your Skill Master.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>500 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -1848,6 +1877,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -2137,7 +2167,7 @@ Count on it!
 <cate> 1830 #[Lv 1] Beginning of the War (Braiken)
 code 1 #Title
 {
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 }
 
 code 13 # Journal
@@ -2150,6 +2180,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 </cate>
@@ -2157,16 +2188,16 @@ Well, I can do that. Maybe I can prove myself that way.
 <cate> 1831 #First Assignment
 code 11 #List
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Beginning of the War (Braiken)
+[Lv.1] Beginning of the War (Braiken)
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Visit the <color=fdb602>Skill Master</color> inside <color=fdb602>the Braiken Castle</color>.
@@ -2187,10 +2218,13 @@ The Immortal Land.
 Go speak with your skill master and find out how you can
 help.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Report to your Skill Master.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>500 DIL</color>
 <color=00ff00>Exp</color>
 }
 
@@ -2204,6 +2238,7 @@ Abyss.
 
 Well, I can do that. Maybe I can prove myself that way.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -2493,7 +2528,7 @@ Count on it!
 <cate> 1840 #[Lv 1] Defending Ares
 code 1 #Title
 {
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 }
 
 code 13 # Journal
@@ -2509,6 +2544,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 </cate>
@@ -2516,16 +2553,16 @@ bleeds instead of oozes.
 <cate> 1841 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Qualification Test
+[Lv.1] Qualification Test
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Ares is overrun by monsters spat out from the Abyss
@@ -2543,11 +2580,14 @@ themselves. Ingenious, huh?
 You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
 <color=fdb602>Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -2559,6 +2599,7 @@ code 13 # Journal
 They want me to kill Spider Larvas. What kind of test is
 this? Qualification, my ass. It's squishing bugs.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -2752,16 +2793,16 @@ No more insects, please.
 <cate> 1842 #Spider Hunt
 code 11 #List
 {
-Spider Hunt
+[Lv.1] Spider Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Spider Hunt
+[Lv.1] Spider Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Braiken Castle has now
@@ -2770,6 +2811,8 @@ officially kicked off.
 Out of the monsters that appear at Outer Braiken Castle, 
 you have to catch <color=fdb602>10 Spiders</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
@@ -2777,7 +2820,7 @@ you have to catch <color=fdb602>10 Spiders</color>
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Sword Mastery, Mace Mastery, or Axe</color>
 <color=00ff00>Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -2793,6 +2836,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -3004,7 +3049,7 @@ You bet. I'll just become a killing machine.
 <cate> 1845 #[Lv 1] Defending Ares
 code 1 #Title
 {
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 }
 
 code 13 # Journal
@@ -3020,6 +3065,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 </cate>
@@ -3027,16 +3074,16 @@ bleeds instead of oozes.
 <cate> 1846 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Qualification Test
+[Lv.1] Qualification Test
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Ares is overrun by monsters spat out from the Abyss
@@ -3054,11 +3101,14 @@ themselves. Ingenious, huh?
 You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
 <color=fdb602>Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -3070,6 +3120,7 @@ code 13 # Journal
 They want me to kill Spider Larvas. What kind of test is
 this? Qualification, my ass. It's squishing bugs.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -3272,16 +3323,16 @@ I'm ready for the next challenge!
 <cate> 1847 #Spider Hunt
 code 11 #List
 {
-Spider Hunt
+[Lv.1] Spider Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Spider Hunt
+[Lv.1] Spider Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Braiken Castle has now
@@ -3290,6 +3341,8 @@ officially kicked off.
 Out of the monsters that appear at Outer Braiken Castle, 
 you have to catch <color=fdb602>10 Spiders</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
@@ -3297,7 +3350,7 @@ you have to catch <color=fdb602>10 Spiders</color>
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Bow Mastery, Crossbow Mastery,</color>
 <color=00ff00>or Combat Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -3313,6 +3366,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -3525,7 +3580,7 @@ Sure. Whatever.
 <cate> 1850 #Defending Ares
 code 1
 {
-Defending Ares
+[Lv.1] Defending Ares
 }
 
 code 13
@@ -3541,6 +3596,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 </cate>
@@ -3548,16 +3605,16 @@ bleeds instead of oozes.
 <cate> 1851 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Qualification Test
+[Lv.1] Qualification Test
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Ares is overrun by monsters spat out from the Abyss
@@ -3575,11 +3632,14 @@ themselves. Ingenious, huh?
 You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
 <color=fdb602>Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -3591,6 +3651,7 @@ code 13 # Journal
 They want me to kill Spider Larvas. What kind of test is
 this? Qualification, my ass. It's squishing bugs.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -3793,16 +3854,16 @@ Thanks... and I'll get cleaned up right away.
 <cate> 1852 #Spider Hunt
 code 11 #List
 {
-Spider Hunt
+[Lv.1] Spider Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Spider Hunt
+[Lv.1] Spider Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Braiken Castle has now
@@ -3811,6 +3872,8 @@ officially kicked off.
 Out of the monsters that appear at Outer Braiken Castle, 
 you have to catch <color=fdb602>10 Spiders</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
@@ -3818,7 +3881,7 @@ you have to catch <color=fdb602>10 Spiders</color>
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Energy Mastery, Fire Mastery, Ice</color>
 <color=00ff00>Mastery, or Lightning Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -3834,6 +3897,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -4042,7 +4107,7 @@ I get it. Efficiently applied force. That's me.
 <cate> 1855 #[Lv 1] Defending Ares
 code 1 #Title
 {
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 }
 
 code 13 # Journal
@@ -4058,6 +4123,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 </cate>
@@ -4065,16 +4132,16 @@ bleeds instead of oozes.
 <cate> 1856 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Qualification Test
+[Lv.1] Qualification Test
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Ares is overrun by monsters spat out from the Abyss
@@ -4092,11 +4159,14 @@ themselves. Ingenious, huh?
 You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
 <color=fdb602>Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -4108,6 +4178,7 @@ code 13 # Journal
 They want me to kill Spider Larvas. What kind of test is
 this? Qualification, my ass. It's squishing bugs.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -4294,16 +4365,16 @@ No more insects, please.
 <cate> 1857 #Spider Hunt
 code 11 #List
 {
-Spider Hunt
+[Lv.1] Spider Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Spider Hunt
+[Lv.1] Spider Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Braiken Castle has now
@@ -4312,13 +4383,15 @@ officially kicked off.
 Out of the monsters that appear at Outer Braiken Castle, 
 you have to catch <color=fdb602>10 Spiders</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Vicious Mastery or Twin Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -4334,6 +4407,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -4537,7 +4612,7 @@ When do I get to summon something?
 <cate> 1860 #[Lv 1] Defending Ares
 code 1 #Title
 {
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 }
 
 code 13 # Journal
@@ -4553,6 +4628,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 </cate>
@@ -4560,16 +4637,16 @@ bleeds instead of oozes.
 <cate> 1861 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Qualification Test
+[Lv.1] Qualification Test
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Ares is overrun by monsters spat out from the Abyss
@@ -4587,11 +4664,14 @@ themselves. Ingenious, huh?
 You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
 <color=fdb602>Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -4603,6 +4683,7 @@ code 13 # Journal
 They want me to kill Spider Larvas. What kind of test is
 this? Qualification, my ass. It's squishing bugs.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -4792,16 +4873,16 @@ The whip cuts 'em to ribbons. Guts everywhere.
 <cate> 1862 #Spider Hunt
 code 11 #List
 {
-Spider Hunt
+[Lv.1] Spider Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Spider Hunt
+[Lv.1] Spider Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Braiken Castle has now
@@ -4810,13 +4891,15 @@ officially kicked off.
 Out of the monsters that appear at Outer Braiken Castle, 
 you have to catch <color=fdb602>10 Spiders</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Healing Mastery or Curse Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -4832,6 +4915,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -5039,7 +5124,7 @@ Whatever you say, lady.
 <cate> 1865 #[Lv 1] Defending Ares
 code 1 #Title
 {
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 }
 
 code 13 # Journal
@@ -5055,6 +5140,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 </cate>
@@ -5062,16 +5149,16 @@ bleeds instead of oozes.
 <cate> 1866 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Qualification Test
+[Lv.1] Qualification Test
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Ares is overrun by monsters spat out from the Abyss
@@ -5089,11 +5176,14 @@ themselves. Ingenious, huh?
 You will need to squish <color=fdb602>10 Spider Larvas</color> and return to <color=fdb602>Skill</color>
 <color=fdb602>Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have squished <COUNT1>/10 Spider Larvas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -5105,6 +5195,7 @@ code 13 # Journal
 They want me to kill Spider Larvas. What kind of test is
 this? Qualification, my ass. It's squishing bugs.
 
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -5291,16 +5382,16 @@ What washes off bug guts?
 <cate> 1867 #Spider Hunt
 code 11 #List
 {
-Spider Hunt
+[Lv.1] Spider Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Ares
+[Lv.1] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Spider Hunt
+[Lv.1] Spider Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Braiken Castle has now
@@ -5309,13 +5400,15 @@ officially kicked off.
 Out of the monsters that appear at Outer Braiken Castle, 
 you have to catch <color=fdb602>10 Spiders</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Spiders.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Martial Arts Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -5331,6 +5424,8 @@ More bugs. At least these ones are a little bigger, but
 they still squish. I don't like all the spider guts on my
 clothing though. I can't wait to fight something that
 bleeds instead of oozes.
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -5513,7 +5608,7 @@ You bet. I'll just become a killing machine.
 <cate> 1870 #[Lv 1] Defending Morte
 code 1 #Title
 {
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 }
 
 code 13 # Journal
@@ -5534,6 +5629,8 @@ I know they are stronger than Blaveruses, but I have no
 fear.
 
 I'll ground the flying menaces for good!
+
+Level 1
 }
 
 </cate>
@@ -5541,16 +5638,16 @@ I'll ground the flying menaces for good!
 <cate> 1871 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.1] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -5563,10 +5660,13 @@ qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -5581,6 +5681,8 @@ qualify as warriors.
 
 Could I do it? F*ck yeah!
 <color=c1c1ff></color>
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -5790,16 +5892,16 @@ No more insects, please.
 <cate> 1872 #Mofa Hunt
 code 11 #List
 {
-Mofa Hunt
+[Lv.1] Mofa Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Mofa Hunt
+[Lv.1] Mofa Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Loa Castle has now officially
@@ -5808,13 +5910,15 @@ kicked off.
 Out of the monsters that appear at Outer Loa Castle, 
 you have to catch <color=fdb602>10 Mofas</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Sword Mastery, Mace Mastery, Axe Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -5835,6 +5939,8 @@ I know they are stronger than Blaveruses, but I have no
 fear.
 
 I'll ground the flying menaces for good!
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -6057,7 +6163,7 @@ Ok. I'm set for now. What's next?
 <cate> 1875 #[Lv 1] Defending Morte
 code 1 #Title
 {
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 }
 
 code 13 # Journal
@@ -6078,6 +6184,8 @@ I know they are stronger than Blaveruses, but I have no
 fear.
 
 I'll ground the flying menaces for good!
+
+Level 1
 }
 
 </cate>
@@ -6085,16 +6193,16 @@ I'll ground the flying menaces for good!
 <cate> 1876 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.1] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -6107,9 +6215,12 @@ qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -6124,6 +6235,8 @@ qualify as warriors.
 
 Could I do it? F*ck yeah!
 <color=c1c1ff></color>
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -6323,16 +6436,16 @@ No more insects, please.
 <cate> 1877 #Mofa Hunt
 code 11 #List
 {
-Mofa Hunt
+[Lv.1] Mofa Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Mofa Hunt
+[Lv.1] Mofa Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Loa Castle has now officially
@@ -6341,6 +6454,8 @@ kicked off.
 Out of the monsters that appear at Outer Loa Castle, 
 you have to catch <color=fdb602>10 Mofas</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
@@ -6348,7 +6463,7 @@ you have to catch <color=fdb602>10 Mofas</color>
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Bow Mastery, Crossbow Mastery,</color>
 <color=00ff00>or Combat Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -6369,6 +6484,8 @@ I know they are stronger than Blaveruses, but I have no
 fear.
 
 I'll ground the flying menaces for good!
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -6616,7 +6733,7 @@ You're right. It's not much!
 <cate> 1880 #[Lv 1] Defending Morte
 code 1 #Title
 {
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 }
 
 code 13 # Journal
@@ -6637,6 +6754,8 @@ I know they are stronger than Blaveruses,
 but I have no fear.
 
 I'll show them who the boss is!
+
+Level 1
 }
 
 </cate>
@@ -6644,16 +6763,16 @@ I'll show them who the boss is!
 <cate> 1881 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.1] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -6666,10 +6785,13 @@ qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -6684,6 +6806,8 @@ qualify as warriors.
 
 Could I do it? F*ck yeah!
 <color=c1c1ff></color>
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -6885,16 +7009,16 @@ You did say "meager." No lie.
 <cate> 1882 #Mofa Hunt
 code 11 #List
 {
-Mofa Hunt
+[Lv.1] Mofa Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Mofa Hunt
+[Lv.1] Mofa Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Loa Castle has now officially
@@ -6903,6 +7027,8 @@ kicked off.
 Out of the monsters that appear at Outer Loa Castle, 
 you have to catch <color=fdb602>10 Mofas</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
@@ -6910,7 +7036,7 @@ you have to catch <color=fdb602>10 Mofas</color>
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Energy Mastery, Fire Mastery, Ice</color>
 <color=00ff00>Mastery, or Lightning Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -6931,6 +7057,8 @@ I know they are stronger than Blaveruses, but I have no
 fear.
 
 I'll ground the flying menaces for good!
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -7153,7 +7281,7 @@ Thanks. Oops. I just got some bug guts on you!
 <cate> 1885 #[Lv 1] Defending Morte
 code 1
 {
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 }
 
 code 13
@@ -7171,6 +7299,8 @@ catching Mofas should be a breeze.
 I know they are stronger than Blaveruses, but I have no
 fear.
 I'll show them who the boss is!
+
+Level 1
 }
 
 </cate>
@@ -7178,16 +7308,16 @@ I'll show them who the boss is!
 <cate> 1886 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.1] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -7200,10 +7330,13 @@ qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -7218,6 +7351,8 @@ qualify as warriors.
 
 Could I do it? F*ck yeah!
 <color=c1c1ff></color>
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -7431,16 +7566,16 @@ You weren't kidding about the small part.
 <cate> 1887 #Mofa Hunt
 code 11 #List
 {
-Mofa Hunt
+[Lv.1] Mofa Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Mofa Hunt
+[Lv.1] Mofa Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Loa Castle has now officially
@@ -7449,13 +7584,15 @@ kicked off.
 Out of the monsters that appear at Outer Loa Castle, 
 you have to catch <color=fdb602>10 Mofas</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Vicious Mastery or Twin Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -7476,6 +7613,8 @@ I know they are stronger than Blaveruses, but I have no
 fear.
 
 I'll ground the flying menaces for good!
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -7688,7 +7827,7 @@ I'm no monkey. Oh, the hell with it!
 <cate> 1890 #[Lv 1] Defending Morte
 code 1 #Title
 {
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 }
 
 code 13 # Journal
@@ -7706,6 +7845,8 @@ catching Mofas should be a breeze.
 I know they are stronger than Blaveruses, but I have no
 fear.
 I'll show them who the boss is!
+
+Level 1
 }
 
 </cate>
@@ -7713,16 +7854,16 @@ I'll show them who the boss is!
 <cate> 1891 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.1] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -7735,10 +7876,13 @@ qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -7753,6 +7897,8 @@ qualify as warriors.
 
 Could I do it? F*ck yeah!
 <color=c1c1ff></color>
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -7943,16 +8089,16 @@ You're still creepy. But I'll bite... er... you know.
 <cate> 1892 #Mofa Hunt
 code 11 #List
 {
-Mofa Hunt
+[Lv.1] Mofa Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Mofa Hunt
+[Lv.1] Mofa Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Loa Castle has now officially
@@ -7961,13 +8107,15 @@ kicked off.
 Out of the monsters that appear at Outer Loa Castle, 
 you have to catch <color=fdb602>10 Mofas</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Select one of Healing Mastery or Curse Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -7988,6 +8136,8 @@ I know they are stronger than Blaveruses, but I have no
 fear.
 
 I'll ground the flying menaces for good!
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -8214,7 +8364,7 @@ Why do you keep sniffing me? F*cking weird.
 <cate> 1895 #[Lv 1] Defending Morte
 code 1
 {
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 }
 
 code 13
@@ -8232,6 +8382,8 @@ catching Mofas should be a breeze.
 I know they are stronger than Blaveruses, but I have no
 fear.
 I'll show them who the boss is!
+
+Level 1
 }
 
 </cate>
@@ -8239,16 +8391,16 @@ I'll show them who the boss is!
 <cate> 1896 #Qualification Test
 code 11 #List
 {
-Qualification Test
+[Lv.1] Qualification Test
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.1] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -8261,10 +8413,13 @@ qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Exp</color>
 
 }
@@ -8279,6 +8434,8 @@ qualify as warriors.
 
 Could I do it? F*ck yeah!
 <color=c1c1ff></color>
+
+Level 1
 }
 
 code 99 #Exceeding quest message
@@ -8496,16 +8653,16 @@ Dammit. I didn't taste a single one.
 <cate> 1897 #Mofa Hunt
 code 11 #List
 {
-Mofa Hunt
+[Lv.1] Mofa Hunt
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 1] Defending Morte
+[Lv.1] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Mofa Hunt
+[Lv.1] Mofa Hunt
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Driving out the monsters in Loa Castle has now officially
@@ -8514,13 +8671,15 @@ kicked off.
 Out of the monsters that appear at Outer Loa Castle, 
 you have to catch <color=fdb602>10 Mofas</color> 
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 <color=fdb602>You have caught <COUNT1>/10 Mofas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
 <color=00ff00>Martial Arts Mastery</color>
-<color=00ff00>Exp, 200 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 }
 
 code 13 # Journal
@@ -8541,6 +8700,8 @@ I know they are stronger than Blaveruses, but I have no
 fear.
 
 I'll ground the flying menaces for good!
+
+Level 1
 }
 
 code 99 #Exceeding quest message

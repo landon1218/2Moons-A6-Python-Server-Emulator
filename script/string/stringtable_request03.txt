@@ -15,7 +15,7 @@ NPC Commissioner: Hestia
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Creepy Langramas
+[Lv.10] Creepy Langramas
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Hestia
@@ -29,6 +29,8 @@ Hestia
 <color=c1c1ff><font=4>Details</color></font>
 Could you <color=fdb602>kill Langramas</color> and keep the people of the area 
 safe?
+
+Level 10
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/30 Langramas.
@@ -152,7 +154,7 @@ code 11
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Stephan the Coward
+[Lv.12] Stephan the Coward
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Stephan
@@ -169,6 +171,8 @@ Devil Workers to stay in shape. Stephan's too lazy to do it
 and he's offering to pay you to do it for him.
 Go and kill 30 Devil Workers without Berks finding out, and 
 obtain <color=fdb602>30 Devil Workers' Fingernails</color> as proof.
+
+Level 12
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've obtained <COUNT1>/30 Devil Workers' Fingernails.
@@ -266,7 +270,7 @@ code 10020
 code 20000
 {
 <font=4><color=c1c1ff>Commissioned Quest Title</color></font>
-[Lv.10] Stephan the Coward
+[Lv.12] Stephan the Coward
 
 <font=4><color=c1c1ff>Rewards</color></font>
 <color=00ff00>Adventure Pts: 14,000</color>
@@ -299,7 +303,7 @@ NPC Commissioner: Lobo
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Revenge of the Killer
+[Lv.12] Revenge of the Killer
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Lobo
@@ -315,6 +319,8 @@ Lobo the hunter claims that Aramons are attacking in
 groups. He was wounded by them and ran back here with 
 his tail between his legs.
 He has commissioned you to kill <color=fdb602>30 Aramons</color>.
+
+Level 12
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/30 Aramons.
@@ -441,7 +447,7 @@ NPC Commissioner: Noire
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Invasion of Lizardmen
+[Lv.14] Invasion of Lizardmen
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Noire
@@ -456,6 +462,8 @@ Noire
 Lizardmen are proliferating throughout North Morte, North 
 Ares and Denebe. Noire wants you to put a stop to it.  
 Kill <color=fdb602>50 Lizardmen</color> and stop their invasion.
+
+Level 14
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/50 Lizardmen.
@@ -578,7 +586,7 @@ NPC Commissioner: Jericho
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Invasion of Insects 1
+[Lv.18] Invasion of Insects 1
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Jericho
@@ -593,6 +601,8 @@ Jericho
 Mantises eat crops and people, so Jericho wants them 
 f8cking dead.
 Kill<color=fdb602> 50 Mantises</color>.
+
+Level 18
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/50 Mantises.
@@ -719,7 +729,7 @@ NPC Commissioner: Agatha
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Invasion of Insects 2
+[Lv.23] Invasion of Insects 2
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Agatha
@@ -736,6 +746,8 @@ while, but now Miriers are attacking the crops and poor old
 Jericho.
 Agatha, Jericho's wife, has commissioned you to <color=fdb602>kill 50</color>
 <color=fdb602>Miriers</color> to save her husband and his farm.
+
+Level 23
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/50 Miriers.
@@ -864,7 +876,7 @@ NPC Commissioner: Manthalena
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Kunda's Blood
+[Lv.28] Kunda's Blood
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Manthalena
@@ -881,6 +893,8 @@ Manthalena has asked for Kunda's blood to make
 high-quality potions and elixirs.
 <color=fdb602>Kill Kundas in Then Den of Norak, and give 50 samples of</color>
 <color=fdb602>Kundas blood to Manthalena</color>.
+
+Level 28
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've obtained <COUNT1>/50 samples of Kundas blood.
@@ -1010,7 +1024,7 @@ NPC Commissioner: Delkador
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Delkador's Request
+[Lv.29] Delkador's Request
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Delkador
@@ -1026,6 +1040,8 @@ A f8ck of a lot of people have been dying trying to get
 through Castor to Draco Desert. The Skeleton Warriors are
 the largest cause of death.  
 Delkador has commissioned you to <color=fdb602>kill 50 Skeleton Warriors</color>.
+
+Level 29
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/50 Skeleton Warriors.
@@ -1152,7 +1168,7 @@ NPC Commissioner: Axion
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Revenge for the Younger Days
+[Lv.33] Revenge for the Younger Days
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Axion
@@ -1170,6 +1186,8 @@ attacked by Blade Masters and the scars from the wounds
 they inflicted ache every time it rains. Axion is too old to 
 get his revenge, so he'd like you to do it for him.  
 Kill <color=fdb602>50 Blade Masters in Then Den of Norak</color>.
+
+Level 33
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/50 Blade Masters.
@@ -1297,7 +1315,7 @@ NPC Commissioner: Othelia
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Grudge of the Gypsies
+[Lv.34] Grudge of the Gypsies
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Othelia
@@ -1314,6 +1332,8 @@ the dark power of Abaddon to transform them into Eager
 Hands. Othelia wants you to kill a bunch of them to avenge
 her people.  
 Kill <color=fdb602>50 Eager Hands</color>.
+
+Level 34
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/50 Eager Hands.
@@ -1440,7 +1460,7 @@ NPC Commissioner: ???
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Test of the Commissioner (B)
+[Lv.5] Test of the Commissioner (B)
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 ???
@@ -1458,6 +1478,8 @@ test is given so that there won't be any incidents involving
 unqualified people dying while on commissioned quests.
 Commissioner wants to test you by <color=fdb602>killing Spider Souls</color> that 
 live in North Ares. Would you like to apply for the test?
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/15 Spider Souls.
@@ -1585,7 +1607,7 @@ NPC Commissioner: ???
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Test of the Commissioner (L)
+[Lv.5] Test of the Commissioner (L)
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 ???
@@ -1604,6 +1626,8 @@ incidents involving unqualified people dying while on
 commissioned quests. Commissioner wants to test you by 
 <color=fdb602>killing Mollusks</color> that live in North Morte. Would you like to 
 apply for the test?
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/15 Mollusks.
@@ -1745,6 +1769,8 @@ Rauf
 <color=c1c1ff><font=4>Details</color></font>
 Rauf, a guard at Haihaff, has requested you <color=fdb602>kill 20 Frizkhans</color> in
 Haihaff.
+
+Level 30
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Frizkhans.</color>

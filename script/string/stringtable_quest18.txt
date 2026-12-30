@@ -6,7 +6,7 @@ Chaotic Violencia
 
 code 11 #Title
 {
-Chaotic Violencia
+[Lv.1] Chaotic Violencia
 }
 
 code 10000 #Issuing dialogue
@@ -38,7 +38,7 @@ Chaotic Violencia
 
 code 11 #Title
 {
-Chaotic Violencia
+[Lv.1] Chaotic Violencia
 }
 
 code 10000 #Issuing dialogue
@@ -69,12 +69,12 @@ Yeah, sure. Now let me out of here.
 <cate> 15100
 code 1
 {
-[Lv 130] Road to Aquirai Ruins
+[Lv.130] Road to Aquirai Ruins
 }
 
 code 11
 {
-[Lv 130] Road to Aquirai Ruins
+[Lv.130] Road to Aquirai Ruins
 }
 
 code 100
@@ -142,7 +142,7 @@ Yes, I would like to go to the Aquirai Ruins.
 <cate> 15600 #confirm the completion of temple
 code 1 #Title (code for connection)
 {
-Confirm contribution for Braiken
+[Lv.1] Confirm contribution for Braiken
 }
 
 </cate>
@@ -150,7 +150,7 @@ Confirm contribution for Braiken
 <cate> 15601 #confirm the completion of temple
 code 11 #Title
 {
-Progress of building the Temple of Hope
+[Lv.1] Progress of building the Temple of Hope
 }
 
 code 10001 #NPC choice 1
@@ -177,7 +177,7 @@ can be built as soon as possible.
 <cate> 15610 #donate for temple
 code 1 #Title (code for connection)
 {
-Donate supplies
+[Lv.1] Donate supplies
 }
 
 </cate>
@@ -185,7 +185,7 @@ Donate supplies
 <cate> 15611 #Prayer for temple building
 code 11 #Title
 {
-Donate supplies
+[Lv.1] Donate supplies
 }
 
 code 1100 #insufficient inventory dialogue
@@ -868,7 +868,7 @@ code 22000 #Supplies donating 100
 <cate> 15621 #Explanation of building the temple
 code 11 #Title
 {
-About the Temple of Hope
+[Lv.1] About the Temple of Hope
 }
 
 code 10000 #temple building dialogue
@@ -905,7 +905,7 @@ To Aquarius
 
 code 11 #Title
 {
-To Aquarius
+[Lv.1] To Aquarius
 }
 
 code 10000 #Issuing dialogue

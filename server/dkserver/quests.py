@@ -308,14 +308,14 @@ class QuestMixin(TrackerMixin):
             if has_done:
                 self.send(0x50f0006, struct.pack("<HH", q.idx, obj.done_code) + bytes(12))
             elif not has_prog:
-                self.sys_msg("[%s] %s complete (%d/%d)." % (q.title, obj.name or "Objective", cur, obj.count))
+                self.sys_msg("%s: %s complete (%d/%d)." % (q.title, obj.name or "Objective", cur, obj.count))
             if all_done and q.complete_code is not None and q.has_text(q.complete_code):
                 self.send(0x50f0006, struct.pack("<HH", q.idx, q.complete_code) + bytes(12))
         else:
             if has_prog:
                 self.send(0x50f0006, struct.pack("<HH", q.idx, obj.progress_code) + bytes(12))
             else:
-                self.sys_msg("[%s] %s: %d/%d" % (q.title, obj.name or "Objective", cur, obj.count))
+                self.sys_msg("%s: %s %d/%d" % (q.title, obj.name or "Objective", cur, obj.count))
 
     def quest_sync_items(self):
         """Refresh counters for any active item-collection quests (called on item pickup/bag change)."""
@@ -407,12 +407,12 @@ class QuestMixin(TrackerMixin):
             low = self.ch["level"] < ex.get("level", 0)
             if low and not ex.get("low_level"):
                 self.release_dialog()
-                return self.sys_msg("[%s] is for level %d and up." % (q.title, ex["level"]))
+                return self.sys_msg("%s is for level %d and up." % (q.title, ex["level"]))
             return self.quest_say(q, ex.get("low_level") if low else self._exchange_page(ex, "offer", ex.get("offer", QD.OFFER)))
         told = QT.says(self, q, ni) if QT.has(q) else None
         if QT.has(q) and ni >= 0 and not told and (q.is_info or QT.free(q)):      # the script has no word for this character (prison: still points to sit out; wings: never had any)
             QT.do(self, q, QT.row(self, q, ni, 0) or (), skip=("warp",)); self.release_dialog()
-            return self.sys_msg("[%s] is not for you at the moment." % q.title)
+            return self.sys_msg("%s is not for you at the moment." % q.title)
         if q.is_info:
             self.quest_npc = ni
             if QT.has(q) and QT.too_low(self, q) is not None:
@@ -432,26 +432,26 @@ class QuestMixin(TrackerMixin):
         fallback = None
         if s == "done":
             msg = q.msg(QD.DONE)
-            fallback = "[%s] You have already completed this quest." % q.title
+            fallback = "%s: You have already completed this quest." % q.title
         elif s == "active":
             if self.quest_ready(q, ni):
                 msg = self._turnin_page(q)
-                fallback = "[%s] Ready to turn in." % q.title
+                fallback = "%s: Ready to turn in." % q.title
             else:
                 msg = q.progress_msg if q.progress_msg is not None else q.msg(QD.PROGRESS2, QD.PROGRESS)
-                fallback = "[%s] This quest is still in progress." % q.title
+                fallback = "%s: This quest is still in progress." % q.title
         elif s == "locked":
             msg = q.low_level_msg if self.ch["level"] < q.level else None
-            fallback = "[%s] Requires Level %d." % (q.title, q.level) if self.ch["level"] < q.level else "[%s] Complete the previous quest first." % q.title
+            fallback = "%s: Requires Level %d." % (q.title, q.level) if self.ch["level"] < q.level else "%s: Complete the previous quest first." % q.title
         elif self.ch["level"] < q.level:
             msg = q.low_level_msg if q.low_level_msg is not None else q.msg(QD.LOW_LEVEL, QD.LOW_LEVEL2, QD.PROGRESS)
-            fallback = "[%s] Requires Level %d." % (q.title, q.level)
+            fallback = "%s: Requires Level %d." % (q.title, q.level)
         elif len(st["active"]) >= QD.MAX_ACTIVE:
             msg = q.msg(QD.TOO_MANY)
             fallback = "Maximum number of active quests (20) reached."
         elif ni >= 0 and ni not in q.offer_npcs:
             msg = q.progress_msg if q.progress_msg is not None else q.msg(QD.PROGRESS2, QD.PROGRESS)
-            fallback = "[%s] Speak with the quest giver to begin this quest." % q.title
+            fallback = "%s: Speak with the quest giver to begin this quest." % q.title
         else:
             msg = q.msg(QD.OFFER)
         if told and (s == "active" or s == "available" and msg == QD.OFFER):
@@ -469,7 +469,7 @@ class QuestMixin(TrackerMixin):
             self.quest_npc_oid = npc["oid"]
         if msg is None and ni >= 0 and self.quest_without_words(q, s, ni):
             return
-        self.quest_say(q, msg, fallback=fallback or "[%s] Come back later." % q.title)
+        self.quest_say(q, msg, fallback=fallback or "%s: Come back later." % q.title)
 
     def quest_without_words(self, q, s, npc):
         """The page that offers a quest or takes it back has no text: it is taken or handed in right away, so that a text that is missing
@@ -483,7 +483,7 @@ class QuestMixin(TrackerMixin):
         else:
             self.quest_take(q, npc)
         done = str(q.idx) not in qstate(self.ch)["active"] if ready else str(q.idx) in qstate(self.ch)["active"]
-        if done: self.sys_msg("[%s] %s." % (q.title, "Quest complete" if ready else "Quest accepted"))
+        if done: self.sys_msg("%s: %s." % (q.title, "Quest complete" if ready else "Quest accepted"))
         self.release_dialog()
         return True
 
@@ -609,7 +609,7 @@ class QuestMixin(TrackerMixin):
             elif self.quest_status(q) == "active":
                 log.info("%s quest %d claim refused (objectives unmet or wrong npc %s)", self.ch["name"], q.idx, ni)
                 pmsg = q.progress_msg if q.progress_msg is not None else q.msg(QD.PROGRESS2, QD.PROGRESS)
-                self.quest_say(q, pmsg, fallback="[%s] This quest is still in progress." % q.title)
+                self.quest_say(q, pmsg, fallback="%s: This quest is still in progress." % q.title)
         elif q.follow(msg):
             self.quest_say(q, q.follow(msg))        # an answer that has something to tell: "What is A Type?"
         elif msg in q.dialog and q.dialog[msg][1]:
@@ -638,7 +638,7 @@ class QuestMixin(TrackerMixin):
                 page = self._exchange_page(ex, str(msg))
                 if page is None:
                     self.release_dialog()
-                    return self.sys_msg("[%s] There is nothing for your class here." % q.title)
+                    return self.sys_msg("%s: There is nothing for your class here." % q.title)
                 return self.quest_say(q, page)
             dec = ex.get("decline", {}).get(str(msg))
             if dec:
@@ -725,7 +725,7 @@ class QuestMixin(TrackerMixin):
 
     def quest_too_low(self, q):
         """The way this guide knows is for a higher level."""
-        m = QT.too_low(self, q); fallback = "[%s] is for level %d and up." % (q.title, q.level)
+        m = QT.too_low(self, q); fallback = "%s is for level %d and up." % (q.title, q.level)
         return self.quest_say(q, m or None, fallback=fallback)
 
     def quest_step(self, q, npc, msg):
@@ -904,7 +904,7 @@ class QuestMixin(TrackerMixin):
         ch["dcoin"] = ch.get("dcoin", 0) + int(getattr(q, "reward_dcoin", 25))  # server-configured D-coins (default 25)
         for i in items:
             for n in I.stacks(i, counts.get(i, 1)):
-                self.give_item({"i": i, "c": n} if n else {"i": i})
+                self.give_item(dict({"i": i}, **({"c": n} if n else {}), **({"s": [0] * q.reward_sockets[i]} if i in q.reward_sockets else {})))
         # SA_Pick_Money (0x5030004 {u32 amount, u8 0}): the client adds the DIL and prints the notice
         self.send(0x5030004, struct.pack("<IB", dil, 0) + bytes(11))
         self.gain_exp(exp)

@@ -1670,13 +1670,13 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
 
     def send_ground(self, g):
         """0x5020000 item / 0x5030002 money appear: +0 u32 id, +4 u16 x*128, +6 u16 y*128, +8 u8, +0xa u16 item index,
-        +0xc u32 amount (money), or for an item +0xe u8 sockets, +0xf u8 options: the stock client ignores those two,
-        re/patches/ground_item_rank.py colours the name with them. Header field8 = client clock."""
+        +0xc u32 amount (money), or for an item +0xe u8 sockets, +0xf u8 options (5 = a Legend piece): the stock client ignores those
+        two, re/patches/ground_item_rank.py colours the name with them. Header field8 = client clock."""
         xy = struct.pack("<HHBB", int(g["x"] * 128) & 0xFFFF, int(g["y"] * 128) & 0xFFFF, 0, 0)
         if g["kind"] == "item":
-            it = I.norm(g["item"])
+            it = I.norm(g["item"]); legend = (I.table().get(it["i"]) or {}).get("rank") == 3
             self.send(0x5020000, struct.pack("<I", g["oid"]) + xy +
-                      struct.pack("<HHBB", it["i"], 0, min(4, len(it["s"])), min(4, len(it["o"]))) + bytes(14),
+                      struct.pack("<HHBB", it["i"], 0, min(4, len(it["s"])), 5 if legend else min(4, len(it["o"]))) + bytes(14),
                       field8=now_ms())
         else:
             self.send(0x5030002, struct.pack("<I", g["oid"]) + xy + struct.pack("<HI", 0, g["amount"]) + bytes(16),

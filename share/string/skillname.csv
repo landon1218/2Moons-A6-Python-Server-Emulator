@@ -258,10 +258,10 @@ index,name
 1294,Cancimo
 1295,Environschu
 1296,Dellamo
-1297,Sanctuary Envi
-1298,Judgement Sting
-1299,Cancimo
-1300,Dellamo
+1297,Magunorin
+1298,Blastro
+1299,Final Punish
+1300,Genesis Spear
 1301,Reflection Damage
 1302,Reflection Bless
 1303,Decrease Damage
@@ -279,8 +279,8 @@ index,name
 1383,Ethereal Shock
 1384,Armor Smash
 1385,Ancient Force
-1386,Punish
-1387,Shock Spear
+1386,Shock Spear
+1387,Punish
 1390,Hallo
 1391,Snowman
 2201,Force Mastery
@@ -344,14 +344,14 @@ index,name
 2285,Spirit of Harsh
 2286,Meteo Force
 2290,Avatar
-2291,Flareboom
-2292,Dragonroar
-2293,Giraspit
+2291,Flare Boom
+2292,Dragon Roar
+2293,Gira Spit
 2294,Chircon
 2295,Chircon II
 2296,Rintsor
-2297,Riracume
-2298,Riracume II
+2297,Rira Cume
+2298,Rira Cume II
 2299,Bisar
 2300,Cilcarot
 3691,Inotra
@@ -401,14 +401,14 @@ index,name
 1886,Destro
 1887,Sinist
 1892,Gauche
-1893,Darkwide
-1894,Darkdragon
+1893,Dark Wide
+1894,Dark Dragon
 1895,Disblock
 1896,Bioruji
-1897,Disblock
-1898,Dark Wide
-1899,Dark Dragon
-1900,Bioruji
+1897,Ternalan
+1898,Caderhim
+1899,Astral Darkness
+1900,Nightmare
 1901,Heartache
 1902,Deathlink
 1903,Wide Slow
@@ -468,14 +468,14 @@ index,name
 1483,Helion's Convictions
 1484,Authority of the Hellion
 1492,Gauche
-1493,Poisonhaze
+1493,Poison Haze
 1494,Cetorballen
 1495,Arrogans
-1496,Imageryblade
-1497,Imagery Blade
-1498,Poison Haze
+1496,Imagery Blade
+1497,Nasconder
+1498,Paranoia
 1499,Dani Sacra
-1500,Hallo
+1500,Runtar
 1502,Recall
 1503,Remove Curse
 1504,Resistance Chakra
@@ -528,8 +528,8 @@ index,name
 1587,Regression Hell
 1590,Avatar
 1591,Avatar II
-1599,Nasconder
-1600,Paranoia
+1599,Dual Sacra
+1600,Spiral Poison
 1601,Healing Mastery
 1602,Self healing
 1603,Healing Moss
@@ -573,12 +573,12 @@ index,name
 1683,Reduce Condition
 1693,Explode
 1694,Culpierd
-1695,Cursecircle
+1695,Curse Circle
 1696,Diskalo
-1697,Destiny Explode
-1698,Curse Circle
-1699,Culpierd
-1700,Hallo
+1697,Rotona
+1698,Dopios
+1699,Curse Cloud
+1700,Seal Kaiju
 1701,Helion's Blessing
 1702,Helion's Will
 1703,Helion's Convictions
@@ -649,14 +649,14 @@ index,name
 2084,Mortalblow
 2085,Sneakattack
 2086,Deadlyblow
-2093,Mednessrage
-2094,Sorberrage
-2095,Toriswheel
+2093,Madness Rage
+2094,Sorber Rage
+2095,Toris Wheel
 2096,Beristo
-2097,Madness Rage
-2098,Toris Wheel
-2099,Sorber Rage
-2100,Beristo
+2097,Sibillim
+2098,Pronteim
+2099,Explosion Crusher
+2100,Sharp Detonation
 2101,Charmingdance
 2102,Vampiredance
 2103,Frenzydance
@@ -699,16 +699,16 @@ index,name
 87,Point Target
 88,Helion's Blessing
 89,Helion's Will
-90,Hallo
-91,Snowman
-93,Ferret
-94,Fairy
-95,Dark Fairy
-96,Lunie
-97,Red Rex
-98,Marshmallow
-99,Cookie
-100,Tiger
+90,Helion's Convictions
+91,Helion's Authority
+93,Amamy
+94,Magnum
+95,Dewrex
+96,Edipeer
+97,Asuwin
+98,Slimbit
+99,Infinity Evil
+100,Moon Shining Storm
 125,Offspin
 146,Counter Hit
 147,Health Spirit
@@ -748,14 +748,14 @@ index,name
 255,Indito
 256,Destro
 257,Sinist
-293,Ferret
-294,Fairy
-295,Dark Fairy
-296,Lunie
-297,Red Rex
-298,Marshmallow
-299,Cookie
-300,Tiger
+293,Heavy Rain
+294,Jercita
+295,Piercing Magnum
+296,Conciant
+297,Recicyon
+298,Duporun
+299,Rapid Blaze
+300,Vanish
 321,Helion's Blessing
 322,Helion's Will
 323,Helion's Convictions
@@ -788,14 +788,14 @@ index,name
 482,Helion's Will
 483,Helion's Convictions
 484,Authority of the Hellion
-493,Ferret
-494,Fairy
-495,Dark Fairy
-496,Lunie
-497,Red Rex
-498,Marshmallow
-499,Cookie
-500,Tiger
+493,Fire Mass
+494,Deuplace
+495,Gleam Boom
+496,Vellocia
+497,Pinbless
+498,Inor
+499,Meteor Blaze
+500,Earth Eruption
 509,Frost Nova
 510,Vertext Hault
 549,Transfer Lightning
@@ -826,14 +826,14 @@ index,name
 682,Helion's Will
 683,Helion's Convictions
 684,Authority of the Hellion
-693,Ferret
-694,Fairy
-695,Dark Fairy
-696,Lunie
-697,Red Rex
-698,Marshmallow
-699,Cookie
-700,Tiger
+693,Poison Mist
+694,Sporjar
+695,Arrogans
+696,Synthetic Bore
+697,Velochiup
+698,Paranoia
+699,Dani Sacra
+700,Rapite
 701,Darkness
 702,Recall
 703,Remove Curse
@@ -857,8 +857,8 @@ index,name
 785,Familiar Spirit
 786,Dragon Canine
 787,Death Penalty
-799,Velochiup
-800,Paranoia
+799,Dual Sacra
+800,Fury of Venom
 807,Healing Moss
 808,Recover Shield
 809,Reincarnation
@@ -883,14 +883,14 @@ index,name
 887,Curse Fog
 888,Blood Mist
 889,Wide Sleep
-893,Fairy
-894,Dark Fairy
-895,Lunie
-896,Red Rex
-897,Marshmallow
-898,Hallo
-899,Menta
-900,Fastesten
+893,Crimson Whip
+894,Menta
+895,Excranose
+896,Fastesten
+897,Murcia
+898,Piuvelos
+899,Curse Sanctuary
+900,Doom Spiral
 901,Helion's Blessing
 902,Helion's Will
 903,Helion's Convictions
@@ -921,14 +921,14 @@ index,name
 1055,Retour
 1056,Droite
 1057,Gauche
-1093,Ferret
-1094,Fairy
-1095,Dark Fairy
-1096,Lunie
-1097,Red Rex
-1098,Marshmallow
-1099,Cookie
-1100,Tiger
+1093,Fistxen
+1094,Dellacar
+1095,Iron Reach
+1096,Riraskin
+1097,Gidion
+1098,Espier
+1099,Soul Burn
+1100,Hurricane Assault
 1108,Lalopalooza
 1109,Separate
 1125,Vital Drain

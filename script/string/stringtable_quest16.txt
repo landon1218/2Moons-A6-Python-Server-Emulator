@@ -1,7 +1,7 @@
 <cate> 205 #Hunters' Preparation for a Festival
 code 1 #Title
 {
-[Lv 17] Hunters' Preparation for a Festival
+[Lv.17] Hunters' Preparation for a Festival
 }
 
 code 13 #Journal Archive
@@ -44,6 +44,8 @@ deliver it to Village Chef Noire quickly.
 Then I can rest until the feast. 
 
 I can't wait to try that special sauce.
+
+Level 17
 }
 
 </cate>
@@ -72,16 +74,16 @@ code 5 #Completion message
 
 code 11 #Window Title
 {
-Village Chief Noire's Request
+[Lv.17] Village Chief Noire's Request
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 17] Hunters' Preparation for a Festival
+[Lv.17] Hunters' Preparation for a Festival
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Village Chef Noire's Request
+[Lv.17] Village Chef Noire's Request
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Every year at Deneve, hunters from all around the world
@@ -92,6 +94,8 @@ and he ran out of the special sauce that is used in the
 food. Since he needs the special sauce to make the food,
 he has asked you to get the special sauce for him from
 Deneve's merchant, Asray.
+
+Level 17
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Asray.</color>
@@ -110,6 +114,7 @@ forgot to prepare the special sauce that goes in the
 dishes. Luckily, merchant Asray is selling the special
 sauce. I can get the special sauce for Noire.
 
+Level 17
 }
 
 code 99 #Exceeding Quest Message
@@ -236,16 +241,16 @@ code 5 #Completed dialogue
 
 code 11 #List
 {
-Whereabouts of Special Seasoning Sauce
+[Lv.17] Whereabouts of Special Seasoning Sauce
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 17] Hunters' Preparation for a Festival
+[Lv.17] Hunters' Preparation for a Festival
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Whereabouts of Special Seasoning Sauce
+[Lv.17] Whereabouts of Special Seasoning Sauce
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Asray has said that his special seasoning sauce was sold
@@ -254,6 +259,8 @@ out. Luckily, the special sauce that Asray buys is from
 requested Asray not to tell anyone where she bought the
 sauce from. Let's win <color=fdb602>Agatha</color>'s favor, get the special
 sauce, and help Chef Noire.
+
+Level 17
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Agatha.</color>
@@ -279,6 +286,7 @@ special seasoning for the sauce. I heard that lady has her
 strange ways. I hope she doesn't put a hex on me or
 something.
 
+Level 17
 }
 
 code 99 #Exceeding Quest Message
@@ -397,16 +405,16 @@ code 5 #Completed dialogue
 
 code 11 #List
 {
-Winning Agatha's Favor
+[Lv.17] Winning Agatha's Favor
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 17] Hunters' Preparation for a Festival
+[Lv.17] Hunters' Preparation for a Festival
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Winning Agatha's Favor
+[Lv.17] Winning Agatha's Favor
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 To protect her farm, Agatha has asked to kill the <color=fdb602>Mantises</color>
@@ -414,6 +422,8 @@ that started to appear near her farm.
 
 Kill the <color=fdb602>Mantises</color> that appear at <color=fdb602>North of Deneve</color> and win
 Agatha's favor.
+
+Level 17
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have caught <COUNT1>/20 Mantises.</color>
@@ -450,6 +460,7 @@ Mantises, anyway. Nasty beasts.
 
 I killed them and now I have the special sauce.
 
+Level 17
 }
 
 code 99 #Exceeding Quest Message
@@ -573,21 +584,23 @@ code 5 #Completed dialogue
 
 code 11 #List
 {
-Delivering the Special Sauce 
+[Lv.17] Delivering the Special Sauce 
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Hunters' Preparation for a Festival
+[Lv.17] Hunters' Preparation for a Festival
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Delivering the Special Sauce
+[Lv.17] Delivering the Special Sauce
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Agatha knows that Noire is suffering because he ran out
 of the sauce. Take the sauce you received from Agatha,
 and deliver it to <color=fdb602>Noire</color> safely.
+
+Level 17
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Noire.</color>
@@ -635,6 +648,8 @@ bottle of sauce, and now I can deliver it to Village Chef
 Noire quickly. Then I can rest until the feast.
 
 I can't wait to try that special sauce.
+
+Level 17
 }
 
 code 99 #Exceeding Quest Message
@@ -764,7 +779,7 @@ increased)
 <cate> 485 #Manthalena's Will
 code 1 #Title
 {
-[Lv 25] Manthalena's Will
+[Lv.25] Manthalena's Will
 }
 
 code 13 #Journal Archive
@@ -786,6 +801,8 @@ am I kidding? She's a wily old coot.
 
 Still, while I understand her position as a merchant,
 she should have told the truth from the beginning.
+
+Level 25
 }
 
 </cate>
@@ -813,16 +830,16 @@ code 5 #Completed quest notification window
 
 code 11 #List
 {
-Evil of the Foreign Realm
+[Lv.25] Evil of the Foreign Realm
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 25] Manthalena's Will
+[Lv.25] Manthalena's Will
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Evil of the Foreign Realm
+[Lv.25] Evil of the Foreign Realm
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 With the effort of Deux Marble and Sumatra Choi, the
@@ -834,10 +851,13 @@ her.
 Go to Manthalena after catching <color=fdb602>20 Ukovachis</color> in <color=fdb602>Norak</color>
 <color=fdb602>Dungeon</color>.
 
+Level 25
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've caught <COUNT1>/20 Ukovachis.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>5,000 DIL</color>
 
 
 }
@@ -853,6 +873,7 @@ and it's always dark.
 I wouldn't have taken this work if Manthalena's reward 
 wasn't good enough.
 
+Level 25
 }
 
 code 99 #exceeding quest message
@@ -1013,16 +1034,16 @@ code 5 #complete indication window
 
 code 11 #List
 {
-Hidden Intentions
+[Lv.25] Hidden Intentions
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 25] Manthalena's Will
+[Lv.25] Manthalena's Will
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Hidden Intentions
+[Lv.25] Hidden Intentions
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Well, Manthalena was jerking my chain just a bit. She
@@ -1047,12 +1068,13 @@ fun.
 Kill <color=fdb602>15 Kundas</color> on <color=fdb602>Norak Dungeon 1st Floor</color>, then return to
 <color=fdb602>Manthalena</color>.
 
+Level 25
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have killed <COUNT1>/15 Kundas.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 5000 DIL</color>
+<color=00ff00>Exp, 5,000 DIL</color>
 }
 
 code 13 #Journal
@@ -1074,6 +1096,8 @@ am I kidding? She's a wily old coot.
 
 Still, while I understand her position as a merchant,
 she should have told the truth from the beginning.
+
+Level 25
 }
 
 code 99 #Exceeding Quest Message
@@ -1206,7 +1230,7 @@ Um... Is anything on sale?
 <cate> 495 # Hero of All Ages
 code 1 #Title
 {
-[Lv 25] Hero of All Ages
+[Lv.25] Hero of All Ages
 }
 
 code 13 #Journal
@@ -1218,6 +1242,7 @@ with the contamination. I fight monsters like everyday,
 and there is no guarantee that I won't contract it...
 I should really be careful.
 
+Level 25
 }
 
 </cate>
@@ -1240,16 +1265,16 @@ code 5 #Completed quest notification window
 
 code 11 #List
 {
-Disappearance of Amor Judius
+[Lv.25] Disappearance of Amor Judius
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 25] Hero of All Ages
+[Lv.25] Hero of All Ages
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-DIsappearance of Amor Judius
+[Lv.25] DIsappearance of Amor Judius
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 According to the will of Amor Judius, who disappeared
@@ -1259,11 +1284,13 @@ test will be given items made by Amor Judius.
 Kill <color=fdb602>40 Skeleton Bishop</color> at <color=fdb602>Castor Dungeon</color>, and get the
 reward from <color=fdb602>Barthol</color>.
 
+Level 25
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have caught <COUNT1>/40 Skeleton Bishops.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 5000 DIL</color>
+<color=00ff00>Exp, 5,000 DIL</color>
 }
 
 code 13 #Journal
@@ -1274,6 +1301,8 @@ It is awful how a man like Amor Judius is infected
 with the contamination. I fight monsters like everyday, 
 and there is no guarantee that I won't contract it...
 I should really be careful.
+
+Level 25
 }
 
 code 99 #Exceeding Quest Message
@@ -1421,7 +1450,7 @@ The size of an argama's eyes? Set it to music!
 <cate> 525 #A Bet with Jericho
 code 1 #Title
 {
-[Lv 15] A Bet with Jericho
+[Lv.15] A Bet with Jericho
 }
 
 code 13 #Journal
@@ -1432,6 +1461,8 @@ I heard there was this randy old drunk living out
 here that made bets with passersby. Wish I 
 could remember whether he always wins or 
 always loses.
+
+Level 15
 }
 
 </cate>
@@ -1454,16 +1485,16 @@ code 5 #completed quest notification window
 
 code 11 #List
 {
-A Strange Sort of a Farmer
+[Lv.15] A Strange Sort of a Farmer
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 15] A Bet with Jericho
+[Lv.15] A Bet with Jericho
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Strange Sort of a Farmer
+[Lv.15] A Strange Sort of a Farmer
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 <color=fdb602>Jericho</color> used to work as a weaponsmith. He retired to
@@ -1474,12 +1505,13 @@ To win the bet with Jericho, you have to kill <color=fdb602>50 Lizardman</color>
 <color=fdb602>Knights</color> in
 <color=fdb602>Denebe</color>.
 
+Level 15
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed<COUNT1>/50 Lizardman Knights.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 1000 DIL</color>
+<color=00ff00>Exp, 2,250 DIL</color>
 }
 
 code 13 #Journal
@@ -1490,6 +1522,8 @@ code 13 #Journal
 here that made bets with passersby. Wish I 
 could remember whether he always wins or 
 always loses.
+
+Level 15
 }
 
 code 99 #Exceeding Quest Message
@@ -1610,7 +1644,7 @@ Yeah, have another drink on me!
 <cate> 1035 #Nightmare
 code 1 #Title
 {
-[Lv 20] Nightmare
+[Lv.20] Nightmare
 }
 
 code 13 #Journal
@@ -1641,6 +1675,8 @@ confirmation and she got it. Now she wants me to reduce
 the Yetarian population to more manageable levels.
 
 I can do that.
+
+Level 20
 }
 
 </cate>
@@ -1648,12 +1684,12 @@ I can do that.
 <cate> 1036 #Orpheus's Dream Interpretation Letter
 code 1 #Title
 {
-[Lv 20] Nightmare
+[Lv.20] Nightmare
 }
 
 code 11 #List
 {
-Orpheus's Dream Interpretation Letter
+[Lv.20] Orpheus's Dream Interpretation Letter
 }
 
 code 12 #Menu
@@ -1662,7 +1698,7 @@ code 12 #Menu
 [Lv.20] Nightmare
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Orpheus's Dream Interpretation Letter
+[Lv.20] Orpheus's Dream Interpretation Letter
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Manthalena at Norak Dungeon has sent a letter to
@@ -1671,6 +1707,8 @@ to deliver the interpretation letter to <color=fdb602>Manthalena</color>.
 
 You need to deliever <color=fdb602>Orpheus</color>'s interpretation letter to
 <color=fdb602>Manthalena</color> at <color=fdb602>Norak Dungeon</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Manthalena.</color>
@@ -1692,6 +1730,8 @@ explanation by itself!
 Anyway, I'm to deliver Orpheus' interpretation letter to 
 Manthalena in Norak Dungeon.
 <color=c1c1ff></color>
+
+Level 20
 }
 
 code 99 #exceeding quest message
@@ -1858,7 +1898,7 @@ Getting Rid of the Threat
 
 code 11 #List
 {
-Getting Rid of the Threat
+[Lv.20] Getting Rid of the Threat
 }
 
 code 12 #Menu
@@ -1867,7 +1907,7 @@ code 12 #Menu
 [Lv.20] Nightmare
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Getting Rid of the Threat
+[Lv.20] Getting Rid of the Threat
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 According to Orpheus' interpretation, Manthalena is in
@@ -1879,11 +1919,13 @@ here.
 You need to kill <color=fdb602>20 Yetarians</color> that appear in <color=fdb602>Norak</color>
 <color=fdb602>Dungeon</color>.
 
+Level 20
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Yetarians.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>1500DIL, Exp</color>
+<color=00ff00>5,000 DIL, Exp</color>
 }
 
 code 13 #Journal
@@ -1914,6 +1956,8 @@ confirmation and she got it. Now she wants me to reduce
 the Yetarian population to more manageable levels.
 
 I can do that.
+
+Level 20
 }
 
 code 99 #exceeding quest message
@@ -2038,7 +2082,7 @@ Small... but better than nothing, I guess.
 <cate> 2000 #Zombies at Ares
 code 1 #Title
 {
-[Lv 7] Zombies at Ares
+[Lv.7] Zombies at Ares
 }
 
 code 13 #Journal
@@ -2048,6 +2092,8 @@ code 13 #Journal
 Adrian asked me to kill the Zombies that threaten the
 travelers of Ares. I'll go kill 20 of them and get a reward
 from Adrian.
+
+Level 7
 }
 
 </cate>
@@ -2055,7 +2101,7 @@ from Adrian.
 <cate> 2001 #Zombies at Ares
 code 11 #Title
 {
-Killing the Zombies
+[Lv.7] Killing the Zombies
 }
 
 code 12 #Progress Window
@@ -2064,7 +2110,7 @@ code 12 #Progress Window
 [Lv.7] Zombies at Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Killing the Zombies
+[Lv.7] Killing the Zombies
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Berks is worried that the increasing number of Zombies
@@ -2076,6 +2122,8 @@ to give you part of the payment.
 
 If you kill <color=fdb602>20 Dark Zombies</color> in Ares area, you can get the
 reward from <color=fdb602>Adrian</color>.
+
+Level 7
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Dark Zombies.</color>
@@ -2091,6 +2139,8 @@ code 13 #Journal Archive
 Adrian asked me to kill the Zombies that threaten the
 travelers of Ares. I'll go kill 20 of them and get a reward
 from Adrian.
+
+Level 7
 }
 
 code 99 #Exceeding Quest Message
@@ -2265,7 +2315,7 @@ That Bone Indigo Ring would come in handy.
 <cate> 2010 #Cerberuses at Morte
 code 1 #Title
 {
-[Lv 7] Cerberuses at Morte
+[Lv.7] Cerberuses at Morte
 }
 
 code 13 #Journal
@@ -2276,6 +2326,8 @@ Julian asked me to kill the Cerberuses that threaten the
 travelers around Morte.
 
 I'll kill 20 of them and get the reward from Julian.
+
+Level 7
 }
 
 </cate>
@@ -2283,7 +2335,7 @@ I'll kill 20 of them and get the reward from Julian.
 <cate> 2011 #Cerberuses at Morte
 code 11 #Title
 {
-Killing the Cerberuses
+[Lv.7] Killing the Cerberuses
 }
 
 code 12 #Progress Window
@@ -2292,7 +2344,7 @@ code 12 #Progress Window
 [Lv.7] Cerberuses at Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Killing the Cerberuses
+[Lv.7] Killing the Cerberuses
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Apparently there are too many Cerberuses, and they're
@@ -2303,6 +2355,7 @@ heard, so to speak, in exchange for a nice reward.
 If you kill <color=fdb602>20 Cerberuses</color> in Morte area, you can get a
 decent reward from <color=fdb602>Julian</color>.
 
+Level 7
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Cerberuses.</color>
@@ -2319,6 +2372,8 @@ Julian asked me to kill the Cerberuses that threaten the
 travelers around Morte.
 
 I'll kill 20 of them and get the reward from Julian.
+
+Level 7
 }
 
 code 99 #Exceeding Quest Message
@@ -2465,7 +2520,7 @@ Give me the Bone Indigo Ring. That'll do.
 <cate> 2020 #Road to Deneve (B)
 code 1 #Title
 {
-[Lv 15] Road to Deneve (B)
+[Lv.15] Road to Deneve (B)
 }
 
 code 13 #Journal
@@ -2476,6 +2531,7 @@ friend Jericho in Deneve. Apparently he hasn't
 picked up some stuff he left with Holde in the
 warehouse. The two seem to be good friends.
 
+Level 15
 }
 
 </cate>
@@ -2483,7 +2539,7 @@ warehouse. The two seem to be good friends.
 <cate> 2021 #Road to Deneve (B)
 code 11 #Title
 {
-Holde's Request
+[Lv.15] Holde's Request
 }
 
 code 12 #Progress Window
@@ -2492,7 +2548,7 @@ code 12 #Progress Window
 [Lv.15] Road to Deneve (B)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Holde's Request
+[Lv.15] Holde's Request
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Holde asked me to pass along a message to his friend
@@ -2500,6 +2556,8 @@ Jericho, who hasn't picked up his items for months.
 
 I need to find Jericho in Deneve and deliver Holde's
 message.
+
+Level 15
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Jericho.</color>
@@ -2515,6 +2573,8 @@ Holde asked me to pass a message along to his
 friend Jericho in Deneve. Apparently he hasn't
 picked up some stuff he left with Holde in the
 warehouse. The two seem to be good friends.
+
+Level 15
 }
 
 code 99 #Exceeding Quest Message
@@ -2649,7 +2709,7 @@ Don't mention it.
 <cate> 2030 #Road to Deneve (L)
 code 1 #Title
 {
-[Lv 15] Road to Deneve (L)
+[Lv.15] Road to Deneve (L)
 }
 
 code 13 #Journal
@@ -2662,6 +2722,8 @@ family loyalty, but I'm not really sure why he picked me to
 be the messenger. Maybe he thinks I need to get out
 more. Anyway, it's an easy task, and I suppose it might
 exand my horizons a little. So I said yes.
+
+Level 15
 }
 
 </cate>
@@ -2669,7 +2731,7 @@ exand my horizons a little. So I said yes.
 <cate> 2031 #Road to Deneve (L)
 code 11 #Title
 {
-Gerrard's Worries
+[Lv.15] Gerrard's Worries
 }
 
 code 12 #Progress Window
@@ -2678,13 +2740,15 @@ code 12 #Progress Window
 [Lv.15] Road to Deneve (L)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Gerrard's Worries
+[Lv.15] Gerrard's Worries
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Gerrard likes to visit his sister in Denebe at least once a
 month, but this month he's stuck in Loa Castle and can't
 make the trip. I'm supposed to go tell Asray what the
 scoop is.
+
+Level 15
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Asray.</color>
@@ -2704,6 +2768,7 @@ be the messenger. Maybe he thinks I need to get out
 more. Anyway, it's an easy task, and I suppose it might
 exand my horizons a little. So I said yes.
 
+Level 15
 }
 
 code 99 #Exceeding Quest Message
@@ -2830,7 +2895,7 @@ Um. Sure thing, lady. Oh... nice wings.
 <cate> 2040 #Agatha's Letter
 code 1 #Title
 {
-[Lv 27] Agatha's Letter
+[Lv.7] Agatha's Letter
 }
 
 code 13 #Journal
@@ -2840,7 +2905,9 @@ I need to deliver Agatha's letter to Burbachi, who is a
 guard in Heiharp. I better dress warm, because I hear
 Heiharp is cold as an ice giant's testicles - or so they
 say. Anyway, I'll have to be careful. Cold isn't the only
-enemy I'll face. 
+enemy I'll face.
+
+Level 7
 }
 
 </cate>
@@ -2848,16 +2915,16 @@ enemy I'll face.
 <cate> 2041 #Agatha's Letter
 code 11 #Title
 {
-Agatha's Letter
+[Lv.7] Agatha's Letter
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv.27] Agatha's Letter
+[Lv.7] Agatha's Letter
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Agatha's Letter
+[Lv.7] Agatha's Letter
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Agatha at Deneve wants to send a letter to Burbachi.
@@ -2866,6 +2933,8 @@ as a guard.
 
 Take the letter from Agatha to Burbachi who is guarding
 the Temple's entrance in Northern Heiharp.
+
+Level 7
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Burbachi.</color>
@@ -2881,7 +2950,9 @@ I need to deliver Agatha's letter to Burbachi, who is a
 guard in Heiharp. I better dress warm, because I hear
 Heiharp is cold as an ice giant's testicles - or so they
 say. Anyway, I'll have to be careful. Cold isn't the only
-enemy I'll face. 
+enemy I'll face.
+
+Level 7
 }
 
 code 99 #Exceeding Quest Message
@@ -3023,7 +3094,7 @@ Um. Good luck with... whatever it says.
 <cate> 2050 #Bebero's Request
 code 1 #Title
 {
-[Lv 6] Bebero's Request
+[Lv.6] Bebero's Request
 }
 
 code 13 #Journal
@@ -3039,6 +3110,8 @@ land like North Ares, that is so overrun with monsters. But
 that's his problem. My only problem is to get his letter to
 Adrian, which I agreed to do... Oh, and kill off a few
 marauding argamas while I'm at it.
+
+Level 6
 }
 
 </cate>
@@ -3046,7 +3119,7 @@ marauding argamas while I'm at it.
 <cate> 2051 #Bebero's Request
 code 11 #Title
 {
-Bebero's Request
+[Lv.6] Bebero's Request
 }
 
 code 12 #Progress Window
@@ -3055,7 +3128,7 @@ code 12 #Progress Window
 [Lv.6] Bebero's Request
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Bebero's Request
+[Lv.6] Bebero's Request
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Bebero has asked Adrian, who is a guard in North Ares to
@@ -3073,12 +3146,14 @@ Go to <color=fdb602>North Ares</color> and kill <color=fdb602>10 Argamas</color>
 Then, deliver Bebero's letter to <color=fdb602>Adrian</color> in the <color=fdb602>southwest of</color>
 <color=fdb602>North Ares</color>.
 
+Level 6
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Argamas.</color>
 
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 500 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 
 }
 
@@ -3095,6 +3170,8 @@ land like North Ares, that is so overrun with monsters. But
 that's his problem. My only problem is to get his letter to
 Adrian, which I agreed to do... Oh, and kill off a few
 marauding argamas while I'm at it.
+
+Level 6
 }
 
 code 99 #Exceeding Quest Message
@@ -3282,7 +3359,7 @@ Remind me to stay away from silly weed.
 <cate> 2060 #Pablos' Request
 code 1 #Title
 {
-[Lv 6] Pablos' Request
+[Lv.6] Pablos' Request
 }
 
 code 13 #Journal
@@ -3297,6 +3374,8 @@ Pablos has asked me to deliver the repaired spear to
 Julian, and take the spare change as my reward. I should
 go deliver the spear quickly, and take in the sights of
 North Morte while I'm at it.
+
+Level 6
 }
 
 </cate>
@@ -3304,16 +3383,16 @@ North Morte while I'm at it.
 <cate> 2061 #Pablos' Request
 code 11 #Title
 {
-Pablos' Request
+[Lv.6] Pablos' Request
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 6] Pablos' Request
+[Lv.6] Pablos' Request
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Pablos' Request
+[Lv.6] Pablos' Request
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Pablos the blacksmith has so much work these days, and
@@ -3326,12 +3405,14 @@ need to kill 10 Argamas.
 After killing 10 Argamas at North Morte, visit Julian in
 southwest of North Morte and give him his spear.
 
+Level 6
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Argamas.</color>
 
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 500 DIL</color>
+<color=00ff00>Exp, 1,000 DIL</color>
 
 }
 
@@ -3347,6 +3428,8 @@ Pablos has asked me to deliver the repaired spear to
 Julian, and take the spare change as my reward. I should
 go deliver the spear quickly, and take in the sights of
 North Morte while I'm at it. <color=c1c1ff></color>
+
+Level 6
 }
 
 code 99 #Exceeding Quest Message
@@ -3536,7 +3619,7 @@ I think there are still some scratches on it.
 <cate> 2070 #A Secret Letter to the Militiamen
 code 1 #Title
 {
-[Lv 20] A Secret Letter to the Militiamen
+[Lv.20] A Secret Letter to the Militiamen
 }
 
 code 13 #Journal
@@ -3552,6 +3635,8 @@ open and avoid all those monsters in the dungeon.
 Oh, once again I'm killing monsters. Suits my personality, I
 guess. Those Skeleton Knights are going to give me a
 hard fight though. I think I had better be prepared.
+
+Level 20
 }
 
 </cate>
@@ -3564,16 +3649,16 @@ Delivering the Secret Letter
 
 code 11 #List
 {
-Delivering the Secret Letter
+[Lv.20] Delivering the Secret Letter
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 20] A Secret Letter to the Militiamen
+[Lv.20] A Secret Letter to the Militiamen
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Delivering the Secret Letter
+[Lv.20] Delivering the Secret Letter
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Deliver the letter which you have received from Delkador
@@ -3581,6 +3666,8 @@ to a militiaman in Castor Dungeon. You will be able to find
 him once you get to Castor Dungeon.
 
 You can go through North Morte to get to Castor Cave.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Barthol.</color>
@@ -3596,6 +3683,7 @@ Who do I give Delkador's letter to? He said that I will know
 when I got to Castor Dungeon... I'll have to keep my eyes
 open and avoid all those monsters in the dungeon.
 
+Level 20
 }
 
 code 99 #Exceeding Quest Message
@@ -3779,26 +3867,29 @@ Barthol's Request
 
 code 11 #List
 {
-Barthol's Request
+[Lv.20] Barthol's Request
 }
 
 code 12 #Menu
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 20] A Secret Letter to the Militiamen
+[Lv.20] A Secret Letter to the Militiamen
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Barthol's Request
+[Lv.20] Barthol's Request
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You need to kill 20 Skeleton Knights according to Barthol's
 instructions. Skeleton Knights are often found in south
 central area of the dungeon.
 
+Level 20
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Skeleton Knights.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>5,000 DIL</color>
 <color=00ff00>Full Moon Gold Necklace, Exp</color>
 }
 
@@ -3815,6 +3906,8 @@ open and avoid all those monsters in the dungeon.
 Oh, once again I'm killing monsters. Suits my personality, I
 guess. Those Skeleton Knights are going to give me a
 hard fight though. I think I had better be prepared.
+
+Level 20
 }
 
 code 99 #Exceeding Quest Message
@@ -3915,7 +4008,7 @@ It was a blast.
 <cate> 2080 #[Lv 28] Request in Faith
 code 1 #Title
 {
-[Lv 28] Request in Faith
+[Lv.28] Request in Faith
 }
 
 code 13 #Journal
@@ -3934,6 +4027,7 @@ taking on a monster like Opucus is not the chain of events
 I would have anticipated. I hope I can handle this job. It's
 a doozy.
 
+Level 28
 }
 
 </cate>
@@ -3941,16 +4035,16 @@ a doozy.
 <cate> 2081 #Delivering the Supply Goods
 code 11 #List
 {
-Delivering the Supply Goods
+[Lv.28] Delivering the Supply Goods
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 28] Request in Faith
+[Lv.28] Request in Faith
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Delivering the Supply Goods
+[Lv.28] Delivering the Supply Goods
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Jericho has been making bets with people to see if they
@@ -3960,6 +4054,7 @@ you again. But he's not saying it right out. His devious
 plan is to send you to deliver some supplies [Rabble] to
 Dupre at the Chain of Fire. Sounds easy?
 
+Level 28
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Dupre.</color>
@@ -3976,6 +4071,7 @@ I'm supposed to deliver some supply goods to the Chain
 of Fire. Doesn't sound like anything too dangerous. Are
 those famous last words, I wonder?
 
+Level 28
 }
 
 code 99 #Exceeding Quest Message
@@ -4137,16 +4233,16 @@ Um. I don't like the sound of "Dead Front."
 <cate> 2082 #Getting Rid of the Threat
 code 11 #List
 {
-Getting Rid of the Threat
+[Lv.28] Getting Rid of the Threat
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 28] Request in Faith
+[Lv.28] Request in Faith
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Getting Rid of the Threat
+[Lv.28] Getting Rid of the Threat
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 We have recently discovered the existence of new
@@ -4159,11 +4255,13 @@ For the safety of Braiken and the land, please go to Dead
 Front and get rid of this Opucus. He is currently our
 greatest threat, then visit Hermes at the Chain of Fire.
 
+Level 28
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/1 Opucus.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 10000 DIL</color>
+<color=00ff00>Exp, 10,000 DIL</color>
 }
 
 code 13 #Journal
@@ -4182,6 +4280,7 @@ taking on a monster like Opucus is not the chain of events
 I would have anticipated. I hope I can handle this job. It's
 a doozy.
 
+Level 28
 }
 
 code 201 #killed Opucus
@@ -4314,7 +4413,7 @@ Thanks. Now remind me never to trust Jericho.
 <cate> 2090 #Efforts for Fertile Land
 code 1 #Title
 {
-[Lv 5] Efforts for Fertile Land
+[Lv.5] Efforts for Fertile Land
 }
 
 code 13 #Journal
@@ -4332,6 +4431,8 @@ solution, and she wants me to let Farmer Bebero know, so
 he can come take the first sample and do some tests.
 
 Sounds easy enough.
+
+Level 5
 }
 
 </cate>
@@ -4339,16 +4440,16 @@ Sounds easy enough.
 <cate> 2091 #Reports on the Research
 code 11 #Title
 {
-Reports on the Research
+[Lv.5] Reports on the Research
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Efforts for Fertile Land
+[Lv.5] Efforts for Fertile Land
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Reports on the Research
+[Lv.5] Reports on the Research
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Alchemist Carmen is working on an alchemical solution to
@@ -4359,6 +4460,8 @@ trials.
 
 You need to go tell Bebero that Carmen is waiting to give
 him the first test sample.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Bebero.</color>
@@ -4383,6 +4486,8 @@ solution, and she wants me to let Farmer Bebero know, so
 he can come take the first sample and do some tests.
 
 Sounds easy enough.
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -4498,7 +4603,7 @@ I think I learned something, so good luck.
 <cate> 2095 #For Stronger Warehouse
 code 1 #Title
 {
-[Lv 5] For Stronger Warehouse
+[Lv.5] For Stronger Warehouse
 }
 
 code 13 #Journal
@@ -4509,6 +4614,8 @@ Gerrard is trying to repair his old, dilapidated warehouse,
 but for some reason, he's not getting the materials he
 requested from Pablos. He wants me to go ask Pablos
 what's up.
+
+Level 5
 }
 
 </cate>
@@ -4516,16 +4623,16 @@ what's up.
 <cate> 2096 #Demanding Request
 code 11 #Title
 {
-Demanding Request
+[Lv.5] Demanding Request
 }
 
 code 12 #Progress Window
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] For Stronger Warehouse
+[Lv.5] For Stronger Warehouse
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Demanding Request
+[Lv.5] Demanding Request
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Gerrard the stashholder asked Pablos to supply him with
@@ -4533,6 +4640,8 @@ some materials he needed to repair his old warehouse,
 but he hasn't heard anything from Pablos since then. Go
 talk to Pablos on Gerrard's behalf and find out what's
 going on.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Pablos.</color>
@@ -4549,6 +4658,8 @@ Gerrard is trying to repair his old, dilapidated warehouse,
 but for some reason, he's not getting the materials he
 requested from Pablos. He wants me to go ask Pablos
 what's up.
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message

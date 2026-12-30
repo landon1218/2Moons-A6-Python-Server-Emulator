@@ -52,7 +52,7 @@ class DungeonManager:
             if ok: break
             if fresh:
                 d.drop(); self.refuse(p, m, NOT_FIT)
-                if d.missing: p.sys_msg("You must take the quest [%s] (level %d) first." % d.missing)
+                if d.missing: p.sys_msg("You must take the quest %s first." % d.missing[0])
                 [d.say(d_floor, p, a[0]) for g, a in todo if g.__name__ == "notice_to" for d_floor in [_Nowhere(m)]]; return False
         self.open.add(d); self.refuse(p, m, 0); d.go(p, todo, free)
         log.info("%s enters dungeon %d %s (%s)", ch["name"], m, c["name"], "new" if fresh else "joins"); return True

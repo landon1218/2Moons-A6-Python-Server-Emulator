@@ -1,7 +1,7 @@
 <cate> 830
 code 1
 {
-[Lv 40] The Shining One
+[Lv.40] The Shining One
 }
 
 code 13
@@ -13,7 +13,9 @@ trouble, but the story of the Wolf Pack is a sad
 one - a freakin' tragedy, really. For what she
 did to these boys, I will turn out the lights on
 the Shining One. She'll be the Maimed and
-Broken one before I'm through.  
+Broken one before I'm through.
+
+Level 40
 }
 
 </cate>
@@ -21,21 +23,24 @@ Broken one before I'm through.
 <cate> 831
 code 11
 {
-Rauf's Past
+[Lv.40] Rauf's Past
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Shining One
+[Lv.40] The Shining One
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Rauf's Past
+[Lv.40] Rauf's Past
+
+Level 40
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Parasites.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 Select one of:
 <color=00ff00>Might Gold Ring (Phy Atk + 14)</color>
 <color=00ff00>Might Indigo Ring (Mag Atk + 12)</color>
@@ -59,7 +64,9 @@ trouble, but the story of the Wolf Pack is a sad
 one - a freakin' tragedy, really. For what she
 did to these boys, I will turn out the lights on
 the Shining One. She'll be the Maimed and
-Broken one before I'm through.  
+Broken one before I'm through.
+
+Level 40
 }
 
 code 99
@@ -233,7 +240,7 @@ Might Indigo Ring (Mag Atk + 12)
 <cate> 840
 code 1
 {
-[Lv 41] Working for The Man
+[Lv.41] Working for The Man
 }
 
 code 13
@@ -245,7 +252,7 @@ Burbarchi has to do. I guess, when I think about
 it, I'll take killing sh*t any time over guarding and 
 f8cking with floors like he has to do.
 
-
+Level 41
 }
 
 </cate>
@@ -253,25 +260,28 @@ f8cking with floors like he has to do.
 <cate> 841
 code 11
 {
-Sh*t Job
+[Lv.41] Sh*t Job
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Working for The Man
+[Lv.41] Working for The Man
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Sh*t Job
+[Lv.41] Sh*t Job
+
+Level 41
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Rock Pressures.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 Select one of:
 <color=00ff00>Attack Cube (Ice Atk +%5)</color>
 <color=00ff00>Attack Bead (Fire Atk +%5)</color>
-<color=00ff00>Attack Spear (Lightning Atk +%5)</color>
+<color=00ff00>Attack Sphere (Lightning Atk +%5)</color>
 <color=00ff00>Attack Skull (Poison Atk +%5)</color>
 <color=00ff00>Attack Crystal (Curse Atk +%5)</color>
 
@@ -290,6 +300,8 @@ That sucked ass. But not as much as what
 Burbarchi has to do. I guess, when I think about
 it, I'll take killing sh*t any time over guarding and 
 f8cking with floors like he has to do.
+
+Level 41
 }
 
 code 99
@@ -421,7 +433,7 @@ Attack Bead (Fire Atk +%5)
 
 code 20003
 {
-Attack Spear (Lightning Atk +%5)
+Attack Sphere (Lightning Atk +%5)
 }
 
 code 20004
@@ -439,7 +451,7 @@ Attack Crystal (Curse Atk +%5)
 <cate> 850
 code 1
 {
-[Lv 65] Archivist of the Past
+[Lv.65] Archivist of the Past
 }
 
 code 13
@@ -780,7 +792,7 @@ Whatever I can do... Oh... thanks.
 <cate> 860
 code 1
 {
-[Lv 74] Looking For Trouble
+[Lv.74] Looking For Trouble
 }
 
 code 13
@@ -791,6 +803,8 @@ This desert dries up everything in it, except for the
 Pitborn, anyway. What anything even generally close to
 human is doing here is beyond me. Totally f8cked up, is
 what it is.
+
+Level 74
 }
 
 </cate>
@@ -798,24 +812,27 @@ what it is.
 <cate> 861
 code 11
 {
-Kill 'Em Good
+[Lv.74] Kill 'Em Good
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Looking For Trouble
+[Lv.74] Looking For Trouble
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Kill 'Em Good
+[Lv.74] Kill 'Em Good
+
+Level 74
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Antares.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 Select one of:
-<color=00ff00>Dominance Gold Ring(PhyAtk +34)</color>
-<color=00ff00>Dominance Indigo Ring(MagAtk +28))</color>
+<color=00ff00>Dornamance Gold Ring(PhyAtk +34)</color>
+<color=00ff00>Dornamance Indigo Ring(MagAtk +28))</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 
@@ -836,6 +853,8 @@ This desert dries up everything in it, except for the
 Pitborn, anyway. What anything even generally close to
 human is doing here is beyond me. Totally f8cked up, is
 what it is.
+
+Level 74
 }
 
 code 99
@@ -948,12 +967,12 @@ Choose your reward.
 
 code 20001
 {
-Dominance Gold Ring (PhyAtk +34)
+Dornamance Gold Ring (PhyAtk +34)
 }
 
 code 20002
 {
-Dominance Indigo Ring (MagAtk +28)
+Dornamance Indigo Ring (MagAtk +28)
 }
 
 </cate>
@@ -961,7 +980,7 @@ Dominance Indigo Ring (MagAtk +28)
 <cate> 870
 code 1
 {
-[Lv 54] A Dream
+[Lv.54] A Dream
 }
 
 code 13
@@ -971,6 +990,8 @@ code 13
 Dream requests, pah! This guy's totally batsh*t.
 But hey, I kill, he pays, and that's the name of 
 the game.
+
+Level 54
 }
 
 </cate>
@@ -978,21 +999,24 @@ the game.
 <cate> 871
 code 11
 {
-Request of The White Lady
+[Lv.54] Request of The White Lady
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Dream
+[Lv.54] A Dream
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Request of The White Lady
+[Lv.54] Request of The White Lady
+
+Level 54
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Prauses.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 Select one of:
 <color=00ff00>Rhombus (Phy Atk +24)</color>
 <color=00ff00>Pyramid (Mag Atk +20)</color>
@@ -1011,6 +1035,8 @@ code 13
 Dream requests, pah! This guy's totally batsh*t.
 But hey, I kill, he pays, and that's the name of 
 the game.
+
+Level 54
 }
 
 code 99
@@ -1128,7 +1154,7 @@ Rhombus (Phys Atk + 24)
 <cate> 880
 code 1
 {
-[Lv 55] Ricardo's Request
+[Lv.55] Ricardo's Request
 }
 
 code 13
@@ -1137,7 +1163,9 @@ code 13
 
 So the legends of the old dragons are true.
 I've heard tell there are a few who yet live
-in Haran.  
+in Haran.
+
+Level 55
 }
 
 </cate>
@@ -1145,21 +1173,24 @@ in Haran.
 <cate> 881
 code 11
 {
-Before The Temple
+[Lv.55] Before The Temple
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Ricardo's Request
+[Lv.55] Ricardo's Request
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Before The Temple
+[Lv.55] Before The Temple
+
+Level 55
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Carcers.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Medial (Def +13)</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -1173,7 +1204,9 @@ code 13
 
 So the legends of the old dragons are true.
 I've heard tell there are a few who yet live
-in Haran.  
+in Haran.
+
+Level 55
 }
 
 code 99
@@ -1310,7 +1343,7 @@ Whatever.
 <cate> 890
 code 1
 {
-[Lv. 79] Evil Sees Far
+[Lv.79] Evil Sees Far
 }
 
 code 13
@@ -1322,6 +1355,8 @@ Badasses each and every one. I don't much
 like the idea of getting snatched right out of
 a teleport. That would totally suck. Can they
 really do that? Hope I never find out.
+
+Level 79
 }
 
 </cate>
@@ -1329,16 +1364,18 @@ really do that? Hope I never find out.
 <cate> 891
 code 11
 {
-Eye of the Beast
+[Lv.79] Eye of the Beast
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Evil Sees Far
+[Lv.79] Evil Sees Far
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Eye of the Beast
+[Lv.79] Eye of the Beast
+
+Level 79
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've acquired <COUNT1>/50 Eyes of Syph.</color>
@@ -1362,7 +1399,9 @@ Barbal wasn't kidding about those Syphs.
 Badasses each and every one. I don't much 
 like the idea of getting snatched right out of
 a teleport. That would totally suck. Can they
-really do that? Hope I never find out. 
+really do that? Hope I never find out.
+
+Level 79
 }
 
 code 99
@@ -1524,7 +1563,7 @@ those bloody eyes.
 <cate> 900
 code 1
 {
-[Lv 40] Legendary Wanderer
+[Lv.40] Legendary Wanderer
 }
 
 code 13
@@ -1539,7 +1578,9 @@ wait, and I got the respect of the guards. Now
 I can die content. 
 
 Next time I'm just going to have a beer and call
-it a night.  
+it a night.
+
+Level 40
 }
 
 </cate>
@@ -1547,21 +1588,24 @@ it a night.
 <cate> 901
 code 11
 {
-Adventure of Klovis
+[Lv.40] Adventure of Klovis
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Legendary Wanderer
+[Lv.40] Legendary Wanderer
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Adventure of Klovis
+[Lv.40] Adventure of Klovis
+
+Level 40
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Ishuma Fighters.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Glory Gold Necklace (Def +9)</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -1584,7 +1628,9 @@ wait, and I got the respect of the guards. Now
 I can die content. 
 
 Next time I'm just going to have a beer and call
-it a night.   
+it a night.
+
+Level 40
 }
 
 code 99
@@ -1721,7 +1767,7 @@ I guess you guys don't get paid much, do you?
 <cate> 910
 code 1
 {
-[Lv 73] Another Path from The Abyss
+[Lv.73] Another Path from The Abyss
 }
 
 code 13
@@ -1732,7 +1778,9 @@ What in the holy hell was I thinking when I took
 on that job? Gorraine wasn't joking around.
 These are some grotty gobblers out here.
 Maybe I should look into some better gear 
-before I do something that stupid again.  
+before I do something that stupid again.
+
+Level 73
 }
 
 </cate>
@@ -1740,21 +1788,24 @@ before I do something that stupid again.
 <cate> 911
 code 11
 {
-Power of the Ellipse
+[Lv.73] Power of the Ellipse
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Another Path from The Abyss
+[Lv.73] Another Path from The Abyss
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Power of the Ellipse
+[Lv.73] Power of the Ellipse
+
+Level 73
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Ellipses.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Silver Agate</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -1772,7 +1823,9 @@ What in the holy hell was I thinking when I took
 on that job? Gorraine wasn't joking around.
 These are some grotty gobblers out here.
 Maybe I should look into some better gear 
-before I do something that stupid again.  
+before I do something that stupid again.
+
+Level 73
 }
 
 code 99
@@ -1903,7 +1956,7 @@ Brave or stupid, my ass. At least I'm alive.
 <cate> 920
 code 1
 {
-[Lv 55] Historian
+[Lv.55] Historian
 }
 
 code 13
@@ -1926,7 +1979,9 @@ Well, she's got her skins now. Even though it
 was a royal pain getting them and bringing them 
 back, I guess she's right. It can't be bad to
 leave behind some record of our existence. As
-long as I'm in it, of course.  
+long as I'm in it, of course.
+
+Level 55
 }
 
 </cate>
@@ -1934,22 +1989,25 @@ long as I'm in it, of course.
 <cate> 921
 code 11
 {
-Guinness's Test
+[Lv.55] Guinness's Test
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Historian
+[Lv.55] Historian
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Guinness's Test
+[Lv.55] Guinness's Test
+
+Level 55
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Clays.</color>
 <color=fdb602>You've killed <COUNT2>/50 Captain Rock Pressures.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Copper Agate</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -1970,6 +2028,8 @@ code 13
 
 I passed that little bitch's test. Now maybe I can
 make some damn money off her.
+
+Level 55
 }
 
 code 99
@@ -2106,21 +2166,24 @@ Which is?
 <cate> 922
 code 11
 {
-Guinness's Request
+[Lv.55] Guinness's Request
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Historian
+[Lv.55] Historian
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Guinness's Request
+[Lv.55] Guinness's Request
+
+Level 55
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Assam.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 <color=00ff00>Copper Agate</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -2145,8 +2208,9 @@ make some damn money off her.
 I sure hope these sheepskins are worth the 
 trouble. I don't understand half of what this 
 weird lady says, and it's a long damn way from 
-here to Crespo.  
+here to Crespo.
 
+Level 55
 }
 
 code 99
@@ -2218,21 +2282,24 @@ You're a crack up, that's for sure... Whatever!
 <cate> 923
 code 11
 {
-The Return
+[Lv.55] The Return
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Historian
+[Lv.55] Historian
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Return
+[Lv.55] The Return
+
+Level 55
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Guiness.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 <color=00ff00>Copper Agate</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -2260,7 +2327,9 @@ Well, she's got her skins now. Even though it
 was a royal pain getting them and bringing them 
 back, I guess she's right. It can't be bad to
 leave behind some record of our existence. As
-long as I'm in it, of course.  
+long as I'm in it, of course.
+
+Level 55
 }
 
 code 99
@@ -2379,7 +2448,7 @@ Ahem... There was some matter of a reward?
 <cate> 930
 code 1
 {
-[Lv 65] Return to Darkness
+[Lv.65] Return to Darkness
 }
 
 code 13
@@ -2400,6 +2469,8 @@ who traffic with the worship of Abaddon.
 
 Still, what does it matter? They reward well enough. It's
 all the same to me. I'll just hold my nose.
+
+Level 65
 }
 
 </cate>
@@ -2407,21 +2478,24 @@ all the same to me. I'll just hold my nose.
 <cate> 931
 code 11
 {
-Cooper's Request
+[Lv.65] Cooper's Request
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Return to Darkness
+[Lv.65] Return to Darkness
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Cooper's Request
+[Lv.65] Cooper's Request
+
+Level 65
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Korigers.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Experience</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -2443,6 +2517,7 @@ gleam in his eye and, what's that awful scent
 he's wearing? Well, I did his little test. Now 
 maybe I'll find out what he's all about.
 
+Level 65
 }
 
 code 99
@@ -2546,21 +2621,24 @@ I was born ready, freak. Hmm?
 <cate> 932
 code 11
 {
-The Dark Blessing
+[Lv.65] The Dark Blessing
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Return to Darkness
+[Lv.65] Return to Darkness
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Dark Blessing
+[Lv.65] The Dark Blessing
+
+Level 65
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Aaron.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>25,000 DIL</color>
 <color=00ff00>Experience</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -2591,6 +2669,8 @@ who traffic with the worship of Abaddon.
 
 Still, what does it matter? They reward well enough. It's
 all the same to me. I'll just hold my nose.
+
+Level 65
 }
 
 code 99
@@ -2695,7 +2775,7 @@ cheering for that?
 <cate> 940
 code 1
 {
-Defending Ares
+[Lv.2] Defending Ares
 }
 
 code 13
@@ -2715,6 +2795,8 @@ I have to kill some spiders.
 North Ares is full of Pitborn menace. It's time
 to soak the soil with the blood of these unholy
 sons of bitches.
+
+Level 2
 }
 
 </cate>
@@ -2722,16 +2804,16 @@ sons of bitches.
 <cate> 941
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 It is well known that Ares is filled with Pitborn.
@@ -2742,6 +2824,8 @@ possible to defend Braiken.
 Not everyone will qualify. There is a simple qualifying test.
 
 Kill <color=fdb602>10 spider larvae</color> that roam outside the castle walls.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 spider larvae.</color>
@@ -2757,6 +2841,8 @@ code 13
 
 I've got to kill some spider larvae to prove my
 worth. So be it.
+
+Level 2
 }
 
 code 99
@@ -2910,21 +2996,23 @@ Uh... thanks?
 <cate> 942
 code 11
 {
-Wiping out Spiders
+[Lv.5] Wiping out Spiders
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Wiping Out Spiders
+[Lv.5] Wiping Out Spiders
 
 <color=c1c1ff><font=4>Details</color></font>
 Killing the creatures around Braiken is fun and bloody too.
 
 Kill <color=fdb602>10 Spiders</color>. 
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Spiders.</color>
@@ -2943,8 +3031,9 @@ worth. So be it.
 <color=c1c1ff>Wiping Out Spiders</color>
 
 The qualifying exam was no sweat. Now
-I have to kill some spiders. 
+I have to kill some spiders.
 
+Level 5
 }
 
 code 99
@@ -3131,16 +3220,16 @@ Whatever you say, lady.
 <cate> 943
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet your
@@ -3149,6 +3238,8 @@ go after bigger game and kill the Pitborn in North Ares.
 Find Adrian there and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3178,6 +3269,8 @@ I have to kill some spiders.
 North Ares is full of Pitborn menace. it's time
 to soak the soil with the blood of these unholy
 sons of bitches.
+
+Level 5
 }
 
 code 99
@@ -3298,16 +3391,16 @@ Curse Mastery
 <cate> 944
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet your
@@ -3316,6 +3409,8 @@ go after bigger game and kill the Pitborn in North Ares.
 Find Adrian there and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> at <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3345,6 +3440,8 @@ I have to kill some spiders.
 North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
+
+Level 5
 }
 
 code 99
@@ -3467,7 +3564,7 @@ Curse Mastery
 <cate> 950
 code 1
 {
-Defending Morte
+[Lv.5] Defending Morte
 }
 
 code 13
@@ -3485,6 +3582,8 @@ around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 </cate>
@@ -3492,16 +3591,16 @@ Kill the Pitborn scum in North Morte.
 <cate> 951
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -3513,6 +3612,8 @@ Not everyone has what it takes to be a warrior. The
 qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
@@ -3527,6 +3628,8 @@ code 13
 
 I've got to kill some blaveruses to prove my
 worth.
+
+Level 2
 }
 
 code 99
@@ -3682,19 +3785,21 @@ Cripes. Can you be a little more weird?
 <cate> 952
 code 11
 {
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb602>10 mofas</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 mofas.</color>
@@ -3715,6 +3820,7 @@ I passed the qualifying exam no sweat.
 Now I've got to kill a bunch of those winged mofas flying
 around the countryside.
 
+Level 5
 }
 
 code 99
@@ -3892,16 +3998,16 @@ Galbaria
 <cate> 953
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service by killing
@@ -3911,6 +4017,8 @@ to North Morte and speak to Julian. He'll take you through
 the next round of training.
 
 Visit <color=fdb602>Julian</color> at <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3938,6 +4046,8 @@ around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 code 99
@@ -4054,16 +4164,16 @@ Curse Mastery
 <cate> 954
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service by killing
@@ -4073,6 +4183,8 @@ to North Morte and speak to Julian. He'll take you through
 the next round of training.
 
 Visit <color=fdb602>Julian</color> at <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -4100,6 +4212,8 @@ around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 code 99
@@ -4213,7 +4327,7 @@ Curse Mastery
 <cate> 9000
 code 1
 {
-Festival of Heroes
+[Lv.1] Festival of Heroes
 }
 
 code 13
@@ -4224,6 +4338,8 @@ I had a hell of a good time knocking the snot
 out of Trieste knows how many gnarly little 
 bastards to collect those silly tablets. I sure
 hope I win!
+
+Level 1
 }
 
 </cate>
@@ -4231,16 +4347,16 @@ hope I win!
 <cate> 9001
 code 11
 {
-Sealed Letters
+[Lv.1] Sealed Letters
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Festival of Heroes
+[Lv.1] Festival of Heroes
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Sealed Letters
+[Lv.1] Sealed Letters
 
 <color=c1c1ff><font=4>Details</color></font>
 The Festival of Heroes is dedicated to all who have died in
@@ -4257,6 +4373,8 @@ Keep the tablets with these letters
 will rate</color> <color=00ff00>the users</color> <color=00ff00>with the number of sets and give away
 various rewards.)</color>
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -4272,6 +4390,8 @@ I had a hell of a good time knocking the snot
 out of Trieste knows how many gnarly little 
 bastards to collect those silly tablets. I sure
 hope I win!
+
+Level 1
 }
 
 code 10000
@@ -4344,7 +4464,7 @@ We now conclude The Festival of Heroes.
 <cate> 9010
 code 1
 {
-Festival of Heroes
+[Lv.1] Festival of Heroes
 }
 
 code 13
@@ -4355,6 +4475,8 @@ I had a hell of a good time knocking the snot
 out of Trieste knows how many gnarly little 
 bastards to collect those silly tablets. I sure
 hope I win!
+
+Level 1
 }
 
 </cate>
@@ -4362,16 +4484,16 @@ hope I win!
 <cate> 9011
 code 11
 {
-Sealed Letters
+[Lv.1] Sealed Letters
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Festival of Heroes
+[Lv.1] Festival of Heroes
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Sealed Letters
+[Lv.1] Sealed Letters
 
 <color=c1c1ff><font=4>Details</color></font>
 The Festival of Heroes is dedicated to all who have died in
@@ -4388,6 +4510,8 @@ Keep the tablets with these letters
 will rate</color> <color=00ff00>the users</color> <color=00ff00>with the number of sets and give away
 various rewards.)</color>
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -4403,6 +4527,8 @@ I had a hell of a good time knocking the snot
 out of Trieste knows how many gnarly little 
 bastards to collect those silly tablets. I sure
 hope I win!
+
+Level 1
 }
 
 code 10000

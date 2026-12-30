@@ -1,7 +1,7 @@
 <cate> 1200
 code 1
 {
-Jericho's Booze (Lv 28)
+[Lv.28] Jericho's Booze
 }
 
 code 13
@@ -15,6 +15,8 @@ Tastes like old barn scrapings, but kicks like a crazed lizard
 lord. But just so I don't forget, the hangover nearly killed
 me. I think I'll leave the ale to the old coot. No wonder the
 wife prefers the wine.
+
+Level 28
 }
 
 </cate>
@@ -22,16 +24,16 @@ wife prefers the wine.
 <cate> 1201
 code 11
 {
-Liver Brews Best
+[Lv.28] Liver Brews Best
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Jerichos Booze
+[Lv.28] Jerichos Booze
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Liver Brews Best
+[Lv.28] Liver Brews Best
 
 <color=c1c1ff><font=4>Details</color></font>
 Jericho has asked you to go get some Heliom livers so he
@@ -40,10 +42,13 @@ can brew you some top-notch hootch.
 Go north through <color=fdb602> Denebe</color> to get to <color=fdb602>Requies Beach</color>. Kill <color=fdb602>50</color>
 <color=fdb602>Heiloms</color> and return to <color=fdb602>Jericho</color>.
 
+Level 28
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Heiloms.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>5,000 DIL</color>
 <color=00ff00>Exp.</color>
 }
 
@@ -58,7 +63,9 @@ get from Heliom liver ale. Tastes like old barn
 scrapings, but kicks like a crazed lizard lord. 
 But just so I don't forget, the hangover nearly
 killed me. I think I'll leave the ale to the old coot. 
-No wonder the wife prefers the wine. 
+No wonder the wife prefers the wine.
+
+Level 28
 }
 
 code 99
@@ -186,7 +193,7 @@ Alrighty, then.
 <cate> 1210
 code 1
 {
-Blood-brewed Wine (Lv 30)
+[Lv.30] Blood-brewed Wine
 }
 
 code 13
@@ -197,6 +204,8 @@ You never know what you're going to find in
 the world outside the castle. People are really
 weird, and this couple really lives in a world
 of their own. I guess I'm glad I'm not married.
+
+Level 30
 }
 
 </cate>
@@ -204,16 +213,16 @@ of their own. I guess I'm glad I'm not married.
 <cate> 1211
 code 11
 {
-Sylvan's Blood
+[Lv.30] Sylvan's Blood
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Blood-brewed Wine
+[Lv.30] Blood-brewed Wine
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Sylvan's Blood
+[Lv.30] Sylvan's Blood
 
 <color=c1c1ff><font=4>Details</color></font>
 Agatha likes wine made from Sylvan blood.
@@ -221,10 +230,13 @@ Agatha likes wine made from Sylvan blood.
 <color=fdb602>Hunt 50 Sylvans in Requies Beach</color> and come back to
 Agatha.
 
+Level 30
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/50 Sylvan's blood.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>5,000 DIL</color>
 <color=00ff00>Exp.</color>
 }
 
@@ -235,6 +247,8 @@ code 13
 Man, these people piss me off. I did everything everyone
 asked and I still don't have a goddamn drop of booze to
 show for it.
+
+Level 30
 }
 
 code 99
@@ -370,7 +384,7 @@ Yeah. Right.
 <cate> 1220
 code 1
 {
-Lukas (Lv 32)
+[Lv.32] Lukas
 }
 
 code 13
@@ -385,6 +399,8 @@ Hope it helps that poor son of a bitch out.
 That sonic attack the Echidna uses really scrambled my
 brains for a bit there. It was like getting a fist on the
 inside of your skull.
+
+Level 32
 }
 
 </cate>
@@ -392,16 +408,16 @@ inside of your skull.
 <cate> 1221
 code 11
 {
-Nihilis
+[Lv.32] Nihilis
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Lukas
+[Lv.32] Lukas
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Nihilis
+[Lv.32] Nihilis
 
 <color=c1c1ff><font=4>Details</color></font>
 Lukas is worried that the Nihilises are going to get
@@ -409,10 +425,13 @@ together and ambush him at night.
 
 Kill <color=fdb602>100 Nihilises</color> and come back to Lukas.
 
+Level 32
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Nihilises.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>5,000 DIL</color>
 <color=00ff00>Exp.</color>
 }
 
@@ -421,7 +440,9 @@ code 13
 <color=c1c1ff><font=4>Nihilis</color></font>
 
 Well, I killed a hundred of those f8cking Nihilis.
-Hope it helps that poor son of a bitch out.  
+Hope it helps that poor son of a bitch out.
+
+Level 32
 }
 
 code 99
@@ -532,26 +553,29 @@ Now what?
 <cate> 1222
 code 11
 {
-Cry of the Echidna
+[Lv.32] Cry of the Echidna
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Lukas
+[Lv.32] Lukas
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Cry of the Echidna
+[Lv.32] Cry of the Echidna
 
 <color=c1c1ff><font=4>Details</color></font>
 Screeching Echidnas keep Lukas awake all night.  
 
 Kill <color=fdb602>100 Echidnas</color> and come back to Lukas.
 
+Level 32
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Echidnas.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>5,000 DIL</color>
 <color=00ff00>Exp.</color>
 }
 
@@ -567,6 +591,8 @@ helps that poor son of a bitch out.
 That sonic attack the Echidna uses really scrambled my
 brains for a bit there. It was like a fist punching the inside
 of your skull.
+
+Level 32
 }
 
 code 99
@@ -657,7 +683,7 @@ No sweat, Lukas.
 <cate> 1230
 code 1
 {
-Bingo's Nose(Lv 36)
+[Lv.36] Bingo's Nose
 }
 
 code 13
@@ -666,7 +692,9 @@ code 13
 
 What a loser, the poor bastard. I wonder what 
 keeps a guy like him going? Maybe he just likes
-to complain. Who knows? Who cares? 
+to complain. Who knows? Who cares?
+
+Level 36
 }
 
 </cate>
@@ -674,21 +702,23 @@ to complain. Who knows? Who cares?
 <cate> 1231
 code 11
 {
-Allergies
+[Lv.36] Allergies
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Bingo's Nose
+[Lv.36] Bingo's Nose
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Allergies
+[Lv.36] Allergies
 
 <color=c1c1ff><font=4>Details</color></font>
 Bingos allergic to Asrons.  
 
 Kill <color=fdb602>100 Asrons</color> and return to Bingo.
+
+Level 36
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Asrons.</color>
@@ -703,7 +733,9 @@ code 13
 
 What a loser, the poor bastard. I wonder what 
 keeps a guy like him going? Maybe he just likes
-to complain. Who knows? Who cares? 
+to complain. Who knows? Who cares?
+
+Level 36
 }
 
 code 99
@@ -821,7 +853,7 @@ Funny. You really can't catch a break, can you?
 <cate> 1240
 code 1
 {
-[Lv 100] Lord of Avalon
+[Lv.100] Lord of Avalon
 }
 
 code 13
@@ -856,6 +888,8 @@ island.
 
 What can I say? Enter the dragon. Exit the dragon. I
 totally own them.
+
+Level 100
 }
 
 </cate>
@@ -863,16 +897,16 @@ totally own them.
 <cate> 1241
 code 11
 {
-Ancient Archive
+[Lv.100] Ancient Archive
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Lord of Avalon
+[Lv.100] Lord of Avalon
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Ancient Archive
+[Lv.100] Ancient Archive
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Molokai</color> has found an ancient archive. It can't be read
@@ -880,10 +914,13 @@ completely yet.
 
 Kill <color=fdb602>50 Gielogun Lords</color> and return to <color=fdb602>Molokai</color>.
 
+Level 100
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Gielogun Lords.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 }
 
 code 13
@@ -894,6 +931,7 @@ The Gielogun Lords are all that remains of whatever
 forsaken race once dwelt here.
 Somehow killing a bunch of them is going to prove useful.
 
+Level 100
 }
 
 code 99
@@ -1119,16 +1157,16 @@ No sh*t. It actually works.
 <cate> 1242
 code 11
 {
-Guardians
+[Lv.100] Guardians
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Lord of Avalon
+[Lv.100] Lord of Avalon
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Guardians
+[Lv.100] Guardians
 
 <color=c1c1ff><font=4>Details</color></font>
 The book revealed other monsters you need to kill.
@@ -1142,12 +1180,15 @@ monsters in the East, West, and South.
 Kill <color=fdb602>50 each of Flow, Desayer, and Aeries</color>. Then, return to
 Molokai.
 
+Level 100
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Flows</color>
 <color=fdb601>You've killed <COUNT2>/50 Desayers</color>
 <color=fdb602>You've killed <COUNT3>/50 Aerieses.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 }
 
 code 13
@@ -1163,6 +1204,8 @@ Somehow killing a bunch of them is going to prove useful.
 I don't know what the Abyss gets into people, but this
 blood-soaked book is disgusting. I hope it proves to be
 worth all this killing.
+
+Level 100
 }
 
 code 99
@@ -1317,16 +1360,16 @@ Here's the bloody book... so to speak.
 <cate> 1243
 code 11
 {
-Thuban
+[Lv.100] Thuban
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Lord of Avalon
+[Lv.100] Lord of Avalon
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Thuban
+[Lv.100] Thuban
 
 <color=c1c1ff><font=4>Details</color></font>
 The book revealed the location of Thuban. He can be
@@ -1334,10 +1377,13 @@ found <color=fdb602>on a</color> <color=fdb602>small penninsula</color> southwes
 
 Go speak to<color=fdb602>Thuban</color> and return to <color=fdb602>Molokai</color>.
 
+Level 100
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Thuban.</color>
 
 <color=c1c2ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -1360,6 +1406,8 @@ Thuban sure got f8cked over by Azazel.
 I thought he was going to eat my sorry ass for a second
 there. But f8ck, the thing only has a head and a neck.
 Wheres the food gonna go?
+
+Level 100
 }
 
 code 99
@@ -1519,16 +1567,16 @@ How do I get to Favnil?
 <cate> 1244
 code 11
 {
-Servant of Azazel
+[Lv.100] Servant of Azazel
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Lord of Avalon
+[Lv.100] Lord of Avalon
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Servant of Azazel
+[Lv.100] Servant of Azazel
 
 <color=c1c1ff><font=4>Details</color></font>
 The book has revealed a transportation spell that will send
@@ -1536,14 +1584,17 @@ you to the lair of <color=fdb602>Favnil</color>
 
 Kill <color=fdb602>Favnil </color>and return to <color=fdb602>Molokai</color>.
 
+Level 100
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Favnil.</color>
 
 <color=c1c2ff><font=4>Rewards</color></font>
+<color=00ff00>200,000 DIL</color>
 Select one of:
 <color=00ff00>Attack Cube (Ice Atk +%5)</color>
 <color=00ff01>Attack Bead (Fire Atk +%5)</color>
-<color=00ff00>Attack Spear (Lightning Atk +%5)</color>
+<color=00ff00>Attack Sphere (Lightning Atk +%5)</color>
 <color=00ff01>Attack Skull (Poison Atk +%5)</color>
 <color=00ff00>Attack Crystal (Curse Atk +%5) </color>
 }
@@ -1573,6 +1624,8 @@ Wheres the food gonna go?
 
 What can I say? Enter the dragon. Exit the dragon. I
 totally own them.
+
+Level 100
 }
 
 code 99
@@ -1714,7 +1767,7 @@ Attack Bead
 
 code 20003
 {
-Attack Spear
+Attack Sphere
 }
 
 code 20004
@@ -1732,7 +1785,7 @@ Attack Crystal
 <cate> 1260
 code 1
 {
-Entering the Lava Bed
+[Lv.1] Entering the Lava Bed
 }
 
 </cate>
@@ -1740,7 +1793,7 @@ Entering the Lava Bed
 <cate> 1261
 code 11
 {
-Entering the Lava Bed
+[Lv.1] Entering the Lava Bed
 }
 
 code 10000
@@ -1782,7 +1835,7 @@ the evil will still be waiting.
 <cate> 1280
 code 1
 {
-Retreat from the Lava Bed
+[Lv.1] Retreat from the Lava Bed
 }
 
 </cate>

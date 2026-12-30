@@ -1,7 +1,7 @@
 <cate> 1450
 code 1
 {
-[Lv 65] The Riot
+[Lv.65] The Riot
 }
 
 code 13
@@ -396,7 +396,7 @@ Ass, I know. Don't be a dumbsh*t next time.
 <cate> 1460
 code 1
 {
-[Lv 75] Ralph's Request
+[Lv.75] Ralph's Request
 }
 
 code 13
@@ -1027,7 +1027,7 @@ Not a chance. Bon apetit. I'm out of here.
 <cate> 1470
 code 1
 {
-[Lv 85] Wright Guard
+[Lv.85] Wright Guard
 }
 
 code 13

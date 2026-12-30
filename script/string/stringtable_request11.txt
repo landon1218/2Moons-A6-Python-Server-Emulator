@@ -1,7 +1,7 @@
 <cate> 1450
 code 1
 {
-[Lv 65] The Riot
+[Lv.65] The Riot
 }
 
 code 13
@@ -346,7 +346,7 @@ No sweat, chief.
 <cate> 1460
 code 1
 {
-[Lv 75] Ralph's Request
+[Lv.75] Ralph's Request
 }
 
 code 13
@@ -845,7 +845,7 @@ Here it is. Have a good one.
 <cate> 1470
 code 1
 {
-[Lv 85] A Guard that Writes Novels
+[Lv.85] A Guard that Writes Novels
 }
 
 code 13

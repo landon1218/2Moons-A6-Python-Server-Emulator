@@ -1,7 +1,7 @@
 <cate> 565
 code 1
 {
-[Lv 60] A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 }
 
 code 13
@@ -30,7 +30,7 @@ I guess this is what heroes do.
 <cate> 566
 code 1
 {
-[Lv 60] A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 }
 
 code 13
@@ -52,6 +52,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -59,7 +61,7 @@ I guess this is what heroes do.
 <cate> 567
 code 1
 {
-[Lv 60] A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 }
 
 code 13
@@ -81,6 +83,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -88,7 +92,7 @@ I guess this is what heroes do.
 <cate> 568
 code 1
 {
-[Lv 60] A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 }
 
 code 13
@@ -110,6 +114,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -117,7 +123,7 @@ I guess this is what heroes do.
 <cate> 569
 code 1
 {
-[Lv 60] A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 }
 
 code 13
@@ -139,6 +145,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -146,7 +154,7 @@ I guess this is what heroes do.
 <cate> 575
 code 1
 {
-[Lv 60] A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 }
 
 code 13
@@ -175,7 +183,7 @@ I guess this is what heroes do.
 <cate> 576
 code 1
 {
-[Lv 60] A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 }
 
 code 13
@@ -197,6 +205,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -204,7 +214,7 @@ I guess this is what heroes do.
 <cate> 577
 code 1
 {
-[Lv 60] A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 }
 
 code 13
@@ -226,6 +236,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -233,7 +245,7 @@ I guess this is what heroes do.
 <cate> 578
 code 1
 {
-[Lv 60] A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 }
 
 code 13
@@ -255,6 +267,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -262,7 +276,7 @@ I guess this is what heroes do.
 <cate> 579
 code 1
 {
-[Lv 60] A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 }
 
 code 13
@@ -284,6 +298,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -291,7 +307,7 @@ I guess this is what heroes do.
 <cate> 580
 code 1
 {
-[Lv 60] A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 }
 
 code 13
@@ -313,6 +329,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -320,16 +338,16 @@ I guess this is what heroes do.
 <cate> 581
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only those
@@ -343,10 +361,13 @@ journey's end.
 Kill <color=fdb602>Mevshuta</color>, the Beast of Lies, in the <color=fdb602>second </color> <color=fdb602>level of
 Castor Cave</color>, and return to <color=fdb602>Delkador</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Mevshuta.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Helm of the Firmament (Helion Deva)</color>
 <color=00ff00>Aloken: Cosmos Deva Helmet</color>
 <color=00ff00>Dragon Knight: Sizen Helmet</color>
@@ -371,6 +392,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -579,16 +602,16 @@ As you say. Thank you.
 <cate> 582
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only 
@@ -602,10 +625,13 @@ at journey's end.
 Kill <color=fdb602>Mevshuta</color>, the Beast of Lies, in the <color=fdb602>second </color>
 <color=fdb602>level of Castor Cave</color>, and return to <color=fdb602>Delkador</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Mevshuta.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Helm of the Firmament (Cun Deva)</color>
 }
 
@@ -628,6 +654,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -843,16 +871,16 @@ As you say. Thank you.
 <cate> 583
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only 
@@ -866,10 +894,13 @@ at journey's end.
 Kill <color=fdb602>Mevshuta</color>, the Beast of Lies, in the <color=fdb602>second </color>
 <color=fdb602>level of Castor Cave</color>, and return to <color=fdb602>Delkador</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Mevshuta.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Helm of the Firmament (Sieze Deva)</color>
 <color=00ff00>Black Wizard: Ekun Helmet</color>
 }
@@ -893,6 +924,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -1105,16 +1138,16 @@ As you say. Thank you.
 <cate> 584
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only 
@@ -1128,10 +1161,13 @@ at journey's end.
 Kill <color=fdb602>Mevshuta</color>, the Beast of Lies, in the <color=fdb602>second </color>
 <color=fdb602>level of CastorCave</color>, and return to <color=fdb602>Delkador</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Mevshuta.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Helm of the Firmament(Vanzer Deva)</color>
 <color=00ff00>Concerra: Geophile Helmet</color>
 }
@@ -1155,6 +1191,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -1363,16 +1401,16 @@ As you say. Thank you.
 <cate> 585
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Loa
+[Lv.60] A Great Evil - Loa
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only those
@@ -1387,10 +1425,13 @@ Kill <color=fdb602>Mevshuta</color>, the Beast of Lies, in the <color=fdb602>sec
 <color=fdb602>Castor</color>
 <color=fdb602>Cave</color>, and return to <color=fdb602>Delkador</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Mevshuta.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Helmet of Firmament (Nunvice Deva)</color>
 <color=00ff00>Segeuriper: Anis Helmet</color>
 }
@@ -1414,6 +1455,8 @@ you have beheld Mevshuta.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -1626,7 +1669,7 @@ As you say.
 <cate> 590
 code 1
 {
-[Lv 60] A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 }
 
 code 13
@@ -1648,6 +1691,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 </cate>
@@ -1655,16 +1700,16 @@ I guess this is what heroes do.
 <cate> 591
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only those
@@ -1679,10 +1724,13 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 <color=fdb602>Norak </color>
 <color=fdb602>Cave</color>, and return to <color=fdb602>Berks</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Davich.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Helm of the Firmament (Juto Deva)</color>
 <color=00ff00>Aloken: Chaos Deva Helmet</color>
 <color=00ff00>Dragon Knight: Sizen Helmet</color>
@@ -1707,6 +1755,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -1918,16 +1968,16 @@ As you say. Thank you.
 <cate> 592
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only those
@@ -1942,10 +1992,13 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 <color=fdb602>Norak</color>
 <color=fdb602>Cave</color>, and return to <color=fdb602>Berks</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Davich.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Helm of the Firmament (Terra Deva)</color>
 }
 
@@ -1968,6 +2021,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -2180,16 +2235,16 @@ As you say. Thank you.
 <cate> 593
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only those
@@ -2204,10 +2259,13 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 <color=fdb602>Norak</color>
 <color=fdb602>Cave</color>, and return to <color=fdb602>Berks</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Davich.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Helm of the Firmament (Parka Deva)</color>
 <color=00ff00>Black Wizard: Ekun Helmet</color>
 }
@@ -2231,6 +2289,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -2442,16 +2502,16 @@ As you say. Thank you.
 <cate> 594
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only those
@@ -2466,10 +2526,13 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 <color=fdb602>Norak</color>
 <color=fdb602>Cave</color>, and return to <color=fdb602>Berks</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Davich.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Helm of the Firmament (Arc Deva)</color>
 <color=00ff00>Concerra: Geophile Helmet</color>
 }
@@ -2493,6 +2556,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -2704,16 +2769,16 @@ As you say. Thank you.
 <cate> 595
 code 11
 {
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Great Evil - Braiken
+[Lv.60] A Great Evil - Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bold Undertaking
+[Lv.60] A Bold Undertaking
 
 <color=c1c1ff><font=4>Details</color></font>
 The White Order has sent a dispatch that only those
@@ -2728,10 +2793,13 @@ Kill <color=fdb602>Davich</color>, the Demon of Terror, in the <color=fdb602>sec
 <color=fdb602>Norak</color>
 <color=fdb602>Cave</color>, and return to <color=fdb602>Berks</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Davich.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Helm of the Firmament (Seraphi Deva)</color>
 <color=00ff00>Segeuriper: Anis Helmet</color>
 }
@@ -2755,6 +2823,8 @@ you have beheld Davich.
 
 There just isn't any other f8cking way...
 I guess this is what heroes do.
+
+Level 60
 }
 
 code 99
@@ -2967,7 +3037,7 @@ As you say. Thank you.
 <cate> 600
 code 1
 {
-(Lv 5) Four Corners of Evil - Braiken (1)
+[Lv.5] Four Corners of Evil - Braiken (1)
 }
 
 code 13
@@ -2977,6 +3047,7 @@ code 13
 Some greater evil is guiding the monsters around Braiken.
 I've got to find this servant of Abaddon and kill it.
 
+Level 5
 }
 
 </cate>
@@ -2984,16 +3055,16 @@ I've got to find this servant of Abaddon and kill it.
 <cate> 601
 code 11
 {
-Blaverus King
+[Lv.5] Blaverus King
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Four Corners of Evil - Braiken (1)
+[Lv.5] Four Corners of Evil - Braiken (1)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Blaverus King
+[Lv.5] Blaverus King
 
 <color=c1c1ff><font=4>Details</color></font>
 The Blaverus King, minion of Abaddon, is fortifying Pitborn
@@ -3002,6 +3073,8 @@ Orpheus has sensed this new evil and told you that it
 hides somewhere in the northwest of Braiken.
 
 Destroy the, <color=fdb602>Blaverus King</color>, and return to <color=fdb602>Orpheus</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3014,6 +3087,8 @@ code 13
 {
 Some greater evil is guiding the monsters around Braiken.
 I've got to find this servant of Abaddon and kill it.
+
+Level 5
 }
 
 code 99
@@ -3118,7 +3193,7 @@ Uh, wonderful. I'll take that dil now.
 <cate> 610
 code 1
 {
-(Lv 10) Four Corners of Evil - Braiken (2)
+[Lv.10] Four Corners of Evil - Braiken (2)
 }
 
 code 13
@@ -3128,6 +3203,8 @@ code 13
 There's a Giant Mofa somewhere in the southwest that
 needs to be ripped wing from wing, and I'm just the
 badass to do it.
+
+Level 10
 }
 
 </cate>
@@ -3135,16 +3212,16 @@ badass to do it.
 <cate> 611
 code 11
 {
-Giant Mofa
+[Lv.10] Giant Mofa
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Four Corners of Evil - Braiken (2)
+[Lv.10] Four Corners of Evil - Braiken (2)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Giant Mofa
+[Lv.10] Giant Mofa
 
 <color=c1c1ff><font=4>Details</color></font>
 The Giant Mofa, minion of Abaddon, is fortifying Pitborn
@@ -3153,6 +3230,8 @@ this new evil and told you that it hides somewhere in the
 southwest of Braiken.
 
 Destroy the, <color=fdb602>Giant Mofa</color>, and return to <color=fdb602>Orpheus</color>.
+
+Level 10
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3169,6 +3248,7 @@ There's a Giant Mofa somewhere in the southwest that
 needs to be ripped wing from wing, and I'm just the
 badass to do it.
 
+Level 10
 }
 
 code 99
@@ -3271,7 +3351,7 @@ Just so you pay me right...
 <cate> 620
 code 1
 {
-(Lv 18) Four Corners of Evil - Braiken (3)
+[Lv.18] Four Corners of Evil - Braiken (3)
 }
 
 code 13
@@ -3281,6 +3361,8 @@ code 13
 There's a big centipede-looking son of a bitch
 camped out just northeast of here. I'll end its
 miserable life and collect the prize.
+
+Level 18
 }
 
 </cate>
@@ -3288,16 +3370,16 @@ miserable life and collect the prize.
 <cate> 621
 code 11
 {
-Langrama Boss
+[Lv.18] Langrama Boss
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Four Corners of Evil - Braiken (3)
+[Lv.18] Four Corners of Evil - Braiken (3)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Langrama Boss
+[Lv.18] Langrama Boss
 
 <color=c1c1ff><font=4>Details</color></font>
 The Langrama Boss, minion of Abaddon, is fortifying
@@ -3306,6 +3388,8 @@ Orpheus has sensed this new evil and told you that it
 hides somewhere in the northeast of Braiken.
 
 Destroy the, <color=fdb602>Langrama Boss</color>, and return to <color=fdb602>Orpheus</color>.
+
+Level 18
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3321,6 +3405,8 @@ code 13
 There's a big centipede-looking son of a bitch
 camped out just northeast of here. I'll end its
 miserable life and collect the prize.
+
+Level 18
 }
 
 code 99
@@ -3420,7 +3506,7 @@ Yes, I did. And I'd do it again. F8cking bugs.
 <cate> 630
 code 1
 {
-(Lv 23) Four Corners of Evil - Braiken (4)
+[Lv.23] Four Corners of Evil - Braiken (4)
 }
 
 code 13
@@ -3430,6 +3516,8 @@ code 13
 A big, half armadillo, half bull with a bad attitude
 is raising hell in the southeast. I'm going to cut
 off its horns and use them for a coat rack.
+
+Level 23
 }
 
 </cate>
@@ -3437,16 +3525,16 @@ off its horns and use them for a coat rack.
 <cate> 631
 code 11
 {
-Aramon Chief
+[Lv.23] Aramon Chief
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Four Corners of Evil - Braiken (4)
+[Lv.23] Four Corners of Evil - Braiken (4)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Aramon Chief
+[Lv.23] Aramon Chief
 
 <color=c1c1ff><font=4>Details</color></font>
 The Aramon Chief, minion of Abaddon, is fortifying Pitborn
@@ -3455,6 +3543,8 @@ Orpheus has sensed this new evil and told you that it
 hides somewhere in the southeast of Braiken.
 
 Destroy the, <color=fdb602>Aramon Chief</color>, and return to <color=fdb602>Orpheus</color>.
+
+Level 23
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3475,6 +3565,8 @@ code 13
 A big, half armadillo, half bull with a bad attitude
 is raising hell in the southeast. I'm going to cut
 off its horns and use them for a coat rack.
+
+Level 23
 }
 
 code 99
@@ -3575,7 +3667,7 @@ You're welcome... The end. Really.
 <cate> 640
 code 1
 {
-(Lv 5) Four Corners of Evil - Loa (1)
+[Lv.5] Four Corners of Evil - Loa (1)
 }
 
 code 13
@@ -3586,6 +3678,7 @@ There's a giant bug that needs to be cut to bits
 in the northwest of Loa. I love chopping bugs,
 so it's right up my alley.
 
+Level 5
 }
 
 </cate>
@@ -3593,16 +3686,16 @@ so it's right up my alley.
 <cate> 641
 code 11
 {
-Blaverus Queen
+[Lv.5] Blaverus Queen
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Four Corners of Evil - Loa (1)
+[Lv.5] Four Corners of Evil - Loa (1)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Blaverus Queen
+[Lv.5] Blaverus Queen
 
 <color=c1c1ff><font=4>Details</color></font>
 The Blaverus Queen, minion of Abaddon, is fortifying
@@ -3612,6 +3705,8 @@ Esteban has sensed this new evil and told you that it
 hides somewhere in the northwest of Loa.
 
 Destroy the, <color=fdb602>Blaverus Queen</color>, and return to <color=fdb602>Esteban</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3627,6 +3722,8 @@ code 13
 There's a giant bug that needs to be cut to bits
 in the northwest of Loa. I love chopping bugs,
 so it's right up my alley.
+
+Level 5
 }
 
 code 99
@@ -3716,7 +3813,7 @@ Uh... thanks, but you pay the least.
 <cate> 650
 code 1
 {
-(Lv 10) Four Corners of Evil - Loa (2)
+[Lv.10] Four Corners of Evil - Loa (2)
 }
 
 code 13
@@ -3726,6 +3823,8 @@ code 13
 There's a Giant Moth flapping around in the 
 southwest of Loa. Freaks people out, you know?
 Killer butterflies... heh. Guess I'm the mothball.
+
+Level 10
 }
 
 </cate>
@@ -3733,16 +3832,16 @@ Killer butterflies... heh. Guess I'm the mothball.
 <cate> 651
 code 11
 {
-Grand Mofa
+[Lv.10] Grand Mofa
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Four Corners of Evil - Loa (2)
+[Lv.10] Four Corners of Evil - Loa (2)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Grand Mofa
+[Lv.10] Grand Mofa
 
 <color=c1c1ff><font=4>Details</color></font>
 The Grand Mofa, minion of Abaddon, is fortifying Pitborn
@@ -3752,6 +3851,8 @@ Esteban has sensed this new evil and told you that it
 hides somewhere in the southwest of Loa.
 
 Destroy the <color=fdb602>Grand Mofa</color> and return to <color=fdb602>Esteban</color>.
+
+Level 10
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3767,6 +3868,8 @@ code 13
 There's a Giant Moth flapping around in the 
 southwest of Loa. Freaks people out, you know?
 Killer butterflies... heh. Guess I'm the mothball.
+
+Level 10
 }
 
 code 99
@@ -3863,7 +3966,7 @@ No more rhymes. Just pay me instead.
 <cate> 660
 code 1
 {
-(Lv 18) Four Corners of Evil - Loa (3)
+[Lv.18] Four Corners of Evil - Loa (3)
 }
 
 code 13
@@ -3873,6 +3976,8 @@ code 13
 Big surprise, I have to go kill a giant evil bug
 spawned in some dark abyss. Another day,
 another dil.
+
+Level 18
 }
 
 </cate>
@@ -3880,16 +3985,16 @@ another dil.
 <cate> 661
 code 11
 {
-Langrama Arch
+[Lv.18] Langrama Arch
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Four Corners of Evil - Loa (3)
+[Lv.18] Four Corners of Evil - Loa (3)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Langrama Arch
+[Lv.18] Langrama Arch
 
 <color=c1c1ff><font=4>Details</color></font>
 The Langrama Arch, minion of Abaddon, is fortifying
@@ -3898,6 +4003,8 @@ Esteban has sensed this new evil and told you that it
 hides somewhere in the northeast of Loa.
 
 Destroy the <color=fdb602>Langrama Arch</color> and return to <color=fdb602>Esteban</color>.
+
+Level 18
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3913,7 +4020,8 @@ code 13
 Big surprise, I have to go kill a giant evil bug
 spawned in some dark abyss. Another day,
 another dil.
-  
+
+Level 18
 }
 
 code 99
@@ -4016,7 +4124,7 @@ Sorrier words were ne'er penned.
 <cate> 670
 code 1
 {
-(Lv 23) Four Corners of Evil - Loa (4)
+[Lv.23] Four Corners of Evil - Loa (4)
 }
 
 code 13
@@ -4024,6 +4132,8 @@ code 13
 <color=c1c1ff>Aramon Lord</color>
 
 Killing's my business and business is good.
+
+Level 23
 }
 
 </cate>
@@ -4031,16 +4141,16 @@ Killing's my business and business is good.
 <cate> 671
 code 11
 {
-Aramon Lord
+[Lv.23] Aramon Lord
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Four Corners of Evil - Loa (4)
+[Lv.23] Four Corners of Evil - Loa (4)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Aramon Lord
+[Lv.23] Aramon Lord
 
 <color=c1c1ff><font=4>Details</color></font>
 The Aramon Lord, minion of Abaddon, is fortifying Pitborn
@@ -4049,6 +4159,8 @@ Esteban has sensed this new evil and told you that it
 hides somewhere in the southeast of Loa.
 
 Destroy the <color=fdb602>Aramon Lord</color> and return to <color=fdb602>Esteban</color>.
+
+Level 23
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -4067,6 +4179,8 @@ code 13
 <color=c1c1ff>Aramon Lord</color>
 
 Killing's my business and business is good.
+
+Level 23
 }
 
 code 99

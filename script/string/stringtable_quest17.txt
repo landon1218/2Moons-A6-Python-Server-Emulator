@@ -1,7 +1,7 @@
 <cate> 2100 #Guidance
 code 1 #Title
 {
-Guidance
+[Lv.1] Guidance
 }
 
 </cate>
@@ -9,7 +9,7 @@ Guidance
 <cate> 2101 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -417,7 +417,7 @@ Try looking on the map then. Now move along.
 <cate> 2102 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -828,7 +828,7 @@ now.
 <cate> 2103 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -1238,7 +1238,7 @@ paltry location magic.
 <cate> 2104 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -1648,7 +1648,7 @@ Don't bother me. Now move along.
 <cate> 2105 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -2052,7 +2052,7 @@ will say no more. Now move along.
 <cate> 2106 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -2460,7 +2460,7 @@ advice. Now go.
 <cate> 2110 #Induce to Issue
 code 1 #Title
 {
-Induce to Issue
+[Lv.1] Induce to Issue
 }
 
 </cate>
@@ -2468,7 +2468,7 @@ Induce to Issue
 <cate> 2111 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -2873,7 +2873,7 @@ move along.
 <cate> 2112 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -3279,7 +3279,7 @@ now.
 <cate> 2113 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -3683,7 +3683,7 @@ paltry location magic.
 <cate> 2114 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -4088,7 +4088,7 @@ move along.
 <cate> 2115 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -4489,7 +4489,7 @@ will say no more. Now move along.
 <cate> 2116 #Master's Advice
 code 11 #List
 {
-Master's Advice
+[Lv.1] Master's Advice
 }
 
 code 10000 #Default Dialogue
@@ -4892,7 +4892,7 @@ Pitborn horde4s. That is my only advice. Now go.
 <cate> 2120 #[Lv 5] Merchants of Braiken
 code 1 #Title
 {
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 }
 
 code 13 #Journal
@@ -4926,6 +4926,8 @@ gonna keep an eye out for good socket stones so I can
 have the coolest stuff.
 
 Go for the glow!
+
+Level 5
 }
 
 </cate>
@@ -4933,16 +4935,16 @@ Go for the glow!
 <cate> 2121 #Asking for Help
 code 11 #List
 {
-Asking for Help
+[Lv.5] Asking for Help
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Asking for Help
+[Lv.5] Asking for Help
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Holde is worried about Alice, who sells weapons for
@@ -4953,6 +4955,7 @@ He's very busy, so he asked you to go talk to her.
 Apparently he think's you're some kind of therapist or
 something. Who knows?
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Alice.</color>
@@ -4971,6 +4974,8 @@ knows?
 
 I just hope he doesn't ask me to do anything too hard.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -5080,16 +5085,16 @@ Another favor? What is it this time?
 <cate> 2122 #What Troubled Alice
 code 11 #List
 {
-What Troubled Alice
+[Lv.5] What Troubled Alice
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Alice
+[Lv.5] What Troubled Alice
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Alice quarreled with Luxy a while ago.
@@ -5097,12 +5102,13 @@ She wanted to apologize, but she couldn't quite overcome
 her embarrassment, so she's asking you to help her make
 up with Luxy.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Luxy.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -5122,6 +5128,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -5330,16 +5338,16 @@ Yeah, it's been real.
 <cate> 2123 #Axion the Blacksmith
 code 11 #List
 {
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Luxy that there is a way to make
@@ -5349,6 +5357,7 @@ upgrades, she told you to go talk to Axion.
 Axion the blacksmith is at the east of Braiken's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Axion.</color>
@@ -5380,6 +5389,8 @@ It would be really awesome to have fortified weapons and
 armor, but the risks are pretty high. I should be careful
 and do my best to reduce the risk if I decide to upgrade
 anything. <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -5584,22 +5595,23 @@ What do you mean by sockets?
 <cate> 2124 #Carmen the Alchemist
 code 11 #List
 {
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 After listening to Axion about item fortification, he told
 you to talk to Carmen the alchemist about socket
 upgrades.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Carmen.</color>
@@ -5640,6 +5652,8 @@ have the coolest stuff.
 
 Go for the glow!
 .
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -5852,7 +5866,7 @@ eh? Go see what he wants.
 <cate> 2125 #[Lv 5] Merchants of Braiken
 code 1 #Title
 {
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 }
 
 code 13 #Journal
@@ -5886,6 +5900,8 @@ gonna keep an eye out for good socket stones so I can
 have the coolest stuff.
 
 Go for the glow!
+
+Level 5
 }
 
 </cate>
@@ -5893,16 +5909,16 @@ Go for the glow!
 <cate> 2126 #Asking for Help
 code 11 #List
 {
-Asking for Help
+[Lv.5] Asking for Help
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Asking for Help
+[Lv.5] Asking for Help
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Holde is worried about Bella, who sells weapons for
@@ -5913,6 +5929,7 @@ He's very busy, so he asked you to go talk to her.
 Apparently he think's you're some kind of therapist or
 something. Who knows?
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Bella.</color>
@@ -5931,6 +5948,8 @@ knows?
 
 I just hope he doesn't ask me to do anything too hard.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -6040,16 +6059,16 @@ Another favor? What is it this time?
 <cate> 2127 #What Troubled Bella
 code 11 #List
 {
-What Troubled Bella
+[Lv.5] What Troubled Bella
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Bella
+[Lv.5] What Troubled Bella
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Bella quarreled with Alley a while ago.
@@ -6057,12 +6076,13 @@ She wanted to apologize, but she couldn't quite overcome
 her embarrassment, so she's asking you to help her make
 up with Alley.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Alley.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -6082,6 +6102,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -6304,16 +6326,16 @@ Yeah, it's been real.
 <cate> 2128 #Axion the Blacksmith
 code 11 #List
 {
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Alley that there is a way to make
@@ -6323,6 +6345,7 @@ upgrades, she told you to go talk to Axion.
 Axion the blacksmith is at the east of Braiken's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Axion.</color>
@@ -6354,6 +6377,8 @@ It would be really awesome to have fortified weapons and
 armor, but the risks are pretty high. I should be careful
 and do my best to reduce the risk if I decide to upgrade
 anything. <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -6558,22 +6583,23 @@ What do you mean by sockets?
 <cate> 2129 #Carmen the Alchemist
 code 11 #List
 {
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 After listening to Axion about item fortification, he told
 you to talk to Carmen the alchemist about socket
 upgrades.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Carmen.</color>
@@ -6614,6 +6640,8 @@ have the coolest stuff.
 
 Go for the glow!
 .
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -6826,7 +6854,7 @@ eh? Go see what he wants.
 <cate> 2130 #[Lv 5] Merchants of Braiken
 code 1 #Title
 {
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 }
 
 code 13 #Journal
@@ -6860,6 +6888,8 @@ gonna keep an eye out for good socket stones so I can
 have the coolest stuff.
 
 Go for the glow!
+
+Level 5
 }
 
 </cate>
@@ -6867,16 +6897,16 @@ Go for the glow!
 <cate> 2131 #Asking for Help
 code 11 #List
 {
-Asking for Help
+[Lv.5] Asking for Help
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Asking for Help
+[Lv.5] Asking for Help
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Holde is worried about Celestine, who sells weapons for
@@ -6887,6 +6917,7 @@ He's very busy, so he asked you to go talk to her.
 Apparently he think's you're some kind of therapist or
 something. Who knows?
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Celestene.</color>
@@ -6905,6 +6936,8 @@ knows?
 
 I just hope he doesn't ask me to do anything too hard.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -7016,16 +7049,16 @@ Another favor? What is it this time?
 <cate> 2132 #What Troubled Celestine
 code 11 #List
 {
-What Troubled Celestine
+[Lv.5] What Troubled Celestine
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Celestine
+[Lv.5] What Troubled Celestine
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Celestine quarreled with Dorothy a while ago. She wanted
@@ -7033,12 +7066,13 @@ to apologize, but she couldn't quite overcome her
 embarrassment, so she's asking you to help her make up
 with Dorothy.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Dorothy.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -7058,6 +7092,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -7268,16 +7304,16 @@ Yeah, it's been real.
 <cate> 2133 #Axion the Blacksmith
 code 11 #List
 {
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Dorothy that there is a way to make
@@ -7287,6 +7323,7 @@ upgrades, she told you to go talk to Axion.
 Axion the blacksmith is at the east of Braiken's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Axion.</color>
@@ -7318,6 +7355,8 @@ It would be really awesome to have fortified weapons and
 armor, but the risks are pretty high. I should be careful
 and do my best to reduce the risk if I decide to upgrade
 anything. <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -7522,22 +7561,23 @@ What do you mean by sockets?
 <cate> 2134 #Carmen the Alchemist
 code 11 #List
 {
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 After listening to Axion about item fortification, he told
 you to talk to Carmen the alchemist about socket
 upgrades.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Carmen.</color>
@@ -7578,6 +7618,8 @@ have the coolest stuff.
 
 Go for the glow!
 .
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -7790,7 +7832,7 @@ eh? Go see what he wants.
 <cate> 2135 #[Lv 5] Merchants of Braiken
 code 1 #Title
 {
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 }
 
 code 13 #Journal
@@ -7824,6 +7866,8 @@ gonna keep an eye out for good socket stones so I can
 have the coolest stuff.
 
 Go for the glow!
+
+Level 5
 }
 
 </cate>
@@ -7831,16 +7875,16 @@ Go for the glow!
 <cate> 2136 #Asking for Help
 code 11 #List
 {
-Asking for Help
+[Lv.5] Asking for Help
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Asking for Help
+[Lv.5] Asking for Help
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Holde is worried about Daisy, who sells weapons for
@@ -7851,6 +7895,7 @@ He's very busy, so he asked you to go talk to her.
 Apparently he think's you're some kind of therapist or
 something. Who knows?
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Daisy.</color>
@@ -7869,6 +7914,8 @@ knows?
 
 I just hope he doesn't ask me to do anything too hard.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -7981,16 +8028,16 @@ Another favor? What is it this time?
 <cate> 2137 #What Troubled Daisy
 code 11 #List
 {
-What Troubled Daisy
+[Lv.5] What Troubled Daisy
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Daisy
+[Lv.5] What Troubled Daisy
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Daisy quarreled with Nicole a while ago.
@@ -7998,12 +8045,13 @@ She wanted to apologize, but she couldn't quite overcome
 her embarrassment, so she's asking you to help her make
 up with Nicole.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Nicole.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -8023,6 +8071,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -8245,16 +8295,16 @@ Yeah, it's been real.
 <cate> 2138 #Axion the Blacksmith
 code 11 #List
 {
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Nicole that there is a way to make
@@ -8264,6 +8314,7 @@ upgrades, she told you to go talk to Axion.
 Axion the blacksmith is at the east of Braiken's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Axion.</color>
@@ -8295,6 +8346,8 @@ It would be really awesome to have fortified weapons and
 armor, but the risks are pretty high. I should be careful
 and do my best to reduce the risk if I decide to upgrade
 anything. <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -8499,22 +8552,23 @@ What do you mean by sockets?
 <cate> 2139 #Carmen the Alchemist
 code 11 #List
 {
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 After listening to Axion about item fortification, he told
 you to talk to Carmen the alchemist about socket
 upgrades.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Carmen.</color>
@@ -8555,6 +8609,8 @@ have the coolest stuff.
 
 Go for the glow!
 .
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -8767,7 +8823,7 @@ eh? Go see what he wants.
 <cate> 2140 #[Lv 5] Merchants of Braiken
 code 1 #Title
 {
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 }
 
 code 13 #Journal
@@ -8801,6 +8857,8 @@ gonna keep an eye out for good socket stones so I can
 have the coolest stuff.
 
 Go for the glow!
+
+Level 5
 }
 
 </cate>
@@ -8808,16 +8866,16 @@ Go for the glow!
 <cate> 2141 #Asking for Help
 code 11 #List
 {
-Asking for Help
+[Lv.5] Asking for Help
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Asking for Help
+[Lv.5] Asking for Help
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Holde is worried about Savinne, who sells weapons for
@@ -8828,6 +8886,7 @@ He's very busy, so he asked you to go talk to her.
 Apparently he think's you're some kind of therapist or
 something. Who knows?
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Sabine.</color>
@@ -8846,6 +8905,8 @@ knows?
 
 I just hope he doesn't ask me to do anything too hard.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -8960,16 +9021,16 @@ Another favor? What is it this time?
 <cate> 2142 #What Troubled Savinne
 code 11 #List
 {
-What Troubled Savinne
+[Lv.5] What Troubled Savinne
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Savinne
+[Lv.5] What Troubled Savinne
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Savinne quarreled with Beatrix a while ago. She wanted
@@ -8977,12 +9038,13 @@ to apologize, but she couldn't quite overcome her
 embarrassment, so she's asking you to help her make up
 with Beatrix.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Beatrix.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -9002,6 +9064,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -9211,16 +9275,16 @@ Yeah, it's been real.
 <cate> 2143 #Axion the Blacksmith
 code 11 #List
 {
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Beatrix that there is a way to make
@@ -9230,6 +9294,7 @@ upgrades, she told you to go talk to Axion.
 Axion the blacksmith is at the east of Braiken's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Axion.</color>
@@ -9261,6 +9326,8 @@ It would be really awesome to have fortified weapons and
 armor, but the risks are pretty high. I should be careful
 and do my best to reduce the risk if I decide to upgrade
 anything. <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -9465,22 +9532,23 @@ What do you mean by sockets?
 <cate> 2144 #Carmen the Alchemist
 code 11 #List
 {
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 After listening to Axion about item fortification, he told
 you to talk to Carmen the alchemist about socket
 upgrades.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Carmen.</color>
@@ -9521,6 +9589,8 @@ have the coolest stuff.
 
 Go for the glow!
 .
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -9733,7 +9803,7 @@ eh? Go see what he wants.
 <cate> 2145 #[Lv 5] Merchants of Braiken
 code 1 #Title
 {
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 }
 
 code 13 #Journal
@@ -9767,6 +9837,8 @@ gonna keep an eye out for good socket stones so I can
 have the coolest stuff.
 
 Go for the glow!
+
+Level 5
 }
 
 </cate>
@@ -9774,16 +9846,16 @@ Go for the glow!
 <cate> 2146 #Asking for Help
 code 11 #List
 {
-Asking for Help
+[Lv.5] Asking for Help
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Asking for Help
+[Lv.5] Asking for Help
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Holde is worried about Tatiana, who sells weapons for
@@ -9794,6 +9866,7 @@ He's very busy, so he asked you to go talk to her.
 Apparently he think's you're some kind of therapist or
 something. Who knows?
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Tatiana.</color>
@@ -9812,6 +9885,8 @@ knows?
 
 I just hope he doesn't ask me to do anything too hard.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -9924,16 +9999,16 @@ Another favor? What is it this time?
 <cate> 2147 #What Troubled Tatiana
 code 11 #List
 {
-What Troubled Tatiana
+[Lv.5] What Troubled Tatiana
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Tatiana
+[Lv.5] What Troubled Tatiana
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Tatiana quarreled with Naste a while ago. She wanted to
@@ -9941,12 +10016,13 @@ apologize, but she couldn't quite overcome her
 embarrassment, so she's asking you to help her make up
 with Naste.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Naste.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -9966,6 +10042,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -10191,16 +10269,16 @@ Yeah, it's been real.
 <cate> 2148 #Axion the Blacksmith
 code 11 #List
 {
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Axion the Blacksmith
+[Lv.5] Axion the Blacksmith
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Naste that there is a way to make
@@ -10210,6 +10288,7 @@ upgrades, she told you to go talk to Axion.
 Axion the blacksmith is at the east of Braiken's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Axion.</color>
@@ -10241,6 +10320,8 @@ It would be really awesome to have fortified weapons and
 armor, but the risks are pretty high. I should be careful
 and do my best to reduce the risk if I decide to upgrade
 anything. <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -10445,22 +10526,23 @@ What do you mean by sockets?
 <cate> 2149 #Carmen the Alchemist
 code 11 #List
 {
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Braiken
+[Lv.5] Merchants of Braiken
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Carmen the Alchemist
+[Lv.5] Carmen the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 After listening to Axion about item fortification, he told
 you to talk to Carmen the alchemist about socket
 upgrades.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Carmen.</color>
@@ -10501,6 +10583,8 @@ have the coolest stuff.
 
 Go for the glow!
 .
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -10713,7 +10797,7 @@ eh? Go see what he wants.
 <cate> 2150 #[Lv 5] Merchants of Loa
 code 1 #Title
 {
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 }
 
 code 13 #Journal
@@ -10744,6 +10828,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 </cate>
@@ -10751,16 +10837,16 @@ Holder dude. Pretty good deal!
 <cate> 2151 #Simple Errand
 code 11 #List
 {
-Simple Errand
+[Lv.5] Simple Errand
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Simple Errand
+[Lv.5] Simple Errand
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Pablos was recently asked to make weapons for Sonia,
@@ -10769,6 +10855,7 @@ due date.
 
 He wants let Sonia know what's going on.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Sonia.</color>
@@ -10785,6 +10872,8 @@ message. That sounds easy enough, so I'll go do it for
 him. Maybe he'll give me a special deal someday if I keep
 on his good side. You never know.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -10897,16 +10986,16 @@ When you say "small" favor, you mean what?
 <cate> 2152 #What Troubled Sonia
 code 11 #List
 {
-What Troubled Sonia
+[Lv.5] What Troubled Sonia
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Sonia
+[Lv.5] What Troubled Sonia
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Sonia quarreled with Hestia a while ago.
@@ -10914,12 +11003,13 @@ She would like to apologize first, but she is having
 difficulty getting the words out. She wants you to go to
 Hestia and tell her that Sonia would like to reconcile.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Hestia.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -10937,6 +11027,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -11155,16 +11247,16 @@ What do you mean... good tip?
 <cate> 2153 #Isadora the Alchemist
 code 11 #List
 {
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Hestia that there is a way to make
@@ -11174,11 +11266,13 @@ talk to Isadora, Loa's alchemist.
 
 Isadora is at the southwest corner of Loa's inner castle.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Isadora.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -11204,6 +11298,8 @@ have the coolest stuff.
 
 Go for the glow!
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -11422,16 +11518,16 @@ Yes. I will make sure.
 <cate> 2154 #Gerrard the Stash Holder
 code 11 #List
 {
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard from Isadora about the stash that you
@@ -11443,6 +11539,7 @@ stash holder.
 Gerrard is located at the northwest side of Loa's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gerrard.</color>
@@ -11479,6 +11576,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -11668,7 +11767,7 @@ Farewell.
 <cate> 2155 #[Lv 5] Merchants of Loa
 code 1 #Title
 {
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 }
 
 code 13 #Journal
@@ -11699,6 +11798,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 </cate>
@@ -11706,16 +11807,16 @@ Holder dude. Pretty good deal!
 <cate> 2156 #Simple Errand
 code 11 #List
 {
-Simple Errand
+[Lv.5] Simple Errand
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Simple Errand
+[Lv.5] Simple Errand
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Pablos was recently asked to make weapons for Audrey,
@@ -11724,6 +11825,7 @@ due date.
 
 He wants let Audrey know what's going on.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Audrey.</color>
@@ -11740,6 +11842,8 @@ message. That sounds easy enough, so I'll go do it for
 him. Maybe he'll give me a special deal someday if I keep
 on his good side. You never know.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -11854,16 +11958,16 @@ When you say "small" favor, you mean what?
 <cate> 2157 #What Troubled Audrey
 code 11 #List
 {
-What Troubled Audrey
+[Lv.5] What Troubled Audrey
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Audrey
+[Lv.5] What Troubled Audrey
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Audrey quarreled with Emily a while ago.
@@ -11871,12 +11975,13 @@ She would like to apologize first, but she is having
 difficulty getting the words out. She wants you to go to
 Emily and tell her that Audrey would like to reconcile.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Emily.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -11894,6 +11999,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -12112,16 +12219,16 @@ What do you mean... good tip?
 <cate> 2158 #Isadora the Alchemist
 code 11 #List
 {
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Emily that there is a way to make
@@ -12131,11 +12238,13 @@ talk to Isadora, Loa's alchemist.
 
 Isadora is at the southwest corner of Loa's inner castle.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Isadora.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -12161,6 +12270,8 @@ have the coolest stuff.
 
 Go for the glow!
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -12379,16 +12490,16 @@ Yes. I will make sure.
 <cate> 2159 #Gerrard the Stash Holder
 code 11 #List
 {
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard from Isadora about the stash that you
@@ -12400,6 +12511,7 @@ stash holder.
 Gerrard is located at the northwest side of Loa's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gerrard.</color>
@@ -12436,6 +12548,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -12625,7 +12739,7 @@ Farewell.
 <cate> 2160 #[Lv 5] Merchants of Loa
 code 1 #Title
 {
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 }
 
 code 13 #Journal
@@ -12656,6 +12770,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 </cate>
@@ -12663,16 +12779,16 @@ Holder dude. Pretty good deal!
 <cate> 2161 #Simple Errand
 code 11 #List
 {
-Simple Errand
+[Lv.5] Simple Errand
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Simple Errand
+[Lv.5] Simple Errand
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Pablos was recently asked to make weapons for Katie, but
@@ -12681,6 +12797,7 @@ date.
 
 He wants let Katie know what's going on.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Katie.</color>
@@ -12697,6 +12814,8 @@ message. That sounds easy enough, so I'll go do it for
 him. Maybe he'll give me a special deal someday if I keep
 on his good side. You never know.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -12810,16 +12929,16 @@ When you say "small" favor, you mean what?
 <cate> 2162 #What Troubled Katie
 code 11 #List
 {
-What Troubled Katie
+[Lv.5] What Troubled Katie
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Katie
+[Lv.5] What Troubled Katie
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Katie quarreled with Florence a while ago. She would like
@@ -12827,12 +12946,13 @@ to apologize first, but she is having difficulty getting the
 words out. She wants you to go to Florence and tell her
 that Katie would like to reconcile.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Florence.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -12850,6 +12970,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -13068,16 +13190,16 @@ What do you mean... good tip?
 <cate> 2163 #Isadora the Alchemist
 code 11 #List
 {
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Florence that there is a way to make
@@ -13087,11 +13209,13 @@ talk to Isadora, Loa's alchemist.
 
 Isadora is at the southwest corner of Loa's inner castle.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Isadora.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -13117,6 +13241,8 @@ have the coolest stuff.
 
 Go for the glow!
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -13335,16 +13461,16 @@ Yes. I will make sure.
 <cate> 2164 #Gerrard the Stash Holder
 code 11 #List
 {
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard from Isadora about the stash that you
@@ -13356,6 +13482,7 @@ stash holder.
 Gerrard is located at the northwest side of Loa's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gerrard.</color>
@@ -13392,6 +13519,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -13581,7 +13710,7 @@ Farewell.
 <cate> 2165 #[Lv 5] Merchants of Loa
 code 1 #Title
 {
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 }
 
 code 13 #Journal
@@ -13612,6 +13741,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 </cate>
@@ -13619,16 +13750,16 @@ Holder dude. Pretty good deal!
 <cate> 2166 #Simple Errand
 code 11 #List
 {
-Simple Errand
+[Lv.5] Simple Errand
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Simple Errand
+[Lv.5] Simple Errand
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Pablos was recently asked to make weapons for Isabelle,
@@ -13637,6 +13768,7 @@ due date.
 
 He wants let Isabelle know what's going on.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Isabelle.</color>
@@ -13653,6 +13785,8 @@ message. That sounds easy enough, so I'll go do it for
 him. Maybe he'll give me a special deal someday if I keep
 on his good side. You never know.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -13769,16 +13903,16 @@ When you say "small" favor, you mean what?
 <cate> 2167 #What Troubled Isabelle
 code 11 #List
 {
-What Troubled Isabelle
+[Lv.5] What Troubled Isabelle
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Isabelle
+[Lv.5] What Troubled Isabelle
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Isabelle quarreled with Jemma a while ago. She would like
@@ -13786,12 +13920,13 @@ to apologize first, but she is having difficulty getting the
 words out. She wants you to go to Jemma and tell her
 that Isabelle would like to reconcile.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gemma.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -13809,6 +13944,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -14027,16 +14164,16 @@ What do you mean... good tip?
 <cate> 2168 #Isadora the Alchemist
 code 11 #List
 {
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Jemma that there is a way to make
@@ -14046,11 +14183,13 @@ talk to Isadora, Loa's alchemist.
 
 Isadora is at the southwest corner of Loa's inner castle.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Isadora.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -14076,6 +14215,8 @@ have the coolest stuff.
 
 Go for the glow!
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -14294,16 +14435,16 @@ Yes. I will make sure.
 <cate> 2169 #Gerrard the Stash Holder
 code 11 #List
 {
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard from Isadora about the stash that you
@@ -14315,6 +14456,7 @@ stash holder.
 Gerrard is located at the northwest side of Loa's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gerrard.</color>
@@ -14351,6 +14493,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -14540,7 +14684,7 @@ Farewell.
 <cate> 2170 #[Lv 5] Merchants of Loa
 code 1 #Title
 {
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 }
 
 code 13 #Journal
@@ -14571,6 +14715,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 </cate>
@@ -14578,16 +14724,16 @@ Holder dude. Pretty good deal!
 <cate> 2171 #Simple Errand
 code 11 #List
 {
-Simple Errand
+[Lv.5] Simple Errand
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Simple Errand
+[Lv.5] Simple Errand
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Pablos was recently asked to make weapons for Anais,
@@ -14596,6 +14742,7 @@ due date.
 
 He wants let Anais know what's going on.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Anais.</color>
@@ -14612,6 +14759,8 @@ message. That sounds easy enough, so I'll go do it for
 him. Maybe he'll give me a special deal someday if I keep
 on his good side. You never know.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -14725,16 +14874,16 @@ When you say "small" favor, you mean what?
 <cate> 2172 #What Troubled Anais
 code 11 #List
 {
-What Troubled Anais
+[Lv.5] What Troubled Anais
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Anais
+[Lv.5] What Troubled Anais
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Anais quarreled with Dami a while ago.
@@ -14742,12 +14891,13 @@ She would like to apologize first, but she is having
 difficulty getting the words out. She wants you to go to
 Dami and tell her that Anais would like to reconcile.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Damien.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -14765,6 +14915,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -14983,16 +15135,16 @@ What do you mean... good tip?
 <cate> 2173 #Isadora the Alchemist
 code 11 #List
 {
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Dami that there is a way to make
@@ -15002,11 +15154,13 @@ talk to Isadora, Loa's alchemist.
 
 Isadora is at the southwest corner of Loa's inner castle.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Isadora.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -15032,6 +15186,8 @@ have the coolest stuff.
 
 Go for the glow!
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -15250,16 +15406,16 @@ Yes. I will make sure.
 <cate> 2174 #Gerrard the Stash Holder
 code 11 #List
 {
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard from Isadora about the stash that you
@@ -15271,6 +15427,7 @@ stash holder.
 Gerrard is located at the northwest side of Loa's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gerrard.</color>
@@ -15307,6 +15464,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -15496,7 +15655,7 @@ Farewell.
 <cate> 2175 #[Lv 5] Merchants of Loa
 code 1 #Title
 {
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 }
 
 code 13 #Journal
@@ -15527,6 +15686,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 </cate>
@@ -15534,16 +15695,16 @@ Holder dude. Pretty good deal!
 <cate> 2176 #Simple Errand
 code 11 #List
 {
-Simple Errand
+[Lv.5] Simple Errand
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Simple Errand
+[Lv.5] Simple Errand
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Pablos was recently asked to make weapons for Kilu, but
@@ -15552,6 +15713,7 @@ date.
 
 He wants let Kilu know what's going on.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Kilu.</color>
@@ -15568,6 +15730,8 @@ message. That sounds easy enough, so I'll go do it for
 him. Maybe he'll give me a special deal someday if I keep
 on his good side. You never know.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -15680,16 +15844,16 @@ When you say "small" favor, you mean what?
 <cate> 2177 #What Troubled Kilu
 code 11 #List
 {
-What Troubled Kilu
+[Lv.5] What Troubled Kilu
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-What Troubled Kilu
+[Lv.5] What Troubled Kilu
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Kilu quarreled with Poia a while ago.
@@ -15697,12 +15861,13 @@ She would like to apologize first, but she is having
 difficulty getting the words out. She wants you to go to
 Poia and tell her that Kilu would like to reconcile.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Poia.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -15720,6 +15885,8 @@ Long-time friends often fight and then make up. I suppose
 that's part of a friendship that has its ups and downs.
 Still, I guess it would be good to see them getting along.
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -15938,16 +16105,16 @@ What do you mean... good tip?
 <cate> 2178 #Isadora the Alchemist
 code 11 #List
 {
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Isadora the Alchemist
+[Lv.5] Isadora the Alchemist
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard from Poia that there is a way to make weapons
@@ -15957,11 +16124,13 @@ talk to Isadora, Loa's alchemist.
 
 Isadora is at the southwest corner of Loa's inner castle.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Isadora.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>Exp, 300 DIL</color>
+<color=00ff00>Exp, 750 DIL</color>
 }
 
 code 13 #Journal
@@ -15987,6 +16156,8 @@ have the coolest stuff.
 
 Go for the glow!
 <color=c1c1ff></color>
+
+Level 5
 }
 
 code 110 #Insufficient Inventory Message
@@ -16205,16 +16376,16 @@ Yes. I will make sure.
 <cate> 2179 #Gerrard the Stash Holder
 code 11 #List
 {
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 5] Merchants of Loa
+[Lv.5] Merchants of Loa
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Gerrard the Stash Holder
+[Lv.5] Gerrard the Stash Holder
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You have heard from Isadora about the stash that you
@@ -16226,6 +16397,7 @@ stash holder.
 Gerrard is located at the northwest side of Loa's inner
 castle.
 
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gerrard.</color>
@@ -16262,6 +16434,8 @@ All that sh*t I collect out there gets heavy and I'm tired of
 carrying it all around. But some of it might come in handy
 someday. Now I know how to store it with the Stash
 Holder dude. Pretty good deal!
+
+Level 5
 }
 
 code 99 #Exceeding Quest Message
@@ -16451,7 +16625,7 @@ Farewell.
 <cate> 2180 #[Lv 7] Road to Become a Fisherman
 code 1 #Title
 {
-[Lv 7] Road to Become a Fisherman
+[Lv.7] Road to Become a Fisherman
 }
 
 code 13 #Journal
@@ -16464,7 +16638,9 @@ you do it. Haha. I'm really a master of stating
 the obvious!
 
 Anyway, now that I have a fishing rod, I'm 
-ready to give it a try. 
+ready to give it a try.
+
+Level 7
 }
 
 </cate>
@@ -16472,21 +16648,23 @@ ready to give it a try.
 <cate> 2181 #Exam Questions
 code 11 #List
 {
-Exam Questions
+[Lv.7] Exam Questions
 }
 
 code 12 #Details
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 7] Road to Become a Fisherman
+[Lv.7] Road to Become a Fisherman
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Exam Questions
+[Lv.7] Exam Questions
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You need to take an exam before you go out and fish.
 If you get 3 questions right in a row, you will pass the
 exam.
+
+Level 7
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Answered <COUNT1>/3 exam questions.</color>
@@ -16505,7 +16683,9 @@ you do it. Haha. I'm really a master of stating
 the obvious!
 
 Anyway, now that I have a fishing rod, I'm 
-ready to give it a try. 
+ready to give it a try.
+
+Level 7
 }
 
 code 99 #Exceeding Quest Message
@@ -17336,7 +17516,7 @@ buy bait or another fishing rod.
 <cate> 2185 #[Lv 7] Master of Fishing
 code 1 #Title
 {
-[Lv 7] Master of Fishing
+[Lv.7] Master of Fishing
 }
 
 code 13 #Journal
@@ -17346,6 +17526,8 @@ code 13 #Journal
 Well, that was a long f8cking day reeling in those sons of
 bitches. Guess I've got a bit of sashimi though. Nothing
 like sashimi after a long day of fishing, eh?
+
+Level 7
 }
 
 </cate>
@@ -17353,21 +17535,23 @@ like sashimi after a long day of fishing, eh?
 <cate> 2186 #Master of Fishing
 code 11 #List
 {
-Grey Mullet
+[Lv.7] Grey Mullet
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[LV 7] Master of Fishing
+[Lv.7] Master of Fishing
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Grey Mullet
+[Lv.7] Grey Mullet
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 Bait is expensive, but hey, I'll will hook you up with some
 if you catch <color=fdb602>5 grey mullets</color>.
 Hook you up... get it? I'm such a riot. 
+
+Level 7
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/ 5 grey mullets.</color>
@@ -17382,6 +17566,8 @@ code 13 #Journal
 
 Bait sure helps when you're trying to catch
 <color=fdb602>grey mullets</color>.
+
+Level 7
 }
 
 code 100 #Insufficient Level Message
@@ -17491,7 +17677,7 @@ Thanks, buddy. Have a good one.
 <cate> 2190 #[Lv 12] Maze of Newbies
 code 1 #Title
 {
-[Lv 12] Maze of Newbies
+[Lv.12] Maze of Newbies
 }
 
 code 13 #Journal
@@ -17501,6 +17687,7 @@ code 13 #Journal
 I have completed all the steps of the Maze of Newbies,
 and I think I'm ready to be a true warrior.
 
+Level 12
 }
 
 </cate>
@@ -17508,16 +17695,16 @@ and I think I'm ready to be a true warrior.
 <cate> 2191 #Training for Battle
 code 11 #List
 {
-Training for Battle
+[Lv.12] Training for Battle
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 12] Maze of Newbies
+[Lv.12] Maze of Newbies
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Training for Battle
+[Lv.12] Training for Battle
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard about the training ground for soldiers, Maze of
@@ -17528,6 +17715,7 @@ recognized as an established soldier.
 
 Let's prove your ability by going to the Maze of Newbies. 
 
+Level 12
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Fear Devil Worker Boss.</color>
@@ -17543,6 +17731,7 @@ code 13 #Journal
 I have completed all the steps of the Maze of Newbies,
 and I think I'm ready to be a true warrior.
 
+Level 12
 }
 
 code 99 #Exceeding Quest Message
@@ -17725,7 +17914,7 @@ in the inventory to complete the quest.
 <cate> 2195 #[Lv 12] Maze of Newbies
 code 1 #Title
 {
-[Lv 12] Maze of Newbies
+[Lv.12] Maze of Newbies
 }
 
 code 13 #Journal
@@ -17735,6 +17924,7 @@ code 13 #Journal
 I have completed all the steps of the Maze of Newbies,
 and I think I'm ready to be a true warrior.
 
+Level 12
 }
 
 </cate>
@@ -17742,16 +17932,16 @@ and I think I'm ready to be a true warrior.
 <cate> 2196 #Training for Battle
 code 11 #List
 {
-Training for Battle
+[Lv.12] Training for Battle
 }
 
 code 12 #List
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-[Lv 12] Maze of Newbies
+[Lv.12] Maze of Newbies
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Training for Battle
+[Lv.12] Training for Battle
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You heard about the training ground for soldiers, Maze of
@@ -17762,6 +17952,7 @@ recognized as an established soldier.
 
 Let's prove your ability by going to the Maze of Newbies. 
 
+Level 12
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Fear Cerberus Boss.</color>
@@ -17777,6 +17968,7 @@ code 13 #Journal
 I have completed all the steps of the Maze of Newbies,
 and I think I'm ready to be a true warrior.
 
+Level 12
 }
 
 code 99 #Exceeding Quest Message

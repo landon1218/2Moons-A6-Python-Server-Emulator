@@ -253,14 +253,14 @@ index,name
 1289,Spear and Guard Arm\ Spell used to party members\which increases attack 8% for 5 seconds\with 15% rate when attacking enemy.
 1290,Spear and Guard Arm\ A spell for yourself.\Attack a target with a 16% chance of\decreasing all the target's elemental resistances for 5 seconds.
 1291,Spear and Guard Arm\ Spell used to party members which decreases\target's attribute resistance for 5 seconds\with 12% rate when attacking enemy.
-1293,Judgment\ Awakening skill.
-1294,Judgment\ Awakening skill.
-1295,Sanctuary\ Awakening skill.
-1296,Sanctuary\ Awakening skill.
-1297,Spear and Guard Arm\ Strike the target with MASSIVE fast AOE attacks.
-1298,Spear and Guard Arm\ Quickly pierce the enemy and trigger an explosion.
-1299,Spear and Guard Arm\ AOE buff skill
-1300,Spear and Guard Arm\ AOE buff skill
+1293,Spear and Guard Arm\ Quickly pierce the enemy and trigger an explosion.
+1294,Spear and Guard Arm\ Strengthens the party around you.
+1295,Spear and Guard Arm\ Strike the target with MASSIVE fast AOE attacks.
+1296,Spear and Guard Arm\ Strengthens the party around you.
+1297,Spear and Guard Arm\ Strikes every enemy within 1.5 meters.
+1298,Spear and Guard Arm\ Strikes every enemy within 1.5 meters.
+1299,Spear and Guard Arm\ Strikes every enemy within 6 meters.
+1300,Spear and Guard Arm\ Strikes every enemy within 6 meters.
 1301,Spear and guardarm\Returns part of a damage back to opponent who have struck you.
 1302,Spear and guardarm\Returns part of a damage back to opponent who have struck you\including skill damage.
 1303,Spear and guardarm\Reduces damage received by % (chance)\\<color=ff0000>Activated when struck by opponent.</color>
@@ -278,7 +278,7 @@ index,name
 1383,Spear \It makes you can attack the long distance enemy by though heavnly spear.\<color=ffcc00><You can learn when you reach enough level or grade> </color>
 1384,Spear and guardarm\It decreases an enemy's defensive power by a certain rate.\<color=ffcc00><You can learn when you reach enough level or grade> </color>   \\<color=ff0000>Increase relative frequency when level up one's skill</color>\<color=ff0000>When you attack your enemy; it begins with a
 1385,Guardarm\It brings power of heaven on the Guardarm. Enemies will be judged by it.\<color=ffcc00><You can learn when you reach enough level or grade> </color>
-1386,Spear and guardarm\It decreases an enemy's defensive power by a certain rate.(Party type)\<color=ffcc00><You can learn when you reach enough level or grade></color>\\<color=ff0000>Increase relative frequency when level up one's skill</color>\<color=ff0000>When you attack your enemy; it begin
+1386,Spear and Guard Arm\ Forcefully strike a target and stun it.
 1387,Spear and Guardarm Classes\ Using otherworldly power summon a giant spear from the sky\that attacks its target 5 times\and causes Bleeding.\<color=ffcc00><Fulfill the Level/Grade requirement to learn.> </color>
 2201,Sealforce\ Masters the weapon of the Sealforce to increase overall damage.
 2202,Sealforce\ Swing the Sealforce twice to deal damage in a small 1.5 meter AOE around the initial target.
@@ -341,16 +341,16 @@ index,name
 2285,Sealforce\ Throws blades of spirit in a linear AOE to deal damage and have a chance to stun the target.
 2286,Sealforce\ Calls fourth giant Sealforces of energy to fall from the sky in a massive AOE.
 2290,Awakening skill.
-2291,Ensis\ Awakening skill.
-2292,Arae\ Awakening skill.
-2293,Ensis\ Awakening skill.
-2294,Ensis\ Awakening skill.
-2295,Ensis\ Awakening skill.
-2296,Arae\ Awakening skill.
-2297,Arae\ Awakening skill.
-2298,Arae\ Awakening skill.
-2299,Ensis\ Awakening skill.
-2300,Arae\ Awakening skill.
+2291,Sealforce\ Strikes every enemy within 6 meters.
+2292,Sealforce\ Strikes every enemy within 6 meters.
+2293,Sealforce\ Strikes every enemy within 3 meters.
+2294,Sealforce\ Strikes every enemy within 4 meters.
+2295,Sealforce\ Strikes every enemy within 3 meters.
+2296,Sealforce\ Strikes every enemy within 3.5 meters.
+2297,Sealforce\ Strikes every enemy within 4 meters.
+2298,Sealforce\ Strikes every enemy within 3 meters.
+2299,Sealforce\ Strikes every enemy within 4 meters.
+2300,Sealforce\ Strikes every enemy within 2.5 meters.
 3691,Arae\ Awakening skill.
 3692,Arae\ Awakening skill.
 3693,Arae\ Awakening skill.
@@ -398,14 +398,14 @@ index,name
 1886,Distrebyss\ Awakening skill.
 1887,Distrebyss\ Awakening skill.
 1892,Destroyer\ Awakening skill.
-1893,Destroyer\ Awakening skill.
-1894,Destroyer\ Awakening skill.
-1895,Distrebyss\ Awakening skill.
-1896,Distrebyss\ Awakening skill.
-1897,Orb\ Bring down a ball of dark energy and debuff enemies in an area of effect.
-1898,Orb\ Disrupt gravity and unleash the ground on your enemy.
-1899,Orb\ Calls forth dark dragons to attack the enemy dealing massive damage and AOE.
-1900,Orb\ Unleash massive dark energy to create a pulsing effect.
+1893,Orb\ Disrupt gravity and unleash the ground on your enemy.
+1894,Orb\ Calls forth dark dragons to attack the enemy dealing massive damage and AOE.
+1895,Orb\ Bring down a ball of dark energy and debuff enemies in an area of effect.
+1896,Orb\ Unleash massive dark energy to create a pulsing effect.
+1897,Orb\ Strikes every enemy within 2 meters.
+1898,Orb\ Strikes every enemy within 2.5 meters.
+1899,Orb\ Strikes every enemy within 6 meters.
+1900,Orb\ Strikes every enemy within 6 meters.
 1901,Orb\ Cause a target to have a heart attack for a set duration.
 1902,Orb\ When attacked transfer some of the damage you receive to\the attacker. (The higher the skill level the more damage is transferred.)
 1903,Orb\ Strike a target and surrounding enemies 2 times and decrease their Movement Speed.\(The higher the skill level the more Movement Speed is decreased.)
@@ -465,14 +465,14 @@ index,name
 1483,All weapons\ Helion's power for warriors that have achieved Level 180.\\<color=ff0000>Increases Defense</color>\<color=ff0000>Increases all elemental resistances</color>\<color=ff0000>Increases Critical Attack Chance</color>\<color=ff0000>Increases Guard</color>
 1484,Hellion\ Mastery of the Hellion line.
 1492,Creatrix\ Awakening skill.
-1493,Creatrix\ Awakening skill.
-1494,Creatrix\ Awakening skill.
-1495,Creatrix\ Awakening skill.
-1496,Whispering\ Awakening skill.
-1497,Dual Blades\ Summons a blade of poisonous energy that spins and then explodes in a massive area of effect.
-1498,Staff\ Summons a poisonous haze that engulfs the enemies in a large area of effect.
-1499,Staff
-1500,Dual Blades
+1493,Staff\ Summons a poisonous haze that engulfs the enemies in a large area of effect.
+1494,Staff\ Strikes every enemy within 3.5 meters.
+1495,Dual Blades and Staff\ Summons Arrogans to fight at your side.
+1496,Dual Blades\ Summons a blade of poisonous energy that spins and then explodes in a massive area of effect.
+1497,Dual Blades\ Deals several quick AOE attacks.
+1498,Dual Blades and Staff\ Summons Paranoia to fight at your side.
+1499,Staff\ Sets up a chakra that weakens the enemies around it.
+1500,Dual Blades\ Strikes the target\and then every enemy within 1.5 meters.
 1502,Staff\ Make a selected party member Invincible for 3 seconds\and summon him to your location.
 1503,Staff\ Remove 1 [Curse/Magic] Abnormal Status effect cast on a friendly target\and awaken a Sleeping target.
 1504,Staff\ Summon Otherworldly Structure Chakra to take control of a selected area;\increase all elemental resistances for nearby party members.
@@ -525,8 +525,8 @@ index,name
 1587,All Weapons\ Summon a hellish fiend to attack\multiple enemies 5 times\and decrease their Movement Speed for 3 seconds.\<color=ffcc00><Fulfill the Level/Grade requirement to learn.> </color>
 1590,Awakening skill.
 1591,Awakening skill.
-1599,Dual Blades\ Deals several quick AOE attacks.
-1600,All Weapons\ Summons Paranoia
+1599,Staff\ Lays out two circles for one minute:\one strengthens your party and the other weakens your enemies.
+1600,Dual Blades\ Strikes the target with a mighty blow.
 1601,All weapons\ When recovering HP\heal 2% more and increase Spirit by 3.
 1602,Scythe\ Heal your HP.\\<color=ff0000>Heal 20 more HP per Spirit point.</color>
 1603,Scythe\ Quickly heal a target's HP\for 5 seconds.
@@ -568,14 +568,14 @@ index,name
 1681,Scythe\ Increase the MP consumption of skills by 1 for 5 seconds.
 1682,Scythe\ Decrease a target's Curse Resistance by 200 for 5 seconds.
 1683,Scythe\ Decrease a target's Abnormal Status resistance by 3% for 5 seconds.
-1693,Destiny\ Awakening skill.
-1694,Destiny\ Awakening skill.
-1695,Infelicitas\ Awakening skill.
-1696,Infelicitas\ Awakening skill.
-1697,Scythe\ Spin the Scythe to deal damage in a MASSIVE Area of Effect and createa a crystal of curse energy that shoots toward the target dealing additional damage in a linear AOE.
-1698,Scythe\ Create an extremely concentrated sphere of curse energy that pulses; dealing massive area of effect damage.
-1699,Scythe\ Slashes to create an unstable field of energy that deals a large AOE.
-1700,Scythe\ Creates random bursts of energy around yourself
+1693,Scythe\ Spin the Scythe to deal damage in a MASSIVE Area of Effect and creates a crystal of curse energy that shoots toward the target dealing additional damage in a linear AOE.
+1694,Scythe\ Slashes to create an unstable field of energy that deals a large AOE.
+1695,Scythe\ Create an extremely concentrated sphere of curse energy that pulses; dealing massive area of effect damage.
+1696,Scythe\ Creates random bursts of energy around yourself
+1697,Scythe\ Strikes every enemy within 4 meters.
+1698,Scythe\ Strikes every enemy within 1.5 meters.
+1699,Scythe\ Strikes every enemy within 6 meters.
+1700,Scythe\ Strikes every enemy within 6 meters.
 1701,All weapons\ Helion's blessing for warriors that have achieved Level 160.\\<color=ff0000>Increases Defense</color>\<color=ff0000>Increases all elemental resistances</color>\<color=ff0000>Increases Critical Attack Chance</color>\<color=ff0000>Increases Guard</color>
 1702,All weapons\ Helion's energy for warriors that have achieved Level 170.\\<color=ff0000>Increases Defense</color>\<color=ff0000>Increases all elemental resistances</color>\<color=ff0000>Increases Critical Attack Chance</color>\<color=ff0000>Increases Guard</color>
 1703,All weapons\ Helion's energy for warriors that have achieved Level 180.\\<color=ff0000>Increases Defense</color>\<color=ff0000>Increases all elemental resistances</color>\<color=ff0000>Increases Critical Attack Chance</color>\<color=ff0000>Increases Guard</color>
@@ -646,14 +646,14 @@ index,name
 2084,Katar\ Aim at a target's weak point to inflict devastating damage.\When hit the target suffers decreased HP recovery for 10 seconds.
 2085,Katar\ Perform a surprise attack\with a chance of inflicting Critical damage.
 2086,Katar\ Attack a target's weak spot and throw him into confusion.\This skill reinitializes the cooldown time of the target's current skill\and blocks the use of skills for 3 seconds.
-2093,Extrem\ Awakening skill.
-2094,Extrem\ Awakening skill.
-2095,Venatoris\ Awakening skill.
-2096,Venatoris\ Awakening skill.
-2097,Great Falchion\ Create an eruption by smashing your weapon into the ground; dealing massive damage in an are of effec.t
-2098,Katar\ Send fourth a ball of energy that obstructs the ground and deals damage in a massive linear are of effect.
-2099,Great Falchion\ Attack the enemy with a massive AOE damage.
-2100,Katar\ Attack the enemy with a massive AOE damage.
+2093,Great Falchion\ Create an eruption by smashing your weapon into the ground; dealing massive damage in an area of effect.
+2094,Great Falchion\ Attack the enemy with a massive AOE damage.
+2095,Katar\ Send forth a ball of energy that obstructs the ground and deals damage in a massive linear area of effect.
+2096,Katar\ Attack the enemy with a massive AOE damage.
+2097,Great Falchion\ Strikes every enemy within 2.5 meters.
+2098,Katar\ Strikes the target with several mighty blows.
+2099,Great Falchion\ Strikes every enemy within 6 meters.
+2100,Katar\ Strikes every enemy within 6 meters.
 2101,Katar\ Explode your Fury and slash a target multiple times.
 2102,Katar\ Wildly attack enemies while restoring your HP.
 2103,Katar\ Explode your Fury to attack quickly with a chance of decreasing your target's Movement Speed.
@@ -697,15 +697,15 @@ index,name
 88,All Weapons\ Helion's power given to one who reached Level 160\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>
 89,All Weapons\ Helion's power given to one who reached Level 170\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>
 90,All Weapons\ Helion's power given to one who reached Level 180\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>\<color=ff0000>Increase Vitality</color>
-91,Hellion\ Mastery of the Hellion line.
-93,Grandis\ Awakening skill.
-94,Grandis\ Awakening skill.
-95,Velox\ Awakening skill.
-96,Velox\ Awakening skill.
-97,One-handed Weapons\ Quickly strike the enemy with swift but fatal hits.
-98,Two-handed Weapons\ Deliver 5 huge sword blows in an AOE area.
-99,Two-handed Weapons
-100,One-handed Weapons
+91,All Weapons\ The highest power of Helion: raises the whole Hellion line.
+93,Two-handed Weapons\ Deliver 5 huge sword blows in an AOE area.
+94,Two-handed Weapons\ Crushes everything around the target with heavy blows.
+95,One-handed Weapons\ Quickly strike the enemy with swift but fatal hits.
+96,One-handed Weapons\ A chain of quick blows that wounds the target.
+97,Two-handed Weapons\ Strikes the target\and then every enemy within 2 meters.
+98,One-handed Weapons\ Strikes every enemy within 1.5 meters.
+99,Two-handed Weapons\ Strikes every enemy within 6 meters.
+100,One-handed Weapons\ Strikes the target with a mighty blow.
 125,Dual Weapons\ Use your dual weapons to perform a staggering triple attack\against a target within a 5 meter range.\The last hit inflicts area-effective damage.
 146,One-handed Weapon+Shield\ Strike the ground with the shield to give\damage at 3 meter range area once\and make enemies to lose their target.
 147,One-handed Weapon+Shield\ The brave shout of the leader\raises the fighting spirit of\party members in 20 meter range and\\massively increase health for 14 seconds.\<color=ff0000>Sword+Shield: Increase defense</color>\<color=ff0000>Axe+Shield: Increase max shield</color>\<color=ff0000>Mace+Shield: increase max HP</color>
@@ -745,14 +745,14 @@ index,name
 255,Magnum\ Awakening skill.
 256,Magnum\ Awakening skill.
 257,Magnum\ Awakening skill.
-293,Heavy\ Awakening skill.
-294,Heavy\ Awakening skill.
-295,Magnum\ Awakening skill.
-296,Magnum\ Awakening skill.
-297,Bow\ Shoots a storm of arrows that fall upon the enemy.
-298,Crossbow\ Fires 6 huge arrows at the enemys.
-299,Bow\ Shoots hundreds of arrows that fall upon the target creating a large AOE.
-300,Crossbow\ Fires explosive arrows at the enemy.
+293,Bow\ Shoots a storm of arrows that fall upon the enemy.
+294,Bow\ Shoots hundreds of arrows that fall upon the target creating a large AOE.
+295,Crossbow\ Fires 6 huge arrows at the enemies.
+296,Crossbow\ Fires explosive arrows at the enemy.
+297,Bow\ Strikes the target with a mighty blow.
+298,Crossbow\ Strikes every enemy within 3 meters.
+299,Bow\ Strikes every enemy within 6 meters.
+300,Crossbow\ Strikes every enemy within 6 meters.
 321,All Weapons\ Helion's power given to one who reached Level 160\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>
 322,All Weapons\ Helion's power given to one who reached Level 170\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>
 323,All Weapons\ Helion's power given to one who reached Level 180\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>\<color=ff0000>Increase Vitality</color>
@@ -785,14 +785,14 @@ index,name
 482,All Weapons\ Helion's power given to one who reached Level 170\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>
 483,All Weapons\ Helion's power given to one who reached Level 180\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>\<color=ff0000>Increase Vitality</color>
 484,Hellion\ Mastery of the Hellion line.
-493,Elemetal\ Awakening skill.
-494,Elemetal\ Awakening skill.
-495,Force\ Awakening skill.
-496,Force\ Awakening skill.
-497,All Weapons\ Send burning flames to the enemy in a linear AOE.
-498,All Weapons\ Unleash massive force by erupting 4 pillars of energy around you.
-499,All Weapons\ Unleash a lightning storm for a messive AOE.
-500,All Weapons\ Create a lightning explosion around you.
+493,All Weapons\ Send burning flames to the enemy in a linear AOE.
+494,All Weapons\ Unleash a lightning storm for a massive AOE.
+495,All Weapons\ Unleash massive force by erupting 4 pillars of energy around you.
+496,All Weapons\ Create a lightning explosion around you.
+497,Staff and Wand\ Raises the elemental resistance of the party within 14 meters for 10 minutes\and strengthens yourself for 15 seconds.
+498,Staff and Wand\ Strikes every enemy within 2 meters.
+499,All Weapons\ Strikes every enemy within 6 meters.
+500,Staff and Wand\ Strikes every enemy within 6 meters.
 509,All Weapons\ Slowly chill the earth and fusion the\ice elemental with ultimate power. After about 3 seconds\strong chill juts out and deal fatal wounds to enemy.
 510,All Weapons\ Quickly perform a quadruple Ice attack on a target.\The target's Movement Speed decreases by 50% for 3 seconds.
 549,All Weapons\ Attack enemies on front with a powerful electric field\and transfer the lightning element to a target.\The lighting resistance of the target increases\but enemies around suffers huge damage.
@@ -823,14 +823,14 @@ index,name
 682,All Weapons\ Helion's power given to one who reached Level 170\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>
 683,All Weapons\ Helion's power given to one who reached Level 180\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>\<color=ff0000>Increase Vitality</color>
 684,Hellion\ Mastery of the Hellion line.
-693,Noir\ Awakening skill.
-694,Noir\ Awakening skill.
-695,Noir\ Awakening skill.
-696,Synthetic\ Awakening skill.
-697,Twin Swords\ Shoots forward poison energy to damage the enemy in a linear AOE.
-698,Staff\ Curses an area of effect to create continuous damag.e
-699,Staff
-700,Twin Swords
+693,Staff\ Curses an area of effect to create continuous damage.
+694,Staff\ Strikes every enemy within 2.5 meters.
+695,Twin Swords and Staff\ Summons Arrogans to fight at your side.
+696,Twin Swords\ Shoots forward poison energy to damage the enemy in a linear AOE.
+697,Twin Swords\ Attacks the target very quickly.
+698,Twin Swords and Staff\ Summons Paranoia to fight at your side.
+699,Staff\ Sets up a chakra that weakens the enemies around it.
+700,Twin Swords\ Strikes the target\and then every enemy within 2 meters.
 701,Twin Swords\ Attack enemies in 4 meter area and summon\dark tinge to decrease attack 7% for 7 seconds.
 702,Staff\ Make a party member invincible for 3 seconds\and summon to caster's current location.
 703,Staff\ Purify 1 [Curse][Spell] status disorder of a friendly target and awaken a target from sleep.
@@ -854,8 +854,8 @@ index,name
 785,Twin Sword/Staff\Attack an enemy by summon a bat from the devildom.\<color=ffcc00><You can learn when you reach enough level or grade> </color>
 786,All Weapons\ Summon a giant Otherworldly Dragon\to inflict great damage on a target 4 times\and cause Bleeding for 3 seconds.\<color=ffcc00><Fulfill the Level/Grade requirement to learn.>
 787,All Weapons\ Summon a giant monster near a target.\The monster delivers 6 mighty blows to\surrounding enemies and poisons them to\decrease Movement Speed for 3 seconds.\<color=ffcc00><Fulfill the Level/Grade requirement to learn.>
-799,Twin Swords\ Attacks the target very quickly.
-800,All Weapons\ Summons Paranoia
+799,Staff\ Lays out two circles for one minute:\one strengthens your party and the other weakens your enemies.
+800,Twin Swords\ Strikes the target with a mighty blow.
 807,All Weapons\ Quickly recover target's HP for 5 seconds.
 808,All Weapons\ Recover the shield of selected target.\\<color=ff0000>The recover amount increases 10 for every 1 spirit status.</color>
 809,All Weapons\ Can revive own self when became dead.\This skill requires condensed redemption seed.
@@ -880,14 +880,14 @@ index,name
 887,All Weapons\ Curse the 4 meter range area of target and\decrease critical and accuracy ability for 1 minute.
 888,All Weapons\ Curse the 4 meter range area of target and\decrease Max HP and Healing amount for 1 minute.
 889,All Weapons\ Make 4 meter range area fall asleep with 22% chance\and make the target unable to do anything.
-893,Crimson\ Awakening skill.
-894,Crimson\ Awakening skill.
-895,Healing\ Awakening skill.
-896,Healing\ Awakening skill.
-897,Blood Whip\ Whip the ground to create an energy eruption in a linear AOE
-898,Blood Whip\ Infect the ground by slashing it with a cursed whip.
-899,Blood Whip\ Puts to sleep in an AOE.
-900,Blood Whip\ Summons a healing tree to heal what is around it.
+893,Blood Whip\ Whip the ground to create an energy eruption in a linear AOE
+894,Blood Whip\ Puts to sleep in an AOE.
+895,Blood Whip\ Infect the ground by slashing it with a cursed whip.
+896,Blood Whip\ Summons a healing tree to heal what is around it.
+897,Blood Whip\ Strikes every enemy within 2.5 meters.
+898,Blood Whip\ Strikes every enemy within 2 meters.
+899,Blood Whip\ Strikes every enemy within 6 meters\and restores the health of the party around you.
+900,Blood Whip\ Strikes every enemy within 6 meters.
 901,All Weapons\ Helion's power given to one who reached Level 160\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>
 902,All Weapons\ Helion's power given to one who reached Level 170\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>
 903,All Weapons\ Helion's power given to one who reached Level 180\\<color=ff0000>Increase Defense</color>\<color=ff0000>Increase resistance to every attributes</color>\<color=ff0000>Increase Critical Damage</color>\<color=ff0000>Increase Guard</color>\<color=ff0000>Increase Magic Resistance</color>\<color=ff0000>Increase Vitality</color>
@@ -918,14 +918,14 @@ index,name
 1055,Iron\ Awakening skill.
 1056,Iron\ Awakening skill.
 1057,Iron\ Awakening skill.
-1093,Human\ Awakening skill.
-1094,Human\ Awakening skill.
-1095,Iron\ Awakening skill.
-1096,Iron\ Awakening skill.
-1097,Gauntlet\ Deal several high-power AOE attacks.
-1098,Gauntlet\ Unleash a ball of energy and follow up with attacks.
-1099,Gauntlet\ Pound the enemy with rage; ending with a massive AOE.
-1100,Gauntlet\ Attack the target with very fast attacks.
+1093,Gauntlet\ Unleash a ball of energy and follow up with attacks.
+1094,Gauntlet\ Pound the enemy with rage; ending with a massive AOE.
+1095,Gauntlet\ Deal several high-power AOE attacks.
+1096,Gauntlet\ Attack the target with very fast attacks.
+1097,Gauntlet\ Strikes the target\and then every enemy within 2.5 meters.
+1098,Gauntlet\ Strikes the target with several mighty blows.
+1099,Gauntlet\ Strikes every enemy within 6 meters.
+1100,Gauntlet\ Strikes the target with a mighty blow.
 1108,Gauntlet\ Thump the ground with full power and give strong\vibration-shock 4 times to enemies around.\The defeat resistance temporarily decreases when get hit.
 1109,Gauntlet\ Infuse your gauntlets to enhance your Physical power and attack a target.\This skill inflicts great damage twice on the target and twice on enemies surrounding him.
 1125,Gauntlet\ Exhaust the left fighting spirit and resist\every damage 50% for 7 seconds. But shouldn't use it\indiscriminately as the max shield decreases 70%.

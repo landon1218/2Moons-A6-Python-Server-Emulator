@@ -1,7 +1,7 @@
 <cate> 1700
 code 1
 {
-[Lv 115] A New Discovery
+[Lv.115] A New Discovery
 }
 
 code 13
@@ -56,6 +56,8 @@ I went to Lassaron with the sword.
 Lassaron thanked me and explained to me about the
 Abyss of Magic Field of
 Crevice. He also helped me to get there.
+
+Level 115
 }
 
 </cate>
@@ -63,26 +65,29 @@ Crevice. He also helped me to get there.
 <cate> 1701
 code 11
 {
-A New Entrance
+[Lv.115] A New Entrance
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A New Discovery
+[Lv.115] A New Discovery
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A New Entrance
+[Lv.115] A New Entrance
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Lassaron</color> wants you to go to
 <color=fdb602>Braiken Castle</color> and visit <color=fdb602>Ishtar</color> who can make the <color=fdb602>Sword of
 Earth</color>.
 
+Level 115
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Ishtar.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 }
 
 code 13
@@ -95,6 +100,7 @@ be hidden down there? The way I figure it, I should be the
 one to find out. But if Lassaron wants the Sword of Earth,
 in exchange for the secret, I guess that's a fair trade.
 
+Level 115
 }
 
 code 99
@@ -251,26 +257,29 @@ Perceptive of you. I do.
 <cate> 1702
 code 11
 {
-The Broken Sword
+[Lv.115] The Broken Sword
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A New Discovery
+[Lv.115] A New Discovery
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Broken Sword
+[Lv.115] The Broken Sword
 
 <color=c1c1ff><font=4>Details</color></font>
 You need to bring <color=fdb602>1 fortified Obsidian</color> and <color=fdb602>a heavily </color>
 <color=fdb602>damaged handle</color> to <color=fdb602>Ishtar</color>.
+
+Level 115
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've acquired <COUNT1>/1 fortified Obsidian.</color>
 <color=fdb602>You've acquired <COUNT2>/ heavily damaged handle.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>200,000 DIL</color>
 }
 
 code 13
@@ -290,6 +299,7 @@ Earth. Of course, he didn't tell me everything I had to
 know, but I got the damaged handle and the damned
 stone from that vile creature, Vine.
 
+Level 115
 }
 
 code 99
@@ -512,25 +522,28 @@ What do you say? Can you do that?
 <cate> 1703
 code 11
 {
-Blade of the Ancient
+[Lv.115] Blade of the Ancient
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A New Discovery
+[Lv.115] A New Discovery
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Blade of the Ancient
+[Lv.115] Blade of the Ancient
 
 <color=c1c1ff><font=4>Details</color></font>
 You need to bring <color=fdb602>1 Blade of the </color>
 <color=fdb602>Ancient</color> to <color=fdb602>Ishtar</color> in <color=fdb602>Braiken</color>.
 
+Level 115
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Acquired <COUNT1>/1 Blade of the Ancient.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>200,000 DIL</color>
 }
 
 code 13
@@ -561,6 +574,7 @@ handle. Imagine if he hadn;'t had the blade? Then where
 would
 I be? Fighting some horde of horrors, no doubt.
 
+Level 115
 }
 
 code 99
@@ -657,24 +671,27 @@ Right now I have two pieces of junk. WTF?
 <cate> 1704
 code 11
 {
-Restoration
+[Lv.115] Restoration
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A New Discovery
+[Lv.115] A New Discovery
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Restoration
+[Lv.115] Restoration
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Ishtar</color> at <color=fdb602>Braiken</color> wants you to go to the <color=fdb602>blacksmith Axion</color>.
+
+Level 115
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Axion.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 }
 
 code 13
@@ -712,6 +729,7 @@ hand him the three pieces I have. Axion is supposed to
 know how to restore the Sword of the Earth. Hope he's
 right.
 
+Level 115
 }
 
 code 99
@@ -816,25 +834,28 @@ There's something missing. Check again.
 <cate> 1705
 code 11
 {
-Fire Is Hot!
+[Lv.115] Fire Is Hot!
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A New Discovery
+[Lv.115] A New Discovery
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fire Is Hot!
+[Lv.115] Fire Is Hot!
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Braiken's blacksmith Axion</color> wants you to bring <color=fdb602>a fire crystal
 from Avalon Island</color> and <color=fdb602>500,000 DIL</color>.
 
+Level 115
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've acquired <COUNT1>/1 fire crystal.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>200,000 DIL</color>
 }
 
 code 13
@@ -884,6 +905,8 @@ me a big favor and got the stone. All I had to do was loot
 it off his corpse...
 Beats running all over the island looking for this hot little
 item.
+
+Level 115
 }
 
 code 99
@@ -1083,25 +1106,28 @@ There's nothing else of interest.
 <cate> 1706
 code 11
 {
-Sword of Earth
+[Lv.115] Sword of Earth
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A New Discovery
+[Lv.115] A New Discovery
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Sword of Earth
+[Lv.115] Sword of Earth
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Axion</color> wants you to go to <color=fdb602>Lassaron</color> at
 <color=fdb602>Draco Desert</color> with the <color=fdb602>Sword of Earth</color>.
 
+Level 115
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Lassaron.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 }
 
 code 13
@@ -1167,6 +1193,8 @@ him the whole story. I did my part, and, lameass that he
 is, he did tell me how to find the secret crevice. Weirdo
 had a truly stupid name for it, but that's of no importance.
 I can go check it out whenever I want now.
+
+Level 115
 }
 
 code 99
@@ -1377,7 +1405,7 @@ Fine.
 <cate> 1721
 code 11
 {
-[Rabble] Fortress Map
+[Lv.21] [Rabble] Fortress Map
 }
 
 code 1000
@@ -1426,7 +1454,7 @@ No, I won't.
 <cate> 1731
 code 11
 {
-[Common] Fortress Map
+[Lv.46] [Common] Fortress Map
 }
 
 code 1000
@@ -1475,7 +1503,7 @@ No, I won't.
 <cate> 1741
 code 11
 {
-[Baron] Fortress Map
+[Lv.71] [Baron] Fortress Map
 }
 
 code 1000
@@ -1524,7 +1552,7 @@ No, I won't.
 <cate> 1751
 code 11
 {
-[Earl] Fortress Map
+[Lv.91] [Earl] Fortress Map
 }
 
 code 1000
@@ -1572,7 +1600,7 @@ No, I won't.
 <cate> 1761
 code 11
 {
-[Duke] Fortress Map
+[Lv.111] [Duke] Fortress Map
 }
 
 code 1000
@@ -1620,7 +1648,7 @@ No, I won't.
 <cate> 1771
 code 11
 {
-[Arc] Fortress Map
+[Lv.131] [Arc] Fortress Map
 }
 
 code 1000
@@ -1668,7 +1696,7 @@ No, I won't.
 <cate> 15400
 code 1 #Title 
 {
-Check Braiken Contribution Points
+[Lv.1] Check Braiken Contribution Points
 }
 
 </cate>
@@ -1676,7 +1704,7 @@ Check Braiken Contribution Points
 <cate> 15401 #SupplyPoint_01
 code 11 #Title
 {
-Check Braiken Contribution Points
+[Lv.1] Check Braiken Contribution Points
 }
 
 code 10001 #NPC Choice 1
@@ -1703,7 +1731,7 @@ pts.
 <cate> 15500
 code 1 #Title 
 {
-Providing Fortress Vouchers
+[Lv.1] Providing Fortress Vouchers
 }
 
 </cate>
@@ -1711,7 +1739,7 @@ Providing Fortress Vouchers
 <cate> 15501 #SupplyPoint
 code 11 #Title
 {
-Providing Fortress Vouchers
+[Lv.1] Providing Fortress Vouchers
 }
 
 code 10000 #NPC Normal Conversation Window

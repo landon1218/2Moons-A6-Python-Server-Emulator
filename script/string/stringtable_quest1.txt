@@ -1,7 +1,7 @@
 <cate> 470
 code 1
 {
-[Lv 30] The Road to Asceticism
+[Lv.30] The Road to Asceticism
 }
 
 code 2
@@ -29,6 +29,8 @@ That was brutal. The Augur ask no easy tasks.
 The Augur are powerful allies, and powerful
 enemies. It would not be wise to piss them off.
 Guess I better get to work.
+
+Level 30
 }
 
 </cate>
@@ -43,16 +45,16 @@ code 5
 
 code 11
 {
-Way Of The Augur
+[Lv.30] Way Of The Augur
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Road to Asceticism
+[Lv.30] The Road to Asceticism
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Way Of The Augur
+[Lv.30] Way Of The Augur
 
 <color=c1c1ff><font=4>Details</color></font>
 The Auger hide their eyes so that they may see far. Unto
@@ -63,6 +65,8 @@ they will not use it to harm.
 <color=fdb602>Geoffrey</color>, the Augur of <color=fdb602>Denebe</color>, has asked you to travel
 to <color=fdb602>Parka</color> <color=fdb602>Shrine</color> and offer your aid to his comrade,
 <color=00ff80>Conrad</color>.
+
+Level 30
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Conrad.</color>
@@ -79,8 +83,7 @@ across the vastness of Haran. Their eyes may
 see far, but their hands are bound to their
 bodies. I will lend them mine.
 
-
-
+Level 30
 }
 
 code 99
@@ -201,16 +204,16 @@ code 5
 
 code 11
 {
-Road of Suffering
+[Lv.30] Road of Suffering
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Road to Asceticism
+[Lv.30] The Road to Asceticism
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Road of Suffering
+[Lv.30] Road of Suffering
 
 <color=c1c1ff><font=4>Details</color></font>
 The Pitborn in Heiharp have been killing travelers. <color=fdb602>Conrad</color>
@@ -219,10 +222,13 @@ the Penril Knights.
 After killing <color=fdb602>15 Penril Knights</color>, return to Conrad and he will
 reward you.
 
+Level 30
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Penril Knights.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>5,000 DIL</color>
 <color=00ff00>Azure Knight: Rhombus</color>
 <color=00ff00>Segita Hunter: Rhombus</color>
 <color=00ff00>Incar Magician: Pyramid</color>
@@ -250,6 +256,7 @@ bodies. I will lend them mine.
 
 That was brutal. The Augur ask no easy tasks.
 
+Level 30
 }
 
 code 99
@@ -383,16 +390,16 @@ code 5
 
 code 11
 {
-Purgation
+[Lv.30] Purgation
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Road to Asceticism
+[Lv.30] The Road to Asceticism
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Purgation
+[Lv.30] Purgation
 
 <color=c1c1ff><font=4>Details</color></font>
 There is a problem in the Frozen Valley of Vengeance.
@@ -400,6 +407,7 @@ There is a problem in the Frozen Valley of Vengeance.
 You must slay <color=fdb602>20 Ishuma Warriors</color> in the  <color=fdb602>Frozen Valley of</color>
 <color=fdb602> Vengeance</color>.
 
+Level 30
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Ishuma Warriors</color>.
@@ -407,7 +415,7 @@ You must slay <color=fdb602>20 Ishuma Warriors</color> in the  <color=fdb602>Fro
 <color=c1c1ff><font=4>Rewards</color></font>
 <color=00ff00>Miriel</color>
 
-<color=00ff00>1500 DIL</color>
+<color=00ff00>20,000 DIL</color>
 }
 
 code 13
@@ -428,6 +436,8 @@ That was brutal. The Augur ask no easy tasks.
 The Augur are powerful allies, and powerful
 enemies. It would not be wise to piss them off.
 Guess I better get to work.
+
+Level 30
 }
 
 code 99
@@ -526,7 +536,7 @@ Glad to be of service.
 <cate> 480
 code 1
 {
-[Lv 20] Manthalena's Will
+[Lv.20] Manthalena's Will
 }
 
 code 13
@@ -542,6 +552,8 @@ sucker for a reward.
 
 One more round of killing for another reward?
 Who am I to argue with that? It's win-win.
+
+Level 20
 }
 
 </cate>
@@ -564,16 +576,16 @@ code 5
 
 code 11
 {
-Business Is Bad
+[Lv.20] Business Is Bad
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Manthalena's Will
+[Lv.20] Manthalena's Will
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Business Is Bad
+[Lv.20] Business Is Bad
 
 <color=c1c1ff><font=4>Details</color></font>
 Manthalena's business has dwindled to nothing. There are
@@ -583,6 +595,8 @@ sure which is harder on the customer base, that or the
 location. Eh, she's paying.
 
 Kill <color=fdb602>20 Yetarians</color> in <color=fdb602>Norak Cave</color>, and return to Manthalena.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Yetarians.</color>
@@ -600,6 +614,7 @@ this sour woman can run any kind of business at
 all in this foul place. Oh, hell, I'm always a
 sucker for a reward.
 
+Level 20
 }
 
 code 99
@@ -728,16 +743,16 @@ code 5
 
 code 11
 {
-Killing For Profit
+[Lv.20] Killing For Profit
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Manthalena's Will
+[Lv.20] Manthalena's Will
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Killing For Profit
+[Lv.20] Killing For Profit
 
 <color=c1c1ff><font=4>Details</color></font>
 That mercenary git wants me to do some more killing for
@@ -745,6 +760,8 @@ her. Better be worth it.
 
 Kill <color=fdb602>20 Yetarian Bows</color> on the <color=fdb602>1st Floor of Norak Cave </color>and
 return to <color=fdb602>Manthalena</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Yetarian Bows.</color>
@@ -769,6 +786,7 @@ sucker for a reward.
 One more round of killing for another reward?
 Who am I to argue with that? It's win-win.
 
+Level 20
 }
 
 code 99
@@ -850,7 +868,7 @@ No thanks...
 <cate> 490
 code 1
 {
-[Lv 25] Weaponsmith's Wake
+[Lv.25] Weaponsmith's Wake
 }
 
 code 13
@@ -861,6 +879,7 @@ It would suck ass to be infected with some kind of
 Abyss-spawned disease. Hope I don't contract it. Hmm, I
 wonder if it's contagious?
 
+Level 25
 }
 
 </cate>
@@ -883,16 +902,16 @@ code 5
 
 code 11
 {
-Breath of the Abyss
+[Lv.25] Breath of the Abyss
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Weaponsmith's Wake
+[Lv.25] Weaponsmith's Wake
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Breath of the Abyss
+[Lv.25] Breath of the Abyss
 
 <color=c1c1ff><font=4>Details</color></font>
 Amor Judius left behind many things when he vanished.
@@ -901,6 +920,8 @@ proves worthy.
 
 Kill <color=fdb602>20 Spider Queens </color>in <color=fdb602>Denebe</color>.
 Then, return to <color=fdb602>Noire</color> and collect your reward.
+
+Level 25
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Spider Queens.</color>
@@ -918,6 +939,8 @@ code 13
 It would suck ass to be infected with some kind of
 Abyss-spawned disease. Hope I don't contract it. Hmm, I
 wonder if it's contagious?
+
+Level 25
 }
 
 code 99
@@ -1056,7 +1079,7 @@ those weapons...
 <cate> 500
 code 1
 {
-[Lv 35] A Witness
+[Lv.35] A Witness
 }
 
 code 13
@@ -1072,6 +1095,8 @@ share his knowledge.
 
 Well, looks like Kalibus paid the price for love
 unrequited. And it sounds like he's still paying.
+
+Level 35
 }
 
 </cate>
@@ -1094,16 +1119,16 @@ code 5
 
 code 11
 {
-Assam's Trust
+[Lv.35] Assam's Trust
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Witness
+[Lv.35] A Witness
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Assam's Trust
+[Lv.35] Assam's Trust
 
 <color=c1c1ff><font=4>Details</color></font>
 Assam knows much about Kalibus. I have to gain his
@@ -1111,6 +1136,8 @@ confidence to get him to share his knowlege with me. In
 order to do that, I have to pass Assam's test.
 
 Kill <color=fdb602>20 Sasquatches</color> in <color=fdb602>Heiharp</color>.
+
+Level 35
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/20 Sasquatches</color>
@@ -1126,6 +1153,8 @@ This Assam's such a bookworm... the guy must
 know SOMETHING useful. I'll take on his little
 test and go kill those Sasquatches so that he'll
 share his knowledge.
+
+Level 35
 }
 
 code 99
@@ -1247,20 +1276,22 @@ code 5
 
 code 11
 {
-Information about Kalibus
+[Lv.35] Information about Kalibus
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Witness
+[Lv.35] A Witness
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Information about Kalibus
+[Lv.35] Information about Kalibus
 
 <color=c1c1ff><font=4>Details</color></font>
 Assam knows much. It would behoove me to here what he
 has to say. The information may be valuable later.
+
+Level 35
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Assam.</color>
@@ -1282,6 +1313,8 @@ share his knowledge.
 
 Well, looks like Kalibus paid the price for love
 unrequited. And it sounds like he's still paying.
+
+Level 35
 }
 
 code 99
@@ -1452,7 +1485,7 @@ Thanks for the history lesson... I think.
 <cate> 510
 code 1
 {
-[Lv 53] Tormented
+[Lv.53] Tormented
 }
 
 code 13
@@ -1475,6 +1508,8 @@ to go let her brother know she's alright.
 Burbarchi needs a hand hacking up some
 Pitspawned thing or another. And I'm just the
 one for the job.
+
+Level 53
 }
 
 </cate>
@@ -1497,16 +1532,16 @@ code 5
 
 code 11
 {
-Barthol's Fear
+[Lv.53] Barthol's Fear
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Tormented
+[Lv.53] Tormented
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Barthol's Fear
+[Lv.53] Barthol's Fear
 
 <color=c1c1ff><font=4>Details</color></font>
 Barthol's scared out of her mind. Something need to be
@@ -1515,10 +1550,13 @@ done!
 To help Barthol out, you have to kill <color=fdb602>100 Venomoths</color> in
 <color=fdb602>Castor</color> <color=fdb602>Cave 2nd Floor</color>.
 
+Level 53
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Venomoths.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 }
 
 code 13
@@ -1528,6 +1566,8 @@ code 13
 This is one crazy ass bitch. If she's so freaked
 out, maybe she shouldn't live in a damned
 dungeon.
+
+Level 53
 }
 
 code 99
@@ -1648,16 +1688,16 @@ code 5
 
 code 11
 {
-Burbarchi's Face
+[Lv.53] Burbarchi's Face
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Tormented
+[Lv.53] Tormented
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Burbarchi's Face
+[Lv.53] Burbarchi's Face
 
 <color=c1c1ff><font=4>Details</color></font>
 Barthol's all f8cked up because she was shipwrecked
@@ -1667,10 +1707,13 @@ Heiharp now.
 
 Meet <color=fdb602>Burbarchi</color> in <color=fdb602>Heiharp</color>.
 
+Level 53
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Burbachi.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 }
 
 code 13
@@ -1687,6 +1730,8 @@ Well, I guess being shipwrecked on an island
 covered with monsters would f8ck you up but
 good. I kind of feel sorry for her. Wouldn't hurt
 to go let her brother know she's alright.
+
+Level 53
 }
 
 code 99
@@ -1825,16 +1870,16 @@ code 5
 
 code 11
 {
-A Deal with Burbarchi
+[Lv.53] A Deal with Burbarchi
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Tormented
+[Lv.53] Tormented
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Deal with Burbarchi
+[Lv.53] A Deal with Burbarchi
 
 <color=c1c1ff><font=4>Details</color></font>
 Burbarchi's having a hell of a time trying to keep the Penril
@@ -1842,6 +1887,8 @@ from overwhelming his forces. He needs time to recruit
 more men.
 
 Help <color=fdb602>Burbarchi</color>, and kill <color=fdb602>50 Penril Warriors</color> in <color=fdb602>Heiharp</color>.
+
+Level 53
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Penril Warriors.</color>
@@ -1870,6 +1917,8 @@ alright.
 
 Burbarchi needs a hand hacking up some pitspawned thing
 or another. And I'm just the one for the job.
+
+Level 53
 }
 
 code 99
@@ -1962,7 +2011,7 @@ Thanks. Good luck with Barthol.
 <cate> 520
 code 1
 {
-[Lv 15] A Bet with Jericho
+[Lv.15] A Bet with Jericho
 }
 
 code 13
@@ -1973,6 +2022,8 @@ I heard there was this randy old drunk living out
 here that made bets with passersby. Wish I 
 could remember whether he always wins or 
 always loses.
+
+Level 15
 }
 
 </cate>
@@ -1995,16 +2046,16 @@ code 5
 
 code 11
 {
-A Strange Sort of Farmer
+[Lv.15] A Strange Sort of Farmer
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Bet with Jericho
+[Lv.15] A Bet with Jericho
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Strange Sort of Farmer
+[Lv.15] A Strange Sort of Farmer
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Jericho</color> used to work as a weaponsmith. He retired to
@@ -2013,6 +2064,8 @@ tumbling his lush of a wife. What a life!
 
 To win the bet with Jericho, you have to kill <color=fdb602>50 Mantises</color> in
 <color=fdb602>Denebe</color>.
+
+Level 15
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Mantises.</color>
@@ -2031,6 +2084,8 @@ I heard there was this randy old drunk living out
 here that made bets with passersby. Wish I 
 could remember whether he always wins or 
 always loses.
+
+Level 15
 }
 
 code 99
@@ -2155,7 +2210,7 @@ Yeah, here's to ya... thanks.
 <cate> 530
 code 1
 {
-[Lv 45] Ominous Rumor
+[Lv.45] Ominous Rumor
 }
 
 code 13
@@ -2166,6 +2221,7 @@ The barriers placed by old magics are weakening
 and greater evils are starting to come through
 the gaps from the Abyss.
 
+Level 45
 }
 
 </cate>
@@ -2189,16 +2245,16 @@ code 5
 
 code 11
 {
-Weakening Barriers
+[Lv.45] Weakening Barriers
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Ominous Rumor
+[Lv.45] Ominous Rumor
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Weakening Barriers
+[Lv.45] Weakening Barriers
 
 <color=c1c1ff><font=4>Details</color></font>
 The barriers placed by Trieste and the old ones to seal off
@@ -2208,10 +2264,13 @@ growing threat to the Shrine.
 Kill <color=fdb602>10 Frozen Giants</color> that are trying to come through the
 <color=fdb602>Frozen Valley of Vengeance</color>.
 
+Level 45
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Frozen Giants.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Azure Knight: Arondite </color>
 <color=00ff00>Segita Hunter: Salamander </color>
 <color=00ff00>Incar Magician: Helio Marti</color>
@@ -2233,6 +2292,8 @@ code 13
 The barriers placed by old magics are weakening
 and greater evils are starting to come through
 the gaps from the Abyss.
+
+Level 45
 }
 
 code 99
@@ -2348,7 +2409,7 @@ Yeah, any time.
 <cate> 540
 code 1
 {
-[Lv 50] Innocent Virgins
+[Lv.50] Innocent Virgins
 }
 
 code 13
@@ -2365,6 +2426,8 @@ The virgins have all been transformed into
 Valkyries and the only way to release their souls
 is to kill them. Someday, somewhere, someone
 will pay for this.
+
+Level 50
 }
 
 </cate>
@@ -2388,16 +2451,16 @@ code 5
 
 code 11
 {
-Delkador's Plan
+[Lv.50] Delkador's Plan
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Innocent Virgins
+[Lv.50] Innocent Virgins
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Delkador's Plan
+[Lv.50] Delkador's Plan
 
 <color=c1c1ff><font=4>Details</color></font>
 Fallen Bishops have kidnapped all of the virgin daughters
@@ -2406,10 +2469,13 @@ happened to them.
 
 Kill 10 <color=fdb602>Fallen Bishops</color> in <color=fdb602>Castor Cave</color>.
 
+Level 50
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Fallen Bishops.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Azure Knight: Destiny Helmet </color>
 <color=00ff00>Segita Hunter: Siren Helmet</color>
 <color=00ff00>Incar Magician: Flamer Helmet</color>
@@ -2431,6 +2497,8 @@ code 13
 All of the virgin girls have been taken from Loa
 and sacrificed to the Dark God. I have to do
 something!
+
+Level 50
 }
 
 code 99
@@ -2547,16 +2615,16 @@ code 5
 
 code 11
 {
-Spirits of Virgins
+[Lv.50] Spirits of Virgins
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Innocent Virgins
+[Lv.50] Innocent Virgins
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Spirits of Virgins
+[Lv.50] Spirits of Virgins
 
 <color=c1c1ff><font=4>Details</color></font>
 The virgin daughters of Loa have been sacrificed to
@@ -2566,10 +2634,13 @@ free their tortured souls is to kill them.
 Kill <color=fdb602>20 Valkyries</color> in <color=fdb602>second floor of Castor Cave</color> and give
 them eternal rest.
 
+Level 50
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602><font=4>You've killed <COUNT1>/20 Valkyries.</color></font>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Azure Knight: Soul Libier</color>
 <color=00ff00>Segita Hunter: Soul Libier </color>
 <color=00ff00>Incar Magician: Vigorous Necklet</color>
@@ -2598,6 +2669,8 @@ The virgins have all been transformed into
 Valkyries and the only way to release their souls
 is to kill them. Someday, somewhere, someone
 will pay for this.
+
+Level 50
 }
 
 code 99
@@ -2688,7 +2761,7 @@ Thanks... Sucks about your daughters.
 <cate> 550
 code 1
 {
-[Lv 55] The Malady
+[Lv.55] The Malady
 }
 
 code 13
@@ -2698,6 +2771,8 @@ code 13
 It's not like I did it on purpose, but I guess I did
 bring him that poison from Sonia. I don't want to
 bear a Bonereaver curse, either.
+
+Level 55
 }
 
 </cate>
@@ -2721,16 +2796,16 @@ code 5
 
 code 11
 {
-Gloomy Screams
+[Lv.55] Gloomy Screams
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Malady
+[Lv.55] The Malady
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Gloomy Screams
+[Lv.55] Gloomy Screams
 
 <color=c1c1ff><font=4>Details</color></font>
 Aaron's all f8cked up from the poison you brought him
@@ -2741,11 +2816,14 @@ only thing for it.
 Go to the second level of <color=fdb602>Norak Cave </color>and kill <color=fdb602>15 Succubi</color>
 and <color=fdb602>15 Lasputin Knights</color>.
 
+Level 55
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Succubi.</color>
 <color=fdb602>You've killed <COUNT1>/15 Lasputin Knights.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Azure Knight: Absolute Vain</color>
 <color=00ff00>Segita Hunter: Terrace Main </color>
 <color=00ff00>Incar Magician: Renovare</color>
@@ -2767,6 +2845,8 @@ code 13
 it's not like I did it on purpose, but I guess I did
 bring him that poison from Sonia. I don't want to
 bear a Bonereaver curse, either.
+
+Level 55
 }
 
 code 99
@@ -2907,7 +2987,7 @@ Uh, okay then. Darkness it is...
 <cate> 560
 code 1
 {
-[Lv 55] A Bone To Pick
+[Lv.55] A Bone To Pick
 }
 
 code 13
@@ -2918,6 +2998,8 @@ I think Aaron got some kind of supernatural VD
 from a Succubus. He wants me to go kill some of
 them and their buddies, the Lasputin Knights.
 F8ck it, he's paying, right?
+
+Level 55
 }
 
 </cate>
@@ -2941,16 +3023,16 @@ code 5
 
 code 11
 {
-Gloomy Screams
+[Lv.55] Gloomy Screams
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Bone To Pick
+[Lv.55] A Bone To Pick
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Succubi Suck You Dry
+[Lv.55] Succubi Suck You Dry
 
 <color=c1c1ff><font=4>Details</color></font>
 The Marrowtar helped Aaron out, but now He's got it in
@@ -2960,11 +3042,14 @@ place.
 Kill <color=fdb602>15 Succubi</color> and <color=fdb602>15 Lasputin Knights</color> in <color=fdb602>second level</color> of
 <color=fdb602>Norak</color> <color=fdb602>Cave</color>.
 
+Level 55
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Succubi.</color>
 <color=fdb602>You've killed <COUNT1>/15 Lasputin Knights.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Azure Knight: Aquila Armor</color>
 <color=00ff00>Segita Hunter: Astral Armor</color>
 <color=00ff00>Incar Magician: Imperial Armor</color>
@@ -2987,6 +3072,8 @@ I think Aaron got some kind of supernatural VD
 from a Succubus. He wants me to go kill some of
 them and their buddies, the Lasputin Knights.
 F8ck it, he's paying, right?
+
+Level 55
 }
 
 code 99
@@ -3117,7 +3204,7 @@ Say no more...
 <cate> 570
 code 1
 {
-[Lv 60] Take This Job And Shove It
+[Lv.60] Take This Job And Shove It
 }
 
 code 13
@@ -3137,6 +3224,8 @@ guys one way or another.
 
 Well, big surprise. Sylvester's f8cked. Welcome to the
 army.
+
+Level 60
 }
 
 </cate>
@@ -3160,16 +3249,16 @@ code 5
 
 code 11
 {
-Neverending Shift
+[Lv.60] Neverending Shift
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Sylvester's Truth
+[Lv.60] Sylvester's Truth
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Neverending Shift
+[Lv.60] Neverending Shift
 
 <color=c1c1ff><font=4>Details</color></font>
 Sylvester wants to quit his sh*tty guard job, but he can't
@@ -3178,10 +3267,13 @@ get a messenger through to tell the Consul to kiss his ass.
 Kill <color=fdb602>100 Lasputin Hunters</color> in <color=fdb602>Castor Cave</color> so the messenger
 can get through.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Lasputin Hunter.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -3191,6 +3283,8 @@ code 13
 Sylvester and his pal are stuck here with no help and no
 chance of getting out. I'm gonna kill some nasties for 'em
 so they can get a messenger through.
+
+Level 60
 }
 
 code 99
@@ -3323,16 +3417,16 @@ code 5
 
 code 11
 {
-The Consul's Answer
+[Lv.60] The Consul's Answer
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Sylvester's Truth
+[Lv.60] Sylvester's Truth
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Consul's Answer
+[Lv.60] The Consul's Answer
 
 <color=c1c1ff><font=4>Details</color></font>
 Sylvester wants you to tell the Consul that they need
@@ -3340,10 +3434,13 @@ help, and that if they don't get it they're going to quit!
 
 Give the message to <color=fdb602>Delkador</color> in <color=fdb602>Loa </color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Delkador.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 }
 
 code 13
@@ -3359,6 +3456,7 @@ so they can get a messenger through.
 I don't think the Consul's gonna give a sh*t about these
 guys one way or another.
 
+Level 60
 }
 
 code 99
@@ -3454,16 +3552,16 @@ code 5
 
 code 11
 {
-No Luck
+[Lv.60] No Luck
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Sylvester's Truth
+[Lv.60] Sylvester's Truth
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-No Luck
+[Lv.60] No Luck
 
 <color=c1c1ff><font=4>Details</color></font>
 You told Delkador about Sylvester's problem. Delkador
@@ -3472,10 +3570,13 @@ Bring his message back to Sylvester.
 
 Bring his message back to <color=fdb602>Sylvester</color> at <color=fdb602>Castor Cave, Lv.2</color>.
 
+Level 60
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Silvester.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 <color=00ff00>Medial</color>
 
 <color=00ff00>Exp.</color>
@@ -3498,6 +3599,8 @@ guys one way or another.
 
 Well, big surprise. Sylvester's f8cked. Welcome to the
 army.
+
+Level 60
 }
 
 code 99

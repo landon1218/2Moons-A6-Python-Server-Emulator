@@ -1,7 +1,7 @@
 <cate> 7250
 code 1
 {
-Danger of the Shrine (1)
+[Lv.40] Danger of the Shrine (1)
 }
 
 </cate>
@@ -15,7 +15,7 @@ NPC Commissioner: Kata
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Danger of the Shrine (1)
+[Lv.40] Danger of the Shrine (1)
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Kata
@@ -30,6 +30,8 @@ Kata
 There has been a sudden increase in number of Pitborn in 
 the temple. The Priestess Kata has commissioned you to kill
 <color=fdb602>50 Parasites</color>.
+
+Level 40
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Parasites.</color>
@@ -174,6 +176,8 @@ Kata
 The Priestess Kata has commissioned you to kill <color=fdb602>15 Rock </color>
 <color=fdb602>Pressures</color>.
 
+Level 38
+
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <COUNT1>/15 Rock Pressures.
 
@@ -317,7 +321,7 @@ DIL: 345,600 DIL
 <cate> 7270
 code 1
 {
-Danger of the Shrine (3)
+[Lv.54] Danger of the Shrine (3)
 }
 
 </cate>
@@ -331,7 +335,7 @@ NPC Commissioner: Kata
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Danger of the Shrine (3)
+[Lv.54] Danger of the Shrine (3)
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Kata
@@ -347,6 +351,8 @@ Praus have been developing a taste for manflesh. One of
 the priests was eaten yesterday.  
 Priestess Kata once again has commissioned you to kill 50 
 Prauses.
+
+Level 54
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Prauses.</color>
@@ -484,6 +490,8 @@ Kata
 The Pitborn demon mages, Carcers, have begun casting
 spells to break free of their prison. Kill them before they
 succeed.
+
+Level 50
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/15 Carcers.</color>
@@ -632,7 +640,7 @@ Item: Received Medial (Defense +18)
 <cate> 7290
 code 1
 {
-Antidote for Venemoth
+[Lv.51] Antidote for Venemoth
 }
 
 </cate>
@@ -646,7 +654,7 @@ NPC Commissioner: Manthalena
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Antidote for Venemoth
+[Lv.51] Antidote for Venemoth
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Manthalena
@@ -663,6 +671,8 @@ been poisoned by Venemoths. In order to make the
 antidote, she needs the venom of Venemoths.
 <color=ffb602>Obtain 50 Venemoth venoms</color> and 
 give them to <color=fdb602>Manthalena.</color>
+
+Level 51
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've obtained <COUNT1>/50 Venemoth's venom.</color>
@@ -780,7 +790,7 @@ Receive Rewards
 <cate> 7300
 code 1
 {
-Mercenary Recruitment at Revenge
+[Lv.44] Mercenary Recruitment at Revenge
 }
 
 </cate>
@@ -794,7 +804,7 @@ NPC Commissioner: Jackson
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Mercenary Recruitment at Revenge
+[Lv.44] Mercenary Recruitment at Revenge
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Jackson
@@ -810,6 +820,8 @@ The Frozen Giants in Revenge have been raising cain.
 There aren't enough troops in the area to stop the Frozen Giants, so 
 the people are hiring mercenaries.  
 Would you like to join and kill<color=fdb602> Frozen Giants</color>?
+
+Level 44
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Frozen Giants..</color>
@@ -947,6 +959,8 @@ Gorraine
 Mayor Gorraine thinks he can renew the economy of
 Crespo by sculpting ivory. You can get it from Kolaiger
 tusks. Could you <color=fdb602>kill Kolaigers</color> and get <color=fdb602>25 tusks</color>?
+
+Level 55
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've obtained <COUNT1>/25 tusks of Kolaigers.</color>
@@ -1124,6 +1138,8 @@ Cooper's been selling items made from unicorn horns. In
 actuality, they're horns from Clays.
 Could you get <color=fdb602>25 horns of Clays</color> and hand them to
 Cooper?
+
+Level 58
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/25 horns of Clays.</color>
@@ -1306,6 +1322,8 @@ code 12
 The Atars begun to invade the village, so Guila has
 commissioned to <color=fdb602>kill 10 Atars</color>.
 
+Level 65
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Atars.</color>
 
@@ -1470,6 +1488,8 @@ Homonaim
 
 <color=c1c1ff><font=4>Details</color></font>
 Homonaim has commissioned to kill <color=fdb602>50 Gomeisas</color>.
+
+Level 70
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Gomeisas.</color>
@@ -1640,6 +1660,8 @@ disappearing. Chase has an idea that it's those horny-ass
 Valkryries. Horny or not, they've got to be stopped.
 Chase has commissioned you to kill <color=fdb602>50 Valkyries</color>.
 
+Level 45
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Valkyries.</color>
 
@@ -1782,7 +1804,7 @@ DIL: 550,000 DIL
 <cate> 7360
 code 1
 {
-Succubi at the Caves
+[Lv.55] Succubi at the Caves
 }
 
 </cate>
@@ -1796,7 +1818,7 @@ NPC Commissioner: Smaraim
 code 12
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-Succubi at the Caves
+[Lv.55] Succubi at the Caves
 
 <color=c1c1ff><font=4>NPC Commissioner</color></font>
 Smaraim
@@ -1812,6 +1834,8 @@ Smaraim's a weak sister who's scared of Succubi. They
 infest the Den of Norak as well as Castor.   
 You need to kill <color=fdb602>Succubi</color> at The Den of Norak and<color=fdb602> Castor Cave</color>
 and clear out the paths to Loa and Braiken.
+
+Level 55
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Succubi.</color>

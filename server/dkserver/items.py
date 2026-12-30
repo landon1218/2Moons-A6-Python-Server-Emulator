@@ -564,8 +564,9 @@ class Bag:
 class Storage(Bag):
     """NPC warehouse, ch["storage"]. ui_storagewnd.txt: 4 tabs of a 319x319 slot with 32 px cells = 10x10. The
     LoadStorage record (0x2040003, parser 0x491810) carries one u8 position split as page = pos/100,
-    y = pos%100/10, x = pos%10, so only pages 0..2 fit in it."""
-    KEY, PAGES, W, H = "storage", 3, 10, 10
+    y = pos%100/10, x = pos%10.  Two tabs: the client shows no more (btn_tab2 and btn_tab3 are invisible, 0x6b8900 knows btn_tab0 and
+    btn_tab1).  Until 1.4.2 there were three here, and what went into the third could not be seen or taken: inventory.stow_cursor gets it back."""
+    KEY, PAGES, W, H = "storage", 2, 10, 10
 
     @staticmethod
     def pos_join(b, x, y):
@@ -632,27 +633,27 @@ def no_room(ch, it):
     return "No room for %s: it needs %d x %d free cells in one piece. %d cells are free on %d pages, but none of the gaps is big enough." % (t["name"], w, h, free, bag.PAGES)
 
 
-def loadstorage_record(ch, key="storage"):
-    """LoadStorage (0x2040003): u16 TotalSize (BE), then {u8 size incl. these 2 bytes, u8 position, stream item}.
-    key "pet_bag" shows the pet's inventory in the same window."""
-    Storage(ch, key)
-    body = b""
-    for p, it in ch[key]:
-        s = stream(it)
-        body += struct.pack(">BB", len(s) + 2, p) + s
-    return struct.pack(">H", 2 + len(body)) + body
+RECORD = 960                                    # bytes of one record: a packet holds 1024 with its head (16) and the character (8)
+
+
+def load_records(entries):
+    """u16 TotalSize (BE), then {u8 size incl. these 2 bytes, u8 position, stream item}: as many records as the things need.
+    The client adds every record to what it has and counts none (0x48eaa0, 0x491810)."""
+    out = [b""]
+    for p, it in entries:
+        s = stream(it); s = struct.pack(">BB", len(s) + 2, p) + s
+        if len(out[-1]) + len(s) > RECORD - 2: out.append(b"")
+        out[-1] += s
+    return [struct.pack(">H", 2 + len(b)) + b for b in out]
+
+
+def loadstorage_records(ch):
+    """LoadStorage (0x2040003), as many messages as the things need"""
+    st = Storage(ch)
+    return load_records([e for e in st.entries if st.pos_split(e[0])[0] < st.PAGES])
 
 
 def loadbag_records(ch):
-    """LoadBag (0x2040002, parser 0x48eaa0): one message per bag (the PC counts 4 of them):
-    u16 TotalSize (BE), then {u8 size incl. these 2 bytes, u8 position, stream item}."""
+    """LoadBag (0x2040002, parser 0x48eaa0): one message per bag, more when a bag is full of gear with stones and options"""
     Bag(ch)
-    out = []
-    for b in range(BAGS):
-        body = b""
-        for p, it in ch["bag"]:
-            if p // BAG_CELLS == b:
-                s = stream(it)
-                body += struct.pack(">BB", len(s) + 2, p) + s
-        out.append(struct.pack(">H", 2 + len(body)) + body)
-    return out
+    return [r for b in range(BAGS) for r in load_records([e for e in ch["bag"] if e[0] // BAG_CELLS == b])]

@@ -1,7 +1,7 @@
 <cate> 680
 code 1
 {
-[Lv 42] Peace Offering
+[Lv.42] Peace Offering
 }
 
 code 13
@@ -18,6 +18,8 @@ didn't name it the Crevasse of Reconciliation. It would be
 better if the White Blades focused all their attention on
 the creatures from the Abyss instead of maintaining an
 ancient hatred.
+
+Level 42
 }
 
 </cate>
@@ -25,16 +27,16 @@ ancient hatred.
 <cate> 681
 code 11
 {
-Middle Finger from the White Blades
+[Lv.42] Middle Finger from the White Blades
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Peace Offering
+[Lv.42] Peace Offering
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Middle Finger from the White Blades
+[Lv.42] Middle Finger from the White Blades
 
 <color=c1c1ff><font=4>Details</color></font>
 The Azure Order is trying to make peace with the White
@@ -48,10 +50,13 @@ Tell <color=fdb602>Berks</color> in <color=fdb602>Braiken castle</color> that <c
 <color=fdb602>Crevasse</color> <color=fdb602>of Revenge</color>, "aren't interested in your f8cking
 charity."
 
+Level 42
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Berks.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 <color=00ff00>Azure Knight: Thunder Helmet</color>
 <color=00ff00>Segita Hunter: Tempest Helmet</color>
 <color=00ff00>Incar Magician: Minerva Helmet</color>
@@ -81,6 +86,7 @@ better if the White Blades focused all their attention on
 the creatures from the Abyss instead of maintaining an
 ancient hatred.
 
+Level 42
 }
 
 code 99
@@ -213,7 +219,7 @@ Not a problem. It's a lot warmer here, anyway.
 <cate> 690
 code 1
 {
-[Lv 42] The Insider
+[Lv.42] The Insider
 }
 
 code 13
@@ -229,6 +235,8 @@ over creation. Note to self: Don't go doing people favors.
 
 Andrew is a spy for The Azure Order.
 That sneaky little sh*t.
+
+Level 42
 }
 
 </cate>
@@ -236,26 +244,29 @@ That sneaky little sh*t.
 <cate> 691
 code 11
 {
-Andrew the Guard's Request
+[Lv.42] Andrew the Guard's Request
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Insider
+[Lv.42] The Insider
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Andrew the Guard's Request
+[Lv.42] Andrew the Guard's Request
 
 <color=c1c1ff><font=4>Details</color></font>
 Andrew, asked me to deliver a letter to <color=fdb602>Luxy</color> in <color=fdb602>Braiken</color>.
 
 - <color=fdb602>You will be rewarded after finishing the last quest.</color> -
 
+Level 42
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Luxy.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 Select one of:
 <color=00ff00>Soul Libier</color>
 <color=00ff00>Vigorous Necklet</color>
@@ -269,6 +280,8 @@ I was already on the way to Braiken, so I figured what
 the hell, it's not gonna kill me to carry a letter. Now it
 turns out that it's not for Luxy and I end up running all
 over creation. Note to self: Don't go doing people favors.
+
+Level 42
 }
 
 code 99
@@ -398,26 +411,29 @@ Who's it for then?
 <cate> 692
 code 11
 {
-Secret Letter
+[Lv.42] Secret Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Insider
+[Lv.42] The Insider
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Secret Letter
+[Lv.42] Secret Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 The letter wasn't for Luxy, but Yauze.
 
 Take <color=fdb602>Andrew's letter</color> to <color=fdb602>Yauze</color>.
 
+Level 42
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Yauze.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 Take one of:
 <color=00ff00>Soul Libier</color>
 <color=00ff00>Vigorous Necklet</color>
@@ -436,6 +452,8 @@ over creation. Note to self: Don't go doing people favors.
 
 Andrew is a spy for The Azure Order.
 That sneaky little sh*t.
+
+Level 42
 }
 
 code 99
@@ -547,7 +565,7 @@ Vigorous Necklet
 <cate> 700
 code 1
 {
-[Lv 42] The Cold
+[Lv.42] The Cold
 }
 
 code 13
@@ -565,6 +583,8 @@ bitches, that's for sure.
 Damn, these clothes look warm as a Loa whore. And
 they're even softer. I ought to think about getting some
 for myself.
+
+Level 42
 }
 
 </cate>
@@ -572,16 +592,16 @@ for myself.
 <cate> 701
 code 11
 {
-Freezing Balls(1)
+[Lv.42] Freezing Balls(1)
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Cold
+[Lv.42] The Cold
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Freezing Balls(1)
+[Lv.42] Freezing Balls(1)
 
 <color=c1c1ff><font=4>Details</color></font>
 Jackson is one of the White Blades who calls The
@@ -593,10 +613,13 @@ Go to <color=fdb602>Asray</color> in <color=fdb602>Denebe</color>, and get Jacks
 
 - <color=fdb602>You will be rewarded after finishing the last quest.</color> -
 
+Level 42
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Asray.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 <color=00ff00>Azure Knight: Titan Helmet</color>
 <color=00ff00>Segita Hunter: Silf Helmet</color>
 <color=00ff00>Incar Magician: Supia Helmet</color>
@@ -620,6 +643,8 @@ they'd be a little better off if Oscar hadn't sent
 back the supplies Berks shipped out here.
 These White Blades are some proud, vengeful
 sons of bitches, that's for sure.
+
+Level 42
 }
 
 code 99
@@ -741,16 +766,16 @@ Jackson couldn't stop talking about how his balls.
 <cate> 702
 code 11
 {
-Freezing Balls(2)
+[Lv.42] Freezing Balls(2)
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Cold
+[Lv.42] The Cold
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Freezing Balls(2)
+[Lv.42] Freezing Balls(2)
 
 <color=c1c1ff><font=4>Details</color></font>
 Jackson is one of the White Blades who calls The
@@ -760,10 +785,13 @@ needs some new clothes.
 
 Go to <color=fdb602>Asray</color> in <color=fdb602>Denebe</color>, and get Jackson's clothes.
 
+Level 42
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Jackson.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>10,000 DIL</color>
 <color=00ff00>Azure Knight: Titan Helmet</color>
 <color=00ff00>Segita Hunter: Silf Helmet</color>
 <color=00ff00>Incar Magician: Supia Helmet</color>
@@ -792,6 +820,8 @@ proud, vengeful sons of bitches, that's for sure.
 Damn, these clothes look warm as a Loa whore. And
 they're even softer. I ought to think about getting some
 for myself.
+
+Level 42
 }
 
 code 99
@@ -896,7 +926,7 @@ Great, thanks for the imagery.
 <cate> 710
 code 1
 {
-[Lv 40] The Saint of Blades
+[Lv.40] The Saint of Blades
 }
 
 code 13
@@ -920,6 +950,8 @@ White Blades wouldn't cut me down like a sick pig.
 The voice of The Saint is like the ringing of a
 hammer on steel. It would be wise to be in his
 good graces when he awakes.
+
+Level 40
 }
 
 </cate>
@@ -927,16 +959,16 @@ good graces when he awakes.
 <cate> 711
 code 11
 {
-Voice of The Saint
+[Lv.40] Voice of The Saint
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Saint of Blades
+[Lv.40] The Saint of Blades
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Voice of The Saint
+[Lv.40] Voice of The Saint
 
 <color=c1c1ff><font=4>Details</color></font>
 The Saint of Blades spoke to you.
@@ -944,6 +976,8 @@ The Saint of Blades spoke to you.
 Go to <color=fdb602>Baron</color> and tell him.
 
 - <color=fdb602>You will be rewarded after finishing the last quest.</color> -
+
+Level 40
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Baron.</color>
@@ -961,6 +995,8 @@ code 13
 The voice of The Saint is like the ringing of a
 hammer on steel. It would be wise to be in his
 good graces when he awakes.
+
+Level 40
 }
 
 code 99
@@ -1060,16 +1096,16 @@ Sounds pretty much like what I always do.
 <cate> 712
 code 11
 {
-Baron's Task
+[Lv.40] Baron's Task
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Saint of Blades
+[Lv.40] The Saint of Blades
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Baron's Task
+[Lv.40] Baron's Task
 
 <color=c1c1ff><font=4>Details</color></font>
 To get into The White Blades, you have to pass Baron's
@@ -1077,10 +1113,13 @@ test.
 
 Kill 30 <color=fdb602>Ishuma Hunters</color>.
 
+Level 40
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/30 Ishuma Hunters.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 Select one of:
 <color=00ff00>Might Gold Ring</color>
 <color=00ff00>Might Indigo Ring</color>
@@ -1099,6 +1138,8 @@ White Blades wouldn't cut me down like a sick pig.
 The voice of The Saint is like the ringing of a
 hammer on steel. It would be wise to be in his
 good graces when he awakes.
+
+Level 40
 }
 
 code 99
@@ -1199,16 +1240,16 @@ Might Indigo Ring
 <cate> 713
 code 11
 {
-Enemy of My Enemy
+[Lv.40] Enemy of My Enemy
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Saint of Blades
+[Lv.40] The Saint of Blades
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Enemy of My Enemy
+[Lv.40] Enemy of My Enemy
 
 <color=c1c1ff><font=4>Details</color></font>
 Baron still doesn't trust you enough.  
@@ -1216,10 +1257,13 @@ He has set another task for you.
 
 Kill 30 <color=fdb602>Ishuma Lancers</color>.
 
+Level 40
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/30 Ishuma Lancers.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Glory Gold Necklace</color>
 }
 
@@ -1243,6 +1287,8 @@ White Blades wouldn't cut me down like a sick pig.
 The voice of The Saint is like the ringing of a
 hammer on steel. It would be wise to be in his
 good graces when he awakes.
+
+Level 40
 }
 
 code 99
@@ -1354,7 +1400,7 @@ I can't say it hasn't been real. See ya.
 <cate> 720
 code 1
 {
-[Lv 50] Chamber of Goddess (4)
+[Lv.50] Chamber of Goddess (4)
 }
 
 code 13
@@ -1366,6 +1412,7 @@ encountered. His flame singed me bald. Curse his thick
 hide. Oh well, I guess I can always grow back what I lost,
 and the reward wasn't too shabby... What's a little hair?
 
+Level 50
 }
 
 </cate>
@@ -1373,16 +1420,16 @@ and the reward wasn't too shabby... What's a little hair?
 <cate> 721
 code 11
 {
-Fistrom
+[Lv.50] Fistrom
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Chamber of Goddess (4)
+[Lv.50] Chamber of Goddess (4)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fistrom
+[Lv.50] Fistrom
 
 <color=c1c1ff><font=4>Details</color></font>
 Fistrom, Demon of Fire that Trieste sealed behind The
@@ -1395,10 +1442,13 @@ Destroy <color=fdb602>Fistrom</color>.
 Then, return to <color=fdb602>Kata</color>.
 <color=fdb602>(Fistrom is vulnerable to ice attacks.) </color>
 
+Level 50
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Fistrom.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Copper Agate</color>
 }
 
@@ -1411,6 +1461,8 @@ I've encountered. His flame singed the me bald.
 Curse his thick hide. Oh well, I guess I can
 always grow back back what I lost, and the 
 reward wasn't too shabby... What's a little hair?
+
+Level 50
 }
 
 code 99
@@ -1537,7 +1589,7 @@ It was a sheer delight.
 <cate> 730
 code 1
 {
-[Lv 50] Chamber of Goddess (5)
+[Lv.50] Chamber of Goddess (5)
 }
 
 code 13
@@ -1547,6 +1599,8 @@ bitch. For sure my nipples got frostbite. They'll
 thaw, though, and it's good to weed out these
 hardcore monsters before I move to crush the
 hordes awaiting me in the temple.
+
+Level 50
 }
 
 </cate>
@@ -1554,16 +1608,16 @@ hordes awaiting me in the temple.
 <cate> 731
 code 11
 {
-Tider
+[Lv.50] Tider
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Chamber of Goddess (5)
+[Lv.50] Chamber of Goddess (5)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Tider
+[Lv.50] Tider
 
 <color=c1c1ff><font=4>Details</color></font>
 Tider, Lord of Ice, that Trieste sealed behind The Gate of
@@ -1576,10 +1630,13 @@ Destroy <color=fdb602>Tider</color>.
 Then, return to <color=fdb602>Kata</color>.
 <color=fdb602>(Tider is vulnerable to fire and curse attacks.) </color>
 
+Level 50
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Tider.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Silver Agate</color>
 }
 
@@ -1591,6 +1648,7 @@ thaw, though, and it's good to weed out these
 hardcore monsters before I move to crush the
 hordes awaiting me in the temple.
 
+Level 50
 }
 
 code 99
@@ -1735,7 +1793,7 @@ Brrr. Sure thing. Does she have some mittens?
 <cate> 740
 code 1
 {
-[Lv 50] Chamber of Goddess (6)
+[Lv.50] Chamber of Goddess (6)
 }
 
 code 13
@@ -1750,6 +1808,8 @@ the strength of my conviction, I cut him down.
 When the power hidden in this temple is mine, I
 will find Esimed's soul and drown it in the lake of
 pain for all eternity.
+
+Level 50
 }
 
 </cate>
@@ -1757,16 +1817,16 @@ pain for all eternity.
 <cate> 741
 code 11
 {
-Esimed
+[Lv.50] Esimed
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Chamber of Goddess (6)
+[Lv.50] Chamber of Goddess (6)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Esimed
+[Lv.50] Esimed
 
 <color=c1c1ff><font=4>Details</color></font>
 Esimed, Demon of Pain, that Trieste sealed behind The
@@ -1779,10 +1839,13 @@ Destroy <color=fdb602>Esimed</color>.
 Then, return to <color=fdb602>Kata</color>.
 <color=fdb602>(Esimed is vulnerable to curse and poison attacks.) </color>
 
+Level 50
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Esimed.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Gold Agate</color>
 }
 
@@ -1798,6 +1861,8 @@ the strength of my conviction, I cut him down.
 When the power hidden in this temple is mine, I
 will find Esimed's soul and drown it in the lake of
 pain for all eternity.
+
+Level 50
 }
 
 code 99
@@ -1928,7 +1993,7 @@ Whatever.
 <cate> 751
 code 11
 {
-Gate of Qualification
+[Lv.1] Gate of Qualification
 }
 
 code 100
@@ -2309,7 +2374,7 @@ No.
 <cate> 760
 code 1
 {
-[Lv 38] Chamber of Goddess (1)
+[Lv.38] Chamber of Goddess (1)
 }
 
 code 13
@@ -2328,6 +2393,8 @@ Well, I'm still walking and talking... which is actually better
 than that time in Braiken... but anyway, I guess these
 holy folks in the temple really need help, so I'm off to the
 hero's duty... and hopefully the hero's rewards.
+
+Level 38
 }
 
 </cate>
@@ -2335,16 +2402,16 @@ hero's duty... and hopefully the hero's rewards.
 <cate> 761
 code 11
 {
-Frizkhan Lord
+[Lv.38] Frizkhan Lord
 }
 
 code 12
 {
 <font=4><color=c1c1ff>Main Quest Title</font></color>
-Chamber of Goddess (1)
+[Lv.38] Chamber of Goddess (1)
 
 <font=4><color=c1c1ff>Sub Quest Title</font></color>
-Frizkhan Lord
+[Lv.38] Frizkhan Lord
 
 <font=4><color=c1c1ff>Details</font></color>
 The Frizkhan Lord that Trieste sealed behind The Gate of
@@ -2356,10 +2423,13 @@ Head north in the <color=fdb602>Parca Temple</color>, pass through the <color=fd
 the <color=fdb602>Frizkhan Lord</color> that lies therein. Then, return to <color=fdb602>Kata</color>.
 <color=fdb602>(Frizkhan Lord is vulnerable to curses.) </color>
 
+Level 38
+
 <font=4><color=c1c1ff>Progress</font></color>
 <color=fdb602>Defeated <COUNT1>/1 Frizkhan Lord.</color>
 
 <font=4><color=c1c1ff>Rewards</font></color>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Copper Agate</color>
 }
 
@@ -2379,6 +2449,8 @@ Well, I'm still walking and talking... which is actually better
 than that time in Braiken... but anyway, I guess these
 holy folks in the temple really need help, so I'm off to the
 hero's duty... and hopefully the hero's rewards.
+
+Level 38
 }
 
 code 99
@@ -2529,7 +2601,7 @@ It was nothing.
 <cate> 770
 code 1
 {
-[Lv 42] Chamber of Goddess (2)
+[Lv.42] Chamber of Goddess (2)
 }
 
 code 13
@@ -2544,6 +2616,8 @@ architecture.
 I suppose I should do my best to help them. It 
 would suck if the forces of the Abyss totally 
 moved in here.
+
+Level 42
 }
 
 </cate>
@@ -2551,16 +2625,16 @@ moved in here.
 <cate> 771
 code 11
 {
-Giant Horace
+[Lv.42] Giant Horace
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Chamber of Goddess (2)
+[Lv.42] Chamber of Goddess (2)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Giant Horace
+[Lv.42] Giant Horace
 
 <color=c1c1ff><font=4>Details</color></font>
 The Giant Horace that Trieste sealed behind The Gate of
@@ -2573,10 +2647,13 @@ Destroy the <color=fdb602>Giant Horace</color> that lies therein. Then, return
 to <color=fdb602>Kata</color>.
 <color=fdb602>(Giant Horace is vulnerable to lightning.) </color>
 
+Level 42
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Giant Horace.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Copper Agate</color>
 }
 
@@ -2591,6 +2668,8 @@ architecture.
 
 I suppose I should do my best to help them. It would 
 suck if the forces of the Abyss totally moved in here.
+
+Level 42
 }
 
 code 99
@@ -2714,7 +2793,7 @@ I kill giants before lunch. No problem.
 <cate> 780
 code 1
 {
-[Lv 47] Chamber of Goddess (3)
+[Lv.47] Chamber of Goddess (3)
 }
 
 code 13
@@ -2729,6 +2808,8 @@ from jumping in without looking, I guess. I mean, anyone
 could see she was more of a nightmare than a dream and
 up to no good. Well, she's up to nothing now. I f8cked her
 the only way that counts. Dead.
+
+Level 47
 }
 
 </cate>
@@ -2736,16 +2817,16 @@ the only way that counts. Dead.
 <cate> 781
 code 11
 {
-Succubus Queen
+[Lv.47] Succubus Queen
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Chamber of Goddess (3)
+[Lv.47] Chamber of Goddess (3)
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Succubus Queen
+[Lv.47] Succubus Queen
 
 <color=c1c1ff><font=4>Details</color></font>
 The Succubus Queen that Trieste sealed behind The Gate
@@ -2758,10 +2839,13 @@ Destroy the <color=fdb602>Succubus Queen</color> that lies therein. Then,
 return to <color=fdb602>Kata</color>.
 <color=fdb602>(Succubus Queen is vulnerable to physical attack.) </color>
 
+Level 47
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Succubus Queen.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Copper Agate</color>
 }
 
@@ -2777,6 +2861,8 @@ from jumping in without looking, I guess. I mean, anyone
 could see she was more of a nightmare than a dream and
 up to no good. Well, she's up to nothing now. I f8cked her
 the only way that counts. Dead.
+
+Level 47
 }
 
 code 99
@@ -2899,7 +2985,7 @@ Um... So will I, if I don't have nightmares.
 <cate> 791
 code 11
 {
-Gate of Challenge
+[Lv.1] Gate of Challenge
 }
 
 code 10000
@@ -3267,7 +3353,7 @@ code 700
 <cate> 800
 code 1
 {
-[Lv 70] Bug Hunt
+[Lv.70] Bug Hunt
 }
 
 code 13
@@ -3276,6 +3362,8 @@ code 13
 
 I'm glad that's finally done. I'm going to be
 cleaning sand out of my crack for a week.
+
+Level 70
 }
 
 </cate>
@@ -3283,25 +3371,28 @@ cleaning sand out of my crack for a week.
 <cate> 801
 code 11
 {
-Guila's Revenge
+[Lv.70] Guila's Revenge
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Bug Hunt
+[Lv.70] Bug Hunt
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Guila's Revenge
+[Lv.70] Guila's Revenge
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb602>50 Tootsies</color>, and return to <color=fdb602>Guila</color>.
 Tootsies are near the <color=fdb602>Northern area of Draco Desert</color>.
 
+Level 70
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Tootsies.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 Select one of:
 <color=00ff00>Medial(Def +18)</color>
 <color=00ff00>Rhombus(Phy Atk +33)</color>
@@ -3314,6 +3405,8 @@ code 13
 
 I'm glad that's finally done. I'm going to be
 cleaning sand out of my crack for a week.
+
+Level 70
 }
 
 code 99
@@ -3451,7 +3544,7 @@ Pyramid
 <cate> 810
 code 1
 {
-[Lv 69] The Desert Gambit
+[Lv.69] The Desert Gambit
 }
 
 code 13
@@ -3475,6 +3568,8 @@ Hamon's paying knights' wages for the work. Who knows?
 The crazy bastard might actually fulfill his dream out here
 some day. Oh, who am I kidding? This is a fool's errand at
 best, and a deathtrap, more than likely.
+
+Level 69
 }
 
 </cate>
@@ -3482,16 +3577,16 @@ best, and a deathtrap, more than likely.
 <cate> 811
 code 11
 {
-Supply Lines
+[Lv.69] Supply Lines
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Desert Gambit
+[Lv.69] The Desert Gambit
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Supply Lines
+[Lv.69] Supply Lines
 
 <color=c1c1ff><font=4>Details</color></font>
 Hamon, needs you to help him open up trade routes so he
@@ -3501,10 +3596,13 @@ death.
 Kill <color=fdb602>50 Atars</color> in <color=fdb602>the Northeastern area of Draco desert</color> and
 return to <color=fdb602>Hamon</color>.
 
+Level 69
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Atars.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>August Gold Necklace (Def +16)</color>
 }
 
@@ -3523,6 +3621,8 @@ unsustainable trade routes.
 
 But damn if he doesn't pay well.
 <color=c1c1ff></color>
+
+Level 69
 }
 
 code 99
@@ -3645,16 +3745,16 @@ Touching... I always root for the underdog.
 <cate> 812
 code 11
 {
-Seeds of Hope
+[Lv.69] Seeds of Hope
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Desert Gambit
+[Lv.69] The Desert Gambit
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Seeds of Hope
+[Lv.69] Seeds of Hope
 
 <color=c1c1ff><font=4>Details</color></font>
 Hamon's trying to farm this harsh land.
@@ -3664,10 +3764,13 @@ he needs to use.
 Kill 50 <color=fdb602>Deadeyes</color> in <color=fdb602>northeastern area of Draco desert</color> and
 return to <color=fdb602>Hamon</color>.
 
+Level 69
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Deadeyes.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 Select one of:
 <color=00ff00>Mithril Gold Ring(Phy Atk +29)</color>
 <color=00ff00>Mithril Indigo Ring(Mag Atk +24)</color>
@@ -3694,6 +3797,8 @@ Hamon's paying knights' wages for the work. Who knows?
 The crazy bastard might actually fulfill his dream out here
 some day. Oh, who am I kidding? This is a fool's errand at
 best, and a deathtrap, more than likely.
+
+Level 69
 }
 
 code 99
@@ -3822,7 +3927,7 @@ Mithril Indigo Ring
 <cate> 820
 code 1
 {
-[Lv 67] A Merchant in the Desert
+[Lv.67] A Merchant in the Desert
 }
 
 code 13
@@ -3838,6 +3943,8 @@ But he does have some innovative ideas about
 supply and demand. Maybe he's a genius. Or
 maybe he's just a madman in the middle of the 
 f8cking desert.
+
+Level 67
 }
 
 </cate>
@@ -3845,16 +3952,16 @@ f8cking desert.
 <cate> 821
 code 11
 {
-Zemaraim's Request
+[Lv.67] Zemaraim's Request
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Merchant in the Desert
+[Lv.67] A Merchant in the Desert
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Zemaraim's Request
+[Lv.67] Zemaraim's Request
 
 <color=c1c1ff><font=4>Details</color></font>
 Zemaraim is the only merchant in the Draco desert village.
@@ -3864,10 +3971,13 @@ wants you to help him out.
 Kill <color=fdb602>50 Tentacles</color> in <color=fdb602>Northeastern area</color> <color=fdb602>of Draco desert</color> and
 return to <color=fdb602>Zemaraim</color>.
 
+Level 67
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Tentacles.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Copper Agate</color>
 }
 
@@ -3878,6 +3988,8 @@ Zemaraim's Request
 This guy's a f8cking ripoff artist, no doubt
 about that. But copper agates ain't easy to
 come by.
+
+Level 67
 }
 
 code 99
@@ -4006,7 +4118,7 @@ Good call...
 <cate> 10000
 code 11
 {
-Breaking the Seal
+[Lv.65] Breaking the Seal
 }
 
 code 100
@@ -4111,7 +4223,7 @@ Maybe I'll go check out the frozen wastes.
 <cate> 11000
 code 11
 {
-Road to Crespo
+[Lv.55] Road to Crespo
 }
 
 code 100

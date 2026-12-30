@@ -2,7 +2,7 @@
 
 code 1
 {
-[Lv. 130] Wings of Legend
+[Lv.130] Wings of Legend
 }
 
 code 2
@@ -19,6 +19,8 @@ Prove your mastery over Python Castle's dread lords.
 Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
 then return to the Rebirth Master to claim your
 class-specific Lv. 130 Ascendant Wings.
+
+Level 130
 }
 </cate>
 
@@ -26,7 +28,7 @@ class-specific Lv. 130 Ascendant Wings.
 
 code 1
 {
-[Lv. 130] Wings of Legend
+[Lv.130] Wings of Legend
 }
 
 code 2
@@ -44,7 +46,7 @@ You have already completed this quest.
 
 code 11
 {
-Trial of the Ascendant Wings
+[Lv.130] Trial of the Ascendant Wings
 }
 
 code 12
@@ -54,6 +56,8 @@ Prove your mastery over Python Castle's dread lords.
 Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
 then return to the Rebirth Master to claim your
 class-specific Lv. 130 Ascendant Wings.
+
+Level 130
 
 Progress
 <COUNT1>/1 Baphomet
@@ -69,6 +73,8 @@ Prove your mastery over Python Castle's dread lords.
 Defeat <COUNT1>/1 Baphomet and <COUNT2>/1 Favnil,
 then return to the Rebirth Master to claim your
 class-specific Lv. 130 Ascendant Wings.
+
+Level 130
 }
 
 code 99
@@ -168,7 +174,7 @@ Wear your Ascendant Wings with pride, warrior!
 
 code 1
 {
-[Lv. 200] Wings of Legend
+[Lv.130] Wings of Legend
 }
 
 code 2
@@ -186,7 +192,7 @@ You have already completed this quest.
 
 code 11
 {
-Wings of Transcendence
+[Lv.200] Wings of Transcendence
 }
 
 code 12
@@ -196,6 +202,8 @@ The ultimate trial for Trieste's strongest heroes.
 Hunt down <COUNT1>/1 Shadow Akris and defeat
 <COUNT2>/1 Tyrant Rudene, then return to the
 Rebirth Master for your Lv. 200 Celestial Wings.
+
+Level 200
 
 Progress
 <COUNT1>/1 Shadow Akris
@@ -211,6 +219,8 @@ The ultimate trial for Trieste's strongest heroes.
 Hunt down <COUNT1>/1 Shadow Akris and defeat
 <COUNT2>/1 Tyrant Rudene, then return to the
 Rebirth Master for your Lv. 200 Celestial Wings.
+
+Level 200
 }
 
 code 99
@@ -309,7 +319,7 @@ You now soar above all mortals in Trieste!
 <cate> 1281
 code 11
 {
-Return to Avalon Island
+[Lv.1] Return to Avalon Island
 }
 
 code 100
@@ -350,7 +360,7 @@ The altar falls silent.
 <cate> 1781
 code 11
 {
-[Exchange] Map of Fortress [Ark]
+[Lv.131] [Exchange] Map of Fortress [Ark]
 }
 
 code 100

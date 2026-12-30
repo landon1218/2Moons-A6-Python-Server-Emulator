@@ -418,6 +418,14 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 22,SKILL,110,Character\Healer\skill\HIL_SKL_WIP_PIUVELOS_LV3_03_3.anim,10,1,1,0,0,0.22,0,0,0,0,0
 22,SKILL,111,Character\Healer\skill\HIL_SKL_WIP_SPIRIT_EMISSION_01.anim,10,1,1,0,0,1,0,0,0,0,0
 22,SKILL,112,Character\Healer\skill\HIL_SKL_WIP_SPIRIT_EMISSION_02.anim,10,1,1,0,0,0.25,0,0,0,0,0
+1,SKILL,45,Character\Healer\skill\HIL_SKL_WIP_RISE_PIERCE_01.anim,10,1,1,0,0,0.8,0,0,0,848,0
+1,SKILL,46,Character\Healer\skill\HIL_SKL_WIP_RISE_PIERCE_02.anim,10,1,1,0,0,1,0,0,0,0,0
+1,SKILL,47,Character\Healer\skill\HIL_SKL_WIP_RISE_PIERCE_03.anim,10,1,1,0,0,0.4,0,0,0,0,0
+22,SKILL,43,Character\Healer\skill\HIL_SKL_WIP_SPIRIT_EMISSION_01.anim,10,1,1,0,0,1,0,0,0,847,0
+22,SKILL,44,Character\Healer\skill\HIL_SKL_WIP_SPIRIT_EMISSION_02.anim,10,1,1,0,0,0.25,0,0,0,0,0
+22,SKILL,45,Character\Healer\skill\HIL_SKL_WIP_RISE_PIERCE_01.anim,10,1,1,0,0,0.8,0,0,0,848,0
+22,SKILL,46,Character\Healer\skill\HIL_SKL_WIP_RISE_PIERCE_02.anim,10,1,1,0,0,1,0,0,0,0,0
+22,SKILL,47,Character\Healer\skill\HIL_SKL_WIP_RISE_PIERCE_03.anim,10,1,1,0,0,0.4,0,0,0,0,0
 23,STAND,0,Character\Healer\Motion\NAC\HIL_NAC_STAND_01.anim,5,1,2,0,0,0,0,0,0,0,0
 23,STAND,1,Character\Healer\Motion\NAC\HIL_NAC_STAND_01.anim,5,1,2,0,0,0,0,0,0,0,0
 23,REVIVE,0,Character\Healer\Motion\HIL_COM_REVIVE_01.anim,1,1,4,0,0,0,0,0,0,0,0

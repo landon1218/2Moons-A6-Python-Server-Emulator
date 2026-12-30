@@ -1,7 +1,7 @@
 <cate> 10
 code 1
 {
-Dorothy's Errand
+[Lv.5] Dorothy's Errand
 
 }
 
@@ -31,6 +31,8 @@ owes Dorothy.
 <color=c1c1ff>Reality of a Guard</color>
 
 Poor Tanzawa. Hopefully, he'll learn his lesson this time.
+
+Level 5
 }
 
 </cate>
@@ -50,19 +52,21 @@ code 5
 
 code 11
 {
-Dorothy's I.O.U.
+[Lv.5] Dorothy's I.O.U.
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Dorothy's Errand
+[Lv.5] Dorothy's Errand
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Dorothy's I.O.U.
+[Lv.5] Dorothy's I.O.U.
 
 <color=c1c1ff><font=4>Details</color></font>
 Meet <color=fdb602>Juschni </color>and ask about <color=fdb602>Dorothy's </color>I.O.U.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -76,8 +80,7 @@ code 13
 
 Dorothy thinks Juschni might have some answers.
 
-
-
+Level 5
 }
 
 code 99
@@ -190,21 +193,23 @@ code 5
 
 code 11
 {
-Juschni's Guess
+[Lv.5] Juschni's Guess
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Dorothy's Errand
+[Lv.5] Dorothy's Errand
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Juschni's Guess
+[Lv.5] Juschni's Guess
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Embarco</color>, the drunk <color=fdb602>Juschni</color> spoke of can be 
 found at<color=fdb602> the Tavern near the West Gate of the </color>
 <color=fdb602>castle</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -223,6 +228,7 @@ Dorothy thinks Juschni might have some answers.
 Juschni thinks Embarco might be the guy, but he could be
 wrong.
 
+Level 5
 }
 
 code 99
@@ -308,20 +314,22 @@ code 5
 
 code 11
 {
-Guard Tanzawa
+[Lv.5] Guard Tanzawa
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Dorothy's Errand
+[Lv.5] Dorothy's Errand
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Guard Tanzawa
+[Lv.5] Guard Tanzawa
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Embarco</color> pointed out <color=fdb602> </color>Western Guard<color=fdb602> Tanzawa</color>.
 He is standing at<color=fdb602> the West Gate</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -344,6 +352,8 @@ wrong.
 
 Embarco thinks Tanzawa gambled away the money he
 owes Dorothy.
+
+Level 5
 }
 
 code 99
@@ -425,21 +435,23 @@ code 5
 
 code 11
 {
-Reality of a Guard
+[Lv.5] Reality of a Guard
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Dorothy's Errand
+[Lv.5] Dorothy's Errand
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Reality of a Guard
+[Lv.5] Reality of a Guard
 
 <color=c1c1ff><font=4>Details</color></font>
 Hear from <color=fdb602>Tanzawa </color>that he will pay back for 
 sure, and return to <color=fdb602>Dorothy</color> and tell her the 
 story.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -469,6 +481,7 @@ owes Dorothy.
 
 Poor Tanzawa. Hopefully, he'll learn his lesson this time.
 
+Level 5
 }
 
 code 99
@@ -540,7 +553,7 @@ Just give me the damn money.
 <cate> 40
 code 1
 {
-Sonia's Box
+[Lv.5] Sonia's Box
 }
 
 code 2
@@ -574,6 +587,8 @@ I've got to find this Yachi character.
 
 Yachi bought to Sonia's box, which he intended to give to
 her as a gift, and broke it. Moron.
+
+Level 5
 }
 
 </cate>
@@ -594,22 +609,24 @@ code 5
 
 code 11
 {
-The Lost Box
+[Lv.5] The Lost Box
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Sonia's Box
+[Lv.5] Sonia's Box
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-The Lost Box
+[Lv.5] The Lost Box
 
 <color=c1c1ff><font=4>Details</color></font>
 Per the request of <color=fdb602>Sonia</color><font=4>, </font> find the box that she 
 lost.
 
 Find <color=fdb602>Gilbert</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -624,6 +641,7 @@ code 13
 Sonia remembers telling Gilbert about the box.
 He might remember something.
 
+Level 5
 }
 
 code 99
@@ -748,21 +766,23 @@ code 5
 
 code 11
 {
-Gilbert's Doubt
+[Lv.5] Gilbert's Doubt
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Sonia's Box
+[Lv.5] Sonia's Box
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Gilbert's Doubt
+[Lv.5] Gilbert's Doubt
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Goofy</color> might have the box.
 
 Go find <color=fdb602>Goofy</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -781,6 +801,7 @@ He might remember something.
 
 Gilbert thinks Goofy stole the box.
 
+Level 5
 }
 
 code 99
@@ -856,21 +877,23 @@ code 5
 
 code 11
 {
-Goofy's Testimony
+[Lv.5] Goofy's Testimony
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Sonia's Box
+[Lv.5] Sonia's Box
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Goofy's Testimony
+[Lv.5] Goofy's Testimony
 
 <color=c1c1ff><font=4>Details</color></font>
 Goofy sold the box to <color=fdb602>Yachi</color>.
 
 Go find <color=fdb602>Yachi</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -895,6 +918,8 @@ Goofy stole the box, no doubt about it. He's
 already a beggar, no need to turn him in and
 make his life any worse.
 I've got to find this Yachi character.
+
+Level 5
 }
 
 code 99
@@ -982,21 +1007,23 @@ code 5
 
 code 11
 {
-The Truth of the Case
+[Lv.5] The Truth of the Case
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Sonia's Box
+[Lv.5] Sonia's Box
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-The Truth of the Case
+[Lv.5] The Truth of the Case
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Yachi</color> broke the box.
 
 I better tell <color=fdb602>Sonia</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -1028,6 +1055,8 @@ I've got to find this Yachi character.
 
 Yachi bought Sonia's box, which he intended
 to give to her as a gift, and broke it. Moron.
+
+Level 5
 }
 
 code 99
@@ -1094,7 +1123,7 @@ No problem.
 <cate> 50
 code 1
 {
-[Lv 25] A Secret Letter to the Militiamen
+[Lv.25] A Secret Letter to the Militiamen
 }
 
 code 2
@@ -1125,7 +1154,9 @@ Lobo has the answers I'm looking for.
 <color=c1c1ff>The Passage to Castor Cave</color>
 
 Castor is a dangerous place. I'd best prepare
-and stock up on supplies before I leave.  
+and stock up on supplies before I leave.
+
+Level 25
 }
 
 </cate>
@@ -1146,22 +1177,24 @@ code 5
 
 code 11
 {
-An Important Secret Letter
+[Lv.25] An Important Secret Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Secret Letter to the Militiamen
+[Lv.25] A Secret Letter to the Militiamen
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-An Important Secret Letter
+[Lv.25] An Important Secret Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 Take the <color=fdb602>Secret Letter</color> that you've received 
 from <color=fdb602>Sonia</color> to<color=fdb602> Eloi</color>.
 <font=4> </font>
 <color=fdb602>Eloi is on Master's Row</color>.
+
+Level 25
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -1175,6 +1208,8 @@ code 13
 
 How important is this letter? Only one way to
 find out.
+
+Level 25
 }
 
 code 99
@@ -1313,7 +1348,7 @@ code 5
 
 code 11
 {
-Lobo's Information
+[Lv.25] Lobo's Information
 Lobo is camped in the southeast corner of the
 city.
 }
@@ -1321,16 +1356,18 @@ city.
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Secret Letter to the Militiamen
+[Lv.25] A Secret Letter to the Militiamen
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Lobo's Information
+[Lv.25] Lobo's Information
 
 <color=c1c1ff><font=4>Details</color></font>
 Take the <color=fdb602>Secret Letter </color>that you've received from 
 <color=fdb602>Sonia</color> to <color=fdb602>Lobo</color>.
 <font=4> </font>
 <color=fdb602>Lobo </color>is in <color=fdb602>the southeast corner of the city</color>.
+
+Level 25
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Barthol.</color>
@@ -1349,6 +1386,7 @@ find out.
 
 Lobo has the answers I'm looking for.
 
+Level 25
 }
 
 code 99
@@ -1455,16 +1493,16 @@ code 5
 
 code 11
 {
-The Passage to Castor Cave
+[Lv.25] The Passage to Castor Cave
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Secret Letter to the Militiamen
+[Lv.25] A Secret Letter to the Militiamen
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-The Passage to Castor Cave
+[Lv.25] The Passage to Castor Cave
 
 <color=c1c1ff><font=4>Details</color></font>
 Take the <color=fdb602>Secret Letter </color>you've received from 
@@ -1474,6 +1512,8 @@ Once you get to <color=fdb602>Castor Cave</color>, You'll know who
 to give the letter to.
 
 Castor Cave is in <color=fdb602>North Morte</color>.
+
+Level 25
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -1493,7 +1533,7 @@ Castor Cave is in <color=fdb602>North Morte</color>.
 <color=00ff00>Half Bagi: Nasrijel Boots</color>
 
 
-<color=00ff00>Extra Rewards: 900 DIL</color>
+<color=00ff00>Extra Rewards: 3,750 DIL</color>
 }
 
 code 13
@@ -1510,8 +1550,9 @@ Lobo has the answers I'm looking for.
 <color=c1c1ff>The Passage to Castor Cave</color>
 
 Castor is a dangerous place. I'd best stock up 
-on supplies before I leave.  
+on supplies before I leave.
 
+Level 25
 }
 
 code 99
@@ -1605,7 +1646,7 @@ Yeah, sure. Well, good luck.
 <cate> 60
 code 1
 {
-A Drunkard: Embarco
+[Lv.5] A Drunkard: Embarco
 }
 
 code 2
@@ -1634,6 +1675,7 @@ He might be a drunk, but I don't think He's lying.
 I'll find out if Britten stole that ring, even if I have to kill
 him to do it.
 
+Level 5
 }
 
 </cate>
@@ -1655,19 +1697,21 @@ code 5
 
 code 11
 {
-The Drunkard's Friend
+[Lv.5] The Drunkard's Friend
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Drunkard: Embarco
+[Lv.5] A Drunkard: Embarco
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-The Drunkard's Friend
+[Lv.5] The Drunkard's Friend
 
 <color=c1c1ff><font=4>Details</color></font>
 Take the <color=fdb602>drink </color>from <color=fdb602>Embarco </color>to <color=fdb602>Juschni</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -1680,6 +1724,8 @@ code 13
 They used to be friends, I wonder what happened? Best
 thing to do is bring this bottle to Juschni and find out, I
 guess.
+
+Level 5
 }
 
 code 99
@@ -1807,19 +1853,21 @@ code 5
 
 code 11
 {
-Juschni's Answer
+[Lv.5] Juschni's Answer
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Drunkard: Embarco
+[Lv.5] A Drunkard: Embarco
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Juschni's Answer
+[Lv.5] Juschni's Answer
 
 <color=c1c1ff><font=4>Details</color></font>
 Tell <color=fdb602>Embarco</color> what <color=fdb602>Juschni </color>said.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -1839,6 +1887,8 @@ guess.
 
 Juschni seems to hate Embarco so much. Still, Embarco is
 quite pitiable.
+
+Level 5
 }
 
 code 99
@@ -1910,19 +1960,21 @@ code 5
 
 code 11
 {
-Precious Friendship
+[Lv.5] Precious Friendship
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Drunkard: Embarco
+[Lv.5] A Drunkard: Embarco
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Precious Friendship
+[Lv.5] Precious Friendship
 
 <color=c1c1ff><font=4>Details</color></font>
 Go to <color=fdb602>Britten </color>and ask about the <color=fdb602>ring</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -1949,6 +2001,7 @@ He might be a drunk, but I don't think He's lying.
 I'll find out if Britten stole that ring, even if I have to kill
 him to do it.
 
+Level 5
 }
 
 code 99
@@ -2104,7 +2157,7 @@ It's better to die with a clean conscience.
 <cate> 70
 code 1
 {
-Lost Key
+[Lv.5] Lost Key
 }
 
 code 2
@@ -2122,6 +2175,8 @@ code 13
 Holde doesn't seem well because he lost the
 key.
 May be he is worried and cannot work.
+
+Level 5
 }
 
 </cate>
@@ -2142,16 +2197,16 @@ code 5
 
 code 11
 {
-Holde's Request
+[Lv.5] Holde's Request
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Lost Key
+[Lv.5] Lost Key
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Holde's Request
+[Lv.5] Holde's Request
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Holde </color>from <color=fdb602>Braiken Castle </color>lost the <color=fdb602>warehouse </color>
@@ -2163,6 +2218,8 @@ Find Bebero, get the key, and return it to Holde.
 
 Bebero is working in a <color=fdb602>field just south of the </color>
 <color=fdb602>East Gate</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2178,6 +2235,8 @@ code 13
 Holde doesn't seem well because he lost the
 key.
 May be he is worried and cannot work.
+
+Level 5
 }
 
 code 99
@@ -2299,7 +2358,7 @@ Wow! I'll try not to spend it all in one place.
 <cate> 80
 code 1
 {
-A Youthful Lady
+[Lv.8] A Youthful Lady
 }
 
 code 2
@@ -2316,6 +2375,8 @@ code 13
  
 Some lady came crying and asked me to give a
 brooch to Bebero... what's the deal?
+
+Level 8
 }
 
 </cate>
@@ -2336,16 +2397,16 @@ code 5
 
 code 11
 {
-Lady's Brooch
+[Lv.8] Lady's Brooch
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Youthful Lady
+[Lv.8] A Youthful Lady
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Lady's Brooch
+[Lv.8] Lady's Brooch
 
 <color=c1c1ff><font=4>Details</color></font>
 A lady gave a<color=fdb602> brooch </color>to <color=fdb602>Luxy </color>to give to <color=fdb602>Bebero</color>.
@@ -2353,6 +2414,8 @@ But Luxy is too busy to go herself; she wants
 you to take the brooch to Bebero.
 
 <color=fdb602>Bebero </color>is located south  <color=fdb602>of the East Gate</color>.
+
+Level 8
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2367,6 +2430,8 @@ code 13
  
 Some lady came crying and asked me to give a
 brooch to Bebero... what's the deal?
+
+Level 8
 }
 
 code 99
@@ -2481,7 +2546,7 @@ No problem, old man.
 <cate> 90
 code 1
 {
-The Farmer's Daughter
+[Lv.5] The Farmer's Daughter
 }
 
 code 2
@@ -2502,6 +2567,8 @@ thinks Morte might know where she is.
 <color=c1c1ff>Morte's Memories</color>
 
 Morte thinks Yuki went to Loa.
+
+Level 5
 }
 
 </cate>
@@ -2522,16 +2589,16 @@ code 5
 
 code 11
 {
-Farmer Bebero's Worries
+[Lv.5] Farmer Bebero's Worries
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Farmer's Daughter
+[Lv.5] The Farmer's Daughter
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Farmer Bebero's Worries
+[Lv.5] Farmer Bebero's Worries
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Farmer Bebero</color> is worried because his daughter
@@ -2542,6 +2609,8 @@ He might know something about Bebero's
 daughter.
 
 Morte can be found on the <color=fdb602>west side of Braiken</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2554,8 +2623,9 @@ code 13
 <color=c1c1ff>Farmer Bebero's Worries</color>
 
 Bebero's worried about his daughter, Yuki. He
-thinks Morte might know where she is. 
+thinks Morte might know where she is.
 
+Level 5
 }
 
 code 99
@@ -2672,16 +2742,16 @@ code 5
 
 code 11
 {
-Morte's Memories
+[Lv.5] Morte's Memories
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Farmer's Daughter
+[Lv.5] The Farmer's Daughter
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Morte's Memories
+[Lv.5] Morte's Memories
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Morte</color> has asked for money. 
@@ -2694,6 +2764,8 @@ Go North from here to North Ares.
 From there, go to Deneb.  
 Head southwest to North Morte, and from there 
 go to Loa.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2713,6 +2785,7 @@ thinks Morte might know where she is.
 
 Morte thinks Yuki went to Loa.
 
+Level 5
 }
 
 code 99
@@ -2802,7 +2875,7 @@ You ask me? Yachi's a loser, but it's your life.
 <cate> 100
 code 1
 {
-[Lv 16] Yauze's Research
+[Lv.16] Yauze's Research
 }
 
 code 2
@@ -2826,7 +2899,7 @@ For the sake of the men dying weaponless in
 battle, I must bring this letter to Noire in
 Denebe.
 
-
+Level 16
 }
 
 </cate>
@@ -2847,20 +2920,22 @@ code 5
 
 code 11
 {
-Nicole's Letter
+[Lv.16] Nicole's Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Yauze's Research
+[Lv.16] Yauze's Research
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Nicole's Letter
+[Lv.16] Nicole's Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You have to bring the<color=fdb602> letter from Nicole </color>to <color=fdb602>Yauze</color>. 
 You'll find him in the northeast corner of the city.  
+
+Level 16
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -2875,6 +2950,7 @@ code 13
 Nicole's letter must be important. Yauze is an
 Incar Master.
 
+Level 16
 }
 
 code 99
@@ -3001,16 +3077,16 @@ code 5
 
 code 11
 {
-Weapon Making Methods
+[Lv.16] Weapon Making Methods
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Yauze's Research
+[Lv.16] Yauze's Research
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Weapon Making Methods
+[Lv.16] Weapon Making Methods
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb802>The letter from Nicole </color>contained <color=fdb802>weapon making </color>
@@ -3018,6 +3094,8 @@ Weapon Making Methods
 Bring the letter to Noire in Denebe.
 
 Go to <color=fdb802>Denebe by way of North Ares</color>.
+
+Level 16
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -3045,6 +3123,8 @@ Incar Master.
 For the sake of the men dying weaponless in
 battle, I must bring this letter to Noire in
 Denebe.
+
+Level 16
 }
 
 code 99
@@ -3152,7 +3232,7 @@ Sure, why not? Hey, good luck.
 <cate> 110
 code 1
 {
-[Lv 35] A Love Story
+[Lv.35] A Love Story
 }
 
 code 2
@@ -3182,6 +3262,7 @@ Eternity.
 I have to bring the Heart of Eternity back to
 Noire so he can cure his wife.
 
+Level 35
 }
 
 </cate>
@@ -3202,16 +3283,16 @@ code 5
 
 code 11
 {
-Worries of the Village Chief
+[Lv.35] Worries of the Village Chief
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Love Story
+[Lv.35] A Love Story
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Worries of the Village Chief
+[Lv.35] Worries of the Village Chief
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Heart of Eternity</color> is needed to cure <color=fdb602>Noire's wife</color>.
@@ -3231,6 +3312,8 @@ moving northward to find the temple.
 Go <color=fdb602>north </color>from here to reach <color=fdb602>Heiharp. </color>Then, head  
 <color=fdb602>north</color> to find the temple..
 
+Level 35
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Kata.</color>
 
@@ -3245,6 +3328,7 @@ Noire's wife has Abaddon's Rot.
 The only cure can be found in the Parca Temple
 in northern Heiharp.
 
+Level 35
 }
 
 code 99
@@ -3370,16 +3454,16 @@ code 5
 
 code 11
 {
-Doomed Lovers 
+[Lv.35] Doomed Lovers 
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-A Love Story
+[Lv.35] A Love Story
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
- Doomed Lovers
+[Lv.35] Doomed Lovers
 
 <color=c1c1ff><font=4>Details</color></font>
 You may receive the <color=fdb602>Heart of Eternity </color>by killing 
@@ -3390,10 +3474,13 @@ You may receive the Heart of Eternity by killing
 10 Frizkhan.
 Frizkhan are located at Heiharp.
 
+Level 35
+
 <color=c1c1ff><font=4>Progress</color></font>
 You've killed <color=fdb602> <COUNT1>/10 Frizkhan.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 }
 
 code 13
@@ -3407,8 +3494,9 @@ in northern Heiharp.
 <color=c1c1ff>Doomed Lovers</color>
  
 I have to kill ten Frizkhan to get the Heart of
-Eternity. 
+Eternity.
 
+Level 35
 }
 
 code 99
@@ -3496,20 +3584,22 @@ code 5
 
 code 11
 {
-The Village Chief's Delight
+[Lv.35] The Village Chief's Delight
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Karl and El's Love Story
+[Lv.35] Karl and El's Love Story
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-The Village Chief's Delight
+[Lv.35] The Village Chief's Delight
 
 <color=c1c1ff><font=4>Details</color></font>
 Take the <color=fdb602>Heart of Eternity </color>you've received from 
 <color=fdb602>Kata</color> to <color=fdb602>Noire</color>.
+
+Level 35
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Noire.</color>
@@ -3528,7 +3618,7 @@ Take the <color=fdb602>Heart of Eternity </color>you've received from
 <color=00ff00>Segeuriper: Cordis Boots</color>
 <color=00ff00>Half Bagi: Enjadzon Boots</color>
 
-<color=00ff00>Rewards: 2000 DIL</color>
+<color=00ff00>Rewards: 5,250 DIL</color>
 }
 
 code 13
@@ -3549,6 +3639,7 @@ Eternity.
 I have to bring the Heart of Eternity back to
 Noire so he can cure his wife.
 
+Level 35
 }
 
 code 99
@@ -3635,7 +3726,7 @@ It was nothing. And so is this.
 <cate> 120
 code 1
 {
-[Lv 20] Blood of the Abyss
+[Lv.20] Blood of the Abyss
 }
 
 code 2
@@ -3655,6 +3746,7 @@ Creep. The only thing that can cure him is
 Marrowtar. The question is whether or not a
 disciple of Norak deserves to live at all.
 
+Level 20
 }
 
 </cate>
@@ -3675,16 +3767,16 @@ code 5
 
 code 11
 {
-The Bonereaver's Lament
+[Lv.20] The Bonereaver's Lament
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Blood of the Abyss
+[Lv.20] Blood of the Abyss
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-The Bonereaver's Lament
+[Lv.20] The Bonereaver's Lament
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Aaron</color>, a Bonereaver, is infected with The Creep.
@@ -3692,11 +3784,13 @@ He needs the blood Abyss, also called <color=fdb602>Marrowtar</color>.
 
 Get <color=fdb602>Marrowtar </color>from <color=fdb602>Sonia</color> and deliver it to <color=fdb602>Aaron</color>.
 
+Level 20
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Sonia.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-<color=00ff00>500 DIL</color>
+<color=00ff00>3,000 DIL</color>
 }
 
 code 13
@@ -3707,6 +3801,8 @@ Aaron, a Bonereaver, is infected with The
 Creep. The only thing that can cure him is
 Marrowtar. The question is whether or not a
 disciple of Norak deserves to live at all.
+
+Level 20
 }
 
 code 99
@@ -3831,7 +3927,7 @@ Why, for the good people of Crespo, of course.
 <cate> 130
 code 1
 {
-[Lv 20] Blood of the Abyss
+[Lv.20] Blood of the Abyss
 }
 
 code 2
@@ -3851,6 +3947,7 @@ Creep. The only thing that can cure him is
 Marrowtar. The question is whether or not a
 disciple of Norak deserves to live at all.
 
+Level 20
 }
 
 </cate>
@@ -3858,7 +3955,7 @@ disciple of Norak deserves to live at all.
 <cate> 140
 code 1
 {
-[Lv 20] Blood of the Abyss
+[Lv.20] Blood of the Abyss
 }
 
 code 2
@@ -3888,6 +3985,8 @@ I'm bringing the Marrowtar to Aaron.
 That crazy bitch poisoned him. Which means I
 didn't get my money from him.
 One way or another, someone has to pay.
+
+Level 20
 }
 
 </cate>
@@ -3908,19 +4007,21 @@ code 5
 
 code 11
 {
-Marrowtar
+[Lv.20] Marrowtar
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Blood of the Abyss
+[Lv.20] Blood of the Abyss
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Marrowtar
+[Lv.20] Marrowtar
 
 <color=c1c1ff><font=4>Details</color></font>
 Give the <color=fdb602>Marrowtar </color>from <color=fdb602>Sonia</color> to <color=fdb602>Aaron</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Aaron.</color>
@@ -3938,7 +4039,9 @@ disciple of Norak deserves to live at all.
 <color=c1c1ff>Marrowtar</color>
  
 Bonereaver or not, money is money.
-I'm bringing the Marrowtar to Aaron.  
+I'm bringing the Marrowtar to Aaron.
+
+Level 20
 }
 
 code 99
@@ -4044,19 +4147,21 @@ code 5
 
 code 11
 {
-Sonia's Secret
+[Lv.20] Sonia's Secret
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Blood of the Abyss
+[Lv.20] Blood of the Abyss
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Sonia's Secret
+[Lv.20] Sonia's Secret
 
 <color=c1c1ff><font=4>Details</color></font>
 Go to <color=fdb602>Sonia </color>and ask why she's given Poison.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Sonia.</color>
@@ -4098,6 +4203,7 @@ That crazy bitch poisoned him. Which means I
 didn't get my money from him.
 One way or another, someone has to pay.
 
+Level 20
 }
 
 code 99
@@ -4202,7 +4308,7 @@ Come back if you change your mind.
 <cate> 150
 code 1
 {
-[Lv 20] Blood of the Abyss
+[Lv.20] Blood of the Abyss
 }
 
 code 2
@@ -4225,7 +4331,9 @@ disciple of Norak deserves to live at all.
 <color=c1c1ff>Marrowtar</color>
  
 Bonereaver or not, money is money.
-I'm bringing the Marrowtar to Aaron.  
+I'm bringing the Marrowtar to Aaron.
+
+Level 20
 }
 
 </cate>
@@ -4246,19 +4354,21 @@ code 5
 
 code 11
 {
-Marrowtar
+[Lv.20] Marrowtar
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Blood of the Abyss
+[Lv.20] Blood of the Abyss
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Marrowtar
+[Lv.20] Marrowtar
 
 <color=c1c1ff><font=4>Details</color></font>
 Give the <color=fdb602>Marrowtar </color>from <color=fdb602>Sonia</color> to  <color=fdb602>Aaron</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Aaron.</color>
@@ -4277,7 +4387,7 @@ Give the <color=fdb602>Marrowtar </color>from <color=fdb602>Sonia</color> to  <c
 <color=00ff00>Segeuriper: Orichalcum Gloves</color>
 <color=00ff00>Half Bagi: Nasrijel Gloves</color>
 
-<color=00ff00>Additional Rewards: 1500 DIL</color>
+<color=00ff00>Additional Rewards: 3,000 DIL</color>
 }
 
 code 13
@@ -4292,7 +4402,9 @@ disciple of Norak deserves to live at all.
 <color=c1c1ff>Marrowtar</color>
  
 Bonereaver or not, money is money.
-I'm bringing the Marrowtar to Aaron.  
+I'm bringing the Marrowtar to Aaron.
+
+Level 20
 }
 
 code 99
@@ -4414,7 +4526,7 @@ Very well. Come back when you are ready.
 <cate> 160
 code 1
 {
-The Ancient Tome
+[Lv.1] The Ancient Tome
 }
 
 code 2
@@ -4455,6 +4567,7 @@ All this trouble for a book of Bonereaver death
 chants. .
 Merielle better cough up some money.
 
+Level 1
 }
 
 </cate>
@@ -4475,16 +4588,16 @@ code 5
 
 code 11
 {
-Father's Inheritance
+[Lv.10] Father's Inheritance
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Ancient Tome
+[Lv.1] The Ancient Tome
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Father's Inheritance
+[Lv.10] Father's Inheritance
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Merielle </color> has given <color=fdb602>Eloi</color> an <color=fdb602>ancient tome </color><color=ffffff>to</color><color=fdb602> </color>
@@ -4493,6 +4606,7 @@ Father's Inheritance
 Find <color=fdb602>Eloi</color>, get the <color=fdb602>ancient tome</color>, and give it back 
 to <color=fdb602>Merielle</color>.
 
+Level 10
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -4506,6 +4620,7 @@ code 13
  
 Merielle wants her father's book back from Eloi.
 
+Level 10
 }
 
 code 99
@@ -4625,16 +4740,16 @@ code 5
 
 code 11
 {
-Teleporter Kenneth
+[Lv.1] Teleporter Kenneth
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Ancient Tome
+[Lv.1] The Ancient Tome
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Teleporter Kenneth
+[Lv.1] Teleporter Kenneth
 
 <color=c1c1ff><font=4>Details</color></font>
 You need to find <color=fdb602>Kenneth</color> in order to <color=fdb602>decode the </color>
@@ -4644,6 +4759,7 @@ to <color=fdb602>Eloi</color>.
 
 <color=fdb602>Kenneth</color> is at the <color=fdb602>teleport </color>zone.
 
+Level 1
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Aaron.</color>
@@ -4662,6 +4778,7 @@ Merielle wants her father's book back from Eloi.
 Eloi cannot read much of the ancient tome. He
 thinks Kenneth might be able to help.
 
+Level 1
 }
 
 code 99
@@ -4751,16 +4868,16 @@ code 5
 
 code 11
 {
-A Dead Tongue
+[Lv.1] A Dead Tongue
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Ancient Tome
+[Lv.1] The Ancient Tome
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-A Dead Tongue
+[Lv.1] A Dead Tongue
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Merielle</color>'s <color=fdb602>ancient tome</color> was written in <color=fdb602>Norak</color>'s 
@@ -4771,10 +4888,13 @@ to <color=fdb602>Den of Norak </color>where the Bonereavers dwell.
 
 Go see <color=fdb602>Aaron</color> at <color=fdb602>Den of Norak</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>500 DIL</color>
 }
 
 code 13
@@ -4793,6 +4913,8 @@ thinks Kenneth might be able to help.
 Kenneth cannot read the book, but he says
 there is a Bonereaver in The Den of Norak who
 can.
+
+Level 1
 }
 
 code 99
@@ -4883,16 +5005,16 @@ code 5
 
 code 11
 {
-Deciphering The Ancient Tome
+[Lv.1] Deciphering The Ancient Tome
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Ancient Tome
+[Lv.1] The Ancient Tome
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Deciphering The Ancient Tome
+[Lv.1] Deciphering The Ancient Tome
 
 <color=c1c1ff><font=4>Details</color></font>
 You have received a note from <color=fdb602>Aaron</color>.
@@ -4900,10 +5022,13 @@ You have received a note from <color=fdb602>Aaron</color>.
 Once you take this note to <color=fdb602>Eloi</color>, you will have 
 <color=fdb602>what you seek</color>.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>500 DIL</color>
 }
 
 code 13
@@ -4928,6 +5053,7 @@ can.
 Aaron was able to read the book. Now I have
 to take his translation back to Eloi.
 
+Level 1
 }
 
 code 99
@@ -5012,22 +5138,24 @@ code 5
 
 code 11
 {
-Deciphered Text
+[Lv.1] Deciphered Text
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Ancient Tome
+[Lv.1] The Ancient Tome
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Deciphered Text
+[Lv.1] Deciphered Text
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Eloi</color> has completed deciphering the ancient tome.
 
 Return the ancient tome to the original owner, 
 <color=fdb602>Merielle</color>, and this long journey will end.
+
+Level 1
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -5074,6 +5202,7 @@ All this trouble for a book of Bonereaver death
 chants. .
 Merielle better cough up something good.
 
+Level 1
 }
 
 code 99
@@ -5152,7 +5281,7 @@ Ever smelled a Bonereaver? Well, don't.
 <cate> 170
 code 1
 {
-Othelia's Ring
+[Lv.5] Othelia's Ring
 }
 
 code 2
@@ -5188,6 +5317,8 @@ to that old drunk.
 The truth has come out. Othelia does, in fact,
 have Yuki's ring. Though she doesn't know its
 true owner. I should get it back for Yuki.
+
+Level 5
 }
 
 </cate>
@@ -5207,16 +5338,16 @@ code 5
 
 code 11
 {
-Ring Thief
+[Lv.5] Ring Thief
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Othelia's Ring
+[Lv.5] Othelia's Ring
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Ring Thief
+[Lv.5] Ring Thief
 
 <color=c1c1ff><font=4>Details</color></font>
 There's a rumor that <color=fdb602>Othelia </color>stole <color=fdb602>Yuki's ring</color>.
@@ -5225,6 +5356,8 @@ Find out the truth.
 
 <color=fdb602>Pablos</color> has called her a thief.
 Go talk to him.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -5239,6 +5372,8 @@ code 13
 Pablos thinks Othelia is a thieving whore.
 Though she may be a whore, is she a thief?  
 I better find out.
+
+Level 5
 }
 
 code 99
@@ -5358,21 +5493,23 @@ code 5
 
 code 11
 {
-Pablos' Testimony
+[Lv.5] Pablos' Testimony
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Othelia's Ring
+[Lv.5] Othelia's Ring
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Pablos' Testimony
+[Lv.5] Pablos' Testimony
 
 <color=c1c1ff><font=4>Details</color></font>
 Pablos is sure that Othelia stole<font=4> <color=fdb602>Yuki's</font> ring</color>.
 
 Ask <color=fdb602>Yuki</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -5393,6 +5530,7 @@ I better find out.
 Pablos has seen Othelia wearing Yuki's ring. I
 better ask Yuki what's going on.
 
+Level 5
 }
 
 code 99
@@ -5463,20 +5601,22 @@ code 5
 
 code 11
 {
-Secret of the Ring
+[Lv.5] Secret of the Ring
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Othelia's Ring
+[Lv.5] Othelia's Ring
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Secret of the Ring
+[Lv.5] Secret of the Ring
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Yachi</color> seems to be the root for this rumor.
 Let's meet him and ask what happened.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -5503,6 +5643,7 @@ In her youthful stupidity, Yuki gave the ring to
 Yachi to give to Esteban. Guess I better go talk
 to that old drunk.
 
+Level 5
 }
 
 code 99
@@ -5642,20 +5783,22 @@ code 5
 
 code 11
 {
-Returned Ring
+[Lv.5] Returned Ring
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Othelia's Ring
+[Lv.5] Othelia's Ring
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Returned Ring
+[Lv.5] Returned Ring
 
 <color=c1c1ff><font=4>Details</color></font>
 Yuki wants her mother's ring back.
 Let's see if we can convince  <color=fdb602>Othelia</color> to return it.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -5690,6 +5833,7 @@ The truth has come out. Othelia does, in fact,
 have Yuki's ring. Though she doesn't know its
 true owner. I should get it back for Yuki.
 
+Level 5
 }
 
 code 99
@@ -5786,7 +5930,7 @@ No worries, kid. Take it easy.
 <cate> 180
 code 1
 {
-The Exam
+[Lv.8] The Exam
 }
 
 code 2
@@ -5810,6 +5954,7 @@ His cousin Easton might be able to help him out.
 The Corruption... Trieste...
 How can Fidelio not know this stuff?
 
+Level 8
 }
 
 </cate>
@@ -5830,22 +5975,24 @@ code 5
 
 code 11
 {
-Fidelio's Exam Questions
+[Lv.8] Fidelio's Exam Questions
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Exam
+[Lv.8] The Exam
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Fidelio's Exam Questions
+[Lv.8] Fidelio's Exam Questions
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Fidelio </color>has asked you to go to his cousin <color=fdb602>Easton</color>
 in Braiken and find out the <color=fdb602>answers to the </color>
 <color=fdb602>questions</color>.
- 
+
+Level 8
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -5860,6 +6007,7 @@ Fidelio's a lazy moron. He has a promotion
 exam coming up and he doesn't know jack.
 His cousin Easton might be able to help him out.
 
+Level 8
 }
 
 code 99
@@ -6007,21 +6155,23 @@ code 5
 
 code 11
 {
-Easton's Answers
+[Lv.8] Easton's Answers
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Exam
+[Lv.8] The Exam
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Easton's Answers
+[Lv.8] Easton's Answers
 
 <color=c1c1ff><font=4>Details</color></font>
 You've received a <color=fdb602>letter </color>from Fidelio's cousin, 
 <color=fdb602>Easton</color>, that will help with the promotion exam.
 Now you have to give this letter to <color=fdb602>Fidelio</color>.
+
+Level 8
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -6042,6 +6192,8 @@ His cousin Easton might be able to help him out.
 
 The Corruption... Trieste...
 How can Fidelio not know this stuff?
+
+Level 8
 }
 
 code 99
@@ -6108,7 +6260,7 @@ Sure thing.
 <cate> 190
 code 1
 {
-Yachi's Fingerfood
+[Lv.6] Yachi's Fingerfood
 }
 
 code 2
@@ -6127,6 +6279,8 @@ Yachi's a drunkard and a womanizer.
 I couldn't care less what he wants, but since
 argarma tail is f8cking delicious, I'll get some
 for myself while I help him out.
+
+Level 6
 }
 
 </cate>
@@ -6147,16 +6301,16 @@ code 5
 
 code 11
 {
-Argarma Tail
+[Lv.6] Argarma Tail
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Yachi's Fingerfood
+[Lv.6] Yachi's Fingerfood
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Argarma Tail
+[Lv.6] Argarma Tail
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Yachi</color> loves alcohol and women. Still, he is very 
@@ -6166,6 +6320,8 @@ drunk on.
 His favorite snack is <color=fdb602>Argarma Tail</color>.
 
 Get 10 Argarma Tails for Yachi.
+
+Level 6
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've acquired <COUNT1>/10 Argarma Tails.</color>
@@ -6183,6 +6339,7 @@ I couldn't care less what he wants, but since
 argarma tail is f8cking delicious, I'll get some
 for myself while I help him out.
 
+Level 6
 }
 
 code 99
@@ -6267,7 +6424,7 @@ Yeah. Time to chow down.
 <cate> 200
 code 1
 {
-[Lv 20] Denebe's Hunters
+[Lv.20] Denebe's Hunters
 }
 
 code 2
@@ -6302,7 +6459,9 @@ to give Noire a heads-up.
 
 <color=c1c1ff>Buying Time</color>
  
-I've got to go north and kill some miriers.  
+I've got to go north and kill some miriers.
+
+Level 20
 }
 
 </cate>
@@ -6323,16 +6482,16 @@ code 5
 
 code 11
 {
-Britten's Letter
+[Lv.20] Britten's Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Denebe's Hunters
+[Lv.20] Denebe's Hunters
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Britten's Letter
+[Lv.20] Britten's Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 The hunters of Braiken have been killing Pitborn 
@@ -6342,6 +6501,8 @@ control. But lately, they aren't keeping up.
 
 Take the <color=fdb602>letter</color> you've received from <color=fdb602>Britten</color> 
 to<color=fdb602> Noire</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -6357,7 +6518,9 @@ Britten says the miriers from the north are
 getting out of hand in Denebe, and he's been
 helping recruit them from around the castle. But
 he's out of coin and wants you to take a request
-to Noire in Denebe for more cash. 
+to Noire in Denebe for more cash.
+
+Level 20
 }
 
 code 99
@@ -6491,16 +6654,16 @@ code 5
 
 code 11
 {
-Missing Hunters
+[Lv.20] Missing Hunters
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Denebe's Hunters
+[Lv.20] Denebe's Hunters
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Missing Hunters
+[Lv.20] Missing Hunters
 
 <color=c1c1ff><font=4>Details</color></font>
 Britten's a killer.
@@ -6508,6 +6671,8 @@ Help Noire and find <color=fdb602>the Missing Hunters</color>.
 
 A man named Lobo has some information.
 Visit <color=fdb602>Loa's hunter, Lobo</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -6531,6 +6696,7 @@ Turns out Britten's an assassin and maybe
 worse besides. I'm gonna go talk with Lobo
 and see what we can see.
 
+Level 20
 }
 
 code 99
@@ -6615,16 +6781,16 @@ code 5
 
 code 11
 {
-Whereabouts of the Hunters
+[Lv.20] Whereabouts of the Hunters
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Denebe's Hunters
+[Lv.20] Denebe's Hunters
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Whereabouts of the Hunters
+[Lv.20] Whereabouts of the Hunters
 
 <color=c1c1ff><font=4>Details</color></font>
 Lobo says that hunters are located near the 
@@ -6632,6 +6798,8 @@ entrance to Heiharp, and many of them are
 dying.
 
 Let's hurry and tell this to <color=fdb602>Noire</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -6660,6 +6828,8 @@ and see what we can see.
 Apparently, Britten's contracting the hunters to
 the army. Most have died in Heiharp. I ought
 to give Noire a heads-up.
+
+Level 20
 }
 
 code 99
@@ -6739,16 +6909,16 @@ code 5
 
 code 11
 {
-Buying Time
+[Lv.20] Buying Time
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Denebe's Hunters
+[Lv.20] Denebe's Hunters
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Buying Time
+[Lv.20] Buying Time
 
 <color=c1c1ff><font=4>Details</color></font>
 Miriers that usually appear near the entrance to 
@@ -6756,6 +6926,8 @@ Heiharp are appearing all over Denebe. Kill them.
 
 Let's wipe out <color=fdb602>Miriers</color> that appear in <color=fdb602>North </color>
 <color=fdb602>Denebe</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have killed <COUNT1>/10 miriers.</color>
@@ -6794,6 +6966,8 @@ heads-up.
 <color=c1c1ff>Buying Time</color>
 
 I've got to go north and kill some miriers.
+
+Level 20
 }
 
 code 99
@@ -6891,7 +7065,7 @@ Thank you.
 <cate> 210
 code 1
 {
-[Lv 35] Zodiac's Instructions
+[Lv.35] Zodiac's Instructions
 }
 
 code 2
@@ -6908,8 +7082,9 @@ code 13
  
 Zarazamus has asked me to do a favor for The
 Zodiac Order.
-It never hurts to have friends in high places.  
+It never hurts to have friends in high places.
 
+Level 35
 }
 
 </cate>
@@ -6930,16 +7105,16 @@ code 5
 
 code 11
 {
-Zodiac's Secret Agent
+[Lv.35] Zodiac's Secret Agent
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Zodiac's Instructions
+[Lv.35] Zodiac's Instructions
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Zodiac's Secret Agent
+[Lv.35] Zodiac's Secret Agent
 
 <color=c1c1ff><font=4>Details</color></font>
 Zarazamus has asked me to do a favor for The 
@@ -6949,11 +7124,13 @@ It never hurts to have friends in high places.
 Take the <color=fdb602>Zodiac dispatch </color>you've received from 
 <color=fdb602>Zarzamus </color>to <color=fdb602>Rauf</color> in <color=fdb602>Heiharp</color>.
 
+Level 35
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Rauf.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-<color=00ff00>2000 DIL</color>
+<color=00ff00>5,250 DIL</color>
 }
 
 code 13
@@ -6962,8 +7139,9 @@ code 13
  
 Zarazamus has asked me to do a favor for The
 Zodiac Order.
-It never hurts to have friends in high places.  
+It never hurts to have friends in high places.
 
+Level 35
 }
 
 code 99
@@ -7081,7 +7259,7 @@ Take it, then.
 <cate> 220
 code 1
 {
-[Lv 20] Flower of Eternity
+[Lv.20] Flower of Eternity
 }
 
 code 2
@@ -7110,6 +7288,8 @@ some killing to get the flower.
 
 I passed the test. Better haul ass and get this
 flower to Bebero.
+
+Level 20
 }
 
 </cate>
@@ -7124,16 +7304,16 @@ code 5
 
 code 11
 {
-Bebero's Farmwork
+[Lv.20] Bebero's Farmwork
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Flower of Eternity
+[Lv.20] Flower of Eternity
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Bebero's Farmwork
+[Lv.20] Bebero's Farmwork
 
 <color=c1c1ff><font=4>Details</color></font>
 A plague from the Abyss has infected the crops.
@@ -7142,6 +7322,8 @@ A plague from the Abyss has infected the crops.
 problem.
 
 <color=fdb602>Asray is in southern Denebe</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -7159,6 +7341,7 @@ supernatural plague that's ruining everyone's
 crops. If something isn't done, we're all going to 
 starve.
 
+Level 20
 }
 
 code 99
@@ -7277,16 +7460,16 @@ code 5
 
 code 11
 {
-Asray's Test
+[Lv.20] Asray's Test
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Flower of Eternity
+[Lv.20] Flower of Eternity
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Asray's Test
+[Lv.20] Asray's Test
 
 <color=c1c1ff><font=4>Details</color></font>
 In order to prevent crops from contamination, 
@@ -7296,6 +7479,8 @@ away or sell it.
 
 I have to kill 20 <color=fdb602>lizardmen</color> and come back to 
 <color=fdb602>Asray</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed  <COUNT1>/20 lizardmen.</color>
@@ -7317,8 +7502,9 @@ starve.
 
 Afsoon, The Flower of Eternity, can save
 Bebero's crop from the plague. I've got to do
-some killing to get the flower.  
+some killing to get the flower.
 
+Level 20
 }
 
 code 99
@@ -7412,16 +7598,16 @@ code 5
 
 code 11
 {
-Flower of Eternity
+[Lv.20] Flower of Eternity
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Flower of Eternity
+[Lv.20] Flower of Eternity
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Flower That Withers Not
+[Lv.20] Flower That Withers Not
 
 <color=c1c1ff><font=4>Details</color></font>
 You got received the flower from Asray.  
@@ -7429,6 +7615,8 @@ Get it to Bebero.
 
 Let's return to <color=fdb602>Braiken castle</color> and give <color=fdb602>the </color>
 <color=fdb602>Flower of Eternity </color>to <color=fdb602>Bebero</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -7457,6 +7645,7 @@ some killing to get the flower.
 I passed the test. Better haul ass and get this
 flower to Bebero.
 
+Level 20
 }
 
 code 99
@@ -7548,7 +7737,7 @@ I take what I can get.
 <cate> 230
 code 1
 {
-Trend in Braiken Castle
+[Lv.4] Trend in Braiken Castle
 }
 
 code 2
@@ -7567,6 +7756,7 @@ Accessories made from Spider's Fangs are en
 vogue in Braiken. Kill some spiders, get some
 teeth.
 
+Level 4
 }
 
 </cate>
@@ -7587,16 +7777,16 @@ code 5
 
 code 11
 {
-Spider's Fangs
+[Lv.4] Spider's Fangs
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Trend in Braiken Castle
+[Lv.4] Trend in Braiken Castle
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Spider's Fangs
+[Lv.4] Spider's Fangs
 
 <color=c1c1ff><font=4>Details</color></font>
 Killing something and wearing it tends to reduce 
@@ -7612,6 +7802,8 @@ Let's get <color=fdb602>spider fangs </color> to <color=fdb602>Dorothy</color> a
 I don't think it will be difficult for you to kill 
 <color=fdb602>spiders</color> at your level.
 
+Level 4
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -7626,6 +7818,7 @@ code 13
 Spider fangs are all the rage in Braiken right
 now. Pfft, I'll never understand high fashion.
 
+Level 4
 }
 
 code 99
@@ -7704,7 +7897,7 @@ Thanks.
 <cate> 240
 code 1
 {
-Defending Ares
+[Lv.2] Defending Ares
 }
 
 code 13
@@ -7725,6 +7918,7 @@ North Ares is full of Pitborn menace. It's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 2
 }
 
 </cate>
@@ -7732,16 +7926,16 @@ sons of bitches.
 <cate> 241
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 It is well known that Ares is filled with Pitborn.
@@ -7753,6 +7947,8 @@ Not everyone will qualify. There is a simple
 qualifying test.
 Kill <color=fdb602>10 spider larvae</color> that roam outside the castle 
 walls.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 spider larvae.</color>
@@ -7769,6 +7965,7 @@ code 13
 I've got to kill some spider larvae to prove my
 worth. So be it.
 
+Level 2
 }
 
 code 99
@@ -7923,22 +8120,24 @@ Thank you.
 <cate> 242
 code 11
 {
-Wiping out Spiders
+[Lv.5] Wiping out Spiders
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Wiping Out Spiders
+[Lv.5] Wiping Out Spiders
 
 <color=c1c1ff><font=4>Details</color></font>
 Killing the creatures around Braiken is fun... 
 and spider blood is cool.
 
 Kill <color=fdb602>10 Spiders</color>. 
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Spiders.</color>
@@ -7957,8 +8156,9 @@ worth. So be it.
 <color=c1c1ff>Wiping Out Spiders</color>
 
 The qualifying exam was no sweat. Now
-I have to kill some spiders. 
+I have to kill some spiders.
 
+Level 5
 }
 
 code 99
@@ -8126,16 +8326,16 @@ Thanks... I guess.
 <cate> 243
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet 
@@ -8145,6 +8345,8 @@ thin the Pitborn in North Ares. Find Adrian there
 and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -8175,6 +8377,7 @@ North Ares is full of Pitborn menace. It's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 5
 }
 
 code 99
@@ -8295,16 +8498,16 @@ Axe Mastery
 <cate> 244
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet 
@@ -8314,6 +8517,8 @@ Pitborn in North Ares. Find Adrian there and
 he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -8345,6 +8550,7 @@ North Ares is full of Pitborn menace. It's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 5
 }
 
 code 99
@@ -8461,7 +8667,7 @@ Axe Mastery
 <cate> 250
 code 1
 {
-Defending Morte
+[Lv.2] Defending Morte
 }
 
 code 13
@@ -8479,6 +8685,8 @@ around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 
 Kill the Pitborn scum in North Morte.
+
+Level 2
 }
 
 </cate>
@@ -8486,16 +8694,16 @@ Kill the Pitborn scum in North Morte.
 <cate> 251
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -8507,6 +8715,8 @@ Not everyone has what it takes to be a warrior.
 The qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
@@ -8522,6 +8732,7 @@ code 13
 I've got to kill some blaveruses to prove my
 worth.
 
+Level 2
 }
 
 code 99
@@ -8671,19 +8882,21 @@ Thanks.
 <cate> 252
 code 11
 {
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb602>10 mofas</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 mofas.</color>
@@ -8709,6 +8922,7 @@ I passed the qualifying exam no sweat. Now
 I've got to kill a bunch of those winged mofas 
 flying around the countryside.
 
+Level 5
 }
 
 code 99
@@ -8882,16 +9096,16 @@ Tomahawk
 <cate> 253
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service 
@@ -8902,6 +9116,8 @@ and speak to Julian. He'll take you through the
 next round of training
 
 Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -8931,6 +9147,7 @@ around the countryside.
 
 Kill the Pitborn scum in North Morte.
 
+Level 5
 }
 
 code 99
@@ -9052,16 +9269,16 @@ Axe Mastery
 <cate> 254
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service 
@@ -9072,6 +9289,8 @@ and speak to Julian. He'll take you through the
 next round of training
 
 Visit <color=fdb602>Julian</color> at <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -9101,6 +9320,7 @@ countryside.
 
 Kill the Pitborn scum in North Morte.
 
+Level 5
 }
 
 code 99
@@ -9222,7 +9442,7 @@ Axe Mastery
 <cate> 260
 code 1
 {
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 }
 
 code 13
@@ -9232,6 +9452,8 @@ code 13
 The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing to
 fight for the future of The Immortal Land.
+
+Level 1
 }
 
 </cate>
@@ -9252,16 +9474,16 @@ code 5
 
 code 11
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Details</color></font>
 Assignment Visit the <color=fdb602>Skill Master inside Braiken </color> <color=fdb602>castle</color>.
@@ -9276,6 +9498,8 @@ Bagi Warrior: <color=fdb602>Virakocha</color>
 Braiken castle lacks in military power.
 So the <color=fdb602>Skill Masters </color>welcome just about anyone who can
 fight.
+
+Level 1
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -9292,6 +9516,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing to
 fight for the future of The Immortal Land.
 
+Level 1
 }
 
 code 99
@@ -9463,7 +9688,7 @@ Thank you.
 <cate> 270
 code 1
 {
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 }
 
 code 13
@@ -9474,6 +9699,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing to
 fight for the future of The Immortal Land.
 
+Level 1
 }
 
 </cate>
@@ -9494,16 +9720,16 @@ code 5
 
 code 11
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Details</color></font>
 Assignment Visit the <color=fdb602>Skill Master inside </color>
@@ -9520,6 +9746,8 @@ Braiken castle lacks in military power.
 So the <color=fdb602>Skill Masters </color>welcome anyone who can 
 fight.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -9535,6 +9763,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing to
 fight for the future of The Immortal Land.
 
+Level 1
 }
 
 code 99
@@ -9716,7 +9945,7 @@ Thank you.
 <cate> 280
 code 1
 {
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 }
 
 code 13
@@ -9727,6 +9956,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing 
 to fight for the future of The Immortal Land.
 
+Level 1
 }
 
 </cate>
@@ -9747,16 +9977,16 @@ code 5
 
 code 11
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Details</color></font>
 Assignment Visit the <color=fdb602>Skill Master inside Braiken </color>
@@ -9773,6 +10003,8 @@ Braiken castle lacks in military power.
 So the <color=fdb602>Skill Masters </color>welcome anyone who can 
 fight.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -9788,6 +10020,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing to
 fight for the future of The Immortal Land.
 
+Level 1
 }
 
 code 99
@@ -9974,7 +10207,7 @@ Thank you.
 <cate> 290
 code 1
 {
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 }
 
 code 13
@@ -9985,6 +10218,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing 
 to fight for the future of The Immortal Land.
 
+Level 1
 }
 
 </cate>
@@ -10005,16 +10239,16 @@ code 5
 
 code 11
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Details</color></font>
 Assignment Visit the <color=fdb602>Skill Master inside Loa </color>
@@ -10031,6 +10265,8 @@ Loa castle lacks in military power.
 So the <color=fdb602>Skill Masters </color>welcome anyone who can 
 fight.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -10046,6 +10282,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing 
 to fight for the future of The Immortal Land.
 
+Level 1
 }
 
 code 99
@@ -10250,7 +10487,7 @@ Thank you.
 <cate> 300
 code 1
 {
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 }
 
 code 13
@@ -10261,6 +10498,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing 
 to fight for the future of The Immortal Land.
 
+Level 1
 }
 
 </cate>
@@ -10281,16 +10519,16 @@ code 5
 
 code 11
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Details</color></font>
 Assignment Visit the <color=fdb602>Skill Master inside Loa </color>
@@ -10307,6 +10545,8 @@ Loa castle lacks in military power.
 So the <color=fdb602>Skill Masters </color>welcome anyone who can 
 fight.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -10322,6 +10562,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing 
 to fight for the future of The Immortal Land.
 
+Level 1
 }
 
 code 99
@@ -10518,7 +10759,7 @@ Thank you.
 <cate> 310
 code 1
 {
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 }
 
 code 13
@@ -10529,6 +10770,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing 
 to fight for the future of The Immortal Land.
 
+Level 1
 }
 
 </cate>
@@ -10549,16 +10791,16 @@ code 5
 
 code 11
 {
-First Assignment
+[Lv.1] First Assignment
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Outbreak of a War
+[Lv.1] The Outbreak of a War
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-First Assignment
+[Lv.1] First Assignment
 
 <color=c1c1ff><font=4>Details</color></font>
 Assignment Visit the <color=fdb602>Skill Master inside Loa </color>
@@ -10575,6 +10817,8 @@ Loa castle lacks in military power.
 So the <color=fdb602>Skill Masters </color>welcome anyone who can 
 fight.
 
+Level 1
+
 <color=c1c1ff><font=4>Progress</color></font>
 
 
@@ -10590,6 +10834,7 @@ The city's looking for able-bodied hunters,
 mercenaries, soldiers and anyone else willing to
 fight for the future of The Immortal Land.
 
+Level 1
 }
 
 code 99
@@ -10789,7 +11034,7 @@ Thank you.
 <cate> 320
 code 1
 {
-Defending Ares
+[Lv.2] Defending Ares
 }
 
 code 13
@@ -10810,6 +11055,7 @@ North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 2
 }
 
 </cate>
@@ -10817,16 +11063,16 @@ sons of bitches.
 <cate> 321
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 It is well known that Ares is filled with Pitborn.
@@ -10838,6 +11084,8 @@ Not everyone will qualify. There is a simple
 qualifying test.
 Kill <color=fdb602>10 spider larvae</color> that roam outside the castle 
 walls.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 spider larvae.</color>
@@ -10854,6 +11102,7 @@ code 13
 I've got to kill some spider larvae to prove my
 worth. So be it.
 
+Level 2
 }
 
 code 99
@@ -10997,19 +11246,21 @@ Ummm. Bug guts!
 <cate> 322
 code 11
 {
-Wiping out Spiders
+[Lv.5] Wiping out Spiders
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Wiping Out Spiders
+[Lv.5] Wiping Out Spiders
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb602>10 Spiders</color>. 
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Spiders.</color>
@@ -11028,9 +11279,9 @@ worth. So be it.
 <color=c1c1ff>Wiping Out Spiders</color>
 
 The qualifying exam was no sweat. Now
-I have to kill some spiders. 
+I have to kill some spiders.
 
-
+Level 5
 }
 
 code 99
@@ -11201,16 +11452,16 @@ Whatever...
 <cate> 323
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet 
@@ -11220,6 +11471,8 @@ the Pitborn in North Ares. Find Adrian there
 and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -11251,6 +11504,7 @@ North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 5
 }
 
 code 99
@@ -11370,16 +11624,16 @@ Combat Mastery
 <cate> 324
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet 
@@ -11389,6 +11643,8 @@ the Pitborn in North Ares. Find Adrian there
 and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -11419,6 +11675,7 @@ North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 5
 }
 
 code 99
@@ -11533,7 +11790,7 @@ Combat Mastery
 <cate> 330
 code 1
 {
-Defending Ares
+[Lv.2] Defending Ares
 }
 
 code 13
@@ -11554,6 +11811,7 @@ North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 2
 }
 
 </cate>
@@ -11561,16 +11819,16 @@ sons of bitches.
 <cate> 331
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 It is well known that Ares is filled with Pitborn.
@@ -11581,6 +11839,8 @@ people as possible to defend Braiken.
 Not everyone will qualify. There is a simple 
 qualifying test. Kill <color=fdb602>10 spider larvae</color> that roam 
 outside the castle walls.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 spider larvae.</color>
@@ -11597,6 +11857,7 @@ code 13
 I've got to kill some spider larvae to prove my
 worth. So be it.
 
+Level 2
 }
 
 code 99
@@ -11746,16 +12007,16 @@ Thanks... and I'll get cleaned up right away.
 <cate> 332
 code 11
 {
-Wiping out Spiders
+[Lv.5] Wiping out Spiders
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Wiping Out Spiders
+[Lv.5] Wiping Out Spiders
 
 <color=c1c1ff><font=4>Details</color></font>
 Killing the Foreign creatures in Braiken castle 
@@ -11763,6 +12024,8 @@ has begun.
 
 Among the Foreign creatures that appear in 
 outer Braiken castle, catch <color=fdb602>10 Spiders</color>. 
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Spiders.</color>
@@ -11781,8 +12044,9 @@ worth. So be it.
 <color=c1c1ff>Wiping Out Spiders</color>
 
 The qualifying exam was no sweat. Now
-I have to kill some spiders. 
+I have to kill some spiders.
 
+Level 5
 }
 
 code 99
@@ -11953,16 +12217,16 @@ Thank you.
 <cate> 333
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet 
@@ -11972,6 +12236,8 @@ the Pitborn in North Ares. Find Adrian there
 and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -12003,6 +12269,7 @@ North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 5
 }
 
 code 99
@@ -12133,16 +12400,16 @@ Lightning Mastery
 <cate> 334
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Quest Details</color></font>
 You've helped the people of Braiken and wet 
@@ -12152,6 +12419,8 @@ the Pitborn in North Ares. Find Adrian there
 and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -12185,6 +12454,7 @@ North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 5
 }
 
 code 99
@@ -12309,7 +12579,7 @@ Lightning Mastery
 <cate> 340
 code 1
 {
-Defending Ares
+[Lv.2] Defending Ares
 }
 
 code 13
@@ -12330,6 +12600,7 @@ North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 2
 }
 
 </cate>
@@ -12337,16 +12608,16 @@ sons of bitches.
 <cate> 341
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 It is well known that Ares is filled with Pitborn.
@@ -12357,6 +12628,8 @@ people as possible to defend Braiken.
 Not everyone will qualify. There is a simple 
 qualifying test. Kill <color=fdb602>10 spider larvae</color> that roam 
 outside the castle walls.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 spider larvae.</color>
@@ -12373,6 +12646,7 @@ code 13
 I've got to kill some spider larvae to prove my
 worth. So be it.
 
+Level 2
 }
 
 code 99
@@ -12534,16 +12808,16 @@ Sure. Thanks.
 <cate> 342
 code 11
 {
-Wiping Out Spiders
+[Lv.5] Wiping Out Spiders
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Wiping Out Spiders
+[Lv.5] Wiping Out Spiders
 
 <color=c1c1ff><font=4>Details</color></font>
 Killing the Foreign creatures in Braiken castle 
@@ -12551,6 +12825,8 @@ has begun.
 
 Among the Foreign creatures that appear in 
 outer Braiken castle, catch <color=fdb602>10 Spiders</color>. 
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 Spiders.</color>
@@ -12569,8 +12845,9 @@ worth. So be it.
 <color=c1c1ff>Wiping Out Spiders</color>
 
 The qualifying exam was no sweat. Now
-I have to kill some spiders. 
+I have to kill some spiders.
 
+Level 5
 }
 
 code 99
@@ -12747,16 +13024,16 @@ I will. Thanks.
 <cate> 343
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff>Sub Quest Title </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet 
@@ -12766,6 +13043,8 @@ the Pitborn in North Ares. Find Adrian there
 and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -12795,6 +13074,7 @@ North Ares is full of Pitborn menace. it's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 5
 }
 
 code 99
@@ -12912,16 +13192,16 @@ Twin Mastery
 <cate> 344
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Ares
+[Lv.2] Defending Ares
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've helped the people of Braiken and wet 
@@ -12931,6 +13211,8 @@ the Pitborn in North Ares. Find Adrian there
 and he'll tell you what to do.
 
 Visit <color=fdb602>Adrian</color> in <color=fdb602>North Ares</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -12962,6 +13244,7 @@ North Ares is full of Pitborn menace. It's time
 to wet the soil with the blood of these unholy
 sons of bitches.
 
+Level 5
 }
 
 code 99
@@ -13068,7 +13351,7 @@ Twin Mastery
 <cate> 350
 code 1
 {
-Defending Morte
+[Lv.2] Defending Morte
 }
 
 code 13
@@ -13089,6 +13372,8 @@ You've arrived in Morte from the recommendation of skill
 master.
 And this place is filled with the Foreign creatures as well.
 Let's get these ugly looking monsters.
+
+Level 2
 }
 
 </cate>
@@ -13096,16 +13381,16 @@ Let's get these ugly looking monsters.
 <cate> 351
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -13117,6 +13402,8 @@ Not everyone has what it takes to be a warrior.
 The qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
@@ -13133,6 +13420,7 @@ code 13
 I've got to kill some blaveruses to prove my
 worth.
 
+Level 2
 }
 
 code 99
@@ -13288,19 +13576,21 @@ Sure thing. Piece of cake...
 <cate> 352
 code 11
 {
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb602>10 mofas</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 mofas.</color>
@@ -13326,6 +13616,7 @@ I passed the qualifying exam no sweat. Now
 I've got to kill a bunch of those winged mofas 
 flying around the countryside.
 
+Level 5
 }
 
 code 99
@@ -13514,16 +13805,16 @@ Crow Palkata
 <cate> 353
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service 
@@ -13534,6 +13825,8 @@ and speak to Julian. he'll take you through the
 next round of training.
 
 Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -13561,6 +13854,8 @@ flying around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 <font=4> </font>
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 code 99
@@ -13680,16 +13975,16 @@ Combat Mastery
 <cate> 354
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service 
@@ -13700,6 +13995,8 @@ and speak to Julian. he'll take you through the
 next round of training.
 
 Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -13728,6 +14025,8 @@ flying around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 <font=4> </font>
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 code 99
@@ -13847,7 +14146,7 @@ Combat Mastery
 <cate> 360
 code 1
 {
-Defending Morte
+[Lv.2] Defending Morte
 }
 
 code 13
@@ -13867,6 +14166,7 @@ mofas flying around the countryside.
 
 Kill the Pitborn scum in North Morte.
 
+Level 2
 }
 
 </cate>
@@ -13874,16 +14174,16 @@ Kill the Pitborn scum in North Morte.
 <cate> 361
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -13895,6 +14195,8 @@ Not everyone has what it takes to be a warrior.
 The qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
@@ -13910,6 +14212,7 @@ code 13
 I've got to kill some blaveruses to prove my
 worth.
 
+Level 2
 }
 
 code 99
@@ -14065,19 +14368,21 @@ I will try to improve.
 <cate> 362
 code 11
 {
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb602>10 mofas</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 mofas.</color>
@@ -14101,6 +14406,7 @@ I passed the qualifying exam no sweat. Now I've got to kill
 a bunch of those winged mofas flying around the
 countryside.
 
+Level 5
 }
 
 code 99
@@ -14280,16 +14586,16 @@ Hermit Stick
 <cate> 363
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service 
@@ -14300,6 +14606,8 @@ and speak to Julian. he'll take you through the
 next round of training.
 
 Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -14330,6 +14638,8 @@ flying around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 code 99
@@ -14449,16 +14759,16 @@ Lightning Mastery
 <cate> 364
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.2] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service 
@@ -14469,6 +14779,8 @@ and speak to Julian. he'll take you through the
 next round of training.
 
 Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -14499,6 +14811,8 @@ flying around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 <font=4> </font>
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 code 99
@@ -14619,7 +14933,7 @@ Lightning Mastery
 <cate> 370
 code 1
 {
-Defending Morte
+[Lv.5] Defending Morte
 }
 
 code 13
@@ -14638,6 +14952,7 @@ countryside.
 
 Kill the Pitborn scum in North Morte.
 
+Level 5
 }
 
 </cate>
@@ -14645,16 +14960,16 @@ Kill the Pitborn scum in North Morte.
 <cate> 371
 code 11
 {
-Qualifying Exam
+[Lv.2] Qualifying Exam
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Qualifying Exam
+[Lv.2] Qualifying Exam
 
 <color=c1c1ff><font=4>Details</color></font>
 Haran is filled with creatures from the Abyss.
@@ -14666,6 +14981,8 @@ Not everyone has what it takes to be a warrior.
 The qualifying test is to kill <color=fdb602>10 blaveruses</color>.
 
 Kill <color=fdb602>10 blaveruses</color> and return to <color=fdb602>Skill Master</color>.
+
+Level 2
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 blaveruses.</color>
@@ -14681,6 +14998,7 @@ code 13
 I've got to kill some blaveruses to prove my
 worth.
 
+Level 2
 }
 
 code 99
@@ -14821,19 +15139,21 @@ Thank you.
 <cate> 372
 code 11
 {
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Wiping Out Mofas
+[Lv.5] Wiping Out Mofas
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb602>10 mofas</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/10 mofas.</color>
@@ -14857,6 +15177,7 @@ I passed the qualifying exam no sweat. Now I've got to kill
 a bunch of those winged mofas flying around the
 countryside.
 
+Level 5
 }
 
 code 99
@@ -15035,16 +15356,16 @@ Grace Cane
 <cate> 373
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service 
@@ -15055,6 +15376,8 @@ and speak to Julian. he'll take you through the
 next round of training.
 
 Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -15083,6 +15406,8 @@ flying around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 <font=4> </font>
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 code 99
@@ -15191,16 +15516,16 @@ Twin Mastery
 <cate> 374
 code 11
 {
-Introduction Letter
+[Lv.5] Introduction Letter
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Defending Morte
+[Lv.5] Defending Morte
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Introduction Letter
+[Lv.5] Introduction Letter
 
 <color=c1c1ff><font=4>Details</color></font>
 You've done the people of Loa a great service 
@@ -15211,6 +15536,8 @@ and speak to Julian. he'll take you through the
 next round of training.
 
 Visit <color=fdb602>Julian</color> in <color=fdb602>North Morte</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -15239,6 +15566,8 @@ flying around the countryside.
 <color=c1c1ff>Introduction Letter</color>
 <font=4> </font>
 Kill the Pitborn scum in North Morte.
+
+Level 5
 }
 
 code 99
@@ -15346,7 +15675,7 @@ Twin Mastery
 <cate> 380
 code 1
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 </cate>
@@ -15354,7 +15683,7 @@ How to play 2Moons
 <cate> 381
 code 11
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 code 1000
@@ -15824,7 +16153,7 @@ Back
 <cate> 390
 code 1
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 </cate>
@@ -15832,7 +16161,7 @@ How to play 2Moons
 <cate> 391
 code 11
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 code 1000
@@ -16306,7 +16635,7 @@ Back
 <cate> 400
 code 1
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 </cate>
@@ -16314,7 +16643,7 @@ How to play 2Moons
 <cate> 401
 code 11
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 code 1000
@@ -16788,7 +17117,7 @@ Back
 <cate> 410
 code 1
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 </cate>
@@ -16796,7 +17125,7 @@ How to play 2Moons
 <cate> 411
 code 11
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 code 1000
@@ -17272,7 +17601,7 @@ Back
 <cate> 420
 code 1
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 </cate>
@@ -17280,7 +17609,7 @@ How to play 2Moons
 <cate> 421
 code 11
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 code 1000
@@ -17757,7 +18086,7 @@ Back
 <cate> 430
 code 1
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 </cate>
@@ -17765,7 +18094,7 @@ How to play 2Moons
 <cate> 431
 code 11
 {
-How to play 2Moons
+[Lv.1] How to play 2Moons
 }
 
 code 1000
@@ -18240,7 +18569,7 @@ Back
 <cate> 440
 code 1
 {
-The Broken Sword
+[Lv.3] The Broken Sword
 }
 
 code 2
@@ -18259,6 +18588,8 @@ code 13
 Rika wants to repair the broken sword but
 cannot leave his place because of his duty as a
 guard.
+
+Level 3
 }
 
 </cate>
@@ -18279,16 +18610,16 @@ code 5
 
 code 11
 {
-Repairing the Broken Sword
+[Lv.3] Repairing the Broken Sword
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Broken Sword
+[Lv.3] The Broken Sword
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Repairing the Broken Sword
+[Lv.3] Repairing the Broken Sword
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Rika, a northern guard at Loa castle</color>, has recently broke
@@ -18296,6 +18627,8 @@ his sword and asked you to take it and have it repaired.
 
 You can go to <color=fdb602>Pablos</color> the blacksmith for <color=fdb602>repairing the
 sword</color>. <color=fdb602>Pablos</color> is in <color=fdb602>southwest </color> <color=fdb602>corner of the castle</color>.
+
+Level 3
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -18311,6 +18644,8 @@ code 13
 Rika wants to repair the broken sword but
 cannot leave his place because of his duty as a
 guard.
+
+Level 3
 }
 
 code 99
@@ -18428,7 +18763,7 @@ No sweat.
 <cate> 450
 code 1
 {
-[Lv 35] Herald of Trieste
+[Lv.35] Herald of Trieste
 }
 
 code 2
@@ -18452,8 +18787,9 @@ code 13
 
 Asray thinks I may be a herald of Trieste's
 return. She wants me to go kill some critters in
-Heiharp to discern more of the prophecy.  
+Heiharp to discern more of the prophecy.
 
+Level 35
 }
 
 </cate>
@@ -18473,16 +18809,16 @@ code 5
 
 code 11
 {
-Asray's Test
+[Lv.35] Asray's Test
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Herald of Trieste
+[Lv.35] Herald of Trieste
 
 <color=c1c1ff><font=4>Sub Quest Title</font> </color>
-Asray's Test
+[Lv.35] Asray's Test
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Asray, a merchant in Denebe</color>, fought at the 
@@ -18493,6 +18829,8 @@ Only one way to find out.
 Kill <color=fdb602>10 rodcondas in Heiharp</color>.
 
 <color=fdb602>Rodcondas</color> are found in <color=fdb602>Heiharp</color>.
+
+Level 35
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have killed <COUNT1>/10 rodcondas.</color>
@@ -18510,8 +18848,9 @@ code 13
 
 Asray thinks I may be a herald of Trieste's
 return. She wants me to go kill some critters in
-Heiharp to discern more of the prophecy.  
+Heiharp to discern more of the prophecy.
 
+Level 35
 }
 
 code 99
@@ -18636,7 +18975,7 @@ Trieste be with you.
 <cate> 460
 code 1
 {
-Merielle's Spear
+[Lv.3] Merielle's Spear
 }
 
 code 2
@@ -18657,6 +18996,8 @@ code 13
 <color=c1c1ff>Lobo the Hunter's Request</color>
 
 Lobo lost his spear and needs a new one.
+
+Level 3
 }
 
 </cate>
@@ -18676,16 +19017,16 @@ code 5
 
 code 11
 {
-Lobo the Hunter's Request
+[Lv.3] Lobo the Hunter's Request
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Merielle's Spear
+[Lv.3] Merielle's Spear
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Lobo the Hunter's Request
+[Lv.3] Lobo the Hunter's Request
 
 <color=c1c1ff><font=4>Details</color></font>
 <color=fdb602>Lobo, a hunter in Loa castle</color>, lost a spear while hunting.
@@ -18694,6 +19035,8 @@ He needs a new spear. There is a legendary family in <color=fdb602>Loa
 <color=fdb602>Merielle </color> <color=fdb602>family</color> and give it to <color=fdb602>Lobo</color>.
 
 <color=fdb602>Merielle</color> is in <color=fdb602>the southwest corner of the castle</color>.
+
+Level 3
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -18707,6 +19050,8 @@ code 13
 <color=c1c1ff>Lobo the Hunter's Request</color>
 
 Lobo lost his spear and needs a new one.
+
+Level 3
 }
 
 code 99

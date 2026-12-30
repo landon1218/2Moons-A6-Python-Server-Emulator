@@ -1,7 +1,7 @@
 <cate> 1340
 code 1
 {
-[Lv 102] God's Object
+[Lv.102] God's Object
 }
 
 code 13
@@ -12,6 +12,8 @@ Well, I truly busted my ass for this guy.
 But it's going to totally freak people out when they see me
 now, so I guess it was worth it. Hope nobody starts a flap
 over it, haha.
+
+Level 102
 }
 
 </cate>
@@ -19,16 +21,16 @@ over it, haha.
 <cate> 1341
 code 11
 {
-The Dispatched Priest
+[Lv.102] The Dispatched Priest
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-God's Object
+[Lv.102] God's Object
 
 <color=c1c1ff><font=4>Sub Quest Title </color></font>
-The Dispatched Priest
+[Lv.102] The Dispatched Priest
 
 <color=c1c1ff><font=4>Details</color></font>
 Hosea, a prophet and priest of dread <color=fdb602>Helion</color>, has 
@@ -42,6 +44,8 @@ Get <color=fdb602>50 feathers from Eliaden at Crespo</color>,
 <color=fdb602>50,000,000 DIL</color>, then return to Hosea to offer 
 these things to Helion.
 
+Level 102
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've gathered <COUNT1>/50 feathers of Eliaden.</color>
 <color=fdb601>You've gathered <COUNT2>/30 fistful of Thunderbulls's light</color>
@@ -49,6 +53,7 @@ these things to Helion.
 <color=fdb602>You've gathered <COUNT3>/20 bones of Aeries.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Azure Knight: Wings of Holiness</color>
 <color=01ff00>Segita Hunter: Wings of the Wind</color>
 <color=00ff00>Incar Magician: Wings of the Sun</color>
@@ -72,6 +77,8 @@ Well, I truly busted my ass for this guy.
 But it's going to totally freak people out when they see me
 now, so I guess it was worth it. Hope nobody starts a flap
 over it, haha.
+
+Level 102
 }
 
 code 99
@@ -365,7 +372,7 @@ Yo yo yo. I got wings!
 <cate> 1350
 code 1
 {
-[Lv 97] Abaddon's Contract
+[Lv.97] Abaddon's Contract
 }
 
 code 13
@@ -384,7 +391,9 @@ f8cking contract be.
 
 Are you f8cking kidding me? That was insane!
 I must have hit that thing about a million times.
-I cant believe I actually killed it.  
+I cant believe I actually killed it.
+
+Level 97
 }
 
 </cate>
@@ -392,16 +401,16 @@ I cant believe I actually killed it.
 <cate> 1351
 code 11
 {
-Fire Pot of Hell
+[Lv.97] Fire Pot of Hell
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Abaddon's Contract
+[Lv.97] Abaddon's Contract
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fire Pot of Hell
+[Lv.97] Fire Pot of Hell
 
 <color=c1c1ff><font=4>Details</color></font>
 Ithis?one true love, Oread, has been resurrected 
@@ -415,6 +424,8 @@ Then, click on the Fire Pot of Hell in the Chamber
 of Fire to throw away the contract.
 Return to <color=fdb602>Ithis </color>afterwards.
 
+Level 97
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've gathered <COUNT1>/1 piece of 1st piece of Abaddon's</color>
 <color=fdb602>Contract.</color>
@@ -424,6 +435,7 @@ Return to <color=fdb602>Ithis </color>afterwards.
 <color=fdb602>Contract.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>200,000 DIL</color>
 <color=00ff00>Ring of Black Dragon</color>
 
 <color=fdb601>[You will be rewarded after finishing the last quest.]</color>
@@ -439,7 +451,9 @@ easy, and ends up hard. This one sounded hard
 and ended up insane. Oh well, I will probably 
 never learn 'cause I'm a glutton for punishment. 
 But in retrospect, I think I should have left that 
-f8cking contract be. 
+f8cking contract be.
+
+Level 97
 }
 
 code 100
@@ -712,16 +726,16 @@ What do we do now? Is there no other way?
 <cate> 1352
 code 11
 {
-Echoes of a Sorceress
+[Lv.97] Echoes of a Sorceress
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Abaddon's Contract
+[Lv.97] Abaddon's Contract
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Echoes of a Sorceress
+[Lv.97] Echoes of a Sorceress
 
 <color=c1c1ff><font=4>Details</color></font>
 Ithis has asked you to kill <color=fdb601>Oread</color> for her.
@@ -730,10 +744,13 @@ Pass <color=fdb601>Oread's Door</color> in the north of the Tomb of
 Black Dragon, and kill <color=fdb601>Oread</color><color=ffffff>.</color> 
 Then, return to <color=fdb601>Ithis</color>.
 
+Level 97
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Oread.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>200,000 DIL</color>
 <color=00ff00>Ring of Black Dragon</color>
 }
 
@@ -753,7 +770,9 @@ contract be.
 
 Are you f8cking kidding me? That was insane!
 I must have hit that thing about a million times.
-I can't believe I actually killed it.  
+I can't believe I actually killed it.
+
+Level 97
 }
 
 code 110
@@ -838,7 +857,7 @@ Well, you can't win them all. Sorry.
 <cate> 1360
 code 1
 {
-[Lv 85] Road to Avalon
+[Lv.85] Road to Avalon
 }
 
 code 13
@@ -866,7 +885,9 @@ gonna roll. And what's this about an Augur's seal?
 <color=c1c1ff><font=4>The Augurs Seal</color></font>
 
 Gregory was as good as his word. Turns out
-Lucas wasnt entirely full of sh*t after all.  
+Lucas wasnt entirely full of sh*t after all.
+
+Level 85
 }
 
 </cate>
@@ -879,16 +900,16 @@ code 0
 
 code 11
 {
-Letter of Introduction
+[Lv.85] Letter of Introduction
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Road to Avalon
+[Lv.85] Road to Avalon
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Letter of Introduction
+[Lv.85] Letter of Introduction
 
 <color=c1c1ff><font=4>Details</color></font>
 Lucas gave you a letter that he swears will give 
@@ -898,10 +919,13 @@ Bingo.
 [If you resign the quest in the middle, you need 
 to return to Lucas.]
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Bingo.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -910,8 +934,9 @@ code 13
 
 Lucas is a lying sack of sh*t. His letter wasnt 
 worth the time it would take to slit his worthless 
-throat. 
+throat.
 
+Level 85
 }
 
 code 99
@@ -1123,16 +1148,16 @@ You're more f8cked alive than dead.
 <cate> 1362
 code 11
 {
-Lucas' Demand
+[Lv.85] Lucas' Demand
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Road to Avalon
+[Lv.85] Road to Avalon
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Lucas' Demand
+[Lv.85] Lucas' Demand
 
 <color=c1c1ff><font=4>Details</color></font>
 Lucas claims that he knows where you can get a 
@@ -1141,10 +1166,13 @@ letter to getfree passage to Avalon.
 Lucas demands you to hunt <color=fdb602>50 Giant Bees </color>before 
 he tells you.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've hunted <COUNT1>/50 Giant Bees.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=00ff00>Heaven Gold Necklace</color>
 <color=00ff00>Exp.</color>
 }
@@ -1158,7 +1186,9 @@ little bugs that like to sting you. But these giant
 bastards are something else. They don't sting, 
 they skewer right through your guts and leave 
 you dying on the ground in unspeakable pain. 
-Man, I really hate bees.  
+Man, I really hate bees.
+
+Level 85
 }
 
 code 200
@@ -1258,25 +1288,28 @@ the job description. Now what about that letter?
 <cate> 1363
 code 11
 {
-To Gregory
+[Lv.85] To Gregory
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Road to Avalon
+[Lv.85] Road to Avalon
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-To Gregory
+[Lv.85] To Gregory
 
 <color=c1c1ff><font=4>Details</color></font>
 Lucas told you to go see Gregory in northeast 
 Requies.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gregory.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -1284,7 +1317,9 @@ code 13
 <color=c1c1ff><font=4>To Gregory</color></font>
 
 This letter better not be bullsh*t, or heads are 
-gonna roll. And what's this about an Augur's seal? 
+gonna roll. And what's this about an Augur's seal?
+
+Level 85
 }
 
 code 10000
@@ -1335,26 +1370,29 @@ Lucas sent me.
 <cate> 1364
 code 11
 {
-The Augur's Seal
+[Lv.85] The Augur's Seal
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Road to Avalon
+[Lv.85] Road to Avalon
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Augur's Seal
+[Lv.85] The Augur's Seal
 
 <color=c1c1ff><font=4>Details</color></font>
 Gregory can give you the letter with the seal of 
 the Augur on it that will allow you to travel to 
 Avalon for free.  
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Bingo.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -1364,6 +1402,8 @@ code 13
 Gregory was as good as his word. What do you 
 know? Lucas wasnt entirely full of sh*t after all. 
 I guess it's for the best I didn't kill him after all.
+
+Level 85
 }
 
 code 110
@@ -1480,7 +1520,7 @@ you're about to walk into it with your eyes open.
 <cate> 1370
 code 1
 {
-[Lv 87] Another Assignment from the White
+[Lv.87] Another Assignment from the White
 Blades
 }
 
@@ -1503,6 +1543,8 @@ hideous though.
 I did well in my service to The Saint of Blades. Baron tells
 me the legend of my prowess spreads far and wide
 throughout Haran now.
+
+Level 87
 }
 
 </cate>
@@ -1510,16 +1552,16 @@ throughout Haran now.
 <cate> 1371
 code 11
 {
-To Draco Desert
+[Lv.87] To Draco Desert
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Another Assignment from the White Blades
+[Lv.87] Another Assignment from the White Blades
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-To Draco Desert
+[Lv.87] To Draco Desert
 
 <color=c1c1ff><font=4>Details</color></font>
 Visit Lassaron in the Draco Desert.
@@ -1527,10 +1569,13 @@ Visit Lassaron in the Draco Desert.
 Visit <color=fdb602>Lassaron in the Draco Desert</color>, and get a <color=fdb602>specimen of
 dragon race</color> and <color=fdb602>information about Python Castle</color>.
 
+Level 87
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Lassaron.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=fdb602>[You will be rewarded after finishing the last quest.]</color>
 }
 
@@ -1539,6 +1584,8 @@ code 13
 It's about time I get something to identify myself as one
 of the White Blades. It'll keep more than a few people
 from f8cking with me.
+
+Level 87
 }
 
 code 100
@@ -1681,16 +1728,16 @@ Hail to you, brother.
 <cate> 1372
 code 11
 {
-Journals of Styxes
+[Lv.87] Journals of Styxes
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Another Assignment from the White Blades
+[Lv.87] Another Assignment from the White Blades
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Journals of Styxes
+[Lv.87] Journals of Styxes
 
 <color=c1c1ff><font=4>Details</color></font>
 Lassaron wants you to complete your recon work in
@@ -1699,10 +1746,13 @@ sends you on your way.
 
 Collect <color=fdb602>50 journals of Styxes</color> and go back to <color=fdb602>Lassaron</color>.
 
+Level 87
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/50 journals of Styxes.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=fdb602>[You will be rewarded after finishing the last quest.]</color>
 }
 
@@ -1719,6 +1769,8 @@ from f8cking with me.
 Who knew those guys kept journals?
 Tough little buggers, that's for sure. Their penmanship is
 hideous though.
+
+Level 87
 }
 
 code 200
@@ -1827,26 +1879,29 @@ Yeah, I'll carry some hand towels, too.
 <cate> 1373
 code 11
 {
-Fortress in Revenge
+[Lv.87] Fortress in Revenge
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Another Assignment from the White Blades
+[Lv.87] Another Assignment from the White Blades
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fortress in Revenge
+[Lv.87] Fortress in Revenge
 
 <color=c1c1ff><font=4>Details</color></font>
 Lassaron packed the specimen and journals of 
 Styxes in a bundle. 
 I need to take this bag to Baron in Revenge.
 
+Level 87
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Baron.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -1868,6 +1923,8 @@ hideous though.
 I did well in my service to The Saint of Blades. Baron tells
 me the legend of my prowess spreads far and wide
 throughout Haran now.
+
+Level 87
 }
 
 code 10000
@@ -1940,7 +1997,7 @@ Trail Indigo Ring
 <cate> 1380
 code 1
 {
-[Lv 85] Achercia
+[Lv.85] Achercia
 }
 
 code 13
@@ -1969,6 +2026,8 @@ Augur get off wiping people's memories and
 leaving them in such a state? Sick, arrogant 
 bastards, I say. Have no right to go around 
 wiping away people's memories.
+
+Level 85
 }
 
 </cate>
@@ -1976,16 +2035,16 @@ wiping away people's memories.
 <cate> 1381
 code 11
 {
-Amnesiac Molokai
+[Lv.85] Amnesiac Molokai
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Achercia
+[Lv.85] Achercia
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Amnesiac Molokai
+[Lv.85] Amnesiac Molokai
 
 <color=c1c1ff><font=4>Details</color></font>
 Molokai has lost his memory. He seems to think 
@@ -1993,10 +2052,13 @@ that The Augur may be able to help him out.
 Go to the Augur, <color=fdb602>Gregory</color> in <color=fdb602>Requies</color> to see 
 what he knows.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Gregory.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 }
 
 code 13
@@ -2010,6 +2072,8 @@ guy's gotten the short end of it, no question
 about it. It's enough to make you puke, how 
 this guy's been treated. It was the least I could 
 do to go talk to Gregory.
+
+Level 85
 }
 
 code 99
@@ -2159,25 +2223,28 @@ Then your path is chosen for you.
 <cate> 1382
 code 11
 {
-Augur's Good Deeds
+[Lv.85] Augur's Good Deeds
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Achercia
+[Lv.85] Achercia
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Augur's Good Deeds
+[Lv.85] Augur's Good Deeds
 
 <color=c1c1ff><font=4>Details</color></font>
 Only after you have collected the blood of 50 Gielogun in
 a bottle will Gregory give you the answers you seek.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected <COUNT1>/50 blood of Gielogun.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 }
 
 code 13
@@ -2197,6 +2264,8 @@ go talk to Gregory.
 It's like pulling the teeth of a rabid argama getting 
 anything out of this guy. I hope it did Molokai 
 some good. He's like an island of a man.
+
+Level 85
 }
 
 code 110
@@ -2320,26 +2389,29 @@ No sh*t. I think that's why I came back.
 <cate> 1383
 code 11
 {
-Molokai's Memories
+[Lv.85] Molokai's Memories
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Achercia
+[Lv.85] Achercia
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Molokai's Memories
+[Lv.85] Molokai's Memories
 
 <color=c1c1ff><font=4>Details</color></font>
 After finished the <color=fdb602>journey of blood, Gregory</color> told 
 you about Archercia and Molokai. 
 Go tell Molokai what youve learned.  
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Molokai.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>EXP.</color>
 
 <color=00ff00>Azure Knight - select one of:</color>
@@ -2399,6 +2471,8 @@ Augur get off wiping people's memories and
 leaving them in such a state? Sick, arrogant 
 bastards, I say. have no right to go around 
 wiping away people's memories.
+
+Level 85
 }
 
 code 99
@@ -2855,7 +2929,7 @@ Chyaku
 <cate> 1400
 code 1
 {
-[Lv 46] Troubles Castor Cave
+[Lv.46] Troubles Castor Cave
 }
 
 code 13
@@ -2865,6 +2939,8 @@ code 13
 Man, I wouldn't want Barthol's job, that's for
 sure. Those Insectivores are f8cking gnarly as
 hell. And the smell? damn.
+
+Level 46
 }
 
 </cate>
@@ -2872,16 +2948,16 @@ hell. And the smell? damn.
 <cate> 1401
 code 11
 {
-Barthol's Request
+[Lv.46] Barthol's Request
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Troubles in Castor Cave
+[Lv.46] Troubles in Castor Cave
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Barthol's Request
+[Lv.46] Barthol's Request
 
 <color=c1c1ff><font=4>Details</color></font>
 Alvin, Loas Augur, has received a dispatch from Barthol in
@@ -2890,10 +2966,13 @@ Castor saying he needs help immediately.
 Kill <color=fdb602>100</color> <color=fdb602>Insectivores in Castor Cave</color> and return to Loa
 Castle.
 
+Level 46
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Insectivores.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Exp.</color>
 }
 
@@ -2909,6 +2988,8 @@ mixed with swamp gas and diseased, pus-filled,
 maggot-ridden argama caracasses. Nice combo... 
 Most people puke if they come within a league of 
 an Insectivore kill.
+
+Level 46
 }
 
 code 100
@@ -2996,7 +3077,7 @@ Who says I held it in, you crass bastard?
 <cate> 1410
 code 1
 {
-[Lv 34] Monster Norak Believers
+[Lv.34] Monster Norak Believers
 }
 
 code 13
@@ -3011,6 +3092,8 @@ monstrosity just for the sake of power?
 Sickness and delusional stupidity, if you ask me, 
 but then, I had a nice upbringing with a good 
 killing-class ethic.
+
+Level 34
 }
 
 </cate>
@@ -3018,21 +3101,23 @@ killing-class ethic.
 <cate> 1411
 code 11
 {
-Manthalena's Request
+[Lv.34] Manthalena's Request
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Monster Norak Believers
+[Lv.34] Monster Norak Believers
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Manthalena's Request
+[Lv.34] Manthalena's Request
 
 <color=c1c1ff><font=4>Details</color></font>
 Makaio, Augur of Braiken, has asked you to kill 
 <color=fdb602>100 Eager Hands in The Den of Norak</color> and return 
 to Braiken.
+
+Level 34
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Eager Hands.</color>
@@ -3053,6 +3138,8 @@ monstrosity just for the sake of power? Sickness
 and delusional stupidity, if you ask me, but then, 
 I had a nice upbringing with a good killing-class 
 ethic.
+
+Level 34
 }
 
 code 100
@@ -3149,7 +3236,7 @@ Nothing I like better than a good day of killing.
 <cate> 1420
 code 1
 {
-[Lv 40] Troubles of Travelers
+[Lv.40] Troubles of Travelers
 }
 
 code 13
@@ -3160,7 +3247,9 @@ This place totally bites. F8cking maze, and
 something jumping out at you practically every 
 step. I mean, normally I like killing nasty little 
 critters, but I'm ready for some heavy partying 
-back at the castle now. 
+back at the castle now.
+
+Level 40
 }
 
 </cate>
@@ -3168,16 +3257,16 @@ back at the castle now.
 <cate> 1421
 code 11
 {
-Spines of Racoons
+[Lv.40] Spines of Racoons
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Troubles of Travelers
+[Lv.40] Troubles of Travelers
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Spines of Racoons
+[Lv.40] Spines of Racoons
 
 <color=c1c1ff><font=4>Details</color></font>
 Manthalena's business is getting hammered 
@@ -3188,10 +3277,13 @@ not to mention kinda tragic for the customers.
 Kill<color=fdb602>100 Racoons at The Den of Norak</color> and return 
 to Manthalena.
 
+Level 40
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Racoons.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Exp.</color>
 }
 
@@ -3203,7 +3295,9 @@ This place totally bites. F8cking maze, and
 something jumping out at you practically every 
 step. I mean, normally I like killing nasty little 
 critters, but I'm ready for some heavy partying
-back at the castle now. 
+back at the castle now.
+
+Level 40
 }
 
 code 100
@@ -3308,12 +3402,12 @@ Sure. Why not? Deal.
 <cate> 4990
 code 1
 {
-[Lv 105] Cursed Maze
+[Lv.105] Cursed Maze
 }
 
 code 11
 {
-[Lv 105] Cursed Maze
+[Lv.105] Cursed Maze
 }
 
 code 100
@@ -3359,7 +3453,7 @@ To Illipia's Chamber
 
 code 11
 {
-To Illipia's Chamber
+[Lv.1] To Illipia's Chamber
 }
 
 code 10000

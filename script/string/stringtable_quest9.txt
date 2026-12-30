@@ -1,7 +1,7 @@
 <cate> 1290
 code 1
 {
-[LV 10] Master of Fishing
+[Lv.10] Master of Fishing
 }
 
 code 13
@@ -11,6 +11,8 @@ code 13
 Well, that was a long f8cking day reeling in those sons of
 bitches. Guess I've got a bit of sashimi though. Nothing
 like sashimi after a long day of fishing, eh?
+
+Level 10
 }
 
 </cate>
@@ -18,21 +20,23 @@ like sashimi after a long day of fishing, eh?
 <cate> 1291
 code 11
 {
-Grey Mullet
+[Lv.10] Grey Mullet
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Master of Fishing
+[Lv.10] Master of Fishing
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Grey Mullet
+[Lv.10] Grey Mullet
 
 <color=c1c1ff><font=4>Details</color></font>
 Bait is expensive, but hey, I'll will hook you up 
 with some if you catch <color=fdb602>5 grey mullets</color>.
 Hook you up... get it? I'm such a riot. 
+
+Level 10
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/ 5 grey mullets.</color>
@@ -47,6 +51,8 @@ code 13
 
 Bait sure helps when you're trying to catch
 <color=fdb602>grey mullets</color>.
+
+Level 10
 }
 
 code 100
@@ -177,7 +183,7 @@ Thanks, buddy. Have a good one.
 <cate> 1300
 code 1
 {
-[Lv 85] The Oath
+[Lv.85] The Oath
 }
 
 code 13
@@ -202,6 +208,8 @@ Goddamn, those Drakes were a major pain in the ass.
 
 F8cking giant bugs all over the place the whole damn time
 too. F8cked up grunt work for the new guy is what it is.
+
+Level 85
 }
 
 </cate>
@@ -209,26 +217,29 @@ too. F8cked up grunt work for the new guy is what it is.
 <cate> 1301
 code 11
 {
-Goblet of Blood
+[Lv.85] Goblet of Blood
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Oath
+[Lv.85] The Oath
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Goblet of Blood
+[Lv.85] Goblet of Blood
 
 <color=c1c1ff><font=4>Details</color></font>
 Baron has asked you to find a traitor.  
 
 <color=fdb602>Bingo</color> in <color=fdb602>Requies</color> has further instructions for you.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Bingo.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=fdb602>[You will be given your rewards below after </color>
 <color=fdb602>finishing the</color> <color=fdb602>last quest.]</color>
 Select one of:
@@ -246,6 +257,8 @@ Saint of Blades. Though I am now an enemy of
 both Incar and Azure alike, the Saint will have
 his revenge, and I with him.    
 <color=c1c1ff></color>
+
+Level 85
 }
 
 code 100
@@ -426,16 +439,16 @@ Who is this betrayer?
 <cate> 1302
 code 11
 {
-The Traitor
+[Lv.85] The Traitor
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Oath
+[Lv.85] The Oath
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Traitor
+[Lv.85] The Traitor
 
 <color=c1c1ff><font=4>Details</color></font>
 Bingo told you about a traitor named Carbon.  
@@ -444,10 +457,13 @@ Then, come back with evidence that he's dead.
 
 Go to <color=fdb602>Avalon</color>, kill <color=fdb602>Carbon</color> and come back to <color=fdb602>Bingo</color>.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Carbon.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>100,000 DIL</color>
 <color=fdb602>[You will receive one of the rewards below after </color>
 <color=fdb602>finishing the last quest.]</color>
 Select one of:
@@ -472,6 +488,8 @@ Carbon.
 Unfortunately, the motherf8cker was dead before I got
 there.
 <color=c1c1ff></color>
+
+Level 85
 }
 
 code 110
@@ -641,16 +659,16 @@ The broken sword of the traitor.
 <cate> 1303
 code 11
 {
-Letter from Baron
+[Lv.85] Letter from Baron
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-The Oath
+[Lv.85] The Oath
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Letter from Baron
+[Lv.85] Letter from Baron
 
 <color=c1c1ff><font=4>Details</color></font>
 According to Baron's letter, Carbon was trying to 
@@ -663,10 +681,13 @@ scheme.
 Go to <color=fdb602>Avalon Island</color>, kill <color=fdb602>100 Drakes</color>, and return 
 to Bingo.
 
+Level 85
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Drakes.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>100,000 DIL</color>
 Select one of:
 <color=00ff00>Heaven Gold Necklace</color>
 <color=00ff00>Trail Gold Ring</color>
@@ -695,6 +716,8 @@ Goddamn, those Drakes were a major pain in the ass.
 
 F8cking giant bugs all over the place the whole damn time
 too. F8cked up grunt work for the new guy is what it is.
+
+Level 85
 }
 
 code 110
@@ -1090,7 +1113,7 @@ Trail Indigo Ring
 <cate> 10100
 code 11
 {
-To Chamber of Oread
+[Lv.1] To Chamber of Oread
 }
 
 code 10000
@@ -1152,7 +1175,7 @@ with it. I'd better leave it alone.)
 <cate> 1310
 code 1
 {
-[Lv 30] Conrad in Trouble
+[Lv.30] Conrad in Trouble
 }
 
 code 13
@@ -1170,7 +1193,9 @@ some feeling back in my fingers and toes.
 <color=c1c1ff><font=4>Attack from Wolves</color></font>
 
 If I get one more f8cking arrow in my ass, I'm
-going to kill everyone in that temple myself.  
+going to kill everyone in that temple myself.
+
+Level 30
 }
 
 </cate>
@@ -1178,16 +1203,16 @@ going to kill everyone in that temple myself.
 <cate> 1311
 code 11
 {
-Winter Wolves
+[Lv.30] Winter Wolves
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Conrad in Trouble
+[Lv.30] Conrad in Trouble
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Winter Wolves
+[Lv.30] Winter Wolves
 
 <color=c1c1ff><font=4>Details</color></font>
 Conrad is predicting the downfall of Parca Temple. 
@@ -1197,11 +1222,13 @@ them in line. No problem with that.
 
 Go to <color=fdb602>Haihaff</color> and kill 50 <color=fdb602>Penril Fighters</color>.
 
+Level 30
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Penril Fighters.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>2000 DIL</color>
+<color=00ff00>5,000 DIL</color>
 }
 
 code 13
@@ -1214,7 +1241,9 @@ there and twice as deadly. Maybe that's why it
 was such a total pain killing those f8cking
 Penril Fighters. Oh well, I suppose I'll be glad I 
 did it when I get some feeling back in my fingers
-and toes.  
+and toes.
+
+Level 30
 }
 
 code 99
@@ -1317,16 +1346,16 @@ My pleasure. Penril are way too annoying.
 <cate> 1312
 code 11
 {
-Attack from Wolves
+[Lv.30] Attack from Wolves
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Conrad in Trouble
+[Lv.30] Conrad in Trouble
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Attack from Wolves
+[Lv.30] Attack from Wolves
 
 <color=c1c1ff><font=4>Details</color></font>
 The Penril Hunters are about to start an uprising
@@ -1335,11 +1364,13 @@ Freakin' Penril can't take a hint.
 
 Kill 50 <color=fdb602>Penril Hunters</color>.
 
+Level 30
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Penril Hunters.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
-<color=00ff00>3000 DIL</color>
+<color=00ff00>5,000 DIL</color>
 }
 
 code 13
@@ -1357,7 +1388,9 @@ and toes.
 <color=c1c1ff><font=4>Attack from Wolves</color></font>
 
 If I get one more f8cking arrow in my ass, I'm
-going to kill everyone in that temple myself.  
+going to kill everyone in that temple myself.
+
+Level 30
 }
 
 code 99
@@ -1442,7 +1475,7 @@ Glad deal. Was there mention of a reward?
 <cate> 1320
 code 1
 {
-[Lv 55] Gorraine and Leopold's Alliance 1
+[Lv.55] Gorraine and Leopold's Alliance 1
 }
 
 code 13
@@ -1452,6 +1485,8 @@ code 13
 I love the way those things scream when you kill them.
 And it's nice to help some poor bastard out now and then.
 I hope they all rest in peace.
+
+Level 55
 }
 
 </cate>
@@ -1459,21 +1494,24 @@ I hope they all rest in peace.
 <cate> 1321
 code 11
 {
-The Balance
+[Lv.55] The Balance
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Gorraine and Leopold's Alliance 1
+[Lv.55] Gorraine and Leopold's Alliance 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-The Balance
+[Lv.55] The Balance
+
+Level 55
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=ffb602>You've killed <COUNT1>/100 Captain Parasites.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>20,000 DIL</color>
 <color=00ff00>Crystal Gold Necklace</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -1492,6 +1530,8 @@ code 13
 I love the way those things scream when you kill them.
 And it's nice to help some poor bastard out now and then.
 I hope they all rest in peace.
+
+Level 55
 }
 
 code 99
@@ -1631,7 +1671,7 @@ Easy work. I'll be around if you need me.
 <cate> 1330
 code 1
 {
-[Lv 57] Gorraine and Leopold's Alliance 2
+[Lv.57] Gorraine and Leopold's Alliance 2
 }
 
 code 13
@@ -1645,6 +1685,8 @@ Not sure I meant it though. F8ck.
 Well, I guess I don't mind. 
 At least the Augur pay up, even if they do give 
 me the creeps.
+
+Level 57
 }
 
 </cate>
@@ -1652,21 +1694,24 @@ me the creeps.
 <cate> 1331
 code 11
 {
-Chaos in Crespo
+[Lv.57] Chaos in Crespo
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Gorraine and Leopold's Alliance 2
+[Lv.57] Gorraine and Leopold's Alliance 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Chaos in Crespo
+[Lv.57] Chaos in Crespo
+
+Level 57
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=ffb602>You've killed <COUNT1>/100 Captain Frozen Giants.</color>
 
 <color=c1c1ff><font=4>Reward</color></font>
+<color=00ff00>20,000 DIL</color>
 Select one of:
 <color=00ff00>Grief Gold Ring</color>
 <color=00ff00>Grief Indigo Ring</color>
@@ -1697,6 +1742,8 @@ asked for it. I said I'd be around. Not sure I
 meant it though. F8ck. Well, I guess I don't mind. 
 At least the Augur pay up, even if they do give 
 me the creeps.
+
+Level 57
 }
 
 code 99

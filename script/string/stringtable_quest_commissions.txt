@@ -1,12 +1,12 @@
 <cate> 7400
 code 1
 {
-[Lv. 60] Supply of medicines
+[Lv.60] Supply of medicines
 }
 
 code 2
 {
-[Lv. 60] Supply of medicines
+[Lv.60] Supply of medicines
 }
 </cate>
 
@@ -30,6 +30,8 @@ full of wounded people. Our medicine is running out! I
 need more of it, and fast. Bring me a <color=fdb602>Lower Grade Raw</color>
 <color=fdb602>Mazoram</color> and I will pay you generously. We have enough
 money and jewels, but they do not heal anybody.
+
+Level 60
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/1 Lower Grade Raw Mazoram
@@ -245,12 +247,12 @@ Random reward: <color=00ff00>Boldness Lazuli</color>
 <cate> 7410
 code 1
 {
-[Lv. 81] Medicines have been supplied
+[Lv.81] Medicines have been supplied
 }
 
 code 2
 {
-[Lv. 81] Medicines have been supplied
+[Lv.81] Medicines have been supplied
 }
 </cate>
 
@@ -275,6 +277,8 @@ need more of it, and fast. Bring me a <color=fdb602>Intermediate Grade</color>
 <color=fdb602>Raw Mazoram</color> and I will pay you generously. We have
 enough money and jewels, but they do not heal
 anybody.
+
+Level 81
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/1 Intermediate Grade Raw Mazoram
@@ -490,12 +494,12 @@ Random reward: <color=00ff00>Turncoat Lazuli</color>
 <cate> 7420
 code 1
 {
-[Lv. 102] Supply herb
+[Lv.102] Supply herb
 }
 
 code 2
 {
-[Lv. 102] Supply herb
+[Lv.102] Supply herb
 }
 </cate>
 
@@ -519,6 +523,8 @@ full of wounded people. Our medicine is running out! I
 need more of it, and fast. Bring me a <color=fdb602>High Grade Raw</color>
 <color=fdb602>Mazoram</color> and I will pay you generously. We have enough
 money and jewels, but they do not heal anybody.
+
+Level 102
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/1 High Grade Raw Mazoram
@@ -734,12 +740,12 @@ Random reward: <color=00ff00>Est Lazuli</color>
 <cate> 7430
 code 1
 {
-[Lv. 121] Medicines have been supplied
+[Lv.121] Medicines have been supplied
 }
 
 code 2
 {
-[Lv. 121] Medicines have been supplied
+[Lv.121] Medicines have been supplied
 }
 </cate>
 
@@ -763,6 +769,8 @@ full of wounded people. Our medicine is running out! I
 need more of it, and fast. Bring me a <color=fdb602>Highest Grade Raw</color>
 <color=fdb602>Mazoram</color> and I will pay you generously. We have enough
 money and jewels, but they do not heal anybody.
+
+Level 121
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/1 Highest Grade Raw Mazoram
@@ -978,12 +986,12 @@ Random reward: <color=00ff00>Ruffian Lazuli</color>
 <cate> 7440
 code 1
 {
-[Lv. 140] The stone of Aquirai tribe
+[Lv.140] The stone of Aquirai tribe
 }
 
 code 2
 {
-[Lv. 140] The stone of Aquirai tribe
+[Lv.140] The stone of Aquirai tribe
 }
 </cate>
 
@@ -1010,6 +1018,8 @@ spirits took our homeland, and the tablet was shattered
 and scattered all over Trieste. We need its power to bring
 the glory of the Aquirai back. Will you bring us a <color=fdb602>Broken</color>
 <color=fdb602>Slate</color>?
+
+Level 140
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/1 Broken Slate
@@ -1229,25 +1239,25 @@ Random reward: <color=00ff00>Rowdy Lazuli</color>
 <cate> 5200
 code 1
 {
-[Lv. 20] Penril's Skin
+[Lv.20] Penril's Skin
 }
 
 code 2
 {
-[Lv. 20] Penril's Skin
+[Lv.20] Penril's Skin
 }
 </cate>
 
 <cate> 5201
 code 11
 {
-Requester NPC: Penril's Skin Collectors
+[Lv.20] Requester NPC: Penril's Skin Collectors
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 20] Penril's Skin
+[Lv.20] Penril's Skin
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Penril's Skin Collectors
@@ -1265,6 +1275,8 @@ meet demand.
 Will you help us in collecting Penril's Skin?
 Please hunt the Penrils in Heihaff and bring back
 <color=fdb602>40 Penril's Skins</color>.
+
+Level 20
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/40 Penril's Skin
@@ -1439,12 +1451,12 @@ Others received: <color=0080c0>Incar's Sign</color>
 <cate> 5285
 code 1
 {
-[Lv. 24] The Intruder at the Shrine
+[Lv.24] The Intruder at the Shrine
 }
 
 code 2
 {
-[Lv. 24] The Intruder at the Shrine
+[Lv.24] The Intruder at the Shrine
 }
 </cate>
 
@@ -1473,6 +1485,8 @@ ourselves, but the barriers will soon be no use if
 we can't get the number of the monsters down.
 Please kill <color=fdb602>40</color> <color=fdb602>Parasites</color> and <color=fdb602>Rock Pressures</color> and
 protect the shrine.
+
+Level 24
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/40 Parasite
@@ -1654,25 +1668,25 @@ Others received: <color=0080c0>Incar's Sign</color>
 <cate> 5210
 code 1
 {
-[Lv. 39] Abductors in the Cave
+[Lv.39] Abductors in the Cave
 }
 
 code 2
 {
-[Lv. 39] Abductors in the Cave
+[Lv.39] Abductors in the Cave
 }
 </cate>
 
 <cate> 5211
 code 11
 {
-Requester NPC: Morkan
+[Lv.39] Requester NPC: Morkan
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 39] Abductors in the Cave
+[Lv.39] Abductors in the Cave
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Morkan
@@ -1689,6 +1703,8 @@ Our garrison suspects the Valkyries are
 responsible, even though we have no evidence.
 Brave warriors, please subjugate <color=fdb602>40 Valkyries</color>
 and stop them from abducting more people.
+
+Level 39
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/40 Valkyrie
@@ -1875,25 +1891,25 @@ Others received: <color=0080c0>Incar's Sign</color>
 <cate> 5300
 code 1
 {
-[Lv. 40] Forgotten Warriors
+[Lv.40] Forgotten Warriors
 }
 
 code 2
 {
-[Lv. 40] Forgotten Warriors
+[Lv.40] Forgotten Warriors
 }
 </cate>
 
 <cate> 5301
 code 11
 {
-Requester NPC: Duncan
+[Lv.40] Requester NPC: Duncan
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 40] Forgotten Warriors
+[Lv.40] Forgotten Warriors
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Duncan
@@ -1916,6 +1932,8 @@ tourists.
 Please subjugate <color=fdb602>40 Lasputin Knights</color>
 in Den of Norak.
 I'll reward you accordingly.
+
+Level 40
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/40 Lasputin Knight
@@ -2101,19 +2119,19 @@ code 31000
 <cate> 5310
 code 1
 {
-[Lv. 40] The Avaricious Priests
+[Lv.40] The Avaricious Priests
 }
 
 code 2
 {
-[Lv. 40] The Avaricious Priests
+[Lv.40] The Avaricious Priests
 }
 </cate>
 
 <cate> 5311
 code 11
 {
-Requester NPC: ??
+[Lv.40] Requester NPC: ??
 }
 
 code 12
@@ -2138,6 +2156,8 @@ of the Order, was sacrificed.
 I'll never forgive those damned demons.
 Someone please avenge my father by defeating
 the <color=fdb602>Lasputin Sorcerers</color>.
+
+Level 40
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/30 Lasputin Sorcerer
@@ -2316,19 +2336,19 @@ Extra: <color=0080c0>Incar's Sign</color>
 <cate> 5315
 code 1
 {
-[Lv. 40] The Lava-Born Golem
+[Lv.40] The Lava-Born Golem
 }
 
 code 2
 {
-[Lv. 40] The Lava-Born Golem
+[Lv.40] The Lava-Born Golem
 }
 </cate>
 
 <cate> 5316
 code 11
 {
-Requester NPC: Woody
+[Lv.40] Requester NPC: Woody
 }
 
 code 12
@@ -2352,6 +2372,8 @@ is too much for us to handle. There's no way we
 can stand up to size, strength, and stamina.
 Warriors, we need your help to subjugate this
 monster that was born from lava.
+
+Level 40
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have defeated <COUNT1>/40 Algols.</color>
@@ -2532,12 +2554,12 @@ Extra: <color=0080c0>Incar's Sign </color>
 <cate> 5215
 code 1
 {
-[Lv. 27] Praus in the Shrine
+[Lv.27] Praus in the Shrine
 }
 
 code 2
 {
-[Lv. 27] Praus in the Shrine
+[Lv.27] Praus in the Shrine
 }
 </cate>
 
@@ -2566,6 +2588,8 @@ than we thought. Now, the shrine is calling for all
 warriors that visit here to kill those Prauses.
 Whoever does that deed will be praised for his
 bravery.<font=4> </font>
+
+Level 27
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/80 Praus
@@ -2746,12 +2770,12 @@ Others received: <color=0080c0>Incar's Sign</color>
 <cate> 5230
 code 1
 {
-[Lv. 54] Reptile in the Desert
+[Lv.54] Reptile in the Desert
 }
 
 code 2
 {
-[Lv. 54] Reptile in the Desert
+[Lv.54] Reptile in the Desert
 }
 </cate>
 
@@ -2778,6 +2802,8 @@ Desert has multiplied to a great number where we
 no longer could sit and watch them. Whoever can
 put these monsters under control will be greatly
 rewarded by our knight clan.
+
+Level 54
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/40 Atar
@@ -2947,19 +2973,19 @@ Others received: <color=0080c0>Incar's Medal</color>
 <cate> 5320
 code 1
 {
-[Lv. 54] The Predators of the Golden Desert
+[Lv.54] The Predators of the Golden Desert
 }
 
 code 2
 {
-[Lv. 54] The Predators of the Golden Desert
+[Lv.54] The Predators of the Golden Desert
 }
 </cate>
 
 <cate> 5321
 code 11
 {
-Requester NPC: Hamon
+[Lv.54] Requester NPC: Hamon
 }
 
 code 12
@@ -2983,6 +3009,8 @@ their lives, and our village became completely
 devastated. I can no longer just sit and watch
 this. Please someone exterminate the evil <color=fdb602>Tootsies</color>.
 I will repay you generously for your work.
+
+Level 54
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have defeated <COUNT1>/40 Tootsies.</color>
@@ -3111,7 +3139,7 @@ back to this <color=fdb602>Agency Board</color> <color=fdb602> to receive your <
 code 20000
 {
 <color=c1c1ff><font=4>Agency Quest Title</color></font>
-[Lv.67] The Predators of the Golden Desert
+[Lv.54] The Predators of the Golden Desert
 
 <color=c1c1ff><font=4>Reward</color></font>
 EXP
@@ -3130,7 +3158,7 @@ Receive Reward
 code 21000
 {
 <color=c1c1ff><font=4>Agency Quest Title</color></font>
-[Lv.67] The Predators of the Golden Desert
+[Lv.54] The Predators of the Golden Desert
 
 <color=c1c1ff><font=4>Reward</color></font>
 EXP
@@ -3167,12 +3195,12 @@ Extra: <color=0080c0>Incar's Medal</color>
 <cate> 5235
 code 1
 {
-[Lv. 56] Gomeisa Subjugation
+[Lv.56] Gomeisa Subjugation
 }
 
 code 2
 {
-[Lv. 56] Gomeisa Subjugation
+[Lv.56] Gomeisa Subjugation
 }
 </cate>
 
@@ -3199,6 +3227,8 @@ in Draco Desert, and we suspect Gomeisas
 are responsible for their deaths. Please defeat
 the Gomeisas to keep them from killing any more
 travelers in the desert.
+
+Level 56
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/40 Gomeisa
@@ -3316,7 +3346,7 @@ at the <color=fdb602>Commission Center Bulletin Board</color>.
 code 20000
 {
 <color=c1c1ff><font=4>Commissioned Quest Title</color></font>
-[Lv.70] Killing the Gomeisas
+[Lv.56] Killing the Gomeisas
 
 <color=c1c1ff><font=4>Rewards</color></font>
 Exp
@@ -3371,12 +3401,12 @@ code 31000
 <cate> 5240
 code 1
 {
-[Lv. 56] Ingredient for Healing Potion
+[Lv.56] Ingredient for Healing Potion
 }
 
 code 2
 {
-[Lv. 56] Ingredient for Healing Potion
+[Lv.56] Ingredient for Healing Potion
 }
 </cate>
 
@@ -3405,6 +3435,8 @@ we do not have the antidote. We have to watch
 these people slowly die in pain.
 According to Smaraim, Syph's Eyes can be an
 important ingredient. Please collect them for me.
+
+Level 56
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/20 Syph's Eye
@@ -3582,25 +3614,25 @@ Others received: <color=0080c0>Incar's Medal</color>
 <cate> 5225
 code 1
 {
-[Lv. 45] Hurdle Clay Horn
+[Lv.45] Hurdle Clay Horn
 }
 
 code 2
 {
-[Lv. 45] Hurdle Clay Horn
+[Lv.45] Hurdle Clay Horn
 }
 </cate>
 
 <cate> 5226
 code 11
 {
-Requester NPC: Unknown
+[Lv.45] Requester NPC: Unknown
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 45] Hurdle Clay Horn
+[Lv.45] Hurdle Clay Horn
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Unknown
@@ -3617,6 +3649,8 @@ Anyone that brings me.
 the amount of Hurdle Clays
 will be rewarded greatly. Don't worry,
 these horns won't be used for any illegal activity.
+
+Level 45
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/20 Clay's Horn
@@ -3737,7 +3771,7 @@ at the <color=fdb602>Commission Center Bulletin Board</color>.
 code 20000
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 45] Hurdle Clay Horn
+[Lv.45] Hurdle Clay Horn
 
 <color=c1c1ff><font=4>Reward</color></font>
 117,800<font=4></font>
@@ -3753,7 +3787,7 @@ Receive the reward
 code 21000
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 45] Hurdle Clay Horn
+[Lv.45] Hurdle Clay Horn
 
 <color=c1c1ff><font=4>Reward</color></font>
 11,780<font=4></font>
@@ -3785,19 +3819,19 @@ Exp: 11,780
 <cate> 5305
 code 1
 {
-[Lv. 59] The Hunters of the Tribe
+[Lv.59] The Hunters of the Tribe
 }
 
 code 2
 {
-[Lv. 59] The Hunters of the Tribe
+[Lv.59] The Hunters of the Tribe
 }
 </cate>
 
 <cate> 5306
 code 11
 {
-Requester NPC: Chase
+[Lv.59] Requester NPC: Chase
 }
 
 code 12
@@ -3820,6 +3854,8 @@ Ms. Barthol's shop was heavily damaged by them
 just a while ago. Someone please take care of
 <color=fdb602>80 Lasputin Hunters</color> and stop them from inflicting
 further damage.
+
+Level 59
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have defeated <COUNT1>/80 Lasputin </color>
@@ -3988,12 +4024,12 @@ Extra: <color=ffcc00>65,000 DIL</color> have been received.
 <cate> 5245
 code 1
 {
-[Lv. 61] Laker Hunting
+[Lv.61] Laker Hunting
 }
 
 code 2
 {
-[Lv. 61] Laker Hunting
+[Lv.61] Laker Hunting
 }
 </cate>
 
@@ -4006,7 +4042,7 @@ NPC Commissioner: Coerth
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 61] Laker Hunting
+[Lv.61] Laker Hunting
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Koerth
@@ -4024,6 +4060,8 @@ If you'd like to join the tournament,
 hunt Lakers and Leader Lakers,
 and then bring <color=fdb602>Laker's Whole Fangs</color>
 as proof of their defeat.
+
+Level 61
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/30 Laker's Whole Fang
@@ -4173,7 +4211,7 @@ Receive the reward
 code 21000
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 61] Laker Hunting
+[Lv.61] Laker Hunting
 
 <color=c1c1ff><font=4>Reward</color></font>
 47,544<font=4></font>
@@ -4211,19 +4249,19 @@ code 31000
 <cate> 5325
 code 1
 {
-[Lv. 61] How to Save the Guards from the Insects
+[Lv.61] How to Save the Guards from the Insects
 }
 
 code 2
 {
-[Lv. 61] How to Save the Guards from the Insects
+[Lv.61] How to Save the Guards from the Insects
 }
 </cate>
 
 <cate> 5326
 code 11
 {
-Requester NPC: Lorca
+[Lv.61] Requester NPC: Lorca
 }
 
 code 12
@@ -4249,6 +4287,8 @@ but I'm not going to wait until they finally get me.
 Please get rid of the <color=fdb602>Giant Bees and Queen Giant </color>
 <color=fdb602>Bees</color> from this land so that I can sleep more
 peacefully at night.
+
+Level 61
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/40 Giant Bee 2 Types
@@ -4436,12 +4476,12 @@ Extra: <color=0080c0>Incar's Medal</color>
 <cate> 5295
 code 1
 {
-[Lv. 65] Mammothbee Hunting Tournament
+[Lv.65] Mammothbee Hunting Tournament
 }
 
 code 2
 {
-[Lv. 65] Mammothbee Hunting Tournament
+[Lv.65] Mammothbee Hunting Tournament
 }
 </cate>
 
@@ -4454,7 +4494,7 @@ NPC Commissioner: Berks
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 65] Mammothbee Hunting Tournament
+[Lv.65] Mammothbee Hunting Tournament
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Berks
@@ -4478,6 +4518,8 @@ to participate. If you'd like to join the tournament,
 hunt Mammothbees in Avalon Island and bring
 back <color=fdb602>Mammothbee's Wing Pieces</color> as proof of their
 defeat.
+
+Level 65
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/50 Mammothbee's Wing Pieces
@@ -4669,19 +4711,19 @@ Others received: <color=0080c0>Incar's Medal</color>
 <cate> 5330
 code 1
 {
-[Lv. 68] Treguard Hunting
+[Lv.68] Treguard Hunting
 }
 
 code 2
 {
-[Lv. 68] Treguard Hunting
+[Lv.68] Treguard Hunting
 }
 </cate>
 
 <cate> 5331
 code 11
 {
-Requester NPC: Judene
+[Lv.68] Requester NPC: Judene
 }
 
 code 12
@@ -4705,6 +4747,8 @@ into monsters because of the otherworldly
 contamination.
 Please eliminate the <color=fdb602>Treguards</color> from the Avalon
 Island.
+
+Level 68
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have defeated<COUNT1>/40 Treguards.</color>
@@ -4886,25 +4930,25 @@ Extra: <color=0080c0>Incar's Medal</color>
 <cate> 5360
 code 1
 {
-[Lv. 69] Gielogun Lord Hunt
+[Lv.69] Gielogun Lord Hunt
 }
 
 code 2
 {
-[Lv. 69] Gielogun Lord Hunt
+[Lv.69] Gielogun Lord Hunt
 }
 </cate>
 
 <cate> 5361
 code 11
 {
-Requester NPC: Gielogun Force
+[Lv.69] Requester NPC: Gielogun Force
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 69] Gielogun Lord Hunt
+[Lv.69] Gielogun Lord Hunt
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Gielogun Force
@@ -4921,6 +4965,8 @@ have been robbed. Please avenge our comrades
 and defeat those <color=fdb602>Gielogun Lords</color> for us.
 You can keep our supplies for yourself as long as
 you take care of the enemy.
+
+Level 69
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/40 Gielogun Lord
@@ -5047,7 +5093,7 @@ at the <color=fdb602>Commission Center Bulletin Board</color>.
 code 20000
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 69] Gielogun Lord Hunt
+[Lv.69] Gielogun Lord Hunt
 
 <color=c1c1ff><font=4>Reward</color></font>
 778,360<font=4></font>
@@ -5067,7 +5113,7 @@ Receive Reward
 code 21000
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 69] Gielogun Lord Hunt
+[Lv.69] Gielogun Lord Hunt
 
 <color=c1c1ff><font=4>Reward</color></font>
 77,836<font=4></font>
@@ -5105,19 +5151,19 @@ code 31000
 <cate> 5335
 code 1
 {
-[Lv. 69] Flow Hunting
+[Lv.69] Flow Hunting
 }
 
 code 2
 {
-[Lv. 69] Flow Hunting
+[Lv.69] Flow Hunting
 }
 </cate>
 
 <cate> 5336
 code 11
 {
-Requester NPC: Judene
+[Lv.69] Requester NPC: Judene
 }
 
 code 12
@@ -5141,6 +5187,9 @@ resulting in countless complaints from the citizens.
 Please enter Avalon Island and subjugate <color=fdb602>40 Flows</color>.
 I shall reward you accordingly.
 <font=4> </font>
+
+Level 69
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have defeated <COUNT1>/40 Flows.</color>
 
@@ -5316,19 +5365,19 @@ Extra: <color=0080c0>Incar's Medal</color>
 <cate> 5340
 code 1
 {
-[Lv. 71] Desayer Hunting
+[Lv.71] Desayer Hunting
 }
 
 code 2
 {
-[Lv. 71] Desayer Hunting
+[Lv.71] Desayer Hunting
 }
 </cate>
 
 <cate> 5341
 code 11
 {
-Requester NPC: Judene
+[Lv.71] Requester NPC: Judene
 }
 
 code 12
@@ -5349,6 +5398,8 @@ Requies Beach.
 Those monsters, strangely enough,
 resemble pirates.
 Please eliminate <color=fdb602>Desayers </color>on Avalon Island.
+
+Level 71
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have defeated <COUNT1>/40 Desayers.</color>
@@ -5524,19 +5575,19 @@ Extra: <color=0080c0>Incar's Medal</color>
 <cate> 5345
 code 1
 {
-[Lv. 71] Aeries Subjugation
+[Lv.71] Aeries Subjugation
 }
 
 code 2
 {
-[Lv. 71] Aeries Subjugation
+[Lv.71] Aeries Subjugation
 }
 </cate>
 
 <cate> 5346
 code 11
 {
-Requester NPC: Judene
+[Lv.71] Requester NPC: Judene
 }
 
 code 12
@@ -5560,6 +5611,8 @@ skin, Aerieses have inflicted severe injuries
 to many of our guards.
 Would you eliminate this monster for the peace
 of the island?
+
+Level 71
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You have defeated <COUNT1>/40 Aerieses.</color>
@@ -5741,12 +5794,12 @@ Extra: <color=0080c0>Incar's Medal</color>
 <cate> 5250
 code 1
 {
-[Lv. 80] Punishment
+[Lv.80] Punishment
 }
 
 code 2
 {
-[Lv. 80] Punishment
+[Lv.80] Punishment
 }
 </cate>
 
@@ -5773,6 +5826,8 @@ name of Carbon have been killing many innocent
 people. We have called for help from the Order,
 but there hasn't been any action taken. Will give
 reward to those who kill.
+
+Level 80
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/80 Carbon
@@ -5936,12 +5991,12 @@ Others received: <color=0080c0>Incar's Medal</color>
 <cate> 5255
 code 1
 {
-[Lv. 85] Killing the Traitor
+[Lv.85] Killing the Traitor
 }
 
 code 2
 {
-[Lv. 85] Killing the Traitor
+[Lv.85] Killing the Traitor
 }
 </cate>
 
@@ -5968,6 +6023,8 @@ used to be a member of the blue knight clan and
 amazon from Segita. They were lured by the evil
 forces, fled to Python, and became their guard.
 Please help us to kill these traitors.
+
+Level 85
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/30 Angelica
@@ -6147,12 +6204,12 @@ Others received: <color=0080c0>Incar's Medal</color>
 <cate> 5260
 code 1
 {
-[Lv. 90] Segita Instructor
+[Lv.90] Segita Instructor
 }
 
 code 2
 {
-[Lv. 90] Segita Instructor
+[Lv.90] Segita Instructor
 }
 </cate>
 
@@ -6165,7 +6222,7 @@ NPC Commissioner: Bruna
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 90] Segita Instructor
+[Lv.90] Segita Instructor
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Bruna
@@ -6188,6 +6245,8 @@ dead or alive.
 Please help her rest in peace.
 I just can't bring myself to kill an old friend with
 my own hands.
+
+Level 90
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/60 Hera
@@ -6347,12 +6406,12 @@ Others received: <color=0080c0>Incar's Medal</color>
 <cate> 5265
 code 1
 {
-[Lv. 95] Rest Unto Them...
+[Lv.95] Rest Unto Them...
 }
 
 code 2
 {
-[Lv. 95] Rest Unto Them...
+[Lv.95] Rest Unto Them...
 }
 </cate>
 
@@ -6381,6 +6440,8 @@ become devils who only seeks after innocent
 people's blood.
 Please save these poor souls from the curse.
 Help them rest in peace...
+
+Level 95
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/80 Looper
@@ -6548,12 +6609,12 @@ Others received: <color=0080c0>Incar's Badge </color>
 <cate> 5270
 code 1
 {
-[Lv. 100] Rest Unto Them...2
+[Lv.100] Rest Unto Them...2
 }
 
 code 2
 {
-[Lv. 100] Rest Unto Them...2
+[Lv.100] Rest Unto Them...2
 }
 </cate>
 
@@ -6581,6 +6642,8 @@ the blue knight clan have died. Then, their soul
 who only seeks after innocent people's blood.
 Please save these poor souls from the curse.
 Help them rest in peace...
+
+Level 100
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/80 Adonion
@@ -6747,12 +6810,12 @@ Others received: <color=0080c0>Incar's Badge </color>
 <cate> 5275
 code 1
 {
-[Lv. 102] Before it's too late.....
+[Lv.102] Before it's too late.....
 }
 
 code 2
 {
-[Lv. 102] Before it's too late.....
+[Lv.102] Before it's too late.....
 }
 </cate>
 
@@ -6781,6 +6844,8 @@ they are being summoned from, but these evil
 creatures will cause a great trouble in Trieste if
 we left them alone. Please kill them before they
 grow too big.
+
+Level 102
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/80 Alderamin
@@ -6950,12 +7015,12 @@ Others received: <color=0080c0>Incar's Badge </color>
 <cate> 5280
 code 1
 {
-[Lv. 105] Atonement
+[Lv.105] Atonement
 }
 
 code 2
 {
-[Lv. 105] Atonement
+[Lv.105] Atonement
 }
 </cate>
 
@@ -6986,6 +7051,8 @@ Everything has been caused by Deux Marble,
 but Hellicita cant be completely free from this
 guilt. Please set their souls free. This will be the
 best atonement we can have for our wrongdoing.
+
+Level 105
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/80 Seetooth Fighter
@@ -7177,12 +7244,12 @@ Others received: <color=0080c0>Incar's Seal </color>
 <cate> 5290
 code 1
 {
-[Lv. 110] Getting Rid of the Threat (2)
+[Lv.110] Getting Rid of the Threat (2)
 }
 
 code 2
 {
-[Lv. 110] Getting Rid of the Threat (2)
+[Lv.110] Getting Rid of the Threat (2)
 }
 </cate>
 
@@ -7216,6 +7283,8 @@ dangerous ones. We surely cannot leave this
 threat alone.
 The order will present our utmost gratitude for
 anyone who gets rid of the Seetooth Hunters.
+
+Level 110
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/60 Seetooth Hunter
@@ -7398,12 +7467,12 @@ Others received: <color=0080c0>Incar's Seal </color>
 <cate> 9360
 code 1
 {
-[Lv. 115] Lost Homeland
+[Lv.115] Lost Homeland
 }
 
 code 2
 {
-[Lv. 115] Lost Homeland
+[Lv.115] Lost Homeland
 }
 </cate>
 
@@ -7427,6 +7496,8 @@ spirits came up from the deep. Those who stayed behind
 lost their minds and now attack everybody, even their
 own kin. Nobody can heal them any more. Please put <color=fdb602>100</color>
 <color=fdb602>Deranged Brethren</color> to rest: Undin, Noes and Shurani.
+
+Level 115
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/100 Deranged Brethren
@@ -7604,19 +7675,19 @@ OK
 <cate> 5365
 code 1
 {
-[Lv. 130] Spirit Garden
+[Lv.130] Spirit Garden
 }
 
 code 2
 {
-[Lv. 130] Spirit Garden
+[Lv.130] Spirit Garden
 }
 </cate>
 
 <cate> 5366
 code 11
 {
-Requester NPC: Shadow Pilgrims
+[Lv.130] Requester NPC: Shadow Pilgrims
 }
 
 code 12
@@ -7640,6 +7711,8 @@ destroying any more innocent souls.
 He's in the Spirit Garden, but he will only appear if
 you defeat <color=fdb602>40 Soul Avengers, Pursuers, and </color>
 <color=fdb602>Berserkers</color>.
+
+Level 130
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/1 Soul Leader
@@ -7744,7 +7817,7 @@ code 10020
 code 20000
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 130] Spirit Garden
+[Lv.130] Spirit Garden
 
 <color=c1c1ff><font=4>Reward</color></font>
 3,812,760<font=4></font>
@@ -7803,25 +7876,25 @@ in Spirit Garden.
 <cate> 5350
 code 1
 {
-[Lv. 150] Fate Destroyer
+[Lv.150] Fate Destroyer
 }
 
 code 2
 {
-[Lv. 150] Fate Destroyer
+[Lv.150] Fate Destroyer
 }
 </cate>
 
 <cate> 5351
 code 11
 {
-Requester NPC: Sadron
+[Lv.150] Requester NPC: Sadron
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 150] Fate Destroyer
+[Lv.150] Fate Destroyer
 
 <color=c1c1ff><font=4>Requester NPC</color></font>
 Sadron
@@ -7836,6 +7909,8 @@ forces. We need to resort to desperate measures
 if we're going to win. Please defeat <color=fdb602>Destroyer </color>
 <color=fdb602>Umbar</color>, the commander of the enemy to help
 improve our chances!
+
+Level 150
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/1 Destroyer Umbar
@@ -7934,7 +8009,7 @@ code 10020
 code 20000
 {
 <color=c1c1ff><font=4>Quest Title</color></font>
-[Lv. 150] Fate Destroyer
+[Lv.150] Fate Destroyer
 
 <color=c1c1ff><font=4>Reward</color></font>
 8,006,270<font=4></font>
@@ -7955,19 +8030,19 @@ Receive Reward
 <cate> 5355
 code 1
 {
-[Lv. 150] Army of Destruction
+[Lv.150] Army of Destruction
 }
 
 code 2
 {
-[Lv. 150] Army of Destruction
+[Lv.150] Army of Destruction
 }
 </cate>
 
 <cate> 5356
 code 11
 {
-Requester NPC: Sadron
+[Lv.150] Requester NPC: Sadron
 }
 
 code 12
@@ -7989,6 +8064,8 @@ Brave warrior, help us get through this war!
 
 Please defeat <color=fdb602>30 soldiers of the Army of </color>
 <color=fdb602>Destruction</color>.
+
+Level 150
 
 <color=c1c1ff><font=4>Progress</color></font>
 <COUNT1>/30 Army of Destruction

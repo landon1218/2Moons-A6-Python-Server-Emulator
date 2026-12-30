@@ -285,7 +285,7 @@ def trial(idx, table):
     try:
         people = {n for n in q.givers}
         if q.is_info or free(q):
-            return None
+            return "it has goals, but nobody can take it" if q.objectives and not q.is_info else None       # 511 and 513 had only the answer "no" until 1.4.3
         p = Dummy(q); start = None
         for n in sorted(people):
             if any(takes(q, n, m) for t in q.dialog.values() for m in t[1]): start = n; break

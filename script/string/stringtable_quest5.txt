@@ -1,7 +1,7 @@
 <cate> 960
 code 1
 {
-[Lv 78] Bonereaver's Brew
+[Lv.78] Bonereaver's Brew
 }
 
 code 13
@@ -36,6 +36,8 @@ Maybe I shouldn't get too curious.
 I have no idea what the f8ck is this guy making? It gives
 me the effin' willies thinking about it. How did I get into
 this?
+
+Level 78
 }
 
 </cate>
@@ -43,21 +45,24 @@ this?
 <cate> 961
 code 11
 {
-Cooper's Call
+[Lv.78] Cooper's Call
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Bonereaver's Brew
+[Lv.78] Bonereaver's Brew
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Cooper's Call
+[Lv.78] Cooper's Call
+
+Level 78
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected souls of <COUNT1>/50 Eliaden.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 Select one of:
 <color=00ff00>Dominance Red Ring (FIRE +46)</color>
 <color=00ff01>Dominance Blue Ring (ICE +46)</color>
@@ -89,6 +94,7 @@ Abaddon and the forces of evil come out on top, I'm good
 there, too. So I help a couple Bonereavers now and then.
 It's business.
 
+Level 78
 }
 
 code 99
@@ -232,21 +238,24 @@ I can listen fine from here.
 <cate> 962
 code 11
 {
-Here We Go Again
+[Lv.78] Here We Go Again
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Bonereaver's Brew
+[Lv.78] Bonereaver's Brew
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Here We Go Again
+[Lv.78] Here We Go Again
+
+Level 78
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Alley.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>25,000 DIL</color>
 Select one of:
 <color=00ff00>Dominance Red Ring (FIRE +46)</color>
 <color=00ff01>Dominance Blue Ring (ICE +46)</color>
@@ -280,6 +289,8 @@ and they want something else from you.
 
 If this douchebag didn't pay so well, I'd just kill him and
 have it over with.
+
+Level 78
 }
 
 code 99
@@ -355,21 +366,24 @@ Golly, what was your first clue, princess?
 <cate> 963
 code 11
 {
-Fangs a Lot
+[Lv.78] Fangs a Lot
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Bonereaver's Brew
+[Lv.78] Bonereaver's Brew
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fangs a Lot
+[Lv.78] Fangs a Lot
+
+Level 78
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Cooper.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>25,000 DIL</color>
 Select one of:
 <color=00ff00>Dominance Red Ring (FIRE +46)</color>
 <color=00ff01>Dominance Blue Ring (ICE +46)</color>
@@ -410,6 +424,8 @@ I gotta carry a bunch of nasty venomous fangs back to
 Cooper. What in all the Abyss is he up to?
 
 Maybe I shouldn't get too curious.
+
+Level 78
 }
 
 code 99
@@ -489,21 +505,24 @@ I went as fast as I could, asshole.
 <cate> 964
 code 11
 {
-A Bottle Filled with Darkness
+[Lv.78] A Bottle Filled with Darkness
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Bonereaver's Brew
+[Lv.78] Bonereaver's Brew
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Bottle Filled with Darkness
+[Lv.78] A Bottle Filled with Darkness
+
+Level 78
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Aaron.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>25,000 DIL</color>
 Select one of:
 <color=00ff00>Dominance Red Ring (FIRE +46)</color>
 <color=00ff01>Dominance Blue Ring (ICE +46)</color>
@@ -548,6 +567,8 @@ Maybe I shouldn't get too curious.
 
 I have no idea what the f8ck is in this bottle, but it gives
 me the effin' willies carrying it. How did I get into this?
+
+Level 78
 }
 
 code 99
@@ -678,7 +699,7 @@ Dominance Purple Ring
 <cate> 970
 code 1
 {
-[Lv 63] Separated Family
+[Lv.63] Separated Family
 }
 
 code 13
@@ -700,7 +721,9 @@ even if they were a little frozen and chewed up.
 I should have f8cking known it wouldn't be that
 easy. Once again, here I am killing a bunch of
 badass monsters for someone else. Crap, my
-back is killing me.  
+back is killing me.
+
+Level 63
 }
 
 </cate>
@@ -708,21 +731,24 @@ back is killing me.
 <cate> 971
 code 11
 {
-Escape and Separation
+[Lv.63] Escape and Separation
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Separated Family
+[Lv.63] Separated Family
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Escape and Separation
+[Lv.63] Escape and Separation
+
+Level 63
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Cooper.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>25,000 DIL</color>
 <color=00ff00>Azure Knight : Select one out of:</color>
                <color=00ff00>Colada</color>
                <color=00ff00>Callad Volk</color>
@@ -774,7 +800,9 @@ code 13
 
 He's paying, so I don't really mind looking for his 
 folks. At least I don't have to go kill a hundred 
-of some damn thing to help him out.  
+of some damn thing to help him out.
+
+Level 63
 }
 
 code 99
@@ -947,21 +975,24 @@ I hesitate to ask, but are they alive?
 <cate> 972
 code 11
 {
-Dead or Alive
+[Lv.63] Dead or Alive
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Separated Family
+[Lv.63] Separated Family
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Dead or Alive
+[Lv.63] Dead or Alive
+
+Level 63
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Tinto.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>25,000 DIL</color>
 <color=00ff00>Azure Knight : Select one out of:</color>
                <color=00ff00>Colada</color>
                <color=00ff00>Callad Volk</color>
@@ -1020,6 +1051,8 @@ to help him out.
 Poor f8cker's parents are dead. Oh well, sh*t happens. At
 least they found their bodies, even if they were a little
 frozen and chewed up.
+
+Level 63
 }
 
 code 99
@@ -1087,22 +1120,25 @@ Hey, brace up. What more can happen to them?
 <cate> 973
 code 11
 {
-A Proud Hero
+[Lv.63] A Proud Hero
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Separated Family
+[Lv.63] Separated Family
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-A Proud Hero
+[Lv.63] A Proud Hero
+
+Level 63
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've collected the bones of <COUNT1>/100 </color>
 <color=fdb602>Captain Catastrophes.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Azure Knight : Select one out of:</color>
                      <color=00ff01>Colada</color>
                      <color=00ff01>Callad Volk</color>
@@ -1166,7 +1202,9 @@ even if they were a little frozen and chewed up.
 I should have f8cking known it wouldn't be that
 easy. Once again, here I am killing a bunch of
 badass monsters for someone else. Agh, my
-back is killing me.  
+back is killing me.
+
+Level 63
 }
 
 code 99
@@ -1474,7 +1512,7 @@ Verdis
 <cate> 980
 code 1
 {
-[Lv 75] Gengrea's Revenge
+[Lv.75] Gengrea's Revenge
 }
 
 code 13
@@ -1485,7 +1523,9 @@ I think the guy was just too goddamn lazy to go
 and do the killing himself.
 Whatever... I got paid, I guess. I wonder if this
 is ever going to end.
-I wouldn't mind a little vacation.  
+I wouldn't mind a little vacation.
+
+Level 75
 }
 
 </cate>
@@ -1493,22 +1533,25 @@ I wouldn't mind a little vacation.
 <cate> 981
 code 11
 {
-Hate in the Desert
+[Lv.75] Hate in the Desert
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Gengrea's Revenge
+[Lv.75] Gengrea's Revenge
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Hate in the Desert
+[Lv.75] Hate in the Desert
+
+Level 75
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Gomeisas.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
-<color=00ff00>Nova Gold Neck (Def. +19)</color>
+<color=00ff00>50,000 DIL</color>
+<color=00ff00>Nova Gold Neck (Def. +20)</color>
 
 <color=c1c1ff><font=4>Details</color></font>
 Gengrea wants to avenge to deaths of his 
@@ -1526,7 +1569,9 @@ I think the guy was just too goddamn lazy to go
 and do the killing himself.
 Whatever... I got paid, I guess. I wonder if this
 is ever going to end.
-I wouldn't mind a little vacation.  
+I wouldn't mind a little vacation.
+
+Level 75
 }
 
 code 99
@@ -1651,7 +1696,7 @@ What a pr*ck. Straight talk, my ass.
 <cate> 990
 code 1
 {
-[Lv 76] Expansion of Business 1
+[Lv.76] Expansion of Business 1
 }
 
 code 13
@@ -1669,7 +1714,9 @@ dil.
 You couldn't pay me enough to live here. Hot
 all day, freezing at night, Pitborn all over the
 goddamn place and this sand chafes in places
-you just don't want to chafe.  
+you just don't want to chafe.
+
+Level 76
 }
 
 </cate>
@@ -1677,21 +1724,24 @@ you just don't want to chafe.
 <cate> 991
 code 11
 {
-Britten's Ambitions
+[Lv.76] Britten's Ambitions
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Expansion of Business 1
+[Lv.76] Expansion of Business 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Britten's Ambitions
+[Lv.76] Britten's Ambitions
+
+Level 76
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Hamon.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>25,000 DIL</color>
 <color=00ff00>Medial (Def +21)</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -1709,7 +1759,9 @@ I've had dealings with Britten before.
 He's got a reputation as a shifty little f8ck of a 
 weasel, but he's been straight with me, so far.  
 I couldn't care less about his business, but dil's 
-dil.  
+dil.
+
+Level 76
 }
 
 code 99
@@ -1799,21 +1851,24 @@ I could snap you like a twig, old fool.
 <cate> 992
 code 11
 {
-Hamon's Proposal
+[Lv.76] Hamon's Proposal
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Expansion of Business 1
+[Lv.76] Expansion of Business 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Hamon's Proposal
+[Lv.76] Hamon's Proposal
+
+Level 76
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Mintacas.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 <color=00ff00>Medial (Def +21)</color>
 
 <color=c1c1ff><font=4>Details</color></font>
@@ -1838,7 +1893,9 @@ dil.
 You couldn't pay me enough to live here. Hot
 all day, freezing at night, Pitborn all over the
 goddamn place and this sand chafes in places
-you just don't want to chafe.  
+you just don't want to chafe.
+
+Level 76
 }
 
 code 99
@@ -1933,7 +1990,7 @@ That sneaky f8ck.
 <cate> 1000
 code 1
 {
-[Lv 80] Experiment of Skills
+[Lv.80] Experiment of Skills
 }
 
 code 13
@@ -1945,6 +2002,8 @@ assistance to Hamon. He's naturally distrustful of them
 and all the other peoples of Haran. He blames them for
 the sorry state of the Draco. Who knows? Maybe he's
 right.
+
+Level 80
 }
 
 </cate>
@@ -1952,27 +2011,30 @@ right.
 <cate> 1001
 code 11
 {
-Hamon's Questions
+[Lv.80] Hamon's Questions
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Experiment of Skills
+[Lv.80] Experiment of Skills
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Hamon's Questions
+[Lv.80] Hamon's Questions
+
+Level 80
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Krazes.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 Select one of:
-<color=00ff00>Defense Bead (Fire Resist +8%)</color>
-<color=00ff01>Defense Cube (Ice Resist +8%)</color>
-<color=00ff00>Defense Sphere (Lightning Resist +8%)</color>
-<color=00ff01>Defense Skull (Poison Resist +8%)</color>
-<color=00ff00>Defense Crystal (Curse Resist +8%) </color>
+<color=00ff00>Defense Bead (Fire Resist +5%)</color>
+<color=00ff01>Defense Cube (Ice Resist +5%)</color>
+<color=00ff00>Defense Sphere (Lightning Resist +5%)</color>
+<color=00ff01>Defense Skull (Poison Resist +5%)</color>
+<color=00ff00>Defense Crystal (Curse Resist +5%) </color>
 
 <color=c1c1ff><font=4>Details</color></font>
 To prove that the magic and skills developed by 
@@ -1990,6 +2052,8 @@ assistance to Hamon. He's naturally distrustful of them
 and all the other peoples of Haran. He blames them for
 the sorry state of the Draco. Who knows? Maybe he's
 right.
+
+Level 80
 }
 
 code 99
@@ -2144,7 +2208,7 @@ Defense Crystal
 <cate> 1010
 code 1
 {
-[Lv 78] Expansion of Business 2
+[Lv.78] Expansion of Business 2
 }
 
 code 13
@@ -2162,7 +2226,9 @@ pretends to care so much about.
 How the hell are they every going to build any
 kind of civilization around here? Irrigation would
 be great, sure, but for every Pitborn I kill, two
-more pop up.  
+more pop up.
+
+Level 78
 }
 
 </cate>
@@ -2170,21 +2236,24 @@ more pop up.
 <cate> 1011
 code 11
 {
-Boses' Opposition
+[Lv.78] Boses' Opposition
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Expansion of Business 2
+[Lv.78] Expansion of Business 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Boses' Opposition
+[Lv.78] Boses' Opposition
+
+Level 78
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Hamon.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>25,000 DIL</color>
 Select one of:
 <color=00ff00>August Red Necklace (Fire Resist +5%)</color>
 <color=00ff01>August Blue Necklace (Ice Resist +5%)</color>
@@ -2212,7 +2281,9 @@ Boses is your typical drunkard whiner.
 Bitch, bitch, bitch and he never does a damn
 thing about it. Maybe if he was sober for half
 a day, he could do something for this village he 
-pretends to care so much about.  
+pretends to care so much about.
+
+Level 78
 }
 
 code 99
@@ -2318,21 +2389,24 @@ Always.
 <cate> 1012
 code 11
 {
-Decision of the Chief
+[Lv.78] Decision of the Chief
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Expansion of Business 2
+[Lv.78] Expansion of Business 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Decision of the Chief
+[Lv.78] Decision of the Chief
+
+Level 78
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Syph.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 Select one of:
 <color=00ff00>August Red Necklace (Fire Resist +5%)</color>
 <color=00ff01>August Blue Necklace (Ice Resist +5%)</color>
@@ -2362,7 +2436,9 @@ pretends to care so much about.
 How the hell are they every going to build any
 kind of civilization around here? Irrigation would
 be great, sure, but for every Pitborn I kill, two
-more pop up.  
+more pop up.
+
+Level 78
 }
 
 code 99
@@ -2482,7 +2558,7 @@ August Purple Necklace
 <cate> 1020
 code 1
 {
-[Lv 32] Assassination
+[Lv.32] Assassination
 }
 
 code 13
@@ -2497,6 +2573,8 @@ side of the Abyss. They have their rules, codes...
 whatever. Everyone has something. As long as 
 they keep their teeth off my neck, I couldn't care 
 less. And if they pay... all the better.
+
+Level 32
 }
 
 </cate>
@@ -2504,21 +2582,24 @@ less. And if they pay... all the better.
 <cate> 1021
 code 11
 {
-Axe to Grind
+[Lv.32] Axe to Grind
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Assassination
+[Lv.32] Assassination
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Axe to Grind
+[Lv.32] Axe to Grind
+
+Level 32
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/30 Axe Murderers.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>5,000 DIL</color>
 Select one of:
 <color=00ff00>Might Gold Ring (Phy Atk +14)</color>
 <color=00ff01>Might Indigo Ring (Mag Atk +12)</color>
@@ -2542,7 +2623,9 @@ fighting on the side of Haran and not on the side
 of the Abyss. They have their rules, codes... 
 whatever. Everyone has something. As long as 
 they keep their teeth off my neck, I couldn't care 
-less. And if they pay... all the better.  
+less. And if they pay... all the better.
+
+Level 32
 }
 
 code 99
@@ -2702,7 +2785,7 @@ Might Indigo Ring
 <cate> 1030
 code 1
 {
-[Lv 16] Nightmare
+[Lv.16] Nightmare
 }
 
 code 13
@@ -2712,7 +2795,9 @@ code 13
 I'm sure I killed every one of them that bit me.
 Almost positive. I mean, I'd know if I hadn't,
 right? Hell... I guess I'll find out when I try to 
-sleep tonight.  
+sleep tonight.
+
+Level 16
 }
 
 </cate>
@@ -2720,16 +2805,18 @@ sleep tonight.
 <cate> 1031
 code 11
 {
-Dream Weaver
+[Lv.16] Dream Weaver
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Nightmare
+[Lv.16] Nightmare
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Dream Weaver
+[Lv.16] Dream Weaver
+
+Level 16
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Crude Nightmares.</color>
@@ -2761,7 +2848,9 @@ code 13
 I'm sure I killed every one of them that bit me.
 Almost positive. I mean, I'd know if I hadn't,
 right? Hell... I guess I'll find out when I try to 
-sleep tonight.  
+sleep tonight.
+
+Level 16
 }
 
 code 99
@@ -2893,7 +2982,7 @@ Full Moon Gold Necklace
 <cate> 1040
 code 1
 {
-[Lv 65] Recruitment
+[Lv.65] Recruitment
 }
 
 code 13
@@ -2901,7 +2990,9 @@ code 13
 <color=c1c1ff>Abaddon's Servants</color>
 
 I see why people are scared of those damn
-things.  
+things.
+
+Level 65
 }
 
 </cate>
@@ -2909,21 +3000,24 @@ things.
 <cate> 1041
 code 11
 {
-Abaddon's Servants
+[Lv.65] Abaddon's Servants
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Recruitment
+[Lv.65] Recruitment
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Abaddon's Servants
+[Lv.65] Abaddon's Servants
+
+Level 65
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/100 Algols.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 Select one of:
 <color=00ff00>Mithril Gold Ring (Phy Atk +29)</color>
 <color=00ff01>Mithril Indigo Ring (Mag Atk +24)</color>
@@ -2945,7 +3039,9 @@ code 13
 <color=c1c1ff>Abaddon's Servants</color>
 
 I see why people are scared of those damn
-things.  
+things.
+
+Level 65
 }
 
 code 99
@@ -3064,7 +3160,7 @@ Mithril Indigo Ring
 <cate> 1050
 code 1
 {
-[Lv 27] Evolution
+[Lv.27] Evolution
 }
 
 code 13
@@ -3073,6 +3169,8 @@ code 13
 
 The Augur seem to know a lot more than they're letting
 on. I have a feeling they're hiding something.
+
+Level 27
 }
 
 </cate>
@@ -3080,7 +3178,7 @@ on. I have a feeling they're hiding something.
 <cate> 1051
 code 11
 {
-Enemy
+[Lv.27] Enemy
 }
 
 code 12
@@ -3095,6 +3193,7 @@ Enemy
 <color=fdb603>You've killed <COUNT1>/100 Kundas.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>5,000 DIL</color>
 <color=00ff00>Azure Knight : Thunder Armor</color>
 <color=00ff01>Segita Killer : Tempest Armor</color>
 <color=00ff00>Incar Magician : Minerva Armor</color>
@@ -3120,6 +3219,8 @@ code 13
 
 The Augur seem to know a lot more than they're letting
 on. I have a feeling they're hiding something.
+
+Level 27
 }
 
 code 99
@@ -3224,7 +3325,7 @@ Sure. Call me next time the balance gets wonky.
 <cate> 1060
 code 1
 {
-[Lv 85] Requiem of Requies
+[Lv.85] Requiem of Requies
 }
 
 code 13
@@ -3237,21 +3338,24 @@ code 13
 <cate> 1061
 code 11
 {
-Prelude to Chaos Act 1
+[Lv.85] Prelude to Chaos Act 1
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Requiem of Requies
+[Lv.85] Requiem of Requies
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Prelude to Chaos Act 1
+[Lv.85] Prelude to Chaos Act 1
+
+Level 85
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Forgery.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 Select one of:
 <color=00ff00>Trail Gold Ring (Phy Atk +39)</color>
 <color=00ff01>Trail Indigo Ring (Mag Atk +33)</color>
@@ -3272,6 +3376,8 @@ return to <color=fdb602>Hamon</color>.
 code 13
 {
 All will be revealed in time.
+
+Level 85
 }
 
 code 99
@@ -3401,21 +3507,24 @@ Gods, I hate all this mystery.
 <cate> 1062
 code 11
 {
-Prelude to Chaos Act 2
+[Lv.85] Prelude to Chaos Act 2
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Requiem of Requies
+[Lv.85] Requiem of Requies
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Prelude to Chaos Act 2
+[Lv.85] Prelude to Chaos Act 2
+
+Level 85
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Demon Syph.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 Select one of:
 <color=00ff00>Trail Gold Ring (Phy Atk +39)</color>
 <color=00ff01>Trail Indigo Ring (Mag Atk +33)</color>
@@ -3437,6 +3546,8 @@ and bring the <color=fdb602>Abysmal Wolf Fang (2) </color>back to
 code 13
 {
 All will be revealed in time.
+
+Level 85
 }
 
 code 99
@@ -3552,21 +3663,24 @@ You've got to be kidding. Does this ever end?
 <cate> 1063
 code 11
 {
-Key to the Altar
+[Lv.85] Key to the Altar
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Requiem of Requies
+[Lv.85] Requiem of Requies
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Key to the Altar
+[Lv.85] Key to the Altar
+
+Level 85
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Varula.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>50,000 DIL</color>
 Select one of:
 <color=00ff00>Trail Gold Ring (Phy Atk +39)</color>
 <color=00ff01>Trail Indigo Ring (Mag Atk +33)</color>
@@ -3586,6 +3700,8 @@ need to meet <color=fdb602>Varula</color> in <color=fdb602>Crespo</color>.
 code 13
 {
 All will be revealed in time.
+
+Level 85
 }
 
 code 99
@@ -3706,25 +3822,28 @@ Here you go.
 <cate> 1064
 code 11
 {
-Terra's Perpetrator
+[Lv.85] Terra's Perpetrator
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Requiem of Requies
+[Lv.85] Requiem of Requies
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Terra's Perpetrator
+[Lv.85] Terra's Perpetrator
+
+Level 85
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Defeated <COUNT1>/1 Agacion.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>100,000 DIL</color>
 Select one of:
 <color=00ff00>Trail Gold Ring (Phy Atk +39)</color>
 <color=00ff01>Trail Indigo Ring (Mag Atk +33)</color>
-<color=00ff00>Heaven Gold Necklace (Def +22)</color>
+<color=00ff00>Heaven Gold Necklace (Def +24)</color>
 
 - <color=fdb602>You can only get the quest reward once</color> -
 
@@ -3751,6 +3870,8 @@ altar, kill <color=fdb602>Agacion</color>, and come back to <color=fdb602>Varula
 code 13
 {
 All will be revealed in time.
+
+Level 85
 }
 
 code 99
@@ -4090,7 +4211,7 @@ That's one less giant evil f8cker.
 <cate> 1070
 code 1
 {
-Training 1
+[Lv.5] Training 1
 }
 
 code 13
@@ -4116,7 +4237,9 @@ going to fail.
 That was one big f8ck of a lizard. Not as hard
 to kill as I thought it'd be though.
 If the rest of this little maze isn't any harder
-than this, I'm free and clear.  
+than this, I'm free and clear.
+
+Level 5
 }
 
 </cate>
@@ -4124,16 +4247,16 @@ than this, I'm free and clear.
 <cate> 1071
 code 11
 {
-First Gate
+[Lv.5] First Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 1
+[Lv.5] Training 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-First Gate
+[Lv.5] First Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 The real battle has begun.
@@ -4143,10 +4266,13 @@ go through this training.
 Kill <color=fdb602>50 Argamas</color> in this training center, and return to
 <color=fdb602>Alexis</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Argamas.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 Select one of:
 <color=00ff00>Rhombus (Phy Atk +5)</color>
 <color=00ff00>Pyramid (Mag Atk +4)</color>
@@ -4166,6 +4292,8 @@ I came to this town to learn how to kill, how to
 survive, how to make a living in this hellhole of
 a world.
 This is where the real training starts.
+
+Level 5
 }
 
 code 99
@@ -4421,25 +4549,28 @@ Right on.
 <cate> 1072
 code 11
 {
-Second Gate
+[Lv.5] Second Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 1
+[Lv.5] Training 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Second Gate
+[Lv.5] Second Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill the <color=fdb602>Argama Boss </color>in this <color=fdb602>training center</color> and 
 come back to <color=fdb602>Benjamin</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/1 Argama Boss.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 Select one of:
 <color=00ff00>Rhombus (Phy Atk +5)</color>
 <color=00ff00>Pyramid (Mag Atk +4)</color>
@@ -4465,7 +4596,9 @@ to iron if I'm going to make it through this sh*t.
 I feel like I'm going to keel over and f8cking
 minute. I'm not gonna quit, goddamn it.
 Trieste and Haran be damned, but I'm not
-going to fail.  
+going to fail.
+
+Level 5
 }
 
 code 99
@@ -4587,16 +4720,16 @@ the creatures ahead.
 <cate> 1073
 code 11
 {
-To Next Stage
+[Lv.5] To Next Stage
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 1
+[Lv.5] Training 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-To Next Stage
+[Lv.5] To Next Stage
 
 <color=c1c1ff><font=4>Details</color></font>
 You killed the Argama Boss, but that's just the 
@@ -4604,10 +4737,13 @@ beginning of your trial.
 
 Meet <color=fdb602>Bernard</color> in the next stage.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Bernard.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>500 DIL</color>
 
 }
 
@@ -4634,7 +4770,9 @@ going to fail.
 That was one big f8ck of a lizard. Not as hard
 to kill as I thought it'd be though.
 If the rest of this little maze isn't any harder
-than this, I'm free and clear. 
+than this, I'm free and clear.
+
+Level 5
 }
 
 code 99
@@ -4715,7 +4853,7 @@ stage of your trial.
 <cate> 1080
 code 1
 {
-Training 2
+[Lv.5] Training 2
 }
 
 code 13
@@ -4739,6 +4877,8 @@ fish and rotten eggs in it and stuffed it up my nose.
 Two down and I don't care how many are left to go. I'm
 invincible!
 Well, getting close anyway.
+
+Level 5
 }
 
 </cate>
@@ -4746,16 +4886,16 @@ Well, getting close anyway.
 <cate> 1081
 code 11
 {
-Third Gate
+[Lv.5] Third Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 2
+[Lv.5] Training 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Third Gate
+[Lv.5] Third Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 The second stage has begun.
@@ -4764,10 +4904,13 @@ This time, you face Dark Zombies.
 Kill <color=fdb603>50 Dark Zombies </color>inside the third gate, and 
 go to <color=fdb603>Charles</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb603>You've killed <COUNT1>/50 Dark Zombies.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Azure Knight: Jade Helmet</color>
 <color=00ff00>Segita Killer: Vigor Helmet</color>
 <color=00ff00>Incar Magician: Bonita Helmet</color>
@@ -4791,7 +4934,9 @@ code 13
 Those Dark Zombies weren't so tough. They
 sure smell like ass though.
 I know they're rotting corpses and all but f8ck,
-would just a little personal hygiene hurt? 
+would just a little personal hygiene hurt?
+
+Level 5
 }
 
 code 99
@@ -5010,16 +5155,16 @@ You're making me blush.
 <cate> 1082
 code 11
 {
-Fourth Gate
+[Lv.5] Fourth Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 2
+[Lv.5] Training 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fourth Gate
+[Lv.5] Fourth Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 The Dark Zombie Boss awaits.
@@ -5027,10 +5172,13 @@ The Dark Zombie Boss awaits.
 Kill <color=fdb603>Dark Zombie Boss </color>inside the fourth gate, and 
 go to <color=fdb603>Daniel</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb603>You've killed <COUNT1>/1 Dark Zombie Boss.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Azure Knight: Jade Helmet</color>
 <color=00ff00>Segita Killer: Vigor Helmet</color>
 <color=00ff00>Incar Magician: Bonita Helmet</color>
@@ -5060,6 +5208,8 @@ Holy sh*tballs did that Dark Zombie Boss reek. It was like
 someone took a dump, wrapped it in rotting meat, left it in
 the sun for a week, dipped it in sh*t, stuck a couple dead
 fish and rotten eggs in it and stuffed it up my nose.
+
+Level 5
 }
 
 code 99
@@ -5161,16 +5311,16 @@ and prove your worth.
 <cate> 1083
 code 11
 {
-To Next Stage
+[Lv.5] To Next Stage
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 2
+[Lv.5] Training 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-To Next Stage
+[Lv.5] To Next Stage
 
 <color=c1c1ff><font=4>Details</color></font>
 You've killed the Dark Zombie Boss.
@@ -5180,10 +5330,13 @@ Dennis can send you to the next stage.
 Go to <color=fdb603>Dennis</color> and talk to him to go to the next 
 stage.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Dennis.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>500 DIL</color>
 }
 
 code 13
@@ -5207,6 +5360,8 @@ fish and rotten eggs in it and stuffed it up my nose.
 Two down and I don't care how many are left to go. I'm
 invincible!
 Well, getting close anyway.
+
+Level 5
 }
 
 code 99
@@ -5280,7 +5435,7 @@ when you are ready.
 <cate> 1090
 code 1
 {
-Training 3
+[Lv.1] Training 3
 }
 
 code 13
@@ -5300,7 +5455,9 @@ I'm the baddest motherf8cker around.
 
 Now it's time to go out and bring the pain. I'm
 bigger, stronger, faster, better and a bit sexier
-if I don't say so myself.  
+if I don't say so myself.
+
+Level 1
 }
 
 </cate>
@@ -5308,16 +5465,16 @@ if I don't say so myself.
 <cate> 1091
 code 11
 {
-Fifth Gate
+[Lv.5] Fifth Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 3
+[Lv.1] Training 3
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fifth Gate
+[Lv.5] Fifth Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 These things aren't called Devil Workers for no 
@@ -5325,10 +5482,13 @@ reason. Be on your guard.
 
 Kill <color=fdb603>50 Devil Workers </color>and go to <color=fdb603>Gabriel</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb603>You've killed <COUNT1>/50 Devil Workers.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 Select one of:
 <color=00ff00>Full Moon Gold Necklace (Def +6)</color>
 <color=00ff01>Pristine Gold Ring (Phy Atk +10)</color>
@@ -5343,7 +5503,9 @@ code 13
 
 Holy f8ckballs do those things ever swarm. I'm
 going to be pulling Devil Worker claws out of my
-ass for a week.  
+ass for a week.
+
+Level 5
 }
 
 code 99
@@ -5572,16 +5734,16 @@ Thanks.
 <cate> 1092
 code 11
 {
-Sixth Gate
+[Lv.5] Sixth Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 3
+[Lv.1] Training 3
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Sixth Gate
+[Lv.5] Sixth Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 This is the last stage of your training here.  
@@ -5589,10 +5751,13 @@ Use everything You've learned.
 
 Kill <color=fdb603>Devil Worker Boss </color> and go to <color=fdb602>Gustav</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb603>You've killed <COUNT1>/1 Devil Worker Boss.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 Select one of:
 <color=00ff00>Full Moon Gold Necklace (Def +6)</color>
 <color=00ff01>Pristine Gold Ring (Phy Atk +10)</color>
@@ -5610,7 +5775,9 @@ ass for a week.
 <color=c1c1ff>Sixth Gate</color>
 
 I knew I'd get through this hokey-ass trial.
-I'm the baddest motherf8cker around.  
+I'm the baddest motherf8cker around.
+
+Level 5
 }
 
 code 99
@@ -5710,7 +5877,7 @@ Press on through the Sixth Gate.
 <cate> 1093
 code 11
 {
-End of Training
+[Lv.1] End of Training
 }
 
 code 13
@@ -5730,7 +5897,9 @@ I'm the baddest motherf8cker around.
 
 Now it's time to go out and bring the pain. I'm
 bigger, stronger, faster, better and a bit sexier
-if I don't say so myself.  
+if I don't say so myself.
+
+Level 1
 }
 
 code 99
@@ -5798,7 +5967,7 @@ Thank you. I am ready.
 <cate> 1100
 code 1
 {
-Training 1
+[Lv.5] Training 1
 }
 
 code 13
@@ -5824,7 +5993,9 @@ going to fail.
 That was one big f8ck of a lizard. Not as hard
 to kill as I thought it'd be though.
 If the rest of this little maze isn't any harder
-than this, I'm free and clear. 
+than this, I'm free and clear.
+
+Level 5
 }
 
 </cate>
@@ -5832,16 +6003,16 @@ than this, I'm free and clear.
 <cate> 1101
 code 11
 {
-First Gate
+[Lv.5] First Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 1
+[Lv.5] Training 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-First Gate
+[Lv.5] First Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 In order to become a soldier in Loa, everyone 
@@ -5849,10 +6020,13 @@ has to go through this training.
 
 Kill <color=fdb602>50 Argamas </color>and return to <color=fdb602>Rick</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/50 Argamas.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 Select one of:
 <color=00ff00>Rhombus (Phy Atk +5)</color>
 <color=00ff00>Pyramid (Mag Atk +4)</color>
@@ -5872,6 +6046,8 @@ I came to this town to learn how to kill, how to
 survive, how to make a living in this hellhole of
 a world.
 This is where the real training starts.
+
+Level 5
 }
 
 code 99
@@ -6127,24 +6303,27 @@ Right on.
 <cate> 1102
 code 11
 {
-Second Gate
+[Lv.5] Second Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 1
+[Lv.5] Training 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Second Gate
+[Lv.5] Second Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill the <color=fdb602>Argama Boss</color> and come back to <color=fdb602>Marcel</color>.
+
+Level 5
 
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>You've killed <COUNT1>/1 Argama Boss.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 Select one of:
 <color=00ff00>Rhombus (Phy Atk +5)</color>
 <color=00ff00>Pyramid (Mag Atk +4)</color>
@@ -6170,7 +6349,9 @@ to iron if I'm going to make it through this sh*t.
 I feel like I'm going to keel over and f8cking
 minute. I'm not gonna quit, goddamn it.
 Trieste and Haran be damned, but I'm not
-going to fail.  
+going to fail.
+
+Level 5
 }
 
 code 99
@@ -6290,16 +6471,16 @@ the creatures ahead.
 <cate> 1103
 code 11
 {
-To Next Stage
+[Lv.5] To Next Stage
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 1
+[Lv.5] Training 1
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-To Next Stage
+[Lv.5] To Next Stage
 
 <color=c1c1ff><font=4>Details</color></font>
 You killed the Argama Boss, but it's not gonna get any
@@ -6307,10 +6488,13 @@ easier, I tell you that much.
 
 Meet <color=fdb602>Paul</color> in the next stage.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Paul.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>500 DIL</color>
 }
 
 code 13
@@ -6336,7 +6520,9 @@ going to fail.
 That was one big f8ck of a lizard. Not as hard
 to kill as I thought it'd be though.
 If the rest of this little maze isn't any harder
-than this, I'm free and clear. 
+than this, I'm free and clear.
+
+Level 5
 }
 
 code 99
@@ -6415,7 +6601,7 @@ stage of your trial.
 <cate> 1110
 code 1
 {
-Training 2
+[Lv.5] Training 2
 }
 
 code 13
@@ -6435,7 +6621,9 @@ I still kicked its ass.
 
 Two down and I don't care how many are left
 to go. I'm invincible!
-Well, getting close anyway.  
+Well, getting close anyway.
+
+Level 5
 }
 
 </cate>
@@ -6443,16 +6631,16 @@ Well, getting close anyway.
 <cate> 1111
 code 11
 {
-Third Gate
+[Lv.5] Third Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 2
+[Lv.5] Training 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Third Gate
+[Lv.5] Third Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 The Argamas were easy. Now you're going to 
@@ -6461,10 +6649,13 @@ have to go at it with Mollusks. Good luck.
 Kill <color=fdb603>50 Mollusks </color>inside the third gate, and go to 
 <color=fdb603>Phillippe</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb603>You've killed <COUNT1>/50 Mollusks.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Azure Knight: Jade Helmet</color>
 <color=00ff00>Segita Killer: Vigor Helmet</color>
 <color=00ff00>Incar Magician: Bonita Helmet</color>
@@ -6486,7 +6677,9 @@ code 13
 <color=c1c1ff>Third Gate</color>
 
 Those Mollusks weren't so bad. I've had a
-harder time fighting my way out of bed.  
+harder time fighting my way out of bed.
+
+Level 5
 }
 
 code 99
@@ -6701,25 +6894,28 @@ Thanks.
 <cate> 1112
 code 11
 {
-Fourth Gate
+[Lv.5] Fourth Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 2
+[Lv.5] Training 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fourth Gate
+[Lv.5] Fourth Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb603>Mollusk Boss </color>inside the fourth gate, and go to 
 <color=fdb603>Raymond</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb603>You've killed <COUNT1>/1 Mollusk Boss.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 <color=00ff00>Azure Knight: Jade Helmet</color>
 <color=00ff00>Segita Killer: Vigor Helmet</color>
 <color=00ff00>Incar Magician: Bonita Helmet</color>
@@ -6745,7 +6941,9 @@ harder time fighting my way out of bed.
 
 Alright, so the Mollusk Boss was a little tougher
 than I expected.  
-I still kicked its ass.  
+I still kicked its ass.
+
+Level 5
 }
 
 code 99
@@ -6838,16 +7036,16 @@ and prove your worth.
 <cate> 1113
 code 11
 {
-To Next Stage
+[Lv.5] To Next Stage
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 2
+[Lv.5] Training 2
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-To Next Stage
+[Lv.5] To Next Stage
 
 <color=c1c1ff><font=4>Details</color></font>
 You've killed the Mollusk Boss.
@@ -6856,10 +7054,13 @@ Tristan can send you to the next stage.
 Go to <color=fdb603>Tristan</color> and talk to him to go to the next 
 stage.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb602>Speak with Tristan.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>500 DIL</color>
 }
 
 code 13
@@ -6879,7 +7080,9 @@ I still kicked its ass.
 
 I'm one hard-core killer, no doubt about it.
 This training isn't half as hard as I thought it'd
-be.  
+be.
+
+Level 5
 }
 
 code 99
@@ -6956,7 +7159,7 @@ when you are ready.
 <cate> 1120
 code 1
 {
-Training 3
+[Lv.1] Training 3
 }
 
 code 13
@@ -6976,7 +7179,9 @@ in the ass, but it was probably worth it.
 <color=c1c1ff>End of Training</color>
 
 All done. Now it's time to kick some ass, take
-some names, and get rich as hell.  
+some names, and get rich as hell.
+
+Level 1
 }
 
 </cate>
@@ -6984,25 +7189,28 @@ some names, and get rich as hell.
 <cate> 1121
 code 11
 {
-Fifth Gate
+[Lv.5] Fifth Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 3
+[Lv.1] Training 3
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Fifth Gate
+[Lv.5] Fifth Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 Kill <color=fdb603>50 Cerberuses</color> inside the stage, and go to 
 <color=fdb603>Benson</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb603>You've killed <COUNT1>/50 Cerberuses.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 Select one of:
 <color=00ff00>Full Moon Gold Necklace (Def +6)</color>
 <color=00ff01>Pristine Gold Ring (Phy Atk +10)</color>
@@ -7017,7 +7225,9 @@ code 13
 
 Doesn't seem to matter what you do, these
 damn Cerberuses always dogpile on you. If
-I'm not careful, I'm going to end up dog food.  
+I'm not careful, I'm going to end up dog food.
+
+Level 5
 }
 
 code 99
@@ -7241,16 +7451,16 @@ Damn straight.
 <cate> 1122
 code 11
 {
-Sixth Gate
+[Lv.5] Sixth Gate
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Training 3
+[Lv.1] Training 3
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Sixth Gate
+[Lv.5] Sixth Gate
 
 <color=c1c1ff><font=4>Details</color></font>
 This is the last stage of your training.
@@ -7258,10 +7468,13 @@ This is the last stage of your training.
 Kill <color=fdb603>Cerberus Boss</color> inside the stage, and go to 
 <color=fdb602>Xavier</color>.
 
+Level 5
+
 <color=c1c1ff><font=4>Progress</color></font>
 <color=fdb603>You've killed <COUNT1>/1 Cerberus Boss.</color>
 
 <color=c1c1ff><font=4>Rewards</color></font>
+<color=00ff00>1,000 DIL</color>
 Select one of:
 <color=00ff00>Full Moon Gold Necklace (Def +6)</color>
 <color=00ff01>Pristine Gold Ring (Phy Atk +10)</color>
@@ -7280,7 +7493,9 @@ I'm not careful, I'm going to end up dog food.
 
 It wasn't so long ago that I came here. I'm
 bigger, better, stronger, faster... It was a pain
-in the ass, but it was probably worth it.  
+in the ass, but it was probably worth it.
+
+Level 5
 }
 
 code 99
@@ -7374,7 +7589,7 @@ Press on through the Sixth Gate.
 <cate> 1123
 code 11
 {
-End of Training
+[Lv.1] End of Training
 }
 
 code 13
@@ -7394,7 +7609,9 @@ in the ass, but it was probably worth it.
 <color=c1c1ff>End of Training</color>
 
 All done. Now it's time to kick some ass, take
-some names, and get rich as hell.  
+some names, and get rich as hell.
+
+Level 1
 }
 
 code 99
@@ -7462,7 +7679,7 @@ Thank you. I am ready.
 <cate> 1130
 code 1
 {
-Returning
+[Lv.5] Returning
 }
 
 code 13
@@ -7475,7 +7692,7 @@ code 13
 <cate> 1131
 code 11
 {
-Continuing the Quest
+[Lv.5] Continuing the Quest
 }
 
 code 13
@@ -7501,7 +7718,7 @@ Yes, I'll continue.
 <cate> 1140
 code 1
 {
-Returning
+[Lv.5] Returning
 }
 
 code 13
@@ -7514,7 +7731,7 @@ code 13
 <cate> 1141
 code 11
 {
-Continuing the Quest
+[Lv.5] Continuing the Quest
 }
 
 code 13
@@ -7540,7 +7757,7 @@ Yes, I'll continue.
 <cate> 12000
 code 11
 {
-The Discharge
+[Lv.1] The Discharge
 }
 
 code 10000
@@ -7578,7 +7795,7 @@ Chill out. I'm done with this sh*thole.
 <cate> 13000
 code 11
 {
-Paying the Bail
+[Lv.1] Paying the Bail
 }
 
 code 100
@@ -7700,7 +7917,7 @@ left until you can leave this place.
 <cate> 14000
 code 11
 {
-Permission to Pass
+[Lv.77] Permission to Pass
 }
 
 code 100

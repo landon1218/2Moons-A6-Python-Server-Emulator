@@ -1,7 +1,7 @@
 <cate> 1250
 code 1
 {
-[Lv 7] Becoming a Fisherman
+[Lv.7] Becoming a Fisherman
 }
 
 code 13
@@ -10,6 +10,8 @@ code 13
 
 The questions were all bullsh*t, but I got a free
 fishing rod, so who gives a f8ck?
+
+Level 7
 }
 
 </cate>
@@ -17,19 +19,21 @@ fishing rod, so who gives a f8ck?
 <cate> 1251
 code 11
 {
-Exam Questions
+[Lv.7] Exam Questions
 }
 
 code 12
 {
 <color=c1c1ff><font=4>Main Quest Title</color></font>
-Becoming a Fisherman
+[Lv.7] Becoming a Fisherman
 
 <color=c1c1ff><font=4>Sub Quest Title</color></font>
-Exam Questions
+[Lv.7] Exam Questions
 
 <color=c1c1ff><font=4>Details</color></font>
 You need to answer <color=fdb602>questions</color> to start fishing.
+
+Level 7
 
 <color=c1c1ff><font=4>Progress</color></font>
 
@@ -44,6 +48,8 @@ code 13
 
 The questions were all bullsh*t, but I got a free
 fishing rod, so who gives a f8ck?
+
+Level 7
 }
 
 code 99
@@ -854,7 +860,7 @@ Thank you.
 <cate> 1270
 code 1
 {
-About Fishing
+[Lv.1] About Fishing
 }
 
 </cate>
@@ -862,7 +868,7 @@ About Fishing
 <cate> 1271
 code 11
 {
-About Fishing
+[Lv.1] About Fishing
 }
 
 code 10000
@@ -1011,7 +1017,7 @@ To previous screen
 <cate> 15000
 code 11
 {
-Road to the Tomb of the Black Dragon
+[Lv.95] Road to the Tomb of the Black Dragon
 }
 
 code 100

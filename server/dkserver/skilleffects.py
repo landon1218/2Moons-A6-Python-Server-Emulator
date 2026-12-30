@@ -501,7 +501,11 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
 
         rm = remotes().get(a[0], {})
         aim = target or foe()
-        flying = bool(aim and rm and rm["eid"])
+        if rm.get("eid") and not rm["speed"] and not any(a[1:7]):
+            # an object that stands still and has no numbers is only the picture (Dark Avatar, Beristo, Ternalan): it stands where the caster
+            # stands, turned as the caster is; the next row's invisible object does the harm.  Sent as a projectile it flew off and out of sight
+            return play_effect(world, p, (rm["eid"], rm["sid"], rm["life"]), cx, cy, heading=heading)
+        flying = bool(aim and rm and rm["eid"] and rm["speed"])
         if rm.get("hitcycle") and is_area and not show:
             # a standing remote (Fire Fury's pillar: no flight effect, EffectTime 4000, HitCycle 500):
             # the area is hit every HitCycle ms for the remote's life, centred where it was cast

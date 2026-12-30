@@ -73,8 +73,11 @@ def stow_cursor(ch):
     full it waits in ch["left_over"] for the next login; before 1.4.2 it was gone.  Returns what was put away: [(item, "bag" / "stash")]."""
     wait, put, left = ch.pop("left_over", []) + ([ch["cursor"]] if ch.get("cursor") else []), [], []
     ch["cursor"] = None
-    for it in wait:
-        where = "bag" if I.Bag(ch).add(it) is not None else "stash" if I.Storage(ch).add(it) is not None else None
+    end = I.Storage.PAGES * I.Storage.W * I.Storage.H; lost = [it for p, it in ch.get("storage", []) if p >= end]     # the tab nobody can open
+    if lost: ch["storage"] = [e for e in ch["storage"] if e[0] < end]
+    bag, stash = ("bag", I.Bag), ("stash", I.Storage)
+    for n, it in enumerate(lost + wait):
+        where = next((w for w, grid in ((stash, bag) if n < len(lost) else (bag, stash)) if grid(ch).add(it) is not None), None)
         put.append((it, where)) if where else left.append(it)
     if left:
         ch["left_over"] = left
@@ -846,4 +849,5 @@ class InventoryMixin:
     def send_bag(self, pre):
         for rec in I.loadbag_records(self.ch):
             self.send(0x2040002, pre + rec)
-        self.send(0x2040003, pre + I.loadstorage_record(self.ch))
+        for rec in I.loadstorage_records(self.ch):
+            self.send(0x2040003, pre + rec)
