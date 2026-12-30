@@ -45,6 +45,7 @@ from . import dshop as DS
 from . import market as MK
 from . import trade as TRD
 from .quicksell import QuickSellMixin
+from .quickstore import QuickStoreMixin
 from . import vehicle as VH
 from . import walk as WK
 from . import pets as PT
@@ -1447,7 +1448,7 @@ def chat_wrap(text, first=CHAT_FIRST):
 # A11's own spelling
 
 
-class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.ShieldMixin, PA.PartyMixin, FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, CI.CashItemMixin, SE.StatusMixin, QM.QuestMixin, UP.UpgradeMixin, OP.OptionMixin, SL.SealMixin, SK.SocketMixin, DS.DShopMixin, QuickSellMixin, MK.MarketMixin, TRD.TradeMixin, AH.AuctionMixin, ML.MailMixin, VH.VehicleMixin, PT.PetMixin, GL.GuildMixin, SQ.SquareMixin, CL.ColosseumMixin, PP.PartyPvpMixin, SG.SiegeMixin, DF.DeadFrontMixin, DG.DungeonMixin, InventoryMixin, Session):
+class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.ShieldMixin, PA.PartyMixin, FS.FishingMixin, MSN.MessengerMixin, SV.ServantSessionMixin, CI.CashItemMixin, SE.StatusMixin, QM.QuestMixin, UP.UpgradeMixin, OP.OptionMixin, SL.SealMixin, SK.SocketMixin, DS.DShopMixin, QuickSellMixin, QuickStoreMixin, MK.MarketMixin, TRD.TradeMixin, AH.AuctionMixin, ML.MailMixin, VH.VehicleMixin, PT.PetMixin, GL.GuildMixin, SQ.SquareMixin, CL.ColosseumMixin, PP.PartyPvpMixin, SG.SiegeMixin, DF.DeadFrontMixin, DG.DungeonMixin, InventoryMixin, Session):
     server_name = "game"
     entered_at = siege_seen = 0.0  # when the last map was entered, and for which of them siege.py has told the pendants' owners
     HANDLERS = {0x4000000: "on_lock", 0x4000006: "on_unlock", 0x9020000: "on_enter_ready", 0x50d0000: "on_move",

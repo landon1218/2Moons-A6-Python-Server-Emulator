@@ -386,7 +386,7 @@ def call_totem(world, p, idx, x, y):
         log.warning("%s: unknown chakra %d", p.ch["name"], idx); return None
     now = time.monotonic(); mine = world.__dict__.setdefault("totems", [])
     mine[:] = [o for o in mine if o["owner"] is not p]           # one chakra at a time
-    o = dict(t, owner=p, map=p.ch["map"], x=x, y=y, until=now + t["life"], at=0.0, drawn=0.0); mine.append(o)
+    o = dict(t, owner=p, who=p.ch["id"], map=p.ch["map"], x=x, y=y, until=now + t["life"], at=0.0, drawn=0.0); mine.append(o)
     log.info("%s set up %s at %.1f,%.1f for %ds", p.ch["name"], t["name"], x, y, t["life"])
     return o
 
@@ -395,6 +395,8 @@ def totem_tick(world, now):
     from . import skilleffects as SE
     for o in list(world.__dict__.get("totems", ())):
         p = o["owner"]
+        if world.players.get(o["who"]) is not p:                 # gone, or at the character select: the next character does not inherit it
+            world.totems.remove(o); continue
         if now >= o["until"] or not p.in_world or p.ch["map"] != o["map"]:
             world.totems.remove(o); SE.play_effect(world, p, (_look(o["look"]), 2, 1500), o["x"], o["y"]) if p.in_world and p.ch["map"] == o["map"] else None
             continue

@@ -7,12 +7,21 @@ Concerra Summoner, Segeuriper, Half Bagi beside the six A6 classes), A11 maps, q
 Trans-Up, Crespo Abyss, DK Square, castle siege, parties, grades, auction house, commissions, sealing, options and
 shields.  The game client is a separate download; use the client of the same release.
 
-New in 1.4.3 (29 December 2026) - update the server and the client together:
+New in 1.4.4 (30 December 2026) - update the server and the client together:
+
+- Skill effects: 58 skills of the six older classes, Shadow Revenge among them, were still only heard in 1.4.3. They have their pictures now, and so do 20 effects of statuses.
+- Quick storing: while your stash is open, hold Ctrl and right-click an item in your bag. It fills the piles in the open tab first, then the first free place; what finds no room stays in the bag.
+  With a shop open, the same click sells as before.
+- The quest window: "Commissioned Quests" and the journal are no longer empty at first when the list before them was scrolled down.
+- The client no longer closes now and then while it starts ("Internal Exception Occurred").
+- A Summoner's chakra goes when the Summoner leaves. It used to stay, and the next character got it.
+
+New in 1.4.3 (29 December 2026):
 
 - A character with a very full stash or bag can log in again. The list goes out in as many packets as it needs; before, it could be too long for one, and the client never got it.
   The stash fills only the two tabs the client shows. What an older server put into a third one comes back at the next login.
 - "Barthol's Fear" (level 53) and the last quest of that chain can be accepted.
-- Skills of the six older classes show their effects: 81 motions had none, Shadow Revenge among them. Dark Avatar and eleven others stay where they were cast instead of flying off.
+- Skill effects: 81 motions of the six older classes had none; some got theirs, the rest followed in 1.4.4. Dark Avatar and eleven others stay where they were cast instead of flying off.
 - Skill icons: 16 empty ones of the Aloken. Awakening skills no longer carry the names of pets.
 - Every quest title shows the level the server really asks for, `[Lv.53]`, and the details say it again. Refusals name the right level too.
 - Balance (issue 23): quests of level 1 to 160 pay more DIL (408 quests), sockets cost a fifth of what they did, options a quarter, and taking a stone out always costs less than the socket.

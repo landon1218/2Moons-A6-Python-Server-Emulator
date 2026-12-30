@@ -198,6 +198,7 @@ class InventoryMixin:
     def open_storage(self):
         self.storage_open = True
         self.send(0x50b0000, bytes(16))
+        self.quick_store_hint()
 
     async def on_storage_change(self, p, f8):
         """0x50b0001 CQ_Change (0x757dd0): +0 {u8 page, u8 x, u8 y}; picks the item there onto the cursor or
