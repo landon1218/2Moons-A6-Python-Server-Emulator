@@ -894,7 +894,7 @@ Style,Action,Index,Animation,Start_Inter,End_Inter,TimeLength,Swing,Strike,Timin
 29,SKILL,301,Character\Conserra\Skill\WSU_SKL_BLD_TWINBLADE_01.anim,4,1,0.8,0,0,0.6,0,0,0,0,0
 29,SKILL,302,Character\Conserra\Skill\WSU_SKL_BLD_TWINBLADE_02.anim,4,1,0.97,0,0,0.4,0,0,0,0,0
 29,SKILL,303,Character\Conserra\Skill\WSU_SKL_BLD_BLADERAIN_01.anim,4,1,2.2,0,0,0.85,0,0,0,0,0
-29,SKILL,304,Character\Conserra\Skill\WSU_SKL_BLD_FLYINGBLADE_01.anim,4,1,0.5,0,0,0.7,0,0,0,0,0
+29,SKILL,304,Character\Conserra\Skill\WSU_SKL_BLD_FLYINGBLADE_01.anim,4,1,0.5,0,0,0.7,0,0,0,1307,0
 29,SKILL,305,Character\Conserra\Skill\WSU_SKL_BLD_FLYINGBLADE_02.anim,4,1,0.5,0,0,0.7,0,0,0,0,0
 29,SKILL,306,Character\Conserra\Skill\WSU_SKL_BLD_FLYINGBLADE_03.anim,4,1,0.5,0,0,0.5,0,0,0,0,0
 29,SKILL,307,Character\Conserra\Skill\WSU_SKL_BLD_FLYINGBLADE_04.anim,4,1,1.5,0,0,0.5,0,0,0,0,0

@@ -9,7 +9,7 @@ import csv, logging, os, struct
 
 from . import items as I
 from .pcdata import shown_name, strip_tag
-from .square import client_map
+from .roles import norm as role
 
 log = logging.getLogger("guild")
 
@@ -61,8 +61,9 @@ def _sn(sess):
 
 
 def _mn(m):
-    """Client-visible name of a guild member record (m["gm"]/m["rebirth"] refreshed on login/join)."""
-    return shown_name(m.get("name") or "", bool(m.get("gm")), m.get("rebirth", 0))
+    """Client-visible name of a guild member record (m["gm"] = role, m["rebirth"]; refreshed on login/join).
+    The client looks itself up in the list by this name to know its rights: the tag must be the one of its role."""
+    return shown_name(m.get("name") or "", m.get("gm"), m.get("rebirth", 0))
 
 
 def _cname(b, off, maxlen):
@@ -125,6 +126,16 @@ def _norm_ranks(g):
     return out
 
 
+# The ticks of the "Set Privileges" window, as it sends them (each one ticked and read, 2027-01-02); the client tests the
+# same bits itself: kick and ranks 0x671380, privileges and notice 0x671080, staff chat 0x736d8d.
+MAY_INVITE, MAY_KICK, MAY_EMBLEM, MAY_RANK, MAY_PRIVILEGES, MAY_NOTICE, MAY_STAFF_CHAT, MAY_SIEGE = 1, 2, 4, 8, 0x10, 0x20, 0x80, 0x100
+
+
+def _below(g, me, rank):
+    """Is this rank under mine?  Rights reach down only: nobody raises himself or touches his equals, the master excepted."""
+    return me["id"] == g.get("master") or rank > me["rank"]
+
+
 def _has_perm(g, member, bit=0):
     if not member:
         return False
@@ -137,11 +148,17 @@ def _has_perm(g, member, bit=0):
     return bool(r["perms"] & bit) if bit else bool(r["perms"])
 
 
+def _level_price(level):
+    """Guild points that raise a guild of this level to the next one."""
+    return guild_cfg()["LEVELSTEPTWO" if level == 1 else "LEVELSTEPTTHREE"]
+
+
 # ---- packet builders (all offsets verified against FUN_00733420) ----
 
-def pkt_guild_info(g, siege=0):
-    """S->C 0x11000005 (FUN_007306b0): full guild info + mark_bg/mark_icon/mark_effect; +0x241 u8 the guild's part in the siege (siege.py)."""
-    body = bytearray(0x248); body[0x241] = siege
+def pkt_guild_info(g, siege=0, rank=9):
+    """S->C 0x11000005 (FUN_007306b0): full guild info + mark_bg/mark_icon/mark_effect; +0x236 u8 the receiver's own rank: the guild window
+    takes its rights from it (0x6734d3) and lets everybody but rank 0 leave (0x6710ba); +0x241 u8 the guild's part in the siege (siege.py)."""
+    body = bytearray(0x248); body[0x236] = int(rank) & 0xFF; body[0x241] = siege
     body[0x08:0x208] = _enc(g.get("notice", ""), 0x200)
     body[0x208:0x229] = _enc(g.get("name", ""), 0x21)
     struct.pack_into("<HIHHH", body, 0x22a,
@@ -175,14 +192,22 @@ def pkt_guild_members(g):
     return bytes(out)
 
 
-def pkt_member_status(name, map_id, lv, cls):
-    """S->C 0x11030003 (login) / 0x11030005 (silent info update): +0x08 map, +0x0a lv, +0x0e cls, +0x12 name[25]."""
+def pkt_member_status(name, level, cls, rank):
+    """S->C 0x11030003 (login, 0x7327d0) / 0x11030005 (silent info update, 0x732b20): +0x08 u16 level, +0x0a class, +0x0e rank, +0x12 name[25].
+    The client keeps them as the member's +0x20 (Level in the member info window, 0x6727ca), +0x1c (column Class) and +0x1d: the rank its
+    rights come from (HasPerm 0x734690)."""
     body = bytearray(0x2c)
-    struct.pack_into("<H", body, 0x08, client_map(int(map_id)) & 0xFFFF)
-    body[0x0a] = int(lv) & 0xFF
-    body[0x0e] = int(cls) & 0xFF
+    struct.pack_into("<H", body, 0x08, int(level) & 0xFFFF)
+    body[0x0a] = int(cls) & 0xFF
+    body[0x0e] = int(rank) & 0xFF
     body[0x12:0x2b] = _enc(name, 25)
     return bytes(body)
+
+
+def _status(g, s):
+    """The status packet of a session that is in guild g."""
+    m = _find_member(g, char_id=s.ch["id"]) or {}
+    return pkt_member_status(_sn(s), s.ch["level"], s.ch["cls"], m.get("rank", 9))
 
 
 def pkt_member_offline(name):
@@ -245,6 +270,7 @@ class GuildMixin:
         0x09020003: "SN_GUILD_INVITE_OFFER", 0x09020004: "GUILD_INVITE_ANSWER",
         0x09030000: "CQ_GUILD_ADV_DONATE",  0x09030001: "SA_GUILD_ADV_DONATE",
         0x09030002: "CQ_GUILD_LEVEL_UP",    0x09030003: "SA_GUILD_LEVEL_UP",
+        0x11000004: "SN_GUILD_BEGIN",       0x11050000: "SN_GUILD_DONATED",     0x11050001: "SN_GUILD_LEVEL_RAISED",
         0x09030004: "SN_GUILD_OPEN_LEVEL",  0x09030005: "CQ_GUILD_CLOSE_LEVEL",
         0x09030006: "SA_GUILD_CLOSE_LEVEL",
         0x11000005: "SN_GUILD_INFO",        0x11000006: "SN_GUILD_RANKS",
@@ -315,13 +341,20 @@ class GuildMixin:
         for s in self._guild_online_sessions(guild_id):
             s.broadcast_look()
 
-    def send_guild_state(self, g):
-        """Send complete guild state to this session (0x11000005, 6, 7, online statuses, 8)."""
-        self.send(0x11000005, pkt_guild_info(g, self.server.siege.state(g["id"])))
+    def _send_guild_info(self, g):
+        """Name, level, points, emblem and own rank; the client starts a new record with them, so the ranks have to follow."""
+        m = _find_member(g, char_id=self.ch["id"]) or {}
+        self.send(0x11000005, pkt_guild_info(g, self.server.siege.state(g["id"]), m.get("rank", 9)))
         self.send(0x11000006, pkt_guild_ranks(g))
+
+    def send_guild_state(self, g):
+        """Send complete guild state to this session (0x11000004, 5, 6, 7, online statuses, 8).
+        0x11000004 (0x72dce0, reads nothing) says "you are in a guild" and empties the list; without it Manage and Adventure stay grey."""
+        self.send(0x11000004, bytes(16))
+        self._send_guild_info(g)
         self.send(0x11000007, pkt_guild_members(g))
         for s in self._guild_online_sessions(g["id"]):
-            self.send(0x11030005, pkt_member_status(_sn(s), s.ch["map"], s.ch["level"], s.ch["cls"]))
+            self.send(0x11030005, _status(g, s))
         self.send(0x11000008, bytes(16))
 
     def send_guild_login(self):
@@ -330,19 +363,17 @@ class GuildMixin:
         if not g:
             return
         m = _find_member(g, char_id=self.ch["id"])
-        gm = bool(getattr(self, "gm", False))
+        gm = role(getattr(self, "gm", ""))
         rb = int(self.ch.get("rebirth", 0))
         if m and (m.get("level") != self.ch["level"] or m.get("name") != self.ch["name"]
-                  or bool(m.get("gm")) != gm or int(m.get("rebirth", 0)) != rb):
+                  or m.get("gm") != gm or int(m.get("rebirth", 0)) != rb):
             m["level"] = self.ch["level"]
             m["name"] = self.ch["name"]
             m["gm"] = gm
             m["rebirth"] = rb
             self.server.db.save_guild(g)
         self.send_guild_state(g)
-        self._guild_broadcast(g["id"], 0x11030003,
-                              pkt_member_status(_sn(self), self.ch["map"], self.ch["level"], self.ch["cls"]),
-                              exclude=self)
+        self._guild_broadcast(g["id"], 0x11030003, _status(g, self), exclude=self)
 
     def notify_guild_logout(self):
         """Called from on_close when a player disconnects."""
@@ -357,14 +388,14 @@ class GuildMixin:
         if not ch or not ch.get("guild_id"):
             return
         g = self.current_guild()
-        if g:
-            m = _find_member(g, char_id=ch["id"])
-            if m and (m.get("level") != ch["level"] or int(m.get("rebirth", 0)) != int(ch.get("rebirth", 0))):
-                m["level"] = ch["level"]
-                m["rebirth"] = int(ch.get("rebirth", 0))
-                self.server.db.save_guild(g)
-        self._guild_broadcast(ch["guild_id"], 0x11030005,
-                              pkt_member_status(_sn(self), ch["map"], ch["level"], ch["cls"]))
+        if not g:
+            return
+        m = _find_member(g, char_id=ch["id"])
+        if m and (m.get("level") != ch["level"] or int(m.get("rebirth", 0)) != int(ch.get("rebirth", 0))):
+            m["level"] = ch["level"]
+            m["rebirth"] = int(ch.get("rebirth", 0))
+            self.server.db.save_guild(g)
+        self._guild_broadcast(ch["guild_id"], 0x11030005, _status(g, self))
 
     def apply_guild_mark_effect(self, eff_id):
         """Apply (or clear if 0) a Guild of Glory adornment effect ID (EventType 1100..1120 or 0)."""
@@ -400,13 +431,10 @@ class GuildMixin:
                 # result 1 = not in guild (FUN_0072f7d0: +0x04 u16 lv, +0x08 u32 pts, +0x0c u8 res)
                 self.send(0x09030004, struct.pack("<IH2xIB", 0, 0, 0, 1) + bytes(3))
                 return
-            m = _find_member(g, char_id=self.ch["id"])
-            if not _has_perm(g, m):
-                self.send(0x09030004, struct.pack("<IH2xIB", 0, 0, 0, 2) + bytes(3))
-                return
-            # +0x04 u16 level, +0x08 u32 points, +0x0c u8 result=0
-            self.send(0x09030004, struct.pack("<IH2xIB", 0, int(g.get("level", 1)) & 0xFFFF,
-                                              int(g.get("points", 0)) & 0xFFFFFFFF, 0) + bytes(3))
+            lv = int(g.get("level", 1))
+            res = 2 if g.get("master") != self.ch["id"] else 4 if lv >= 3 else 0        # only the master; "Current guild level is the highest level."
+            # "To raise the guild level to <level>, <points> Guild Points will be spent.": +0x04 u16 the next level, +0x08 u32 its price
+            self.send(0x09030004, struct.pack("<IH2xIB", 0, lv + 1, _level_price(lv), res) + bytes(3))
 
     # ---- window close acks (free wait lock 5) ----
     async def on_guild_close_create(self, p, f8):
@@ -450,7 +478,7 @@ class GuildMixin:
             return
 
         gdata = _new_guild_data(ch)
-        gdata["members"][0]["gm"] = bool(getattr(self, "gm", False))
+        gdata["members"][0]["gm"] = role(getattr(self, "gm", ""))
         gid = self.server.db.create_guild(name, gdata)
         if not gid:
             self.send(0x09000001, struct.pack("<IIB", 0, 0, 6) + bytes(7))
@@ -525,7 +553,7 @@ class GuildMixin:
         if not g:
             return self.send(0x11010007, bytes(8) + struct.pack("<IIB", 0, 0, 3) + bytes(3))
         m = _find_member(g, char_id=ch["id"])
-        if not _has_perm(g, m):
+        if not _has_perm(g, m, MAY_EMBLEM):
             return self.send(0x11010007, bytes(8) + struct.pack("<IIB", 0, 0, 4) + bytes(3))
         if ch.get("money", 0) < cost:
             return self.send(0x11010007, bytes(8) + struct.pack("<IIB", 0, 0, 1) + bytes(3))
@@ -550,7 +578,7 @@ class GuildMixin:
         if not g:
             return self.send(0x11010004, bytes(8) + bytes([1]) + bytes(7))
         m = _find_member(g, char_id=ch["id"])
-        if not _has_perm(g, m):
+        if not _has_perm(g, m, MAY_NOTICE):
             return self.send(0x11010004, bytes(8) + bytes([2]) + bytes(7))
         notice = _cstr(p, 8, 512)
         g["notice"] = notice
@@ -559,6 +587,16 @@ class GuildMixin:
         self._guild_broadcast(g["id"], 0x11010005, bytes(8) + _enc(notice, 512))
 
     # ---- rank name / permissions (0x11010009, 0x1101000c, 0x1101000f) ----
+    def _may_set_rank(self, g, rid, perms=0):
+        """The master always; others with the right "Set Authorities" for the ranks under their own, and they can only hand out rights they have."""
+        me = _find_member(g, char_id=self.ch["id"])
+        if not _has_perm(g, me, MAY_PRIVILEGES) or (rid < 10 and not _below(g, me, rid)):
+            return False
+        if g.get("master") == self.ch["id"] or rid >= 10:
+            return True
+        ranks = _norm_ranks(g)
+        return not perms & ~ranks[rid]["perms"] & ~ranks[me["rank"]]["perms"]
+
     async def on_guild_rank_name(self, p, f8):
         ch = self.ch
         if not ch or len(p) < 10:
@@ -566,9 +604,9 @@ class GuildMixin:
         g = self.current_guild()
         if not g:
             return self.send(0x1101000a, bytes(8) + struct.pack("<I", 1) + bytes(4))
-        if g.get("master") != ch["id"]:
-            return self.send(0x1101000a, bytes(8) + struct.pack("<I", 3) + bytes(4))
         rid = p[8]
+        if not self._may_set_rank(g, rid):
+            return self.send(0x1101000a, bytes(8) + struct.pack("<I", 3) + bytes(4))
         rname = _cstr(p, 9, 33)
         if rid >= 10 or not rname:
             return self.send(0x1101000a, bytes(8) + struct.pack("<I", 4) + bytes(4))
@@ -585,10 +623,10 @@ class GuildMixin:
         g = self.current_guild()
         if not g:
             return self.send(0x1101000d, bytes(8) + struct.pack("<I", 1) + bytes(4))
-        if g.get("master") != ch["id"]:
-            return self.send(0x1101000d, bytes(8) + struct.pack("<I", 3) + bytes(4))
         rid = p[8]
         perms = struct.unpack_from("<I", p, 12)[0]
+        if not self._may_set_rank(g, rid, perms):
+            return self.send(0x1101000d, bytes(8) + struct.pack("<I", 3) + bytes(4))
         if rid == 0 or rid >= 10:
             return self.send(0x1101000d, bytes(8) + struct.pack("<I", 4) + bytes(4))
         ranks = _norm_ranks(g)
@@ -605,11 +643,11 @@ class GuildMixin:
         g = self.current_guild()
         if not g:
             return self.send(0x11010010, bytes(8) + struct.pack("<I", 1) + bytes(4))
-        if g.get("master") != ch["id"]:
-            return self.send(0x11010010, bytes(8) + struct.pack("<I", 3) + bytes(4))
         rid = p[8]
         rname = _cstr(p, 9, 33)
         perms = struct.unpack_from("<I", p, 0x2c)[0]
+        if not self._may_set_rank(g, rid, perms):
+            return self.send(0x11010010, bytes(8) + struct.pack("<I", 3) + bytes(4))
         if rid >= 10 or not rname:
             return self.send(0x11010010, bytes(8) + struct.pack("<I", 5) + bytes(4))
         ranks = _norm_ranks(g)
@@ -631,7 +669,7 @@ class GuildMixin:
         if not g:
             return self.send(0x09020002, bytes([1]) + bytes(15))
         m = _find_member(g, char_id=ch["id"])
-        if not _has_perm(g, m):
+        if not _has_perm(g, m, MAY_INVITE):
             return self.send(0x09020002, bytes([2]) + bytes(15))
         target = next((s for s in self.server.players.values()
                        if s.ch and s.in_world and s.ch["name"].lower() == tname.lower()), None)
@@ -668,7 +706,7 @@ class GuildMixin:
             return
         if not _find_member(g, char_id=ch["id"]):
             g["members"].append({
-                "id": ch["id"], "name": ch["name"], "rank": 9, "gm": bool(getattr(self, "gm", False)),
+                "id": ch["id"], "name": ch["name"], "rank": 9, "gm": role(getattr(self, "gm", "")),
                 "cls": ch.get("cls", 0), "level": ch.get("level", 1),
             })
             self.server.db.save_guild(g)
@@ -678,9 +716,7 @@ class GuildMixin:
         # Notify existing members, then send full state to joiner + update looks
         join_evt = bytes(8) + _enc(_sn(self), 25) + bytes([0]) + bytes(6)
         self._guild_broadcast(gid, 0x11020000, join_evt, exclude=self)
-        self._guild_broadcast(gid, 0x11030005,
-                              pkt_member_status(_sn(self), ch["map"], ch["level"], ch["cls"]),
-                              exclude=self)
+        self._guild_broadcast(gid, 0x11030005, _status(g, self), exclude=self)
         self.send_guild_state(g)
         self.server.siege.welcome(self)             # the new guild's part in the siege
         self.broadcast_look()
@@ -714,12 +750,12 @@ class GuildMixin:
         if not g:
             return self.send(0x11020008, bytes(0x24) + struct.pack("<I", 1))
         me = _find_member(g, char_id=ch["id"])
-        if not _has_perm(g, me):
+        if not _has_perm(g, me, MAY_KICK):
             return self.send(0x11020008, bytes(0x24) + struct.pack("<I", 2))
         tm = _find_member(g, name=tname)
         if not tm:
             return self.send(0x11020008, bytes(0x24) + struct.pack("<I", 3))
-        if tm["id"] == g.get("master") or tm["id"] == ch["id"]:
+        if tm["id"] == g.get("master") or tm["id"] == ch["id"] or not _below(g, me, tm["rank"]):
             return self.send(0x11020008, bytes(0x24) + struct.pack("<I", 4))
         g["members"] = [m for m in g["members"] if m["id"] != tm["id"]]
         self.server.db.save_guild(g)
@@ -749,9 +785,9 @@ class GuildMixin:
         g = self.current_guild()
         if not g:
             return self.send(0x1102000a, bytes(8) + struct.pack("<I", 1) + bytes(4))
-        if g.get("master") != ch["id"]:
+        me, tm = _find_member(g, char_id=ch["id"]), _find_member(g, name=tname)
+        if not _has_perm(g, me, MAY_RANK) or not _below(g, me, rid) or (tm and not _below(g, me, tm["rank"])):
             return self.send(0x1102000a, bytes(8) + struct.pack("<I", 3) + bytes(4))
-        tm = _find_member(g, name=tname)
         if not tm or rid == 0 or rid >= 10 or tm["id"] == g.get("master"):
             return self.send(0x1102000a, bytes(8) + struct.pack("<I", 4) + bytes(4))
         tm["rank"] = rid
@@ -799,14 +835,16 @@ class GuildMixin:
         self._guild_broadcast(g["id"], 0x11030000, out)
 
     async def on_guild_notice_chat(self, p, f8):
+        """Staff chat (the client asks for right 0x80 before it sends): heard only by those who may speak in it."""
         g = self.current_guild()
-        if not g:
+        if not g or not _has_perm(g, _find_member(g, char_id=self.ch["id"]), MAY_STAFF_CHAT):
             return
         msg = _cstr(p, 0x21, 256)
         if not msg:
             return
         out = bytes(8) + _enc(_sn(self), 25) + _enc(msg, 256)
-        self._guild_broadcast(g["id"], 0x11030007, out)
+        for s in self._guild_online_sessions(g["id"]):
+            if _has_perm(g, _find_member(g, char_id=s.ch["id"]), MAY_STAFF_CHAT): s.send(0x11030007, out)
 
     async def on_guild_whisper(self, p, f8):
         g = self.current_guild()
@@ -830,24 +868,33 @@ class GuildMixin:
         if not g:
             return
         for s in self._guild_online_sessions(g["id"]):
-            self.send(0x11030005, pkt_member_status(_sn(s), s.ch["map"], s.ch["level"], s.ch["cls"]))
+            self.send(0x11030005, _status(g, s))
 
     # ---- advancement points donate & guild level up (0x09030000, 0x09030002) ----
+    def gain_adventure_points(self, n):
+        """0x509000e (0x746910): how many more ("You've acquired adventure points."), how many now."""
+        self.ch["adv"] = min(2000000000, self.ch.get("adv", 0) + n)
+        self.send(0x509000e, struct.pack("<II", n, self.ch["adv"]) + bytes(8))
+
     async def on_guild_adv_donate(self, p, f8):
         ch = self.ch
         if not ch or len(p) < 4:
             return
-        pts = struct.unpack_from("<I", p, 0)[0]
+        cost = struct.unpack_from("<I", p, 0)[0]                # adventure points: the client sends what was typed times 1,000 (0x67022d)
         g = self.current_guild()
         if not g:
             return self.send(0x09030001, struct.pack("<iII", -31, 0, 0) + bytes(4))
-        if pts == 0:
+        ratio = max(1, guild_cfg()["ADVPOINTRATIO"])            # 1,000 make one guild point
+        pts, cost = cost // ratio, cost // ratio * ratio
+        if pts == 0 or cost > ch.get("adv", 0):
             return self.send(0x09030001, struct.pack("<iII", -32, 0, 0) + bytes(4))
-        g["points"] = int(g.get("points", 0)) + pts
+        ch["adv"] -= cost; self.save()
+        g["points"] = min(2000000000, int(g.get("points", 0)) + pts)
         self.server.db.save_guild(g)
-        self.send(0x09030001, struct.pack("<iII", 0, 0, pts) + bytes(4))
-        self._guild_broadcast(g["id"], 0x11000005, pkt_guild_info(g, self.server.siege.state(g["id"])))
-        self._guild_broadcast(g["id"], 0x11000008, bytes(16))
+        log.info("%s gave %d adventure points to guild '%s' (%d guild points now)", ch["name"], cost, g["name"], g["points"])
+        self.send(0x09030001, struct.pack("<iII", 0, 0, ch["adv"]) + bytes(4))         # +0x08: what the player has left (0x72f3cd)
+        # "<name> has donated <n> Adventure Points." (0x732410): +0x08 name, +0x24 how many, +0x28 the guild's points now
+        self._guild_broadcast(g["id"], 0x11050000, bytes(8) + _enc(_sn(self), 25).ljust(28, b"\0") + struct.pack("<II", cost, g["points"]))
 
     async def on_guild_level_up(self, p, f8):
         ch = self.ch
@@ -861,14 +908,14 @@ class GuildMixin:
         lv = int(g.get("level", 1))
         if lv >= 3:
             return self.send(0x09030003, struct.pack("<i", -302) + bytes(12))
-        cfg = guild_cfg()
-        need = cfg["LEVELSTEPTWO"] if lv == 1 else cfg["LEVELSTEPTTHREE"]
+        need = _level_price(lv)
         if int(g.get("points", 0)) < need:
             return self.send(0x09030003, struct.pack("<i", -303) + bytes(12))
         g["level"] = lv + 1
+        g["points"] = int(g["points"]) - need                    # "<GUILD_POINT> Guild Points will be spent" (string 185)
         self.server.db.save_guild(g)
         log.info("%s leveled guild '%s' to level %d", ch["name"], g["name"], g["level"])
         self.send(0x09030003, struct.pack("<i", 0) + bytes(12))
-        self._guild_broadcast(g["id"], 0x11000005, pkt_guild_info(g, self.server.siege.state(g["id"])))
-        self._guild_broadcast(g["id"], 0x11000008, bytes(16))
+        # "The guild level was raised to <n>" (0x732610): +0x08 u16 the level, +0x0c the points left
+        self._guild_broadcast(g["id"], 0x11050001, bytes(8) + struct.pack("<HxxI", g["level"], g["points"]))
         self._broadcast_guild_looks(g["id"])

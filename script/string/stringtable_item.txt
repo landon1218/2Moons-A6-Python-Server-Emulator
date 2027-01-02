@@ -4233,8 +4233,6 @@ code 1062 #Quest Reward Whip
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -4311,8 +4309,6 @@ code 1064 #Quest Reward Spear
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5497,8 +5493,6 @@ code 1050 #Quest Reward Dagger
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5511,8 +5505,6 @@ code 1051 #Quest Reward Sword
 <color=bebbff><OPTION></color>
 
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5524,8 +5516,6 @@ code 1052 #Quest Reward Great Sword
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5537,8 +5527,6 @@ code 1053 #Quest Reward Twin
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5551,8 +5539,6 @@ code 1054 #Quest Reward Mace
 <color=bebbff><OPTION></color>
 
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5564,8 +5550,6 @@ code 1055 #Quest Reward Great Mace
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5578,8 +5562,6 @@ code 1056 #Quest Reward Axe
 <color=bebbff><OPTION></color>
 
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5591,8 +5573,6 @@ code 1057 #Quest Reward Great Axe
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5604,8 +5584,6 @@ code 1058 #Quest Reward Bow
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5617,8 +5595,6 @@ code 1059 #Quest Reward Crossbow
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5630,8 +5606,6 @@ code 1060 #Quest Reward Wand
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5643,8 +5617,6 @@ code 1061 #Quest Reward Staff
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -5656,8 +5628,6 @@ code 1063 #Quest Reward Gauntlet
 <ENDUARANCE><PCCLASS><REQLV><REQSTR><REQDEX><REQSPR><MINMAXDAM><MINMAXMAGICDAM><MINMAXDEFENCE><ATTACKSPEED><BLOCKINGRATE>
 <color=bebbff><OPTION></color>
 
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 <CASHDESCRIPTION>
 }
 
@@ -8066,8 +8036,6 @@ code 7208 #2010 Thanksgiving  Day Event Electric Fly-Swatter
 
 
 <color=ffcc00>Swing it to catch flies.</color>
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 }
 
 code 7209 #Argate 3 Item Set
@@ -8101,8 +8069,6 @@ code 7211 #Gramen's Club
 
 
 <color=ffcc00> </color>
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 }
 
 code 7212 #Mask Costume Random Box (Global)
@@ -8139,8 +8105,6 @@ code 7214 #Halloween Giant Lollipop (Binding)
 <color=F000FF><TIMELIMIT></color>
 
 <CASHDESCRIPTION>
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 }
 
 code 7216 #Ω∫∆Á «√∑Î 3¿œ º±π∞ªÛ¿⁄
@@ -8291,8 +8255,6 @@ code 7236 #Theme Park Lolli-Pop (Event)
 
 <color=ffcc00>Show this item off to your friends.</color>
 <CASHDESCRIPTION>
-
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 }
 
 code 7240 #Maneuver's Ancient Book
@@ -8787,7 +8749,6 @@ code 7339 #Taeguk Flag - Event
 
 <color=ffcc00>The Korean national flag.</color>
 <CASHDESCRIPTION>
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 }
 
 code 7340 #Halloween Staff - Event
@@ -8801,7 +8762,6 @@ code 7340 #Halloween Staff - Event
 
 <color=ffcc00>Ghosts begone!</color>
 <CASHDESCRIPTION>
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 }
 
 code 7345
@@ -9050,7 +9010,6 @@ code 7373 #Death Scorpion Nipper
 
 <color=ffcc00>Don't let it pinch you. The results can be devastating.</color>
 <CASHDESCRIPTION>
-<center><color=bebbff>Binding Item (Cannot be traded)</color>
 }
 
 code 7375 #Dravice's Red Badge

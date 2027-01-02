@@ -652,7 +652,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		128 2 40 13
+				rect		122 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -665,7 +665,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		182 2 41 13
+				rect		176 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -723,7 +723,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		128 2 40 13
+				rect		122 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -736,7 +736,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		182 2 41 13
+				rect		176 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -794,7 +794,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		128 2 40 13
+				rect		122 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -807,7 +807,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		182 2 41 13
+				rect		176 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -865,7 +865,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		128 2 40 13
+				rect		122 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -878,7 +878,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		182 2 41 13
+				rect		176 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -936,7 +936,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		128 2 40 13
+				rect		122 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -949,7 +949,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		182 2 41 13
+				rect		176 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -1007,7 +1007,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		128 2 40 13
+				rect		122 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -1020,7 +1020,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		182 2 41 13
+				rect		176 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -1078,7 +1078,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		128 2 40 13
+				rect		122 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -1091,7 +1091,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		182 2 41 13
+				rect		176 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -1149,7 +1149,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		128 2 40 13
+				rect		122 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2
@@ -1162,7 +1162,7 @@
 				visible		true
 				layer		100
 				intersect 	false
-				rect		182 2 41 13
+				rect		176 2 52 13
 				<title>
 					color		ffffffff
 					fontIndex	2

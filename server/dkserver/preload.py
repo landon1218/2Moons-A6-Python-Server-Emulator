@@ -8,7 +8,7 @@ import importlib, logging, time
 log = logging.getLogger("world")
 
 TABLES = [("gamedata", "data warps snd_cate1_ids _load_actions shop exchange teleport npc_jobs"), ("pcdata", "tables"), ("items", "table item_status potion_ids option_table"), ("options", "table"),
-          ("skills", "skills statuses"), ("skilleffects", "remotes spells"), ("combat", "armour_rules"), ("questdata", "quests"), ("quests", "exchanges"), ("queststeps", "load"),
+          ("skills", "skills statuses"), ("skilleffects", "remotes spells"), ("combat", "armour_rules shares"), ("questdata", "quests"), ("quests", "exchanges"), ("queststeps", "load"),
           ("grades", "table statuses"), ("gearrolls", "config option_levels"), ("variants", "gear_pool"), ("servants", "servant_data"), ("transup", "data"), ("upgrade", "table"),
           ("seal", "table"), ("socketing", "tables"), ("specialshop", "table"), ("fishing", "data"), ("dshop", "prices"), ("guild", "guild_cfg"), ("a11items", "boxes"),
           ("auction", "categories"), ("monsterpoints", "table"), ("partypvp", "arenas"), ("places", "places")]

@@ -763,7 +763,7 @@ you've survived through the Magic Field of Crevice! Now, how may I help you?
 <cate> 25
 code 1
 {
-Treasure of Crespo Rank C [Lv.44]
+Treasure of Crespo Rank C [Lv.60]
 }
 
 code 2
@@ -7770,7 +7770,7 @@ you've survived through the Magic Field of Crevice! Now, how may I help you?
 <cate> 32
 code 1
 {
-Treasure of Crespo Rank B [Lv.59]
+Treasure of Crespo Rank B [Lv.60]
 }
 
 code 2
@@ -8515,7 +8515,7 @@ Once again, thank you.
 <cate> 33
 code 1
 {
-Treasure of Crespo Rank A [Lv.74]
+Treasure of Crespo Rank A [Lv.60]
 }
 
 code 2
@@ -9266,7 +9266,7 @@ Next
 
 code 1
 {
-Magic Field of Crevice: Abyss [Lv.115~]
+Magic Field of Crevice: Abyss [Lv.90~]
 }
 
 code 2

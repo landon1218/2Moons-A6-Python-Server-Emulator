@@ -5652,7 +5652,7 @@ siege,11,UI\Game\siege\war_02.dds,197,482,1,7,0,0,0,0,보라바
 siege,12,UI\Game\siege\war_02.dds,0,493,12,12,0,0,0,0,수성마스터아이콘
 siege,13,UI\Game\siege\war_02.dds,13,493,12,12,0,0,0,0,수성원
 siege,14,UI\Game\siege\war_02.dds,26,493,12,12,0,0,0,0,공성원
-siege,20,UI\Game\siege\war_02.dds,114,440,164,31,0,0,0,0,메세지창 긴것
+siege,20,UI\Game\siege\war_02.dds,114,440,184,31,0,0,0,0,메세지창 긴것
 
 siege,31,UI\Game\siege\war_01.dds,0,0,230,381,0,0,0,0,전쟁상황창
 siege,32,UI\Game\siege\war_01.dds,231,0,60,313,0,0,0,0,공성상황창-공성수성공용

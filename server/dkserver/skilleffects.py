@@ -401,6 +401,10 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
         # no result on this step (wind-up), or a skill without combo data: a plain hit on step 1
         if step <= 1 and tgt and tgt != p.ch["id"] and not sk.rows:
             world.player_attack(p, tgt, reach=max(4, sk.distance + 2), blow=(p.main_kind(), None, 0))
+        raw = sk.rows.get(sk.combo_index(lvl, step))
+        if raw and raw[2][0]:                                     # Earth Eruption: the first step does nothing but show it
+            m = world.map(p.ch["map"]).monsters.get(tgt) if tgt else None
+            play_effect(world, p, raw[2], *((m.x, m.y) if m and not m.dead else (cx, cy)), heading=heading)
         return
     rc, a, fx = row
     fam, sub = rc // 1000000, rc % 1000000
@@ -420,7 +424,7 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
     kind, el = CB.process(remotes().get(a[0], {}).get("rc", 0) if fam == 3 else rc)
     if rc == 5000003: kind = "max"                                # Fury Explosion: the better of the two attack values
     pct = a[2] if fam == 3 else a[1] if fam == 1 or rc == 5000003 else 0
-    rate = CB.pc_rate(sk, lvl, step)
+    rate, part = CB.pc_rate(sk, lvl, step), CB.share(sk, lvl, step)
     # the first steps of some A11 skills only show their projectile (Curse Circle 0 %, 0 points): nobody is hit by them
     show = fam == 3 and el and not pct and not a[3] and not a[5]
     shove = fam == 1 and sub in KNOCKBACK
@@ -431,14 +435,14 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
             return
         if fx_each:
             play_effect(world, p, fx, m.x, m.y, heading=heading)
-        world._attack_monster(p, mp, m, False, 1.0, reach, add=add, blow=(kind, el, pct))
+        world._attack_monster(p, mp, m, False, part, reach, add=add, blow=(kind, el, pct))
         if debuff and not m.dead and debuff[1]:
             CO.put(world, p, m, debuff[1], debuff[2], debuff[0])
         if shove: CO.knock(world, p, m)
 
     def hit_pc(q, add, debuff=None):
         """the same on a player one may fight"""
-        world.player_attack(p, q.ch["id"], reach=99, add=add, blow=(kind, el, pct, rate))
+        world.player_attack(p, q.ch["id"], reach=99, mult=part, add=add, blow=(kind, el, pct, rate))
         if debuff and debuff[1] and not q.dead and q.ch["hp"] > 0: CO.put(world, p, q, debuff[1], debuff[2], debuff[0])
 
     def area(x, y, r, add, debuff=None):
@@ -541,7 +545,7 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
     elif fam == 2:
         _heal(world, p, sk, sub, a, fx, tgt_pc)
     elif fam == 4:
-        _status(world, p, sk, rc, a, fx, target, tgt_pc, foe(), cx, cy, tgt)
+        _status(world, p, sk, rc, a, fx, target, tgt_pc, foe(), cx, cy, tgt, heading)
         log.info("%s %s lv%d rc %d args %s", p.ch["name"], sk.file, lvl, rc, a)
     elif rc == 5000003:                                          # Fury Explosion: the summoned creature blows up
         sv = world.servant_of(p)
@@ -552,7 +556,7 @@ def apply(world, p, sk, lvl, step, tgt, cx, cy, heading=None):
         log.info("%s %s lv%d blew up %s -> %d hit", p.ch["name"], sk.file, lvl, sv.st["name"], n)
     elif rc == 5100001:
         if not p.__dict__.get("_totem_at") or time.monotonic() - p._totem_at > 1:
-            p._totem_at = time.monotonic(); CO.call_totem(world, p, a[0], *p.pos)
+            p._totem_at = time.monotonic(); CO.call_totem(world, p, a[0], *p.pos); play_effect(world, p, fx, *p.pos)
     elif fam == 5:
         world.summon_servant(p, a[0])
     elif rc == 6100001:                                          # Devil's Promise: the last skill is ready again
@@ -592,7 +596,9 @@ def _heal(world, p, sk, sub, a, fx, tgt_pc):
     friend = tgt_pc if tgt_pc and not enemies(world, p, tgt_pc.pos[0], tgt_pc.pos[1], 1, tgt_pc.ch["id"]) else None
     spr = p.stat("spr") if hasattr(p, "stat") else 0
     if sub == 301:
-        if friend and friend.dead: friend.offer_revive(p, sk)
+        if friend and friend.dead:
+            friend.offer_revive(p, sk)
+            if not friend.dead: play_effect(world, p, fx, *friend.pos)
         elif friend is None or not friend.dead: p.sys_msg("Choose a fallen player first.")
         return
     if sub in (401, 402):
@@ -609,7 +615,7 @@ def _heal(world, p, sk, sub, a, fx, tgt_pc):
     log.info("%s %s heals %d", p.ch["name"], sk.file, amt)
 
 
-def _status(world, p, sk, rc, a, fx, target, tgt_pc, foe, cx, cy, tgt):
+def _status(world, p, sk, rc, a, fx, target, tgt_pc, foe, cx, cy, tgt, heading=None):
     sub = rc % 1000000; mp = world.map(p.ch["map"])
     if sub == 3:
         if random.randint(1, 100) <= max(1, a[0]):
@@ -620,6 +626,8 @@ def _status(world, p, sk, rc, a, fx, target, tgt_pc, foe, cx, cy, tgt):
             s.add_status(a[2], a[3])
     elif sub == 2:
         # on the one aimed at: harmful ones on enemies, helpful ones on friends (Healing Moss, Revive's recovery) or oneself
+        if not a[1]:                                             # Shadow Revenge: a row that only shows its picture
+            v = target or foe or p; return play_effect(world, p, fx, *((v.x, v.y) if v is target else v.pos), heading=heading)
         good = not CO.harms(a[1]); v = (tgt_pc if tgt_pc and not foe else p) if good else target or foe
         if v is None: return
         if good:
@@ -628,7 +636,8 @@ def _status(world, p, sk, rc, a, fx, target, tgt_pc, foe, cx, cy, tgt):
     elif sub in (103, 201, 202):
         x, y = (target.x, target.y) if target else tgt_pc.pos if foe else (cx, cy)
         r = max(1.5, a[0] / TILE)
-        if not a[2] or not a[3]: return                          # Fury of Rondow: a row without a status
+        play_effect(world, p, fx, x, y, heading=heading)         # one picture for the whole area, whoever it catches (Flame Gushing, Curse Fog, Heartache)
+        if not a[2] or not a[3]: return                          # a row without a status: it only shows something (Energy Hammer's first step, Fury of Rondow)
         if not CO.harms(a[2]):
             for s in PA.near(world, p, p.pos[0], p.pos[1], r): s.add_status(a[2], a[3])
             return

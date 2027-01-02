@@ -6,6 +6,7 @@ realistic random player names across Weapons, Armors, Accessories/Wings, and Use
 upgrade-fitted DIL prices. Replenishes automatically as items are purchased and rotates a
 small slice periodically so the Auction House always feels active and well-stocked.
 """
+import functools
 import logging
 import random
 import time
@@ -119,6 +120,17 @@ def _level_gear_base(reqlv):
     return 2_155_000 + (lv - 170) * 120_000
 
 
+@functools.lru_cache(None)
+def _books():
+    """{awakening skill book: DIL}.  They are bought for points or coins and no NPC pays for them: their Price is 0."""
+    import json, os
+    with open(os.path.join(os.path.dirname(__file__), "..", "data", "special_shops.json"), encoding="utf-8") as f:
+        s = json.load(f)
+    pts = dict(s["points"].get("39", {}).get("price", {}), **{i: 0 for i in s["exchange"].get("45", {}) if i not in s["points"].get("39", {}).get("price", {})})
+    T = I.table()
+    return {int(i): 1_500_000 if p == 5000 else 3_000_000 for i, p in pts.items() if (T.get(int(i)) or {}).get("kind") == "etc" and T.get(int(i)).get("type") == 3}
+
+
 def fit_price(it, variance=True):
     """Compute a fitting Auction House DIL price for any item dict (accounts for level, upgrade, options, sockets, stack)."""
     it = I.norm(it)
@@ -134,6 +146,8 @@ def fit_price(it, variance=True):
 
     if idx in _ANCHOR_PRICES:
         unit = _ANCHOR_PRICES[idx]
+    elif idx in _books():
+        unit = _books()[idx]
     elif t["kind"] in ("weapon", "armor"):
         base = max(_level_gear_base(reqlv), int(npc * 2.2))
         if t["kind"] == "weapon":

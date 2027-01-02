@@ -7,7 +7,32 @@ Concerra Summoner, Segeuriper, Half Bagi beside the six A6 classes), A11 maps, q
 Trans-Up, Crespo Abyss, DK Square, castle siege, parties, grades, auction house, commissions, sealing, options and
 shields.  The game client is a separate download; use the client of the same release.
 
-New in 1.4.4 (30 December 2026) - update the server and the client together:
+**Where is the client?**  The download links of client, server and modding kit stand in the first post of the
+[RageZone thread](https://forum.ragezone.com/threads/release-2moons-11-class-python-server-custom-client.1280744/) (sign in there to see them).
+
+New in 1.4.5 (2 January 2027) - update the server and the client together:
+
+- Skill effects: 383 files that say how parts of an effect move were missing in the client. Those parts stood at the character's feet or were not seen at all: skills of all twelve classes, statuses, weapons and monsters.
+  The server now also shows the picture of steps that weaken a whole area (Flame Gushing, Curse Fog, Heartache and others), of totems and of Revive.
+- Spirit Emission, Barrage Hit, Vampire Touch and Carnage no longer cover half the screen with a white or blue block, and the sparks of Astral Nova are sparks and not white squares.
+- Fifteen skills of the six older classes change their look at level 5 and again at level 10, as in Action 11: Energy Hammer, Mana Charge, Fireball, Burst Phoenix, Ice Spike, Cyclone Slash, Jumping Crash, Fatal Hash,
+  Triangle Shot, Poison Arrow, Spirit Dagger, Infected Earth, Vicious Thorn, Blade Dance and Chain Burst. Damage and range stay as they were.
+- Trans-Up skills (Pront, Retour, Droite, Gauche, Inotra, Indito, Destro, Sinist): all 48 are ready again after 0.1 seconds. Seven made their player wait 30 to 70 seconds.
+  To change it yourself: column `CoolTick` (milliseconds) in the table `LevelIndex` of `share/skill/<skill>.csv`, the same in `data/share/skill/` of the client.
+- Twisted Fate weapons: the glow sits on the weapon. It was a ball of fire at the feet with flashes across the screen, and seven of the weapons had none.
+- Dead Front: its messages and the "Entrance Ends" window come only to players who can take part, with the right text and the right time.
+- Guild masters of every class can change the emblem, also with a staff title like [DEV]. Until now the client let only Azure Knights do it.
+- The guild menus work: Announcement, Set Privileges, Donate and Quit were switched off for everybody. Each tick in Set Privileges now opens exactly that one thing for a rank.
+- The guild window shows the right class, rank and level of each member, for all twelve classes.
+- Guild levels: 1,000 adventure points make 1 guild point; level 2 costs 300, level 3 costs 600 (`share/guild/guild.csv`). Clearing Dead Front gives adventure points, more for a higher fortress.
+- "Road to Crespo" leads to Crespo and no longer to the Norak Cave (issue 31).
+- 225 legendary weapons that were bound to their owner can be traded (issue 32).
+- The names of far-away NPCs and monsters stay readable (issue 33).
+- The titles of Treasure of Crespo and of Magic Field of Crevice: Abyss name the level that lets you in (issue 34).
+- 3,203 pieces of armor and 240 accessories that an NPC took for 0 DIL have their price (issue 35).
+- Awakening skill books are worth nothing at an NPC any more, where buying them for points made endless DIL. The auction house offers them for 1.5 and 3 million DIL (issue 36).
+
+New in 1.4.4 (30 December 2026):
 
 - Skill effects: 58 skills of the six older classes, Shadow Revenge among them, were still only heard in 1.4.3. They have their pictures now, and so do 20 effects of statuses.
 - Quick storing: while your stash is open, hold Ctrl and right-click an item in your bag. It fills the piles in the open tab first, then the first free place; what finds no room stays in the bag.

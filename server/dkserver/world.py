@@ -2541,7 +2541,6 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
                 if ML.counts(self.server.db, self.ch["id"])[1]:
                     self.mail_notice()
                 self.server.events.on_player_enter(self)
-                self.server.deadfront.on_player_enter(self)
                 self.server.square.welcome(self)
                 self.server.colosseum.welcome(self)
                 self.server.party_pvp.welcome(self)
@@ -2550,6 +2549,7 @@ class GameSession(CB.CombatMixin, ClientSyncMixin, VoiceMixin, DU.DuelMixin, SH.
                 if dg:
                     dg.on_player_enter(self)
             self.server.events.on_map_enter(self)
+            self.server.deadfront.on_player_enter(self)
             TU.entered(self)
             GRD.check(self)
             GRD.show(self)

@@ -494,7 +494,7 @@ class Floor:
         for p in self.players(): p.gain_exp(int((low if p.ch["level"] < level else high) * self.world.effective_exp_rate()))
 
     def points_party(self, n):                                              # adventure points
-        for p in self.players(): p.ch["adv"] = min(2000000000, p.ch.get("adv", 0) + n)
+        for p in self.players(): p.gain_adventure_points(n)
 
     def premium_a(self): return 0                                           # price discounts of a paid subscription
     premium_b = info_10 = premium_a

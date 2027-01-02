@@ -280,6 +280,25 @@ def pc_rate(sk, level, step):
     return v.get(str(sk.combo_index(level, step))) if isinstance(v, dict) else v
 
 
+_shares = None
+
+
+def shares():
+    """{skill file: {combo number: number of blows its damage is split into}}"""
+    global _shares
+    if _shares is None:
+        try:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "blow_shares.json")) as f: _shares = json.load(f)
+        except OSError: _shares = {}
+    return _shares
+
+
+def share(sk, level, step):
+    """The part of its damage a step deals.  At higher levels some skills strike two to three times where they used to strike once (A11's look,
+    tools/fix_145_skills.py); each blow is worked out like the one of old and counts for a half or a third (blow_shares.json)."""
+    return 1.0 / shares().get(sk.file, {}).get(str(sk.combo_index(level, step)), 1)
+
+
 class CombatMixin:
     """The fighting values of a GameSession.  Needs ch, cls(), stat(), mod(), gear_opts(), fit_gear(), statuses, weapon()."""
 
